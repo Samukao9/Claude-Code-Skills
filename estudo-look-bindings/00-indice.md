@@ -32,3 +32,27 @@ Nome dos arquivos: `foto-NN-pPP.jpg` → NN = ordem de chegada, PP = página do 
 
 Faltando até agora: capa (p.1), p.21 (Pivot), p.23 em diante.
 Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
+
+## Lote 2 — fotos 21–40
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 21 | 23 | NX (template, compat., instalação 6/8 mm, ajuste NX 12 Dual, passos 5–15) |
+| 22 | 24 | NX 7 GW Junior Boot Adapter Kit FCJF001 (passos 1–10 + diagramas) |
+| 23 | 25 | Team 4 (template júnior, RTL A/B, retail, instalação, ajuste) |
+| 24 | 26 | Race: Rockerflex (instalação no trilho, ajuste worm-drive, race indicator settings) |
+| 25 | 21 | Pivot (compat., Dual, passos 5–12, pressão frontal) |
+| 26 | 31 | Fotos A–H (race) + placa Maxrace (faixas 264–347) |
+| 27 | 32 | Race Plate Instructions + placa R22 |
+| 28 | 33 | Placas R20 Pro e R21 Pro (faixas NX / SPX-PX / RTL) |
+| 29 | 35 | Konect Adjustment Chart (bico/calcanhar por faixa de sola) |
+| 30 | 37 | Xpress² / Xpress Adult / Xpress Team charts |
+| 31 | 30 | Maxrace (parafusos, R22, ajuste, race indicator settings) |
+| 32 | 40 | Kid 4 GW Adjustment Chart (205–305 mm) |
+| 33 | 44 | SPX Metrix Adjustment Chart (260–360 mm) |
+| 34 | 45 | Team 4 GW Rent Sys (template FC6F018, RTL A/B, tabela posição do calcanhar 1–18) |
+| 35 | 47 | Flash IRS Adjustment Chart (cores/códigos, Rossignol/Dalbello/Head) |
+| 36 | 38 | Kid 4 / Kid X System & Rent Sys |
+| 37 | 52 | HM Demo (touring: instalação, ajuste, release value) |
+| 38 | 53 | HM Demo — fotos A–H |
+| 39 | 55 | Touring — fotos A–K (HT?) |
+| 40 | 57 | Touring — fotos A–I (Darklite?) |
