@@ -106,9 +106,18 @@ Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
 | 79 | 81 | **PROVA — Rental Technical Review 2026/27:** 20 perguntas; aprova com 17 certas, e as perguntas 8 a 18 (cálculo do indicador) têm de estar todas certas. Para técnicos de aluguel que regulam ou entregam equipamento. Foto um pouco desfocada, mas legível (conferida com zoom). |
 | 80 | 84 | **Referência rápida — janelas do indicador:** Xpress, SPX, Pivot 2.0 e RockerRace (faixa, bico/calcanhar, nº do item, foto). |
 
-## Páginas que ainda faltam (depois do lote 4)
+## Lote 5 — fotos 81–84
+
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 81 | 85 | **Referência rápida — janelas NX** (continua a p.84): NX 9 GW/IRS 2,5–9,5, calcanhar FC8F005; NX 10 GW 3–10, calcanhar FC6F129; NX 11 GW 3,5–11, calcanhar FC3F034; NX 12 GW/Konect 3,5–12, bico FCFF009 e calcanhar FC6F123. Pedidos: 435-252-3300 (EUA), 514-933-9971 (Canadá). Foto um pouco tremida, mas os números batem com a tabela da p.67. |
+| 82 | 86 | **Perguntas sobre garantia (FAQ):** pedido por e-mail (uswarranty@rossignol.com) com foto do produto inteiro (o par todo), foto do defeito e comprovante de compra; o nº do caso vira o nº de devolução (RA). Melhor passar pela loja onde comprou. Na caixa: nome, nº do caso, endereço físico (sem caixa postal), telefone, e-mail, explicação curta e comprovante; botas: as duas; fixações: os 2 bicos e os 2 calcanhares; esqui e fixação vendidos como sistema: os dois; esqui que não é de sistema: tirar a fixação antes. Sem comprovante: pode mandar, mas pode haver custo; o produto fica guardado no máximo 60 dias. Prazos: avaliação em até 24 h depois de chegar; troca sai em até 48 h; conserto em até 14 dias úteis; transporte de ~8 dias da costa leste e ~3 da oeste. Frete de ida por conta de quem manda (não aceitam frete a cobrar); se for garantia, a Rossignol paga a volta. Mandar para Ogden, UT 84404 (ATTN WARRANTY + nº do caso), nunca para a sede em Park City; FedEx Ground ou UPS (com rastreio); sem isopor em flocos. |
+| 83 | 87 | **Formulário de garantia da loja** (Dealer Warranty Claim Form): dados da loja, do cliente e do produto; fotos e comprovante por e-mail (uswarranty@rossignol.com); o comprovante é obrigatório. |
+| 84 | 74 | **Documentação.** Registrar em cada serviço e guardar por 5 anos ou pelo prazo prescricional do estado, o que for maior (para crianças, o prazo só começa aos 18 anos). Itens: nome, endereço, peso, altura, preferência (I, II, III, -I, III+), idade, tipo de sola (Alpine, WTR, AT, GripWalk ISO 23223, outro), comprimento da sola, marca/modelo/sola da bota, marca/modelo/nº de série do esqui, valor do indicador e Skier Code, resultado (passou; dentro ou fora da faixa de uso), data, técnico e assinatura (cliente, representante, pai/mãe ou responsável). Assina no fim, depois de tudo preenchido. Menor pode assinar se entende o sistema de preferência e o termo; o melhor é assinar ele e o responsável. Representante pode assinar se a ficha disser que ele age em nome do esquiador e vai passar todos os avisos. No fim, entregar a cópia da ficha e as instruções da caixa. **Assinatura e indenização:** sem o termo de responsabilidade assinado, a loja não entra no programa de indenização da Rossignol; avisar o cliente de que está assinando um termo; o termo vale só para o serviço, não para a venda. Na retirada: 1) instruções da caixa; 2) cópia da ficha assinada; 3) mostrar como a fixação funciona e explicar os avisos da p.75. |
+
+## Páginas que ainda faltam (depois do lote 5)
 
 - p.1 (capa)
 - p.29 (a foto 49 saiu tremida; reenviar)
-- págs. 74, 82, 83, 85 e 86
+- págs. 82 e 83
 - (a p.5 é em branco de propósito)
