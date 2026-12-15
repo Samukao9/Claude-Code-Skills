@@ -1,0 +1,34 @@
+# Estudo — Manual Técnico LOOK (Grupo Rossignol) 2026/27
+
+Material: manual técnico de fixações de esqui LOOK (montagem, ajuste, inspeção, testes, indenização).
+Objetivo provável: passar na Technical Review (Retail p.80 / Rental p.81) e trabalhar montando/ajustando fixações.
+Manual tem ~86 páginas (sumário na p.2). As fotos chegam fora de ordem.
+Nome dos arquivos: `foto-NN-pPP.jpg` → NN = ordem de chegada, PP = página do manual.
+
+## Lote 1 — fotos 01–20 (págs. 2–20 e 22)
+
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 01 | 3 | Welcome + Technical Training (requisitos da Technical Review, validade 2 temporadas até 30/set, taxas EUA/Canadá, endereços) |
+| 02 | 2 | Table of Contents (mapa completo do manual, págs. 3–86) |
+| 03 | 5 | Página em branco ("intentionally left blank") |
+| 04 | 4 | Noteworthy 2026/27: a partir de 30/set/2026 nenhum modelo Rossignol é indenizado |
+| 05 | 9 | Modelos NÃO mais indenizados (out/2026): LOOK com Full Drive Toe Piece + todos Rossignol (FKS, Axial³, Xelium, Axium, Kid X, Comp J...) |
+| 06 | 10 | Visual Inspection: Boots (ISO 5355 adulto/infantil — desenhos e cotas; ISO 23223 GripWalk; WTR; ISO 9523 proibido); Warnings (canting, modificação de bota) |
+| 07 | 12 | Tabela de marcações (A, CA, C, GW) e LOOK Binding Compatibility (modelo × ISO 5355 C/A, GripWalk Jr/Adulto, WTR, ISO 9523) |
+| 08 | 7 | Indemnified bindings — Current (retail/race/system/rental) e Non-current |
+| 09 | 14 | Instalação — diretrizes gerais: esquis planos (ISO 8364), broca/tap marcados no esqui, uso do gabarito (passos 1–7), nota gabarito júnior |
+| 10 | 13 | Tools (brocas 4.1/3.5 × 9.5/7.5 mm, tap #12 AB, Pozidrive #3, Torx T25/T20, cola...) + Templates (Adult FCFF001, Junior FCFF002, RTL SYS FCGF101, Lite FCHF114, HM FCEF110, ST/HT FCGF110) |
+| 11 | 17 | Rossignol 26/27 — marcas de montagem "0" mid (Sender, Soul, Escaper, Arcade, Hero, Scratch, femininos) + ajustes por uso |
+| 12 | 18 | Brake compatibility (largura do freio × cintura do esqui; itens por modelo de fixação) |
+| 13 | 6 | Indemnification 2026/27 (acordo anual, regras, HM/Superlite/HT/Darklite fora, modificações anulam) |
+| 14 | 15 | Before drilling (double check), Drilling & Tapping (regra 4.1 vs 3.5 mm), Installing non-system (cola, 4 Nm, cruz), cores de furos do gabarito |
+| 15 | 8 | Modelos no último ano de indenização (saem em 2027/28): SPX 14 Racing, SPX 12 Maxflex, SPX 12 Racing, SPX Team 10, NX Team 10, Team 2, Team 2 RL |
+| 16 | 11 | ISO 23223 GripWalk adulto/infantil (desenhos), Boot sole norms, Visual inspection: bindings (checklist 1–10) |
+| 17 | 16 | Dynastar 26/27 — posição de montagem (mm da cauda): M Pro, M Free, M Cross/E Cross, Menace, M Tour |
+| 18 | 20 | À la carte — Pivot 2.0 (template, compatibilidade, perfuração, instalação, ajuste de pressão frontal, faixas de ajuste do calcanhar) |
+| 19 | 19 | Boot-binding adjustment: altura do bico automática; ajuste Dual (ISO 5355 / GripWalk / WTR, indicador amarelo) |
+| 20 | 22 | À la carte — SPX (compatibilidade, instalação, ajuste SPX 12 Dual, passos 5–15, janela indicadora) |
+
+Faltando até agora: capa (p.1), p.21 (Pivot), p.23 em diante.
+Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
