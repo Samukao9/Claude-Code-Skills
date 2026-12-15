@@ -68,7 +68,7 @@ Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
 | 46 | 72 | Discretionary settings (−I / III+), normas ASTM F939/ISO 8061/11088, Self-release procedure |
 | 47 | 27 | Rockerrace — fotos A–I |
 | 48 | 28 | Rockerrace (instalação/ajuste, race indicator settings) |
-| 49 | 29? | Fotos de race — **TREMIDA/ilegível, pedir reenvio** |
+| 49 | 29 | Fotos de race — tremida; **substituída pela foto 85** |
 | 50 | 34 | Konect System & Rent Sys (regra: escolher valor ≤ comprimento da sola) |
 | 51 | 36 | Xpress System & Rent Sys |
 | 52 | 39 | Kid 4 / Kid X — fotos A–F |
@@ -115,9 +115,14 @@ Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
 | 83 | 87 | **Formulário de garantia da loja** (Dealer Warranty Claim Form): dados da loja, do cliente e do produto; fotos e comprovante por e-mail (uswarranty@rossignol.com); o comprovante é obrigatório. |
 | 84 | 74 | **Documentação.** Registrar em cada serviço e guardar por 5 anos ou pelo prazo prescricional do estado, o que for maior (para crianças, o prazo só começa aos 18 anos). Itens: nome, endereço, peso, altura, preferência (I, II, III, -I, III+), idade, tipo de sola (Alpine, WTR, AT, GripWalk ISO 23223, outro), comprimento da sola, marca/modelo/sola da bota, marca/modelo/nº de série do esqui, valor do indicador e Skier Code, resultado (passou; dentro ou fora da faixa de uso), data, técnico e assinatura (cliente, representante, pai/mãe ou responsável). Assina no fim, depois de tudo preenchido. Menor pode assinar se entende o sistema de preferência e o termo; o melhor é assinar ele e o responsável. Representante pode assinar se a ficha disser que ele age em nome do esquiador e vai passar todos os avisos. No fim, entregar a cópia da ficha e as instruções da caixa. **Assinatura e indenização:** sem o termo de responsabilidade assinado, a loja não entra no programa de indenização da Rossignol; avisar o cliente de que está assinando um termo; o termo vale só para o serviço, não para a venda. Na retirada: 1) instruções da caixa; 2) cópia da ficha assinada; 3) mostrar como a fixação funciona e explicar os avisos da p.75. |
 
+## Reenvio — foto 85
+
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 85 | 29 | **Race Assembly and Adjustment — fotos A a H** (montagem da fixação de corrida SPX): A bico visto de cima; B e C chave de fenda no bico; D calcanhar sendo colocado; E calcanhar SPX; F chave de fenda no calcanhar; G e H detalhes do calcanhar. Sombra da mão no lado direito, mas as oito fotos dão para ver. |
+
 ## Páginas que ainda faltam (depois do lote 5)
 
 - p.1 (capa)
-- p.29 (a foto 49 saiu tremida; reenviar)
 - págs. 82 e 83
 - (a p.5 é em branco de propósito)
