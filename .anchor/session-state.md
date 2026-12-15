@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-15 22:10:45_  ·  branch: `claude/exciting-carson-5xam76`
+_Updated: 2026-12-15 22:11:02_  ·  branch: `claude/exciting-carson-5xam76`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+3505321 Atualiza estado da sessão (.anchor)
 02d4c27 Atualiza estado da sessão (.anchor)
 83aef9b Estudo LOOK: fotos do lote 4 (págs. 49–84) e índice
 3b809ce Atualiza estado da sessão (.anchor)
@@ -22,7 +23,6 @@ Diff stat:
 e8dd987 Estudo LOOK: fotos do lote 2 (págs. 21–57)
 117f0b9 Estudo LOOK: fotos do lote 1 (págs. 2–22) e índice
 907a658 Pesquisa: ganhos de intercambistas na Cascade Mountain
-5ea89e3 Precept: Core como base e licenças extras de R$ 300 (#13)
 ```
 
 ## Resume
