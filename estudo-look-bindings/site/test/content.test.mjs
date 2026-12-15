@@ -100,3 +100,19 @@ test('glossary terms are unique and bilingual, and every lesson term exists', ()
   }
   for (const l of LESSONS) for (const term of l.terms || []) assert.ok(seen.has(term.toLowerCase()), `${l.id}: term ${term} not in glossary`);
 });
+
+test('every lesson figure exists in FIGS and renders a labelled SVG', async () => {
+  const { FIGS } = await import('../src/figures.js');
+  const planned = ['bindingOverview', 'toePiece', 'heelPiece', 'brake', 'afd', 'bslMeasure',
+    'indicatorWindow', 'forwardPressure', 'soleNorms', 'releaseModes', 'inspectionRange'];
+  for (const name of planned) assert.equal(typeof FIGS[name], 'function', `figure ${name} missing`);
+  for (const l of LESSONS) for (const b of l.blocks) {
+    if (b.type !== 'figure') continue;
+    assert.equal(typeof FIGS[b.fig], 'function', `${l.id}: figure ${b.fig} not in FIGS`);
+    const svg = FIGS[b.fig]();
+    assert.match(svg, /^<svg [^>]*viewBox="0 0 \d+ \d+"/, `${b.fig}: needs a viewBox`);
+    assert.match(svg, /role="img"/, `${b.fig}: role=img`);
+    assert.match(svg, /<title>[^<]+<\/title>/, `${b.fig}: title`);
+    assert.doesNotMatch(svg, /<script|<style|foreignObject/, `${b.fig}: must stay self-contained`);
+  }
+});
