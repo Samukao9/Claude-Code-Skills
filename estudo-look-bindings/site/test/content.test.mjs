@@ -5,6 +5,7 @@ import { LESSONS } from '../src/content/lessons.js';
 import { GLOSSARY } from '../src/content/glossary.js';
 import { computeSetting, torqueFor, colForSole } from '../src/lib/release.js';
 import { ROWS } from '../src/content/chart.js';
+import { CHAPTERS } from '../src/content/chapters.js';
 
 const bilingual = (x, where) => {
   assert.ok(x && typeof x.en === 'string' && x.en.trim(), `${where}: missing en`);
@@ -115,4 +116,12 @@ test('every lesson figure exists in FIGS and renders a labelled SVG', async () =
     assert.match(svg, /<title>[^<]+<\/title>/, `${b.fig}: title`);
     assert.doesNotMatch(svg, /<script|<style|foreignObject/, `${b.fig}: must stay self-contained`);
   }
+});
+
+test('every lesson chapter has a bilingual chapter name, in manual order', () => {
+  assert.deepEqual(CHAPTERS.map(c => c.n), [...Array(16)].map((_, i) => i + 1));
+  CHAPTERS.forEach(c => bilingual(c.title, `chapter ${c.n}`));
+  for (const l of LESSONS) assert.ok(CHAPTERS.some(c => c.n === l.chapter), `${l.id}: chapter ${l.chapter}`);
+  const order = LESSONS.map(l => l.chapter);
+  assert.deepEqual(order, [...order].sort((a, b) => a - b));
 });
