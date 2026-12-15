@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-15 22:12:15_  ·  branch: `claude/exciting-carson-5xam76`
+_Updated: 2026-12-15 22:12:24_  ·  branch: `claude/exciting-carson-5xam76`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+cb73885 Atualiza estado da sessão (.anchor)
 b0ef8a3 Atualiza estado da sessão (.anchor)
 3505321 Atualiza estado da sessão (.anchor)
 02d4c27 Atualiza estado da sessão (.anchor)
@@ -22,7 +23,6 @@ b0ef8a3 Atualiza estado da sessão (.anchor)
 3b809ce Atualiza estado da sessão (.anchor)
 147b4f9 Estudo LOOK: fotos do lote 3 (págs. 27–72)
 e8dd987 Estudo LOOK: fotos do lote 2 (págs. 21–57)
-117f0b9 Estudo LOOK: fotos do lote 1 (págs. 2–22) e índice
 ```
 
 ## Resume
