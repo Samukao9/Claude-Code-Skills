@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-15 22:01:51_  ·  branch: `claude/exciting-carson-5xam76`
+_Updated: 2026-12-15 22:02:18_  ·  branch: `claude/exciting-carson-5xam76`
 
 ## Uncommitted changes
 ```
@@ -9,12 +9,13 @@ _Updated: 2026-12-15 22:01:51_  ·  branch: `claude/exciting-carson-5xam76`
 
 Diff stat:
 ```
- .anchor/session-state.md | 23 ++---------------------
- 1 file changed, 2 insertions(+), 21 deletions(-)
+ .anchor/session-state.md | 21 +--------------------
+ 1 file changed, 1 insertion(+), 20 deletions(-)
 ```
 
 ## Recent commits
 ```
+e8dd987 Estudo LOOK: fotos do lote 2 (págs. 21–57)
 117f0b9 Estudo LOOK: fotos do lote 1 (págs. 2–22) e índice
 907a658 Pesquisa: ganhos de intercambistas na Cascade Mountain
 5ea89e3 Precept: Core como base e licenças extras de R$ 300 (#13)
@@ -22,7 +23,6 @@ d75ff64 Make Core the base product and add extra licenses
 96b1296 Precept: Scale a R$ 29.997, Sprint fora da base, planejamento e slides atualizados (#12)
 7c8c217 Update planning document and pitch slides with new prices
 1dd088d Raise Scale price and year-2 Sprint volume
-5d9aac6 Precept: ficha de levantamento financeiro e planilha de fluxo de caixa (#11)
 ```
 
 ## Resume

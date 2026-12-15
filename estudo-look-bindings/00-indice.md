@@ -56,3 +56,27 @@ Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
 | 38 | 53 | HM Demo — fotos A–H |
 | 39 | 55 | Touring — fotos A–K (HT?) |
 | 40 | 57 | Touring — fotos A–I (Darklite?) |
+
+## Lote 3 — fotos 41–60
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 41 | 59 | Indicator Settings & Dispatch (ajuste bico/calcanhar, dispatch rental/retail) |
+| 42 | 61 | Testes júnior/kid (Vermont Calibrator, Built-to-Tilt), Troubleshooting, Final Inspection |
+| 43 | 63 | Pre-season boot inspection (regra 20% = limpo × 0,80), In-season inspection (5%), árvores de decisão, cronograma |
+| 44 | 48 | Superlite 13 (touring; gauge 5,5 mm; só twist ajustável) |
+| 45 | 71 | **Binding Adjustment Chart 2026/27** (peso/altura → Skier Code A–P; sola 1–8 → indicador; torque twist/lean) |
+| 46 | 72 | Discretionary settings (−I / III+), normas ASTM F939/ISO 8061/11088, Self-release procedure |
+| 47 | 27 | Rockerrace — fotos A–I |
+| 48 | 28 | Rockerrace (instalação/ajuste, race indicator settings) |
+| 49 | 29? | Fotos de race — **TREMIDA/ilegível, pedir reenvio** |
+| 50 | 34 | Konect System & Rent Sys (regra: escolher valor ≤ comprimento da sola) |
+| 51 | 36 | Xpress System & Rent Sys |
+| 52 | 39 | Kid 4 / Kid X — fotos A–F |
+| 53 | 41 | Xpress Kid Adjustment Chart (210–290 mm) |
+| 54 | 42 | SPX Metrix (Metrix Drilling Sole FOLF001, −5 mm, risers) |
+| 55 | 43 | SPX Metrix — fotos A–L |
+| 56 | 46 | RTL-IRS-Flash + NX RTL Adjustment Chart (posições 1–28, A e D) |
+| 57 | 65 | Maintenance & Troubleshooting, Clean vs Lubricated Test (>20% reprova), lubrificação, fim de temporada |
+| 58 | 50 | HM (touring: instalação, ajuste 0,2 mm, release values) |
+| 59 | 51 | HM — fotos A–L |
+| 60 | 54 | HT (Radical 10 / RTL 306 mm, gauge 5,5 mm, release values) |
