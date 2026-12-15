@@ -1,0 +1,9 @@
+{
+  "name": "rental-attendant-study",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node build.mjs"
+  }
+}
