@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-17 15:51:11_  ·  branch: `claude/exciting-carson-5xam76`
+_Updated: 2026-12-17 16:04:34_  ·  branch: `claude/exciting-carson-5xam76`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+3cfb943 Atualiza estado da sessão (.anchor)
 25220de Atualiza estado da sessão (.anchor)
 f707659 Atualiza estado da sessão (.anchor)
 d468784 Atualiza estado da sessão (.anchor)
@@ -22,7 +23,6 @@ d468784 Atualiza estado da sessão (.anchor)
 95c2442 Estudo LOOK: revisão final da calculadora (III+ leve e valores impossíveis)
 da636a1 Atualiza estado da sessão (.anchor)
 94f6b3f Estudo LOOK: teste de ponta a ponta e caixas de altura da calculadora
-ff4cafc Estudo LOOK: interface do site (telas, calculadora, simulados, cartões e glossário)
 ```
 
 ## Resume
