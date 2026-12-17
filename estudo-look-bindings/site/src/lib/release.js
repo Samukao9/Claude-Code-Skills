@@ -4,6 +4,9 @@ import { COLS, ROWS, TORQUE } from '../content/chart.js';
 const LIGHT_SKIER_LB = 48;     // p.70: "less than 48 lbs - move one row maximum"
 const NO_CORRECTION_LB = 29;   // p.71 note 1
 const NO_MINUS_ONE_LB = 38;    // p.71 note 2
+// Typo guards, not chart values: real skiers and boot soles stay well inside these.
+const MAX_LB = 450;
+const SOLE_MM = [150, 420];
 const LAST = ROWS.length - 1;
 
 const idxOf = code => ROWS.findIndex(r => r.code === code);
@@ -69,8 +72,10 @@ export function computeSetting(input) {
 
   if (!Number.isFinite(lb) || lb <= 0) return fail('Enter the skier weight.', 'Digite o peso do esquiador.');
   if (lb < 22) return fail('Under 22 lb is below the chart. Ask a senior technician.', 'Abaixo de 22 lb fica fora da tabela. Chame um técnico mais experiente.');
+  if (lb > MAX_LB) return fail('That weight looks wrong. Check the number and the unit (lb or kg).', 'Esse peso parece errado. Confira o número e a unidade (lb ou kg).');
   if (!Number.isFinite(age) || age <= 0) return fail('Enter the skier age.', 'Digite a idade do esquiador.');
   if (!Number.isFinite(bsl) || bsl <= 0) return fail('Enter the boot sole length in mm (printed on the side of the boot heel).', 'Digite o comprimento da sola em mm (vem gravado na lateral do calcanhar da bota).');
+  if (Math.round(bsl) < SOLE_MM[0] || Math.round(bsl) > SOLE_MM[1]) return fail('That boot sole length looks wrong. Check the number printed on the side of the boot heel (in mm).', 'Esse comprimento de sola parece errado. Confira o número gravado na lateral do calcanhar da bota (em mm).');
   if (pref === '-I' && lb <= NO_MINUS_ONE_LB) return fail('(-I) is not appropriate for skiers 38 lb and under (p.71, note 2).', '(-I) não é apropriado para esquiadores de 38 lb ou menos (p.71, nota 2).');
 
   const steps = [];
@@ -95,13 +100,15 @@ export function computeSetting(input) {
   let move = noCorrection ? 0 : { I: 0, II: 1, III: 2 }[prefType] ?? 0;
   let capped = false;
   if (lb < LIGHT_SKIER_LB && move > 1) { move = 1; capped = true; }
+  // III+ only adds a heel row; under 48 lb the one-row maximum is already used up by type III.
+  const plusCapped = capped && pref === 'III+';
   const prefIdx = clampIdx(baseIdx + move);
   steps.push({
     n: 2,
     en: noCorrection ? `29 lb and under: no further correction (p.71 note 1). Stay at ${baseCode}.`
-      : `Type ${prefType}: move down ${move} row${move === 1 ? '' : 's'}${capped ? ' (under 48 lb: one row maximum)' : ''} → ${ROWS[prefIdx].code}.`,
+      : `Type ${plusCapped ? 'III+' : prefType}: move down ${move} row${move === 1 ? '' : 's'}${capped ? ` (under 48 lb: one row maximum${plusCapped ? ', so the heel goes no further' : ''})` : ''} → ${ROWS[prefIdx].code}.`,
     pt: noCorrection ? `29 lb ou menos: nenhuma outra correção (p.71 nota 1). Fica em ${baseCode}.`
-      : `Tipo ${prefType}: desce ${move} linha${move === 1 ? '' : 's'}${capped ? ' (abaixo de 48 lb: no máximo uma linha)' : ''} → ${ROWS[prefIdx].code}.`,
+      : `Tipo ${plusCapped ? 'III+' : prefType}: desce ${move} linha${move === 1 ? '' : 's'}${capped ? ` (abaixo de 48 lb: no máximo uma linha${plusCapped ? ', então o calcanhar não desce mais' : ''})` : ''} → ${ROWS[prefIdx].code}.`,
   });
 
   // Step 3: age
@@ -139,7 +146,7 @@ export function computeSetting(input) {
   };
 
   // Discretionary settings (p.72): different codes for toe (twist) and heel (forward lean)
-  if (!noCorrection && (pref === '-I' || pref === 'III+')) {
+  if (!noCorrection && (pref === '-I' || (pref === 'III+' && !plusCapped))) {
     const otherIdx = clampIdx(finalIdx + (pref === '-I' ? -1 : 1));
     const make = i => ({ code: ROWS[i].code, indicator: indicatorFor(ROWS[i].code, col.n), ...torqueFor(ROWS[i].code) });
     result.split = pref === '-I'

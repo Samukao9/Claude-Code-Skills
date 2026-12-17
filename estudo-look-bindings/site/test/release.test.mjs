@@ -128,3 +128,18 @@ test('discretionary III+: heel moves down one row from type III (p.72)', () => {
 test('-I is refused for skiers 38 lb and under (p.71 note 2)', () => {
   assert.equal(computeSetting({ lb: 38, pref: '-I', age: 6, bsl: 220 }).ok, false);
 });
+
+test('light skier cap also holds for III+: under 48 lb the heel goes no further than one row', () => {
+  const r = computeSetting({ lb: 45, pref: 'III+', age: 30, bsl: 260 });
+  assert.equal(r.finalCode, 'D');
+  assert.equal(r.split, null);
+  assert.equal(r.indicator.value, 1.5);
+});
+
+test('a sole length or weight that cannot be real is refused, not read off the chart', () => {
+  for (const bsl of [28, 149, 421, 2800]) assert.equal(computeSetting({ lb: 150, pref: 'I', age: 30, bsl }).ok, false, `sole ${bsl} mm`);
+  for (const bsl of [150, 190, 390, 420]) assert.equal(computeSetting({ lb: 150, pref: 'I', age: 30, bsl }).ok, true, `sole ${bsl} mm`);
+  assert.equal(computeSetting({ lb: 1600, pref: 'I', age: 30, bsl: 300 }).ok, false);
+  assert.equal(computeSetting({ kg: 900, pref: 'I', age: 30, bsl: 300 }).ok, false);
+  assert.equal(computeSetting({ lb: 450, pref: 'I', age: 30, bsl: 300 }).ok, true);
+});
