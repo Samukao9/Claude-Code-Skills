@@ -45,6 +45,7 @@ a { color: var(--blue); text-underline-offset: 3px; }
 b, strong { font-weight: 700; }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
+[hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
 main:focus, h1:focus { outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -291,6 +292,7 @@ thead th { border-bottom: 2px solid var(--ink); font-weight: 700; }
 .field > label, .field > legend { font-weight: 700; padding: 0; }
 .field .hint { margin: 0; font-size: 15px; color: var(--soft); }
 .irow { display: flex; gap: 8px; align-items: stretch; }
+.irow > .irow { flex: 1 1 0; min-width: 0; }
 .irow input { flex: 1 1 0; }
 input[type=number], input[type=search] { width: 100%; min-height: 48px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 12px; background: var(--raise); font-size: 18px; }
 input:focus { border-color: var(--blue); outline: none; box-shadow: 0 0 0 3px var(--ice2); }
