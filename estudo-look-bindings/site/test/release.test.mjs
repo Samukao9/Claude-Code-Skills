@@ -143,3 +143,12 @@ test('a sole length or weight that cannot be real is refused, not read off the c
   assert.equal(computeSetting({ kg: 900, pref: 'I', age: 30, bsl: 300 }).ok, false);
   assert.equal(computeSetting({ lb: 450, pref: 'I', age: 30, bsl: 300 }).ok, true);
 });
+
+test('every calculator step and every error also comes in Spanish', () => {
+  const r = computeSetting({ lb: 140, inches: 68, pref: 'II', age: 55, bsl: 300 });
+  assert.equal(r.ok, true);
+  for (const s of r.steps) assert.ok(s.es && !/[ãõçâêô]/i.test(s.es), `step ${s.n}: ${s.es}`);
+  assert.match(r.steps[0].es, /^Peso 140 lb/);
+  const e = computeSetting({ lb: 0, inches: 68, pref: 'II', age: 30, bsl: 300 });
+  assert.equal(e.errorEs, 'Escribe el peso del esquiador.');
+});

@@ -1,4 +1,4 @@
-// Rental Attendant: hash routes, lessons with Portuguese help, the release calculator and practice.
+// Rental Attendant: hash routes, lessons with Portuguese or Spanish help, the release calculator and practice.
 import { LESSONS } from './content/lessons.js';
 import { GLOSSARY } from './content/glossary.js';
 import { EXAMS } from './content/exams.js';
@@ -9,6 +9,7 @@ import { computeSetting } from './lib/release.js';
 import { scoreExam } from './lib/quiz.js';
 import { newCard, review } from './lib/srs.js';
 import { store } from './lib/store.js';
+import { LANGS, pick } from './lib/lang.js';
 import { parseRoute } from './lib/route.js';
 import { makeMatcher, linkTerms } from './lib/terms.js';
 import { pagesLabel, fold } from './lib/format.js';
@@ -39,24 +40,30 @@ const ICON = {
 };
 const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[name]}</svg>`;
 
-// ---------- Portuguese help and listening ----------
+// ---------- help language (Portuguese or Spanish) and listening ----------
+const isLang = l => typeof l === 'string' && Object.hasOwn(LANGS, l);
+let helpLang = isLang(store.get('helpLang')) ? store.get('helpLang') : 'pt';
+const HL = () => LANGS[helpLang];
+const H = x => pick(x, helpLang);
 const TERM_INDEX = new Map(GLOSSARY.map((g, i) => [g, i]));
 const matcher = makeMatcher(GLOSSARY);
 const linked = text => linkTerms(String(text), matcher)
   .map(s => (s.term ? `<button type="button" class="term" data-term="${TERM_INDEX.get(s.term)}">${esc(s.text)}</button>` : esc(s.text)))
   .join('');
-const ptBtn = () => '<button type="button" class="pt-btn" aria-expanded="false">PT<span class="sr"> show Portuguese</span></button>';
+const ptBtn = () => `<button type="button" class="pt-btn" aria-expanded="false">${HL().code}<span class="sr"> ${HL().show}</span></button>`;
 const sayBtn = text => `<button type="button" class="say" data-say="${esc(text)}" aria-label="Listen in English">${icon('sound')}<span>Listen</span></button>`;
-const ptText = pt => `<p class="pt" lang="pt-BR">${esc(pt)}</p>`;
+const ptText = x => `<p class="pt" lang="${HL().tag}">${esc(H(x))}</p>`;
+const helpSpan = (x, cls = '') => `<span${cls ? ` class="${cls}"` : ''} lang="${HL().tag}">${esc(H(x))}</span>`;
+const langPick = () => `<div class="langpick"><span class="lp-label" id="lp-l">Help in</span><span class="lp-seg" role="group" aria-labelledby="lp-l">${Object.entries(LANGS).map(([k, l]) => `<button type="button" data-help-lang="${k}" lang="${l.tag}" aria-pressed="${k === helpLang}">${l.name}</button>`).join('')}</span></div>`;
 const tools = en => `<div class="tools">${ptBtn()}${en ? sayBtn(en) : ''}</div>`;
-const para = (en, pt) => `<div class="para scope"><p>${linked(en)}</p>${ptText(pt)}${tools(en)}</div>`;
+const para = (en, x) => `<div class="para scope"><p>${linked(en)}</p>${ptText(x)}${tools(en)}</div>`;
 
 const tag = t => (t === 'retail' ? '<span class="tag retail">Retail</span>' : t === 'rental' ? '<span class="tag">Rental</span>' : '');
 const ftIn = inches => `${Math.floor(inches / 12)}'${inches % 12}"`;
 const kg = lb => Math.round(lb * 0.4536);
 const meters = inches => (inches * 0.0254).toFixed(2).replace('.', ',');
 
-const head = (title, en, pt, kicker = '') => `<header class="vhead band"><div class="wrap">${kicker}<h1 tabindex="-1">${esc(title)}</h1>${en ? `<div class="para scope"><p>${esc(en)}</p>${ptText(pt)}${tools()}</div>` : ''}</div></header>`;
+const head = (title, en, x, kicker = '') => `<header class="vhead band"><div class="wrap">${kicker}<h1 tabindex="-1">${esc(title)}</h1>${en ? `<div class="para scope"><p>${esc(en)}</p>${ptText(x)}${tools()}</div>` : ''}</div></header>`;
 
 // ---------- progress (browser, plus the person's Claude account when available) ----------
 let progress = P.mergeProgress(store.get('progress', null), null);
@@ -143,9 +150,9 @@ function openTerm(i, from) {
   const g = GLOSSARY[i];
   if (!g) return;
   $('#sheet-t').textContent = g.en;
-  $('#sheet-pt').textContent = g.pt;
+  $('#sheet-pt').textContent = H(g);
   $('#sheet-def').textContent = g.def.en;
-  $('#sheet-defpt').textContent = g.def.pt;
+  $('#sheet-defpt').textContent = H(g.def);
   $('#sheet-say').dataset.say = `${g.en}. ${g.def.en}`;
   $('#sheet').hidden = false;
   sheetFrom = from;
@@ -159,13 +166,13 @@ function closeSheet() {
 }
 
 // ---------- home ----------
-const HOW = [
-  ['word', 'Tap an underlined word to see it in Portuguese, with its meaning.', 'Toque numa palavra sublinhada para ver em português, com o significado.'],
-  ['pt', 'Read the English first. Then tap PT under a paragraph to check the Portuguese.', 'Leia primeiro em inglês. Depois toque em PT embaixo do parágrafo para conferir em português.'],
-  ['check', 'End each lesson with its 3 quick questions. Your progress is saved.', 'Termine cada lição com as 3 perguntas rápidas. Seu progresso fica salvo.'],
-  ['calc', 'Practice the release chart with the calculator and the drills: they show every step.', 'Treine a tabela de regulagem com a calculadora e os treinos: eles mostram cada passo.'],
-  ['exam', 'Take the Rental mock review: 20 questions, 17 to pass, and questions 8 to 18 must all be right.', 'Faça o simulado de Rental: 20 questões, 17 para passar, e as questões 8 a 18 têm que estar todas certas.'],
-  ['sound', 'Tap Listen to hear the English read slowly.', 'Toque em Listen para ouvir o inglês devagar.'],
+const how = () => [
+  ['word', `Tap an underlined word to see it in ${HL().word}, with its meaning.`, { pt: 'Toque numa palavra sublinhada para ver em português, com o significado.', es: 'Toca una palabra subrayada para verla en español, con su significado.' }],
+  ['pt', `Read the English first. Then tap ${HL().code} under a paragraph to check the ${HL().word}. Choose Portuguese or Spanish help at the top of this page.`, { pt: 'Leia primeiro em inglês. Depois toque em PT embaixo do parágrafo para conferir em português. Escolha a ajuda em português ou espanhol no alto desta página.', es: 'Lee primero en inglés. Después toca ES debajo del párrafo para comprobarlo en español. Elige la ayuda en portugués o español arriba en esta página.' }],
+  ['check', 'End each lesson with its 3 quick questions. Your progress is saved.', { pt: 'Termine cada lição com as 3 perguntas rápidas. Seu progresso fica salvo.', es: 'Termina cada lección con sus 3 preguntas rápidas. Tu progreso queda guardado.' }],
+  ['calc', 'Practice the release chart with the calculator and the drills: they show every step.', { pt: 'Treine a tabela de regulagem com a calculadora e os treinos: eles mostram cada passo.', es: 'Practica la tabla de ajuste con la calculadora y los ejercicios: muestran cada paso.' }],
+  ['exam', 'Take the Rental mock review: 20 questions, 17 to pass, and questions 8 to 18 must all be right.', { pt: 'Faça o simulado de Rental: 20 questões, 17 para passar, e as questões 8 a 18 têm que estar todas certas.', es: 'Haz el simulacro de Rental: 20 preguntas, 17 para aprobar, y las preguntas 8 a 18 tienen que estar todas correctas.' }],
+  ['sound', 'Tap Listen to hear the English read slowly.', { pt: 'Toque em Listen para ouvir o inglês devagar.', es: 'Toca Listen para escuchar el inglés despacio.' }],
 ];
 
 function home() {
@@ -181,7 +188,8 @@ function home() {
 <section class="hero band"><div class="wrap hero-grid">
   <div>
     <h1 tabindex="-1">Rental Attendant</h1>
-    <div class="para scope"><p class="lead">Learn the LOOK binding manual 2026/27 in English. Portuguese help is one tap away on every word and paragraph.</p>${ptText('Aprenda o manual de fixações LOOK 2026/27 em inglês. A ajuda em português está a um toque, em cada palavra e em cada parágrafo.')}${tools()}</div>
+    <div class="para scope"><p class="lead">Learn the LOOK binding manual 2026/27 in English. Help in Portuguese or Spanish is one tap away on every word and paragraph.</p>${ptText({ pt: 'Aprenda o manual de fixações LOOK 2026/27 em inglês. A ajuda em português ou espanhol está a um toque, em cada palavra e em cada parágrafo.', es: 'Aprende el manual de fijaciones LOOK 2026/27 en inglés. La ayuda en portugués o español está a un toque, en cada palabra y en cada párrafo.' })}${tools()}</div>
+    ${langPick()}
     <div class="cta">${cta}<a class="btn line" href="#calc">${icon('calc')}<span>Release calculator</span></a></div>
   </div>
   <figure class="hero-fig">${FIGS.bindingOverview()}</figure>
@@ -202,7 +210,7 @@ function home() {
 </section>
 <section class="wrap sec">
   <h2>How to study here</h2>
-  <ul class="how-list">${HOW.map(([ic, en, pt]) => `<li class="scope${ic === 'sound' ? ' tts-only' : ''}"><span class="hi">${icon(ic)}</span><div><p>${esc(en)}</p>${ptText(pt)}<div class="tools">${ptBtn()}</div></div></li>`).join('')}</ul>
+  <ul class="how-list">${how().map(([ic, en, x]) => `<li class="scope${ic === 'sound' ? ' tts-only' : ''}"><span class="hi">${icon(ic)}</span><div><p>${esc(en)}</p>${ptText(x)}<div class="tools">${ptBtn()}</div></div></li>`).join('')}</ul>
 </section>`;
 }
 
@@ -212,17 +220,17 @@ function lessonRow(l) {
   const done = got === l.checks.length;
   return `<li><a class="lrow${done ? ' done' : ''}" href="#learn-${l.id}">
     <span class="lstate" aria-hidden="true">${done ? icon('check') : `${got}/${l.checks.length}`}</span>
-    <span class="ltext"><b>${esc(l.title.en)}</b><span class="lpt" lang="pt-BR">${esc(l.title.pt)}</span><span class="lmeta">${pagesLabel(l.pages)}${tag(l.tag)}<span class="sr">${done ? 'Done' : `${got} of ${l.checks.length} quick questions right`}</span></span></span>
+    <span class="ltext"><b>${esc(l.title.en)}</b>${helpSpan(l.title, 'lpt')}<span class="lmeta">${pagesLabel(l.pages)}${tag(l.tag)}<span class="sr">${done ? 'Done' : `${got} of ${l.checks.length} quick questions right`}</span></span></span>
     ${icon('next', 'chev')}</a></li>`;
 }
 
 function learn() {
   const stats = P.chapterStats(LESSONS, progress);
   return head('Learn', `${LESSONS.length} lessons in ${CHAPTERS.length} chapters, in the order of the manual. Lessons only for Retail have a Retail tag: you can skip them for rental work.`,
-    `${LESSONS.length} lições em ${CHAPTERS.length} capítulos, na ordem do manual. As lições só de Retail (loja) têm a etiqueta Retail: dá para pular no trabalho de aluguel.`)
+    { pt: `${LESSONS.length} lições em ${CHAPTERS.length} capítulos, na ordem do manual. As lições só de Retail (loja) têm a etiqueta Retail: dá para pular no trabalho de aluguel.`, es: `${LESSONS.length} lecciones en ${CHAPTERS.length} capítulos, en el orden del manual. Las lecciones solo de Retail (tienda) tienen la etiqueta Retail: puedes saltarlas en el trabajo de alquiler.` })
     + `<div class="wrap mid sec">${CHAPTERS.map(ch => {
       const s = stats.find(x => x.chapter === ch.n);
-      return `<section class="chap"><h2><span class="num">${ch.n}</span> ${esc(ch.title.en)}</h2><p class="chap-pt" lang="pt-BR">${esc(ch.title.pt)}</p>
+      return `<section class="chap"><h2><span class="num">${ch.n}</span> ${esc(ch.title.en)}</h2><p class="chap-pt" lang="${HL().tag}">${esc(H(ch.title))}</p>
         <span class="meter" role="img" aria-label="${s.pct}% done"><i style="width:${s.pct}%"></i></span>
         <ul class="lessons">${LESSONS.filter(l => l.chapter === ch.n).map(lessonRow).join('')}</ul></section>`;
     }).join('')}</div>`;
@@ -230,16 +238,16 @@ function learn() {
 
 // ---------- lesson ----------
 function block(b) {
-  if (b.type === 'p') return para(b.en, b.pt);
+  if (b.type === 'p') return para(b.en, b);
   if (b.type === 'tip' || b.type === 'warn') {
     const label = b.type === 'tip' ? 'Tip.' : 'Warning.';
-    return `<aside class="note ${b.type} scope">${icon(b.type)}<div><p><b>${label}</b> ${linked(b.en)}</p>${ptText(b.pt)}${tools(b.en)}</div></aside>`;
+    return `<aside class="note ${b.type} scope">${icon(b.type)}<div><p><b>${label}</b> ${linked(b.en)}</p>${ptText(b)}${tools(b.en)}</div></aside>`;
   }
   if (b.type === 'figure') {
-    return `<figure class="figbox scope">${FIGS[b.fig]()}<figcaption>${esc(b.caption.en)}${ptText(b.caption.pt)}${tools()}</figcaption></figure>`;
+    return `<figure class="figbox scope">${FIGS[b.fig]()}<figcaption>${esc(b.caption.en)}${ptText(b.caption)}${tools()}</figcaption></figure>`;
   }
   if (b.type === 'table') {
-    return `<figure class="tbl scope"><figcaption>${esc(b.caption.en)}</figcaption>${ptText(b.caption.pt)}<div class="scroll"><table class="${b.head.length > 2 ? 'stack' : ''}"><thead><tr>${b.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${tools()}</figure>`;
+    return `<figure class="tbl scope"><figcaption>${esc(b.caption.en)}</figcaption>${ptText(b.caption)}<div class="scroll"><table class="${b.head.length > 2 ? 'stack' : ''}"><thead><tr>${b.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${tools()}</figure>`;
   }
   return '';
 }
@@ -248,14 +256,14 @@ function checkBlock(L, i) {
   const q = L.checks[i];
   const before = progress.lessons[L.id]?.checks[i] === true;
   return `<div class="q scope" data-lesson="${L.id}" data-i="${i}">
-    <p class="qtext">${i + 1}. ${linked(q.q.en)}</p>${ptText(q.q.pt)}
-    <div class="opts">${q.options.map((o, k) => `<button type="button" class="opt" data-check="${k}"><span class="ol">${'abcd'[k]}</span><span>${esc(o.en)}<span class="pt opt-pt" lang="pt-BR">${esc(o.pt)}</span></span></button>`).join('')}</div>
+    <p class="qtext">${i + 1}. ${linked(q.q.en)}</p>${ptText(q.q)}
+    <div class="opts">${q.options.map((o, k) => `<button type="button" class="opt" data-check="${k}"><span class="ol">${'abcd'[k]}</span><span>${esc(o.en)}<span class="pt opt-pt" lang="${HL().tag}">${esc(H(o))}</span></span></button>`).join('')}</div>
     <div class="tools">${ptBtn()}${before ? `<span class="tag">${icon('check')} Right before</span>` : ''}</div>
     <div class="vbox" aria-live="polite"></div>
   </div>`;
 }
 
-const verdict = (ok, en, pt) => `<div class="verdict ${ok ? 'ok' : 'no'} scope">${icon(ok ? 'check' : 'cross')}<div><p><b>${ok ? 'Right.' : 'Not quite.'}</b> ${linked(en)}</p>${ptText(pt)}<div class="tools">${ptBtn()}</div></div></div>`;
+const verdict = (ok, en, x) => `<div class="verdict ${ok ? 'ok' : 'no'} scope">${icon(ok ? 'check' : 'cross')}<div><p><b>${ok ? 'Right.' : 'Not quite.'}</b> ${linked(en)}</p>${ptText(x)}<div class="tools">${ptBtn()}</div></div></div>`;
 
 function doneNote(L) {
   const i = LESSONS.indexOf(L);
@@ -273,13 +281,13 @@ function lesson(r) {
   return `<header class="vhead band"><div class="wrap narrow">
       <p class="kicker"><a href="#learn">Learn</a> · Chapter ${ch.n}, ${esc(ch.title.en)}</p>
       <h1 tabindex="-1">${esc(L.title.en)}</h1>
-      <p class="sub-pt" lang="pt-BR">${esc(L.title.pt)}</p>
+      <p class="sub-pt" lang="${HL().tag}">${esc(H(L.title))}</p>
       <p class="meta">${pagesLabel(L.pages)} ${tag(L.tag)}</p>
     </div></header>
     <article class="wrap narrow sec lesson">
-      <section class="inshort scope"><h2>In short</h2><p>${linked(L.summary.en)}</p>${ptText(L.summary.pt)}${tools(L.summary.en)}</section>
+      <section class="inshort scope"><h2>In short</h2><p>${linked(L.summary.en)}</p>${ptText(L.summary)}${tools(L.summary.en)}</section>
       ${L.blocks.map(block).join('')}
-      <section class="words"><h2>Words in this lesson</h2><ul>${words.map(g => `<li><button type="button" class="term" data-term="${TERM_INDEX.get(g)}"><b>${esc(g.en)}</b><span lang="pt-BR">${esc(g.pt)}</span></button></li>`).join('')}</ul></section>
+      <section class="words"><h2>Words in this lesson</h2><ul>${words.map(g => `<li><button type="button" class="term" data-term="${TERM_INDEX.get(g)}"><b>${esc(g.en)}</b>${helpSpan(g)}</button></li>`).join('')}</ul></section>
       <section class="checks"><h2>Quick check</h2>${L.checks.map((_, k) => checkBlock(L, k)).join('')}<div id="ldone">${P.lessonDone(L, progress) ? doneNote(L) : ''}</div></section>
       <nav class="pager" aria-label="Lessons">${prev ? `<a class="prev" href="#learn-${prev.id}"><span>Previous</span><b>${esc(prev.title.en)}</b></a>` : ''}${nx ? `<a class="next" href="#learn-${nx.id}"><span>Next</span><b>${esc(nx.title.en)}</b></a>` : ''}</nav>
     </article>`;
@@ -297,7 +305,7 @@ function answerCheck(btn) {
     if (j === q.answer) b.classList.add('right');
     else if (j === k) b.classList.add('wrong');
   });
-  $('.vbox', box).innerHTML = verdict(ok, q.why.en, q.why.pt) + (ok ? '' : '<button type="button" class="btn line small" data-retry>Try again</button>');
+  $('.vbox', box).innerHTML = verdict(ok, q.why.en, q.why) + (ok ? '' : '<button type="button" class="btn line small" data-retry>Try again</button>');
   progress = P.recordCheck(progress, L.id, i, ok, Date.now());
   save();
   if (P.lessonDone(L, progress)) $('#ldone').innerHTML = doneNote(L);
@@ -319,7 +327,7 @@ const radio = (name, value, label, checked) => `<label><input type="radio" name=
 function calc() {
   const s = calcState;
   return head('Release calculator', 'The five steps of p.70 on the chart of p.71. The row and the column you use light up on the chart.',
-    'Os cinco passos da p.70 na tabela da p.71. A linha e a coluna usadas acendem na tabela.')
+    { pt: 'Os cinco passos da p.70 na tabela da p.71. A linha e a coluna usadas acendem na tabela.', es: 'Los cinco pasos de la p.70 en la tabla de la p.71. La fila y la columna que usas se iluminan en la tabla.' })
     + `<div class="wrap sec"><div class="calc-grid">
     <form id="cf" class="cform" novalidate>
       <p class="sample" id="sample">Filled in with the example from the manual, p.70. Change any value.</p>
@@ -390,7 +398,7 @@ const range = x => (x ? `${x[0]}–${x[1]}` : 'Check the manual, p.71');
 
 function calcOut(r) {
   if (!r.ok) {
-    return `<div class="err" role="alert">${icon('warn')}<div><p>${esc(r.error)}</p><p lang="pt-BR" class="muted">${esc(r.errorPt)}</p></div></div>`;
+    return `<div class="err" role="alert">${icon('warn')}<div><p>${esc(r.error)}</p><p lang="${HL().tag}" class="muted">${esc(H({ pt: r.errorPt, es: r.errorEs }))}</p></div></div>`;
   }
   const twistSrc = r.split ? r.split.toe : r;
   const fwdSrc = r.split ? r.split.heel : r;
@@ -403,8 +411,8 @@ function calcOut(r) {
     <tbody><tr><th scope="row">Twist</th><td>${twistSrc.twist}</td><td>${range(twistSrc.inspection.twist)}</td><td>${range(twistSrc.inUse.twist)}</td></tr>
     <tr><th scope="row">Forward lean</th><td>${fwdSrc.fwd}</td><td>${range(fwdSrc.inspection.fwd)}</td><td>${range(fwdSrc.inUse.fwd)}</td></tr></tbody></table>
     <h3>The five steps</h3>
-    <ol class="steps">${r.steps.map(s => `<li class="scope"><p>${esc(s.en)}</p>${ptText(s.pt)}<div class="tools">${ptBtn()}</div></li>`).join('')}</ol>
-    <figure class="figbox scope">${FIGS.inspectionRange(r.finalCode)}<figcaption>Inspection range: one row above and below the reference. In-use range: two rows.${ptText('Faixa de inspeção: uma linha acima e abaixo da referência. Faixa em uso: duas linhas.')}${tools()}</figcaption></figure>`;
+    <ol class="steps">${r.steps.map(s => `<li class="scope"><p>${esc(s.en)}</p>${ptText(s)}<div class="tools">${ptBtn()}</div></li>`).join('')}</ol>
+    <figure class="figbox scope">${FIGS.inspectionRange(r.finalCode)}<figcaption>Inspection range: one row above and below the reference. In-use range: two rows.${ptText({ pt: 'Faixa de inspeção: uma linha acima e abaixo da referência. Faixa em uso: duas linhas.', es: 'Rango de inspección: una fila arriba y una abajo de la referencia. Rango en uso: dos filas.' })}${tools()}</figcaption></figure>`;
 }
 
 function updateCalc() {
@@ -460,19 +468,19 @@ const examLine = id => {
 };
 
 function practice(r) {
-  if (r.mode === 'drills') return head('Calculation drills', 'A new skier each time. Read the chart in five steps and choose the indicator value.', 'Um esquiador novo a cada vez. Leia a tabela em cinco passos e escolha o valor do indicador.', '<p class="kicker"><a href="#practice">Practice</a></p>') + '<div class="wrap narrow sec" id="drill"></div>';
+  if (r.mode === 'drills') return head('Calculation drills', 'A new skier each time. Read the chart in five steps and choose the indicator value.', { pt: 'Um esquiador novo a cada vez. Leia a tabela em cinco passos e escolha o valor do indicador.', es: 'Un esquiador nuevo cada vez. Lee la tabla en cinco pasos y elige el valor del indicador.' }, '<p class="kicker"><a href="#practice">Practice</a></p>') + '<div class="wrap narrow sec" id="drill"></div>';
   if (r.mode === 'rental' || r.mode === 'retail') {
     const E = EXAM_BY(r.mode);
     return head(E.title.en, '', '', `<p class="kicker"><a href="#practice">Practice</a> · Manual p.${E.page} ${tag(r.mode === 'retail' ? 'retail' : '')}</p>`) + '<div class="wrap narrow sec" id="exam"></div>';
   }
-  if (r.mode === 'cards') return head('Flashcards', 'English on the front; Portuguese and the meaning on the back. Words you know come back later, words you miss come back soon.', 'Inglês na frente; português e o significado atrás. As palavras que você sabe voltam mais tarde, as que você erra voltam logo.', '<p class="kicker"><a href="#practice">Practice</a></p>') + '<div class="wrap narrow sec" id="cards"></div>';
+  if (r.mode === 'cards') return head('Flashcards', `English on the front; ${HL().word} and the meaning on the back. Words you know come back later, words you miss come back soon.`, { pt: 'Inglês na frente; português e o significado atrás. As palavras que você sabe voltam mais tarde, as que você erra voltam logo.', es: 'Inglés al frente; español y el significado atrás. Las palabras que sabes vuelven más tarde, las que fallas vuelven pronto.' }, '<p class="kicker"><a href="#practice">Practice</a></p>') + '<div class="wrap narrow sec" id="cards"></div>';
   const modes = [
     ['dial', '#practice-drills', 'Calculation drills', '', 'Random skiers: weight, height, age, type and sole length. Pick the indicator value.', `${progress.drills.right} of ${progress.drills.total} right`],
     ['exam', '#practice-rental', 'Rental mock review', '', '20 questions from p.81. You need 17, and questions 8 to 18 must all be right.', examLine('rental')],
     ['exam', '#practice-retail', 'Retail mock review', 'retail', '23 questions from p.80. You need 20, and questions 12 to 17 must all be right.', examLine('retail')],
-    ['cards', '#practice-cards', 'Flashcards', '', `${GLOSSARY.length} words from the glossary, English and Portuguese.`, `${cardsDue().length} to review now`],
+    ['cards', '#practice-cards', 'Flashcards', '', `${GLOSSARY.length} words from the glossary, English and ${HL().word}.`, `${cardsDue().length} to review now`],
   ];
-  return head('Practice', 'Every wrong answer explains why and gives the manual page.', 'Cada resposta errada explica o porquê e mostra a página do manual.')
+  return head('Practice', 'Every wrong answer explains why and gives the manual page.', { pt: 'Cada resposta errada explica o porquê e mostra a página do manual.', es: 'Cada respuesta incorrecta explica el porqué y muestra la página del manual.' })
     + `<div class="wrap sec"><div class="modes">${modes.map(([ic, href, t, tg, d, st]) => `<a class="mode" href="${href}"><span class="mi">${icon(ic)}</span><span><h2>${t} ${tag(tg)}</h2><p>${d}</p><p class="st">${st}</p></span></a>`).join('')}</div></div>`;
 }
 
@@ -504,7 +512,7 @@ function drawExam() {
 function examIntro(E) {
   const answered = Object.keys(ex.answers).length;
   const crit = `${E.critical[0]} to ${E.critical[E.critical.length - 1]}`;
-  return `${para(E.intro.en, E.intro.pt)}
+  return `${para(E.intro.en, E.intro)}
     <ul><li>${E.questions.length} questions; ${E.passMin} right to pass.</li><li>Questions ${crit} must all be right.</li><li>When you finish, every wrong answer shows why and the manual page.</li></ul>
     <div class="navrow"><button type="button" class="btn" data-ex="start">${answered ? `Continue (${answered} answered)` : 'Start the review'}</button>${answered ? '<button type="button" class="btn line" data-ex="restart">Start again</button>' : ''}</div>`;
 }
@@ -517,8 +525,8 @@ function examQuestion(E) {
   return `<div class="qhead"><span>Question ${ex.i + 1} of ${n}</span><span id="ex-count">${answered} answered</span><span class="meter"><i style="width:${((ex.i + 1) / n) * 100}%"></i></span></div>
     <div class="q scope">
       ${E.critical.includes(q.n) ? `<p class="crit">${icon('warn')}Must be right to pass</p>` : ''}
-      <p class="qtext">${linked(q.q.en)}</p>${ptText(q.q.pt)}
-      <div class="opts">${q.options.map((o, k) => `<button type="button" class="opt" data-pick="${k}" aria-pressed="${ex.answers[q.n] === k}"><span class="ol">${'abcd'[k]}</span><span>${esc(o.en)}<span class="pt opt-pt" lang="pt-BR">${esc(o.pt)}</span></span></button>`).join('')}</div>
+      <p class="qtext">${linked(q.q.en)}</p>${ptText(q.q)}
+      <div class="opts">${q.options.map((o, k) => `<button type="button" class="opt" data-pick="${k}" aria-pressed="${ex.answers[q.n] === k}"><span class="ol">${'abcd'[k]}</span><span>${esc(o.en)}<span class="pt opt-pt" lang="${HL().tag}">${esc(H(o))}</span></span></button>`).join('')}</div>
       ${tools(q.q.en)}
     </div>
     <div class="navrow"><button type="button" class="btn line" data-ex="prev"${ex.i === 0 ? ' disabled' : ''}>${icon('prev')}Back</button>${last
@@ -535,10 +543,10 @@ function examResult(E) {
     const mine = ex.answers[q.n];
     const ok = mine === q.answer;
     return `<li class="${ok ? 'r-ok' : 'r-no'}"><details${ok ? '' : ' open'}><summary>${icon(ok ? 'check' : 'cross')}<span><b>${q.n}.</b> ${esc(q.q.en)}${E.critical.includes(q.n) ? ' <span class="crit">Must be right</span>' : ''}<span class="sr">${ok ? ' (right)' : ' (wrong)'}</span></span></summary>
-      <div class="body scope">${ptText(q.q.pt)}
+      <div class="body scope">${ptText(q.q)}
         <p class="ans">Your answer: <b>${mine == null ? 'no answer' : esc(q.options[mine]?.en)}</b></p>
         ${ok ? '' : `<p class="ans">Right answer: <b>${esc(q.options[q.answer].en)}</b></p>`}
-        <p>${linked(q.why.en)}</p>${ptText(q.why.pt)}<p class="pg">Manual p.${q.page}</p>
+        <p>${linked(q.why.en)}</p>${ptText(q.why)}<p class="pg">Manual p.${q.page}</p>
         <div class="tools">${ptBtn()}${q.calc ? `<button type="button" class="pt-btn" data-skier="${esc(JSON.stringify(q.calc))}">${icon('calc')}Open in the calculator</button>` : ''}</div></div></details></li>`;
   };
   return `<div class="score ${r.passed ? 'pass' : 'fail'}">
@@ -591,7 +599,7 @@ function drawDrill() {
   box.innerHTML = `<div class="q scope">
       <p class="qhead"><span>Right so far: ${progress.drills.right} of ${progress.drills.total}</span></p>
       <p class="qtext">Skier: ${c.lb} lb, ${ftIn(c.inches)}, age ${c.age}, Release Preference type ${c.pref}, boot sole length ${c.bsl} mm. What is the indicator value?</p>
-      ${ptText(`Esquiador: ${c.lb} lb (${kg(c.lb)} kg), ${ftIn(c.inches)} (${meters(c.inches)} m), ${c.age} anos, preferência tipo ${c.pref}, sola de ${c.bsl} mm. Qual é o valor do indicador?`)}
+      ${ptText({ pt: `Esquiador: ${c.lb} lb (${kg(c.lb)} kg), ${ftIn(c.inches)} (${meters(c.inches)} m), ${c.age} anos, preferência tipo ${c.pref}, sola de ${c.bsl} mm. Qual é o valor do indicador?`, es: `Esquiador: ${c.lb} lb (${kg(c.lb)} kg), ${ftIn(c.inches)} (${meters(c.inches)} m), ${c.age} años, preferencia tipo ${c.pref}, suela de ${c.bsl} mm. ¿Cuál es el valor del indicador?` })}
       <div class="opts">${drill.d.options.map((v, k) => `<button type="button" class="opt" data-drill="${k}"><span class="ol">${'abcd'[k]}</span><span>${v}</span></button>`).join('')}</div>
       <div class="tools">${ptBtn()}</div>
     </div><div id="dres" aria-live="polite"></div>`;
@@ -610,8 +618,8 @@ function pickDrill(k) {
     else if (j === k) b.classList.add('wrong');
   });
   const r = d.result;
-  $('#dres').innerHTML = verdict(ok, `The indicator value is ${d.answer} (skier code ${r.finalCode}, column ${r.col.n}).`, `O valor do indicador é ${d.answer} (código ${r.finalCode}, coluna ${r.col.n}).`)
-    + `<h3>The five steps</h3><ol class="steps">${r.steps.map(s => `<li class="scope"><p>${esc(s.en)}</p>${ptText(s.pt)}<div class="tools">${ptBtn()}</div></li>`).join('')}</ol>
+  $('#dres').innerHTML = verdict(ok, `The indicator value is ${d.answer} (skier code ${r.finalCode}, column ${r.col.n}).`, { pt: `O valor do indicador é ${d.answer} (código ${r.finalCode}, coluna ${r.col.n}).`, es: `El valor del indicador es ${d.answer} (código ${r.finalCode}, columna ${r.col.n}).` })
+    + `<h3>The five steps</h3><ol class="steps">${r.steps.map(s => `<li class="scope"><p>${esc(s.en)}</p>${ptText(s)}<div class="tools">${ptBtn()}</div></li>`).join('')}</ol>
     <div class="navrow"><button type="button" class="btn" data-drill="next">Next skier${icon('next')}</button><button type="button" class="btn line" data-skier="${esc(JSON.stringify(d.calc))}">${icon('calc')}Open in the calculator</button></div>`;
 }
 
@@ -635,7 +643,7 @@ function drawCards() {
     <div class="flash" aria-live="polite">
       <p class="f-term">${esc(g.en)}</p>
       ${sayBtn(g.en)}
-      ${deck.shown ? `<p class="f-pt" lang="pt-BR">${esc(g.pt)}</p><p>${esc(g.def.en)}</p><p class="f-defpt" lang="pt-BR">${esc(g.def.pt)}</p>` : ''}
+      ${deck.shown ? `<p class="f-pt" lang="${HL().tag}">${esc(H(g))}</p><p>${esc(g.def.en)}</p><p class="f-defpt" lang="${HL().tag}">${esc(H(g.def))}</p>` : ''}
     </div>
     ${deck.shown
       ? `<div class="grade"><button type="button" class="btn line" data-card="0">${icon('cross')}Again</button><button type="button" class="btn" data-card="1">${icon('check')}Got it</button></div>`
@@ -668,11 +676,11 @@ function cardAction(a) {
 // ---------- glossary ----------
 function glossary() {
   const sorted = [...GLOSSARY].sort((a, b) => a.en.localeCompare(b.en, 'en', { sensitivity: 'base' }));
-  return head('Glossary', `${GLOSSARY.length} words from the manual, in English and Portuguese.`, `${GLOSSARY.length} palavras do manual, em inglês e português.`)
-    + `<div class="wrap narrow sec"><div class="search"><label for="gq">Search in English or Portuguese</label><input id="gq" type="search" autocomplete="off" spellcheck="false" placeholder="brake, freio, torque"></div>
+  return head('Glossary', `${GLOSSARY.length} words from the manual, in English and ${HL().word}.`, { pt: `${GLOSSARY.length} palavras do manual, em inglês e português.`, es: `${GLOSSARY.length} palabras del manual, en inglés y español.` })
+    + `<div class="wrap narrow sec">${langPick()}<div class="search"><label for="gq">Search in English, Portuguese or Spanish</label><input id="gq" type="search" autocomplete="off" spellcheck="false" placeholder="brake, ${helpLang === 'es' ? 'freno' : 'freio'}, torque"></div>
     <p id="gcount" class="muted" aria-live="polite">${GLOSSARY.length} words</p>
-    <ul class="gl">${sorted.map(g => `<li class="scope" data-k="${esc(fold(`${g.en} ${g.pt} ${g.def.en} ${g.def.pt}`))}"><div class="gh"><b>${esc(g.en)}</b><span lang="pt-BR">${esc(g.pt)}</span></div><p>${esc(g.def.en)}</p>${ptText(g.def.pt)}${tools(g.en)}</li>`).join('')}</ul>
-    <p id="gnone" class="muted" hidden>No word found. Try a shorter word, in English or Portuguese.</p></div>`;
+    <ul class="gl">${sorted.map(g => `<li class="scope" data-k="${esc(fold(`${g.en} ${g.pt} ${pick(g, 'es')} ${g.def.en} ${g.def.pt} ${pick(g.def, 'es')}`))}"><div class="gh"><b>${esc(g.en)}</b>${helpSpan(g)}</div><p>${esc(g.def.en)}</p>${ptText(g.def)}${tools(g.en)}</li>`).join('')}</ul>
+    <p id="gnone" class="muted" hidden>No word found. Try a shorter word, in English, Portuguese or Spanish.</p></div>`;
 }
 
 function filterGlossary(q) {
@@ -694,7 +702,7 @@ const KEEP_SCROLL = new Set(['home', 'learn', 'practice', 'glossary']);
 const scrolls = new Map();
 
 function notFound() {
-  return head('Lesson not found', 'This link points to a lesson that does not exist. Pick one from the list.', 'Este link aponta para uma lição que não existe. Escolha uma da lista.') + '<div class="wrap sec"><a class="btn" href="#learn">Go to Learn</a></div>';
+  return head('Lesson not found', 'This link points to a lesson that does not exist. Pick one from the list.', { pt: 'Este link aponta para uma lição que não existe. Escolha uma da lista.', es: 'Este enlace apunta a una lección que no existe. Elige una de la lista.' }) + '<div class="wrap sec"><a class="btn" href="#learn">Go to Learn</a></div>';
 }
 
 function render() {
@@ -716,6 +724,32 @@ function render() {
 
 function announce(t) { $('#live').textContent = t; }
 
+// The footer and the word sheet live outside the views, so they follow the help language here.
+const FOOT = {
+  pt: $('.foot-pt')?.textContent ?? '',
+  es: 'Guía de estudio personal, hecha a partir del manual técnico LOOK 2026/27 solo para estudiar. No es un documento oficial de LOOK ni de Rossignol. En el trabajo, sigue siempre el manual impreso y las reglas de tu tienda.',
+};
+function applyLang() {
+  for (const el of [$('#sheet-pt'), $('#sheet-defpt')]) if (el) el.lang = HL().tag;
+  const f = $('.foot-pt');
+  if (f) { f.lang = HL().tag; f.textContent = H(FOOT); }
+}
+function setHelpLang(l) {
+  if (!isLang(l)) return;
+  if (l !== helpLang) {
+    helpLang = l;
+    store.set('helpLang', l);
+    applyLang();
+    const q = $('#gq')?.value || '';
+    const y = window.scrollY;
+    render();
+    if (q && $('#gq')) { $('#gq').value = q; filterGlossary(q); }
+    window.scrollTo(0, y);
+    announce(`Help in ${LANGS[l].word}`);
+  }
+  $(`[data-help-lang="${l}"]`)?.focus();
+}
+
 // ---------- events ----------
 document.addEventListener('click', e => {
   const t = e.target.closest('button, a');
@@ -728,6 +762,7 @@ document.addEventListener('click', e => {
     }
     return;
   }
+  if (t.dataset.helpLang) { setHelpLang(t.dataset.helpLang); return; }
   if (t.matches('.say')) { say(t); return; }
   if (t.matches('.term')) { openTerm(Number(t.dataset.term), t); return; }
   if (t.id === 'sheet-x') { closeSheet(); return; }
@@ -786,6 +821,7 @@ window.addEventListener('hashchange', () => {
   if (h) h.focus({ preventScroll: true });
 });
 
+applyLang();
 render();
 startTts();
 startSync();

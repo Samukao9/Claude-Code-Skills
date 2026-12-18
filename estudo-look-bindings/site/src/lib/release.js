@@ -56,8 +56,8 @@ export function torqueFor(code) {
   };
 }
 
-function fail(en, pt) {
-  return { ok: false, error: en, errorPt: pt };
+function fail(en, pt, es) {
+  return { ok: false, error: en, errorPt: pt, errorEs: es };
 }
 
 /** Full five-step trace for one skier. */
@@ -70,13 +70,13 @@ export function computeSetting(input) {
   const bsl = Number(input.bsl);
   const pref = input.pref || 'I';
 
-  if (!Number.isFinite(lb) || lb <= 0) return fail('Enter the skier weight.', 'Digite o peso do esquiador.');
-  if (lb < 22) return fail('Under 22 lb is below the chart. Ask a senior technician.', 'Abaixo de 22 lb fica fora da tabela. Chame um técnico mais experiente.');
-  if (lb > MAX_LB) return fail('That weight looks wrong. Check the number and the unit (lb or kg).', 'Esse peso parece errado. Confira o número e a unidade (lb ou kg).');
-  if (!Number.isFinite(age) || age <= 0) return fail('Enter the skier age.', 'Digite a idade do esquiador.');
-  if (!Number.isFinite(bsl) || bsl <= 0) return fail('Enter the boot sole length in mm (printed on the side of the boot heel).', 'Digite o comprimento da sola em mm (vem gravado na lateral do calcanhar da bota).');
-  if (Math.round(bsl) < SOLE_MM[0] || Math.round(bsl) > SOLE_MM[1]) return fail('That boot sole length looks wrong. Check the number printed on the side of the boot heel (in mm).', 'Esse comprimento de sola parece errado. Confira o número gravado na lateral do calcanhar da bota (em mm).');
-  if (pref === '-I' && lb <= NO_MINUS_ONE_LB) return fail('(-I) is not appropriate for skiers 38 lb and under (p.71, note 2).', '(-I) não é apropriado para esquiadores de 38 lb ou menos (p.71, nota 2).');
+  if (!Number.isFinite(lb) || lb <= 0) return fail('Enter the skier weight.', 'Digite o peso do esquiador.', 'Escribe el peso del esquiador.');
+  if (lb < 22) return fail('Under 22 lb is below the chart. Ask a senior technician.', 'Abaixo de 22 lb fica fora da tabela. Chame um técnico mais experiente.', 'Menos de 22 lb queda fuera de la tabla. Llama a un técnico con más experiencia.');
+  if (lb > MAX_LB) return fail('That weight looks wrong. Check the number and the unit (lb or kg).', 'Esse peso parece errado. Confira o número e a unidade (lb ou kg).', 'Ese peso parece incorrecto. Revisa el número y la unidad (lb o kg).');
+  if (!Number.isFinite(age) || age <= 0) return fail('Enter the skier age.', 'Digite a idade do esquiador.', 'Escribe la edad del esquiador.');
+  if (!Number.isFinite(bsl) || bsl <= 0) return fail('Enter the boot sole length in mm (printed on the side of the boot heel).', 'Digite o comprimento da sola em mm (vem gravado na lateral do calcanhar da bota).', 'Escribe la longitud de la suela en mm (viene grabada en el lateral del talón de la bota).');
+  if (Math.round(bsl) < SOLE_MM[0] || Math.round(bsl) > SOLE_MM[1]) return fail('That boot sole length looks wrong. Check the number printed on the side of the boot heel (in mm).', 'Esse comprimento de sola parece errado. Confira o número gravado na lateral do calcanhar da bota (em mm).', 'Esa longitud de suela parece incorrecta. Revisa el número grabado en el lateral del talón de la bota (en mm).');
+  if (pref === '-I' && lb <= NO_MINUS_ONE_LB) return fail('(-I) is not appropriate for skiers 38 lb and under (p.71, note 2).', '(-I) não é apropriado para esquiadores de 38 lb ou menos (p.71, nota 2).', '(-I) no es apropiado para esquiadores de 38 lb o menos (p.71, nota 2).');
 
   const steps = [];
   // Step 1: weight and height
@@ -92,6 +92,9 @@ export function computeSetting(input) {
     pt: heightCode == null
       ? `Peso ${lb} lb → código ${weightCode}.`
       : `Peso ${lb} lb → ${weightCode}; altura ${inches} pol → ${heightCode}. Usa o mais perto do topo: ${baseCode}.`,
+    es: heightCode == null
+      ? `Peso ${lb} lb → código ${weightCode}.`
+      : `Peso ${lb} lb → ${weightCode}; altura ${inches} pulg → ${heightCode}. Usa el que esté más arriba: ${baseCode}.`,
   });
 
   const noCorrection = lb <= NO_CORRECTION_LB;
@@ -109,6 +112,8 @@ export function computeSetting(input) {
       : `Type ${plusCapped ? 'III+' : prefType}: move down ${move} row${move === 1 ? '' : 's'}${capped ? ` (under 48 lb: one row maximum${plusCapped ? ', so the heel goes no further' : ''})` : ''} → ${ROWS[prefIdx].code}.`,
     pt: noCorrection ? `29 lb ou menos: nenhuma outra correção (p.71 nota 1). Fica em ${baseCode}.`
       : `Tipo ${plusCapped ? 'III+' : prefType}: desce ${move} linha${move === 1 ? '' : 's'}${capped ? ` (abaixo de 48 lb: no máximo uma linha${plusCapped ? ', então o calcanhar não desce mais' : ''})` : ''} → ${ROWS[prefIdx].code}.`,
+    es: noCorrection ? `29 lb o menos: ninguna otra corrección (p.71 nota 1). Se queda en ${baseCode}.`
+      : `Tipo ${plusCapped ? 'III+' : prefType}: baja ${move} fila${move === 1 ? '' : 's'}${capped ? ` (menos de 48 lb: como máximo una fila${plusCapped ? ', así que la talonera no baja más' : ''})` : ''} → ${ROWS[prefIdx].code}.`,
   });
 
   // Step 3: age
@@ -119,6 +124,7 @@ export function computeSetting(input) {
     n: 3,
     en: ageMove ? `Age ${age} (${age >= 50 ? '50 or over' : '9 or younger'}): move up 1 row → ${finalCode}.` : `Age ${age}: no change → ${finalCode}.`,
     pt: ageMove ? `Idade ${age} (${age >= 50 ? '50 ou mais' : '9 ou menos'}): sobe 1 linha → ${finalCode}.` : `Idade ${age}: não muda → ${finalCode}.`,
+    es: ageMove ? `Edad ${age} (${age >= 50 ? '50 o más' : '9 o menos'}): sube 1 fila → ${finalCode}.` : `Edad ${age}: no cambia → ${finalCode}.`,
   });
 
   // Step 4: boot sole length
@@ -128,6 +134,7 @@ export function computeSetting(input) {
     n: 4,
     en: `Sole ${Math.round(bsl)} mm → column ${col.n} (${col.label}). Code ${finalCode} → indicator ${indicator.value}${indicator.shifted ? ` (empty box: moved across the row to column ${indicator.col})` : ''}.`,
     pt: `Sola ${Math.round(bsl)} mm → coluna ${col.n} (${col.label}). Código ${finalCode} → indicador ${indicator.value}${indicator.shifted ? ` (quadrado vazio: andou na linha até a coluna ${indicator.col})` : ''}.`,
+    es: `Suela ${Math.round(bsl)} mm → columna ${col.n} (${col.label}). Código ${finalCode} → indicador ${indicator.value}${indicator.shifted ? ` (casilla vacía: se movió por la fila hasta la columna ${indicator.col})` : ''}.`,
   });
 
   // Step 5: torque ranges
@@ -136,6 +143,7 @@ export function computeSetting(input) {
     n: 5,
     en: `Reference torque: twist ${tq.twist} Nm, forward lean ${tq.fwd} Nm. Inspection = one row above/below; in-use = two rows above/below.`,
     pt: `Torque de referência: torção ${tq.twist} Nm, flexão ${tq.fwd} Nm. Inspeção = uma linha acima/abaixo; em uso = duas linhas acima/abaixo.`,
+    es: `Torque de referencia: torsión ${tq.twist} Nm, flexión ${tq.fwd} Nm. Inspección = una fila arriba/abajo; en uso = dos filas arriba/abajo.`,
   });
 
   const result = {

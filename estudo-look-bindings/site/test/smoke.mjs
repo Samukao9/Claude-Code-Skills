@@ -4,6 +4,8 @@ import { mkdir } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { EXAMS } from '../src/content/exams.js';
 import { GLOSSARY } from '../src/content/glossary.js';
+import { LESSONS } from '../src/content/lessons.js';
+import { pick } from '../src/lib/lang.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -139,6 +141,65 @@ for (const h of ['#home', '#learn', '#learn-anatomy', '#learn-release-chart', '#
   await go(page, h);
   const w = await width(page);
   check(`no sideways scroll on ${h}`, w <= 390, `${w}px`);
+}
+
+// Spanish help: pick Español on Home; every help text follows, and the choice is kept
+await go(page, '#home');
+check('help language picker on Home', (await page.$$('[data-help-lang]')).length === 2);
+if (await page.$('[data-help-lang="es"]')) {
+  check('Portuguese is the default help', (await page.getAttribute('[data-help-lang="pt"]', 'aria-pressed')) === 'true');
+  await page.click('[data-help-lang="es"]');
+  await page.waitForTimeout(120);
+  check('Español is pressed', (await page.getAttribute('[data-help-lang="es"]', 'aria-pressed')) === 'true');
+  check('help button says ES', /^ES/.test(await page.textContent('.hero .pt-btn')), await page.textContent('.hero .pt-btn'));
+  check('home help in Spanish', /^Aprende/.test(await page.textContent('.hero .pt')), await page.textContent('.hero .pt'));
+  check('footer help in Spanish', (await page.getAttribute('.foot-pt', 'lang')) === 'es' && /^Gu[ií]a de estudio/.test(await page.textContent('.foot-pt')));
+  await go(page, '#learn-anatomy');
+  const t2 = await page.$('.inshort .term');
+  const i2 = Number(await t2.getAttribute('data-term'));
+  await t2.click();
+  check('term sheet in Spanish', (await page.textContent('#sheet-pt')) === pick(GLOSSARY[i2], 'es'), await page.textContent('#sheet-pt'));
+  check('term sheet marked Spanish', (await page.getAttribute('#sheet-pt', 'lang')) === 'es' && (await page.getAttribute('#sheet-defpt', 'lang')) === 'es');
+  await page.keyboard.press('Escape');
+  await go(page, '#calc');
+  await page.click('[data-calc-act="example"]');
+  check('calculator steps in Spanish', /^Peso 100 lb/.test(await page.textContent('#cout .steps .pt')), await page.textContent('#cout .steps .pt'));
+  await page.click('[data-calc-act="clear"]');
+  check('calculator error in Spanish', (await page.textContent('#cout .err [lang="es"]')) === 'Escribe el peso del esquiador.');
+  await page.click('[data-calc-act="example"]');
+  await go(page, '#practice-drills');
+  check('drill skier in Spanish', /años, preferencia tipo/.test(await page.textContent('#drill .pt')), await page.textContent('#drill .pt'));
+  await go(page, '#glossary');
+  await page.fill('#gq', 'freno');
+  const foundEs = await page.$$eval('.gl > li:not([hidden]) .gh b', els => els.map(e => e.textContent));
+  check('glossary finds brake from Spanish', foundEs.includes('brake'), foundEs.join(','));
+  // no Portuguese anywhere while Spanish is on (Spanish never uses ã õ ç â ê ô)
+  const ptLeft = () => page.evaluate(() => {
+    const out = [];
+    for (const e of document.querySelectorAll('[lang="pt-BR"]:not([data-help-lang])')) out.push(`pt-BR: ${e.textContent.slice(0, 50)}`);
+    for (const e of document.querySelectorAll('[lang="es"]')) if (/[ãõçâêô]/i.test(e.textContent)) out.push(e.textContent.slice(0, 70));
+    return out;
+  });
+  for (const h of ['#home', '#learn', ...LESSONS.map(l => `#learn-${l.id}`), '#calc', '#practice', '#practice-drills', '#practice-rental', '#practice-retail', '#practice-cards', '#glossary', '#learn-nope']) {
+    await go(page, h);
+    if (h === '#practice-cards' && await page.$('[data-card="show"]')) await page.click('[data-card="show"]');
+    const left = await ptLeft();
+    check(`no Portuguese with Spanish help on ${h}`, left.length === 0, left.slice(0, 3).join(' | '));
+  }
+  await page.screenshot({ path: `${shots}/home-es.png` });
+  // the choice is kept after a reload, and Português brings the Portuguese back
+  await page.reload();
+  await go(page, '#home');
+  check('Spanish help kept after a reload', (await page.getAttribute('[data-help-lang="es"]', 'aria-pressed')) === 'true');
+  await page.click('[data-help-lang="pt"]');
+  await page.waitForTimeout(120);
+  check('back to Portuguese help', /^Aprenda/.test(await page.textContent('.hero .pt')) && /^PT/.test(await page.textContent('.hero .pt-btn')));
+  check('picker keeps keyboard focus', await page.evaluate(() => document.activeElement?.dataset.helpLang === 'pt'));
+  // a stored value that is not a help language falls back to Portuguese
+  await page.evaluate(() => localStorage.setItem('rental-study:helpLang', '"toString"'));
+  await page.reload();
+  await go(page, '#home');
+  check('unknown stored help language falls back to Portuguese', (await page.getAttribute('[data-help-lang="pt"]', 'aria-pressed')) === 'true' && /^PT/.test(await page.textContent('.hero .pt-btn')), await page.textContent('.hero .pt-btn'));
 }
 
 // dark theme: the same views read on a dark ground

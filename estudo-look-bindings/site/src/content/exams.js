@@ -12,6 +12,7 @@ function why(calc) {
   return {
     en: r.steps.slice(0, 4).map(s => `${s.n}) ${s.en}`).join(' '),
     pt: r.steps.slice(0, 4).map(s => `${s.n}) ${s.pt}`).join(' '),
+    es: r.steps.slice(0, 4).map(s => `${s.n}) ${s.es}`).join(' '),
   };
 }
 
@@ -24,6 +25,7 @@ function rentalCalc(n, [lb, ft, inch, pref, age, bsl], options, answer, note) {
     q: {
       en: `Skier weight ${lb} lbs., height ${h}, Release Preference ${pref}, age ${age}, boot sole length ${bsl} mm. The indicator value is:${note ? ` (${note})` : ''}`,
       pt: `Esquiador de ${lb} lb (${kg(lb)} kg), altura ${h} (${m(calc.inches)} m), preferência ${pref}, ${age} anos, sola de ${bsl} mm. Qual é o valor do indicador?${note ? ' (Nota: até 48 lb, desce no máximo 1 linha.)' : ''}`,
+      es: `Esquiador de ${lb} lb (${kg(lb)} kg), altura ${h} (${m(calc.inches)} m), preferencia ${pref}, ${age} años, suela de ${bsl} mm. ¿Cuál es el valor del indicador?${note ? ' (Nota: hasta 48 lb, baja como máximo 1 fila.)' : ''}`,
     },
     why: why(calc),
   };
@@ -38,6 +40,7 @@ function retailCalc(n, [lb, ft, inch, pref, age, bsl], options, answer, note) {
     q: {
       en: `Skier weight is ${lb} lbs, height is ${h}, age of ${age}, release preference ${pref} with a sole length of ${bsl}mm. The correct indicator value is:${note ? ` (${note})` : ''}`,
       pt: `Esquiador de ${lb} lb (${kg(lb)} kg), altura ${h} (${m(calc.inches)} m), ${age} anos, preferência ${pref}, sola de ${bsl} mm. Qual é o valor correto do indicador?${note ? ' (Nota: abaixo de 48 lb, desce no máximo 1 linha.)' : ''}`,
+      es: `Esquiador de ${lb} lb (${kg(lb)} kg), altura ${h} (${m(calc.inches)} m), ${age} años, preferencia ${pref}, suela de ${bsl} mm. ¿Cuál es el valor correcto del indicador?${note ? ' (Nota: con menos de 48 lb, baja como máximo 1 fila.)' : ''}`,
     },
     why: why(calc),
   };

@@ -122,6 +122,19 @@ body { padding-bottom: calc(var(--tabh) + env(safe-area-inset-bottom)); }
 .band .tag { background: rgba(255,255,255,.18); color: #fff; }
 .band .tag.retail { background: transparent; }
 
+/* help language picker: Português | Español */
+.langpick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0 4px; }
+.lp-label { font-size: 15px; font-weight: 600; color: var(--soft); }
+.lp-seg { display: inline-grid; grid-auto-flow: column; border: 2px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lp-seg button { min-height: 44px; padding: 0 16px; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; touch-action: manipulation; transition: background-color .15s ease; }
+.lp-seg button + button { border-left: 2px solid var(--line); }
+.lp-seg button[aria-pressed=true] { background: var(--blue); color: var(--on-blue); }
+.lp-seg button:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.band .lp-label { color: rgba(255,255,255,.88); }
+.band .lp-seg, .band .lp-seg button + button { border-color: rgba(255,255,255,.6); }
+.band .lp-seg button { color: #fff; }
+.band .lp-seg button[aria-pressed=true] { background: #fff; color: #083f8c; }
+
 /* home */
 .hero { padding-top: 26px; overflow: hidden; }
 .hero-grid { display: grid; gap: 4px; }
