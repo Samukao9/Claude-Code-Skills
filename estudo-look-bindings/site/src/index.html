@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rental Attendant</title>
+<meta name="claude:search" content="A phone-first study app for ski rental technicians who are learning the LOOK alpine binding manual 2026/27 in English, with Portuguese help on every word and paragraph. Read illustrated lessons, set bindings with a release-setting calculator that lights up the chart, take mock Rental and Retail technical reviews, and drill flashcards and a searchable English–Portuguese glossary. Alpine blue and snow white, like a ski shop workbench guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<!--CSS-->
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<button type="button" class="skip" id="skip">Skip to content</button>
+<nav class="tabs" aria-label="Main">
+  <a class="brand" href="#home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 9.5 9l3.5 5 2.5-3.5L21 20z"/><path d="M2 20h20"/></svg><span>Rental Attendant</span></a>
+  <a href="#home" data-tab="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+  <a href="#learn" data-tab="learn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg><span>Learn</span></a>
+  <a href="#calc" data-tab="calc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18.5h8"/></svg><span>Calculator</span></a>
+  <a href="#practice" data-tab="practice"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Practice</span></a>
+  <a href="#glossary" data-tab="glossary"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7M7.5 3v2M5.5 12.5c2.5-1.5 4.5-4.5 5-7.5M6 8.5c1 2 3 4 5 5"/><path d="m13 21 4-9 4 9M14.4 18h5.2"/></svg><span>Glossary</span></a>
+</nav>
+<main id="main" tabindex="-1"><p class="wrap boot">Loading the lessons…</p></main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Personal study guide.</b> Made from the LOOK Alpine Bindings Technical Manual 2026/27, only for study. It is not an official LOOK or Rossignol document. At work, always follow the printed manual and the rules of your shop.</p>
+    <p class="foot-pt" lang="pt-BR">Guia de estudo pessoal, feito a partir do manual técnico LOOK 2026/27 só para estudar. Não é um documento oficial da LOOK nem da Rossignol. No trabalho, siga sempre o manual impresso e as regras da sua loja.</p>
+    <p class="sync" id="sync-note">Your progress is saved in this browser.</p>
+  </div>
+</footer>
+<div id="sheet" class="sheet" role="dialog" aria-labelledby="sheet-t" hidden>
+  <div class="sheet-top">
+    <h2 id="sheet-t">Word</h2>
+    <button type="button" id="sheet-x" class="icon-btn" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <p id="sheet-pt" class="sheet-pt" lang="pt-BR"></p>
+  <p id="sheet-def"></p>
+  <p id="sheet-defpt" class="sheet-defpt" lang="pt-BR"></p>
+  <div class="sheet-act">
+    <button type="button" id="sheet-say" class="say" data-say=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><span>Listen</span></button>
+    <a class="btn line small" href="#glossary">All words</a>
+  </div>
+</div>
+<div id="live" class="sr" aria-live="polite"></div>
+<!--JS-->
+</body>
+</html>
