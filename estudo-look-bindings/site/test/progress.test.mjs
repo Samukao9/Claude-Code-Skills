@@ -97,7 +97,7 @@ test('merge joins two devices: right answers, newest card, newest place, best ex
   assert.equal(m.lastLesson.id, 'c');
   assert.equal(m.exams.rental.last.correct, 16);
   assert.equal(m.exams.rental.best.correct, 18);
-  assert.deepEqual(m.drills, { right: 1, total: 2 });
+  assert.deepEqual([m.drills.right, m.drills.total], [1, 2]);
   assert.equal(m.at, 62);
 });
 
@@ -126,4 +126,24 @@ test('sameProgress ignores the order of keys', async () => {
   assert.equal(sameProgress(m1, shuffled), true);
   assert.equal(sameProgress(m1, recordDrill(m1, true, 99)), false);
   assert.equal(sameProgress(m1, null), false);
+});
+
+test('drills done on two devices add up after a merge', () => {
+  let a = emptyProgress();
+  a = recordDrill(a, true, 1, 'phone');
+  a = recordDrill(a, true, 2, 'phone');
+  const b = recordDrill(emptyProgress(), false, 3, 'laptop');
+  const m = mergeProgress(a, b);
+  assert.deepEqual([m.drills.right, m.drills.total], [2, 3]);
+  const again = mergeProgress(m, recordDrill(a, true, 4, 'phone'));
+  assert.deepEqual([again.drills.right, again.drills.total], [3, 4]);
+});
+
+test('drill counts saved before devices were tracked are kept', () => {
+  const m = mergeProgress({ drills: { right: 3, total: 5 } }, null);
+  assert.deepEqual([m.drills.right, m.drills.total], [3, 5]);
+  const n = recordDrill(m, true, 9, 'phone');
+  assert.deepEqual([n.drills.right, n.drills.total], [4, 6]);
+  const back = mergeProgress(n, { drills: { right: 3, total: 5 } });
+  assert.deepEqual([back.drills.right, back.drills.total], [4, 6]);
 });

@@ -338,7 +338,7 @@ function releaseModes() {
 }
 
 // Data-driven: the rows come from the release chart, so the numbers always match the calculator.
-function inspectionRange(code = 'H') {
+function inspectionRange(code = 'H', title = `Example: Skier Code ${code}`) {
   const i = ROWS.findIndex(r => r.code === code);
   const t = torqueFor(code);
   const looks = [
@@ -348,7 +348,7 @@ function inspectionRange(code = 'H') {
     { fill: 'none', label: 'outside', faded: true },
   ];
   const parts = [
-    text(12, 22, `Example: Skier Code ${code}`, { bold: true }),
+    text(12, 22, title, { bold: true }),
     text(30, 50, 'Code', { anchor: 'middle', size: 11 }),
     text(118, 50, 'Twist Nm', { anchor: 'end', size: 11 }),
     text(206, 50, 'Fwd lean Nm', { anchor: 'end', size: 11 }),
@@ -364,14 +364,52 @@ function inspectionRange(code = 'H') {
     parts.push(text(206, y + 19, r.fwd, { ...o, anchor: 'end' }));
     parts.push(text(232, y + 19, s.label, { ...o, bold: s.strong }));
   }
-  const span = ([a, b]) => `${a}–${b}`;
-  parts.push(text(12, 274, `Inspection range: twist ${span(t.inspection.twist)} · lean ${span(t.inspection.fwd)} Nm`));
-  parts.push(text(12, 292, `In-use range: twist ${span(t.inUse.twist)} · lean ${span(t.inUse.fwd)} Nm`));
+  // Code A has only one torque row above it, so its in-use range is not printed on the chart.
+  const line = (name, r) => (r.twist && r.fwd ? `${name}: twist ${r.twist[0]}–${r.twist[1]} · lean ${r.fwd[0]}–${r.fwd[1]} Nm` : `${name}: not printed on the chart (p.71)`);
+  parts.push(text(12, 274, line('Inspection range', t.inspection)));
+  parts.push(text(12, 292, line('In-use range', t.inUse)));
   return svg(360, 302, `Skier Code ${code}: reference torque ${t.twist} Nm twist and ${t.fwd} Nm forward lean; the inspection range is one row up and down, the in-use range two rows`, parts);
+}
+
+// The shop's rental form (Cascade Mountain Rental Reissue) as five numbered parts.
+function shopForm() {
+  const box = (x, y, w, h, fill = C.paper) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke-width="1.5"/>`;
+  const num = (x, y, n) => `<circle cx="${x}" cy="${y}" r="9" fill="${C.hl}" stroke="none"/>${text(x, y + 4, n, { anchor: 'middle', bold: true, size: 11, color: '#ffffff' })}`;
+  const line = (x1, y, x2) => `<path d="M${x1} ${y}H${x2}" stroke-width="1" stroke-opacity=".5"/>`;
+  const tick = (x, y) => `<rect x="${x}" y="${y}" width="10" height="10" rx="2" stroke-width="1.5" fill="${C.paper}"/>`;
+  const parts = [text(8, 16, 'Cascade Mountain Rental Reissue form', { bold: true, size: 13 })];
+  parts.push(box(8, 26, 206, 128, C.ski), num(22, 42, '1'), text(36, 46, 'Customer (shaded)', { bold: true }));
+  ['Name', 'Address', 'Phone · Email', 'Sex · Age'].forEach((t, k) => { const y = 70 + k * 18; parts.push(text(16, y, t, { size: 10 }), line(90, y + 2, 204)); });
+  parts.push(tick(16, 136), text(30, 145, 'First time', { size: 10 }), tick(100, 136), text(114, 145, 'Helmet yes / no', { size: 10 }));
+  parts.push(box(220, 26, 132, 128), num(234, 42, '2'), text(248, 46, 'Shop (you)', { bold: true }));
+  [['Boot ID#', false], ['DIN', true], ['Ski ID#', false], ['Issued By', false], ['Helmet #', false]].forEach(([t, hot], k) => {
+    const y = 66 + k * 18;
+    if (hot) parts.push(`<rect x="226" y="${y - 12}" width="120" height="17" rx="4" fill="${C.hlSoft}" stroke="none"/>`);
+    parts.push(text(232, y, t, { size: 10, bold: hot }), line(290, y + 2, 344));
+  });
+  parts.push(box(8, 162, 120, 150), num(22, 178, '3'), text(36, 182, 'Check ONE', { bold: true, size: 11 }));
+  [['TYPE I', 'lighter'], ['TYPE II', 'average'], ['TYPE III', 'higher']].forEach(([t, d], k) => {
+    const y = 210 + k * 34;
+    parts.push(tick(16, y - 9), text(32, y, t, { bold: true, size: 11 }), text(32, y + 13, `${d} settings`, { size: 9, faded: true }));
+  });
+  parts.push(box(134, 162, 218, 150), num(148, 178, '4'), text(162, 182, 'Circle weight + height', { bold: true, size: 11 }));
+  parts.push(text(142, 198, 'DIN by boot group', { size: 9, faded: true }));
+  const cols = ['10-12', '13-2', '3-4', '5-6', '7-8', 'RED', 'BLK', 'WHT'];
+  const gx = 142, gw = 26, gy = 206;
+  parts.push(`<rect x="${gx}" y="${gy + 14 + 2 * 18}" width="${gw * 8}" height="18" fill="${C.refSoft}" stroke="none"/>`);
+  parts.push(`<rect x="${gx + 5 * gw}" y="${gy}" width="${gw}" height="${14 + 5 * 18}" fill="${C.okSoft}" stroke="none" opacity=".85"/>`);
+  cols.forEach((c, k) => parts.push(text(gx + k * gw + gw / 2, gy + 10, c, { anchor: 'middle', size: 8, bold: true })));
+  for (let r = 0; r <= 5; r++) parts.push(line(gx, gy + 14 + r * 18, gx + gw * 8));
+  parts.push(`<ellipse cx="${gx + 5.5 * gw}" cy="${gy + 14 + 2.5 * 18}" rx="12" ry="9" stroke="${C.hl}" stroke-width="2"/>`);
+  parts.push(box(8, 320, 220, 96), num(22, 336, '5'), text(36, 340, 'Signatures', { bold: true }));
+  parts.push(line(16, 370, 220), text(16, 382, 'Skier · date', { size: 9 }), line(16, 400, 220), text(16, 412, 'Parent / adult if under 18 · date', { size: 9 }));
+  parts.push(box(234, 320, 118, 96, C.hlSoft), text(242, 340, 'DO NOT adjust', { bold: true, size: 11 }), text(242, 354, 'your bindings.', { bold: true, size: 11 }));
+  parts.push(text(242, 374, 'Come back to the', { size: 10 }), text(242, 388, 'rental area for', { size: 10 }), text(242, 402, 'any adjustment.', { size: 10 }));
+  return svg(360, 424, 'The rental form in five parts: 1 customer area, shaded; 2 shop area with Boot ID, DIN, Ski ID, Issued By and Helmet number; 3 one skier type; 4 the chart, read in the column of the boot group; 5 signatures, and the warning not to adjust the bindings', parts);
 }
 
 export const FIGS = {
   bindingOverview, toePiece, heelPiece, brake, afd,
   bslMeasure, indicatorWindow, forwardPressure,
-  soleNorms, releaseModes, inspectionRange,
+  soleNorms, releaseModes, inspectionRange, shopForm,
 };

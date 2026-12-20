@@ -1,16 +1,17 @@
 // LOOK / Rossignol Group Binding Adjustment Chart 2026/27 (manual p.71),
 // transcribed from the photo and checked with zoomed crops.
 // Each `ind` array holds the indicator value for sole-length columns 1..8 (null = empty box).
+// `shop` is the boot group printed over the same column on the Cascade Mountain rental form (photo 86).
 
 export const COLS = [
-  { n: 1, label: '≤ 230', min: -Infinity, max: 230 },
-  { n: 2, label: '231–250', min: 231, max: 250 },
-  { n: 3, label: '251–270', min: 251, max: 270 },
-  { n: 4, label: '271–290', min: 271, max: 290 },
-  { n: 5, label: '291–310', min: 291, max: 310 },
-  { n: 6, label: '311–330', min: 311, max: 330 },
-  { n: 7, label: '331–350', min: 331, max: 350 },
-  { n: 8, label: '≥ 351', min: 351, max: Infinity },
+  { n: 1, label: '≤ 230', min: -Infinity, max: 230, shop: 'CJ 10-12' },
+  { n: 2, label: '231–250', min: 231, max: 250, shop: 'CJ 13-2' },
+  { n: 3, label: '251–270', min: 251, max: 270, shop: 'CJ 3-4' },
+  { n: 4, label: '271–290', min: 271, max: 290, shop: 'PINK CJ 5-6' },
+  { n: 5, label: '291–310', min: 291, max: 310, shop: 'CJ 7-8' },
+  { n: 6, label: '311–330', min: 311, max: 330, shop: 'RED' },
+  { n: 7, label: '331–350', min: 331, max: 350, shop: 'BLK' },
+  { n: 8, label: '≥ 351', min: 351, max: Infinity, shop: 'WHT' },
 ];
 
 const _ = null;

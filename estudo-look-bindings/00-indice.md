@@ -121,6 +121,12 @@ Transcrição detalhada: a fazer, lendo as fotos salvas aqui.
 |---|---|---|
 | 85 | 29 | **Race Assembly and Adjustment — fotos A a H** (montagem da fixação de corrida SPX): A bico visto de cima; B e C chave de fenda no bico; D calcanhar sendo colocado; E calcanhar SPX; F chave de fenda no calcanhar; G e H detalhes do calcanhar. Sombra da mão no lado direito, mas as oito fotos dão para ver. |
 
+## Ficha da loja — foto 86 (não é página do manual)
+
+| Foto | Pág. | Conteúdo |
+|---|---|---|
+| 86 | — | **Ficha de aluguel da Cascade Mountain (Rental Reissue)**, em branco: área do cliente (sombreada), área da loja (Boot ID#, DIN, Ski ID#, Issued By, Helmet #), Tipo I/II/III, tabela para circular peso e altura com as colunas de bota CJ 10-12 a WHT, assinaturas e o aviso para não mexer nas fixações. A tabela é igual à da p.71, casa por casa. Transcrição completa: `transcricao/formulario-cascade.md`. |
+
 ## Páginas que ainda faltam (depois do lote 5)
 
 - p.1 (capa)

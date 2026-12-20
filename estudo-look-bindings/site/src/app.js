@@ -6,6 +6,7 @@ import { CHAPTERS } from './content/chapters.js';
 import { COLS, ROWS } from './content/chart.js';
 import { FIGS } from './figures.js';
 import { computeSetting } from './lib/release.js';
+import { calcInput } from './lib/calcinput.js';
 import { scoreExam } from './lib/quiz.js';
 import { newCard, review } from './lib/srs.js';
 import { store } from './lib/store.js';
@@ -67,6 +68,14 @@ const head = (title, en, x, kicker = '') => `<header class="vhead band"><div cla
 
 // ---------- progress (browser, plus the person's Claude account when available) ----------
 let progress = P.mergeProgress(store.get('progress', null), null);
+// A random name for this device, so drills done offline on two devices add up after a sync.
+const DEVICE = (() => {
+  const d = store.get('device', null);
+  if (typeof d === 'string' && /^[a-z0-9]{4,16}$/.test(d)) return d;
+  const id = Math.random().toString(36).slice(2, 10) || 'device';
+  store.set('device', id);
+  return id;
+})();
 const sync = { ref: null, ready: false, writing: false, again: false, timer: 0 };
 
 function save() {
@@ -356,15 +365,6 @@ function readCalc() {
   return { wu: val('wu'), w: val('w'), hu: val('hu'), ft: val('ft'), inch: val('inch'), cm: val('cm'), age: val('age'), pref: val('pref'), bsl: val('bsl') };
 }
 
-function calcInput(s) {
-  const n = v => (String(v).trim() === '' ? NaN : Number(v));
-  const input = { age: n(s.age), pref: s.pref, bsl: n(s.bsl) };
-  if (s.wu === 'kg') input.kg = n(s.w); else input.lb = n(s.w);
-  if (s.hu === 'cm') { if (Number.isFinite(n(s.cm)) && n(s.cm) > 0) input.cm = n(s.cm); }
-  else if (Number.isFinite(n(s.ft)) && n(s.ft) > 0) input.inches = n(s.ft) * 12 + (Number.isFinite(n(s.inch)) ? n(s.inch) : 0);
-  return input;
-}
-
 const lbLabel = ([a, b]) => (b === Infinity ? `≥ ${a}` : `${a}–${b}`);
 
 function chartTable(r) {
@@ -380,8 +380,9 @@ function chartTable(r) {
     const cls = [v == null ? 'empty' : '', n === colOn ? 'col-on' : '', hit && hit.col === n ? 'hit' : '', hit && hit.shifted && hit.wantedCol === n ? 'wanted' : ''].filter(Boolean).join(' ');
     return `<td${cls ? ` class="${cls}"` : ''}>${v == null ? '<span class="sr">empty</span>' : v}</td>`;
   };
-  return `<table class="chart"><thead><tr><th rowspan="2" class="code" scope="col">Code</th><th rowspan="2" scope="col">Weight (lb)</th><th rowspan="2" scope="col">Height</th><th colspan="8" scope="colgroup">Boot sole length (mm)</th><th colspan="2" scope="colgroup">Torque (Nm)</th></tr>
-    <tr>${COLS.map(c => `<th scope="col"${c.n === colOn ? ' class="col-on"' : ''}>${esc(c.label)}</th>`).join('')}<th scope="col">Twist</th><th scope="col">Forward lean</th></tr></thead>
+  return `<table class="chart"><thead><tr><th rowspan="3" class="code" scope="col">Code</th><th rowspan="3" scope="col">Weight (lb)</th><th rowspan="3" scope="col">Height</th><th colspan="8" scope="colgroup">Boot sole length (mm) / boot on the shop form</th><th colspan="2" scope="colgroup">Torque (Nm)</th></tr>
+    <tr>${COLS.map(c => `<th scope="col"${c.n === colOn ? ' class="col-on"' : ''}>${esc(c.label)}</th>`).join('')}<th rowspan="2" scope="col">Twist</th><th rowspan="2" scope="col">Forward lean</th></tr>
+    <tr class="shop">${COLS.map(c => `<th scope="col"${c.n === colOn ? ' class="col-on"' : ''}>${esc(c.shop)}</th>`).join('')}</tr></thead>
     <tbody>${ROWS.map(row => {
       const on = hits.has(row.code);
       const wSrc = r && r.ok && r.weightCode === row.code;
@@ -394,7 +395,8 @@ const scalePct = v => ((v - 0.5) / 12) * 100;
 function scale(values) {
   return `<div class="scale" aria-hidden="true"><span class="track"></span>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(v => `<span class="tick" style="left:${scalePct(v)}%">${v}</span>`).join('')}${values.map(v => `<span class="needle" style="left:${scalePct(v)}%"></span>`).join('')}</div>`;
 }
-const range = x => (x ? `${x[0]}–${x[1]}` : 'Check the manual, p.71');
+// Code A has only one torque row above it: its in-use range is not printed on the chart.
+const range = x => (x ? `${x[0]}–${x[1]}` : 'Not printed (p.71)');
 
 function calcOut(r) {
   if (!r.ok) {
@@ -404,7 +406,7 @@ function calcOut(r) {
   const fwdSrc = r.split ? r.split.heel : r;
   const read = r.split
     ? `<div class="window"><span>Toe piece · code ${r.split.toe.code}</span><b>${r.split.toe.indicator.value}</b><small>twist</small></div><div class="window"><span>Heel piece · code ${r.split.heel.code}</span><b>${r.split.heel.indicator.value}</b><small>forward lean</small></div>`
-    : `<div class="window"><span>Skier code</span><b>${r.finalCode}</b><small>column ${r.col.n} · ${esc(r.col.label)} mm</small></div><div class="window"><span>Indicator value</span><b>${r.indicator.value}</b><small>toe and heel</small></div>`;
+    : `<div class="window"><span>Skier code</span><b>${r.finalCode}</b><small><span>column ${r.col.n}</span><span>${esc(r.col.label)} mm</span><span>${esc(r.col.shop)}</span></small></div><div class="window"><span>Indicator value</span><b>${r.indicator.value}</b><small>toe and heel</small></div>`;
   const needles = r.split ? [r.split.toe.indicator.value, r.split.heel.indicator.value] : [r.indicator.value];
   return `<div class="readout">${read}</div>${scale(needles)}
     <table class="tq"><thead><tr><th scope="col">Torque (Nm)</th><th scope="col">Reference</th><th scope="col">Inspection</th><th scope="col">In-use</th></tr></thead>
@@ -412,7 +414,9 @@ function calcOut(r) {
     <tr><th scope="row">Forward lean</th><td>${fwdSrc.fwd}</td><td>${range(fwdSrc.inspection.fwd)}</td><td>${range(fwdSrc.inUse.fwd)}</td></tr></tbody></table>
     <h3>The five steps</h3>
     <ol class="steps">${r.steps.map(s => `<li class="scope"><p>${esc(s.en)}</p>${ptText(s)}<div class="tools">${ptBtn()}</div></li>`).join('')}</ol>
-    <figure class="figbox scope">${FIGS.inspectionRange(r.finalCode)}<figcaption>Inspection range: one row above and below the reference. In-use range: two rows.${ptText({ pt: 'Faixa de inspeção: uma linha acima e abaixo da referência. Faixa em uso: duas linhas.', es: 'Rango de inspección: una fila arriba y una abajo de la referencia. Rango en uso: dos filas.' })}${tools()}</figcaption></figure>`;
+    <figure class="figbox scope">${r.split
+      ? FIGS.inspectionRange(r.split.toe.code, `Toe piece (twist): Skier Code ${r.split.toe.code}`) + FIGS.inspectionRange(r.split.heel.code, `Heel piece (forward lean): Skier Code ${r.split.heel.code}`)
+      : FIGS.inspectionRange(r.finalCode, `Your skier: Skier Code ${r.finalCode}`)}<figcaption>Inspection range: one row above and below the reference. In-use range: two rows.${ptText({ pt: 'Faixa de inspeção: uma linha acima e abaixo da referência. Faixa em uso: duas linhas.', es: 'Rango de inspección: una fila arriba y una abajo de la referencia. Rango en uso: dos filas.' })}${tools()}</figcaption></figure>`;
 }
 
 function updateCalc() {
@@ -610,7 +614,7 @@ function pickDrill(k) {
   drill.picked = k;
   const { d } = drill;
   const ok = d.options[k] === d.answer;
-  progress = P.recordDrill(progress, ok, Date.now());
+  progress = P.recordDrill(progress, ok, Date.now(), DEVICE);
   save();
   $$('#drill .opt').forEach((b, j) => {
     b.disabled = true;
@@ -791,6 +795,7 @@ document.addEventListener('click', e => {
     if (a === 'clear') setCalc({ w: '', ft: '', inch: '', cm: '', age: '', bsl: '' });
     main.innerHTML = calc();
     updateCalc();
+    $(`[data-calc-act="${a}"]`)?.focus();
   }
 });
 

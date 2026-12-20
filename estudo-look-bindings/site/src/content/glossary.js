@@ -83,4 +83,12 @@ export const GLOSSARY = [
   t('Pozidrive', 'chave Pozidrive', 'Cross-head screwdriver type; LOOK uses #3 for binding screws.', 'Tipo de chave em cruz; a LOOK usa a nº 3 nos parafusos.'),
   t('Torx', 'chave Torx', 'Star-shaped screwdriver (T20, T25...).', 'Chave em forma de estrela (T20, T25...).'),
   t('heel cup', 'concha do calcanhar', 'The part of the heel piece that wraps the back of the boot.', 'A parte do calcanhar que abraça a traseira da bota.'),
+  // Words from the shop's rental form (Cascade Mountain Rental Reissue)
+  t('DIN', 'DIN (valor do indicador)', 'Shop word for the indicator value: the number set on the binding scale. The rental form has a DIN box.', 'Palavra da loja para o valor do indicador: o número regulado na escala da fixação. A ficha de aluguel tem um quadro DIN.'),
+  t('reissue', 'reemissão (entregar de novo)', 'To give out again. The rental form of your shop is called Rental Reissue.', 'Entregar de novo. A ficha de aluguel da sua loja se chama Rental Reissue.'),
+  t('retention', 'retenção', 'How well the binding holds the boot while skiing. Higher settings hold more.', 'O quanto a fixação segura a bota enquanto a pessoa esquia. Valores mais altos seguram mais.'),
+  t('releasability', 'facilidade de soltar', 'How easily the binding lets the boot go in a fall. Lower settings release more easily.', 'A facilidade com que a fixação solta a bota numa queda. Valores mais baixos soltam mais fácil.'),
+  t('inadvertent release', 'soltura sem querer', 'The binding lets the boot go when it should not, for example while skiing normally. More likely with lower settings (Type I).', 'A fixação solta a bota quando não devia, por exemplo esquiando normal. Acontece mais com valores mais baixos (Tipo I).'),
+  t('renter', 'locatário (quem aluga)', 'The customer who rents the equipment.', 'O cliente que aluga o equipamento.'),
+  t('stance', 'base (posição no snowboard)', 'How a snowboarder stands on the board: which foot is in front and the binding angles. Written on the form for board rentals.', 'Como o snowboarder fica na prancha: qual pé vai na frente e os ângulos das fixações. Vai na ficha no aluguel de snowboard.'),
 ];

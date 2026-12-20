@@ -76,7 +76,7 @@ check('calculator indicator 3', windows[1] === '3', windows.join(','));
 check('calculator torque 31 Nm', (await page.textContent('.tq tbody tr td')) === '31');
 const hit = await page.$$eval('.chart .hit', els => els.map(e => [e.closest('tr').querySelector('.code').textContent, e.textContent]));
 check('chart lights the H row at value 3', hit.length === 1 && hit[0][0] === 'H' && hit[0][1] === '3', JSON.stringify(hit));
-check('chart lights column 4', (await page.$$eval('.chart thead .col-on', els => els.map(e => e.textContent))).join() === '271–290');
+check('chart lights column 4', (await page.$$eval('.chart thead .col-on', els => els.map(e => e.textContent))).join() === '271–290,PINK CJ 5-6');
 // height: only the boxes of the chosen unit show, wide enough to read the number
 check('ft/in chosen: the cm box is hidden', (await page.isVisible('#ft')) && !(await page.isVisible('#cm')));
 const ftWidth = await page.$eval('#ft', e => e.clientWidth);
@@ -142,6 +142,37 @@ for (const h of ['#home', '#learn', '#learn-anatomy', '#learn-release-chart', '#
   const w = await width(page);
   check(`no sideways scroll on ${h}`, w <= 390, `${w}px`);
 }
+
+// calculator details: keyboard focus, shop boot groups, code A, -I drawings, height typed in inches only
+await go(page, '#calc');
+await page.click('[data-calc-act="example"]');
+check('focus stays on Manual example', await page.evaluate(() => document.activeElement?.dataset.calcAct === 'example'));
+check('readout shows the shop boot group', /PINK CJ 5-6/.test(await page.textContent('#cout .readout')), await page.textContent('#cout .readout'));
+check('chart shows the shop boot groups', (await page.$$eval('#chart thead th', ths => ths.map(t => t.textContent.trim()))).includes('RED'));
+await page.fill('#w', '25');
+await page.fill('#bsl', '220');
+check('code A: in-use range not printed', /Not printed/.test(await page.textContent('#cout .tq')), await page.textContent('#cout .tq'));
+check('code A: drawing still shows', /not printed on the chart/.test(await page.textContent('#cout figure')));
+await page.click('[data-calc-act="example"]');
+await page.check('input[name="pref"][value="-I"]');
+check('-I: one drawing for the toe piece and one for the heel piece', (await page.$$('#cout figure svg')).length === 2);
+await page.click('[data-calc-act="example"]');
+await page.fill('#ft', '');
+await page.fill('#inch', '70');
+check('height typed only in inches is used', /height 70 in/.test(await page.textContent('#cout .steps li')), await page.textContent('#cout .steps li'));
+await page.click('[data-calc-act="example"]');
+
+// the shop's rental form lesson: the drawing, the column table, and the quick check on the form example
+await go(page, '#learn-shop-form');
+check('shop form lesson opens', (await page.textContent('h1')) === "Your shop's rental form (Cascade Mountain)", await page.textContent('h1'));
+check('shop form drawing', /Check ONE/.test(await page.textContent('.lesson .figbox svg')));
+check('shop form column table', /PINK CJ 5-6/.test(await page.textContent('.lesson')) && /271–290/.test(await page.textContent('.lesson')));
+const sq = await page.$('.checks .q');
+await (await sq.$('.opt[data-check="1"]')).click();
+check('shop form check: Type III on the form example gives DIN 6', Boolean(await sq.$('.verdict.ok')));
+const sw = await width(page);
+check('no sideways scroll on #learn-shop-form', sw <= 390, `${sw}px`);
+await page.screenshot({ path: `${shots}/shop-form.png` });
 
 // Spanish help: pick Español on Home; every help text follows, and the choice is kept
 await go(page, '#home');

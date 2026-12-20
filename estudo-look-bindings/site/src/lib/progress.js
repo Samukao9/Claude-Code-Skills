@@ -3,7 +3,7 @@
 const obj = x => (x && typeof x === 'object' && !Array.isArray(x) ? x : {});
 const num = x => (Number.isFinite(x) ? x : 0);
 
-export const emptyProgress = () => ({ v: 1, lessons: {}, cards: {}, exams: {}, drills: { right: 0, total: 0 }, lastLesson: null, at: 0 });
+export const emptyProgress = () => ({ v: 1, lessons: {}, cards: {}, exams: {}, drills: { right: 0, total: 0, by: {} }, lastLesson: null, at: 0 });
 
 export const hasProgress = p => Object.keys(p.lessons).length > 0 || Object.keys(p.cards).length > 0
   || Object.keys(p.exams).length > 0 || p.drills.total > 0;
@@ -37,8 +37,27 @@ export function recordCard(p, card, now) {
   return { ...p, cards: { ...p.cards, [card.id]: { box: card.box, due: card.due, at: now } }, at: now };
 }
 
-export function recordDrill(p, ok, now) {
-  return { ...p, drills: { right: p.drills.right + (ok ? 1 : 0), total: p.drills.total + 1 }, at: now };
+// Drills are counted per device, so drills done offline on two devices add up after a sync.
+// Counts saved before devices were tracked are kept under "before".
+function drillsBy(d) {
+  const o = obj(d);
+  const by = {};
+  for (const [k, v] of Object.entries(obj(o.by))) by[k] = { right: num(obj(v).right), total: num(obj(v).total) };
+  if (!Object.keys(by).length && num(o.total) > 0) by.before = { right: num(o.right), total: num(o.total) };
+  return by;
+}
+function sumDrills(by) {
+  let right = 0;
+  let total = 0;
+  for (const d of Object.values(by)) { right += d.right; total += d.total; }
+  return { right, total, by };
+}
+
+export function recordDrill(p, ok, now, device = 'here') {
+  const by = drillsBy(p.drills);
+  const d = by[device] || { right: 0, total: 0 };
+  by[device] = { right: d.right + (ok ? 1 : 0), total: d.total + 1 };
+  return { ...p, drills: sumDrills(by), at: now };
 }
 
 export const setLastLesson = (p, id, now) => ({ ...p, lastLesson: { id, at: now }, at: now });
@@ -64,7 +83,7 @@ function normalize(x) {
   const ll = obj(p.lastLesson);
   return {
     ...e, lessons, cards, exams,
-    drills: { right: num(d.right), total: num(d.total) },
+    drills: sumDrills(drillsBy(d)),
     lastLesson: typeof ll.id === 'string' ? { id: ll.id, at: num(ll.at) } : null,
     at: num(p.at),
   };
@@ -89,10 +108,12 @@ export function mergeProgress(a, b) {
     const e2 = y.exams[id] || {};
     exams[id] = { last: later(e1.last, e2.last), best: better(e1.best, e2.best) };
   }
-  const dx = x.drills;
-  const dy = y.drills;
-  const drills = dx.total !== dy.total ? (dx.total > dy.total ? dx : dy) : (dx.right >= dy.right ? dx : dy);
-  return { v: 1, lessons, cards, exams, drills: { ...drills }, lastLesson: later(x.lastLesson, y.lastLesson), at: Math.max(x.at, y.at) };
+  const by = { ...x.drills.by };
+  for (const [k, v] of Object.entries(y.drills.by)) {
+    const u = by[k];
+    by[k] = !u || v.total > u.total || (v.total === u.total && v.right > u.right) ? v : u;
+  }
+  return { v: 1, lessons, cards, exams, drills: sumDrills(by), lastLesson: later(x.lastLesson, y.lastLesson), at: Math.max(x.at, y.at) };
 }
 
 export function lessonDone(lesson, p) {
