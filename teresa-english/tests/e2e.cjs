@@ -21,12 +21,13 @@ const FAKE = ({ docs, reply, slow = 0 }) => {
   window.__spoken = [];
   SpeechSynthesis.prototype.speak = u => { window.__spoken.push(u.text); setTimeout(() => u.onend?.(), 5); };
   const snap = (id, d) => ({ id, exists: !!d, data: () => d });
+  const reach = () => { if (!navigator.onLine) throw Object.assign(new Error('no network'), { code: 'unavailable' }); };
   window.__docs = docs;
   const kinds = {
     user: { id: async () => 'u1' },
     db: {
-      collection: () => ({ get: async () => (await new Promise(ok => setTimeout(ok, slow)), { metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
-      doc: p => { const id = p.split('/').pop(); return { get: async () => snap(id, window.__docs[id]), set: async d => { window.__docs[id] = d; } }; },
+      collection: () => ({ get: async () => (reach(), await new Promise(ok => setTimeout(ok, slow)), { metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
+      doc: p => { const id = p.split('/').pop(); return { get: async () => snap(id, window.__docs[id]), set: async d => { reach(); window.__docs[id] = d; } }; },
     },
     sample: Object.assign(async (input, opts) => {
       window.__asked = [...(window.__asked ?? []), input];
@@ -448,6 +449,62 @@ async function run() {
       await quick.waitForSelector('.stage .act');
       assert.equal(await unitNow(quick), 'g003');
     },
+    async 'the network drops in the middle of a lesson: it goes on, and what was done goes out when the network is back'() {
+      const page = await screen({ claude: {} });
+      const says = text => page.waitForFunction(t => document.getElementById('sync').textContent === t, text);
+      await page.go('aula');
+      await says('Salvo e sincronizado');
+      await page.context().setOffline(true);
+      await answer(page, await current(page));
+      await forward(page);
+      await says('Salvo neste aparelho, sem sincronizar');
+      const { i } = await current(page);
+      assert.equal(i, 2);
+      assert.equal(await page.evaluate(() => /g001:t0/.test(window.__docs.g001?.json ?? '')), false);
+      await page.context().setOffline(false);
+      await says('Salvo e sincronizado');
+      assert.equal(await page.evaluate(() => /g001:t0/.test(window.__docs.g001.json)), true);
+      assert.equal((await current(page)).i, i, 'the lesson stays where it was');
+    },
+    async 'a microphone that is refused leaves a note in its place, and the activity goes on without it'() {
+      const page = await screen();
+      await page.addInitScript(() => { window.SpeechRecognition = window.webkitSpeechRecognition = class { start() { setTimeout(() => { this.onerror({ error: 'not-allowed' }); this.onend(); }, 5); } stop() {} }; });
+      await page.go('aula');
+      await toStep(page, 'Shadowing');
+      const stage = page.locator('.stage'), note = stage.getByText('Sem microfone nesta página: repita em voz alta e compare de ouvido.');
+      await press(page, 'Falar e ver o que ele entendeu');
+      await page.waitForFunction(() => /não está liberado/.test(document.getElementById('toast').textContent));
+      assert.ok(!/digit/.test(await page.locator('#toast').textContent()), 'there is nothing to type here');
+      await press(page, 'Gravar e comparar');
+      await note.waitFor();
+      assert.equal(await stage.getByRole('button', { name: /Falar e ver|Gravar/ }).count(), 0);
+      await press(page, 'Sim, junto com o modelo');
+      await forward(page);
+      await note.waitFor();
+      await toStep(page, 'Reading');
+      await page.waitForSelector('.stage .act');
+      assert.equal(await stage.getByRole('button', { name: 'Ler em voz alta' }).count(), 0);
+      await toStep(page, 'Writing');
+      await page.locator('.stage textarea').first().fill("I'm new here.");
+    },
+    async 'Escape closes one thing at a time, the word card before the pane, and only an idle one is left for the voice to stop'() {
+      const page = await screen({ width: 1440, claude: { reply: { text: 'Because age uses be.' } } });
+      const open = async () => [await page.locator('.lookup').count(), await page.locator('.side').count()];
+      await page.go('aula');
+      await page.evaluate(() => { window.__left = []; addEventListener('keydown', e => { if (e.key === 'Escape') window.__left.push(!e.defaultPrevented); }); });
+      await toStep(page, 'Reading');
+      await page.locator('.cmd textarea').fill('Why not have?');
+      await page.locator('.cmd textarea').press('Enter');
+      await page.waitForSelector('.side .bubble');
+      await page.locator('.stage .text p').first().click({ position: { x: 30, y: 12 } });
+      assert.deepEqual(await open(), [1, 1]);
+      await page.keyboard.press('Escape');
+      assert.deepEqual(await open(), [0, 1]);
+      await page.keyboard.press('Escape');
+      assert.deepEqual(await open(), [0, 0]);
+      await page.keyboard.press('Escape');
+      assert.deepEqual(await page.evaluate(() => window.__left), [false, false, true]);
+    },
     async 'a damaged document in the database does not keep the app from opening'() {
       const page = await screen({ claude: { docs: { main: { json: '{"errors":5,"pos":7}' } } } });
       await page.go('aula');
@@ -558,6 +615,12 @@ async function run() {
           });
           seen.push(...bad.map(b => `${r} ${width}: ${b}`));
         }
+        const notice = await page.evaluate(async () => {
+          (await import('/js/ui/dom.js')).toast('O microfone não está liberado nesta página. Para usar, libere-o nas permissões e recarregue.');
+          const { left, right } = document.getElementById('toast').getBoundingClientRect();
+          return [left, innerWidth - right, right - left].map(Math.round);
+        });
+        if (Math.min(notice[0], notice[1]) < 0 || notice[2] < Math.min(width - 40, 500)) seen.push(`notice ${width}: ${notice[2]}px`);
       }));
       assert.deepEqual(seen, []);
     },
@@ -572,6 +635,22 @@ async function run() {
     for (let k = 0; k < 90 && await page.locator('.act-head h2').textContent() !== label; k++) { await page.getByRole('button', { name: 'Pular por enquanto' }).click(); await page.waitForTimeout(10); }
     assert.equal(await page.locator('.act-head h2').textContent(), label);
   }
+  if (PDFJS) cases['a file that is not the book of the unit is explained where it was chosen, and the right one opens after it'] = async () => {
+    const page = await screen(), paper = await (await browser.newContext()).newPage();
+    const pdf = async pages => { await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`); return { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() }; };
+    await page.go('aula');
+    await toStep(page, 'PDF Exercises');
+    const choose = file => page.locator('input[type=file]').setInputFiles(file), told = text => page.locator('.drop [role=status]', { hasText: text }).waitFor();
+    await choose(await pdf(1));
+    await told('Este PDF tem 1 página e não corresponde a nenhum dos livros da pista');
+    await choose({ name: 'photo.pdf', mimeType: 'application/pdf', buffer: Buffer.from('not a book') });
+    await told('Não consegui ler este arquivo.');
+    await choose(await pdf(319));
+    await told('Este é o Basic Grammar in Use, que ficou guardado para as atividades dele. Aqui é o Essential Grammar in Use.');
+    await choose(await pdf(299));
+    await drawn(page);
+    assert.equal(await page.locator('.drop').count(), 0);
+  };
   if (process.env.TERESA_BOOKS && PDFJS) cases['the real book: appendix and additional exercises come with the unit, and Claude gets the exercise and the key'] = async () => {
     const page = await screen({ claude: { reply: { images: 5, text: JSON.stringify({ items: [{ n: 3, ok: true, note: '' }, { n: 4, ok: false, note: 'Olhe o sujeito: é plural.' }], unreadable: [] }) } } });
     await bookAt(page, 'g005', 'essential.pdf', 'Apêndice 5, ortografia');

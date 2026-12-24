@@ -5,7 +5,7 @@ import { audioBar, readingBox } from './question.js';
 import { diffWords, tokens } from '../core/check.js';
 import { annotate, chunk } from '../core/phonetics.js';
 import { lookup, ipaOf } from '../data.js';
-import { stop } from '../voice.js';
+import { stop, canListen, canRecord } from '../voice.js';
 
 /** The learner decides how it went. The app never grades an accent. */
 function selfMark(env, { ask = 'Como saiu?', yes = 'Saiu como eu queria', no = 'Preciso praticar mais' } = {}) {
@@ -27,11 +27,13 @@ function heardAs(target, heard) {
     h('p', { class: 'small muted' }, 'Isto mostra o que o programa entendeu. Não é uma nota da sua pronúncia: sotaque, ruído e microfone também contam.'));
 }
 
-function speakAndCheck(target, env) {
-  const out = h('div', { 'aria-live': 'polite' });
-  const mic = micButton({ label: 'Falar e ver o que ele entendeu', onText() {}, onEnd: (heard, code) => { if (!code) out.replaceChildren(heardAs(target, heard)); } });
-  const rec = compare(target);
-  return [h('div', { class: 'row' }, mic, rec), !mic && !rec && h('p', { class: 'muted' }, 'Sem microfone nesta página: repita em voz alta e compare de ouvido.'), out];
+/** Talking and recording. Where there is no microphone, or the learner refuses it, a note takes the place of the buttons. */
+function speakAndCheck(target) {
+  const out = h('div', { 'aria-live': 'polite' }), note = h('p', { class: 'muted' }, 'Sem microfone nesta página: repita em voz alta e compare de ouvido.');
+  const look = () => { note.hidden = canListen() || canRecord(); };
+  const mic = micButton({ label: 'Falar e ver o que ele entendeu', onText() {}, onEnd: (heard, code) => { look(); if (!code) out.replaceChildren(heardAs(target, heard)); } });
+  look();
+  return [h('div', { class: 'row' }, mic, compare(target, { onRefused: look })), note, out];
 }
 
 export function say(a, env) {
@@ -41,7 +43,7 @@ export function say(a, env) {
     entry?.syl > 1 && h('p', { class: 'muted' }, `${entry.syl} sílabas, a forte é a ${entry.strong}ª.`),
     !a.single && speechNotes(a.text),
     noVoice() ? h('p', { class: 'muted small' }, 'Este navegador não tem voz em inglês. Use a transcrição fonética como guia.') : h('div', { class: 'row' }, hear(a.text, { kind: 'main' }), hearSlow(a.text)),
-    speakAndCheck(a.text, env), selfMark(env));
+    speakAndCheck(a.text), selfMark(env));
 }
 
 export function pair(a, env) {
@@ -74,7 +76,7 @@ export function shadow(a, env) {
     speechNotes(a.text),
     noVoice() ? h('p', { class: 'muted small' }, 'Este navegador não tem voz em inglês. Leia em voz alta seguindo as marcas.')
       : h('div', { class: 'row' }, hearSlow(a.text, { label: 'Frase inteira, devagar' }), hear(a.text, { label: 'Velocidade natural', kind: 'main', rate: 1.05 })),
-    speakAndCheck(a.text, env), selfMark(env, { ask: 'Você já consegue acompanhar na velocidade natural?', yes: 'Sim, junto com o modelo', no: 'Ainda tropeço' }));
+    speakAndCheck(a.text), selfMark(env, { ask: 'Você já consegue acompanhar na velocidade natural?', yes: 'Sim, junto com o modelo', no: 'Ainda tropeço' }));
 }
 
 export function readaloud(a, env) {

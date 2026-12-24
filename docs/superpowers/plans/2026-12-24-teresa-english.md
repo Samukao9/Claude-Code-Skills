@@ -44,7 +44,7 @@
 - [x] **1. Mapas dos livros.** `content/books/{ess,bas,int,azar}.json`: página, faixa vertical e recorte do gabarito de cada exercício.
 - [x] **2. Motor.** `checkAnswer`, `startAttempt/submit/askHint/reveal/evidence`, `touch/queue`, `record/mastery/registerText/parseRegister/mergeStates`, `buildStep/fromItem/extraPractice`, `annotate/chunk`.
 - [x] **3. Build.** `node tools/build.mjs` falha com arquivo e linha na primeira regra quebrada.
-- [x] **4. Estado.** `createStore({storage, now, wait})` → `{get, update(fn), subscribe, connect(remote), sync, flush, exportText, importText}`. Testes: sobrevive a `localStorage` ausente; `connect` junta e não apaga; gravação remota uma por vez, com intervalo.
+- [x] **4. Estado.** `createStore({storage, now, wait, retry, bring})` → `{get, update(fn), subscribe, connect(remote), sync, flush, exportText, importText}`. Testes: sobrevive a `localStorage` ausente; `connect` junta e não apaga; gravação remota uma por vez, com intervalo; a que falha é repetida sozinha, com pausas cada vez maiores.
 - [x] **5. IA.** `prompts.js`: `correctionPrompt`, `judgePrompt`, `rolePrompt`, `bookPrompt`, `chatPrompt` e `readCorrection`, `readJudge`, `readBook`. Testes: resposta fora do formato vira erro tratável; texto do aluno entra como dado delimitado.
 - [x] **6. Voz e livro.** `voice.js`: `speak(lines, {rate})`, `stop`, `listen({onPartial})`, `record`. `book.js`: `open(file)`, `renderCrop(book, page, y0, y1)`.
 - [x] **7. Interface.** Mapa, aula com os tipos `question, open, info, transcript, role, say, pair, shadow, readaloud, book`, barra de comandos, conversa lateral, progresso, caderno, ajustes.
@@ -62,3 +62,4 @@
 - Erros e pendências saíram do documento principal e foram para o documento de cada unidade. Um curso inteiro num documento só passaria do limite do banco.
 - A revisão de código achou problemas de ordem de chegada: resposta do Claude depois da troca de atividade, clique duplo em Continuar, aparelho novo que abria antes do banco e unidade que não carregava. Cada um tem um caso em `tests/e2e.cjs`.
 - Nove unidades do Basic (16 a 23 e 41) ficaram sem aula até a conferência final. O build passou a recusar parte de livro esquecida.
+- Aplicado ao próprio app, o critério da fase 7 do prompt mostrou cinco falhas: gravação repetida só na ação seguinte do aluno, microfone negado que deixava a atividade sem explicação, outro livro da lista aberto sem aviso, Escape que fechava duas coisas de uma vez e aviso espremido em meia tela no celular. Cada uma ganhou um teste.

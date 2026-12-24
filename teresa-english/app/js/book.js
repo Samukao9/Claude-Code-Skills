@@ -49,7 +49,7 @@ export async function openFile(file, { keep = true } = {}) {
 }
 
 export function explainBook(e, books) {
-  if (e?.code === 'unknown') return `Este PDF tem ${e.pages} páginas e não corresponde a nenhum dos livros da pista: ${Object.values(books).map(b => `${b.name} (${b.pages} páginas)`).join(', ')}.`;
+  if (e?.code === 'unknown') return `Este PDF tem ${e.pages} ${e.pages === 1 ? 'página' : 'páginas'} e não corresponde a nenhum dos livros da pista: ${Object.values(books).map(b => `${b.name} (${b.pages} páginas)`).join(', ')}.`;
   if (e?.code === 'not_pdf') return 'Não consegui ler este arquivo. Confira se é um PDF e se ele abre em outro programa.';
   return 'O leitor de PDF não carregou. Verifique a conexão e tente de novo.';
 }

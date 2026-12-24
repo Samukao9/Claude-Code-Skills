@@ -23,7 +23,7 @@ export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kin
   const show = on => { mine = on; b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); text.textContent = on ? 'Parar' : label; };
   async function run() {
     if (mine && isPlaying()) { stop(); show(false); return; }
-    const p = speak(toLines(what), { rate, onLine });
+    const p = speak(toLines(what), { rate, onLine, onWait: () => toast('Para ouvir, toque no botão de som que apareceu no canto da tela.') });
     show(true);
     try { await p; onDone?.(); } catch (e) { toast(explainVoice(e)); } finally { show(false); onLine?.(-1); }
   }
@@ -52,14 +52,14 @@ export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
 }
 
 /** Records the learner and plays the model and the recording one after the other. */
-export function compare(text) {
+export function compare(text, { onRefused } = {}) {
   if (!canRecord()) return null;
   const box = h('div', { class: 'row' });
   const idle = url => box.replaceChildren(button(url ? 'Gravar de novo' : 'Gravar e comparar', { icon: 'record', on: begin }),
     ...(url ? [hear(text, { label: 'Modelo' }), button('Minha gravação', { icon: 'play', on: () => playBack(url) })] : []));
   async function begin() {
     let live;
-    try { live = await record(); } catch (e) { if (e?.code !== 'cancelled') { toast('O microfone não está liberado nesta página.'); box.replaceChildren(); } return; }
+    try { live = await record(); } catch (e) { if (e?.code !== 'cancelled') { toast(explainListen('not_granted')); box.replaceChildren(); onRefused?.(); } return; }
     const end = button('Terminar gravação', { icon: 'stop', kind: 'live', on: live.stop });
     box.replaceChildren(end);
     end.focus();

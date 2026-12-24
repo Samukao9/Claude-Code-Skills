@@ -12,7 +12,11 @@ export function dropzone(books, { title = 'Abra o PDF do livro', only } = {}) {
   const take = async file => {
     if (!file) return;
     say.textContent = 'Abrindo o livro.';
-    try { const { name } = await openFile(file); say.textContent = ''; toast(`${name} aberto.`); } catch (e) { say.textContent = explainBook(e, books); }
+    try {
+      const { key, name } = await openFile(file), other = only && key !== only;
+      say.textContent = other ? `Este é o ${name}, que ficou guardado para as atividades dele. Aqui é o ${books[only].name}.` : '';
+      if (!other) toast(`${name} aberto.`);
+    } catch (e) { say.textContent = explainBook(e, books); }
   };
   const input = h('input', { type: 'file', accept: 'application/pdf,.pdf', class: 'visually-hidden', tabIndex: -1, 'aria-hidden': 'true', on: { change: e => take(e.target.files[0]) } });
   const box = h('div', { class: 'drop' }, h('h3', {}, title),

@@ -23,4 +23,4 @@ export function showWord(word, event, context, { onKeep, onAsk }) {
   card.style.top = `${event.pageY + 18}px`;
 }
 document.addEventListener('pointerdown', e => { if (card && !card.contains(e.target)) closeWord(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeWord(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && card) { e.preventDefault(); closeWord(); } });

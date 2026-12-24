@@ -99,6 +99,39 @@ test('a failed save is kept and sent again', async () => {
   assert.ok(r.docs.g001 && r.docs.main);
 });
 
+test('what could not be saved goes out by itself, without waiting for another answer', async () => {
+  const r = remote({}, { fail: 3 });
+  const s = createStore({ storage: memoryStorage(), wait: 0, retry: 4 });
+  await s.connect(r);
+  s.update(x => answer(x, 'g001', 's0'));
+  await s.flush();
+  assert.equal(s.status(), 'offline');
+  await new Promise(ok => setTimeout(ok, 120));
+  assert.equal(s.status(), 'synced');
+  assert.ok(r.docs.g001 && r.docs.main);
+  const { length } = r.writes;
+  await new Promise(ok => setTimeout(ok, 60));
+  assert.equal(r.writes.length, length, 'nothing is sent again after it worked');
+});
+
+test('a database that does not answer when the app opens is asked again, less and less often', async () => {
+  const r = remote(), load = r.load, asked = [];
+  let down = true;
+  r.load = async () => { asked.push(Date.now()); if (down) throw Object.assign(new Error('no'), { code: 'unavailable' }); return load(); };
+  const s = createStore({ storage: memoryStorage(), wait: 0, retry: 15 });
+  await s.connect(r);
+  s.update(x => answer(x, 'g001', 's0'));
+  await new Promise(ok => setTimeout(ok, 160));
+  const gaps = asked.slice(1).map((t, i) => t - asked[i]);
+  assert.ok(asked.length >= 3 && asked.length <= 6, `asked ${asked.length} times`);
+  assert.ok(gaps.at(-1) > gaps[1], `the pauses grow: ${gaps}`);
+  down = false;
+  await s.sync();
+  await new Promise(ok => setTimeout(ok, 20));
+  assert.equal(s.status(), 'synced');
+  assert.ok(r.docs.g001);
+});
+
 test('a learner who finishes the course still fits in the database, one document at a time', () => {
   const run = (letter, n) => Array.from({ length: n }, (_, i) => `${letter}${String(i + 1).padStart(3, '0')}`);
   const ids = [...run('g', 116), ...run('b', 142), ...run('k', 40), ...run('d', 32)];

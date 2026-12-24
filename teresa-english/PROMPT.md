@@ -196,9 +196,11 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - `'d` é had ou would, `'s` é is ou has, e "Yes, it's." está errado onde "Yes, it is." está certo.
 - "22" e "twenty-two" valem o mesmo. Um algarismo trocado conta como erro, mesmo que pareça só um dedo no lugar errado.
 - Os recursos da página do artifact (`claude.use`) podem demorar ou não existir. Toda espera tem limite, e o app segue sem o recurso.
+- No celular, a voz pode ficar parada até eu tocar num botão de som que a plataforma desenha no canto da tela. Me avise quando isso acontecer.
 - No aparelho novo, espere o banco antes de abrir a primeira aula, ou ela começa do zero por cima do progresso.
 - A resposta do Claude que chega depois da troca de atividade é descartada, e só um pedido fica aberto por vez.
 - O banco aceita até 256 KiB por documento e a última gravação vence: junte antes de gravar.
+- Uma gravação no banco pode falhar por um instante. O app tenta de novo sozinho, com pausas cada vez maiores, e assim que a rede volta.
 - Um documento corrompido não pode travar a abertura nem ser sobrescrito.
 - O que é apagado num aparelho deixa uma marca, ou o outro aparelho traz de volta.
 - O reconhecimento de voz só diz o que entendeu. Mostre isso e a minha gravação ao lado do modelo, sem nota de sotaque.

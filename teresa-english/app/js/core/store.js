@@ -5,6 +5,8 @@ const UNIT_KEY = /^[a-z]\d{3}(?=:)/;
 const PREFIX = 'teresa:';
 /** The database refuses these for what one document is; the others can still go. */
 const REFUSED = ['invalid_argument', 'too_large'];
+/** The longest pause between two tries when the database does not answer, in ms. */
+const SLOWEST = 300_000;
 
 /** One document for the learner and one per unit, so none of them grows past what the database accepts. */
 export function split(state) {
@@ -37,12 +39,14 @@ const encode = state => Object.fromEntries(Object.entries(split(state)).map(([k,
 const decode = docs => join(Object.fromEntries(Object.entries(docs).map(([k, v]) => [k, parse(v)]).filter(([, v]) => v)));
 
 /**
- * @param {{storage?: Storage|null, now?: () => number, wait?: number}} opts `wait`: pause before sending, in ms
+ * @param {{storage?: Storage|null, now?: () => number, wait?: number, retry?: number, bring?: (read: () => Promise<void>) => unknown}} opts
+ * `wait`: pause before sending, in ms. `retry`: pause before the first new try after a failure; it doubles each time.
+ * `bring`: runs each read that the store starts by itself, so the page can follow what came.
  */
-export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}) {
+export function createStore({ storage = null, now = Date.now, wait = 1200, retry = 15_000, bring = read => read() } = {}) {
   const listeners = new Set();
   let local = false, deeds = 0, state = newState(), kept = {};
-  let remote = null, ready = false, sent = {}, timer = 0, status = 'local', sending = null;
+  let remote = null, ready = false, sent = {}, timer = 0, tries = 0, status = 'local', sending = null;
 
   try {
     const names = parse(storage?.getItem(`${PREFIX}parts`)) ?? ['main'];
@@ -69,20 +73,25 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
   /** One answer can change several things: they are written once, right after them. */
   const keepSoon = () => { if (due) return; due = true; queueMicrotask(() => { due = false; keep(); }); };
 
+  /** Nothing goes out before the first real read: until then, each turn asks for it again. */
+  const plan = ms => { clearTimeout(timer); timer = setTimeout(() => (ready ? flush() : bring(sync)), ms); };
+  const again = () => plan(Math.min(retry * 2 ** tries++, SLOWEST));
+
   async function send() {
     const refused = {};
     setStatus('syncing');
     try {
-      for (let again = true; again;) {
-        again = false;
+      for (let more = true; more;) {
+        more = false;
         for (const [name, json] of Object.entries(encode(state))) {
           if (sent[name] === json || refused[name] === json) continue;
           try { await remote.save(name, json); sent[name] = json; } catch (e) { if (!REFUSED.includes(e?.code)) throw e; refused[name] = json; }
-          again = true;
+          more = true;
         }
       }
+      tries = 0;
       setStatus(Object.keys(refused).length ? 'offline' : 'synced');
-    } catch { setStatus('offline'); }
+    } catch { setStatus('offline'); again(); }
   }
   /** Sends what changed, one document at a time. Safe to call at any moment. */
   function flush() {
@@ -95,8 +104,8 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
   async function sync() {
     if (!remote) return;
     let answer, some;
+    try { answer = await remote.load(); } catch { setStatus('offline'); again(); return; }
     try {
-      answer = await remote.load();
       some = Object.keys(answer.parts).length > 0;
       if (some) state = mergeStates(state, decode(answer.parts));
     } catch { setStatus('offline'); return; }
@@ -105,12 +114,9 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
       keep();
       tell();
     }
-    if (answer.fresh) ready = true;
-    clearTimeout(timer);
-    if (ready) timer = setTimeout(flush, wait);
+    if (answer.fresh) { ready = true; tries = 0; }
+    if (ready) plan(wait); else again();
   }
-  /** Nothing goes out before the first real read: until then, each change asks for it again. */
-  const soon = () => { if (!remote) return; clearTimeout(timer); timer = setTimeout(ready ? flush : sync, wait); };
 
   return {
     get local() { return local; },
@@ -127,7 +133,7 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
       if (!quiet) deeds++;
       keepSoon();
       tell();
-      soon();
+      if (remote) plan(wait);
       return state;
     },
     connect(r) { remote = r; return sync(); },

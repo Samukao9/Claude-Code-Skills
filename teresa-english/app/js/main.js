@@ -22,7 +22,7 @@ const TOLD = {
 };
 const $ = id => document.getElementById(id);
 const box = (() => { try { return window.localStorage; } catch { return null; } })();
-const store = createStore({ storage: box });
+const store = createStore({ storage: box, bring: read => catchUp(read) });
 const app = { store, index: null, sounds: {}, books: {}, learner: {} };
 let remote = null, linked = null, at = '';
 
@@ -130,6 +130,7 @@ async function start(data) {
   addEventListener('hashchange', () => { if (route() !== at) draw(); });
   $('skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
   addEventListener('pagehide', () => { flushDrafts(); store.flush(); });
+  addEventListener('online', () => catchUp(() => store.sync()));
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') catchUp(() => store.sync()); else { flushDrafts(); store.flush(); } });
   initAi();
   initVoice();

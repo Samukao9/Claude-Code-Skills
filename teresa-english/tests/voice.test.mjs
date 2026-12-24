@@ -10,7 +10,11 @@ globalThis.Audio = Player;
 globalThis.SpeechRecognition = Recognition;
 globalThis.MediaRecorder = Recorder;
 Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { mediaDevices: { getUserMedia: async () => { track.on = true; return { getTracks: () => [track] }; } } } });
-const { castVoices, pickBrowserVoices, breaths, listen, record, playBack, stop } = await import('../app/js/voice.js');
+/** Claude's voice on a phone: the platform draws a sound button and nothing is heard until the learner turns it on. */
+const phone = { on: false, told: null, onSound(fn) { this.told = fn; }, turnOn() { this.on = true; this.told({ drawn: true, on: true }); this.go?.(); }, stop() {},
+  speak() { if (this.on) return Promise.resolve({ playedMs: 1 }); this.told({ drawn: true, on: false }); return new Promise(ok => { this.go = ok; }); } };
+globalThis.claude = { use: async name => (name === 'tts' ? phone : null) };
+const { castVoices, pickBrowserVoices, breaths, listen, record, playBack, stop, initVoice, speak, explainListen } = await import('../app/js/voice.js');
 
 test('people in one conversation never share a voice, and a character keeps theirs', () => {
   const a = castVoices(['Walt', 'Lucia']);
@@ -73,4 +77,24 @@ test('a long text goes to the browser voice in breaths, and nothing is lost on t
   assert.equal(parts.join(' '), text);
   assert.ok(parts.every(p => p.length <= 220));
   assert.deepEqual(breaths('Hi there.'), ['Hi there.']);
+});
+
+test('when the voice waits for the sound button of the phone, the page says so, once per wait', async () => {
+  await initVoice();
+  let waits = 0;
+  const onWait = () => waits++;
+  const first = speak('Hello.', { onWait });
+  assert.equal(waits, 1);
+  phone.turnOn();
+  await first;
+  await speak('Hello again.', { onWait });
+  assert.equal(waits, 1);
+  phone.on = false;
+  phone.told({ drawn: true, on: false });
+  assert.equal(waits, 1, 'nothing is waiting to be heard now');
+});
+
+test('a permission that was closed without an answer is not told as a failure', () => {
+  assert.match(explainListen('dismissed'), /permita/);
+  assert.notEqual(explainListen('dismissed'), explainListen('failed'));
 });

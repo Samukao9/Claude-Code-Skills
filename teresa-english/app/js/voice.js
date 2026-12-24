@@ -34,6 +34,9 @@ const synth = globalThis.speechSynthesis ?? null;
 const listeners = new Set();
 // `halt` ends whatever has the microphone or the learner's own recording playing.
 let tts = null, dictation = null, playing = false, denied = false, run = 0, halt = null;
+// On a phone the platform draws a sound button and a reading waits until the learner turns it on. `waiting` tells them, once per reading.
+let muted = false, waiting = null;
+const tellWait = () => { const tell = waiting; waiting = null; tell?.(); };
 export const prefs = { source: 'auto', rate: 1 };
 
 const setPlaying = p => { if (p !== playing) { playing = p; listeners.forEach(fn => fn(p)); } };
@@ -43,6 +46,7 @@ export const isPlaying = () => playing;
 export async function initVoice() {
   synth?.getVoices?.();
   [tts, dictation] = await Promise.all([use('tts'), use('dictation')]);
+  tts?.onSound?.(({ drawn, on }) => { muted = drawn && !on; if (muted) tellWait(); });
   listeners.forEach(fn => fn(playing));
 }
 
@@ -82,7 +86,7 @@ function speakInBrowser(lines, rate, mine, onLine) {
  * Reads lines aloud and resolves when it ends. Rejects with {code}.
  * @param {string | {text: string, who?: string}[]} what
  */
-export async function speak(what, { rate = 1, onLine } = {}) {
+export async function speak(what, { rate = 1, onLine, onWait } = {}) {
   const lines = (typeof what === 'string' ? [{ text: what }] : what).map(l => ({ who: '', ...l }));
   stop();
   const mine = ++run, pace = Math.max(0.7, Math.min(1.5, rate * prefs.rate));
@@ -91,6 +95,8 @@ export async function speak(what, { rate = 1, onLine } = {}) {
     if (voiceSource() === 'claude') {
       const cast = castVoices(lines.map(l => l.who).filter(Boolean));
       const off = onLine ? tts.onLine?.(({ line }) => mine === run && onLine(line)) : null;
+      waiting = onWait;
+      if (muted) tellWait();
       try {
         await tts.speak(lines.map(l => ({ text: l.text, language: 'en', ...(cast[l.who] && { voice: cast[l.who] }) })), { rate: pace });
         return;
@@ -98,7 +104,7 @@ export async function speak(what, { rate = 1, onLine } = {}) {
         if (mine !== run || e?.code === 'viewer_stopped' || e?.code === 'stopped') return;
         if (e?.code === 'not_granted') { denied = true; throw e; }
         if (!synth) throw e;
-      } finally { if (typeof off === 'function') off(); }
+      } finally { if (mine === run) waiting = null; if (typeof off === 'function') off(); }
     }
     if (!synth || denied) throw { code: denied ? 'not_granted' : 'no_voice' };
     await speakInBrowser(lines, pace, mine, onLine);
@@ -153,8 +159,9 @@ export function listen({ onText, onEnd }) {
   return { stop: session };
 }
 
-export const explainListen = code => (code === 'not_granted' ? 'O microfone não está liberado nesta página. Você pode digitar.'
-  : code === 'silent' ? 'Não ouvi nada. Tente de novo, mais perto do microfone.' : code ? 'O reconhecimento de voz falhou. Tente de novo ou digite.' : '');
+export const explainListen = code => (code === 'not_granted' ? 'O microfone não está liberado nesta página. Para usar, libere-o nas permissões e recarregue.'
+  : code === 'dismissed' ? 'O microfone ainda não foi liberado. Toque de novo e permita.'
+  : code === 'silent' ? 'Não ouvi nada. Tente de novo, mais perto do microfone.' : code ? 'O reconhecimento de voz falhou. Tente de novo.' : '');
 
 let noMic = false, tape = '';
 export const canRecord = () => !noMic && !!(globalThis.navigator?.mediaDevices?.getUserMedia && globalThis.MediaRecorder);

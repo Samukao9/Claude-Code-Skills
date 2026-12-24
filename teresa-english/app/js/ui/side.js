@@ -13,7 +13,8 @@ let pane = null, back = null;
 const beside = matchMedia('(min-width: 1240px)');
 const cover = () => { for (const el of document.querySelectorAll('.top, #main')) el.inert = !!pane && !beside.matches; };
 beside.addEventListener('change', cover);
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing && pane && !document.querySelector('dialog[open]')) closeSide(); });
+// An Escape left alone stops Claude's voice, so the one that closes something is marked as used. The word card, on top, goes first.
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing && !e.defaultPrevented && pane && !document.querySelector('dialog[open], .lookup')) { e.preventDefault(); closeSide(); } });
 
 function openPane(title, tools, ...body) {
   back ??= document.activeElement;
