@@ -7,7 +7,7 @@ import { dropzone } from './bookstep.js';
 import { openBook } from './side.js';
 import { whereIn } from '../core/books.js';
 import { stepOf, stepIndex } from '../core/plan.js';
-import { unitReport, registerText } from '../core/progress.js';
+import { unitReport, registerText, pending, dropPending, write } from '../core/progress.js';
 import { place } from '../core/session.js';
 import { isOpen, closeBook, onBooks } from '../book.js';
 import { aiStatus, onAi } from '../ai.js';
@@ -56,13 +56,13 @@ export function progressScreen(app, { study, redo, paste, next }) {
     const all = segments.filter(x => x.run === run).flatMap(x => x.units);
     return { run, all: all.length, closed: all.filter(id => state.closed.includes(id)).length };
   }).filter(x => x.all);
-  const open = state.errors.filter(e => e.open);
+  const open = state.errors.filter(e => e.open), owed = pending(state);
   return page('Progresso', here.fresh ? 'Ainda não há histórico aqui.' : `Você está na ${nameOf(u).toLowerCase()}, etapa ${stepIndex(here.step) + 1} de 13.`,
     here.fresh && h('div', { class: 'empty' }, h('p', {}, 'Comece a primeira aula ou cole o último registro para retomar de onde parou.'), h('div', { class: 'row' }, button('Começar', { kind: 'main', on: () => study() }), button('Colar meu registro', { on: paste }))),
     part('As quatro pistas', h('ul', { class: 'runs' }, counts.map(c => h('li', { data: { run: c.run } }, runSign(c.run), h('strong', {}, `${RUNS[c.run].name}, ${RUNS[c.run].level}`), h('span', { class: 'muted' }, `${c.closed} de ${c.all} unidades`), h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * c.closed) / c.all}%` })))))),
     !here.fresh && part('Nesta unidade', h('p', {}, en(u.title), h('br'), h('span', { class: 'muted' }, u.pt)), h('div', { class: 'tablewrap' }, h('table', { class: 'meter' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Situação'), h('th', { scope: 'col' }, 'Respostas'))),
       h('tbody', {}, unitReport(state, u.id).map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, statusTag(r.status)), h('td', {}, String(r.n))))))), h('p', { class: 'small muted' }, `${STATUS.solid[1]}: oito em cada dez respostas recentes saíram sem ajuda. Menos de três respostas ainda não dizem nada.`)),
-    part('Pendências', state.pend.length ? h('ul', { class: 'errs' }, state.pend.slice(-30).reverse().map(p => h('li', {}, h('p', {}, h('strong', {}, p.why), h('br'), h('span', { class: 'muted' }, `${byId[p.unit]?.title ?? p.unit}, ${stepOf(p.step)?.en ?? ''}`)), h('div', { class: 'row' }, button('Fazer agora', { on: () => redo(p) }), button('Tirar da lista', { kind: 'quiet', on: e => { app.store.update(s => ({ ...s, pend: s.pend.filter(x => x.id !== p.id) })); e.currentTarget.closest('li').remove(); } }))))) : h('p', { class: 'muted' }, 'Nada pulado nem ilegível.')),
+    part('Pendências', owed.length ? h('ul', { class: 'errs' }, owed.slice(-30).reverse().map(p => h('li', {}, h('p', {}, h('strong', {}, p.why), h('br'), h('span', { class: 'muted' }, `${byId[p.unit]?.title ?? p.unit}, ${stepOf(p.step)?.en ?? ''}`)), h('div', { class: 'row' }, button('Fazer agora', { on: () => redo(p) }), button('Tirar da lista', { kind: 'quiet', on: e => { app.store.update(s => dropPending(s, p.id)); e.currentTarget.closest('li').remove(); } }))))) : h('p', { class: 'muted' }, 'Nada pulado nem ilegível.')),
     part('Erros que voltam', open.length ? h('p', {}, `${open.length} ${open.length === 1 ? 'ponto aberto' : 'pontos abertos'}. O mais frequente: `, en(open.toSorted((a, b) => b.n - a.n)[0].fix)) : h('p', { class: 'muted' }, 'Nenhum erro em aberto.'), open.length > 0 && h('div', { class: 'row' }, button('Revisar agora', { icon: 'again', on: () => study('REVISAR') }), h('a', { class: 'btn', href: '#caderno' }, 'Ver no caderno'))),
     part('Registro', h('p', {}, 'Um texto curto com unidade, etapa, erros, vocabulário e próxima atividade.'), h('div', { class: 'row' }, button('Gerar registro', { icon: 'flag', kind: 'main', on: () => finishDialog(app, next()) }), button('Colar um registro', { on: paste }))));
 }
@@ -70,7 +70,7 @@ export function progressScreen(app, { study, redo, paste, next }) {
 export function notebookScreen(app, { study }) {
   const state = app.store.get(), { byId } = app.index;
   const met = Object.keys(state.mem).filter(k => /^[a-z]\d{3}:w:/.test(k)).map(k => ({ unit: k.slice(0, 4), w: k.slice(7), strength: state.mem[k].s, at: state.mem[k].at }));
-  const saved = Object.entries(state.mine).filter(([k]) => k.startsWith('w:')).map(([k, v]) => ({ key: k, ...v }));
+  const saved = Object.entries(state.mine).filter(([k, v]) => v && k.startsWith('w:')).map(([k, v]) => ({ key: k, ...v }));
   const words = h('div', { class: 'part' }), errors = state.errors;
   const texts = Object.entries(state.mine).filter(([k, v]) => typeof v === 'string' && v.trim().split(/\s+/).length > 3 && /^[a-z]\d{3}:(writing|thinking|reading|vocab|grammar|final):/.test(k));
   let turn = 0;
@@ -98,7 +98,7 @@ export function notebookScreen(app, { study }) {
   return page('Caderno', 'O que você já encontrou e o que ainda tropeça.',
     part('Erros recorrentes', errors.length ? [h('div', { class: 'row' }, button('Praticar os abertos', { icon: 'again', kind: 'main', on: () => study('REVISAR') })), h('ul', { class: 'errs' }, errors.slice(0, 40).map(e => h('li', {}, h('p', { class: 'small muted' }, en(byId[e.unit]?.title ?? ''), ` (${e.n} ${e.n === 1 ? 'vez' : 'vezes'}, ${e.open ? 'em aberto' : 'resolvido'})`), fixList([['Você escreveu', e.mine], ['Correção', e.fix], ['Mais natural', e.natural], ['Por quê', e.why, true]]))))] : h('p', { class: 'muted' }, 'Quando algo não sair, a sua frase e a correção ficam aqui e voltam nas revisões.')),
     part('Vocabulário', met.length > 0 && filter, words),
-    saved.length > 0 && part('Palavras que você guardou', h('ul', { class: 'errs' }, saved.map(w => h('li', {}, h('div', { class: 'word' }, en(w.w, 'b', 'big'), w.ipa && h('span', { class: 'ipa' }, `/${w.ipa}/`)), en(w.ex, 'p'), h('div', { class: 'row' }, !noVoice() && hear(w.w), button('Tirar', { kind: 'quiet', on: e => { app.store.update(s => { const mine = { ...s.mine }; delete mine[w.key]; return { ...s, mine }; }); e.currentTarget.closest('li').remove(); } })))))),
+    saved.length > 0 && part('Palavras que você guardou', h('ul', { class: 'errs' }, saved.map(w => h('li', {}, h('div', { class: 'word' }, en(w.w, 'b', 'big'), w.ipa && h('span', { class: 'ipa' }, `/${w.ipa}/`)), en(w.ex, 'p'), h('div', { class: 'row' }, !noVoice() && hear(w.w), button('Tirar', { kind: 'quiet', on: e => { app.store.update(s => write(s, w.key, null)); e.currentTarget.closest('li').remove(); } })))))),
     texts.length > 0 && part('Seus textos', h('ul', { class: 'errs' }, texts.slice(-30).reverse().map(([k, v]) => h('li', {}, h('p', { class: 'small muted' }, `${byId[k.slice(0, 4)]?.title ?? ''}, ${stepOf(k.split(':')[1])?.en ?? ''}`), h('p', { class: 'en', lang: 'en', style: 'white-space:pre-wrap' }, v))))));
 }
 

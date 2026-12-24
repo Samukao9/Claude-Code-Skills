@@ -5,10 +5,9 @@ import { annotate } from '../core/phonetics.js';
 import { lookup, ipaOf } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
+import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
-
-export const POS = { noun: 'substantivo', verb: 'verbo', adjective: 'adjetivo', adverb: 'advérbio', preposition: 'preposição', phrase: 'expressão', 'phrasal verb': 'phrasal verb', idiom: 'expressão idiomática', conjunction: 'conjunção', pronoun: 'pronome' };
 
 /** Text with **no** markup inside, as lines for the voice. */
 const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]) => ({ who, text })));

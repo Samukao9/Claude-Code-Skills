@@ -57,6 +57,8 @@ export function openBook(books, key, page) {
 }
 
 const turns = [];
+/** The question on its way to Claude, and the bubble that waits for the answer. It outlives the pane: closing it loses nothing. */
+let asking = null;
 /**
  * A side question. The activity on screen stays where it is.
  * @param {() => {unit: object, step: string, activity: string, open: boolean, learner: object}} where
@@ -69,17 +71,19 @@ export function openTeresa(where, message) {
   const bubble = (who, text) => { const b = h('div', { class: `bubble chat ${who === 'you' ? 'me' : ''}`.trim() }, text); log.append(b); b.scrollIntoView({ block: 'end' }); return b; };
   const note = (...kids) => { const n = h('div', { class: 'fb' }, kids); log.append(n); n.scrollIntoView({ block: 'end' }); return n; };
   if (!turns.length) log.append(h('p', { class: 'muted' }, 'Pergunte qualquer coisa sobre o que está na tela. A atividade espera por você no mesmo ponto.'));
-  turns.forEach(([who, text]) => bubble(who, text));
   openPane('Teresa', null, h('div', { class: 'talkbox' }, log, form));
+  turns.forEach(([who, text]) => bubble(who, text));
+  if (asking) Object.assign(asking, { bubble: bubble('they', asking.text), note });
   if (!coarse() && !(message && beside.matches)) field.focus();
   const prompt = () => chatPrompt({ ...where(), turns });
 
   async function send(text) {
     if (!text) return;
+    if (asking) { field.put(text); toast('A Teresa ainda está respondendo. Sua pergunta espera no campo.'); return; }
     field.put('');
     turns.push(['you', text]);
     if (turns.length > 24) turns.splice(0, 2);
-    bubble('you', text);
+    const mine = bubble('you', text);
     if (!aiReady()) {
       const ready = prompt().map(m => m.content).join('\n\n');
       turns.pop();
@@ -87,12 +91,16 @@ export function openTeresa(where, message) {
       note(h('p', {}, 'O Claude não está disponível nesta página. Leve a pergunta com o contexto da aula para uma conversa.'), copyForClaude(() => ready));
       return;
     }
-    const b = bubble('they', '…');
+    asking = { text: '…', bubble: bubble('they', '…'), note };
     try {
-      const reply = await ask(prompt(), { onText: t => { b.textContent = t; log.scrollTop = log.scrollHeight; } });
-      b.textContent = reply;
+      const reply = await ask(prompt(), { onText: t => { asking.bubble.textContent = asking.text = t; log.scrollTop = log.scrollHeight; } });
+      asking.bubble.textContent = reply;
       turns.push(['they', reply]);
-    } catch (e) { b.remove(); turns.pop(); note(h('p', {}, explainAi(e)), button('Tentar de novo', { icon: 'again', on: ev => { ev.currentTarget.closest('.fb').remove(); log.lastElementChild?.remove(); send(text); } })); }
+    } catch (e) {
+      asking.bubble.remove();
+      turns.pop();
+      asking.note(h('p', {}, explainAi(e)), button('Tentar de novo', { icon: 'again', on: ev => { ev.currentTarget.closest('.fb').remove(); mine.remove(); send(text); } }));
+    } finally { asking = null; }
   }
   if (message) send(message);
 }

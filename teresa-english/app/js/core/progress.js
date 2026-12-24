@@ -19,7 +19,7 @@ export const owe = (state, { unit, step, id, why }) => ({ ...state, pend: [...st
 export const pending = state => state.pend.filter(p => !p.gone);
 /** What is taken off the list stays marked, or another device would bring it back. The same goes for an erased text. */
 export const dropPending = (state, id) => ({ ...state, pend: state.pend.map(p => (p.id === id ? { ...p, gone: true } : p)) });
-export const write = (state, key, value) => ({ ...state, mine: { ...state.mine, [key]: value === '' || value === undefined ? null : value } });
+export const write = (state, key, value) => ({ ...state, mine: { ...state.mine, [key]: value === '' ? null : value ?? null } });
 
 /**
  * `code`: 1 first try, 2 with help, 0 missed, s and n marked by the learner, k skipped, - only read.

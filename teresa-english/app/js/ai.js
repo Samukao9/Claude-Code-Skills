@@ -27,11 +27,18 @@ const MESSAGE = {
 const GONE = ['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'];
 export const explainAi = e => MESSAGE[e?.code] ?? 'O Claude não respondeu agora. Seu texto está guardado: tente de novo ou siga pela conferência manual.';
 
+/** Fails as soon as the request is cancelled, even if the other side takes a while to notice. */
+const cancelled = signal => new Promise((_, no) => {
+  const end = () => no({ code: 'cancelled' });
+  if (signal.aborted) end(); else signal.addEventListener('abort', end, { once: true });
+});
+
 /** @returns {Promise<string>} */
 export async function ask(input, { onText, signal, images } = {}) {
   if (!sample) throw { code: 'not_granted' };
   try {
-    const { text } = await sample(input, { cache: false, ...(signal && { signal }), ...(images && { images }), ...(onText && { onText: ({ text: t }) => onText(t) }) });
+    const asked = sample(input, { cache: false, ...(signal && { signal }), ...(images && { images }), ...(onText && { onText: ({ text: t }) => { if (!signal?.aborted) onText(t); } }) });
+    const { text } = await (signal ? Promise.race([asked, cancelled(signal)]) : asked);
     return text;
   } catch (e) {
     if (GONE.includes(e?.code)) set('off');

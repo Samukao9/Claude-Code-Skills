@@ -1,30 +1,36 @@
 // The lesson on screen: where the learner is, one activity, the way forward, the detours and the way back.
 import { h, icon, button, textbox, runSign, toast, coarse } from './dom.js';
-import { en, hear, noVoice, waiting } from './parts.js';
+import { en, waiting } from './parts.js';
 import { question } from './question.js';
 import { open, role } from './open.js';
 import { say, pair, shadow, readaloud, transcript, info } from './sound.js';
 import { book } from './bookstep.js';
 import { openBook, openTeresa } from './side.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
+import { showWord, closeWord } from './word.js';
 import { STEPS, stepOf, stepIndex } from '../core/plan.js';
 import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/steps.js';
 import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
-import { record, addError, settleError } from '../core/progress.js';
+import { record, addError, settleError, owe, dropPending, write } from '../core/progress.js';
 import { whereIn } from '../core/books.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
-import { loadUnit, lookup, ipaOf } from '../data.js';
+import { loadUnit } from '../data.js';
 import { stop } from '../voice.js';
 
 const RENDER = { question, open, role, say, pair, shadow, readaloud, transcript, info, book };
 const ORIGIN = { teresa: 'da Teresa', livro: 'do livro' };
 
-let app = null, run = null, root = null, stage = null, rail = null, head = null;
+let app = null, run = null, frame = null, stage = null, rail = null, head = null;
+/** Goes up whenever something else takes the stage: what was still loading for an earlier request is dropped. */
+let turn = 0, arrived = 0;
+/** What must end when the activity on the stage gives its place to another. */
+const leaving = [];
 const later = {};
 
-const { get, update } = { get: () => app.store.get(), update: fn => app.store.update(fn) };
-const keep = (key, value) => update(s => { const mine = { ...s.mine, [key]: value }; if (value === '' || value === undefined) delete mine[key]; return { ...s, mine }; });
+const get = () => app.store.get();
+const update = (fn, opts) => app.store.update(fn, opts);
+const keep = (key, value, opts) => update(s => write(s, key, value), opts);
 
 /** Drafts are saved a moment after the last key, and at once when the page goes away. */
 function draft(key, value) {
@@ -34,37 +40,67 @@ function draft(key, value) {
 }
 export const flushDrafts = () => Object.values(later).forEach(d => { clearTimeout(d.timer); d.save(); });
 
-async function envFor(unit, step) {
-  const s = get(), errors = s.errors;
-  let plan = { errors: [], keys: [] };
-  if (step === 'review') {
-    plan = s.mine[`${unit.id}:plan`];
-    if (!plan || !doneIn(s, unit.id, 'review').size) { plan = reviewPlan(s, id => !!app.index.byId[id]); keep(`${unit.id}:plan`, plan); }
-  }
-  return {
-    sounds: app.sounds, books: app.books, mine: get().mine, bookPref: s.prefs?.book,
-    units: await unitsFor(plan.keys), review: plan.keys, errors: plan.errors.map(t => errors.find(e => e.tag === t)).filter(Boolean),
-  };
+function leave() {
+  turn++;
+  stop();
+  closeWord();
+  leaving.splice(0).forEach(end => end());
 }
-const unitsFor = async keys => Object.fromEntries(await Promise.all([...new Set(keys.map(k => k.split(':')[0]))].map(async id => [id, await loadUnit(id)])));
 
-async function openStep(unitId, step, { detour = false, redo = false } = {}) {
-  const unit = await loadUnit(unitId), acts = buildStep(unit, step, await envFor(unit, step));
+/** Opens what has to load first. Only the latest request gets the stage, and a failure offers another try. */
+async function load(bring, put) {
+  const mine = ++turn, slow = setTimeout(() => { if (mine === turn) toast('Abrindo a aula.'); }, 600);
+  let got;
+  try { got = await bring(); } catch { if (mine === turn) failed(() => load(bring, put)); return; } finally { clearTimeout(slow); }
+  if (mine === turn) put(got);
+}
+
+function failed(again) {
+  leave();
+  stage.replaceChildren(h('div', { class: 'empty' }, h('h2', { tabIndex: -1 }, 'A aula não carregou'), h('p', {}, 'Verifique a conexão. Seu ponto de retomada está guardado.'),
+    h('div', { class: 'row' }, button('Tentar de novo', { icon: 'again', kind: 'main', on: again }), run && button('Voltar para a aula', { on: () => (run.acts[run.i] ? show() : resume()) }))));
+  stage.querySelector('h2').focus({ preventScroll: true });
+}
+
+const unitsFor = async keys => Object.fromEntries(await Promise.all([...new Set(keys.map(k => k.split(':')[0]))].map(async id => [id, await loadUnit(id)])));
+const mistakes = tags => tags.map(t => get().errors.find(e => e.tag === t)).filter(Boolean);
+const envNow = () => ({ sounds: app.sounds, books: app.books, mine: get().mine, bookPref: get().prefs?.book, units: {}, review: [], errors: [] });
+
+/** One unit and what its activities are made with. A review keeps the items it was opened with until it is done. */
+async function bringUnit(id, step) {
+  const unit = await loadUnit(id);
+  if (step !== 'review') return { unit, env: envNow() };
+  let plan = get().mine[`${id}:plan`];
+  if (!plan || !doneIn(get(), id, step).size) { plan = reviewPlan(get(), x => !!app.index.byId[x]); keep(`${id}:plan`, plan, { quiet: true }); }
+  return { unit, env: { ...envNow(), units: await unitsFor(plan.keys), review: plan.keys, errors: mistakes(plan.errors) } };
+}
+
+const openStep = (unitId, step, { detour = false, redo = false, quiet = false } = {}) => load(() => bringUnit(unitId, step), ({ unit, env }) => {
+  const acts = buildStep(unit, step, env);
   let i = redo ? 0 : firstOpen(acts, doneIn(get(), unitId, step));
   if (i >= acts.length && step !== 'final') i = 0;
   run = { kind: 'step', unit, step, acts, i, detour };
-  if (!detour) update(s => ({ ...s, pos: { unit: unitId, step, i } }));
-  if (i >= acts.length) showUnitEnd(); else show();
-}
+  if (!detour) update(s => ({ ...s, pos: { unit: unitId, step, i } }), { quiet });
+  if (acts[i]) show(); else showUnitEnd();
+});
 
 /** Back to the resume point. */
-export async function resume() {
+export function resume() {
   const at = place(get(), app.index.units);
-  await openStep(at.unit, at.step);
+  return openStep(at.unit, at.step, { quiet: true });
 }
 
-function extra(name, acts) {
-  run = { kind: 'extra', name, unit: run.unit, step: run.step, acts, i: 0, detour: true };
+/** Opens one pending activity again. Doing it takes it off the list. */
+export const redoPending = p => load(() => bringUnit(p.unit, p.step), ({ unit, env }) => {
+  const acts = buildStep(unit, p.step, env), act = actOf(acts, p.id);
+  if (!act) { update(s => dropPending(s, p.id)); toast('Esta atividade mudou e saiu das pendências.'); return; }
+  run = { kind: 'step', unit, step: p.step, acts, i: acts.indexOf(act), detour: true, owed: { act: act.id, id: p.id } };
+  show();
+});
+
+function startExtra(name, again, acts) {
+  if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
+  run = { kind: 'extra', name, again, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
   show();
 }
 
@@ -75,34 +111,63 @@ function describe(a) {
 }
 const where = () => ({ unit: run.unit, step: stepOf(run.step).en, activity: run.acts[run.i] ? describe(run.acts[run.i]) : 'End of the step.', open: !!run.acts[run.i] && !run.closed, learner: app.learner });
 
+/** What the lesson offers to one activity. It keeps its own unit and step, even if an answer arrives after the learner left. */
 function envOf(a, foot) {
-  let counted = false;
-  const code = (c, id) => update(s => record(s, { unit: run.unit.id, step: a.step ?? run.step, id, code: c, mem: a.mem }));
+  const { unit, kind } = run, at = { unit: unit.id, step: a.step ?? run.step };
+  let counted = false, left = false, owed = run.owed?.act === a.id ? run.owed.id : null;
+  leaving.push(() => { left = true; });
+  const extra = (code, id = null) => update(s => record(s, { ...at, id, code, mem: a.mem }));
+  function count(code) {
+    if (counted) return;
+    counted = true;
+    extra(code, kind === 'extra' ? null : a.id);
+    if (owed) update(s => dropPending(s, owed));
+  }
   return {
-    unit: run.unit, books: app.books, learner: app.learner,
-    finish(c, { mine } = {}) {
-      if (!counted) { counted = true; if (mine !== undefined) keep(a.id, mine); code(c, run.kind === 'extra' ? null : a.id); }
+    unit, books: app.books, get learner() { return app.learner; },
+    finish(code, { mine } = {}) {
+      if (!counted && mine !== undefined) keep(a.id, mine);
+      count(code);
+      if (left) return;
       run.closed = true;
       foot.enable('Continuar', true);
       drawRail();
     },
-    enable: label => foot.enable(label, false, () => { if (!counted) { counted = true; code('-', run.kind === 'extra' ? null : a.id); } }),
-    extra: c => update(s => record(s, { unit: run.unit.id, step: a.step ?? run.step, id: null, code: c, mem: a.mem })),
-    miss: e => update(s => addError(s, { unit: run.unit.id, ...e })),
+    enable: label => foot.enable(label, false, () => count('-')),
+    extra: code => extra(code),
+    miss: e => update(s => addError(s, { unit: unit.id, ...e })),
     settle: (tag, ok) => update(s => settleError(s, tag, ok)),
-    learn: w => update(s => (s.words.includes(w) ? s : { ...s, words: [...s.words, w] })),
-    draft, keep, draftOf: key => get().mine[key],
-    pending: why => update(s => ({ ...s, pend: [...s.pend.filter(p => p.why !== why), { unit: run.unit.id, step: run.step, id: `${a.id}:${why}`, why }] })),
+    /** The latest words of the lesson, for the register. */
+    learn: w => update(s => ({ ...s, words: [...s.words.filter(x => x !== w), w].slice(-60) })),
+    draft, keep, flush: flushDrafts, draftOf: key => get().mine[key],
+    pending(why) {
+      const id = `${a.id}:${why}`;
+      if (id === owed) owed = null;
+      update(s => owe(s, { ...at, id, why }));
+    },
+    onLeave: end => { if (left) end(); else leaving.push(end); },
+    /** To cancel a request: a button can do it, and leaving the activity does. */
+    stopper() { const c = new AbortController(); this.onLeave(() => c.abort()); return c; },
     siblings: x => run.acts.filter(y => y.ctx?.n === x.ctx.n && y.ctx.book === x.ctx.book),
     openBook: (key, page) => openBook(app.books, key, page),
-    word: showWord,
+    word: (word, event, context) => showWord(word, event, context, { onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openTeresa(where, text) }),
   };
 }
 
+function settle() {
+  arrived = performance.now();
+  drawHead();
+  drawRail();
+  if (frame.isConnected) scrollTo({ top: 0 });
+}
+/** The second click of a double click belongs to what was on the stage before. */
+const stray = e => e.detail > 1 && e.timeStamp - arrived < 500;
+
 function show() {
+  leave();
   const a = run.acts[run.i];
   run.closed = false;
-  stop();
+  const advance = () => { onLeave?.(); flushDrafts(); go(1); };
   const next = button('Continuar', { kind: 'main', hidden: true, on: advance });
   let onLeave = null;
   const foot = {
@@ -120,7 +185,6 @@ function show() {
     toast(run.kind === 'step' ? 'Guardada nas pendências.' : 'Pulada.');
     advance();
   } });
-  function advance() { onLeave?.(); flushDrafts(); go(1); }
   const body = RENDER[a.kind](a, envOf(a, foot));
   const title = h('h2', { tabIndex: -1 }, a.label);
   const first = run.kind === 'step' && run.step === 'grammar' && run.i === 0;
@@ -132,9 +196,7 @@ function show() {
       a.kind === 'book' && bookChoice(), body,
       h('div', { class: 'row foot' }, next, skip, run.i > 0 && button('Voltar uma', { icon: 'back', kind: 'quiet', on: () => go(-1) }))),
   ].filter(Boolean));
-  drawHead();
-  drawRail();
-  scrollTo({ top: 0 });
+  settle();
   title.focus({ preventScroll: true });
   body.start?.();
 }
@@ -149,12 +211,12 @@ function bookChoice() {
 
 const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), button('Voltar para a aula', { on: resume }));
 
-async function go(by) {
+function go(by) {
   run.i += by;
-  if (run.i < run.acts.length) {
+  if (run.acts[run.i]) {
     if (run.kind === 'step') {
       // The way back in Translation depends on what was just written.
-      if (run.step === 'translation') run.acts = buildStep(run.unit, run.step, await envFor(run.unit, run.step));
+      if (run.step === 'translation') run.acts = buildStep(run.unit, run.step, envNow());
       if (!run.detour) update(s => ({ ...s, pos: { unit: run.unit.id, step: run.step, i: run.i } }));
     }
     show();
@@ -165,20 +227,18 @@ async function go(by) {
   if (run.step === 'final') { showUnitEnd(); return; }
   const next = nextStepOf(get(), run.unit.id, run.step) ?? 'final';
   if (!run.detour) update(s => ({ ...s, pos: { unit: run.unit.id, step: next, i: 0 } }));
-  paint(stepEnd({ state: get(), unit: run.unit, step: run.step, next, detour: run.detour, onNext: () => openStep(run.unit.id, next), onBack: resume, onMore: () => (run.step === 'review' ? command('REVISAR') : command('APROFUNDAR')) }));
+  paint(stepEnd({ state: get(), unit: run.unit, step: run.step, next, detour: run.detour, onNext: () => openStep(run.unit.id, next), onBack: resume, onMore: run.step === 'review' ? review : deepen }));
 }
 
 function paint(node) {
-  stop();
+  leave();
   stage.replaceChildren(node);
-  drawHead();
-  drawRail();
-  scrollTo({ top: 0 });
+  settle();
   node.querySelector('h2')?.focus({ preventScroll: true });
 }
 
 const showExtraEnd = () => paint(h('div', { class: 'act' }, h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, `${run.name}: fim deste bloco`)), h('p', {}, 'O que não saiu de primeira volta em outra forma nas próximas revisões.'),
-  h('div', { class: 'row' }, button('Voltar para a aula', { kind: 'main', on: resume }), button('Mais um bloco', { icon: 'again', on: () => command(run.again) }))));
+  h('div', { class: 'row' }, button('Voltar para a aula', { kind: 'main', on: resume }), button('Mais um bloco', { icon: 'again', on: run.again }))));
 
 function showUnitEnd() {
   const { units } = app.index, unit = run.unit, next = units[units.findIndex(u => u.id === unit.id) + 1];
@@ -191,93 +251,51 @@ function showUnitEnd() {
   }));
 }
 
-async function reinforce(unit) {
+function reinforce(unit) {
   const s = get(), plan = reviewPlan(s, id => id === unit.id, { errors: 0, items: 8 });
   const errors = s.errors.filter(e => e.open && e.unit === unit.id).slice(0, 4);
-  startExtra('Reforço', 'APROFUNDAR', reviewItems({ errors, review: plan.keys, units: { [unit.id]: unit } }, s.clock));
+  startExtra('Reforço', deepen, reviewItems({ errors, review: plan.keys, units: { [unit.id]: unit } }, s.clock));
 }
 
-function startExtra(name, again, acts) {
-  if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
-  extra(name, acts.map(a => ({ ...a, step: a.step ?? 'review' })));
-  run.again = again;
+function review() {
+  const { clock } = get(), plan = reviewPlan(get(), id => !!app.index.byId[id], { errors: 5, items: 8 });
+  return load(() => unitsFor(plan.keys), units => startExtra('Revisão', review, reviewItems({ errors: mistakes(plan.errors), review: plan.keys, units }, clock)));
 }
 
 async function deepen() {
-  const unit = run.unit, key = `${unit.id}:rounds`, round = (get().mine[key] ?? 0) + 1;
+  const { unit } = run, key = `${unit.id}:rounds`, round = (get().mine[key] ?? 0) + 1, own = extraPractice(unit, round);
   keep(key, round);
-  let acts = extraPractice(unit, round);
-  if (aiReady()) {
-    const stopper = new AbortController();
-    stage.replaceChildren(waiting('A Teresa está escrevendo exercícios novos sobre este ponto', () => stopper.abort()));
-    try {
-      const qs = await askFor(v => readMore(v), morePrompt({ unit, errors: get().errors.filter(e => e.open), learner: app.learner }), { signal: stopper.signal });
-      acts = [...fromQuestions(unit, qs, `more${round}`), ...acts.slice(0, 2)];
-    } catch { /* the practice made from the unit is enough */ }
-  }
-  startExtra('Aprofundar', 'APROFUNDAR', acts);
+  if (!aiReady()) { startExtra('Aprofundar', deepen, own); return; }
+  leave();
+  const mine = turn, stopper = new AbortController();
+  leaving.push(() => stopper.abort());
+  stage.replaceChildren(waiting('A Teresa está escrevendo exercícios novos sobre este ponto', () => stopper.abort()));
+  // Without an answer, the practice made from the unit is enough.
+  const qs = await askFor(v => readMore(v), morePrompt({ unit, errors: get().errors.filter(e => e.open), learner: app.learner }), { signal: stopper.signal }).catch(() => null);
+  if (mine === turn) startExtra('Aprofundar', deepen, qs ? [...fromQuestions(unit, qs, `more${round}`), ...own.slice(0, 2)] : own);
 }
 
-/** Runs one of the commands. Returns false when it belongs to another screen. */
+const jump = step => openStep(run.unit.id, step, { detour: true, redo: stepStatus(get(), run.unit.id, step) === 'done' });
+const COMMAND = {
+  CONTINUAR: resume, APROFUNDAR: deepen, REVISAR: review,
+  SPEAKING: () => jump('speaking'), LISTENING: () => jump('listening'), SHADOWING: () => jump('shadowing'),
+  TESTE: () => openStep(run.unit.id, 'final', { detour: true, redo: true }),
+};
+/** Runs one of the commands of the lesson. */
 export async function command(name) {
   if (!run) await resume();
-  const unit = run.unit.id;
-  const jump = step => openStep(unit, step, { detour: true, redo: stepStatus(get(), unit, step) === 'done' });
-  switch (name) {
-    case 'CONTINUAR': await resume(); break;
-    case 'APROFUNDAR': await deepen(); break;
-    case 'REVISAR': {
-      const s = get(), plan = reviewPlan(s, id => !!app.index.byId[id], { errors: 5, items: 8 });
-      startExtra('Revisão', 'REVISAR', reviewItems({ errors: plan.errors.map(t => s.errors.find(e => e.tag === t)), review: plan.keys, units: await unitsFor(plan.keys) }, s.clock));
-      break;
-    }
-    case 'SPEAKING': await jump('speaking'); break;
-    case 'LISTENING': await jump('listening'); break;
-    case 'SHADOWING': await jump('shadowing'); break;
-    case 'TESTE': await openStep(unit, 'final', { detour: true, redo: true }); break;
-    default: return false;
-  }
-  return true;
+  if (run) await COMMAND[name]();
 }
-
-/** Opens one skipped activity again. */
-export async function redoPending(p) {
-  const unit = await loadUnit(p.unit), acts = buildStep(unit, p.step, await envFor(unit, p.step));
-  const act = actOf(acts, p.id);
-  if (!act) { update(s => ({ ...s, pend: s.pend.filter(x => x !== p) })); return; }
-  run = { kind: 'step', unit, step: p.step, acts, i: acts.indexOf(act), detour: true };
-  show();
-}
-
-let card = null;
-const closeWord = () => { card?.remove(); card = null; };
-/** Pronunciation of a word the learner touched. */
-function showWord(word, event, context) {
-  closeWord();
-  const entry = lookup(word);
-  const sentence = (context.match(/[^.!?]+[.!?]*/g) ?? []).find(s => s.includes(word))?.trim() ?? context.slice(0, 160);
-  card = h('div', { class: 'lookup', role: 'dialog', 'aria-label': `Palavra ${word}` },
-    h('div', { class: 'word' }, en(word, 'b', 'big'), entry && h('span', { class: 'ipa' }, `/${entry.ipa}/`)),
-    entry?.syl > 1 && h('p', { class: 'small muted' }, `A sílaba forte é a ${entry.strong}ª de ${entry.syl}.`),
-    h('div', { class: 'row' }, !noVoice() && hear(word),
-      button('Guardar', { icon: 'notebook', on: () => { keep(`w:${word.toLowerCase()}`, { w: word, ipa: ipaOf(word), ex: sentence }); toast(`"${word}" está no caderno.`); closeWord(); } }),
-      button('Perguntar', { icon: 'chat', on: () => { closeWord(); openTeresa(where, `What does "${word}" mean here? "${sentence}"`); } })));
-  document.body.append(card);
-  const box = card.getBoundingClientRect();
-  card.style.left = `${Math.max(12, Math.min(event.pageX - box.width / 2, scrollX + innerWidth - box.width - 12))}px`;
-  card.style.top = `${event.pageY + 18}px`;
-}
-document.addEventListener('pointerdown', e => { if (card && !card.contains(e.target)) closeWord(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeWord(); });
 
 function drawHead() {
   const u = app.index.byId[run.unit.id];
   const refs = run.unit.refs.filter(r => app.books[r.book]);
   const books = [...new Set(refs.map(r => r.book))].map(k => [app.books[k], refs.filter(r => r.book === k)]);
-  document.documentElement.dataset.run = u.run;
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
     h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, at]) => `${b.short}, ${whereIn(b, at)} (${whereIn(b, at, p => p).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`));
+  if (!frame.isConnected) return;
+  document.documentElement.dataset.run = u.run;
   document.title = `${run.unit.title} | Teresa`;
 }
 function drawRail() {
@@ -288,26 +306,39 @@ function drawRail() {
 }
 
 /** Commands and questions share one field, always in reach. */
-function commandBar(onOther) {
+function commandBar(onCommand) {
   const field = textbox({ 'aria-label': 'Comando ou pergunta para a Teresa', placeholder: 'Pergunta ou comando' });
-  const form = h('form', { on: { submit: e => { e.preventDefault(); const text = field.value.trim(); if (!text) return; field.put(''); const name = commandOf(text); if (name) onOther(name); else openTeresa(where, text); } } },
-    button('', { icon: 'menu', label: 'Ver os comandos', on: () => onOther('LISTA') }), field, h('button', { type: 'submit', class: 'btn main', 'aria-label': 'Enviar' }, icon('send')));
+  function send(e) {
+    e.preventDefault();
+    const text = field.value.trim(), name = commandOf(text);
+    if (!text) return;
+    if (!name && !run) { toast('Espere a aula carregar para perguntar.'); return; }
+    field.put('');
+    if (name) onCommand(name); else openTeresa(where, text);
+  }
+  const form = h('form', { on: { submit: send } }, button('', { icon: 'menu', label: 'Ver os comandos', on: () => onCommand('LISTA') }), field, h('button', { type: 'submit', class: 'btn main', 'aria-label': 'Enviar' }, icon('send')));
   field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); } });
   return h('div', { class: 'cmd' }, form);
 }
 
-/** Builds the frame. `ready` resolves when an activity is on the screen. */
+/** The lesson, which stays as it was while the learner looks at other pages. `ready` resolves when there is something on the stage. */
 export function lessonScreen(theApp, { onCommand }) {
   app = theApp;
-  head = h('header', { class: 'lesson-head' });
-  rail = h('details', { class: 'rail' });
-  stage = h('div', { class: 'stage' });
-  root = h('div', { class: 'lesson' }, head, rail, stage);
-  const ready = (run ? Promise.resolve(run.i < run.acts.length ? show() : resume()) : resume()).catch(() => {
-    stage.replaceChildren(h('div', { class: 'empty' }, h('h2', {}, 'A aula não carregou'), h('p', {}, 'Verifique a conexão. Seu ponto de retomada está guardado.'), button('Tentar de novo', { icon: 'again', kind: 'main', on: () => resume() })));
-  });
-  return { el: h('div', {}, root, commandBar(onCommand)), ready };
+  if (!frame) {
+    head = h('header', { class: 'lesson-head' });
+    rail = h('details', { class: 'rail' });
+    stage = h('div', { class: 'stage' });
+    stage.addEventListener('click', e => { if (stray(e)) { e.preventDefault(); e.stopPropagation(); } }, { capture: true });
+    frame = h('div', {}, h('div', { class: 'lesson' }, head, rail, stage), commandBar(onCommand));
+  }
+  return { el: frame, ready: run ? Promise.resolve().then(() => { drawHead(); drawRail(); }) : resume() };
 }
 /** Forgets the activity in memory so the lesson opens at the saved point. */
-export const forget = () => { run = null; };
+export function forget() {
+  leave();
+  run = null;
+  stage?.replaceChildren();
+}
 export const nowDoing = () => (run?.acts[run.i] ? `${stepOf(run.step).en}, ${run.acts[run.i].label}` : '');
+/** Something is written on the stage and not answered yet. */
+export const writing = () => !!stage && [...stage.querySelectorAll('input, textarea')].some(x => !x.readOnly && x.type !== 'checkbox' && x.value.trim());

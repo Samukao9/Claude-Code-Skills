@@ -2,7 +2,7 @@
 import { h, icon, button } from './dom.js';
 import { en, verdict, fixList } from './parts.js';
 import { STEPS, stepOf } from '../core/plan.js';
-import { unitReport, mastery } from '../core/progress.js';
+import { unitReport, mastery, pending } from '../core/progress.js';
 import { startAttempt, submit, solutionOf } from '../core/attempt.js';
 import { isWord } from '../data.js';
 
@@ -57,7 +57,7 @@ export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce,
 
 /** Dots of the 13 steps. */
 export const stepList = (state, unitId, status, current, onStep) => h('ol', {}, STEPS.map(s => {
-  const owed = state.pend.some(p => p.unit === unitId && p.step === s.key);
+  const owed = pending(state).some(p => p.unit === unitId && p.step === s.key);
   const st = status(state, unitId, s.key) === 'done' && owed ? 'owed' : status(state, unitId, s.key);
   return h('li', {}, h('button', { type: 'button', 'aria-current': s.key === current ? 'step' : null, on: { click: () => onStep(s.key) } },
     h('span', { class: `dot ${st}` }, st === 'done' && icon('check')), h('span', {}, s.en, h('span', { class: 'visually-hidden' }, { done: ', concluída', part: ', em andamento', owed: ', com pendências', none: '' }[st]))));

@@ -141,7 +141,7 @@ const CONTROL = {
  */
 export function question(a, env, { practice = false } = {}) {
   const { q } = a, test = a.mode === 'test';
-  let at = startAttempt(q, { mode: test ? 'test' : 'learn', isWord }), miss = null, closed = false;
+  let at = startAttempt(q, { mode: test ? 'test' : 'learn', isWord }), miss = null, closed = false, asking = null;
   const top = context(a, env);
   const control = CONTROL[q.k](a, check);
   const feedback = h('div', { 'aria-live': 'polite' }), tools = h('div', { class: 'row' }), body = h('div', { class: 'act' }, top, control.el, tools, feedback);
@@ -204,6 +204,8 @@ export function question(a, env, { practice = false } = {}) {
   }
 
   function paint() {
+    asking?.abort();
+    asking = null;
     control.paint(at);
     drawTools();
     const { last } = at;
@@ -236,13 +238,15 @@ export function question(a, env, { practice = false } = {}) {
         h('div', { class: 'row' }, button('Contar como certa', { on: () => accept('s', 'Registrada como certa por você', fixList([['Sua resposta', answer], ['Resposta do app', solutionOf(q)]])) }), button('Tentar de novo', { on: () => { paint(); control.focus(); } }))));
       return;
     }
-    const stopper = new AbortController();
+    asking?.abort();
+    const stopper = asking = env.stopper();
     feedback.replaceChildren(waiting('A Teresa está avaliando a sua resposta', () => stopper.abort()));
     try {
       const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit }), { signal: stopper.signal });
+      if (asking !== stopper) return;
       if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better]]));
       else feedback.replaceChildren(verdict('miss', 'Ainda não', h('p', {}, j.why), at.hints.map(hintLine)));
-    } catch (e) { feedback.replaceChildren(verdict('', explainAi(e))); }
+    } catch (e) { if (asking === stopper) feedback.replaceChildren(verdict('', explainAi(e))); }
   }
   const solutionWith = values => { let i = 0; return q.stem.map(p => (Array.isArray(p) ? values[i++] : p)).join(''); };
 

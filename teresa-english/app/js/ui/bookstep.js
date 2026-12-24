@@ -46,10 +46,18 @@ export function book(a, env) {
   const { ctx } = a, b = env.books[ctx.book];
   const body = h('div', { class: 'act' });
   const spanOf = (from, to) => span(from, to, p => printed(b, p));
-  let off = () => {};
   const paint = () => body.replaceChildren(...(ctx.pieces ? exercise() : pages()).flat().filter(Boolean));
   const ready = () => isOpen(ctx.book) || onPaper.has(ctx.book);
-  off = onBooks(() => { if (!body.isConnected) off(); else paint(); });
+  // Only this book matters here: another one that opens must not touch what is being written.
+  let here = isOpen(ctx.book);
+  env.onLeave(onBooks(() => {
+    if (isOpen(ctx.book) === here) return;
+    here = !here;
+    env.flush();
+    const at = [...body.querySelectorAll('textarea')].indexOf(document.activeElement);
+    paint();
+    if (at >= 0) body.querySelectorAll('textarea')[at]?.focus();
+  }));
 
   const notOpen = () => [
     dropzone(env.books, { only: ctx.book }),
@@ -74,7 +82,7 @@ export function book(a, env) {
     const blocks = env.siblings(a), last = blocks.at(-1).id === a.id;
     const saved = env.draftOf(a.id) ?? {};
     const out = h('div', { class: 'act', 'aria-live': 'polite' });
-    let tries = 0, closed = false;
+    let tries = 0, closed = false, checking = false;
     const range = Array.from({ length: ctx.to - ctx.from + 1 }, (_, i) => ctx.from + i);
     const nameOf = n => (n ? String(n) : 'Sua resposta');
     const rows = range.map(n => {
@@ -88,6 +96,11 @@ export function book(a, env) {
     const end = code => { if (!closed) { closed = true; env.finish(code); } };
 
     async function check() {
+      if (checking) return;
+      checking = true;
+      try { await compare(); } finally { checking = false; }
+    }
+    async function compare() {
       if (!answers().length) { out.replaceChildren(verdict('', 'Responda pelo menos um item. Os que ficarem em branco não contam.')); return; }
       if (open && aiReady() && await imageLimit()) { await withAi(); return; }
       if (!hasKey) { bySelf(); return; }
@@ -96,7 +109,7 @@ export function book(a, env) {
     }
 
     async function withAi() {
-      const stopper = new AbortController();
+      const stopper = env.stopper();
       out.replaceChildren(waiting(hasKey ? 'A Teresa está conferindo com o gabarito' : 'A Teresa está lendo suas respostas', () => stopper.abort()));
       try {
         const max = await imageLimit(), key = hasKey && max > 1, asked = imagesOf(ctx.pieces, Math.max(1, max - (key ? 1 : 0)));

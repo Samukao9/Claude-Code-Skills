@@ -1,5 +1,6 @@
 // Turns one unit into the activities of its 13 steps. Same unit, same ids, same order, every time.
 import { bare, gapsIn as gaps } from './markup.js';
+import { POS } from './plan.js';
 import { refPages, chapterName } from './books.js';
 
 const BLOCK = 5;
@@ -245,7 +246,6 @@ const BUILD = {
   },
 };
 
-const POS = { noun: 'substantivo', verb: 'verbo', adjective: 'adjetivo', adverb: 'advérbio', preposition: 'preposição', phrase: 'expressão', 'phrasal verb': 'phrasal verb', idiom: 'expressão idiomática', conjunction: 'conjunção', pronoun: 'pronome' };
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 /**

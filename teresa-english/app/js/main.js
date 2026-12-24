@@ -1,7 +1,7 @@
 // Boot, navigation and what every screen shares.
 import { h, icon, button, dialog, toast } from './ui/dom.js';
 import { mapScreen } from './ui/map.js';
-import { lessonScreen, command, forget, redoPending, flushDrafts, nowDoing } from './ui/lesson.js';
+import { lessonScreen, command, forget, redoPending, flushDrafts, nowDoing, writing } from './ui/lesson.js';
 import { progressScreen, notebookScreen, settingsScreen, finishDialog, pasteDialog } from './ui/pages.js';
 import { closeSide } from './ui/side.js';
 import { COMMANDS, place, stepStatus } from './core/session.js';
@@ -12,7 +12,7 @@ import { loadIndex, loadSounds, loadBooks, loadPron } from './data.js';
 import { initAi } from './ai.js';
 import { initVoice, prefs, stop } from './voice.js';
 import { restoreBooks } from './book.js';
-import { remoteStore } from './platform.js';
+import { remoteStore, onClaude } from './platform.js';
 
 const PAGES = [['mapa', 'Mapa', 'map'], ['aula', 'Aula', 'lesson'], ['progresso', 'Progresso', 'chart'], ['caderno', 'Caderno', 'notebook'], ['ajustes', 'Ajustes', 'tune']];
 const TOLD = {
@@ -24,10 +24,11 @@ const $ = id => document.getElementById(id);
 const box = (() => { try { return window.localStorage; } catch { return null; } })();
 const store = createStore({ storage: box });
 const app = { store, index: null, sounds: {}, books: {}, learner: {} };
-let remote = null, at = '';
+let remote = null, linked = null, at = '';
 
 const route = () => { const r = location.hash.slice(1); return PAGES.some(p => p[0] === r) ? r : 'mapa'; };
-const goTo = r => { if (route() === r) draw(); else location.hash = r; };
+/** Draws at once, so that whoever asked can go on from there. */
+const goTo = r => { if (route() !== r) location.hash = r; draw(); };
 
 /** Without arguments, resumes. With a unit, moves the point there. With a command, runs it in the lesson. */
 async function study(what, step) {
@@ -82,37 +83,55 @@ function drawSync() {
   $('sync').textContent = lost ? 'Nada fica salvo nesta página: gere o registro antes de sair' : SYNC[store.status()];
 }
 
+/** Brings what was done on other devices. If the lesson went on there, and nobody is in the middle of something here, it opens at that point. */
+async function catchUp(bring) {
+  const pos = JSON.stringify(store.get().pos), { deeds } = store;
+  await bring();
+  if (!at || JSON.stringify(store.get().pos) === pos) return;
+  flushDrafts();
+  const inLesson = route() === 'aula';
+  if (inLesson && (store.deeds !== deeds || writing())) { toast('Chegou o progresso de outro aparelho. Você continua onde está.'); return; }
+  forget();
+  draw();
+  if (inLesson) toast('A aula abriu onde você parou no outro aparelho.');
+}
+
 async function connect() {
   remote = await remoteStore().catch(() => null);
   if (!remote) return;
-  const before = JSON.stringify(store.get().pos);
-  await store.connect(remote);
+  await catchUp(() => store.connect(remote));
   const saved = await remote.profile().catch(() => null);
   if (saved && !app.learner.about && !app.learner.name) { app.learner = saved; try { box?.setItem('teresa:profile', JSON.stringify(saved)); } catch { /* fine */ } }
-  if (JSON.stringify(store.get().pos) !== before) { if (route() !== 'aula') draw(); else toast('Progresso de outro aparelho incorporado.'); } else if (route() === 'ajustes') draw();
+  if (at === 'ajustes' && !document.activeElement?.matches('input, textarea')) draw();
 }
 
+/** How long a device with nothing kept waits for the database before it starts a first lesson, in ms. */
+const PATIENCE = 3000;
+
 async function start(data) {
-  if (data?.state) store.update(s => mergeStates(s, data.state));
+  if (data?.state) store.update(s => mergeStates(s, data.state), { quiet: true });
   try { app.learner = JSON.parse(box?.getItem('teresa:profile') ?? '{}') ?? {}; } catch { app.learner = {}; }
-  prefs.rate = store.get().prefs?.rate ?? 1;
+  const tune = s => { prefs.rate = s.prefs?.rate ?? 1; };
+  tune(store.get());
+  const isNew = !store.get().pos;
+  linked ??= connect();
   try {
     [app.index, app.sounds, app.books] = await Promise.all([loadIndex(), loadSounds(), loadBooks(), loadPron()]);
   } catch {
     $('main').replaceChildren(h('div', { class: 'page' }, h('h1', {}, 'A montanha não carregou'), h('p', {}, 'Verifique a conexão e tente de novo. Seu progresso está guardado.'), button('Tentar de novo', { icon: 'again', kind: 'main', on: () => start(data) })));
     return;
   }
+  if (isNew && onClaude()) await Promise.race([linked, new Promise(ok => setTimeout(ok, PATIENCE))]);
   draw();
   drawSync();
-  store.subscribe(drawSync);
-  addEventListener('hashchange', draw);
+  store.subscribe(s => { drawSync(); tune(s); });
+  addEventListener('hashchange', () => { if (route() !== at) draw(); });
   $('skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
   addEventListener('pagehide', () => { flushDrafts(); store.flush(); });
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') store.sync(); else { flushDrafts(); store.flush(); } });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') catchUp(() => store.sync()); else { flushDrafts(); store.flush(); } });
   initAi();
   initVoice();
   restoreBooks();
-  connect();
 }
 
 window.claude?.hot?.snapshot?.(() => ({ state: store.get() }));

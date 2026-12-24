@@ -16,3 +16,6 @@ export const STEPS = [
 ];
 export const stepIndex = key => STEPS.findIndex(s => s.key === key);
 export const stepOf = key => STEPS[stepIndex(key)];
+
+/** Word classes, as the learner reads them. */
+export const POS = { noun: 'substantivo', verb: 'verbo', adjective: 'adjetivo', adverb: 'advérbio', preposition: 'preposição', phrase: 'expressão', 'phrasal verb': 'phrasal verb', idiom: 'expressão idiomática', conjunction: 'conjunção', pronoun: 'pronome' };

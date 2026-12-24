@@ -34,20 +34,25 @@ function selfCheck({ checks, unit, make, onDone }) {
       copyForClaude(make, 'Copiar o pedido de correção')));
 }
 
-/** A text field that keeps what was written and can be filled by voice. */
+/** A text field that keeps what was written and can be filled by voice. `send`, by button or shortcut, runs one at a time. */
 function composer(env, { key, rows, lang = 'en', label, onSend }) {
-  let before = '', spoken = false;
+  let before = '', spoken = false, sending = false;
+  async function send() {
+    if (sending) return;
+    sending = true;
+    try { await onSend(); } finally { sending = false; }
+  }
   const field = textbox({ rows, lang, 'aria-label': label, onInput: v => key && env.draft(key, v) });
   if (key && typeof env.draftOf(key) === 'string') field.value = env.draftOf(key);
   const mic = lang === 'en' ? micButton({ onText: t => { spoken = true; field.put(`${before} ${t}`.trim()); } }) : null;
   mic?.addEventListener('click', () => { before = field.value; }, { capture: true });
-  field.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); onSend?.(); } });
+  field.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); send(); } });
   requestAnimationFrame(() => field.fit());
-  return { field, mic, get spoken() { return spoken; }, text: () => field.value.trim() };
+  return { field, mic, send, get spoken() { return spoken; }, text: () => field.value.trim() };
 }
 
 async function correct(env, box, { task, text, checks, spoken }, onOk) {
-  const stopper = new AbortController();
+  const stopper = env.stopper();
   box.replaceChildren(waiting('A Teresa está lendo o seu texto', () => stopper.abort()));
   try {
     const c = await askFor(readCorrection, correctionPrompt({ unit: env.unit, task, text, checks, learner: env.learner, spoken }), { signal: stopper.signal });
@@ -64,7 +69,7 @@ export function open(a, env) {
   let sent = false;
   const out = h('div', { class: 'act', 'aria-live': 'polite' });
   const pen = composer(env, { key: a.id, rows: a.mini ? 2 : 4, lang: pt ? 'pt-BR' : 'en', label: pt ? 'Sua tradução em português' : 'Seu texto em inglês', onSend: () => send() });
-  const main = button(test ? 'Entregar' : pt ? 'Comparar' : 'Corrigir', { kind: 'main', on: () => send() });
+  const main = button(test ? 'Entregar' : pt ? 'Comparar' : 'Corrigir', { kind: 'main', on: pen.send });
   const tools = h('div', { class: 'row' }, ...(a.voiceFirst && pen.mic ? [pen.mic, main] : [main, pen.mic]).filter(Boolean));
   const body = h('div', { class: 'act' },
     a.ctx.text && more('Ver o texto', readingBox(a.ctx.text, env)),
@@ -80,7 +85,7 @@ export function open(a, env) {
     const text = pen.text();
     if (!text) { out.replaceChildren(verdict('', 'Escreva ou fale alguma coisa antes.')); pen.field.focus(); return; }
     if (a.saveAs) env.keep(a.saveAs, text);
-    if (pt) { translation(text); return; }
+    if (pt) { await translation(text); return; }
     const request = { task: a.prompt, text, checks: a.checks, spoken: pen.spoken };
     if (!aiReady()) { out.replaceChildren(selfCheck({ checks: a.checks, unit: env.unit, make: () => correctionPrompt({ unit: env.unit, learner: env.learner, ...request }), onDone: selfDone })); return; }
     main.disabled = true;
@@ -106,12 +111,11 @@ export function open(a, env) {
   /** One new sentence that needs the corrected point in another situation. */
   function retry(task) {
     const answer = h('div', { class: 'act', 'aria-live': 'polite' });
-    const p = composer(env, { rows: 1, label: 'Sua nova tentativa em inglês', onSend: () => go() });
-    async function go() {
+    const p = composer(env, { rows: 1, label: 'Sua nova tentativa em inglês', onSend: async () => {
       const text = p.text();
       if (text) await correct(env, answer, { task, text, checks: [], spoken: p.spoken }, c => { answer.replaceChildren(correctionCard(c, text)); env.extra(codeOf(c)); });
-    }
-    return h('div', { class: 'card' }, h('h3', {}, 'Nova tentativa'), en(task, 'p', 'stem'), p.field, h('div', { class: 'row' }, button('Conferir', { kind: 'main', on: go }), p.mic), answer);
+    } });
+    return h('div', { class: 'card' }, h('h3', {}, 'Nova tentativa'), en(task, 'p', 'stem'), p.field, h('div', { class: 'row' }, button('Conferir', { kind: 'main', on: p.send }), p.mic), answer);
   }
 
   /** The corrected version leaves the screen and the learner fixes the text from memory. */
@@ -137,13 +141,13 @@ export function open(a, env) {
     const self = () => out.replaceChildren(verdict('', 'Compare o sentido', fixList([['Sua tradução', text, true], ['Uma versão possível', a.model, true]]), h('p', {}, 'As palavras podem mudar. O que importa é dizer a mesma coisa, do jeito que se fala no Brasil.'),
       h('div', { class: 'row' }, button('Diz a mesma coisa', { kind: 'main', on: () => selfDone('s') }), button('O sentido mudou', { on: () => selfDone('n') }))));
     if (!aiReady()) { self(); return; }
-    const stopper = new AbortController();
+    const stopper = env.stopper();
     out.replaceChildren(waiting('A Teresa está comparando os sentidos', () => stopper.abort()));
     try {
       const j = await askFor(readJudge, translationPrompt({ en: a.prompt, model: a.model, text }), { signal: stopper.signal });
       out.replaceChildren(verdict(j.accept ? 'right' : 'miss', j.accept ? 'O sentido está certo' : 'O sentido mudou', j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better, true]]), model));
       finish(j.accept ? '1' : '0');
-    } catch (e) { toast(explainAi(e)); self(); }
+    } catch (e) { if (e?.code !== 'cancelled') toast(explainAi(e)); self(); }
   }
   return body;
 }
@@ -169,13 +173,17 @@ export function role(a, env) {
     busy = true; draw();
     let text;
     if (aiReady()) {
-      const b = add('they', '…');
-      try { text = (await ask(rolePrompt({ unit: env.unit, role: r, turns, learner: env.learner }), { onText: t => { b.lastChild.textContent = t; } })).trim(); b.lastChild.textContent = text; } catch (e) { b.remove(); toast(explainAi(e)); }
+      const b = add('they', '…'), { signal } = env.stopper();
+      try { text = (await ask(rolePrompt({ unit: env.unit, role: r, turns, learner: env.learner }), { signal, onText: t => { b.lastChild.textContent = t; } })).trim(); b.lastChild.textContent = text; } catch (e) {
+        if (signal.aborted) return;
+        b.remove();
+        toast(explainAi(e));
+      }
     }
     const said = turns.filter(t => t[0] === 'they').length;
     if (!text && said < r.lines.length) { text = r.lines[said]; add('they', text); }
     busy = false;
-    if (text) { turns.push(['they', text]); keep(); if (aloud) speak([{ who: name, text }]).catch(() => { aloud = false; }); } else over = true;
+    if (text) { turns.push(['they', text]); keep(); if (aloud && body.isConnected) speak([{ who: name, text }]).catch(() => { aloud = false; }); } else over = true;
     draw();
   }
 
@@ -185,6 +193,7 @@ export function role(a, env) {
     const pen = composer(env, { rows: 1, label: 'Sua fala em inglês', onSend: () => reply() });
     pen.field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); reply(); } });
     function reply() {
+      if (busy) return;
       const text = pen.text();
       if (!text) { pen.field.focus(); return; }
       stop();
@@ -223,5 +232,7 @@ export function role(a, env) {
 
   turns.forEach(([who, text]) => list.append(bubble(who, text)));
   draw();
+  // The learner left before the other person answered: the answer comes now.
+  body.start = () => { if (turns.at(-1)?.[0] === 'you') theirTurn(); };
   return body;
 }
