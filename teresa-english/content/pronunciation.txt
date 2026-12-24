@@ -93,3 +93,5 @@ tudo | T UW1 D UW0
 ebitda | IY1 B IH0 T D AA0
 d.k | D IY1 K EY1
 t.b | T IY1 B IY1
+pym | P IH1 M
+pym's | P IH1 M Z
