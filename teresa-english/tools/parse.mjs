@@ -69,7 +69,7 @@ const SECTIONS = {
   },
   talk(u, line, fail) {
     if (line.startsWith('? ')) return pushQuestion(u.talk.qs, line, fail);
-    const m = /^([A-Z][\w' .-]{0,24}): (.+)$/.exec(line);
+    const m = /^(\p{Lu}[\p{L}\d' .-]{0,24}): (.+)$/u.exec(line);
     return m ? u.talk.lines.push([m[1], m[2]]) : fail('expected "Name: line"');
   },
   read(u, line, fail) {

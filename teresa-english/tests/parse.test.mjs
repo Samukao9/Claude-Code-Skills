@@ -143,3 +143,11 @@ test('reads the segment title before the first unit', () => {
   assert.deepEqual(r.segment, { en: 'The present', pt: 'O presente' });
   assert.deepEqual(r.errors, []);
 });
+
+test('a speaker may have an accent in the name', () => {
+  const src = SAMPLE.replace('Maya: Are you the new guy?', 'Célia: Are you the new guy?');
+  assert.notEqual(src, SAMPLE);
+  const { units: [u], errors } = parseUnits(src, 'sample.txt');
+  assert.deepEqual(errors, []);
+  assert.deepEqual(u.talk.lines[0], ['Célia', 'Are you the new guy?']);
+});
