@@ -422,3 +422,217 @@ Describe a country in which there's a shortage of something strange.
 ? [Diga em inglês] A maioria das pessoas não lê o contrato. => Most people don't read the contract.
 ? [Corrija] There were less people than last year, and the most of them left early. => There were fewer people than last year, and most of them left early.
 open: Describe a party, a journey or a family dinner only through quantities: what there was plenty of, what ran out, and what there was one too many of.
+
+# k011 | C1 | Somebody ate their own lunch
+refs: azar c8 p131-141 e1-12
+pt: pronomes: they no singular, reflexivos, you e one, I e me
+goal: Use they for one person, choose I or me, and know when English doesn't want a reflexive.
+scene: The office fridge. Harriet's lunch has disappeared for the third time, and there's a committee.
+
+~teach
+Somebody, everybody and a person take they, their and them, even though the verb is singular. || Somebody, everybody, a person: verbo no singular, mas pronome they / their.
+? Somebody has left {their} teeth in the fridge. (possessive) || Pessoa desconhecida: their. || Somebody has left their teeth.
+In a formal text you can write he or she, but most Americans now prefer they, or a plural subject. || Texto formal aceita he or she; hoje se prefere they, ou o sujeito no plural.
+? An intern should know what __ signing. :: they're | he's or she's | it's || Uma pessoa qualquer. || what they're signing.
+A reflexive goes back to the subject: he cut himself. By yourself = alone, or without help. || Reflexivo volta ao sujeito. By yourself = sozinho.
+? Did you carry that printer all by {yourself}? (one person) || Sozinho. || all by yourself?
+English is less reflexive than Portuguese: feel, relax, concentrate, remember, complain and get up take nothing. || Sentir-se, relaxar, concentrar-se, lembrar-se, queixar-se: sem reflexivo.
+? [Corrija] I don't feel myself well. => I don't feel well. | I'm not feeling well. || Feel sem reflexivo. || I don't feel well.
+After a verb or a preposition: me, him, her, them. "Between you and I" is a mistake in a nice suit. || Depois de verbo ou preposição: me, him, her. "Between you and I" é erro de quem quer parecer fino.
+? Between you and __, the soup was Dev's idea. :: me | I | myself || Depois de preposição. || Between you and me.
+? Harriet and {I} were here all night. (me or I) || Sujeito. || Harriet and I were here.
+You = people in general. One = the same, in a very formal hat. They = somebody in charge, who knows? || You = a gente, as pessoas; one = idem, bem formal; they = "eles", quem manda.
+? __ closed the bridge again, so you have to go around the lake. :: They've | One has | You've || Alguém que manda. || They've closed the bridge.
+
+~form
+with a reflexive | without one
+he cut {himself} | he {shaves} every day
+{help} yourself | I can't {concentrate}
+{enjoy} yourself | just {relax}
+they blame {themselves} | they {complain} a lot
+she did it {by} herself | I {feel} fine
+
+~watch
+Everybody should bring his own sandwich, included Maria. => Everybody should bring their own sandwich, including Maria. :: Everybody + their.
+Me and him went to the meeting. => He and I went to the meeting. | We went to the meeting. :: Sujeito: he and I. Na fala, você vai ouvir o outro.
+I can't concentrate myself with that music. => I can't concentrate with that music. | I can't concentrate with that music on. :: Concentrate sem reflexivo.
+
+~usuk
+"One does what one can" sounds British, or like an American pretending to be a duke. In America it becomes "You do what you can". In the South "you" for two or more people is "y'all", and in Chicago you'll hear "you guys", for men, women and committees.
+
+~say
+If {anybody} calls, tell {them} that I've gone to buy a horse. | Se alguém ligar, diga que eu fui comprar um cavalo.
+The king {himself} opened the door, in his socks. | O próprio rei abriu a porta, de meias.
+{You} never know who {you're} sitting next to. | A gente nunca sabe do lado de quem está sentado.
+{They} say that the lake has no bottom. | Dizem que o lago não tem fundo.
+She introduced {herself}, sat down between {him} and {me}, and won. | Ela se apresentou, sentou-se entre mim e ele, e ganhou.
+A bank protects {itself} first, and {its} clients later. | Um banco protege primeiro a si mesmo, e depois os seus clientes.
+
+~words
+culprit | noun | the person who did the bad thing | culpado, responsável | We've found the {culprit}. | não confunda com culprit = "culpável"
+committee | noun | a group chosen to decide something | comitê, comissão | The {committee} meets at noon. | dois m, dois t, dois e
+expire | verb | to come to an end; to be too old to use | vencer, expirar | This milk {expired} in March. | expiration date; UK: expiry date
+passive-aggressive | adjective | showing anger in a polite, indirect way | passivo-agressivo | He left a {passive-aggressive} note. | "Per my last email..."
+etiquette | noun | the rules of polite behavior | etiqueta | It's basic office {etiquette}. | etiqueta de roupa = label, tag
+contaminate | verb | to make something dirty or dangerous | contaminar | One onion can {contaminate} a whole fridge. | contamination
+
+~talk The committee
+Whitlock: Somebody has eaten Harriet's lunch, and they've left a note.
+Dev: What does it say?
+Whitlock: "Thank you. I enjoyed myself."
+Inês: Everybody in this room has their own lunch. It wasn't one of us.
+Rafael: Between you and me, I smelled it. It wasn't worth it.
+Harriet: I was here by myself all night. I'd have heard them!
+Dev: Whose handwriting is it?
+Whitlock: They write a very nervous G.
+Inês: Harriet, could you write "good morning" for us?
+Harriet: Me? Why? There. "Good morning."
+Rafael: It's yours.
+Harriet: That's ridiculous. One remembers eating one's own lunch!
+Dev: You were asleep. You ate it yourself, and then you thanked yourself.
+Harriet: Well. At least somebody around here has manners.
+? Who ate Harriet's lunch? => Harriet. | She did. | Harriet ate it herself. | Harriet did. | She ate it herself. | Harriet herself.
+? How do they find out? :: by the handwriting | by the smell | Gus saw her
+? She was alone all night. She was there {by} {herself}.
+
+~read Somebody's coat
+Somebody left their coat in our bakery on the coldest day of January. We kept it for them behind the counter. It was a good coat, and whoever it was must have been freezing without it. After a week I looked in the pockets, to see if there was a name. There was a glove, a train ticket, and a note in a big, careful hand: "Keep yourself warm." I thought about that for a while. That evening a boy was sitting on the step outside, the way he did when it got dark, with his hands inside his sleeves. I'd given him bread before, but you can't put bread on. I took him the coat. He looked at it, and he looked at me. "Whose is it?" he asked. "Yours," I said. Last Tuesday, in the first snow of the year, an old woman bought two rolls, paid, and walked out. She'd left her scarf on the chair. I ran after her with it. She was already at the corner, walking very fast for a person of her age, and she didn't turn around when I called.
+? What was in the pocket with the glove and the ticket? => A note. | A note that said "Keep yourself warm." | There was a note. | A handwritten note.
+? What does the old woman do every winter, probably? :: leaves warm clothes for somebody who needs them | forgets where she is | steals rolls
+? Somebody left {their} coat, and nobody came back for it.
+
+~sound
+use: weak-forms, contrast-stress
+words: themselves, by yourself, give them, their own
+line: He told them himself that they'd done it themselves, all by themselves.
+
+~role
+you: a detective in an office where everybody is very, very polite
+they: a colleague who defends themselves before you've asked anything
+goal: Find out who did it without knowing if it's a he or a she. Use they, themselves and you know who.
+twist: The culprit is on the committee.
+> I'm not accusing anybody. But somebody's shoes were wet, weren't they?
+> Why would anyone eat their own lunch twice?
+> I was by myself all evening. Ask my plants.
+
+~write
+Write the note that goes on the fridge. Then write the answer that somebody leaves under it.
+- they or their for one unknown person
+- you for people in general
+- one reflexive that English needs, and one that it doesn't
+
+~think
+What do people in your country do when they're embarrassed? What do you do?
+Give the advice that "they" always give, and say who they are.
+
+~test
+? If anyone asks, tell __ that I've retired. :: them | him or his | itself || Uma pessoa qualquer: them. || tell them.
+? They gave the keys to Dev and __. :: me | I | myself || Depois de preposição. || to Dev and me.
+? [Diga em inglês] Eu não me lembro do nome dela. => I don't remember her name. | I can't remember her name.
+? [Corrija] Somebody forgot his phone, and my boss and me are looking for them. => Somebody forgot their phone, and my boss and I are looking for them. | Somebody has forgotten their phone, and my boss and I are looking for them.
+open: Somebody in your building has been doing something kind, or something terrible, for years, and nobody knows who. Describe them only through what they do.
+
+# k012 | C1 | The other side of the other door
+refs: azar c8 p142-150 e13-21
+pt: another, the other, the others, each other, every other
+goal: Tell another from the other, others from the others, and use every other, the other day and other than.
+scene: The Brandts' cave, on the other side of Highway 9. It looks exactly like the Kowalskis' cave.
+
+~teach
+Another = one more, or a different one. It's always singular. || Another = mais um, ou um outro. Sempre singular.
+? This cracker's gone. Have __ one. :: another | other | the other || Mais um. || Have another one.
+With a number, another can count time and money: another two weeks, another ten dollars. || Com número: another two weeks = mais duas semanas.
+? [Diga em inglês] Eu preciso de mais duas semanas. => I need another two weeks. | I need two more weeks. || Another + número + plural. || I need another two weeks.
+The other = the last one, when we know how many there are. The others = all the rest. || The other = o outro (o que falta); the others = todos os demais.
+? I have two grandmothers. One is a saint, and __ plays poker. :: the other | another | other || São duas: a que falta. || the other plays poker.
+? Six people came in, but only one spoke. {The others} looked at the floor. || Todos os demais. || The others looked at the floor.
+Others = some more, we don't know which. Other never takes an s in front of a noun. || Others = outros, sem dizer quais. Antes de substantivo, other nunca leva s.
+? Some cheeses need a month, and __ need ten years. :: others | the other | other || Alguns... outros. || others need ten years.
+Every other = one yes, one no. The other day = a few days ago. Other than = except. || Every other day = dia sim, dia não. The other day = outro dia. Other than = a não ser.
+? She visits him every __ Thursday, on the first and the third. :: other | another | second of || Uma sim, uma não. || every other Thursday.
+? Nobody {other} than Rafael noticed the cold air. || Exceto. || other than Rafael.
+
+~form
+one, not known | one, known | more than one
+{another} door | the {other} door | {other} doors
+{another} | the {other} | {others}, the {others}
+{another} ten minutes | the {other} day | every {other} day
+
+~watch
+I have two brothers. One lives in Recife, and another lives in Lisbon. => I have two brothers. One lives in Recife, and the other lives in Lisbon. | I have two brothers. One lives in Recife and the other in Lisbon. :: De dois, o que sobra é the other.
+We need others chairs. => We need other chairs. | We need more chairs. :: Antes de substantivo: other, sem s.
+Every other days I run. => I run every other day. | Every other day I run. :: Every other day, no singular.
+
+~usuk
+"I saw her the other day" can mean last Monday or last spring, on both sides of the Atlantic. For Tuesdays that come and go, Americans say "every other Tuesday". The British say that too, or "once a fortnight", which means every two weeks, and which no American understands.
+
+~say
+One of my shoes was in the lake, and {the other} was on the judge. | Um dos meus sapatos estava no lago, e o outro estava no juiz.
+{Every other} house on this street has a ghost. | Casa sim, casa não, nesta rua tem um fantasma.
+They finished {each other's} sentences and {each other's} desserts. | Eles terminavam as frases e as sobremesas um do outro.
+Wait {another} five minutes. He always comes back for his hat. | Espere mais cinco minutos. Ele sempre volta para buscar o chapéu.
+{Other than} the weather, the food and the bed, it was perfect. | Tirando o tempo, a comida e a cama, foi perfeito.
+Some investors sell too early, and {others} never sell. The rich do {the other} thing. | Alguns investidores vendem cedo demais, e outros nunca vendem. Os ricos fazem a outra coisa.
+
+~words
+identical | adjective | exactly the same | idêntico | The two caves are {identical}. | identical twins = gêmeos idênticos
+duplicate | noun | an exact copy | duplicata, cópia | This key is a {duplicate}. | verbo: du-pli-KATE; in duplicate = em duas vias
+alternate | adjective | every second one; another possible one | alternado; alternativo | We meet on {alternate} Fridays. | verbo: AL-ter-nate
+respectively | adverb | in the same order as before | respectivamente | They're 86 and 85, {respectively}. | não é respectfully (com respeito)
+corridor | noun | a long, narrow passage | corredor | There's a {corridor} behind the door. | em casa, hallway; quem corre = runner
+distinguish | verb | to see the difference between two things | distinguir | I can't {distinguish} one cave from the other. | distinguished = ilustre
+
+~talk A cupboard
+Trudy: One of you is tall, and the other one is hungry. Have a cracker.
+Rafael: Thank you. Is there another exit, Mrs. Brandt?
+Trudy: Just the stairs. Why?
+Rafael: There's another door. Behind the other cheeses.
+Trudy: That's a cupboard.
+Dev: There was one just like it in the other cave. The one on the other side of the highway.
+Trudy: Was there? Well, every other cave in Wisconsin has a cupboard.
+Rafael: There's cold air coming from under it.
+Trudy: From the other side of a cupboard. You boys need sleep.
+Dev: Mrs. Kowalski gave us the same crackers.
+Trudy: Did she? Some people have good taste, and others are married to Stan.
+Rafael: I thought that the two families had nothing to do with each other.
+Trudy: Nothing. Have another cracker.
+? What does Trudy say is behind the door? => A cupboard. | Nothing, it's a cupboard. | It's a cupboard. | Only a cupboard.
+? What makes Rafael suspicious? :: the cold air under the door | the taste of the cracker | the number of stairs
+? "The two families have nothing to do with {each other}."
+
+~read The other brother
+There were two of us. One was good at everything, and the other was me. Teachers would open the list on the first day of school, look up, and say, "Another one!" and smile, and by the second week they'd stopped smiling. He played the piano every other evening, and on the others he won things. I'm not complaining. We were fond of each other. When he was twenty he went to the capital, and he became a famous man, and people here began to stop me in the street. "Aren't you the brother?" they'd say. I got used to that, too. Last month I went to visit him for the first time in years. He has a house with another house inside it, for guests. In the kitchen there was an old woman who'd worked for him since the beginning. She put down her knife when she saw me, and she wiped her hands. "Oh," she said. "So you're the one he's always talking about."
+? How did the teachers feel after two weeks? :: disappointed | proud | afraid
+? What does the narrator find out in the kitchen? => His brother talks about him all the time. | That his brother always talks about him. | His brother is always talking about him. | His brother always talks about him.
+? One brother is famous, and {the other} is the narrator.
+
+~sound
+use: th-voiced, contrast-stress
+words: another, the other, the others, each other
+line: One was mine, another was yours, and the other two belonged to each other.
+
+~role
+you: one of two identical twins, and today you're the other one
+they: the other twin's oldest friend, who's noticed something
+goal: Get through the conversation. Use the other day, each other, another, the others and other than.
+twist: The friend also has a twin.
+> The other day you told me that you hated coffee.
+> There's another thing. Your scar was on the other hand.
+> Do you two ever talk about each other?
+
+~write
+Describe two places, two people or two halves of your life that seem identical, until one detail gives them away.
+- one, and the other
+- some, and others
+- every other, or the other day
+
+~think
+What would the other you be doing now, the one who said yes, or no, on that day?
+What do you and your best friend know about each other that nobody else knows?
+
+~test
+? This elevator's full. We'll take the next one. No, there are only two. We'll take __. :: the other | another | other || Só há dois. || We'll take the other.
+? He calls his mother every {other} Sunday, so twice a month. || Um sim, um não. || every other Sunday.
+? [Diga em inglês] Eles não se falam há anos. (um com o outro) => They haven't spoken to each other for years. | They haven't spoken to each other in years. | They haven't talked to each other for years. | They haven't talked to each other in years.
+? [Corrija] I've read one of the two books. Another is too long, and the others people didn't like it. => I've read one of the two books. The other is too long, and other people didn't like it. | I've read one of the two books. The other one is too long, and other people didn't like it.
+open: Tell the story of two neighbors, two shops or two languages that have lived next to each other for a hundred years. What does each of them say about the other?
