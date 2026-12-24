@@ -62,7 +62,7 @@ Pronto quando 100% das unidades e dos exercícios estão no mapa, o build falha 
 
 ### 4. Motor e tracer bullet
 
-Escreva o plano com `writing-plans`. Com `test-driven-development`, leve uma unidade só, am/is/are, do texto até a tela: as 13 etapas, a correção, o registro e a retomada. Consulte o `context7-mcp` antes de usar uma biblioteca e o guia de artifacts antes de usar um recurso da página.
+Escreva o plano com `writing-plans`. Com `test-driven-development`, leve uma unidade só, am/is/are, do texto até a tela: as 13 etapas, a correção, o registro e a retomada. Consulte o `context7-mcp` antes de usar uma biblioteca. Antes de usar um recurso da página do artifact, leia o guia e as definições de tipos dele: elas trazem cada recusa e a ordem em que as respostas chegam, e os substitutos dos testes seguem o que está ali.
 
 Pronto quando um teste no navegador percorre as 13 etapas dessa unidade, fecha a aba no meio de uma atividade e volta a ela.
 
@@ -197,6 +197,8 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - "22" e "twenty-two" valem o mesmo. Um algarismo trocado conta como erro, mesmo que pareça só um dedo no lugar errado.
 - Os recursos da página do artifact (`claude.use`) podem demorar ou não existir. Toda espera tem limite, e o app segue sem o recurso.
 - No celular, a voz pode ficar parada até eu tocar num botão de som que a plataforma desenha no canto da tela. Me avise quando isso acontecer.
+- O Claude só fala com o microfone fechado, e a voz que eu paro só volta com um toque meu. A voz do navegador entra quando a do Claude falha, nunca por cima da minha pausa.
+- Recusar uma permissão ou um arquivo é uma resposta minha. O app aceita, diz o que muda e segue.
 - No aparelho novo, espere o banco antes de abrir a primeira aula, ou ela começa do zero por cima do progresso.
 - A resposta do Claude que chega depois da troca de atividade é descartada, e só um pedido fica aberto por vez.
 - O banco aceita até 256 KiB por documento e a última gravação vence: junte antes de gravar.

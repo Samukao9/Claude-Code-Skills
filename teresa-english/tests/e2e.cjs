@@ -13,9 +13,11 @@ const PDFJS = process.env.PDFJS_DIR;
 /**
  * What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device; `slow` is how long the database takes.
  * `reply.wait` holds each answer until __let() is called; `reply.deaf` ignores a cancelled request, as a late answer would.
+ * `voice` turns Claude's voice on: `said` is what it read, `refuse` the code of its next refusals.
  */
-const FAKE = ({ docs, reply, slow = 0 }) => {
+const FAKE = ({ docs, reply, voice, slow = 0 }) => {
   window.__reply = reply;
+  window.__voice = voice;
   window.__held = [];
   window.__let = () => window.__held.splice(0).forEach(go => go());
   window.__spoken = [];
@@ -37,6 +39,10 @@ const FAKE = ({ docs, reply, slow = 0 }) => {
       const text = typeof input === 'string' ? input : input.map(m => m.content).join('\n');
       return { text: /role play/i.test(text) && !/JSON/.test(text) ? 'No kidding! Is this your first winter?' : reply.text, truncated: false };
     }, { limits: async () => ({ maxPromptBytes: 262144, ...(reply.images && { images: { maxCount: reply.images } }) }) }),
+    tts: voice && {
+      speak: async lines => { if (voice.refuse) throw Object.assign(new Error(voice.refuse), { code: voice.refuse }); voice.said.push(...lines.map(l => l.text)); return { playedMs: 1 }; },
+      stop: async () => {}, onLine: () => () => {}, onSound: () => () => {},
+    },
   };
   window.claude = { use: async name => kinds[name] ?? null };
 };
@@ -486,6 +492,23 @@ async function run() {
       assert.equal(await stage.getByRole('button', { name: 'Ler em voz alta' }).count(), 0);
       await toStep(page, 'Writing');
       await page.locator('.stage textarea').first().fill("I'm new here.");
+    },
+    async 'a voice stopped in the middle of a scene stays quiet until the learner asks for it, and the browser does not talk over that'() {
+      const page = await screen({ claude: { voice: { said: [] } } });
+      await page.go('aula');
+      await toStep(page, 'Speaking');
+      const stage = page.locator('.stage'), box = stage.getByRole('checkbox', { name: 'Ouvir as falas em voz alta' });
+      const heard = async () => [await page.evaluate(() => window.__voice.said.length), await page.evaluate(() => window.__spoken.length), await box.isChecked()];
+      await press(page, 'Começar a cena');
+      await box.waitFor();
+      assert.deepEqual(await heard(), [1, 0, true]);
+      await page.evaluate(() => { window.__voice.refuse = 'no_gesture'; });
+      for (let i = 0; i < 2; i++) { await stage.locator('textarea').first().fill("I'm new here."); await press(page, 'Responder'); await box.waitFor(); }
+      assert.deepEqual(await heard(), [1, 0, true]);
+      await page.evaluate(() => { window.__voice.refuse = null; });
+      await box.uncheck();
+      await box.check();
+      assert.deepEqual(await heard(), [2, 0, true]);
     },
     async 'Escape closes one thing at a time, the word card before the pane, and only an idle one is left for the voice to stop'() {
       const page = await screen({ width: 1440, claude: { reply: { text: 'Because age uses be.' } } });

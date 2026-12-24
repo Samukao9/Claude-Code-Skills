@@ -26,10 +26,10 @@ export async function remoteStore() {
   };
 }
 
-/** Offers a text file to the learner. Falls back to a plain download outside claude.ai. */
+/** Offers a text file to the learner, who may say no: that is an answer, not a failure. Falls back to a plain download outside claude.ai. */
 export async function saveFile(filename, text) {
   const downloads = await use('downloads');
-  if (downloads) return downloads.save({ filename, data: text });
+  if (downloads) return downloads.save({ filename, data: text }).catch(e => { if (e?.code !== 'declined') throw e; });
   if (onClaude()) throw new Error('unavailable');
   const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text], { type: 'text/plain' })), download: filename });
   a.click();

@@ -1,6 +1,6 @@
 // Pronunciation, shadowing, reading aloud, transcripts and short notes.
 import { h, button } from './dom.js';
-import { en, hear, hearSlow, noVoice, micButton, compare, verdict, sounded, speechNotes, tapWords } from './parts.js';
+import { en, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords } from './parts.js';
 import { audioBar, readingBox } from './question.js';
 import { diffWords, tokens } from '../core/check.js';
 import { annotate, chunk } from '../core/phonetics.js';
@@ -42,7 +42,7 @@ export function say(a, env) {
     a.single ? h('div', { class: 'word' }, en(a.text, 'p', 'stem'), h('span', { class: 'ipa' }, `/${ipaOf(a.text)}/`)) : sounded(a.text),
     entry?.syl > 1 && h('p', { class: 'muted' }, `${entry.syl} sílabas, a forte é a ${entry.strong}ª.`),
     !a.single && speechNotes(a.text),
-    noVoice() ? h('p', { class: 'muted small' }, 'Este navegador não tem voz em inglês. Use a transcrição fonética como guia.') : h('div', { class: 'row' }, hear(a.text, { kind: 'main' }), hearSlow(a.text)),
+    noVoice() ? silent('Use a transcrição fonética como guia.') : h('div', { class: 'row' }, hear(a.text, { kind: 'main' }), hearSlow(a.text)),
     speakAndCheck(a.text), selfMark(env));
 }
 
@@ -74,7 +74,7 @@ export function shadow(a, env) {
     h('div', { class: 'chunks' }, pieces), one,
     h('p', { class: 'small muted' }, 'Em negrito, as palavras fortes. O arco mostra onde uma palavra gruda na outra.'),
     speechNotes(a.text),
-    noVoice() ? h('p', { class: 'muted small' }, 'Este navegador não tem voz em inglês. Leia em voz alta seguindo as marcas.')
+    noVoice() ? silent('Leia em voz alta seguindo as marcas.')
       : h('div', { class: 'row' }, hearSlow(a.text, { label: 'Frase inteira, devagar' }), hear(a.text, { label: 'Velocidade natural', kind: 'main', rate: 1.05 })),
     speakAndCheck(a.text), selfMark(env, { ask: 'Você já consegue acompanhar na velocidade natural?', yes: 'Sim, junto com o modelo', no: 'Ainda tropeço' }));
 }

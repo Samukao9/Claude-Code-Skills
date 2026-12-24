@@ -1,6 +1,6 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
 import { h, icon, button, textbox, coarse } from './dom.js';
-import { en, hear, hearSlow, noVoice, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords } from './parts.js';
+import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords } from './parts.js';
 import { startAttempt, submit, askHint, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
@@ -23,7 +23,7 @@ export function audioBar(audio, { slow = true, onLine } = {}) {
   return h('div', { class: 'audio' },
     hear(audio.lines, { rate, onLine, kind: 'main' }),
     slow && hearSlow(audio.lines, { rate: rate * 0.75, onLine }),
-    h('p', { class: 'small' }, noVoice() ? 'Este navegador não tem voz em inglês. Abra no Chrome ou no Edge, ou pule esta atividade: ela fica guardada nas pendências.' : audio.title ? en(audio.title) : 'Ouça quantas vezes quiser.'));
+    noVoice() ? silent('Se preferir, pule esta atividade: ela fica guardada nas pendências.') : h('p', { class: 'small' }, audio.title ? en(audio.title) : 'Ouça quantas vezes quiser.'));
 }
 
 export function readingBox({ title, paragraphs }, env) {

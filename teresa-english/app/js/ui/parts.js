@@ -1,6 +1,6 @@
 // Pieces shared by the activities: hearing, speaking, corrections, word cards.
 import { h, icon, button, toast, copyText } from './dom.js';
-import { speak, stop, isPlaying, voiceSource, explainVoice, canListen, listen, explainListen, canRecord, record, playBack } from '../voice.js';
+import { speak, stop, isPlaying, voiceSource, explainVoice, explainSilence, canListen, listen, explainListen, canRecord, record, playBack } from '../voice.js';
 import { annotate } from '../core/phonetics.js';
 import { lookup, ipaOf } from '../data.js';
 import { diffWords } from '../core/check.js';
@@ -11,6 +11,9 @@ export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.
 
 /** Text with **no** markup inside, as lines for the voice. */
 const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]) => ({ who, text })));
+
+/** On a phone the reading only begins at the platform's own button. */
+export const soundWaits = () => toast('Para ouvir, toque no botão de som que apareceu no canto da tela.');
 
 /**
  * A button that speaks. Clicking the one that is playing stops it.
@@ -23,7 +26,7 @@ export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kin
   const show = on => { mine = on; b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); text.textContent = on ? 'Parar' : label; };
   async function run() {
     if (mine && isPlaying()) { stop(); show(false); return; }
-    const p = speak(toLines(what), { rate, onLine, onWait: () => toast('Para ouvir, toque no botão de som que apareceu no canto da tela.') });
+    const p = speak(toLines(what), { rate, onLine, onWait: soundWaits });
     show(true);
     try { await p; onDone?.(); } catch (e) { toast(explainVoice(e)); } finally { show(false); onLine?.(-1); }
   }
@@ -31,6 +34,8 @@ export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kin
 }
 export const hearSlow = (what, opts = {}) => hear(what, { label: 'Devagar', rate: 0.75, icon: 'slow', ...opts });
 export const noVoice = () => voiceSource() === 'none' || voiceSource() === 'denied';
+/** The note that takes the place of the sound buttons, with what to do instead. */
+export const silent = instead => h('p', { class: 'muted small' }, `${explainSilence()} ${instead}`);
 
 /** Speech to text into `onText`. Null when the browser cannot do it. */
 export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
@@ -44,7 +49,7 @@ export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
     let heard = '';
     session = listen({
       onText: t => { heard = t; onText(t); },
-      onEnd: code => { session = null; show(false); if (code) toast(explainListen(code)); if (code === 'not_granted') b.hidden = true; onEnd?.(heard, code); },
+      onEnd: code => { session = null; show(false); if (code) toast(explainListen(code)); if (!canListen()) b.hidden = true; onEnd?.(heard, code); },
     });
     show(true);
   }
@@ -59,7 +64,7 @@ export function compare(text, { onRefused } = {}) {
     ...(url ? [hear(text, { label: 'Modelo' }), button('Minha gravação', { icon: 'play', on: () => playBack(url) })] : []));
   async function begin() {
     let live;
-    try { live = await record(); } catch (e) { if (e?.code !== 'cancelled') { toast(explainListen('not_granted')); box.replaceChildren(); onRefused?.(); } return; }
+    try { live = await record(); } catch (e) { if (e?.code !== 'cancelled') { toast(explainListen(e?.code)); box.replaceChildren(); onRefused?.(); } return; }
     const end = button('Terminar gravação', { icon: 'stop', kind: 'live', on: live.stop });
     box.replaceChildren(end);
     end.focus();

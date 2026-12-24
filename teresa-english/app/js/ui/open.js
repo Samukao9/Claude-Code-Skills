@@ -1,6 +1,6 @@
 // Free production: writing, speaking freely, translating into Portuguese and role play.
 import { h, button, textbox, coarse, toast } from './dom.js';
-import { en, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice } from './parts.js';
+import { en, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
 import { readingBox } from './question.js';
 import { tokens } from '../core/check.js';
 import { correctionPrompt, readCorrection, translationPrompt, readJudge, rolePrompt } from '../core/prompts.js';
@@ -169,6 +169,9 @@ export function role(a, env) {
     h('div', { class: 'card' }, en(a.scene, 'p'), h('dl', { class: 'fix' }, h('dt', {}, 'Você é'), h('dd', { lang: 'en' }, r.you), h('dt', {}, 'Do outro lado'), h('dd', { lang: 'en' }, r.they), h('dt', {}, 'Seu objetivo'), h('dd', { lang: 'en' }, r.goal))),
     list, bar, out);
 
+  /** After the learner stops the voice, claude.ai only gives it back at a click of theirs. The box stays as they left it, and ticking it again is that click. */
+  const say = text => speak([{ who: name, text }], { onWait: soundWaits }).catch(e => { if (e?.code !== 'no_gesture') aloud = false; });
+
   async function theirTurn() {
     busy = true; draw();
     let text;
@@ -183,7 +186,7 @@ export function role(a, env) {
     const said = turns.filter(t => t[0] === 'they').length;
     if (!text && said < r.lines.length) { text = r.lines[said]; add('they', text); }
     busy = false;
-    if (text) { turns.push(['they', text]); keep(); if (aloud && body.isConnected) speak([{ who: name, text }]).catch(() => { aloud = false; }); } else over = true;
+    if (text) { turns.push(['they', text]); keep(); if (aloud && body.isConnected) say(text); } else over = true;
     draw();
   }
 
@@ -207,7 +210,7 @@ export function role(a, env) {
       over ? '' : pen.field,
       h('div', { class: 'row' }, ...[!over && button('Responder', { icon: 'send', kind: 'main', on: reply }), !over && pen.mic, last && hear([[name, last]], { label: 'Ouvir de novo' }),
         mine().length >= 2 && button('Encerrar e corrigir', { icon: 'flag', kind: over ? 'main' : '', on: end })].filter(Boolean)),
-      over || noVoice() ? '' : h('div', { class: 'checks' }, h('label', {}, h('input', { type: 'checkbox', checked: aloud, on: { change: e => { aloud = e.target.checked; if (!aloud) stop(); } } }), h('span', {}, 'Ouvir as falas em voz alta'))));
+      over || noVoice() ? '' : h('div', { class: 'checks' }, h('label', {}, h('input', { type: 'checkbox', checked: aloud, on: { change: e => { aloud = e.target.checked; if (aloud) say(last); else stop(); } } }), h('span', {}, 'Ouvir as falas em voz alta'))));
     if (!coarse() && !over) pen.field.focus();
   }
 

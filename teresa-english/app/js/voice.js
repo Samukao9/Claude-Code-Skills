@@ -88,22 +88,25 @@ function speakInBrowser(lines, rate, mine, onLine) {
  */
 export async function speak(what, { rate = 1, onLine, onWait } = {}) {
   const lines = (typeof what === 'string' ? [{ text: what }] : what).map(l => ({ who: '', ...l }));
-  stop();
+  const closing = stop();
   const mine = ++run, pace = Math.max(0.7, Math.min(1.5, rate * prefs.rate));
   setPlaying(true);
   try {
+    // Claude's voice is refused while the microphone is on. With it off nothing is awaited: the voice has to come straight from the click.
+    if (closing) { await closing; if (mine !== run) return; }
     if (voiceSource() === 'claude') {
       const cast = castVoices(lines.map(l => l.who).filter(Boolean));
       const off = onLine ? tts.onLine?.(({ line }) => mine === run && onLine(line)) : null;
       waiting = onWait;
       if (muted) tellWait();
       try {
-        await tts.speak(lines.map(l => ({ text: l.text, language: 'en', ...(cast[l.who] && { voice: cast[l.who] }) })), { rate: pace });
+        await tts.speak(lines.map(l => ({ text: l.text, language: 'en-US', ...(cast[l.who] && { voice: cast[l.who] }) })), { rate: pace });
         return;
       } catch (e) {
-        if (mine !== run || e?.code === 'viewer_stopped' || e?.code === 'stopped') return;
-        if (e?.code === 'not_granted') { denied = true; throw e; }
-        if (!synth) throw e;
+        if (mine !== run || e?.code === 'stopped') return;
+        if (e?.code === 'not_granted') denied = true;
+        // Turned off, or stopped a moment ago: the learner chose silence, and the browser's voice would talk over that.
+        if (denied || e?.code === 'no_gesture' || !synth) throw e;
       } finally { if (mine === run) waiting = null; if (typeof off === 'function') off(); }
     }
     if (!synth || denied) throw { code: denied ? 'not_granted' : 'no_voice' };
@@ -111,37 +114,61 @@ export async function speak(what, { rate = 1, onLine, onWait } = {}) {
   } finally { if (mine === run) setPlaying(false); }
 }
 
-/** Silence: nothing is played, heard or recorded after this. */
+/** Silence: nothing is played, heard or recorded after this. Returns a promise when the microphone was on, kept once it has closed. */
 export function stop() {
   run++;
   const end = halt;
   halt = null;
-  end?.();
-  try { tts?.stop?.(); } catch { /* nothing was playing */ }
+  const closing = end?.();
+  Promise.resolve(tts?.stop()).catch(() => { /* nothing was playing */ });
   synth?.cancel?.();
   setPlaying(false);
+  return closing;
 }
 
-export const explainVoice = e => (e?.code === 'not_granted' ? 'A voz está desligada nesta página. Ligue-a no menu do artifact ou leia o texto em voz alta.'
-  : e?.code === 'rate_limited' ? 'O limite da voz foi atingido. Tente de novo mais tarde.' : 'Este navegador não tem voz em inglês. No Chrome e no Edge, em computador, ela funciona.');
+const OFF = 'A voz está desligada nesta página. Ligue-a nas permissões do artifact e recarregue.';
+const NONE = 'Este navegador não tem voz em inglês. No Chrome e no Edge, em computador, ela funciona.';
+const VOICE_TROUBLE = {
+  not_granted: OFF,
+  rate_limited: 'O limite da voz foi atingido. Tente de novo mais tarde.',
+  no_gesture: 'A voz está em silêncio agora. Espere alguns segundos e toque de novo para ouvir.',
+};
+export const explainVoice = e => VOICE_TROUBLE[e?.code] ?? NONE;
+/** Why there are no sound buttons. */
+export const explainSilence = () => (denied ? OFF : NONE);
 
 const Recognition = globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition ?? null;
 let refused = false;
 export const canListen = () => !refused && !!(dictation || Recognition);
 
-/** Call straight from a click. `onText` gets the whole text so far. */
+// Ways a dictation ends without anything having gone wrong.
+const ENDED = ['stopped', 'viewer_stopped', 'hidden', 'time_limit'];
+
+/** Call straight from a click. `onText` gets the whole text so far, `onEnd` a code only when something went wrong. */
 export function listen({ onText, onEnd }) {
   stop();
   let settled = '', closed = false;
   const join = extra => `${settled} ${extra}`.trim().replace(/\s+/g, ' ');
-  const end = code => { if (closed) return; closed = true; if (halt === session) halt = null; off.forEach(f => typeof f === 'function' && f()); if (code === 'not_granted') refused = true; onEnd?.(code); };
   const off = [];
+  const end = code => {
+    if (closed) return;
+    closed = true;
+    if (halt === session) halt = null;
+    off.forEach(f => f());
+    if (code === 'not_granted') refused = true;
+    if (code === 'unavailable') dictation = null;
+    onEnd?.(ENDED.includes(code) ? undefined : code);
+  };
   let session;
   if (dictation) {
-    off.push(dictation.onPartial(({ text }) => onText(join(text))), dictation.onFinal(({ text }) => { settled = join(text); onText(settled); }));
-    off.push(dictation.onState(({ state, reason }) => { if (state === 'idle' && reason !== undefined) end(); }));
-    dictation.start({ language: 'en-US' }).catch(e => end(e?.code ?? 'failed'));
-    session = () => Promise.resolve(dictation.stop()).catch(() => {}).then(() => end());
+    const ear = dictation;
+    // Listens to the platform only once this session is on: what comes earlier belongs to the one that is still finishing.
+    const begin = () => {
+      if (closed) return ear.stop();
+      off.push(ear.onPartial(({ text }) => onText(join(text))), ear.onFinal(({ text }) => { settled = join(text); onText(settled); }), ear.onState(({ state, reason }) => { if (state === 'idle') end(reason); }));
+    };
+    ear.start({ language: 'en-US' }).then(begin).catch(e => end(e?.code ?? 'failed'));
+    session = () => ear.stop().catch(() => {}).then(() => end());
   } else {
     const r = new Recognition();
     Object.assign(r, { lang: 'en-US', interimResults: true, continuous: true });
@@ -150,7 +177,7 @@ export function listen({ onText, onEnd }) {
       settled = all.filter(x => x.isFinal).map(x => x[0].transcript).join(' ').trim();
       onText(join(all.filter(x => !x.isFinal).map(x => x[0].transcript).join(' ')));
     };
-    r.onerror = e => end(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'not_granted' : e.error === 'no-speech' ? 'silent' : 'failed');
+    r.onerror = e => end({ 'not-allowed': 'not_granted', 'service-not-allowed': 'not_granted', 'audio-capture': 'no_mic', 'no-speech': 'silent' }[e.error] ?? 'failed');
     r.onend = () => end();
     try { r.start(); } catch { end('failed'); }
     session = () => r.stop();
@@ -159,9 +186,15 @@ export function listen({ onText, onEnd }) {
   return { stop: session };
 }
 
-export const explainListen = code => (code === 'not_granted' ? 'O microfone não está liberado nesta página. Para usar, libere-o nas permissões e recarregue.'
-  : code === 'dismissed' ? 'O microfone ainda não foi liberado. Toque de novo e permita.'
-  : code === 'silent' ? 'Não ouvi nada. Tente de novo, mais perto do microfone.' : code ? 'O reconhecimento de voz falhou. Tente de novo.' : '');
+const MIC_TROUBLE = {
+  not_granted: 'O microfone não está liberado nesta página. Para usar, libere-o nas permissões e recarregue.',
+  dismissed: 'O microfone ainda não foi liberado. Toque de novo e permita.',
+  no_mic: 'Não encontrei um microfone neste aparelho.',
+  silent: 'Não ouvi nada. Tente de novo, mais perto do microfone.',
+  rate_limited: 'O ditado está ocupado agora, talvez em outra aba. Tente de novo em instantes.',
+};
+export const explainListen = code => MIC_TROUBLE[code]
+  ?? (code === 'unavailable' ? `O ditado do Claude não está disponível nesta conta.${canListen() ? ' Toque de novo para usar o do navegador.' : ''}` : 'O reconhecimento de voz falhou. Tente de novo.');
 
 let noMic = false, tape = '';
 export const canRecord = () => !noMic && !!(globalThis.navigator?.mediaDevices?.getUserMedia && globalThis.MediaRecorder);
@@ -171,7 +204,7 @@ export async function record() {
   stop();
   const mine = run;
   let stream;
-  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { if (e?.name !== 'AbortError') noMic = true; throw { code: 'not_granted' }; }
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { if (e?.name !== 'AbortError') noMic = true; throw { code: e?.name === 'NotFoundError' ? 'no_mic' : 'not_granted' }; }
   const free = () => stream.getTracks().forEach(t => t.stop());
   if (mine !== run) { free(); throw { code: 'cancelled' }; }
   const rec = new MediaRecorder(stream), parts = [];

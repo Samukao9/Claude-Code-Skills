@@ -11,7 +11,7 @@ import { unitReport, registerText, pending, dropPending, write } from '../core/p
 import { place } from '../core/session.js';
 import { isOpen, closeBook, onBooks } from '../book.js';
 import { aiStatus, onAi } from '../ai.js';
-import { voiceSource, prefs, onPlaying } from '../voice.js';
+import { voiceSource, explainSilence, prefs, onPlaying } from '../voice.js';
 import { saveFile } from '../platform.js';
 import { loadUnit } from '../data.js';
 
@@ -103,7 +103,7 @@ export function notebookScreen(app, { study }) {
 }
 
 const AI = { on: 'Ligado: correção de textos, simulações e conversa com a Teresa.', off: 'Não disponível nesta página. A aula funciona com pistas, gabarito, listas de conferência e textos prontos para copiar.', checking: 'Procurando o Claude nesta página.' };
-const VOICE = { claude: 'Voz do Claude.', browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.', none: 'Este navegador não tem voz.', denied: 'A voz está desligada nesta página. Ligue no menu do artifact.' };
+const VOICE = { claude: 'Voz do Claude.', browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.' };
 
 export function settingsScreen(app, { paste, saveProfile }) {
   const p = { ...app.learner }, live = [];
@@ -116,7 +116,7 @@ export function settingsScreen(app, { paste, saveProfile }) {
   return page('Ajustes', 'Tudo aqui fica no seu espaço particular.',
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Teresa passa a usar isto nas próximas atividades.'); } }))),
     part('Seus livros', h('p', {}, 'Abra cada PDF uma vez. O app reconhece o livro e mostra a página e o exercício certos na etapa PDF Exercises.'), watch(onBooks, shelf)),
-    part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE[voiceSource()])), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
+    part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
     part('Cópia de segurança', h('p', {}, app.store.local ? 'O progresso é salvo a cada resposta neste navegador' : 'Este navegador não deixa guardar nada nesta página', app.store.status() === 'local' ? '.' : ' e no seu espaço particular do artifact.'),
       h('div', { class: 'row' }, button('Baixar tudo', { icon: 'save', on: () => saveFile('teresa-copia.json', app.store.exportText()).catch(async () => toast((await copyText(app.store.exportText())) ? 'O download não está liberado: a cópia foi para a área de transferência.' : 'Não consegui salvar nem copiar.')) }), button('Restaurar de um texto', { icon: 'open', on: paste }), h('claude-share'))));
 }
