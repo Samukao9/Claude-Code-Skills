@@ -2,14 +2,20 @@
 import { use } from './platform.js';
 
 const CLAUDE_VOICES = ['airy', 'rounded', 'glassy', 'buttery'];
-const CAST = { Maya: 'airy', Tyler: 'rounded', Lucia: 'glassy', Dev: 'buttery', Walt: 'rounded', Grace: 'airy', Rafael: 'buttery', 'Mrs. Novak': 'glassy' };
+// Most frequent first: when two of them want the same voice, the first one here keeps it. Chosen so that people who share scenes rarely clash.
+const CAST = {
+  Rafael: 'rounded', Dev: 'buttery', Lucia: 'airy', Maya: 'glassy', Tyler: 'buttery', Grace: 'glassy', 'Mrs. Novak': 'airy', Walt: 'rounded',
+  Jim: 'rounded', Eleanor: 'airy', Harriet: 'airy', Okafor: 'glassy', 'Inês': 'glassy', Whitlock: 'buttery', Dolores: 'airy', Gus: 'rounded', Trudy: 'glassy',
+  Judge: 'airy', Stan: 'buttery', Pike: 'buttery', Lindgren: 'buttery', 'Mrs. Lindgren': 'glassy', Herman: 'rounded', Margaret: 'airy', Clerk: 'glassy', Lawyer: 'glassy',
+};
 
 /** Each speaker of a conversation gets a voice of their own; the regular characters keep the same one across units. */
 export function castVoices(names) {
   const out = {}, free = new Set(CLAUDE_VOICES);
   const people = [...new Set(names)];
-  for (const n of people) if (CAST[n] && free.has(CAST[n])) { out[n] = CAST[n]; free.delete(CAST[n]); }
-  for (const n of people) if (!out[n]) { const [v] = free.size ? free : [CLAUDE_VOICES[people.indexOf(n) % 4]]; out[n] = v; free.delete(v); }
+  const give = (n, v) => { out[n] = v; free.delete(v); };
+  for (const n of Object.keys(CAST)) if (people.includes(n) && free.has(CAST[n])) give(n, CAST[n]);
+  for (const n of people) if (!out[n]) give(n, free.size ? [...free][0] : CLAUDE_VOICES[people.indexOf(n) % 4]);
   return out;
 }
 

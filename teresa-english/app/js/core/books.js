@@ -25,6 +25,13 @@ export const chapterName = (book, c) => (c > (book.chapters ?? Infinity) ? 'apê
 /** "página 3", "páginas 3 e 4", "páginas 3 a 7" */
 export const span = (a, z, name = p => p) => (a === z ? `página ${name(a)}` : `páginas ${name(a)} ${z - a > 1 ? 'a' : 'e'} ${name(z)}`);
 
+/** Everything a unit takes from one book: "páginas 1 a 11 e A1 a A8". `name` turns a page of the PDF into what is shown. */
+export function whereIn(book, refs, name = p => printed(book, p)) {
+  const all = refs.map(r => span(...refPages(book, r), name));
+  if (all.length === 1) return all[0];
+  return `páginas ${new Intl.ListFormat('pt', { type: 'conjunction' }).format(all.map(t => t.replace(/^\S+ /, '')))}`;
+}
+
 /** Pieces of pages gathered into at most `max` images, each about a page tall so the print stays legible. */
 export function imagesOf(pieces, max) {
   const out = [];

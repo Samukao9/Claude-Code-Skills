@@ -94,6 +94,36 @@ async function run() {
   }
   const forward = page => page.locator('.stage .foot .btn.main:visible').click();
 
+  /** Answers everything in the unit on screen, up to its report. Returns the kinds of activity met on the way. */
+  async function finishUnit(page) {
+    const kinds = new Set();
+    for (let guard = 0; guard < 160; guard++) {
+      const a = await current(page);
+      if (a.end) {
+        if (a.step === 'final') return kinds;
+        await page.locator('.stage .btn.main').click();
+        await page.waitForSelector('.act-head .origin');
+        continue;
+      }
+      kinds.add(a.kind ?? a.step);
+      if (a.step === 'review') { await press(page, 'Pular por enquanto'); await page.waitForTimeout(20); continue; }
+      await answer(page, a);
+      await forward(page);
+      await page.waitForTimeout(20);
+    }
+    throw new Error('the unit never ended');
+  }
+
+  /** Finds a unit on the map by its title and starts it. */
+  async function openUnit(page, unit) {
+    await page.go('mapa');
+    const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), unit);
+    await page.locator('input[type=search]').fill(title);
+    await page.locator('.units a:visible', { hasText: title }).first().click();
+    await page.getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
+    await page.waitForSelector('.stage .act');
+  }
+
   const cases = {
     async 'first visit: a wrong answer gets a hint, a second try, and reload comes back to the same place'() {
       const page = await screen();
@@ -120,21 +150,7 @@ async function run() {
     async 'a whole unit, thirteen steps, ends in a report and only opens the next one when authorized'() {
       const page = await screen();
       await page.go('aula');
-      const kinds = new Set();
-      for (let guard = 0; guard < 160; guard++) {
-        const a = await current(page);
-        if (a.end) {
-          if (a.step === 'final') break;
-          await page.locator('.stage .btn.main').click();
-          await page.waitForSelector('.act-head .origin');
-          continue;
-        }
-        kinds.add(a.kind ?? a.step);
-        if (a.step === 'review') { await press(page, 'Pular por enquanto'); await page.waitForTimeout(20); continue; }
-        await answer(page, a);
-        await forward(page);
-        await page.waitForTimeout(20);
-      }
+      const kinds = await finishUnit(page);
       assert.deepEqual([...kinds].sort(), ['book', 'info', 'open', 'pair', 'question', 'readaloud', 'review', 'role', 'say', 'shadow', 'transcript']);
       const report = await page.locator('.stage').innerText();
       assert.match(report, /Domino/);
@@ -146,6 +162,20 @@ async function run() {
       assert.ok(JSON.stringify(state).includes('g001'));
       await page.go('progresso');
       assert.match(await page.locator('main').innerText(), /1 de \d+ unidades/);
+    },
+    async 'the last unit has no book and no next one: it says so, and it can still be closed'() {
+      const page = await screen();
+      await openUnit(page, 'd032');
+      await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
+      await page.waitForFunction(() => /Unidade sem livro/.test(document.querySelector('.act-head h2')?.textContent ?? ''));
+      await page.locator('.rail button', { hasText: 'Grammar' }).click();
+      await page.waitForSelector('.stage .option');
+      await finishUnit(page);
+      assert.match(await page.locator('.stage').innerText(), /última unidade da montanha/);
+      await press(page, 'Encerrar a unidade');
+      assert.match(await page.locator('.stage').innerText(), /Você encerrou a última unidade da montanha/);
+      await page.go('progresso');
+      assert.match(await page.locator('main').innerText(), /1 de 32 unidades/);
     },
     async 'commands: detours keep the resume point and the register carries it to another browser'() {
       const page = await screen();
@@ -257,11 +287,7 @@ async function run() {
   const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: path.join(process.env.SHOTS, `${name}.png`), fullPage: true });
   /** Opens the book step of a unit with the PDF in place and goes to the activity with this label. */
   async function bookAt(page, unit, file, label) {
-    await page.go('mapa');
-    const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), unit);
-    await page.locator('input[type=search]').fill(title);
-    await page.locator('.units a:visible', { hasText: title }).first().click();
-    await page.getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
+    await openUnit(page, unit);
     await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
     if (await page.locator('input[type=file]').count()) await page.locator('input[type=file]').setInputFiles(path.join(process.env.TERESA_BOOKS, file));
     for (let k = 0; k < 90 && await page.locator('.act-head h2').textContent() !== label; k++) { await page.getByRole('button', { name: 'Pular por enquanto' }).click(); await page.waitForTimeout(10); }
@@ -283,6 +309,31 @@ async function run() {
     assert.match(await page.evaluate(() => JSON.stringify(window.__asked.at(-1))), /exercise 1 of the student's own grammar book/);
     await page.evaluate(() => { document.getElementById('toast').hidden = true; });
     await shot(page, 'book-extra');
+  };
+  if (process.env.TERESA_BOOKS && PDFJS) cases['the real advanced book: the exercise is cut out of its page and the key shows up only after the attempt'] = async () => {
+    const page = await screen();
+    await openUnit(page, 'k001');
+    await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
+    await page.locator('input[type=file]').setInputFiles(path.join(process.env.TERESA_BOOKS, 'azar.pdf'));
+    await drawn(page);
+    await shot(page, 'book-azar');
+    assert.match(await page.locator('.lesson-head').innerText(), /páginas 1 a 11 e A1 a A8 \(15 a 25 e 452 a 459 do PDF\)/);
+    const stage = page.locator('.stage');
+    await page.locator('.items textarea').first().fill('What is your name?');
+    await press(page, 'Conferir');
+    await page.waitForSelector('text=Respostas guardadas');
+    assert.equal(await stage.locator('.sheet').count(), 1, 'half of the exercise is still to come, so no key yet');
+    await forward(page);
+    await page.locator('.items textarea').first().fill('Why did you come here?');
+    await press(page, 'Conferir');
+    await page.waitForSelector('text=Gabarito do exercício 1 do capítulo 1');
+    assert.equal(await stage.locator('.keyrow').count(), 2, 'the answers of both halves are there to compare');
+    await page.waitForFunction(() => [...document.querySelectorAll('.stage .sheet')].every(x => !x.hasAttribute('aria-busy')));
+    await shot(page, 'book-azar-key');
+    await bookAt(page, 'k002', 'azar.pdf', 'Exercício 2 do capítulo 2');
+    await page.locator('.items textarea').first().fill('She is waiting outside.');
+    await press(page, 'Conferir');
+    await page.waitForSelector('text=O livro não traz gabarito deste exercício');
   };
   if (process.env.TERESA_BOOKS && PDFJS) cases['the real book: opens, shows the exercise, checks against the key'] = async () => {
     const page = await screen();

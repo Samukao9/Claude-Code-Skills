@@ -30,8 +30,15 @@ function testRows(acts, answers) {
   });
 }
 
+const CLOSING = {
+  open: 'A próxima unidade só abre quando você autorizar. Se preferir, reforce antes o que ainda não está firme.',
+  closed: 'Você já encerrou esta unidade.',
+  last: 'Esta é a última unidade da montanha. Encerre quando estiver satisfeito com ela.',
+  lastClosed: 'Você encerrou a última unidade da montanha. As quatro pistas continuam abertas, e REVISAR traz o que ainda não está firme.',
+};
+
 /** Three lists, the test itself, and the only button that opens the next unit. */
-export function unitEnd({ state, unit, acts, next, onNext, onReinforce, onStep }) {
+export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce, onStep }) {
   const report = unitReport(state, unit.id);
   const group = (status, empty) => {
     const rows = report.filter(r => r.status === status);
@@ -43,8 +50,8 @@ export function unitEnd({ state, unit, acts, next, onNext, onReinforce, onStep }
     h('p', {}, 'Isto vem do que você respondeu nesta unidade. Resposta com pista vale menos, e menos de três respostas não dizem nada: por isso algumas etapas ficam sem avaliação.'),
     group('solid', 'Nenhuma etapa ainda.'), group('weak', 'Nada pendente.'), group('none', 'Todas as etapas foram avaliadas.'),
     rows.length > 0 && h('section', { class: 'part' }, h('h3', {}, 'O teste, item por item'), h('ul', { class: 'errs' }, rows)),
-    h('div', { class: 'fb' }, h('p', {}, closed ? 'Você já encerrou esta unidade.' : next ? 'A próxima unidade só abre quando você autorizar. Se preferir, reforce antes o que ainda não está firme.' : 'Esta é a última unidade da montanha. Volte às pistas que quiser refazer.'),
-      h('div', { class: 'row' }, next && button(closed ? 'Ir para a próxima unidade' : 'Autorizar a próxima unidade', { kind: 'main', on: onNext }), button('Reforçar as dificuldades', { icon: 'again', on: onReinforce })),
+    h('div', { class: 'fb' }, h('p', {}, CLOSING[next ? (closed ? 'closed' : 'open') : closed ? 'lastClosed' : 'last']),
+      h('div', { class: 'row' }, next && button(closed ? 'Ir para a próxima unidade' : 'Autorizar a próxima unidade', { kind: 'main', on: onNext }), !next && !closed && button('Encerrar a unidade', { kind: 'main', on: onClose }), button('Reforçar as dificuldades', { icon: 'again', on: onReinforce })),
       next && h('p', { class: 'small' }, 'Depois desta: ', en(next.title), `, ${next.pt}.`)));
 }
 

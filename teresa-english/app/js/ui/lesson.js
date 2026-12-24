@@ -11,7 +11,7 @@ import { STEPS, stepOf, stepIndex } from '../core/plan.js';
 import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/steps.js';
 import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
 import { record, addError, settleError } from '../core/progress.js';
-import { printed, refPages, span } from '../core/books.js';
+import { whereIn } from '../core/books.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
 import { loadUnit, lookup, ipaOf } from '../data.js';
@@ -185,6 +185,7 @@ function showUnitEnd() {
   paint(unitEnd({
     state: get(), unit, acts: run.acts, next,
     onNext: () => { update(s => closeUnit(s, unit.id, units)); openStep(next.id, 'grammar'); },
+    onClose: () => { update(s => closeUnit(s, unit.id, units)); showUnitEnd(); },
     onStep: key => openStep(unit.id, key, { detour: true, redo: true }),
     onReinforce: () => reinforce(unit),
   }));
@@ -271,11 +272,12 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeWord();
 
 function drawHead() {
   const u = app.index.byId[run.unit.id];
-  const books = [...new Map(run.unit.refs.filter(r => app.books[r.book]).map(r => [app.books[r.book], refPages(app.books[r.book], r)]))];
+  const refs = run.unit.refs.filter(r => app.books[r.book]);
+  const books = [...new Set(refs.map(r => r.book))].map(k => [app.books[k], refs.filter(r => r.book === k)]);
   document.documentElement.dataset.run = u.run;
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
-    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, [from, to]]) => `${b.short}, ${span(from, to, p => printed(b, p))} (${span(from, to).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`));
+    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, at]) => `${b.short}, ${whereIn(b, at)} (${whereIn(b, at, p => p).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`));
   document.title = `${run.unit.title} | Teresa`;
 }
 function drawRail() {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { printed, pageOf, refPages, span, imagesOf } from '../app/js/core/books.js';
+import { printed, pageOf, refPages, span, whereIn, imagesOf } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
 const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }, { from: 482, offset: 481, prefix: 'AK' }, { from: 559, offset: 567 }] };
@@ -45,6 +45,14 @@ test('pages are named in words', () => {
   assert.equal(span(3, 3), 'página 3');
   assert.equal(span(3, 4), 'páginas 3 e 4');
   assert.equal(span(469, 471, p => printed(azar, p)), 'páginas A18 a A20');
+});
+
+test('a unit that takes two stretches of a book names both, printed and in the PDF', () => {
+  const two = [{ chapter: 1, pages: [1, 11] }, { chapter: 21, pages: ['A1', 'A8'] }];
+  assert.equal(whereIn(azar, two), 'páginas 1 a 11 e A1 a A8');
+  assert.equal(whereIn(azar, two, p => p), 'páginas 15 a 25 e 452 a 459');
+  assert.equal(whereIn(azar, [{ chapter: 2, pages: [12, 13] }]), 'páginas 12 e 13');
+  assert.equal(whereIn(azar, [{ chapter: 2, pages: [12, 12] }]), 'página 12');
 });
 
 test('images for checking stay about a page tall and within the limit', () => {

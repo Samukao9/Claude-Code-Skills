@@ -5,7 +5,7 @@ import { STATUS, statusTag } from './report.js';
 import { RUNS, nameOf } from './map.js';
 import { dropzone } from './bookstep.js';
 import { openBook } from './side.js';
-import { printed, refPages, span } from '../core/books.js';
+import { whereIn } from '../core/books.js';
 import { stepOf, stepIndex } from '../core/plan.js';
 import { unitReport, registerText } from '../core/progress.js';
 import { place } from '../core/session.js';
@@ -23,7 +23,7 @@ export function register(app, next) {
   const { byId } = app.index, state = { ...app.store.get(), pos: place(app.store.get(), app.index.units) };
   const index = Object.fromEntries(Object.entries(byId).map(([id, u]) => {
     const r = u.refs.find(x => app.books[x.book]), b = r && app.books[r.book];
-    return [id, { ...u, book: r && `${b.name}, ${span(...refPages(b, r), p => printed(b, p))}` }];
+    return [id, { ...u, book: r && `${b.name}, ${whereIn(b, u.refs.filter(x => x.book === r.book))}` }];
   }));
   return registerText(state, index, { next: next || `${stepOf(state.pos.step).en}, ${byId[state.pos.unit].title}` });
 }

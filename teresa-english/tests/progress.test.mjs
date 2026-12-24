@@ -74,6 +74,15 @@ test('the register carries everything needed to resume, and reads back', () => {
   assert.equal(parseRegister('qualquer outra coisa', INDEX), null);
 });
 
+test('hundreds of closed units still fit in a short register, and come back one by one', () => {
+  const ids = Array.from({ length: 116 }, (_, i) => `g${String(i + 1).padStart(3, '0')}`);
+  const index = Object.fromEntries([...ids, 'b001', 'b002', 'b007'].map(id => [id, { id, title: 'x' }]));
+  const closed = [...ids, 'b001', 'b002', 'b007'];
+  const text = registerText({ ...newState(), closed: [...closed].reverse(), pos: { unit: 'b007', step: 'grammar', i: 0 } }, index);
+  assert.match(text, /^Unidades encerradas: g001 a g116, b001, b002, b007$/m);
+  assert.deepEqual(parseRegister(text, index).closed, closed);
+});
+
 test('two devices merge without losing progress', () => {
   const base = answer(newState(), 'a', '1');
   const phone = answer(base, 'b', '1', { mem: 'm1' });

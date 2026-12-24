@@ -62,6 +62,18 @@ export function settleError(state, tag, ok) {
 
 const list = (items, none = 'nenhum') => (items.length ? items.join(', ') : none);
 
+const idOf = (run, n) => run + String(n).padStart(3, '0');
+/** Closed units in the order of the course, three or more in a row as "g001 a g116". */
+function shortList(ids, index) {
+  const runs = [];
+  for (const id of [...Object.keys(index).filter(x => ids.includes(x)), ...ids.filter(x => !index[x])]) {
+    const last = runs.at(-1)?.at(-1);
+    if (last && id === idOf(last[0], +last.slice(1) + 1)) runs.at(-1).push(id); else runs.push([id]);
+  }
+  return runs.flatMap(r => (r.length > 2 ? `${r[0]} a ${r.at(-1)}` : r));
+}
+const longList = text => [...text.matchAll(/([a-z])(\d{3})(?:\s+a\s+\1(\d{3}))?/g)].flatMap(([, run, a, z = a]) => Array.from({ length: Math.max(0, z - a) + 1 }, (_, i) => idOf(run, +a + i)));
+
 /** Short text to paste into another conversation. `next` names the next activity in words. */
 export function registerText(state, index, { next = '' } = {}) {
   const { unit, step } = state.pos ?? {};
@@ -73,7 +85,7 @@ export function registerText(state, index, { next = '' } = {}) {
     'REGISTRO DA TERESA',
     u ? `Unidade: ${u.id}, ${u.title}${u.book ? ` (${u.book})` : ''}` : 'Unidade: nenhuma iniciada',
     ...(u ? [`Etapa: ${stepIndex(step) + 1} de 13, ${stepOf(step).en}`] : []),
-    `Unidades encerradas: ${list(state.closed, 'nenhuma')}`,
+    `Unidades encerradas: ${list(shortList(state.closed, index), 'nenhuma')}`,
     `Domino: ${names('solid')}`,
     `Preciso reforçar: ${names('weak')}`,
     `Sem avaliação: ${names('none')}`,
@@ -94,7 +106,7 @@ export function parseRegister(text, index) {
   if (!/REGISTRO DA TERESA/i.test(text) || !unit || !index[unit]) return null;
   const n = Number(/^(\d+) de 13/.exec(field('Etapa') ?? '')?.[1] ?? 1);
   const errors = [...text.matchAll(/^- "(.+)" -> "(.+)" \((\d+)x\)$/gm)].map(([, mine, fix, times]) => ({ mine, fix, n: +times }));
-  return { pos: { unit, step: STEPS[n - 1].key, i: 0 }, closed: (field('Unidades encerradas') ?? '').match(/[a-z]\d{3}/g) ?? [], errors };
+  return { pos: { unit, step: STEPS[n - 1].key, i: 0 }, closed: longList(field('Unidades encerradas') ?? ''), errors };
 }
 
 const allDone = state => new Set(Object.values(state.units).flatMap(u => Object.values(u.steps).flatMap(s => s.done)));

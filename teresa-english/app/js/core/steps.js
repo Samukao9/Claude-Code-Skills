@@ -163,10 +163,10 @@ const BUILD = {
       if (ref.unit && !book.units?.[ref.unit]) return [];
       const pages = refPages(book, ref);
       if (ref.pages) {
-        const chapter = chapterName(book, ref.chapter), after = ref.chapter > book.chapters;
+        const chapter = chapterName(book, ref.chapter);
         if (!ref.ex) return [reading(`c${ref.chapter}`, `${book.name}, ${chapter}`, pages, { chapter: ref.chapter })];
         return (book.ex ?? []).filter(e => e.c === ref.chapter && e.n >= ref.ex[0] && e.n <= ref.ex[1])
-          .flatMap(e => blocks(e, `${e.c}.${e.n}`, { n: after ? `${e.n} do ${chapter}` : `${e.c}.${e.n}`, no: `${e.n}`, at: `${chapter}, exercício ${e.n}`, read: e.chart ?? pages[0] }));
+          .flatMap(e => blocks(e, `${e.c}.${e.n}`, { n: `${e.n} do ${chapter}`, no: `${e.n}`, at: `${chapter}, exercício ${e.n}`, read: e.chart ?? pages[0] }));
       }
       const unit = book.units[ref.unit];
       return [

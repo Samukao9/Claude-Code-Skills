@@ -51,7 +51,7 @@ const chapter = (ref, extra = {}) => buildStep({ ...u1, refs: [{ book: 'azar', c
 
 test('a book by chapters gives the exercises of its range, in the order of the book', () => {
   const b = chapter({ ex: [1, 3] });
-  assert.deepEqual(b.map(a => [a.label, a.ctx.from, a.ctx.to]), [['Exercício 2.1', 1, 4], ['Exercício 2.2', 1, 5], ['Exercício 2.2', 6, 11], ['Exercício 2.3', 0, 0]]);
+  assert.deepEqual(b.map(a => [a.label, a.ctx.from, a.ctx.to]), [['Exercício 1 do capítulo 2', 1, 4], ['Exercício 2 do capítulo 2', 1, 5], ['Exercício 2 do capítulo 2', 6, 11], ['Exercício 3 do capítulo 2', 0, 0]]);
   assert.ok(b.every(a => a.origin === 'livro' && a.ctx.pages[0] === 26 && a.ctx.pages.at(-1) === 34));
 });
 
@@ -63,7 +63,7 @@ test('a long exercise shows its directions and only the items of the block', () 
 
 test('an exercise says where its explanation and its key are', () => {
   const b = chapter({ ex: [1, 3] });
-  assert.deepEqual([b[0].ctx.n, b[0].ctx.no, b[0].ctx.at, b[0].ctx.read], ['2.1', '1', 'capítulo 2, exercício 1', 26]);
+  assert.deepEqual([b[0].ctx.n, b[0].ctx.no, b[0].ctx.at, b[0].ctx.read], ['1 do capítulo 2', '1', 'capítulo 2, exercício 1', 26]);
   assert.equal(b[3].ctx.read, 29);
   const [x] = chapter({ chapter: 21, pages: ['A18', 'A20'], ex: [18, 20] });
   assert.deepEqual([x.label, x.ctx.at, x.ctx.pages.at(-1)], ['Exercício 18 do apêndice', 'apêndice, exercício 18', 471]);
