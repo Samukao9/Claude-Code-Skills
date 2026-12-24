@@ -94,10 +94,13 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
 
   async function sync() {
     if (!remote) return;
-    let answer;
-    try { answer = await remote.load(); } catch { setStatus('offline'); return; }
-    if (Object.keys(answer.parts).length) {
-      state = mergeStates(state, decode(answer.parts));
+    let answer, some;
+    try {
+      answer = await remote.load();
+      some = Object.keys(answer.parts).length > 0;
+      if (some) state = mergeStates(state, decode(answer.parts));
+    } catch { setStatus('offline'); return; }
+    if (some) {
       sent = { ...answer.parts };
       keep();
       tell();

@@ -28,13 +28,11 @@ const GONE = ['not_granted', 'sampling_disabled', 'not_declared', 'capability_di
 export const explainAi = e => MESSAGE[e?.code] ?? 'O Claude não respondeu agora. Seu texto está guardado: tente de novo ou siga pela conferência manual.';
 
 /** Fails as soon as the request is cancelled, even if the other side takes a while to notice. */
-const cancelled = signal => new Promise((_, no) => {
-  const end = () => no({ code: 'cancelled' });
-  if (signal.aborted) end(); else signal.addEventListener('abort', end, { once: true });
-});
+const cancelled = signal => new Promise((_, no) => signal.addEventListener('abort', () => no({ code: 'cancelled' }), { once: true }));
 
 /** @returns {Promise<string>} */
 export async function ask(input, { onText, signal, images } = {}) {
+  if (signal?.aborted) throw { code: 'cancelled' };
   if (!sample) throw { code: 'not_granted' };
   try {
     const asked = sample(input, { cache: false, ...(signal && { signal }), ...(images && { images }), ...(onText && { onText: ({ text: t }) => { if (!signal?.aborted) onText(t); } }) });

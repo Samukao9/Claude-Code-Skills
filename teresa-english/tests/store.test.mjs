@@ -180,3 +180,14 @@ test('import accepts a full backup and also the short register', () => {
   assert.equal(c.get().errors[0].fix, "I'm 22");
   assert.equal(c.importText('hello', index), null);
 });
+
+test('a damaged document leaves this device working by itself, and is not written over', async () => {
+  const s = createStore({ storage: memoryStorage(), wait: 1 }), r = remote({ main: '{"errors":5}' });
+  s.update(x => answer(x, 'g001', 's0'));
+  await s.connect(r);
+  s.update(x => answer(x, 'g001', 's1'));
+  await new Promise(ok => setTimeout(ok, 20));
+  assert.equal(s.status(), 'offline');
+  assert.deepEqual(r.writes, []);
+  assert.deepEqual(Object.keys(s.get().mem), ['g001:s0', 'g001:s1']);
+});

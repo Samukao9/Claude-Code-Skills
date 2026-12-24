@@ -23,7 +23,9 @@ const ORIGIN = { teresa: 'da Teresa', livro: 'do livro' };
 
 let app = null, run = null, frame = null, stage = null, rail = null, head = null;
 /** Goes up whenever something else takes the stage: what was still loading for an earlier request is dropped. */
-let turn = 0, arrived = 0;
+let turn = 0;
+/** When what is on the stage got there. */
+let arrived = 0;
 /** What must end when the activity on the stage gives its place to another. */
 const leaving = [];
 const later = {};

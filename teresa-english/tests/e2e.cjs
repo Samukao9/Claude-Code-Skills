@@ -437,6 +437,21 @@ async function run() {
       await back();
       await quick.waitForFunction(() => document.querySelector('.lesson-head h1').textContent !== '' && document.querySelector('.rail [aria-current]').textContent.startsWith('Grammar'));
       assert.equal(await unitNow(quick), 'g006');
+
+      await quick.go('ajustes');
+      await quick.getByLabel('Sobre você').fill('Half of a profile');
+      later.main.json = later.main.json.replace(/"saved":\d+/, `"saved":${Date.now() + 9000}`).replace('g006', 'g003');
+      await back();
+      await quick.waitForFunction(() => JSON.parse(localStorage.getItem('teresa:main')).pos.unit === 'g003');
+      assert.equal(await quick.getByLabel('Sobre você').inputValue(), 'Half of a profile');
+      await quick.locator('#nav a', { hasText: 'Aula' }).click();
+      await quick.waitForSelector('.stage .act');
+      assert.equal(await unitNow(quick), 'g003');
+    },
+    async 'a damaged document in the database does not keep the app from opening'() {
+      const page = await screen({ claude: { docs: { main: { json: '{"errors":5,"pos":7}' } } } });
+      await page.go('aula');
+      assert.equal(await unitNow(page), 'g001');
     },
     async 'when a unit does not load, the lesson says so and tries again'() {
       const page = await screen();

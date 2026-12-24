@@ -83,6 +83,8 @@ function drawSync() {
   $('sync').textContent = lost ? 'Nada fica salvo nesta página: gere o registro antes de sair' : SYNC[store.status()];
 }
 
+const typing = () => !!document.activeElement?.matches('input, textarea');
+
 /** Brings what was done on other devices. If the lesson went on there, and nobody is in the middle of something here, it opens at that point. */
 async function catchUp(bring) {
   const pos = JSON.stringify(store.get().pos), { deeds } = store;
@@ -92,7 +94,7 @@ async function catchUp(bring) {
   const inLesson = route() === 'aula';
   if (inLesson && (store.deeds !== deeds || writing())) { toast('Chegou o progresso de outro aparelho. Você continua onde está.'); return; }
   forget();
-  draw();
+  if (inLesson || !typing()) draw();
   if (inLesson) toast('A aula abriu onde você parou no outro aparelho.');
 }
 
@@ -102,7 +104,7 @@ async function connect() {
   await catchUp(() => store.connect(remote));
   const saved = await remote.profile().catch(() => null);
   if (saved && !app.learner.about && !app.learner.name) { app.learner = saved; try { box?.setItem('teresa:profile', JSON.stringify(saved)); } catch { /* fine */ } }
-  if (at === 'ajustes' && !document.activeElement?.matches('input, textarea')) draw();
+  if (at === 'ajustes' && !typing()) draw();
 }
 
 /** How long a device with nothing kept waits for the database before it starts a first lesson, in ms. */
@@ -121,7 +123,7 @@ async function start(data) {
     $('main').replaceChildren(h('div', { class: 'page' }, h('h1', {}, 'A montanha não carregou'), h('p', {}, 'Verifique a conexão e tente de novo. Seu progresso está guardado.'), button('Tentar de novo', { icon: 'again', kind: 'main', on: () => start(data) })));
     return;
   }
-  if (isNew && onClaude()) await Promise.race([linked, new Promise(ok => setTimeout(ok, PATIENCE))]);
+  if (isNew && onClaude()) await Promise.race([linked.catch(() => {}), new Promise(ok => setTimeout(ok, PATIENCE))]);
   draw();
   drawSync();
   store.subscribe(s => { drawSync(); tune(s); });

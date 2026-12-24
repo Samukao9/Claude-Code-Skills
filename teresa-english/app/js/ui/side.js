@@ -93,7 +93,7 @@ export function openTeresa(where, message) {
     }
     asking = { text: '…', bubble: bubble('they', '…'), note };
     try {
-      const reply = await ask(prompt(), { onText: t => { asking.bubble.textContent = asking.text = t; log.scrollTop = log.scrollHeight; } });
+      const reply = await ask(prompt(), { onText: t => { const { bubble: b } = asking; b.textContent = asking.text = t; b.parentNode.scrollTop = b.parentNode.scrollHeight; } });
       asking.bubble.textContent = reply;
       turns.push(['they', reply]);
     } catch (e) {
