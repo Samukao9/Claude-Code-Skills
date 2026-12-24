@@ -33,6 +33,11 @@ test('repeated options, British spelling, unknown sounds and stray marks are rep
   assert.match(problems(u => { u.words[0].ex = 'I am afraid.'; }), /words afraid/);
 });
 
+test('American words that only look British are left alone', () => {
+  for (const s of ['A realistic plan needs realism.', 'He sent a telegram to the center.', 'Many organisms live here.']) assert.doesNotMatch(problems(u => { u.role.they = s; }), /British/, s);
+  for (const s of ['I realised it late.', 'The organisation grew.', 'She apologises a lot.']) assert.match(problems(u => { u.role.they = s; }), /British/, s);
+});
+
 test('collects every English word that needs a pronunciation', () => {
   const words = collectWords(read()[0]);
   for (const w of ['afraid', "they're", 'penguin', 'recife']) assert.ok(words.has(w), w);

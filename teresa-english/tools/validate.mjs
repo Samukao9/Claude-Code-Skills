@@ -4,7 +4,7 @@ import { bare, gapsIn } from '../app/js/core/markup.js';
 
 const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 const POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'phrase', 'phrasal verb', 'idiom', 'conjunction', 'pronoun']);
-const BRITISH = /\b(colou?rs?|favou?rites?|neighbou?rs?|centre|theatre|travell(?:ing|ed|er)|cancelled|grey|organis\w+|realis\w+|apologis\w+|cheque|tyres?|mum|behaviou?r|labour|honour|jewellery|metres?|litres?|programme|whilst|flat ?mate)\b/i;
+const BRITISH = /\b(colou?rs?|favou?rites?|neighbou?rs?|centre|theatre|travell(?:ing|ed|er)|cancelled|grey|(?:organ|real|apolog|recogn|critic|emphas|special|priorit)is(?:e|es|ed|er|ers|ing|ation|ations)|cheque|tyres?|mum|behaviou?r|labour|honour|jewellery|metres?|litres?|programme|whilst|flat ?mate)\b/i;
 const BRITISH_ONLY = w => /our|re\b|ll|grey|is|que|yr|mum|mme|whilst|flat/i.test(w) && !/^(color|colors|favorite|favorites|neighbor|neighbors|behavior)$/i.test(w);
 const LEAST = { teach: 3, watch: 2, say: 6, words: 5, think: 2 };
 
