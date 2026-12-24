@@ -72,7 +72,10 @@ export function validateUnit(u, { sounds }) {
     else if (q.k === 'order') {
       const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
       if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) bad(where, `pieces do not build "${q.answers[0]}"`);
-    } else if (q.k === 'gap' && q.stem.some(p => Array.isArray(p) && p.some(a => !a))) bad(where, 'empty gap');
+    } else if (q.k === 'gap') {
+      if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) bad(where, 'empty gap');
+      if (q.stem.some(p => p.includes('__'))) bad(where, 'stray blank: use {answer} or __, not both');
+    }
   };
   u.teach.forEach((t, i) => t.qs.forEach(q => checkQuestion(`teach ${i + 1}`, q)));
   if (!u.teach.every(t => t.qs.length)) bad('teach', 'every idea needs a question');

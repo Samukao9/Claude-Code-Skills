@@ -31,6 +31,7 @@ test('repeated options, British spelling, unknown sounds and stray marks are rep
   assert.match(problems(u => { u.say[0].en = 'My favourite colour is blue.'; }), /British spelling/);
   assert.match(problems(u => { u.sound.use = ['nope']; }), /unknown sound/);
   assert.match(problems(u => { u.words[0].ex = 'I am afraid.'; }), /words afraid/);
+  assert.match(problems(u => { u.test.qs[0] = { k: 'gap', stem: ['My phone __ old, but the photos ', ['are'], ' good.'] }; }), /stray blank/);
 });
 
 test('American words that only look British are left alone', () => {

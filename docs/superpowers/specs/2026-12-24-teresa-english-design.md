@@ -36,19 +36,21 @@ O código roda também como site estático: sem `window.claude`, caem só a IA, 
 
 ## Conteúdo
 
-Quatro pistas, com a sinalização das estações de esqui americanas:
+São 330 unidades em quatro pistas, com a sinalização das estações de esqui americanas:
 
 | Pista | Nível | Unidades | Livro de apoio |
 |---|---|---|---|
-| Círculo verde | A1–A2 | 114 | *Essential Grammar in Use* (britânico) em ordem, com a unidade equivalente do *Basic Grammar in Use* (americano) |
+| Círculo verde | A1–A2 | 116 | *Essential Grammar in Use* (britânico) em ordem, com a unidade equivalente do *Basic Grammar in Use* (americano). As duas últimas não têm par no Essential |
 | Quadrado azul | B1–B2 | 142 | *Grammar in Use Intermediate* |
-| Diamante preto | C1 | ~40 | *Understanding and Using English Grammar* (Azar), capítulos 1–20 |
-| Diamante duplo | C2 | ~32 | Sem livro: criadas pela Teresa e marcadas assim |
+| Diamante preto | C1 | 40 | *Understanding and Using English Grammar* (Azar): os 20 capítulos e o apêndice |
+| Diamante duplo | C2 | 32 | Sem livro: criadas pela Teresa e marcadas assim |
 
 Cada unidade é escrita à mão, em texto original, num formato curto (`content/**/*.txt`), e o build valida e compila para JSON.
 Do que está escrito saem as 13 etapas: ditado, ordem de palavras, lacunas, shadowing, tradução nos dois sentidos e revisão são derivados das frases-núcleo.
 
 IPA e sílaba tônica vêm do CMUdict no build. Palavra sem pronúncia conhecida quebra o build em vez de sair errada.
+
+Apêndices e exercícios adicionais entram na etapa do livro da unidade que prepara para eles. No Azar, cada unidade aponta um intervalo de páginas e de exercícios do capítulo. O build recusa exercício repetido e parte de livro que ficou sem unidade.
 
 ## Como o app decide
 
@@ -63,14 +65,16 @@ O aluno abre o PDF uma vez. O app identifica o livro pelo número de páginas, a
 
 ## Registro
 
-Unidade, página, etapa, exercício, itens concluídos, vocabulário, erros recorrentes, revisões, pendências e próxima atividade. Salvo no aparelho a cada resposta e sincronizado no banco privado. **Finalizar** gera um texto curto para colar em outra conversa; **Importar** lê esse texto de volta.
+Unidade, página, etapa, exercício, itens concluídos, vocabulário, erros recorrentes, revisões, pendências e próxima atividade. Salvo no aparelho a cada resposta e sincronizado no banco privado. **Finalizar** gera um texto curto para colar em outra conversa; **Colar um registro** lê esse texto de volta.
+
+Cada unidade tem o seu documento no banco, com respostas, erros e pendências dela, porque o banco aceita até 256 KiB por documento. Um aparelho novo espera o banco por até três segundos antes de abrir a primeira aula, e dois aparelhos se juntam sem apagar nada.
 
 ## Interface
 
 - **Mapa de trilhas** como tela inicial: a montanha com as quatro pistas, "você está aqui" e um botão Continuar.
 - **Aula** calma: trilho com as 13 etapas, uma atividade no centro, livro ao lado quando há espaço, conversa com a Teresa sem perder o ponto.
 - **Tipografia com função:** Overpass, descendente da sinalização de estrada, para a interface em português; Gentium Plus, com fonética completa, para todo inglês estudado.
-- Contraste 4.5:1, alvo de toque de 44 px, teclado completo, movimento reduzido, 375 a 1440 px, claro e escuro.
+- Contraste 4.5:1, alvo de toque de 44 px, teclado completo, movimento reduzido, 360 a 1440 px, claro e escuro.
 
 ## O que o app não consegue
 
