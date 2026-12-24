@@ -1,0 +1,293 @@
+@ The present: be and now | O presente: ser, estar e o agora
+// Cast: Maya (supervisor), Tyler (ski tech), Lucia (new worker from Peru), Rafael (new worker from Brazil), Walt (regular guest), Dev (roommate), Mrs. Novak (landlady), Grace (ski school).
+
+# g001 | A1 | am, is, are
+refs: ess 1; bas 1
+pt: ser e estar no presente
+goal: Say who you are and describe people, places and problems right now.
+scene: Your first morning at the rental shop. Everything is new, and the line is long.
+
+~teach
+A sentence in English needs a subject. For weather, time and places, that subject is often "it". || Em português dá para dizer só "está frio". Em inglês, alguém tem que ocupar o lugar do sujeito.
+? {It's|It is} really cold this morning. || Que palavrinha ocupa o lugar do sujeito quando falamos do tempo? || Clima pede "it": It's cold, it's windy, it's late.
+One verb, "be", does the job of both "ser" and "estar": I am, he/she/it is, you/we/they are. || Não existe escolha entre "ser" e "estar". I'm Brazilian e I'm tired usam o mesmo verbo.
+? These boots __ wet, but the jacket is dry. :: are | is | am || "Boots" são duas: singular ou plural? || "Boots" é plural, então are. "The jacket" é um só, por isso is.
+To make it negative, put "not" after "be". You can say "she isn't" or "she's not". || "I'm not" só tem uma forma curta. "I amn't" não existe.
+? [Passe para a negativa] The shop is open. => The shop isn't open. | The shop's not open. || Onde entra o "not"? || O "not" vem logo depois do be: isn't ou 's not.
+Use "be" for age, and with hungry, thirsty, cold, hot, afraid and right. || Em português você "tem" fome e "tem" 22 anos. Em inglês você "é" 22 e "está" faminto.
+? [Diga em inglês] Ele tem 22 anos e está com fome. => He's 22 and he's hungry. | He's 22 and hungry. | He's 22 years old and he's hungry. | He's 22 years old and hungry. || Troque "tem" e "está com" pelo mesmo verbo. || Idade e fome usam be: He's 22, he's hungry.
+
+~form
+subject | affirmative | negative
+I | {I'm} late | {I'm not} late
+he, she, it | {She's} late | {She isn't} late
+you, we, they | {They're} late | {They aren't} late
+
+~watch
+I have 22 years. => I'm 22. | I'm 22 years old. :: Idade usa be, não have.
+Is very cold today. => It's very cold today. :: Falta o sujeito. Para clima, use "it".
+The people here is very nice. => The people here are very nice. :: "People" é plural em inglês, mesmo sem -s.
+
+~usuk
+"Be" works the same way in both. The spelling can change: Americans write "color" and "favorite"; your British book writes "colour" and "favourite".
+
+~say
+{I'm} new here, but {I'm} ready. | Sou novo aqui, mas estou pronto.
+My hands {are} cold, but {I'm not} tired. | Minhas mãos estão geladas, mas não estou cansado.
+Walt {isn't} angry. {He's} just loud. | O Walt não está bravo. Ele só fala alto.
+{It's} seven in the morning, and the shop {is} already full. | São sete da manhã, e a loja já está cheia.
+These boots {are} too small, and that helmet {is} too big. | Estas botas estão pequenas demais, e aquele capacete está grande demais.
+{I'm not} afraid of the work. {I'm} afraid of the phone. | Não tenho medo do trabalho. Tenho medo do telefone.
+The good news {is} that the slopes {are} open. The bad news {is} that the gloves {are} gone. | A boa notícia é que as pistas estão abertas. A má notícia é que as luvas acabaram.
+
+~words
+afraid | adjective | feeling fear | com medo | I'm {afraid} of that steep slope. | afraid of + noun; "I'm afraid not" = infelizmente não (educado)
+interested | adjective | wanting to know more about something | interessado | Rafael is {interested} in economics. | interested in; interesting = interessante (a coisa), interested = interessado (a pessoa)
+heavy | adjective | having a lot of weight | pesado | This box of boots is really {heavy}. | heavy snow, heavy traffic; opposite: light
+thirsty | adjective | wanting something to drink | com sede | I'm {thirsty}. Is that water yours? | thirst (noun); thirsty for news = louco por notícias
+line | noun | people waiting one behind the other | fila | The {line} at the counter is long today. | stand in line, wait in line; no inglês britânico: queue
+sore | adjective | painful because you used it too much | dolorido | My back is {sore} after one day of work. | sore throat = dor de garganta; a sore loser = mau perdedor
+
+~talk The first customer
+Walt: Morning! Is Maya here?
+Lucia: She's in the back. She's on the phone. Are you Walt?
+Walt: That's me. And you're new. Is this your first day?
+Lucia: Yes, it is. I'm Lucia. I'm from Peru, and I'm very, very cold.
+Walt: Ha! You're funny. This isn't cold. It's a warm day!
+Lucia: Warm? My water bottle is ice, Walt.
+? What is happening? :: A new worker meets a regular guest. | Maya is late for work. | Walt is lost in the building.
+? Where is Maya? :: in the back, on the phone | on the slopes | at home, in bed
+? Why does Lucia talk about her water bottle? :: To show that it is really cold. | To sell it to Walt. | Because she is thirsty.
+
+~read Penguin by Friday
+It's seven in the morning, and the rental shop is already loud. The boots are wet, the floor is wet, and the new guy is very quiet. Rafael is from Recife. It's his first winter, and he isn't ready for minus ten. "My hands are fine," he says. "My face isn't."
+Maya is his boss. She's thirty, she's funny, and she's never late. "You're not alone," she says. "Everyone is cold on day one. By Friday, you're a penguin."
+? Why is Rafael quiet? :: He is cold, and everything is new. | He is angry with his boss. | He is late for work.
+? What does "You're a penguin" mean here? :: You are used to the cold. | You walk in a funny way. | You are always hungry.
+? [Responda com uma frase completa] Is Rafael's face okay? => No, it isn't. | No, it's not. | No, his face isn't okay. | No, his face is not okay. | No, his face is cold. | No, it's cold.
+
+~sound
+use: contractions, th-voiced
+words: they're, this, there
+line: They're in the other building, and it's locked.
+
+~role
+you: a new worker at the rental counter
+they: Walt, a friendly regular who comes every morning and loves to talk
+goal: Introduce yourself, say where you are from, and explain that Maya isn't here right now.
+twist: One of Walt's boots is broken and he is in a hurry.
+> Morning! You're new here. Who are you?
+> No kidding! So, is this cold for you?
+> Is Maya around? One of my boots is broken, and I'm in a hurry.
+
+~write
+Write a message to a friend back home about your first morning at a new job.
+- the weather, two coworkers and how you feel
+- two negative sentences with "be"
+- somebody's age, without "have"
+
+~think
+Explain the word "boss" without using "work" or "job".
+Look around you. Describe three things and say what is wrong with each one.
+
+~test
+? My phone is old, but the photos {are} good.
+? [Passe para a negativa] We are ready for the first group. => We aren't ready for the first group. | We're not ready for the first group.
+? [Diga em inglês] Estou com sede e com medo daquela pista. => I'm thirsty, and I'm afraid of that slope. | I'm thirsty and afraid of that slope. | I'm thirsty and I'm scared of that slope. | I'm thirsty and scared of that slope. | I'm thirsty, and I'm afraid of that run.
+? [Corrija] My roommate have 30 years and is from Chile. => My roommate is 30 and is from Chile. | My roommate is 30 years old and is from Chile. | My roommate is 30, and he's from Chile. | My roommate is 30, and she's from Chile. | My roommate is 30 years old, and he's from Chile. | My roommate is 30 years old, and she's from Chile.
+open: Your landlady calls. Say who you are and where you are, and explain two things that are wrong with the apartment.
+
+# g002 | A1 | Questions with be
+refs: ess 2; bas 2
+pt: perguntas com ser e estar
+goal: Ask who, what, where, how and how much, and answer in a natural short way.
+scene: The line is moving. Every guest is a new set of questions.
+
+~teach
+To ask with "be", change the order: "You are ready" becomes "Are you ready?" || Em português só a voz muda. Em inglês, o verbo pula para a frente do sujeito.
+? [Faça a pergunta] They are from Chicago. => Are they from Chicago? || Quem vem primeiro na pergunta: they ou are? || O be vai para a frente: Are they from Chicago?
+Question words go first: where, who, how old, how much, what color. Then "be", then the subject. || A ordem é fixa: palavra de pergunta + be + sujeito.
+? [Ponha em ordem] is / your / where / jacket => Where is your jacket? | Where's your jacket? || Comece pela palavra de pergunta. || Palavra de pergunta, depois be, depois o sujeito.
+Short answers use "be" again, not only "yes" or "no". "Is she here?" "Yes, she is." "No, she isn't." || No "yes" não se usa a forma curta: "Yes, she's" está errado. É "Yes, she is".
+? "Are you the new guy?" "Yes, __." :: I am | I'm | am I || A forma curta funciona no fim da frase? || No fim de uma resposta afirmativa o be fica inteiro: Yes, I am.
+"How much" asks about price. Use "is" for one thing and "are" for plural things, like gloves and pants. || "Pants", "gloves" e "goggles" são sempre plurais em inglês.
+? How much __ these goggles? :: are | is | do || "Goggles" é plural. || "These goggles" é plural: How much are they?
+
+~form
+question | short yes | short no
+Am I late? | Yes, {you are}. | No, {you aren't}.
+{Is she} ready? | Yes, {she is}. | No, she isn't.
+{Are they} open? | Yes, they are. | No, {they aren't}.
+
+~watch
+You are from here? => Are you from here? :: No inglês escrito e cuidado, a pergunta troca a ordem: Are you...?
+How many years you have? => How old are you? :: Idade se pergunta com "how old" e be.
+"Is this your bag?" "Yes, it's." => "Is this your bag?" "Yes, it is." | Yes, it is. :: No fim da resposta afirmativa, nada de forma curta.
+
+~usuk
+Americans often ask "How are you doing?" or "How's it going?" as a simple hello. "Good, you?" is enough.
+
+~say
+{Are you} okay? Your hands {are} red. | Você está bem? Suas mãos estão vermelhas.
+{Where are} the small helmets? | Onde estão os capacetes pequenos?
+{Is it} your first time here? | É a sua primeira vez aqui?
+{How much is} a locker for the day? | Quanto custa um armário por dia?
+{Who's} that guy with the yellow skis? | Quem é aquele cara com os esquis amarelos?
+{Why are} the lights off? {Is} everything okay? | Por que as luzes estão apagadas? Está tudo bem?
+{What's} the problem? {Are} the boots too tight, or {are} they just new? | Qual é o problema? As botas estão apertadas demais ou só são novas?
+
+~words
+seat | noun | a place where you can sit | assento, lugar | Is this {seat} free? | have a seat = sente-se; take a seat; window seat
+single | adjective | not married | solteiro | Is Tyler {single}, or is he married? | a single room, every single day = todo santo dia
+lawyer | noun | a person who helps people with the law | advogado | Her mother is a {lawyer} in Chicago. | law (noun), legal (adjective); attorney é o termo formal nos EUA
+free | adjective | without cost, or not busy | grátis; livre | Is the parking {free}? | for free, free time, Are you free tonight?
+locker | noun | a small cabinet with a key for your things | armário com chave | How much is a {locker} for the day? | lock (verb and noun), locker room
+goggles | noun | big glasses that protect your eyes | óculos de esqui | Are these {goggles} yours? | always plural: a pair of goggles
+
+~talk Lost and found
+Guest: Hi. Is this the lost and found?
+Tyler: Yes, it is. What's the problem?
+Guest: My daughter's jacket. It isn't on her chair.
+Tyler: Okay. What color is it?
+Guest: Red. And it's new, so I'm a little upset.
+Tyler: How big is she? Is it a kids' jacket?
+Guest: Yes. She's six.
+Tyler: Is this it?
+Guest: Yes! Oh, thank you. Where's your boss? You're great!
+? What is the guest looking for? :: her daughter's jacket | her daughter | a chair
+? How old is the girl? => She's six. | Six. | She's six years old. | Six years old. | She is 6.
+? How is the guest at the end? :: happy | still upset | tired
+
+~read Twenty questions
+Tyler is at the counter for one hour, and everyone is a question. "Is the bathroom free?" "Are you open on Mondays?" "Why is the snow so hard?" A boy looks at him. "Are you a real skier?" "Yes, I am," says Tyler. "Are you famous?" "No, I'm not." The boy is quiet for a second. "Then why are you so tall?"
+? What does "everyone is a question" tell us? :: People ask Tyler things all the time. | Nobody talks to Tyler. | Tyler is in school.
+? Is Tyler famous? => No, he isn't. | No, he's not.
+? What is funny about the last question? :: Being tall has nothing to do with being famous. | Tyler is not tall. | The boy is a skier too.
+
+~sound
+use: rising, falling
+words: ready, where, much
+line: Are you okay? Where are your parents?
+
+~role
+you: a worker at the lost and found
+they: a nervous father who can't find his son's backpack
+goal: Ask at least five questions about the backpack: color, size, where, whose, how old it is.
+twist: He isn't sure about the color, and the phone is ringing.
+> Hi, excuse me, I'm in trouble. My son's backpack isn't here.
+> It's... blue. Or green. I'm not sure.
+> Is that your phone? Is it always this busy here?
+
+~write
+You are looking for a room to rent. Write a message to the owner with questions.
+- at least five questions with "be": price, place, size, noise, other people in the house
+- say who you are in one line
+- finish in a friendly way
+
+~think
+Think of a famous person. Ask yourself five yes/no questions that would help a friend guess the name.
+Your guest looks unhappy. What are three possible reasons? Turn each one into a question.
+
+~test
+? [Faça a pergunta] Your parents are at home. => Are your parents at home?
+? [Diga em inglês] Quantos anos tem a sua irmã? => How old is your sister? | How old's your sister?
+? "Is the lift open?" "No, __." :: it isn't | isn't it | it doesn't
+? [Ponha em ordem] so / why / you / quiet / are / today => Why are you so quiet today?
+open: A guest is sitting alone and looks worried. Start a conversation: ask about the person, the problem and the family.
+
+# g003 | A1 | I am doing: right now
+refs: ess 3; bas 3; int 1
+pt: o que está acontecendo agora
+goal: Describe what is happening around you at this moment.
+scene: Saturday, 11 a.m. The shop is full, and Maya is on the phone asking what is going on.
+
+~teach
+Use am/is/are + verb-ing for actions in progress now. "Tyler is fixing a binding." || É o nosso "estar fazendo", mas o be é obrigatório.
+? The kids {are waiting|'re waiting} outside. (wait) || Duas partes: be + verbo com -ing. || "The kids" é plural: are + waiting.
+The spelling changes a little: write becomes writing, run becomes running, lie becomes lying. || Verbo com -e perde o -e. Verbo curto que termina em consoante + vogal + consoante dobra a última letra.
+? [Escreva a forma com -ing] sit => sitting || O verbo é curto: s-i-t. O que acontece com o T? || Consoante + vogal + consoante: dobra. sit, sitting; stop, stopping.
+? [Escreva a forma com -ing] drive => driving || O que acontece com o -e final? || O -e cai: drive, driving; make, making.
+For the negative, put "not" after "be": "It isn't snowing." "I'm not working today." || Só o be muda. O verbo com -ing continua igual.
+? [Passe para a negativa] She is listening to you. => She isn't listening to you. | She's not listening to you. || Onde entra o "not"? || Depois do be: isn't listening.
+"Now" can be bigger than this second: "I'm reading a great book this week." || Vale para um período em andamento, mesmo que você não esteja lendo neste segundo.
+? I can't talk long. I __ for my economics exam this week. :: am studying | study | studying || A ação está em andamento nesta semana. || "This week" é um período aberto: I am studying.
+
+~form
+subject | affirmative | negative
+I | {I'm working} | I'm {not working}
+he, she, it | {She's working} | She {isn't working}
+you, we, they | {They're working} | They {aren't working}
+
+~watch
+She working now. => She's working now. | She is working now. :: Falta o be. Só o -ing não basta.
+It's raining, but it's no snowing. => It's raining, but it's not snowing. | It's raining, but it isn't snowing. :: A negativa é com "not", nunca com "no".
+He's siting on the floor. => He's sitting on the floor. :: Sit dobra o T: sitting. "Siting" é outra palavra.
+
+~usuk
+Same form in both. In fast American speech, -ing often loses the G: "What are you doin'?"
+
+~say
+Tyler {is fixing} a snowboard. | O Tyler está consertando uma prancha.
+Wait, the phone {is ringing}. | Espera, o telefone está tocando.
+{I'm not watching} this. You can change it. | Não estou assistindo a isto. Pode trocar.
+Two kids {are crying}, and nobody {is helping} them. | Duas crianças estão chorando, e ninguém está ajudando.
+It {isn't snowing} anymore, but the wind {is getting} worse. | Não está mais nevando, mas o vento está piorando.
+{I'm looking} for a quiet place because Dev {is playing} the drums. | Estou procurando um lugar tranquilo porque o Dev está tocando bateria.
+The company {is losing} money this year, so they {are closing} two offices. | A empresa está perdendo dinheiro este ano, então está fechando dois escritórios.
+
+~words
+lie | verb | to be flat on a bed or on the floor | deitar, estar deitado | A boy is {lying} on the floor of the shop. | lie down; lie também é mentir: He's lying!
+shine | verb | to give out light | brilhar | The sun is {shining}, but it's still ten below. | sunshine (noun), shiny (adjective)
+ring | verb | to make the sound of a bell or a phone | tocar | The phone is {ringing} again. | a ring = anel; That rings a bell = isso me lembra algo
+quiet | adjective | with little or no noise | silencioso, quieto | Why is it so {quiet} in here? | keep quiet; cuidado: quite = bastante
+fix | verb | to repair something | consertar | He's {fixing} the zipper on my jacket. | mais comum que repair na fala; fix dinner = preparar o jantar
+crowded | adjective | full of people | lotado | The lodge is getting {crowded}. | a crowd (noun); crowded with
+
+~talk What is going on over there?
+Maya: Hey, what's going on over there? It's so loud.
+Rafael: Well, a lot. A family of ten is trying on boots.
+Maya: Is Tyler helping them?
+Rafael: No, he's fixing a board. Lucia's helping them, but one kid is running around with a ski pole.
+Maya: A pole? Where are the parents?
+Rafael: They're taking pictures. Oh no. He's climbing on the counter.
+Maya: Okay. I'm coming.
+? Why is Maya calling? :: She hears a lot of noise. | She wants new boots. | She is sick today.
+? Who is helping the family? => Lucia. | Lucia is. | Lucia's helping them. | Lucia is helping the family. | It's Lucia.
+? What are the parents doing? :: taking pictures | looking for a pole | climbing on the counter
+
+~read From the window
+I'm sitting in the lodge with a hot chocolate, and I'm watching the world. An old man is teaching his granddaughter to stand on skis. She isn't standing. She's lying in the snow and laughing. Behind them, two teenagers are taking the same picture for the tenth time. The lift is moving slowly up the hill, and small colorful people are disappearing into the clouds. Nobody is hurrying. My phone is ringing, and I'm not answering it.
+? Where is the writer? :: inside, watching other people | on the lift | on a slope with a child
+? What is the granddaughter doing? :: She is lying in the snow and laughing. | She is standing on her skis. | She is taking a picture.
+? [Responda com uma frase completa] Is the writer answering the phone? => No, he isn't. | No, she isn't. | No, the writer isn't. | No, the writer isn't answering it. | No, he's not. | No, she's not. | No, the writer isn't answering the phone.
+
+~sound
+use: final-nasals, linking
+words: working, ringing, lying
+line: The phone is ringing and I'm eating an orange.
+
+~role
+you: a worker describing the shop to your boss on the phone
+they: Maya, your supervisor, who can hear noise and is worried
+goal: Say what five different people are doing right now and calm Maya down.
+twist: A child is opening the emergency door.
+> Hey, it's Maya. What's that noise? What's happening?
+> And Tyler? Is he helping you?
+> Wait, is that the alarm? Who's opening that door?
+
+~write
+You are in a busy place: an airport, a mall or a ski lodge. Write a live message to a friend about what people are doing.
+- at least six actions in progress
+- two things that are not happening
+- one sentence about a bigger "now" (this week, these days)
+
+~think
+Look out of a window, or imagine one. Describe everything that is moving.
+Explain the difference between "I'm working" and "I'm at work".
+
+~test
+? Shh! The baby {is sleeping|'s sleeping}. (sleep)
+? [Passe para a negativa] They are using this table. => They aren't using this table. | They're not using this table.
+? [Diga em inglês] Estou procurando um emprego em Chicago neste mês. => I'm looking for a job in Chicago this month.
+? [Corrija] Why you are laughing? I not joking. => Why are you laughing? I'm not joking.
+open: You are lost in a big parking lot, talking to a friend on the phone. Describe what you can see and what people are doing, so your friend can find you.

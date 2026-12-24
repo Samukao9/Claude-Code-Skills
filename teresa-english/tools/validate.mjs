@@ -1,0 +1,92 @@
+// Content rules. Every message names the unit and the place, so a writer can fix it without reading code.
+import { checkAnswer, tokens } from '../app/js/core/check.js';
+import { bare, gapsIn } from '../app/js/core/markup.js';
+
+const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+const POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'phrase', 'phrasal verb', 'idiom', 'conjunction', 'pronoun']);
+const BRITISH = /\b(colou?rs?|favou?rites?|neighbou?rs?|centre|theatre|travell(?:ing|ed|er)|cancelled|grey|organis\w+|realis\w+|apologis\w+|cheque|tyres?|mum|behaviou?r|labour|honour|jewellery|metres?|litres?|programme|whilst|flat ?mate)\b/i;
+const BRITISH_ONLY = w => /our|re\b|ll|grey|is|que|yr|mum|mme|whilst|flat/i.test(w) && !/^(color|colors|favorite|favorites|neighbor|neighbors|behavior)$/i.test(w);
+const LEAST = { teach: 3, watch: 2, say: 6, words: 5, think: 2 };
+
+/** Every English string of a unit, with a name for its place. The US/UK note may show British spelling on purpose. */
+function* english(u) {
+  yield ['title', u.title];
+  yield ['goal', u.goal];
+  yield ['scene', u.scene];
+  for (const [i, t] of u.teach.entries()) {
+    yield [`teach ${i + 1}`, t.en];
+    for (const q of t.qs) yield* questionText(`teach ${i + 1}`, q);
+  }
+  for (const r of u.form) for (const c of r) yield ['form', bare(c)];
+  for (const [i, x] of u.watch.entries()) for (const s of x.right) yield [`watch ${i + 1}`, s];
+  for (const [i, s] of u.say.entries()) for (const t of [s.en, ...(s.alt ?? [])]) yield [`say ${i + 1}`, t];
+  for (const w of u.words) for (const s of [w.w, w.def, bare(w.ex)]) yield [`words ${w.w}`, s];
+  for (const [, line] of u.talk?.lines ?? []) yield ['talk', line];
+  for (const q of u.talk?.qs ?? []) yield* questionText('talk', q);
+  for (const p of [u.talk?.title, u.read?.title, ...(u.read?.text ?? [])]) if (p) yield ['read', p];
+  for (const q of u.read?.qs ?? []) yield* questionText('read', q);
+  for (const s of [...(u.sound?.words ?? []), u.sound?.line]) if (s) yield ['sound', s];
+  for (const s of [u.role?.you, u.role?.they, u.role?.goal, u.role?.twist, ...(u.role?.lines ?? [])]) if (s) yield ['role', s];
+  if (u.write) yield ['write', u.write.prompt];
+  for (const [i, s] of u.think.entries()) yield [`think ${i + 1}`, s];
+  for (const q of u.test?.qs ?? []) yield* questionText('test', q);
+  if (u.test?.open) yield ['test', u.test.open];
+}
+
+function* questionText(where, q) {
+  if (q.k === 'gap') yield [where, q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('')];
+  else if (q.k === 'pick') { yield [where, q.stem]; for (const o of q.options) yield [where, o]; } else {
+    if (q.stem && q.lang !== 'pt') yield [where, q.stem];
+    for (const a of q.answers) yield [where, a];
+  }
+}
+
+/** Lowercase English words that need a pronunciation. */
+export function collectWords(u) {
+  const out = new Set();
+  for (const [, s] of english(u)) for (const w of tokens(s)) if (!/\d/.test(w)) out.add(w.toLowerCase());
+  return out;
+}
+
+export function validateUnit(u, { sounds }) {
+  const out = [];
+  const bad = (where, why) => out.push(`${u.id} ${where}: ${why}`);
+  if (!/^[gbkd]\d{3}$/.test(u.id)) bad('header', 'id must be g, b, k or d plus three digits');
+  if (!LEVELS.has(u.level)) bad('header', `unknown level "${u.level}"`);
+  for (const f of ['title', 'pt', 'goal', 'scene']) if (!u[f]) bad('header', `missing "${f}"`);
+  for (const [k, n] of Object.entries(LEAST)) if (u[k].length < n) bad(k, `needs at least ${n}, has ${u[k].length}`);
+  if ((u.talk?.lines.length ?? 0) < 5 || (u.talk?.qs.length ?? 0) < 2) bad('talk', 'needs 5 lines and 2 questions');
+  if (!u.read?.text.length || u.read.qs.length < 2) bad('read', 'needs a text and 2 questions');
+  if (!u.sound?.use?.length || !u.sound.line) bad('sound', 'needs "use" and "line"');
+  for (const s of u.sound?.use ?? []) if (!sounds.has(s)) bad('sound', `unknown sound "${s}"`);
+  if (!u.role?.you || !u.role.they || !u.role.goal || !u.role.twist || u.role.lines.length < 3) bad('role', 'needs you, they, goal, twist and 3 lines');
+  if (!u.write?.prompt || u.write.checks.length < 2) bad('write', 'needs a task and 2 criteria');
+  if ((u.test?.qs.length ?? 0) < 3 || !u.test?.open) bad('test', 'needs 3 questions and an open task');
+
+  const checkQuestion = (where, q) => {
+    if (q.k === 'pick') {
+      if (q.options.length < 2) bad(where, 'a choice needs two options');
+      if (new Set(q.options.map(o => o.toLowerCase())).size < q.options.length) bad(where, `repeated option in "${q.stem}"`);
+    } else if (q.k === 'full' && q.lang !== 'pt' && checkAnswer(q.stem, q.answers).verdict === 'right') bad(where, `answer is the same as the prompt: "${q.stem}"`);
+    else if (q.k === 'order') {
+      const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
+      if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) bad(where, `pieces do not build "${q.answers[0]}"`);
+    } else if (q.k === 'gap' && q.stem.some(p => Array.isArray(p) && p.some(a => !a))) bad(where, 'empty gap');
+  };
+  u.teach.forEach((t, i) => t.qs.forEach(q => checkQuestion(`teach ${i + 1}`, q)));
+  if (!u.teach.every(t => t.qs.length)) bad('teach', 'every idea needs a question');
+  for (const [name, qs] of [['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]]) (qs ?? []).forEach(q => checkQuestion(name, q));
+  u.watch.forEach((x, i) => { if (checkAnswer(x.wrong, x.right).verdict === 'right') bad(`watch ${i + 1}`, `the checker accepts "${x.wrong}"`); });
+  u.say.forEach((s, i) => { if (!s.target.includes('{')) bad(`say ${i + 1}`, 'no {target}'); });
+  for (const w of u.words) {
+    if (!POS.has(w.pos)) bad(`words ${w.w}`, `unknown class "${w.pos}"`);
+    if (gapsIn(w.ex).filter(Array.isArray).length !== 1) bad(`words ${w.w}`, 'the example needs exactly one {word}');
+  }
+  for (const [where, s] of english(u)) {
+    const british = BRITISH.exec(s ?? '')?.[0];
+    if (british && BRITISH_ONLY(british)) bad(where, `British spelling "${british}"`);
+    if (/[\u2013\u2014\u201C\u201D\u2018\u2019]/.test(s ?? '')) bad(where, `use plain quotes and no dashes: "${s.slice(0, 50)}"`);
+    if (/[{}|]| =>| ::/.test(s ?? '')) bad(where, `stray mark in "${s.slice(0, 60)}"`);
+  }
+  return out;
+}

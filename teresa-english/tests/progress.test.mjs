@@ -1,0 +1,94 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates } from '../app/js/core/progress.js';
+
+const INDEX = { g001: { id: 'g001', n: 1, title: 'am, is, are', book: 'Essential, unidade 1, PDF p. 9 e 10' }, g002: { id: 'g002', n: 2, title: 'Questions with be' } };
+const answer = (s, id, code, extra = {}) => record(s, { unit: 'g001', step: 'grammar', id, code, ...extra });
+
+test('needs at least three answers before judging a step', () => {
+  assert.equal(mastery(['1', '1']), 'none');
+  assert.equal(mastery(['1', '1', '1']), 'solid');
+  assert.equal(mastery(['0', '0', '2']), 'weak');
+  assert.equal(mastery([]), 'none');
+});
+
+test('recent answers weigh more than an old stumble', () => {
+  assert.equal(mastery([...'000', ...'1111111111']), 'solid');
+  assert.equal(mastery([...'1111111111', ...'00000']), 'weak');
+});
+
+test('recording an answer moves the clock, stores the evidence and feeds the review', () => {
+  const s = answer(newState(), 'g001:t0.0', '1', { mem: 'g001:t0.0' });
+  assert.equal(s.clock, 1);
+  assert.deepEqual(s.units.g001.steps.grammar, { done: ['g001:t0.0'], ev: '1' });
+  assert.equal(s.mem['g001:t0.0'].s, 1);
+});
+
+test('skipping an activity leaves a pending item and no evidence', () => {
+  const s = answer(newState(), 'g001:say1', 'k', { why: 'sem microfone' });
+  assert.equal(s.clock, 0);
+  assert.equal(s.units.g001.steps.grammar.ev, '');
+  assert.deepEqual(s.pend, [{ unit: 'g001', step: 'grammar', id: 'g001:say1', why: 'sem microfone' }]);
+  assert.deepEqual(answer(s, 'g001:say1', '1').pend, []);
+});
+
+test('the report says what is solid, what needs work and what was never assessed', () => {
+  let s = newState();
+  for (const id of ['a', 'b', 'c']) s = answer(s, id, '1');
+  for (const id of ['d', 'e', 'f']) s = record(s, { unit: 'g001', step: 'vocab', id, code: '0' });
+  const r = Object.fromEntries(unitReport(s, 'g001').map(x => [x.step, x.status]));
+  assert.equal(r.grammar, 'solid');
+  assert.equal(r.vocab, 'weak');
+  assert.equal(r.speaking, 'none');
+  assert.equal(Object.keys(r).length, 13);
+});
+
+test('the same mistake is counted, not repeated', () => {
+  let s = newState();
+  const e = { unit: 'g001', mine: 'I have 22 years', fix: "I'm 22", why: 'Idade usa be.', tag: 'age-be' };
+  s = addError(addError(s, e), { ...e, mine: 'She have 30 years', fix: "She's 30" });
+  assert.equal(s.errors.length, 1);
+  assert.equal(s.errors[0].n, 2);
+  assert.equal(s.errors[0].mine, 'She have 30 years');
+});
+
+test('a mistake leaves the list after being fixed twice in review', () => {
+  let s = addError(newState(), { unit: 'g001', mine: 'a', fix: 'b', why: 'c', tag: 'x' });
+  s = settleError(s, 'x', true);
+  assert.equal(s.errors[0].open, true);
+  s = settleError(s, 'x', true);
+  assert.equal(s.errors[0].open, false);
+});
+
+test('the register carries everything needed to resume, and reads back', () => {
+  let s = newState();
+  for (const id of ['a', 'b', 'c']) s = answer(s, id, '1');
+  s = addError(s, { unit: 'g001', mine: 'I have 22 years', fix: "I'm 22", why: 'x', tag: 'age-be' });
+  s = { ...s, pos: { unit: 'g001', step: 'book', i: 1 }, closed: ['g000'], words: ['boot', 'helmet'] };
+  const text = registerText(s, INDEX, { next: 'PDF Exercises, exercício 1.2, itens 5 a 8' });
+  for (const part of ['am, is, are', 'PDF p. 9 e 10', '3 de 13', 'exercício 1.2', 'I have 22 years', "I'm 22", 'boot, helmet', 'g000']) assert.ok(text.includes(part), part);
+  const back = parseRegister(text, INDEX);
+  assert.deepEqual(back.pos, { unit: 'g001', step: 'book', i: 0 });
+  assert.deepEqual(back.closed, ['g000']);
+  assert.deepEqual(back.errors.map(e => [e.mine, e.fix]), [['I have 22 years', "I'm 22"]]);
+  assert.equal(parseRegister('qualquer outra coisa', INDEX), null);
+});
+
+test('two devices merge without losing progress', () => {
+  const base = answer(newState(), 'a', '1');
+  const phone = answer(base, 'b', '1', { mem: 'm1' });
+  const laptop = record(answer(base, 'c', '0', { mem: 'm2' }), { unit: 'g002', step: 'grammar', id: 'z', code: '1' });
+  const m = mergeStates(phone, laptop);
+  assert.deepEqual(m.units.g001.steps.grammar.done.sort(), ['a', 'b', 'c']);
+  assert.ok(m.units.g002 && m.mem.m1 && m.mem.m2);
+  assert.equal(m.clock, 3);
+});
+
+test('a pending item solved on one device does not come back from the other', () => {
+  const laptop = { ...answer(newState(), 'say1', 'k', { why: 'sem microfone' }), saved: 1 };
+  const phone = { ...answer(laptop, 'say1', '1'), saved: 2 };
+  assert.deepEqual(mergeStates(laptop, phone).pend, []);
+  assert.deepEqual(mergeStates(phone, laptop).pend, []);
+  const fresh = { ...answer(newState(), 'other', '1'), saved: 3 };
+  assert.equal(mergeStates(laptop, fresh).pend.length, 1);
+});
