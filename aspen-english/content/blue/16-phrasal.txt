@@ -103,6 +103,25 @@ Explain to a ten-year-old, with gestures and examples, what up and out do to an 
 ? [Corrija] I took out my hat, put down it on the chair and ran away the goose. => I took off my hat, put it down on the chair and ran away from the goose. | I took my hat off, put it down on the chair and ran away from the goose.
 open: You're the captain, and something strange is going on above the clouds. Talk to the passengers: what to hold on to, what to look out for, and why nobody should give up.
 
+~covers
+int 134A | verbo + partícula de movimento | t2 form w1
+int 134B | sentido novo: find out, take off, get by | t1 t3 form w2 x3
+int 134C | duas palavras: keep up with, look forward to | t4 form w4 x2
+int 134D | o lugar do objeto; turn it on | t5 form w3 x1
+
+~why
+As línguas germânicas montam verbos como quem encaixa peças: uma ação simples e uma palavrinha de direção. Get mais up, turn mais off, run mais away. O português fez isso há muito tempo com os prefixos do latim, e o resultado ficou colado: ex-pulsar, re-tornar, des-ligar. O inglês deixou a peça solta, no fim.
+
+Muitas vezes o desenho ainda se vê: fly away voa para longe. Outras vezes o sentido viajou, e só a história explica: take off tira o avião do chão. Para as que não se explicam, aprenda a frase inteira.
+= fly away, turn around, come back, get on | a palavrinha mostra a direção | Dá para adivinhar. | The dog {ran away}. | O cachorro fugiu. | {Come back} soon!
+= find out, give up, break down, get by | o par quer dizer outra coisa | Aprenda como uma palavra só. | I never {found out} her name. | Nunca descobri o nome dela. | My car {broke down}.
+= turn the light on, turn on the light, turn it on | o verbo tem um objeto | O nome pode ficar no meio ou no fim. It, them, me ficam no meio. | {Take} your boots {off}. | Tire as botas. | {Put it down}!
+= look forward to, keep up with, run away from | há duas palavrinhas | A segunda é uma preposição e traz o objeto. | Slow down! I can't {keep up with} you. | Devagar! Não consigo te acompanhar. | We're {looking forward to} the party.
+? Por que Put down it está errado? || It é pequeno e sem peso, e fica protegido entre as duas peças. O fim da frase é lugar de coisa importante: put down the box.
+? Por que look forward to meeting, com -ing? || Esse to é preposição, como em go to the lake. Depois de preposição, a ação vira nome.
+? Phrasal verb é gíria? || Não. É o vocabulário normal da conversa. A palavra latina, discover, continue, tolerate, é que soa mais formal.
+! Veja a imagem primeiro. O it fica no meio.
+
 # b135 | B2 | Leave nothing out
 refs: int 135
 pt: in e out
@@ -207,6 +226,25 @@ Who let you in, once, when they didn't have to?
 ? [Diga em inglês] Vamos comer fora hoje à noite. => Let's eat out tonight.
 ? [Corrija] We checked out the hotel at ten, and the receptionist found a mistake and crossed out it. => We checked out of the hotel at ten, and the receptionist found a mistake and crossed it out.
 open: Read out your application for the job of your dreams, including everything that you should have left out.
+
+~covers
+int 135A | in para dentro, out para fora | t1 t2 form w1 w2 x1
+int 135B | drop in, join in, plug in, hand in | t1 t4 w3
+int 135C | eat out, drop out, leave out, fill out, cross out | t2 t3 t4 form w4 w5 x2 x3 usuk
+
+~why
+In e out são as duas direções de uma porta, e os verbos emprestam a porta para outras coisas. Uma conversa tem porta: join in. Uma escola tem porta: drop out. Uma lista tem porta: leave something out é deixar do lado de fora.
+
+Out ganhou ainda a ideia de ir até o fim, de completar. Fill out a form é preencher tudo. Figure out é pensar até resolver. Quando a porta não aparecer, procure o fim.
+= get in, move in, check in, let somebody in | alguém entra num lugar | O contrário quase sempre é o mesmo verbo com out. | {Come in}! It's open. | Entre! Está aberto. | We {move in} on Friday.
+= get out, move out, check out of, drop out of | alguém sai ou abandona | Para dizer de onde, out of. | Let's {get out of} here. | Vamos sair daqui. | She {dropped out of} college.
+= join in, drop in, plug in, hand in | algo entra num grupo, numa casa, numa tomada, numa pilha | A porta ficou figurada. | {Plug} it {in} first. | Ligue na tomada primeiro. | {Hand in} your homework.
+= leave out, cross out, cut out | algo fica de fora | O contrário de incluir. | You {left out} a letter. | Você pulou uma letra. | {Cut} it {out}!
+= fill out, eat out, find out | faço algo por completo, ou fora de casa | Out como fim ou como rua. | {Fill out} this form, please. | Preencha este formulário, por favor. | We never {eat out}.
+? Por que out of the hotel, com of? || Out sozinho é só a direção. Para dizer de onde se sai, falta o of: out of the car, out of the room.
+? Por que drop out of school, sem the? || School ali é a atividade de estudar, como em go to school.
+? Fill in e fill out são iguais? || Para um formulário inteiro, americanos dizem fill out. Fill in cabe para um espaço em branco: fill in your name.
+! Entrou: in. Saiu, ficou de fora ou foi até o fim: out.
 
 # b136 | B2 | Then point
 refs: int 136
@@ -313,6 +351,25 @@ What turned out better than you'd planned?
 ? [Corrija] He pointed out me that the fire had gone off by itself. => He pointed out to me that the fire had gone out by itself. | He pointed out that the fire had gone out by itself.
 open: You're a detective, and everybody's in the library. Point out the clues, explain how you figured it out, and then find out, in front of everybody, that you're wrong.
 
+~covers
+int 136A | go out, put out, blow out, turn out a light | t4 form w4 x1
+int 136B | work out: exercitar-se, dar certo, resolver | t1 t2 form w1 w2
+int 136C | carry out, figure out, find out, point out, turn out, hand out, try out | t1 t3 t5 form w1 w3 w5 x2 x3
+
+~why
+Out leva as coisas para fora, e muitas delas estavam escondidas. Find out, figure out, work out: a resposta sai de dentro do problema. Point out: o dedo tira o detalhe do meio dos outros. Turn out: no fim, a verdade aparece.
+
+Com fogo e luz, o raciocínio é outro. Out é o estado de quem se foi: the fire is out. Por isso go out é apagar sozinho, e put out é apagar com as próprias mãos.
+= find out, figure out, work out | chego a uma resposta | Find out: alguém conta ou eu descubro. Figure out: pensando. | I can't {figure out} this map. | Não consigo entender este mapa. | How did you {find out}?
+= it worked out, she works out | algo deu certo, ou alguém faz exercício | O contexto separa os dois. | I hope it all {works out}. | Espero que dê tudo certo. | He {works out} at the gym.
+= point out, turn out | faço alguém notar, ou conto o que se revelou no fim | Turn out to be, ou it turned out that. | She {pointed out} my mistake. | Ela me mostrou meu erro. | It {turned out} to be a goat.
+= put out the fire, the lights went out | algo deixa de arder ou de iluminar | Put out: alguém apaga. Go out: apaga sozinho. | {Put out} the candles, please. | Apague as velas, por favor. | The fire {went out}.
+= carry out, hand out, try out, sort out | executo, distribuo, testo ou ponho em ordem | Out como trabalho levado até o fim. | They {carried out} the plan. | Eles executaram o plano. | Can you {hand out} the menus?
+? Por que make a survey está errado? || Pesquisa, ordem, plano e investigação são tarefas que se executam: carry out. Do a survey também serve.
+? Por que She pointed out me the mistake está errado? || Me não é o que foi mostrado, é quem viu. A coisa vem direta, a pessoa vem com to: she pointed out the mistake to me.
+? Find out ou discover? || Find out é para informação do dia a dia. Discover fica para o que ninguém conhecia, ou para textos.
+! A resposta sai: find out, figure out. O fogo se vai: go out, put out.
+
 # b137 | B2 | Don't put it off
 refs: int 137
 pt: on e off (vestir, ligar, adiar, cancelar)
@@ -416,6 +473,26 @@ Who'd come to see you off if you went away for good? What would they have on?
 ? [Diga em inglês] Não adie isso. => Don't put it off. | Don't put this off. | Don't put that off. | Don't postpone it. | Don't postpone this.
 ? [Corrija] He took out his coat, turned off the radio to hear the game and put off to call his mother. => He took off his coat, turned on the radio to hear the game and put off calling his mother. | He took his coat off, turned the radio on to hear the game and put off calling his mother.
 open: Give a speech in honor of everything that was ever called off: the trips, the weddings, the careers. What went on without them?
+
+~covers
+int 137A | on e off para luzes e aparelhos; put some music on | t1 form w1
+int 137B | go on, call off, put off | t3 t4 form w2 w3 x1 x3
+int 137C | put on, take off, have on, try on, put on weight | t2 form w4 x2
+int 137D | be off, set off, drive off, see off | t5 form w5
+
+~why
+On é contato. A corrente está ligada ao aparelho, a roupa está encostada no corpo, o show está no programa. Off é a separação: a corrente se soltou, a roupa saiu, o show foi riscado da lista. Com essas duas imagens, luzes, casacos e concertos viram a mesma história.
+
+Adiar também cabe nela. Put off é tirar algo da frente e colocar mais longe. Call off é tirar de vez, com um aviso.
+= turn on, turn off, leave on | falo de luz, aparelho, música | On: funcionando. Off: parado. | Did you {turn off} the oven? | Você desligou o forno? | The lights are still {on}.
+= put it off, put off going | deixo para depois | A ação que vem depois leva -ing. | Don't {put it off} again. | Não adie de novo. | She keeps {putting off calling} him.
+= call off the game | o evento foi cancelado | Sem nova data. | They {called off} the race. | Cancelaram a corrida. | Is the party still {on}?
+= put on, take off, have on, try on | falo de roupa, óculos, maquiagem | Put on é o gesto. Have on ou wear é o estado. | {Put on} your gloves. | Ponha as luvas. | She {has} a red hat {on}.
+= set off, drive off, see somebody off | alguém parte | Off é a distância que começa. | We {set off} at dawn. | Partimos ao amanhecer. | He {saw} me {off} at the station.
+? Por que She's using a red coat está errado? || Use é servir-se de uma ferramenta: use a pen. Roupa no corpo é wear, ou have on.
+? Put on ou wear? || Put on dura um instante, o de vestir. Wear dura o dia inteiro.
+? Por que putting off to see está errado? || Off, como toda palavrinha dessas, pede um nome ou -ing depois: put off seeing a doctor.
+! On: encostado, ligado, de pé. Off: solto, desligado, fora.
 
 # b138 | B2 | He never got off
 refs: int 138
@@ -522,6 +599,25 @@ Who do you get along with, against all logic? Explain it if you can.
 ? [Corrija] He kept on to talk until his mother told off him. => He kept on talking until his mother told him off.
 open: Commentate on the slowest race in history. Who keeps on, who dozes off, who's showing off, and what goes off at the finish?
 
+~covers
+int 138A | go on, keep on, drive on, get on with | t1 t2 form w1 x1
+int 138B | hold on, move on, take on; get along | t3 w2 w3 x3 usuk
+int 138C | doze off, go off, drop off, show off, rip off, tell off | t4 t5 form w4 w5 x2
+
+~why
+On tem outra vida além do contato: a da linha que não se interrompe. Go on, keep on, drive on, tudo segue adiante. É o mesmo on de and so on, "e assim por diante".
+
+Off, por sua vez, guarda o momento em que algo se solta de repente. O alarme dispara, goes off. A cabeça escapa para o sono, dozes off. O chefe larga a bronca, tells you off. Atrás de muitos deles está a mesma mola que se solta.
+= go on, keep on walking, carry on | algo continua | Depois de keep on e go on, -ing. | Please {go on}. | Continue, por favor. | He {kept on} talking.
+= hold on, move on, take on | peço um instante, passo adiante ou assumo uma tarefa | Hang on é a versão informal de hold on. | {Hold on} a minute. | Espere um minuto. | Let's {move on} to the next one.
+= get along with | duas pessoas se dão bem | O with aparece quando digo com quem. | I {get along with} my boss. | Eu me dou bem com meu chefe. | Do they {get along}?
+= go off, doze off | algo dispara, ou alguém cai no sono | O instante em que começa. | My alarm didn't {go off}. | Meu alarme não tocou. | I {dozed off} on the bus.
+= show off, tell off, rip off, drop off | alguém se exibe, dá bronca, cobra demais ou deixa alguém num lugar | Aprenda uma por uma. | Can you {drop} me {off} here? | Pode me deixar aqui? | Stop {showing off}!
+? Por que He kept on to sing está errado? || Keep on segura a ação em andamento, e o que está em andamento tem -ing: he kept on singing.
+? O alarme goes off e a luz goes off? || O alarme goes off quando toca. A luz e o aquecedor goes off quando param. O barulho dispara, a energia se solta.
+? Get along ou get on? || Americanos usam get along. Get on é britânico para a mesma coisa.
+! Segue: on. Solta-se de repente: off.
+
 # b139 | B2 | Her sister lived on the fourth floor
 refs: int 139
 pt: up e down
@@ -626,6 +722,26 @@ When did you turn something down and never regret it? And when did you?
 ? [Diga em inglês] Anote o endereço dela. => Write down her address. | Write her address down.
 ? [Corrija] They offered me the job, but I turned down it, and I wrote down the reason in my hand. => They offered me the job, but I turned it down, and I wrote down the reason on my hand. | They offered me the job, but I turned it down, and I wrote the reason down on my hand.
 open: A statue has been standing up there for two hundred years. Persuade it to come down, sit down and tell you what it's seen go up, close down and burn down.
+
+~covers
+int 139A | put up, take down; pick up, put down; turn up, turn down | t1 form w1 x1
+int 139B | tear down, cut down, blow down, burn down | t3 w3
+int 139C | slow down, calm down, cut down on | t2 form w2 x3
+int 139D | break down, close down, let down, turn down, write down | t3 t4 t5 w3 w4 w5 x2
+
+~why
+Up e down começam no espaço: levanta, abaixa. Depois sobem e descem por outras escalas. O volume, o calor, a velocidade, os nervos têm para cima e para baixo, e o verbo acompanha: turn it up, slow down, calm down.
+
+Quando a descida vai até o chão, chega o fim da coisa. A casa que burns down vira cinza. A loja que closes down não abre mais. E quem é let down é posto no chão por alguém em quem se apoiava.
+= stand up, pick up, put up, take down | algo sobe ou desce de verdade | A imagem continua clara. | {Pick up} your socks. | Junte suas meias do chão. | They {took down} the sign.
+= turn it down, slow down, calm down, cut down on | alguma coisa diminui | Cut down on, com o que se consome menos. | {Turn down} the music, please. | Abaixe a música, por favor. | {Slow down}! It's icy.
+= break down, close down, burn down | algo para ou acaba | Down até o chão. | The bus {broke down}. | O ônibus quebrou. | The old café {closed down}.
+= turn down, let down | recuso uma oferta, ou desaponto alguém | O objeto pode ficar no meio. | She {turned} me {down}. | Ela me disse não. | Don't {let} us {down}.
+= write it down, note it down | passo algo para o papel | A fala voa, o papel segura embaixo. | {Write down} the number. | Anote o número. | Did you {write} it {down}?
+? Por que Low the volume está errado? || Low é adjetivo. A ação é turn down, porque se girava um botão. Lower existe como verbo, e soa mais formal.
+? Break down ou break? || Break é partir em pedaços: I broke a cup. Break down é a máquina que para de funcionar.
+? Por que cut down on sugar, com on? || Cut down sugar derrubaria o açúcar, como cut down a tree. O on diz em que se cortou.
+! Desce, diminui, acaba: down. Sobe, aumenta: up.
 
 # b140 | B2 | For the day he tells me
 refs: int 140
@@ -733,6 +849,28 @@ What's hard to keep up with? What isn't worth keeping up with?
 ? [Corrija] A dog came up on me, I gave up to run, and we ended being friends. => A dog came up to me, I gave up running, and we ended up being friends. | A dog came up to me, I gave up running, and we ended up friends.
 open: Tell your best friend's life story as you think it'll end up. What do they take up, what do they give up, and who shows up in the last scene?
 
+~covers
+int 140A | go up to, catch up with, keep up with | t1 t2 form w1 w2 x1 x3
+int 140B | set up, take up | t4 form w3
+int 140C | grow up, bring up | w4
+int 140D | back up | w4
+int 140E | end up, give up, use up, show up, be made up of | t3 t4 t5 form w5 w6 x2
+
+~why
+Up aqui quase não fala de altura. Ele mede uma distância que se fecha. Você se aproxima até encostar: walk up to. Alcança: catch up. Acompanha: keep up. A linha de chegada é o que importa.
+
+Dessa ideia de chegar até o limite sai a outra: fazer até acabar. Eat up, drink up, use up. Eat your soup manda comer. Eat up your soup quer ver o prato vazio. O português tem algo parecido em "beba tudo".
+= walk up to, come up to | alguém se aproxima | To mostra de quem. | A man {came up to} me. | Um homem veio até mim. | She {walked up to} the door.
+= catch up with, keep up with | alcanço quem está na frente, ou sigo no mesmo ritmo | Sem dizer quem, o with cai. | Go ahead. I'll {catch up}. | Pode ir. Eu alcanço vocês. | I can't {keep up with} her.
+= take up, set up | começo um hobby, ou monto algo | Set up também arma um golpe ou um encontro. | He {took up} the piano. | Ele começou a aprender piano. | They {set up} a small company.
+= grow up, bring up, back up | falo de crescer, criar, dar apoio ou salvar uma cópia | Grow up acontece sozinho. Bring up é feito por alguém. | I {grew up} in a small town. | Cresci numa cidade pequena. | {Back up} your files.
+= use up, eat up, clean up | faço até não sobrar nada | Up é o fundo do copo. | We {used up} all the milk. | Acabamos com o leite. | {Drink up}!
+= end up, show up, give up | conto onde algo foi parar, quem apareceu ou quem desistiu | End up pede -ing, um lugar ou um estado. | We {ended up walking}. | Acabamos indo a pé. | Nobody {showed up}.
+? Por que I can't accompany you está errado? || Accompany é ir junto por gentileza ou por função, como um pianista. Para o ritmo, keep up with.
+? Por que We finished sleeping in a barn não quer dizer isso? || Finished sleeping é "terminamos de dormir". O desfecho inesperado é end up: we ended up sleeping.
+? Give up, com que complemento? || Um nome ou -ing: give up sugar, give up smoking. Sozinho, é desistir.
+! Encosta: up to. Iguala: keep up. Esvazia: use up. Vai parar: end up.
+
 # b141 | B2 | What came up
 refs: int 141
 pt: up (2): inventar, tocar no assunto, aguentar, rasgar
@@ -839,6 +977,27 @@ What do you put up with from somebody you love? What do they put up with from yo
 ? [Corrija] He made up an excuse, but she looked up it and came up a better one. => He made up an excuse, but she looked it up and came up with a better one.
 open: You've mixed up two speeches, one for a wedding and one for a funeral, and you only notice in the second sentence. Carry on.
 
+~covers
+int 141A | bring up, come up, come up with, make up | t1 t2 t3 form w1 w2 x1
+int 141B | cheer up, save up, clear up | t5 w5
+int 141C | blow up, tear up, beat up | t5 w4
+int 141D | break up, clean up, fix up, look up, put up with | t3 t4 t5 form w3 w4 x2 x3
+
+~why
+Um assunto fica embaixo da mesa até alguém trazê-lo para cima. Bring up the money: você o põe à vista. Something came up: algo subiu sozinho, um imprevisto. Come up with an idea: a ideia sobe com você. Em todos, up é o lugar onde as coisas ficam visíveis.
+
+Look up vem dos livros grossos na estante, para onde se levantavam os olhos. Put up with é o mais estranho, e o mais útil: três palavras pequenas para "aguentar".
+= bring up, come up | alguém puxa um assunto, ou ele aparece | Bring up tem um responsável. Come up acontece. | Don't {bring up} politics. | Não puxe o assunto da política. | Sorry, something {came up}.
+= come up with, make up | tenho uma ideia, ou invento uma história | Make up é mentira ou ficção. | Who {came up with} that? | De quem foi essa ideia? | He {made up} an excuse.
+= look it up | procuro uma informação num livro ou na internet | A informação é o objeto. | {Look up} the word. | Procure a palavra. | I {looked} it {up} online.
+= tear up, blow up, break up, clean up | algo se desfaz de todo, ou se arruma de todo | Up como "por completo". | She {tore up} the letter. | Ela rasgou a carta. | They {broke up} last month.
+= cheer up, clear up, save up | alguma coisa melhora ou se acumula | O céu, o humor, o cofrinho sobem. | {Cheer up}! It's Friday. | Anime-se! É sexta. | We're {saving up} for a car.
+= put up with | aguento algo desagradável | Can't stand e can't bear dizem que não aguento. | How do you {put up with} the noise? | Como você aguenta o barulho? | I won't {put up with} that.
+? Por que I can't support this heat está errado? || Support é sustentar ou apoiar: support a team. Aguentar é stand, bear ou put up with.
+? Por que search this word está errado? || Search é vasculhar um lugar: search the house. O que se quer achar vem com for, search for a word, ou com look up.
+? Make up tem quantos sentidos? || Vários: inventar, fazer as pazes, compor uma parte. E makeup, junto, é maquiagem. O resto da frase decide.
+! Fica à vista: bring up, come up. Por completo: tear up, clean up. Aguentar: put up with.
+
 # b142 | B2 | Room for two
 refs: int 142
 pt: away e back
@@ -943,3 +1102,22 @@ Look back. What can you say in English now that you couldn't say when you began?
 ? [Diga em inglês] Guarde suas coisas e volte aqui. => Put your things away and come back here. | Put away your things and come back here.
 ? [Corrija] When you finish with the ladder, return it back and save the tools. => When you finish with the ladder, bring it back and put away the tools. | When you finish with the ladder, bring it back and put the tools away. | When you finish with the ladder, return it and put away the tools. | When you finish with the ladder, return it and put the tools away. | When you finish with the ladder, give it back and put away the tools. | When you finish with the ladder, give it back and put the tools away. | When you finish with the ladder, put it back and put away the tools. | When you finish with the ladder, put it back and put the tools away.
 open: You come back to a place that you left for good. Who's still there? What has been taken away, what has been put back, and who waves back?
+
+~covers
+int 142A | go away e be back | t1 t4 form w1 w2 x1
+int 142B | get away with, put away, throw away, give away, keep away | t2 t3 form w3 w4 x3
+int 142C | call back, pay back, look back, get back to | t4 t5 form w2 w5 x2 usuk
+
+~why
+Away abre uma distância, back a fecha. O barco vai embora, away, e volta ao ponto de onde saiu, back. Back tem sempre uma memória: a coisa já esteve ali. Por isso give it back só serve para o que era de alguém, e return back tem uma volta a mais, porque return já é voltar.
+
+Away também tira da vista. Guardar é put away, jogar fora é throw away, dar de presente é give away. E get away with é o ladrão que se afasta com a joia, e ninguém o alcança.
+= go away, drive away, run away | alguém se afasta | For com a duração: away for a week. | The bird {flew away}. | O pássaro voou para longe. | We're {going away} for the weekend.
+= come back, give back, put back, pay back | algo volta ao lugar ou ao dono | O it fica no meio: give it back. | When will you {be back}? | Quando você volta? | I'll {pay} you {back} on Friday.
+= put away, throw away, give away | algo sai de vista | Guardado, no lixo ou com outra pessoa. | {Put away} your toys. | Guarde seus brinquedos. | She {gave away} her old coats.
+= get away with | alguém faz algo errado e nada acontece | Depois, um nome ou it. | He lied and {got away with} it. | Ele mentiu e ficou por isso mesmo. | You won't {get away with} this!
+= call back, write back, wave back, look back | respondo com o mesmo gesto, ou penso no passado | Back é a volta da bola. | I'll {call} you {back}. | Eu te ligo de volta. | {Looking back}, it was fun.
+? Por que I'll return back está errado? || Re- já quer dizer "de volta", como em português. Escolha: I'll return, ou I'll come back.
+? Por que Return me my book soa mal? || Return não aceita a pessoa colada, como explain. Na conversa, give me back my book.
+? Save the milk quer dizer o quê? || Salvar ou economizar o leite. Guardar no lugar é put away, ou put it in the fridge.
+! Longe da vista: away. De volta ao começo: back.

@@ -102,6 +102,26 @@ Tell a story about someone who succeeded despite excellent advice.
 ? [Corrija] Despite of he was tired, but he drove all night. => Although he was tired, he drove all night. | Even though he was tired, he drove all night. | Despite being tired, he drove all night. | In spite of being tired, he drove all night.
 open: Defend something that everybody else hates: a vegetable, a city, a month, a relative. Admit every fault, and win anyway.
 
+~covers
+int 110A | although e in spite of na mesma história | t1 t2 form w1 w2
+int 110B | although + frase; although e because | t1 w1 x3
+int 110C | in spite of, despite + nome ou -ing; the fact that | t2 t3 form w2 w3 x1
+int 110D | a comparação das duas | t1 t2 form x2
+int 110E | though no fim; even though | t4 form w4
+
+~why
+As duas ideias são iguais: esperava-se uma coisa, e aconteceu outra. A diferença é de encaixe. Although é uma conjunção, uma tomada feita para uma frase inteira, com sujeito e verbo. In spite of termina em preposição, e preposição só recebe nome: the rain, this, being late.
+
+O português tem "embora" para o primeiro e "apesar de" para o segundo. Se você pensar nas duas palavras, a escolha se faz sozinha.
+= although it was freezing, they waited | o contraste é uma frase com sujeito e verbo | Na escrita, although. Na fala, even though. | {Although} we hurried, we were late. | Embora a gente tenha corrido, chegamos atrasados. | She came, {although} she was sick.
+= in spite of the cold, despite being late | o contraste é um nome ou uma ação com -ing | Despite já está completo e não leva of. | {In spite of} the rain, we had fun. | Apesar da chuva, foi divertido. | {Despite} feeling sick, he worked.
+= despite the fact that it was late | quero in spite of com uma frase inteira | The fact é o nome que faltava. | {In spite of the fact that} he lied, she stayed. | Apesar de ele ter mentido, ela ficou. | {despite the fact that} it's free
+= it's tiny; it's warm, though | acrescento um "mas" no fim da fala | É o jeito mais comum na conversa. | It's expensive. It's good, {though}. | É caro. Mas é bom. | Thanks, {though}.
+? Por que Although it was cold, but we swam está errado? || O contraste já foi avisado no começo. But avisaria de novo. Uma das duas palavras basta.
+? Por que despite of não existe? || Despite veio de in despite of e perdeu as duas pontas ao mesmo tempo. In spite of ficou inteiro.
+? Although e because são opostos? || São. Because liga a causa ao efeito esperado. Although liga a causa ao efeito que não veio.
+! Embora: although + frase. Apesar de: in spite of, despite + nome.
+
 # b111 | B2 | In case Jim is cold
 refs: int 111
 pt: in case (caso, para o caso de)
@@ -205,6 +225,26 @@ Leave a note for somebody in case you're not there. Say it in four sentences.
 ? [Diga em inglês] Vou levar um livro, caso eu precise esperar. => I'll take a book in case I have to wait. | I'll take a book in case I need to wait. | I'm going to take a book in case I have to wait. | I'm going to take a book in case I need to wait. | I'll bring a book in case I have to wait.
 ? [Corrija] Leave the key in case of I will arrive late. => Leave the key in case I arrive late. | Leave the key in case I get there late. | Leave the key in case I'm late.
 open: You're writing the safety card for a very ordinary object: a chair, a spoon, a sofa. In case of what? And what should people do, calmly, with their knees together?
+
+~covers
+int 111A | in case: porque pode acontecer | t1 t2 form w1 x1
+int 111B | in case e if | t3 w2 x2 q1
+int 111C | in case no passado | t4 form w3 x3
+int 111D | in case of nos avisos; just in case | t5 form w4 w5
+
+~why
+In case é a palavra de quem leva guarda-chuva. A ação vem antes, a dúvida vem depois: pego o casaco agora, porque pode esfriar mais tarde. É um motivo, e não uma condição. O casaco já está na mochila, esfrie ou não.
+
+If segura a ação até a dúvida se resolver. I'll buy bread if they come: se não vierem, não compro. O português usa "caso" para os dois, e daí a confusão. Para in case, traduza "para o caso de".
+= take a coat in case it gets cold | faço algo agora por precaução | Presente depois, sem will. | Take my number {in case} you {get} lost. | Leve meu número, para o caso de se perder. | I'll wait, {in case} he {calls}.
+= I'll buy more if they come | só faço se acontecer | Aqui a compra espera a visita. | {If} it breaks, call me. | Se quebrar, me ligue. | We'll eat inside {if} it rains.
+= I took a book in case I got bored | conto uma precaução do passado | O verbo recua com o resto. | She wrote it down {in case} she {forgot}. | Ela anotou para o caso de esquecer. | I left early {in case} there {was} traffic.
+= just in case | não quero explicar o risco | Fecha a frase. Em português: por via das dúvidas. | Bring two, {just in case}. | Traga dois, por via das dúvidas. | I locked it, {just in case}.
+= in case of fire, use the stairs | escrevo um aviso | Com of e um nome, aí sim vale "se houver". | {In case of emergency}, call 911. | Em caso de emergência, ligue 911. | {in case of} rain
+? Compro o pão agora ou depois? || In case they come: agora. If they come: depois que chegarem.
+? Por que in case it will be cold está errado? || Como em when e if, o futuro já foi dito na outra metade. Aqui basta o presente.
+? Americanos dizem in case you're late, call me? || Dizem, com o sentido de if. Entenda quando ouvir, e prefira if ao escrever.
+! Precaução: in case. Condição: if.
 
 # b112 | B2 | Nobody rides alone
 refs: int 112
@@ -310,6 +350,25 @@ Finish these: "Love's easy as long as", "I'll forgive you, provided", "Nobody le
 ? [Corrija] You can take the boat, since you don't go far, unless it won't rain. => You can take the boat, as long as you don't go far, unless it rains. | You can take the boat, provided you don't go far, unless it rains.
 open: You've inherited an island, provided that you obey seven conditions. Read them aloud, one by one, and react to each. The seventh is one word long.
 
+~covers
+int 112A | unless: a não ser que | t1 t2 form w1 w2 x1
+int 112B | as long as, provided: contanto que | t3 t4 form w3 w4 x2
+int 112C | presente depois de todas elas | t5 form w5 x3
+
+~why
+Unless é um if com o "não" embutido, e com um tom próprio: a regra vale sempre, menos num caso. Don't call me unless it's urgent. A porta está fechada, e há uma fresta. Como o "não" já mora dentro da palavra, outro not cria uma confusão.
+
+As long as faz o caminho contrário: a porta está aberta, e há uma condição para continuar aberta. A imagem é de comprimento, "enquanto durar". You can stay as long as you're quiet.
+= I'll see you tomorrow unless I have to work | há uma única exceção | Em português: a não ser que. | We'll walk {unless} it's too cold. | Vamos a pé, a não ser que esteja frio demais. | {Unless} you hurry, we'll be late.
+= not unless you say please | só aceito numa condição, e a minha primeira resposta é não | Responde sozinho. | I'm {not} going {unless} you go. | Só vou se você for. | "Are you coming?" "{Not unless} there's food."
+= you can borrow it as long as you bring it back | dou permissão com uma condição | So long as é igual. | Stay {as long as} you're quiet. | Pode ficar, contanto que faça silêncio. | Anything's fine {as long as} it's hot.
+= provided the bank agrees | escrevo a condição num tom formal | Contratos e e-mails. Providing também. | We'll open in May, {provided} the work is done. | Abriremos em maio, desde que a obra esteja pronta. | {provided that} you pay on time
+= unless it rains, as long as you help me | a condição fala do futuro | Presente, como depois de if. | I'll wait {unless} he {calls}. | Vou esperar, a não ser que ele ligue. | You'll be fine {as long as} you {listen}.
+? Por que Unless you don't hurry está errado? || Unless you hurry já quer dizer "se você não se apressar". O don't viraria tudo do avesso.
+? Por que since não serve para "desde que você devolva"? || Desde que tem dois sentidos em português. O do tempo é since. O da condição é as long as.
+? Unless ou if not? || Quase sempre trocam. Unless prefere ameaças, avisos e exceções. Para um contraste simples, if not: I'll be happy if he doesn't come.
+! Fechada, menos se: unless. Aberta, desde que: as long as.
+
 # b113 | B2 | Just as the snow began
 refs: int 113
 pt: as = enquanto, à medida que, já que
@@ -413,6 +472,23 @@ Describe a journey from beginning to end in sentences with as: "As we left", "As
 ? [Diga em inglês] À medida que o tempo passava, ela ficava mais nervosa. => As time passed, she got more nervous. | As time went by, she got more nervous. | As time passed, she became more nervous. | As time went by, she became more nervous. | As time went on, she got more nervous.
 ? [Corrija] How the bus was late, I walked, and as I arrived, I made coffee. => As the bus was late, I walked, and when I arrived, I made coffee. | Since the bus was late, I walked, and when I arrived, I made coffee. | Because the bus was late, I walked, and when I arrived, I made coffee.
 open: Tell the story of a village that slowly disappears. Use as for each step: as the road, as the young people, as the lights ... Stop just as somebody comes back.
+
+~covers
+int 113A | as: duas coisas ao mesmo tempo; just as | t1 t2 t5 form w1 w2 x2 x3
+int 113B | as e since para o motivo | t4 form w4 x1
+
+~why
+As é uma palavra de encostar uma coisa na outra. Encosta duas ações no tempo: we waved as the train left. Encosta duas mudanças: as it got darker, we walked faster. Encosta um fato na sua razão: as it was late, we took a taxi. O português divide essa tarefa entre "quando", "à medida que" e "como".
+
+Quando as coisas não se encostam, e uma só começa depois que a outra acaba, é when. Primeiro chego em casa, depois faço a sopa.
+= we waved as the train left | duas ações curtas acontecem juntas | Uma acompanha a outra. | She smiled {as} she read it. | Ela sorria enquanto lia. | Turn off the light {as} you go out.
+= just as I sat down, the phone rang | marco o instante exato | Muitas vezes é uma interrupção. | {Just as} we left, it started to snow. | Bem na hora em que saímos, começou a nevar. | He called {just as} I was falling asleep.
+= as it got darker, we walked faster | uma mudança segue a outra | Anda com get, grow, become. | {As} time passed, he forgot. | Com o passar do tempo, ele esqueceu. | {As} you get older, you sleep less.
+= as it was late, we took a taxi | dou o motivo antes da consequência | Tom de texto. Na conversa, since ou because. | {Since} you're up, get me some water. | Já que você está de pé, me traga água. | {As} nobody answered, we left.
+? Por que How it was late está errado? || O "como" de causa é as, since ou because. How é o "como" de modo e de pergunta: How did you do it?
+? As ou while? || While pede uma ação que dure. As combina com as curtas e com as mudanças. Para ações longas, while é mais claro.
+? As he was tired pode ser lido de dois jeitos? || Pode: "porque estava" ou "quando estava". Quando isso confundir, escolha because ou when.
+! Juntas: as. Uma depois da outra: when. O motivo, na conversa: since.
 
 # b114 | B1 | Like a fridge with a view
 refs: int 114
@@ -519,6 +595,26 @@ What have you used a book as? A shoe? A song?
 ? [Corrija] As a bird, he sat on the roof and sang, how he always did. => Like a bird, he sat on the roof and sang, as he always did. | Like a bird, he sat on the roof and sang, like he always did.
 open: Explain snow to somebody who's never seen it, using only like and as. Not white, not cold. What is it like, and what do children use it as?
 
+~covers
+int 114A | like: parecido com; por exemplo | t1 t5 form w1 w4 x2
+int 114B | as + sujeito e verbo; as usual | t4 t5 form w3 w5
+int 114C | as you know, as I said, do as you like | t4 w3 x3
+int 114D | as a job, as a tool: na função de | t2 t3 form w2 x1
+
+~why
+"Como" em português diz duas coisas que o inglês não mistura. "Ele trabalha como médico": é médico. "Ele fala como médico": parece, e não é. A primeira é as, a identidade. A segunda é like, a semelhança. Trocar uma pela outra demite a pessoa.
+
+As também segura frases inteiras: as you know, as I said. Aí ele quer dizer "do modo que". Na conversa americana like invadiu esse terreno, e like I said se ouve o dia todo.
+= it's like glass, he eats like a horse | uma coisa se parece com outra | Não é, só parece. | What's that? It sounds {like} rain. | O que é isso? Parece chuva. | It's {like walking} on ice.
+= she works as a nurse, we used it as a table | digo a função real | É mesmo, ou serve mesmo para isso. | I got a job {as a cook}. | Consegui um emprego de cozinheiro. | Use this box {as a chair}.
+= as you know, do as you like, as I said | depois vem sujeito e verbo | "Do modo que, conforme." | Leave everything {as it was}. | Deixe tudo como estava. | {As I told you}, it's closed.
+= sports like skiing, things such as spoons | dou exemplos | Such as é mais cuidado. | I love soups {like} this one. | Adoro sopas como esta. | cities {such as} Madison and Chicago
+= as usual, as always | digo que nada mudou | Fórmulas fixas. | He's late, {as usual}. | Ele está atrasado, como sempre. | {As always}, she won.
+? Como não errar entre as a clown e like a clown? || Pergunte pelo salário. Se a pessoa recebe para isso, as. Se só se comporta assim, like.
+? Por que How you know, I'm busy está errado? || How pergunta de que modo. Para "como você sabe", o inglês diz as you know.
+? O like entre vírgulas quer dizer algo? || Nada. É um respiro da fala, como o nosso "tipo". Entenda, e não use em prova.
+! É: as. Parece: like. Antes de uma frase: as.
+
 # b115 | B1 | As if it were a normal Wednesday
 refs: int 115
 pt: like e as if (como se, parece que)
@@ -621,6 +717,26 @@ Finish these three ways: "He looked at me as if", "It feels like", "She sang as 
 ? [Diga em inglês] Ela fala como se soubesse tudo. => She talks as if she knew everything. | She talks like she knows everything. | She talks as though she knew everything. | She speaks as if she knew everything. | She talks like she knew everything.
 ? [Corrija] It sounds that they're fighting, and he looks like if he wants to leave. => It sounds like they're fighting, and he looks as if he wants to leave. | It sounds like they're fighting, and he looks like he wants to leave. | It sounds as if they're fighting, and he looks as if he wants to leave.
 open: Two spies meet in a supermarket and must act as if they were married. By the cheese, it isn't acting anymore. Play the scene.
+
+~covers
+int 115A | look, sound, feel like; as if, as though | t1 t2 form w1 x2
+int 115B | it looks like it's going to | t1 form w2
+int 115C | outros verbos com as if | t3 form w3 x1
+int 115D | as if + passado quando não é real | t4 form w4
+
+~why
+As if tem as duas palavras à mostra. As compara, if abre uma hipótese: he walks as if his shoes were too small, ele anda como andaria se os sapatos fossem pequenos. O português faz igual com "como se", e também muda o verbo: "como se fossem".
+
+Like é o caminho curto. Antes de um nome, só ele serve: it looks like rain. Antes de uma frase, a conversa americana o prefere, e a escrita formal ainda pede as if.
+= you look like you've seen a ghost | digo a impressão que alguém causa | Look, sound, smell, feel e depois uma frase. | You {sound like} you're tired. | Você está com voz de cansado. | I {feel like} it's Monday.
+= it looks like it's going to snow | tiro uma conclusão do que vejo ou ouço | It na frente: a situação. | {It sounds like} they're having fun. | Pelo barulho, estão se divertindo. | {It looks as if} nobody's home.
+= he walks as if he were in pain | comparo o modo de fazer algo | Qualquer verbo. | She talked {as if} nothing had happened. | Ela falou como se nada tivesse acontecido. | He ran {like} he was late.
+= he spends as if he were rich | a comparação é falsa, e eu sei | Passado com sentido de agora, como em I wish. | You talk {as if} I {knew} them. | Você fala como se eu os conhecesse. | She acts {as if} she {owned} the place.
+= it looks like rain, it sounds like fun | depois vem só um nome | Aqui as if não entra. | That {smells like} coffee. | Isso cheira a café. | It {tastes like} chicken.
+? Por que It looks that nobody's home está errado? || "Parece que" junta com "que". O inglês compara com like ou as if: it looks like nobody's home.
+? As if he is rich ou as if he were rich? || Com were, digo que ele não é. Com is, deixo a dúvida no ar: talvez seja.
+? E like if? || Não existe. Like já faz o trabalho das duas palavras: ou like, ou as if.
+! Parece que: it looks like. Como se: as if. Antes de um nome: like.
 
 # b116 | B1 | For two hours, during a storm
 refs: int 116
@@ -727,6 +843,24 @@ Talk for as long as you can about something that lasts for three seconds.
 ? [Corrija] During I was in Rome, I studied during three months while the mornings. => While I was in Rome, I studied for three months during the mornings. | While I was in Rome, I studied for three months in the mornings.
 open: Keep somebody calm for the whole length of a thunderstorm, using nothing but your voice. What do you talk about during the thunder, and what while it's quiet?
 
+~covers
+int 116A | during: quando, dentro de um acontecimento | t2 form w2
+int 116B | for: por quanto tempo | t1 form w1 x1
+int 116C | during + nome, while + frase | t3 t4 t5 form w2 w3 w4 x2 x3
+
+~why
+"Durante três horas" e "durante o filme" são duas ideias. A primeira mede com relógio, e em inglês é for. A segunda aponta para dentro de um acontecimento, e é during. O teste é o que vem depois: um número pede for, um nome de evento pede during.
+
+During e while contam a mesma cena com encaixes diferentes. During é preposição e recebe um nome: during the storm. While é conjunção e recebe uma frase: while it was snowing.
+= I waited for two hours | digo quanto tempo durou | Com número ou com ages, a while. Muitas vezes o for cai. | We talked {for} hours. | Conversamos por horas. | I've lived here {for ten years}.
+= I fell asleep during the movie | digo em que acontecimento algo se passou | Depois, um nome. | My phone rang {during} lunch. | Meu telefone tocou durante o almoço. | It snowed {during the night}.
+= somebody ate it while I was sleeping | digo o que acontecia ao mesmo tempo | Depois, sujeito e verbo. | {While} you were out, Dev called. | Enquanto você estava fora, o Dev ligou. | I read {while} I {wait}.
+= what will you do while you're waiting? | falo do futuro | Presente, como depois de when. | I'll cook {while} you {rest}. | Eu cozinho enquanto você descansa. | Don't talk {while} he{'s} driving.
+? Por que I waited during three hours está errado? || Three hours é um tamanho, e não um acontecimento. Não dá para estar dentro dele como se está dentro de um filme.
+? In the night ou during the night? || Os dois servem para noite, manhã, verão. During insiste que foi em algum ponto lá dentro.
+? While também quer dizer "embora"? || Em textos, sim: While I like it, I can't afford it. O contexto separa.
+! Número: for. Acontecimento: during. Frase com verbo: while.
+
 # b117 | B1 | By the time they came down
 refs: int 117
 pt: by e until (até), by the time (quando ... já)
@@ -831,3 +965,23 @@ What can't you begin until something else ends?
 ? [Diga em inglês] Quando chegamos, o trem já tinha partido. => By the time we arrived, the train had left. | By the time we got there, the train had left. | By the time we arrived, the train had already left. | By the time we got there, the train had already left. | When we arrived, the train had already left.
 ? [Corrija] I'll be here by June, and until then I'll have finished the book, so wait until I will call. => I'll be here until June, and by then I'll have finished the book, so wait until I call.
 open: "By the time you read this ..." Write the letter and read it aloud. It has to be good news, and the reader mustn't know that until the last line.
+
+~covers
+int 117A | by: não depois de | t1 form w1 x1
+int 117B | until: continua até; until e by | t2 t3 form w2 w3 x2 x3
+int 117C | by the time | t4 t5 form w4 w5
+
+~why
+"Até" em português é uma palavra só para duas imagens. Uma é uma linha que segue sem parar até um ponto: trabalho até as seis. É until. A outra é um muro com um prazo escrito: termino até as seis, às cinco, às quatro, tanto faz, desde que não passe dali. É by.
+
+A pergunta que decide é sobre o verbo. A ação continua o tempo todo? Until. Acontece uma vez, em algum ponto antes do limite? By.
+draw: Until é a linha inteira, by é o limite :: now ; bar 0 4 I'll work until six ; dots 1,2.2,3.1 I'll finish by six ; dot 4 six
+= be home by ten | há um prazo, e a coisa acontece uma vez | Às dez ou antes. | Pay {by Friday}. | Pague até sexta. | They should be here {by now}.
+= I'll wait until ten | algo continua sem parar até um ponto | Till é a forma curta. | The café is open {until} nine. | O café fica aberto até as nove. | She stayed {till} the end.
+= he won't be back until Monday | algo só acontece naquele ponto | Not ... until é o nosso "só". | I did{n't} sleep {until} three. | Só dormi às três. | Do{n't} leave {until} I say so.
+= by the time we got there, the food was gone | uma coisa acaba antes de a outra acontecer | Com passado, had done. Com futuro, will have done. | {By the time} he called, I{'d left}. | Quando ele ligou, eu já tinha saído. | {By the time} you wake up, I{'ll be} gone.
+= wait until he comes | falo do futuro | Presente depois das duas. | Stay {until} it {stops}. | Fique até parar. | I'll be asleep {by the time} you {get} home.
+? Por que I'll finish it until Friday está errado? || Terminar é um instante, não se termina sem parar até sexta. O prazo é by Friday.
+? The museum is open by six: o que quer dizer? || Que às seis ele já estará aberto. Quem quer dizer que fecha às seis usa until.
+? By the time ou when? || When encosta as duas coisas. By the time avisa que uma já tinha acabado.
+! Continua até lá: until. Pronto até lá: by.

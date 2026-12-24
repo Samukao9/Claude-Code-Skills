@@ -102,6 +102,23 @@ When were you last pleasantly surprised? What was surprising about it?
 ? [Corrija] The party was very bored, and I was so embarrassing that I went home. => The party was very boring, and I was so embarrassed that I went home.
 open: Describe one hour in a waiting room through the feelings of five people. What was confusing for one was fascinating for another.
 
+~covers
+int 96A | boring e bored | t1 t2 form w1 w2 x1
+int 96B | -ing para a coisa, -ed para quem sente | t1 t3 form w1 w2 x2
+int 96C | interesting, interested e outros pares | t4 form w3 x3
+
+~why
+As duas terminações vêm do verbo, e cada uma guarda um lado da ação. Bore é entediar. Quem entedia é boring, ativo. Quem foi entediado é bored, passivo. É a mesma dupla do verbo comum: the falling tree cai, the broken tree foi quebrada.
+
+O português tem palavras diferentes para isso, "chato" e "entediado", "cansativo" e "cansado". Ele também marca o lado, só que com outra terminação em cada caso.
+= the movie was boring, an amazing noise | descrevo o que causa a sensação | Coisa, pessoa, viagem, notícia. | The trip was {tiring}. | A viagem foi cansativa. | She's an {interesting} woman.
+= I was bored, we were amazed | descrevo quem sente | Só quem tem sentimento: gente e bicho. | I'm {confused}. | Estou confuso. | The dog looks {frightened}.
+= interested in, bored with, excited about | digo o que provocou o sentimento | A preposição vem com a palavra. | We're {excited about} the trip. | Estamos animados com a viagem. | He was {disappointed with} the hotel.
+? Por que I'm boring é uma confissão? || Boring é quem entedia os outros. A frase avisa que você é uma companhia chata. Para dizer que está sem nada para fazer, I'm bored.
+? Uma pessoa pode ser interesting e interested? || Pode, e são elogios diferentes. Interesting, os outros gostam de ouvi-la. Interested, ela gosta de ouvir os outros.
+? Por que a tired trip está errado? || Viagens não se cansam. Elas cansam a gente: a tiring trip.
+! Causa: -ing. Sente: -ed.
+
 # b097 | B1 | An enormous old wooden barrel
 refs: int 97
 pt: a ordem dos adjetivos; look tired, smell good
@@ -208,6 +225,25 @@ What smells good to you and terrible to everybody else?
 ? [Corrija] This cheese smells strangely, and the two last pieces look like green. => This cheese smells strange, and the last two pieces look green.
 open: Describe a monster to a police officer in the correct order of adjectives. The officer is bored. The monster looks lonely.
 
+~covers
+int 97A | opinião antes dos fatos | t1 form w1
+int 97B | a ordem dos fatos | t2 form w1 x1
+int 97C | adjetivo depois de be, look, feel, smell; advérbio para a ação | t4 t5 w2 w3 x2 x3
+int 97D | the first two days | t3 w4
+
+~why
+A ordem parece arbitrária e tem um desenho. Perto do nome fica o que menos muda: de que a mesa é feita. Um passo para fora, de onde veio. Depois a cor, a forma, a idade, o tamanho. Na ponta, longe de tudo, a minha opinião, que muda de pessoa para pessoa. A frase vai do que eu acho até o que a coisa é.
+
+Em português os adjetivos ficam depois, e a ordem se espelha: "uma mesa de madeira velha e bonita". O que é da natureza da mesa também gruda nela.
+= a beautiful old wooden table | uso mais de um adjetivo antes do nome | Opinião, tamanho, idade, forma e cor, origem, material. | a {nice long} walk | uma caminhada longa e gostosa | a {small black plastic} bag
+= it smells good, you look tired | digo como algo parece aos sentidos | O verbo só liga, como be. Por isso adjetivo. | This soup {tastes strange}. | Esta sopa está com um gosto estranho. | He {sounds angry}.
+= she looked at me sadly | alguém faz a ação de propósito | Agora é uma ação, e o modo é advérbio. | He {tasted} the soup {carefully}. | Ele provou a sopa com cuidado. | They {looked nervously} at the door.
+= the first two days, the next few weeks | uso first, next ou last com um número | O número fica ao lado do nome. | the {last ten} minutes | os últimos dez minutos | the {first three} runs
+? Por que The milk smells badly está errado? || O leite não está farejando nada. Smells ali vale por is, e depois de is vem adjetivo: bad.
+? Como escolho entre look sad e look sadly? || Troque por be. She is sad faz sentido, então she looks sad. She is at me não faz, então ali há uma ação: she looked at me sadly.
+? Por que the two first days está errado? || First escolhe um bloco, e o bloco é two days. The first (two days). O português põe ao contrário.
+! Da opinião para o material, sempre chegando perto do nome.
+
 # b098 | B1 | Slowly, steadily, downhill
 refs: int 98
 pt: adjetivo ou advérbio? (quick, quickly)
@@ -310,6 +346,26 @@ Tell the same small story twice: first angrily, then lovingly. Which words chang
 ? [Diga em inglês] Eles moram felizes num apartamento pequeno. => They live happily in a small apartment. | They live happily in a little apartment.
 ? [Corrija] He speaks good English and very quick, but his handwriting is terribly. => He speaks good English and very quickly, but his handwriting is terrible. | He speaks good English, very quickly, but his handwriting is terrible.
 open: Narrate, as if on live TV, a snail crossing a road. Let nothing happen suddenly until the end.
+
+~covers
+int 98A | advérbios em -ly; adjetivos em -ly | t3 t4 form w1 w4
+int 98B | adjetivo com o nome, advérbio com o verbo | t1 form w1 w2 x1 x2 x3
+int 98C | adjetivo depois de be, look, feel | w5
+int 98D | advérbio antes de adjetivo, de advérbio e de particípio | t2 form w3
+
+~why
+O -ly é o nosso "-mente". Slow é lento, slowly é lentamente. O adjetivo se prende a uma coisa, o advérbio se prende ao que acontece. A slow bus é um tipo de ônibus. The bus went slowly conta como foi aquele trajeto.
+
+O português falado foge do "-mente" e diz "ela canta bonito, ele fala rápido", com o adjetivo no lugar. Daí nasce she sings beautiful, que o ouvido inglês corrige na hora.
+= a quick look, a careful driver | descrevo uma coisa ou uma pessoa | Antes do nome, sem -ly. | It was a {terrible} mistake. | Foi um erro terrível. | She speaks {perfect} English.
+= she drove carefully, it's raining heavily | descrevo como a ação acontece | Depois do verbo e do objeto. | He closed the door {quietly}. | Ele fechou a porta sem fazer barulho. | They played {badly}.
+= incredibly cheap, seriously injured | aumento ou diminuo um adjetivo | Aqui o advérbio funciona como um botão de volume. | The test was {surprisingly easy}. | A prova foi surpreendentemente fácil. | a {beautifully dressed} man
+= a friendly dog, in a friendly way | a palavra termina em -ly e é adjetivo | Friendly, lovely, lonely, silly, ugly. Para a ação, in a ... way. | What a {lovely} day! | Que dia lindo! | He smiled {in a friendly way}.
+= please be quiet, I feel happy | uso be, look, feel, sound | O verbo liga a pessoa à qualidade, então adjetivo. | You look {serious}. | Você está com cara de sério. | It sounds {wonderful}.
+? Por que terribly sorry não é uma coisa ruim? || Os advérbios de volume perdem o sentido original. Terribly virou só "muito", como o nosso "terrivelmente feliz".
+? Drive slow está errado? || Na placa e na fala americana se encontra. Na escrita cuidada, drive slowly.
+? Onde ponho o advérbio? || Nunca entre o verbo e o objeto. She closed the door quietly, e não closed quietly the door.
+! Coisa: adjetivo. Ação: -ly.
 
 # b099 | B1 | Working hard, hardly sleeping
 refs: int 99
@@ -414,6 +470,26 @@ Tell a story in which somebody arrives late and it's the right moment.
 ? [Corrija] He speaks well Spanish and drives good, but he has worked too hardly late. => He speaks Spanish well and drives well, but he has worked too hard lately. | He speaks good Spanish and drives well, but he's been working too hard lately. | He speaks Spanish well and drives well, but he's been working too hard lately.
 open: Interview the oldest machine in the world. It has worked hard, it has slept badly, and lately it's been having thoughts.
 
+~covers
+int 99A | good e well; well-known | t1 form w1 x1
+int 99B | fast, hard, late; lately | t2 t5 form w2 w3
+int 99C | hardly: quase não | t3 form w4 x2 x3
+int 99D | hardly any, hardly ever; hardly also para can hardly | t4 w4 w5
+
+~why
+Algumas palavras muito antigas e muito usadas nunca aceitaram o -ly. Fast, hard, late e early servem para a coisa e para a ação, do mesmo jeito. Good foi mais longe: trocou de palavra e virou well.
+
+Hardly é uma armadilha com história. Queria dizer "com dureza, com esforço". O que se faz com muito esforço quase não se faz, e o sentido escorregou para "quase não". Hoje he hardly works é um insulto, e he works hard, um elogio.
+= a good cook, she cooks well | separo a qualidade da pessoa e a da ação | Well também quer dizer "com saúde". | Your English is {good}. You speak {well}. | Seu inglês é bom. Você fala bem. | a {well-known} singer
+= she works hard, don't drive so fast | descrevo a ação com hard, fast, late, early | A mesma forma do adjetivo. | We got up {late}. | Acordamos tarde. | He tried {hard}.
+= have you seen her lately? | falo dos últimos tempos | Lately é "ultimamente", e não tem nada de atraso. | I haven't slept well {lately}. | Não tenho dormido bem ultimamente. | Has it snowed {lately}?
+= I hardly know him, I can hardly hear you | algo quase não acontece | Antes do verbo, depois de can. Já é negativa. | She {hardly} spoke. | Ela mal falou. | We {can hardly} move.
+= hardly any, hardly ever | digo "quase nenhum" ou "quase nunca" | Com any, anyone, anything, ever. | There's {hardly any} snow. | Quase não tem neve. | I {hardly ever} cook.
+? Por que I can't hardly hear you está errado? || Hardly já é meio "não". Com can't, são dois. Na fala de algumas regiões se ouve, e na escrita não passa.
+? He works hardly quer dizer o quê? || Quem ouve entende "ele quase não trabalha", e ainda estranha a posição. Se a ideia é esforço, he works hard.
+? I'm good ou I'm well? || I'm good é a resposta comum nos Estados Unidos. I'm well fala mais da saúde. As duas servem.
+! Hard: com força. Hardly: quase nada.
+
 # b100 | B1 | Such a hot day, so many people
 refs: int 100
 pt: tão, tanto, um ... tão
@@ -516,6 +592,26 @@ When were you so happy that you didn't notice something?
 ? [Corrija] It was a so long trip, and we had so bad weather, that I slept during two days. => It was such a long trip, and we had such bad weather, that I slept for two days. | It was such a long trip, and the weather was so bad, that I slept for two days.
 open: Exaggerate a perfectly ordinary Tuesday until it becomes a legend. So, such, so many, so much. End with someone who wasn't impressed.
 
+~covers
+int 100A | so com adjetivo, such com nome | t1 t2 form w1 w2 x1 x2
+int 100B | mais força; so ... that | t3 w3
+int 100C | so e such: assim, como este; no such | w4 q3
+int 100D | so long, such a long time; so much, such a lot | t4 form w5 x3
+
+~why
+So e such fazem o mesmo trabalho em lugares diferentes. So empurra uma qualidade: so hot. Such empurra uma coisa inteira, com a qualidade e tudo: such a hot day. Quem decide é a última palavra. Se termina em adjetivo, so. Se termina em nome, such.
+
+O português usa "tão" para os dois: "tão quente", "um dia tão quente". Daí o a so hot day. Em inglês o such salta para a frente do a: such a hot day.
+= so hot, so slowly | aumento uma qualidade | Adjetivo ou advérbio, sem nome depois. | Why are you {so quiet}? | Por que você está tão quieto? | He talks {so fast}.
+= such a hot day, such nice people | aumento um nome com a sua qualidade | Such a no singular. Sem a no plural e no incontável. | It was {such a} good trip. | Foi uma viagem tão boa. | We had {such} luck!
+= so tired that I fell asleep | digo a consequência | O that pode cair. | It was {so} cold {that} the lake froze. | Fez tanto frio que o lago congelou. | It was {such a} mess we left.
+= I don't usually get up so early, such a thing | aponto para o que está à vista: assim, desse jeito | Aqui não há exagero, há comparação com o momento. | I didn't know it was {so far}. | Eu não sabia que era tão longe. | How can you say {such a thing}?
+= so much noise, so many people, such a long time | aumento uma quantidade, um tempo ou uma distância | Much para a massa, many para o que se conta. | I haven't seen you for {so long}! | Faz tanto tempo que não vejo você! | It's {such a long way}.
+? Por que so nice people está errado? || A expressão termina em people, um nome. Nome chama such: such nice people. Sem o nome, volta o so: they're so nice.
+? Por que so noise não funciona? || Falta a quantidade no meio. Ou se conta a massa, so much noise, ou se usa o adjetivo, so noisy.
+? O que é there's no such thing? || "Isso não existe." Such ali é "uma coisa assim": There's no such word.
+! Termina em qualidade: so. Termina em nome: such.
+
 # b101 | B1 | Too small for six
 refs: int 101
 pt: demais e o suficiente
@@ -616,6 +712,26 @@ How much is enough? Money, sleep, friends, silence: give a number for each.
 ? [Diga em inglês] Não temos tempo suficiente para isso. => We don't have enough time for that. | We don't have enough time for this. | We haven't got enough time for that. | We haven't got enough time for this.
 ? [Corrija] The box is too much heavy for I to carry it, and I'm not enough strong. => The box is too heavy for me to carry, and I'm not strong enough.
 open: Goldilocks grows up and buys a house. Describe the visit: what's too big, what isn't big enough, and what's just right, and why she runs.
+
+~covers
+int 101A | a posição de enough | t1 form w1 w2 x1
+int 101B | too e not enough; too much, too many | t2 t3 form w3 x3
+int 101C | for somebody, to do | t4 w4
+int 101D | too hot to eat, sem it | t4 w5 x2
+
+~why
+Too e enough medem contra uma linha. Too passou da linha, enough chegou até ela, not enough ficou aquém. Very só diz que o número é alto, sem falar em linha nenhuma. It's very hot, e eu bebo assim mesmo. It's too hot, e eu espero.
+
+A posição de enough segue um raciocínio. Com um nome ele se comporta como quantidade, e vai na frente: enough money, como much money. Com um adjetivo ele chega depois, como quem confere a medida: tall enough.
+= warm enough, fast enough | digo que uma qualidade basta | Adjetivo ou advérbio primeiro. | Is it {big enough}? | É grande o bastante? | You didn't run {fast enough}.
+= enough money, enough chairs | digo que uma quantidade basta | Antes do nome. | We have {enough food}. | Temos comida suficiente. | I've had {enough}, thanks.
+= too sweet, too much sugar, too many people | digo que passou do ponto | Too com adjetivo, too much com massa, too many com o que se conta. | You talk {too much}. | Você fala demais. | There are {too many cars}.
+= too small for me, old enough to vote | digo para quem ou para que serve a medida | For com pessoa ou coisa, to com verbo. | It's {too far to} walk. | É longe demais para ir a pé. | Is it warm enough {for you}?
+= the soup is too hot to drink | a coisa medida é a mesma da ação | O verbo termina sem objeto. | This box is {too heavy to lift}. | Esta caixa é pesada demais para levantar. | The ice isn't {thick enough to walk on}.
+? Por que I'm too much tired está errado? || Too já empurra o adjetivo sozinho. Much só entra quando há um nome depois: too much work.
+? Por que too hot to drink it está errado? || A sopa já é o assunto da frase. O it a serviria pela segunda vez.
+? It's too nice é um elogio? || É desconfiança: bonito demais, passou do ponto. Para elogiar, it's very nice ou it's so nice.
+! Passou da linha: too. Chegou na linha: enough, depois do adjetivo.
 
 # b102 | B1 | Older, louder, more reliable
 refs: int 102
@@ -719,6 +835,25 @@ Compare two smells, two silences or two kinds of tired.
 ? [Corrija] The new job is more hard that the old one, but the salary is gooder. => The new job is harder than the old one, but the salary is better.
 open: Two old friends compare everything: backs, children, soups, winters. Each must win. Write it, and let one of them lose on purpose.
 
+~covers
+int 102A | cheaper than, more expensive than | t1 form w1 x3
+int 102B | -er e more; advérbios | t1 t2 t4 form w1 w2 w4 x1
+int 102C | better, worse, farther | t3 form w3 x2
+
+~why
+O inglês tem dois jeitos de dizer "mais" porque tem duas famílias de palavras. As curtas são as antigas, germânicas: big, old, cheap. Elas levam -er, um sufixo da mesma idade. As longas chegaram com o francês: expensive, reliable. Para elas veio more, igual ao nosso "mais" e ao "plus" dos franceses.
+
+A escolha é do ouvido. Um -er no fim de uma palavra longa a deixaria impronunciável.
+= cheaper, bigger, easier than | comparo com uma palavra curta | Uma sílaba, ou duas terminadas em -y. | It's {colder than} yesterday. | Está mais frio que ontem. | She's {happier} now.
+= more reliable, more modern than | comparo com uma palavra comprida | More na frente, e a palavra não muda. | This one is {more expensive}. | Este é mais caro. | Skiing is {more dangerous than} golf.
+= better, worse, farther | uso good, bad e far | Palavras muito gastas guardam formas próprias. "Melhor" e "pior" também são assim. | My cold is {worse}. | Meu resfriado piorou. | The café is {farther} than I thought.
+= more slowly, faster, earlier | comparo ações | Os advérbios em -ly levam more. Fast, hard, early e late levam -er. | Speak {more slowly}, please. | Fale mais devagar, por favor. | We should leave {earlier}.
+= less expensive, not as cheap | comparo para baixo | Less serve para qualquer tamanho. Com palavra curta, a gente prefere o contrário ou not as. | It's {less crowded} on Mondays. | Fica menos cheio às segundas. | The new one is {less noisy}.
+? Por que more better está errado? || Better já é "mais bom". More better seria dizer "mais melhor".
+? Por que a consoante dobra em bigger? || Para proteger a vogal curta. Com um G só, a leitura seria outra. Hot, hotter; thin, thinner.
+? Than e that? || Than só existe para comparar. O português "que" serve às duas coisas, e o ouvido confunde.
+! Curta: -er. Comprida: more. Nunca as duas.
+
 # b103 | B1 | The sooner, the better
 refs: int 103
 pt: muito melhor, cada vez mais, quanto mais ... mais
@@ -820,6 +955,27 @@ Finish these: "The older I get", "The less I know", "The more people there are".
 ? [Diga em inglês] Quanto mais eu durmo, mais cansado eu fico. => The more I sleep, the more tired I get. | The more I sleep, the more tired I become. | The more I sleep, the more tired I am.
 ? [Corrija] My English is very better, and each time I understand more. More I read, easier it gets. => My English is much better, and I understand more and more. The more I read, the easier it gets. | My English is a lot better, and I understand more and more. The more I read, the easier it gets.
 open: A thing in your kitchen is growing. Report on it over nine days: how much bigger, any quieter, more and more what. The more you feed it, the more it knows.
+
+~covers
+int 103A | much, a lot, a bit antes do comparativo | t1 form w1 w2 x1
+int 103B | any longer, no bigger | t2 form w3
+int 103C | better and better | t3 form w4 x2
+int 103D | the sooner, the better | t4 form w5 x3
+int 103E | older e elder | q3
+
+~why
+Um comparativo é uma distância entre duas coisas, e distância se mede com much, a lot, a bit. Very mede a altura de uma coisa só, very tall, e não sabe medir distância. Por isso very better não existe, e much better, sim. Em português também se diz "muito melhor", com o "muito" da distância.
+
+The more, the better junta duas mudanças numa balança: uma sobe, a outra acompanha. O the repetido é o eixo da balança.
+= much better, far more expensive | a diferença é grande | Much, a lot, far. Na fala, way. | I feel {a lot better}. | Estou me sentindo muito melhor. | It's {way colder} up here.
+= a bit warmer, slightly heavier | a diferença é pequena | A bit, a little, slightly. | Can you speak {a little} louder? | Pode falar um pouco mais alto? | He's {a bit taller} than me.
+= any better, no bigger, not any longer | não há diferença, ou pergunto se há | Any em perguntas e negativas, no sozinho. | Is it {any warmer} today? | Está um pouco menos frio hoje? | I can't wait {any longer}.
+= better and better, more and more expensive | algo muda sem parar | O comparativo repetido. Com more, só o more se repete. | It's getting {colder and colder}. | Está ficando cada vez mais frio. | He got {more and more} nervous.
+= the sooner, the better | uma mudança puxa a outra | Dois the, dois comparativos. | {The older} I get, {the less} I sleep. | Quanto mais velho fico, menos durmo. | {The more}, {the merrier}!
+? Por que each time worse não quer dizer "cada vez pior"? || Seria "pior a cada vez que acontece". Para a mudança contínua o inglês repete a palavra: worse and worse.
+? Por que o verbo não vai para a frente em The more I learn? || Não é uma pergunta. É uma afirmação que só mudou a ordem das peças: comparativo, sujeito, verbo.
+? Older ou elder? || Older serve sempre. Elder só dentro da família e antes do nome: my elder sister. Nunca elder than.
+! Distância: much. Mudança: and. Balança: the, the.
 
 # b104 | B1 | As good as new
 refs: int 104
@@ -926,6 +1082,26 @@ Invent six new comparisons: as empty as, as slow as, as useful as, as loud as ..
 ? [Corrija] My car is so old as yours, but it costs the same that yours and goes two times faster that a bus. => My car is as old as yours, but it costs the same as yours and goes twice as fast as a bus.
 open: Compare two brothers, two cities or two silences in ten sentences. They must come out exactly equal, and somebody must be angry about it.
 
+~covers
+int 104A | not as ... as | t2 t3 form w2 w3
+int 104B | as ... as em afirmativas; twice as | t1 t4 form w1 w4 x3
+int 104C | the same as | t5 form w5 x2
+int 104D | than me, than I am | q3 x1
+
+~why
+As ... as são dois pratos de uma balança. O primeiro as levanta a qualidade, o segundo põe do outro lado aquilo com que se compara. No meio, o adjetivo fica nu: nem -er, nem more. Se os pratos empatam, a comparação já está feita.
+
+O português usa duas palavras diferentes, "tão ... quanto". O inglês repete a mesma. A negativa, not as ... as, é o jeito gentil de dizer que algo perde, e na conversa ganha de less.
+= as cold as ice, as soon as possible | duas coisas empatam | Muitas viraram frases feitas. | It's {as good as} new. | Está como novo. | Come {as fast as} you can.
+= not as fast as theirs | a primeira perde para a segunda | Mais comum do que less fast. | I'm {not as old as} I look. | Não sou tão velho quanto pareço. | It's {not as cold as} yesterday.
+= as much snow as, as many people as | comparo quantidades | Much para a massa, many para o que se conta, com o nome no meio. | I don't have {as much time as} you. | Não tenho tanto tempo quanto você. | Take {as many as} you want.
+= twice as long as, half as big as | uso uma multiplicação | O número vem antes da balança. | It costs {three times as much}. | Custa três vezes mais. | He's {twice as old as} me.
+= the same as | são idênticas | Same anda com the e com as. | You look {the same as} ever. | Você está igualzinho. | Mine is {the same color as} yours.
+? Por que as tall than me está errado? || Than é o parceiro do comparativo, taller than. A balança se faz com dois as.
+? Por que the same that está errado, se é "o mesmo que"? || O nosso "que" junta ideias e também compara. O inglês separa: that junta, as compara.
+? Than me ou than I? || Than me é o que todos dizem. Se quiser I, complete a frase: than I am.
+! Empate: as, adjetivo puro, as. Idêntico: the same as.
+
 # b105 | B1 | The slowest lift in America
 refs: int 105
 pt: o mais, o menos, o melhor, o pior
@@ -1029,3 +1205,25 @@ Who was the most important person you only met once?
 ? [Diga em inglês] Foi a viagem mais longa da minha vida. => It was the longest trip of my life. | That was the longest trip of my life.
 ? [Corrija] He's the most bad singer of the world, and it's the worse concert I ever saw. => He's the worst singer in the world, and it's the worst concert I've ever seen. | He's the worst singer in the world, and this is the worst concert I've ever seen. | He's the worst singer in the world, and it was the worst concert I've ever seen.
 open: Give the speech at the ceremony for the world's most ordinary person. Every superlative has to be true, and by the end nobody should be laughing.
+
+~covers
+int 105A | -est e most; best, worst | t1 t2 form w1 w2 x1
+int 105B | the ou my antes do superlativo; one of the + plural | t1 t4 t5 form w1 w5 w6 x3
+int 105C | oldest e eldest | q3
+int 105D | in para lugares e grupos, of para o tempo | t3 w3 x2
+int 105E | o melhor que já vi | t4 w4
+
+~why
+O superlativo aponta para um só no meio de muitos, e quem aponta usa the. A forma segue a mesma divisão das palavras: as curtas, antigas, ganham -est; as compridas, vindas do francês, ganham most.
+
+Depois é preciso dizer no meio de quem. O inglês escolhe a preposição pela imagem. Um lugar ou um grupo é um recipiente, e o vencedor está dentro dele: in the world, in the class. Um período ou uma lista é um conjunto do qual se tira um: of the year, of the three.
+= the oldest, the coldest | aponto o extremo com uma palavra curta | -est, com the. | This is {the slowest} lift in town. | Este é o teleférico mais lento da cidade. | What's {the easiest} way?
+= the most reliable, the least expensive | aponto o extremo com uma palavra comprida | Most para cima, least para baixo. | It's {the most popular} run. | É a pista mais popular. | That's {the least} of my problems.
+= in the world, of my life | digo dentro de que grupo ou período | Em português é sempre "de". | the best pizza {in} Chicago | a melhor pizza de Chicago | the worst day {of} the week
+= the best soup I've ever had | comparo com toda a minha experiência | Present perfect com ever: a vida até agora. | It's {the coldest} place {I've ever been}. | É o lugar mais frio em que já estive. | {the nicest} thing anyone {has ever said}
+= my best friend, their youngest son | há um dono na frase | My ocupa o lugar do the. | {Our biggest} problem is time. | Nosso maior problema é o tempo. | What's {your worst} habit?
+= one of the oldest lifts | aponto um dentro de um grupo de extremos | O nome vai para o plural, porque o grupo é de vários. | She's {one of the best skiers} here. | Ela é uma das melhores esquiadoras daqui. | {one of the richest men} in town
+? Por que the best restaurant of the city soa estrangeiro? || É o nosso "da cidade". Em inglês o restaurante está dentro dela: in the city.
+? Por que one of the richest men, no plural? || Tiro um de um grupo de homens muito ricos. Um grupo de um só não existe.
+? Oldest ou eldest? || Oldest serve sempre. Eldest só para irmãos e filhos: their eldest daughter.
+! Um entre todos: the + -est ou most. Dentro de um lugar: in. De um período: of.

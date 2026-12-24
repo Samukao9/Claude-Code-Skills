@@ -1080,6 +1080,26 @@ Tell your whole life in six sentences, and leave out everything important.
 ? [Corrija] All were happy because all the day was sunny, and all the people go there all the summers. => Everybody was happy because the whole day was sunny, and everybody goes there every summer. | Everyone was happy because the whole day was sunny, and everyone goes there every summer. | Everybody was happy because it was sunny all day, and everybody goes there every summer. | Everyone was happy because it was sunny all day, and everyone goes there every summer.
 open: Something in your house is eating everything, a little every night. Tell the story of the whole week, and what was left at the end.
 
+~covers
+int 88A | everybody, everything; quando all anda sozinho | t1 t2 form w1 w2 x1
+int 88B | the whole com singular, all the com incontável | t3 form w3 x3
+int 88C | every day, all day; every time, all the time | t4 form w4 w5 x2
+int 88D | verbo no singular, they na retomada | t1 q2
+
+~why
+"Todo" em português faz cinco serviços, e o inglês paga cinco pessoas para eles. Quem são todos? Everybody. O que é tudo? Everything. Com que frequência? Every day. Por quanto tempo? All day. A coisa inteira? The whole thing.
+
+A pergunta que resolve quase tudo é esta: estou contando unidades ou enchendo um recipiente? Every conta, dia por dia. All e whole enchem, da manhã à noite.
+= everybody was happy, everything went wrong | falo de todas as pessoas ou de todas as coisas | All sozinho quase não serve. | {Everyone} knows that. | Todo mundo sabe disso. | He eats {everything}.
+= all my friends, all of us, that's all I want | o grupo é dito logo em seguida | All precisa de companhia: um nome, um pronome ou uma frase. | {All I need} is a nap. | Tudo de que preciso é um cochilo. | {All the snow} melted.
+= the whole pie, my whole life | falo de uma coisa inteira, sem faltar pedaço | O the ou my vem antes. Com incontáveis, all the. | We waited {the whole day}. | Esperamos o dia inteiro. | She ate {a whole pizza}.
+= every day, every ten minutes | digo com que frequência | Uma unidade depois da outra. | There's a bus {every hour}. | Tem ônibus de hora em hora. | I call Mom {every Sunday}.
+= all day, all the time | digo a duração, ou que é sempre | Do começo ao fim, sem parar. | It snowed {all night}. | Nevou a noite toda. | He complains {all the time}.
+? Por que I work all the days está errado? || All the days seria um monte de dias, todos juntos. O costume se conta dia por dia: every day.
+? Por que everybody has, e depois they? || Every separa as pessoas e olha uma por vez, então o verbo é singular. Como não se sabe se é he ou she, a retomada é they.
+? Por que the whole money não se diz? || Whole pede uma coisa com borda, como uma torta. Dinheiro é massa, então all the money.
+! Conto um por um: every. Encho de ponta a ponta: all, the whole.
+
 # b089 | B2 | Each of them has a seed
 refs: int 89
 pt: cada um, cada, todo
@@ -1182,3 +1202,23 @@ Describe five people in one sentence each. Then one sentence that is true of eve
 ? [Diga em inglês] Os ingressos custam dez dólares cada. => The tickets cost ten dollars each. | The tickets are ten dollars each. | The tickets cost ten dollars apiece. | Tickets cost ten dollars each. | Each ticket costs ten dollars.
 ? [Corrija] Every of the students have a card, and each cards has two photos, one in every side. => Each of the students has a card, and each card has two photos, one on each side. | Every one of the students has a card, and each card has two photos, one on each side. | Each student has a card, and each card has two photos, one on each side.
 open: Twenty thousand people each planted one seed. Choose five of them. Say who each one was, what each was thinking, and what came up.
+
+~covers
+int 89A | each separa, every junta | t1 t2 form w1 w2 x2 x3
+int 89B | each sozinho ou com of; every one of | t3 form w3 x1
+int 89C | each no meio e no fim | t4 form w4
+int 89D | everyone e every one | usuk q3
+
+~why
+Each aponta com o dedo: este, este e este. Every abre os braços: todos eles. As duas palavras chegam ao mesmo lugar, e por isso muitas vezes tanto faz. A diferença aparece quando o grupo é pequeno. Com duas mãos, só each serve, porque para abrir os braços é preciso mais gente.
+
+O português diz "cada" para o dedo e "todo" para os braços: cada aluno, todo aluno.
+= each room is different | olho uma por uma | Bom para grupos pequenos, a partir de dois. | {Each} child got a prize. | Cada criança ganhou um prêmio. | She had a bag in {each} hand.
+= every seat was taken | olho o grupo inteiro | De três em diante. Nunca para dois. | {Every} window was open. | Todas as janelas estavam abertas. | I've read {every} page.
+= each of them, every one of them | o grupo tem dono ou já foi citado | Each aguenta sozinho. Every precisa de one. | {Each of the} runs has a name. | Cada uma das pistas tem um nome. | {Every one of} them called.
+= two dollars each, we each took one | ponho cada depois do número ou do sujeito | Só each viaja pela frase. | The tickets are ten dollars {each}. | Os ingressos custam dez dólares cada um. | They {each} brought a friend.
+= every two weeks, almost every day | digo a frequência | Aqui each não entra. | Take one {every six hours}. | Tome um a cada seis horas. | We meet {every other} Friday.
+? Por que Every of them está errado? || Every é um adjetivo que não sabe ficar em pé sem um nome. One lhe serve de nome: every one of them.
+? "A cada seis horas" não é each six hours? || Frequência é sempre every, porque se pensa na série inteira.
+? Everyone ou every one? || Junto, são pessoas: Everyone laughed. Separado, com uma pequena pausa, é cada unidade: I tried every one.
+! Um por um: each. O grupo todo, ou de quanto em quanto tempo: every.

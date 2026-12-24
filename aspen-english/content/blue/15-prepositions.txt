@@ -105,6 +105,28 @@ Which day of your life would you put on a calendar for everybody? What happened,
 ? [Corrija] I'll see you in Monday at the morning, or on next week. => I'll see you on Monday morning, or next week. | I'll see you Monday morning, or next week.
 open: You're allowed to change one day in history, but only by moving it: another hour, another date, another season. Which day, and what happens now?
 
+~covers
+int 118A | at para a hora, on para o dia, in para o período | t1 t2 t3 form w1 w2 w3 x1
+int 118B | at the moment, at night, at Christmas | t1 t4 form w1
+int 118C | in the morning, on Friday morning | t3 t4 form w2 w3
+int 118D | sem preposição: next, last, this, every; on que cai | t6 form w5 x2 usuk
+int 118E | in ten minutes: daqui a; em quanto tempo | t5 form w4 x3
+
+~why
+As três preposições do tempo são as mesmas do espaço, e guardam a mesma imagem. At é um ponto: at five, at the door. On é uma superfície onde se pousa: on Friday, on the table. In é um recipiente com paredes: in April, in the box. Quanto maior o tempo, mais fundo o recipiente.
+
+O dia vence tudo. Friday morning tem uma manhã dentro, e mesmo assim é on, porque o que se nomeia é um dia do calendário.
+places: at, on, in
+= at five, at midnight, at the moment | marco um ponto | Horas, refeições, pôr do sol. At night e at Christmas são costume. | The lift opens {at nine}. | O teleférico abre às nove. | She works {at night}.
+= on Friday, on May 3rd, on Sunday evening | falo de um dia ou de parte dele | Também on my birthday, on the weekend. | We ski {on Saturdays}. | Esquiamos aos sábados. | I was born {on July 9th}.
+= in April, in 2031, in the morning | falo de um período maior | Mês, estação, ano, século, parte do dia. | It's quiet {in the winter}. | É tranquilo no inverno. | I shower {in the evening}.
+= I'll be back in ten minutes, she learned it in a week | conto a partir de agora, ou digo a rapidez | Em português: daqui a, em. | The bus leaves {in five minutes}. | O ônibus sai daqui a cinco minutos. | He ate it {in one minute}.
+= last Friday, next week, every day, this morning | há last, next, this ou every | A palavra já situa, e a preposição sai. | See you {next Tuesday}. | Até terça que vem. | I call her {every night}.
+? Por que I'll call you after ten minutes está errado? || After pede um acontecimento: after lunch. Para contar a partir de agora, in.
+? In the night ou at night? || At night é toda noite, de costume. In the night é aquela noite, enquanto se dormia.
+? See you Monday, sem on, está certo? || É o jeito americano de falar. Na escrita cuidada, on Monday.
+! Ponto: at. Dia: on. Período: in. Next, last, this, every: nada.
+
 # b119 | B1 | Just in time for the soup
 refs: int 119
 pt: on time e in time; at the end e in the end
@@ -207,6 +229,24 @@ Tell the plot of a movie backwards: at the end, before that, at the beginning.
 ? [Diga em inglês] No fim do filme, todo mundo estava chorando. => At the end of the movie, everybody was crying. | At the end of the movie, everyone was crying. | Everybody was crying at the end of the movie. | At the end of the film, everybody was crying.
 ? [Corrija] In the end of the day I ran, and I got home on time to see the end. => At the end of the day I ran, and I got home in time to see the end.
 open: Tell the story of the most punctual person in the world and the one day when being on time was a mistake. What happened in the end?
+
+~covers
+int 119A | on time e in time | t1 t2 form w1 w2 x3
+int 119B | at the end of e in the end; at first | t3 t4 t5 form w3 w4 w5 x1 x2
+
+~why
+As preposições continuam desenhando. On time é pousar exatamente em cima da hora marcada, como um avião na pista. In time é chegar enquanto ainda há tempo, dentro da janela que está se fechando. O trem sai on time. A ambulância chega in time.
+
+At the end é um ponto no fim de alguma coisa: do filme, da rua, do mês. In the end não tem "de" nenhum, porque fala do desfecho de uma história inteira: depois de tudo, foi isso que aconteceu. O português usa "no fim" para os dois.
+= the train left on time | aconteceu na hora marcada | O contrário de late. | Please be {on time}. | Por favor, seja pontual. | He's never {on time}.
+= we got home in time for dinner | aconteceu antes de ser tarde demais | Com for e nome, ou to e verbo. Just in time: por pouco. | I arrived {in time to} say goodbye. | Cheguei a tempo de me despedir. | {Just in time}!
+= at the end of the movie | aponto a última parte de algo | Sempre com of, dito ou entendido. | She cried {at the end of} the book. | Ela chorou no fim do livro. | Turn right {at the end of} the street.
+= in the end, we walked | conto como tudo terminou | Depois de dúvida ou esforço. Sem of. | {In the end}, he said yes. | No fim das contas, ele disse sim. | It was hard, but {in the end} we won.
+= at the beginning of June, at first | falo do começo | At the beginning of aponta. At first promete uma mudança depois. | {At first} I hated it. | No começo eu odiava. | {At the beginning of} the season it's quiet.
+? Por que The ambulance arrived on time to save him está errado? || Ninguém marca hora para uma emergência. O que importa é ter dado tempo: in time.
+? Como escolho entre at the end e in the end? || Pergunte "no fim de quê?". Se há resposta, o mês, a rua, é at the end of. Se a resposta é "de tudo", in the end.
+? E finally? || Parecido com in the end, com alívio pela demora: The bus finally came.
+! Na hora: on time. A tempo: in time. No fim de algo: at. No fim das contas: in.
 
 # b120 | B1 | It's in a safe place
 refs: int 120
@@ -312,6 +352,25 @@ Describe a painting that doesn't exist: what's in it, on it, at the top, in the 
 ? [Corrija] There's somebody in the door with a cat at his head and a letter on his pocket. => There's somebody at the door with a cat on his head and a letter in his pocket.
 open: Guide somebody by phone through a dark house to one small object. You know the house by heart. They don't. Something else is in there.
 
+~covers
+int 120A | in: dentro de um espaço | t1 form w1 w4
+int 120B | at: um ponto; in the store, at the store | t3 t4 form w3 x2
+int 120C | on: encostado numa superfície; in the water, on the water | t2 t5 form w2 x1 x3
+
+~why
+As três palavras são três desenhos. In tem paredes em volta: a caixa, o quarto, o país. On tem uma superfície e um toque: a mesa, a parede, o teto, o nariz. At é um alfinete no mapa: o ponto de ônibus, a porta, o semáforo.
+
+O português usa "em" para os três e deixa a cena resolver. O inglês obriga você a olhar antes de falar. A mesma porta pode ter um aviso on, um visitante at e um buraco in.
+places: in, on, at
+= in the box, in Brazil, in the pool | algo está cercado, por paredes, fronteira ou água | Também in my hand, in your mouth. | Your keys are {in my bag}. | Suas chaves estão na minha bolsa. | We live {in a small town}.
+= on the wall, on the ceiling, on an island | algo toca uma superfície | De pé, deitado ou de cabeça para baixo, tanto faz. | There's a spider {on the ceiling}! | Tem uma aranha no teto! | It's {on page nine}.
+= at the door, at the bus stop, at the light | algo é um ponto de referência | Onde se espera, se vira, se encontra. | Turn left {at the church}. | Vire à esquerda na igreja. | She's {at her desk}.
+= in the hotel, at the entrance | escolho entre o interior e o ponto | In é do lado de dentro. At marca o lugar, sem dizer dentro ou fora. | It's hot {in the store}. | Está quente dentro da loja. | Let's meet {at the store}.
+? Por que on the wall, se o quadro não está em cima? || On não quer dizer "em cima". Quer dizer encostado, com contato. Parede, teto e pele contam.
+? Por que at the bus stop, se há um abrigo com teto? || Quem marca um encontro ali pensa num ponto do mapa. Se chover e você entrar no abrigo, dá para dizer in the shelter.
+? In the water ou on the water? || Nadando, in: a água cerca você. De barco, on: ela segura você.
+! Cercado: in. Encostado: on. Um ponto: at.
+
 # b121 | B1 | Upside down
 refs: int 121
 pt: in, at, on com lugar (2)
@@ -416,6 +475,27 @@ You're drawing the seating plan for a dinner with six people from history. Who's
 ? [Corrija] In the page 12 there's a photo, and the woman at the middle, in the left, is me. => On page 12 there's a photo, and the woman in the middle, on the left, is me.
 open: Describe an imaginary photograph so exactly that somebody could draw it. Then say who took it, and why their thumb is in the corner.
 
+~covers
+int 121A | in a line, in a photo, in the sky | t1 form w1
+int 121B | on the left, on a floor, on a list, on a street | t2 form w2 x1 x2
+int 121C | at the top, at the end | t3 form w3 x3
+int 121D | in the front, in the back; on the back of a page | t5 form w4
+int 121E | in the corner, on the corner | t4 form w5
+
+~why
+Os desenhos continuam valendo para coisas menos óbvias. Uma foto guarda pessoas dentro dela, e por isso in the photo. Uma página, um mapa, uma lista e um cardápio são superfícies com coisas escritas, e por isso on. O alto, o pé e o fim são pontos extremos, e por isso at.
+
+A esquina mostra tudo isso de uma vez. O canto do quarto fica in, porque duas paredes o abraçam. A esquina da rua fica on ou at, porque ninguém está dentro dela.
+= in a photo, in a line, in the sky | faço parte de um conjunto ou de uma cena | Também in the world, in the country. | Who's the man {in this picture}? | Quem é o homem nesta foto? | There's nothing {in the sky}.
+= on the right, on the second floor, on the list | falo de um lado, um andar ou uma superfície escrita | Também on a river, on a street, on the way. | It's {on the menu}. | Está no cardápio. | We live {on Maple Street}.
+= at the top, at the bottom, at the end | aponto uma extremidade | Com of ou sem. | Sign {at the bottom} of the page. | Assine no pé da página. | The lodge is {at the end} of the road.
+= in the back of the car, in the front row | digo a parte de um espaço com gente | On the back é a parte de trás de um papel. | The kids sat {in the back}. | As crianças foram no banco de trás. | It's written {on the back} of the photo.
+= in the corner, on the corner | escolho entre canto e esquina | Dentro do quarto, in. Na rua, on ou at. | Put the chair {in the corner}. | Ponha a cadeira no canto. | There's a café {on the corner}.
+? Por que on page forty, sem the? || O número já funciona como nome próprio da página: page 40, room 12, gate 3.
+? Por que on the second floor? || O andar é o piso onde se pisa. Você está em cima dele.
+? O primeiro andar americano é o térreo? || É. The first floor fica na altura da rua, e o de cima já é o second.
+! Dentro da cena: in. Numa face ou num lado: on. Numa ponta: at.
+
 # b122 | B1 | She's at the airport
 refs: int 122
 pt: in, at, on com lugar (3)
@@ -519,6 +599,27 @@ Where do you go when you want to be nowhere?
 ? [Diga em inglês] Eu estava na cama quando você ligou. => I was in bed when you called.
 ? [Corrija] We were in a meeting in the plane when she called from at the hospital. => We were at a meeting on the plane when she called from the hospital. | We were in a meeting on the plane when she called from the hospital.
 open: Where is everybody you love at this minute? Say where each of them probably is, and what they're doing there. Be exact, and be a little wrong.
+
+~covers
+int 122A | in bed, in prison, in the hospital; at school, in school | t1 t3 form w2
+int 122B | at a party, at work, at home; be home | t1 t2 form w1 x1 x2 usuk
+int 122C | in ou at com prédios; at Grace's house | t4 w3
+int 122D | in com cidades | t3 w2 w4
+int 122E | on a bus, in a car | t5 form w5 x3
+
+~why
+At, aqui, responde o que a pessoa foi fazer. At work, at school, at a concert: o lugar vira atividade. In volta às paredes: in the theater, onde fazia calor. Por isso o mesmo cinema aceita os dois. I was at the movies conta o programa da noite, e it was cold in the theater conta o frio da sala.
+
+Os transportes seguem o corpo. No ônibus, no trem e no avião você anda de pé sobre um piso, on. No carro e no táxi você se encaixa sentado, in.
+= at work, at home, at a party | o lugar é uma atividade ou um evento | Sem artigo com home, work, school. | She's {at a meeting}. | Ela está numa reunião. | Are you {at home}?
+= in bed, in prison, in the hospital, in Madison | a pessoa está lá dentro, num estado ou numa cidade | Bed e prison sem the. The hospital com the, nos Estados Unidos. | He's still {in bed}. | Ele ainda está na cama. | My aunt is {in the hospital}.
+= at the movies, in the theater | escolho entre o programa e o prédio | At pensa no que acontece lá, in pensa no espaço. | We ate {at Lou's}. | Comemos no Lou's. | It was dark {in the restaurant}.
+= at Grace's, at the doctor's | estou na casa ou no consultório de alguém | O nome da pessoa com 's basta. | I left it {at Maya's}. | Deixei na casa da Maya. | She's {at the dentist's}.
+= on the bus, in a taxi | digo o transporte | Também on a bike, on a horse. | I'm {on the train}. | Estou no trem. | We came {in Dev's car}.
+? Por que My father is in the work está errado? || Work ali é a atividade, e não um prédio. At work, sem the. Para o prédio, in the office.
+? Por que on the bus, se estou dentro dele? || A imagem é a do piso onde se caminha, como num barco. O carro não tem corredor.
+? At school ou in school? || At school: está lá agora. In school: é estudante, mesmo nas férias.
+! O que se faz lá: at. O espaço de lá: in. Onde se anda de pé: on.
 
 # b123 | B1 | Into the kitchen
 refs: int 123
@@ -625,6 +726,28 @@ You walk into a room and everybody stops talking. Whose room is it?
 ? [Corrija] We arrived to Lima at noon, got in the bus and went to home. => We arrived in Lima at noon, got on the bus and went home. | We got to Lima at noon, got on the bus and went home.
 open: Tell the longest possible way to get from your bed to your kitchen. Get into things, out of things, on and off, and don't arrive until the end.
 
+~covers
+int 123A | to para o destino; been to | t1 form w1 usuk
+int 123B | arrive in, arrive at, get to | t2 t3 form w2 w3 x1
+int 123C | go home, sem to | t4 form w4 x2
+int 123D | into, out of; on e off | t5 form w5 w6 x3
+
+~why
+Até aqui as preposições mostravam onde se está. To mostra uma seta: saio daqui e a ponta toca lá. Go, come, drive, fly, welcome, todos levam a seta. Arrive não leva, porque chegar já é estar lá. Quem chegou está in Chicago ou at the airport, com as mesmas preposições de quem está parado.
+
+Home dispensa tudo. Ele guarda uma forma antiga que já queria dizer "para casa", e um to na frente repetiria a seta.
+places: to, at, in, into
+= go to the lake, fly to Peru, welcome to Aspen | algo se move até um destino | Também a trip to, on my way to. | I'm driving {to the airport}. | Estou indo de carro para o aeroporto. | Have you ever been {to} Alaska?
+= arrive in Chicago, arrive at the airport | chego, e já estou lá | In para cidade e país, at para o resto. Nunca to. | We arrived {in} Lima at night. | Chegamos a Lima à noite. | Call me when you arrive {at} the hotel.
+= get to work, get to the end | chego, no jeito mais comum | Serve para qualquer lugar. Antes de home e here, sem to. | How do I {get to} the station? | Como chego à estação? | We {got to} the top!
+= go home, come here, on the way home | falo de casa, ou daqui e dali | A palavra já contém o "para". | I went {home} early. | Fui cedo para casa. | Let's drive {there}.
+= walk into the room, get out of the car | alguém atravessa a porta | Into é in com movimento. Out of é o contrário. | She ran {into} the kitchen. | Ela entrou correndo na cozinha. | Get {out of} the water!
+= get on the bus, get off the train | alguém sobe ou desce de um transporte | On e off onde se anda de pé, into e out of no carro. | {Get off} at the next stop. | Desça no próximo ponto. | She {got on} the bus.
+? Por que arrive to está errado, se é "chegar a"? || O inglês vê a chegada como ponto final, e não como seta. In para a cidade, at para o prédio.
+? Por que He entered into the room está errado? || Enter já quer dizer "ir para dentro". Ou entered the room, ou went into the room.
+? Been to ou gone to? || Been to: foi e voltou. Gone to: ainda está lá.
+! Seta: to. Chegada: in ou at. Porta: into. Casa: nada.
+
 # b124 | B1 | In love, on purpose
 refs: int 124
 pt: outros usos de in, at, on
@@ -726,6 +849,26 @@ What do you do in the dark, on the phone, at the last minute?
 ? [Diga em inglês] Ele aprendeu a ler aos quatro anos. => He learned to read at the age of four. | He learned to read at four. | He learned to read when he was four.
 ? [Corrija] I saw it in the TV: a man of 90 years swimming under the rain by purpose. => I saw it on TV: a 90-year-old man swimming in the rain on purpose.
 open: Sell a perfectly useless object live on TV: at a price, in three colors, in advance, in case, on condition. You have the host's full attention until the object falls in love.
+
+~covers
+int 124A | in the rain, in English, in love, in my opinion | t1 t2 form w1 w2 x1 x2
+int 124B | on TV, on the phone, on fire, on purpose | t3 t4 form w3 w4
+int 124C | on vacation, on a trip, on business | t4 form w4
+int 124D | at the age of, at 90 miles an hour | t5 form w5 x3
+
+~why
+Aqui as imagens viram expressões prontas, e muitas ainda deixam ver o desenho. A chuva cerca quem está nela, e por isso in the rain, e não "debaixo". Uma língua é um meio no qual se fala: in English. A televisão, o rádio e o telefone são canais, linhas em que a mensagem viaja: on. A velocidade e a idade são pontos numa escala: at.
+
+Algumas não se explicam mais, e o caminho é aprender o bloco inteiro: on purpose, on fire, in love. Trate cada uma como uma palavra só.
+= in the rain, in the dark, in the sun | o tempo ou a luz envolve a pessoa | Não há under aqui. | We danced {in the rain}. | Dançamos na chuva. | Don't read {in the dark}.
+= in English, in cash, in a hurry, in love | digo o meio, a forma ou o estado | Também in ink, in a good mood, in my opinion. | Say it {in English}. | Diga em inglês. | I'm {in a hurry}, sorry.
+= on TV, on the phone, on the internet | falo de um canal | TV sem the, phone e radio com the. | What's {on TV}? | O que está passando na TV? | She's {on the phone}.
+= on vacation, on strike, on fire, on purpose | falo de uma situação em curso, ou de propósito | Expressões fechadas. On a trip, com a. | They're {on vacation}. | Eles estão de férias. | You did it {on purpose}!
+= at the age of nine, at sixty miles an hour, at first sight | marco um ponto numa escala | Idade, velocidade, temperatura, preço. | Water boils {at} 212 degrees. | A água ferve a 212 graus Fahrenheit. | He left home {at 17}.
+? Por que We danced under the rain está errado? || Under diz "abaixo de", como under the table. A chuva não fica em cima: está em volta de você.
+? Por que in my opinion não aceita "of me"? || My já é o dono da opinião. Outra opção: if you ask me.
+? Por que with 19 years está errado? || A idade é um ponto na linha da vida: at 19. O "com" português vem de "ter anos", e em inglês a gente é, não tem, a idade.
+! Envolve: in. Canal ou situação: on. Ponto na escala: at.
 
 # b125 | B1 | By snowplow
 refs: int 125
@@ -833,6 +976,28 @@ Tell the story of something good that happened by mistake.
 ? [Corrija] We went by foot, because the bus was hit for a truck and the fare increased in a dollar. => We went on foot, because the bus was hit by a truck and the fare increased by a dollar.
 open: Invent a painting and its label: by whom, by what mistake, by how much its price has grown, and what's by the window that nobody has noticed.
 
+~covers
+int 125A | by mistake, by chance, by hand | t2 form w2
+int 125B | by car, in my car, on foot | t1 form w1 x1
+int 125C | by the author; by e with | t3 form w3 w4 x2
+int 125D | by the door: ao lado de | t5 form w5
+int 125E | by ten percent: a diferença | t4 form w6 x3
+
+~why
+By sempre quer dizer "por meio de" ou "bem ao lado de", e os outros usos nascem daí. O transporte é um meio: by train. O erro e o acaso são caminhos pelos quais algo aconteceu: by mistake. O autor é por meio de quem a coisa existe: a song by a farmer. E a diferença é a distância que ficou ao lado: by two minutes.
+
+O nome depois de by, quando é meio, vem nu, sem a, the ou my. By car é um modo de viajar. Se aparece um carro de verdade, com dono, a preposição muda: in my car.
+= by bus, by train, on foot | digo o meio de transporte em geral | Nome sem artigo. A pé é on foot. | We went {by bus}. | Fomos de ônibus. | Is it faster {by train}?
+= by mistake, by hand, by email | digo como algo aconteceu ou foi feito | Também by accident, by chance, by credit card. | I took your coat {by mistake}. | Peguei seu casaco por engano. | It was made {by hand}.
+= a song by a farmer, bitten by a dog | digo o autor ou quem fez a ação | O "de" do livro de alguém é by. | It's a book {by} a friend of mine. | É um livro de um amigo meu. | Who's this painting {by}?
+= opened with a key | digo a ferramenta | With é o instrumento na mão, by é quem o segura. | He cut it {with} a knife. | Ele cortou com uma faca. | It was opened {by} Dev {with} a key.
+= by the fire, by the door | algo está bem ao lado | Mais perto que near. | Come sit {by} me. | Venha sentar do meu lado. | The switch is {by} the window.
+= by ten percent, by one vote | digo o tamanho da diferença | Com subir, cair, ganhar, perder. | Prices rose {by} five percent. | Os preços subiram cinco por cento. | We lost {by} one point.
+? Por que I go to work with my car está errado? || With é companhia ou ferramenta. Para o trajeto, by car, in my car ou, melhor ainda, I drive to work.
+? Por que a book of Agatha Christie está errado? || Of ali diria que o livro pertence a ela ou fala dela. O autor é by.
+? By ou near? || Near é na região. By é encostado: the house by the lake tem o lago na porta.
+! Meio, sem artigo: by. Autor: by. Ferramenta: with. Diferença: by.
+
 # b126 | B2 | A solution to the goat
 refs: int 126
 pt: substantivo + preposição (reason for, damage to)
@@ -938,6 +1103,27 @@ Describe a good relationship with a place, an object or an animal. What's the ke
 ? [Diga em inglês] Houve um aumento no número de turistas. => There was an increase in the number of tourists. | There's been an increase in the number of tourists. | There has been a rise in the number of tourists. | There was a rise in the number of tourists.
 ? [Corrija] The cause for the damage of the car was a lack in sleep. => The cause of the damage to the car was a lack of sleep.
 open: Present, in the voice of an expert, a report on the rise in a very silly phenomenon: the reasons for it, the public's reaction to it, and your solution.
+
+~covers
+int 126A | a need for, a reason for; a check for | t1 form w1 x3
+int 126B | a cause of, a photo of; an advantage of | t2 form w2
+int 126C | an increase in | t3 form w3 x2
+int 126D | damage to, a solution to, an answer to; attitude | t4 form w4 x1 usuk
+int 126E | a relationship with, a difference between | t5 form w5
+
+~why
+Quando um nome pede uma preposição, ela conta que relação existe entre as duas coisas. A chave não é da porta, ela vai até a porta: the key to the door. A solução vai até o problema, a resposta até a pergunta, o estrago até o carro. Todos levam o to da seta. Já o aumento acontece dentro de alguma coisa: an increase in prices.
+
+O português usa "de" quase sempre: chave da porta, solução do problema, aumento dos preços. A saída é guardar o par inteiro, como se fosse uma palavra comprida.
+= a reason for, a need for, a demand for | o nome aponta para um motivo ou uma falta | For olha para a frente, para o que se quer. | What's the {reason for} the delay? | Qual é o motivo do atraso? | There's no {need for} that.
+= the cause of, a photo of, a list of | o nome mostra de que é feito ou o que retrata | Aqui o "de" coincide. | Do you have a {photo of} your family? | Você tem uma foto da sua família? | the {cause of} the accident
+= a rise in, a drop in, an increase in | algo subiu ou desceu | A mudança acontece dentro da coisa. | There was a {drop in} temperature. | Houve uma queda de temperatura. | an {increase in} sales
+= the key to, the answer to, damage to | uma coisa chega até a outra | Também an invitation to, a reaction to, a solution to. | I don't know the {answer to} that. | Não sei a resposta disso. | the {damage to} my car
+= a relationship with, the difference between | há duas partes | With mostra uma, between mostra as duas. | What's the {difference between} them? | Qual é a diferença entre eles? | We have no {contact with} him.
+? Por que the solution of the problem soa errado? || Of diria que a solução faz parte do problema. O inglês vê a solução indo até ele: to.
+? Reason for ou reason why? || Com um nome, for: the reason for my visit. Com uma frase, why ou nada: the reason I came.
+? He has an attitude é bom ou ruim? || Ruim: é atrevido. Para elogiar, diga qual é: he has a great attitude.
+! Vai até: to. Mudou dentro de: in. Busca: for. Entre dois: between.
 
 # b127 | B2 | Nice of you, Walt
 refs: int 127
@@ -1059,6 +1245,27 @@ What were you worried about a year ago? Are you still worried about it?
 ? [Corrija] I'm sorry for the noise of last night, and I'm not satisfied of the answer that you were so kind from giving. => I'm sorry about the noise last night, and I'm not satisfied with the answer that you were so kind to give.
 open: Give a short speech at the funeral of an umbrella. Say what you were proud about, tired of, sorry for, and how kind it was of it to try.
 
+~covers
+int 127A | nice of you, nice to me | t1 t2 form w1 w2 x2
+int 127B | angry with, worried about, pleased with | t3 t4 t5 form w3 w4 x1 usuk
+int 127C | surprised by, impressed by, tired of, fed up with | t6 form w5 x3
+int 127D | sorry about, sorry for | t6 form w6
+
+~why
+Depois de um sentimento, a preposição diz o papel do que vem em seguida. About rodeia o assunto: worried about the exam, a cabeça gira em volta da prova. With acompanha: angry with her, pleased with the result. By vem de quem provocou: surprised by the news, quase uma voz passiva. Of indica de onde a coisa sai: tired of waiting, nice of you.
+
+Nice of you merece atenção. A gentileza saiu de você, é uma qualidade sua. Nice to me vai na direção contrária: a gentileza chega até mim.
+= that was kind of you, it was stupid of me | julgo a pessoa pelo que ela fez | Depois pode vir to com o verbo. | It was {nice of you to} call. | Foi gentil da sua parte ligar. | How {stupid of} me!
+= she's always been good to me | digo como alguém trata outra pessoa | Também rude to, polite to, kind to. | Why were you so {rude to} him? | Por que você foi tão grosso com ele? | Be {nice to} your sister.
+= worried about, excited about, angry about | o assunto do sentimento é uma situação | About serve para quase todos. | Are you {nervous about} tomorrow? | Você está nervoso com amanhã? | I'm {excited about} the trip.
+= angry with her, pleased with it, bored with it | o sentimento é por uma pessoa ou por um resultado | Mad at é o americano para zangado com alguém. | Are you {mad at} me? | Você está bravo comigo? | We're {happy with} the new room.
+= surprised by, impressed by, tired of, fed up with | algo provocou a reação, ou já cansou | Surprised at também se diz. | I'm {tired of} waiting. | Estou cansado de esperar. | We were {impressed by} her English.
+= sorry about the noise, sorry for him | peço desculpa por algo, ou tenho pena de alguém | Pelo que fiz: for ou about. Pela pessoa: for. | {Sorry about} last night. | Desculpe por ontem à noite. | I feel {sorry for} the dog.
+? Por que worried with está errado, se é "preocupado com"? || O inglês vê a preocupação dando voltas no assunto: about. With ficaria só como companhia.
+? Por que nice from you está errado? || From marca de onde um objeto veio: a gift from you. Para uma qualidade, of.
+? Mad at me ou mad about me? || At: está bravo comigo. About: é louco por mim. Vale ouvir com cuidado.
+! Assunto: about. Pessoa ou resultado: with. Quem provocou: by. Qualidade sua: of you.
+
 # b128 | B2 | Good at engines
 refs: int 128
 pt: adjetivo + preposição (2)
@@ -1163,6 +1370,25 @@ Which of your habits are typical of your family?
 ? [Diga em inglês] Ela é casada com um médico. => She's married to a doctor.
 ? [Corrija] He's afraid from dogs, good in cooking and responsible by three children. => He's afraid of dogs, good at cooking and responsible for three children.
 open: Write and read aloud the vows of two people who know each other much too well. They're proud of, tired of, bad at and still interested in.
+
+~covers
+int 128A | afraid of, proud of, capable of, full of | t1 t2 form w1 w2
+int 128B | good at, married to, similar to, interested in, famous for, crowded with | t3 t4 t5 form w3 w4 w5 w6 x1 x2 x3 usuk
+
+~why
+Cada preposição volta aqui com o seu desenho. Of mostra a fonte: o medo sai da aranha, o orgulho sai do filho. At marca o ponto em que a habilidade se aplica: good at chess. To liga duas pontas: married to, similar to. For olha para a frente, para o motivo ou o encargo: famous for, responsible for. In entra no assunto: interested in.
+
+O português resolve quase tudo com "de", "em" e "com". Três trocas causam a maior parte dos erros: casado com é married to, bom em é good at, parecido com é similar to.
+= afraid of, proud of, jealous of | o sentimento nasce de alguma coisa | Também scared, ashamed, fond, tired. | I'm {afraid of} heights. | Tenho medo de altura. | She's {proud of} you.
+= full of, aware of, capable of, typical of | digo o conteúdo, a consciência ou a capacidade | Aqui o "de" do português ajuda. | The bus was {full of} kids. | O ônibus estava cheio de crianças. | Were you {aware of} that?
+= good at chess, bad at lying | falo de habilidade | Depois vem um nome ou -ing. | I'm {terrible at} names. | Sou péssimo com nomes. | He's {good at fixing} things.
+= married to, engaged to, similar to | ligo duas pessoas ou duas coisas | O "com" vira to. | She's {married to} a pilot. | Ela é casada com um piloto. | Mine is {similar to} yours.
+= famous for, responsible for | digo o motivo da fama ou o encargo | For responde "pelo quê". | Who's {responsible for} this? | Quem é o responsável por isto? | The town is {famous for} its soup.
+= interested in, dependent on, crowded with, different from | uso um par que não se deduz | Guarde cada um inteiro. | Are you {interested in} buying it? | Você tem interesse em comprar? | It's {different from} the photo.
+? Por que married with a judge está errado? || With é companhia. Married to diz o laço. E existe married with two kids: casada e com dois filhos.
+? Por que good in chess está errado? || In cabe em matérias e áreas, good in math na fala americana. Para uma atividade, at.
+? Different from, than ou to? || From serve em todo lugar. Than é americano, to é britânico.
+! Fonte: of. Habilidade: at. Laço: to. Motivo: for.
 
 # b129 | B2 | To me or at me?
 refs: int 129
@@ -1269,6 +1495,26 @@ Tell a story in which somebody misunderstands a smile. Who was it aimed at?
 ? [Diga em inglês] Você pode me explicar isso? => Can you explain this to me? | Can you explain that to me? | Could you explain this to me? | Could you explain that to me? | Can you explain it to me?
 ? [Corrija] He explained me the problem, looked to me and called to his mother. => He explained the problem to me, looked at me and called his mother.
 open: Commentate, live, on a dinner where nobody says a word. Who looks at whom? Who smiles at what? And who throws the bread to, or at, whom?
+
+~covers
+int 129A | talk to, listen to, explain something to somebody | t1 t2 form w1 w2 x1
+int 129B | call, ask, answer, thank sem preposição | t3 form w3 x2
+int 129C | look at, laugh at, point at | t4 form w4 x3
+int 129D | shout at e shout to, throw at e throw to | t5 form w5
+
+~why
+To entrega, at mira. Quando você fala to alguém, a fala chega e a pessoa recebe. Quando você aponta at alguém, a pessoa virou alvo, e a opinião dela não foi pedida. He threw the ball to me: peguei. He threw the ball at me: abaixei.
+
+Alguns verbos já trazem a entrega dentro de si e recusam a preposição: call, ask, tell, thank, answer. O português põe um "para" ou um "a" neles, "liguei para você", "perguntei a ela", e esse "para" quer entrar no inglês. Deixe de fora.
+= talk to, listen to, apologize to | algo chega a alguém | Listen sempre leva to antes do objeto. | {Listen to} this song. | Escute esta música. | He never {talks to} me.
+= explain it to me, describe it to me | digo a coisa e depois a pessoa | Explain, describe, say e suggest não aceitam a pessoa colada. | Can you {explain} this {to me}? | Você pode me explicar isto? | She {said} something {to} him.
+= call me, ask her, thank them, answer it | o verbo já inclui o "para" | Sem preposição nenhuma. | I'll {call you} tomorrow. | Eu te ligo amanhã. | Don't {ask me}!
+= look at, smile at, laugh at, point at | dirijo o olhar, o riso ou o dedo para um alvo | A pessoa é o ponto de mira. | {Look at} the sky! | Olhe o céu! | Everybody {laughed at} my hat.
+= shout to, shout at; throw to, throw at | escolho entre comunicar e atacar | To: para que ouça ou pegue. At: com raiva, para acertar. | She {threw} me the keys. | Ela me jogou a chave. | Stop {shouting at} me!
+? Por que Explain me está errado, se give me está certo? || Give põe um objeto na sua mão, e aceita a mão primeiro. Explain veio do latim, como say e describe, e só aceita a pessoa com to.
+? Look e listen pedem at e to. Watch e hear também? || Não: watch the movie, hear the music. Look e listen são o esforço de quem dirige a atenção.
+? Write me ou write to me? || Americanos dizem write me. Write to me serve em qualquer lugar.
+! Entrega: to. Alvo: at. Call, ask, thank, answer: nada.
 
 # b130 | B2 | Looking for two people
 refs: int 130
@@ -1378,6 +1624,27 @@ What have you been looking for for years? What would you do about it if you foun
 ? [Corrija] He asked to his boss a week free, but they discussed about it and she said to wait an answer. => He asked his boss for a week off, but they discussed it and she said to wait for an answer.
 open: You find a diary on a train. Start looking for the owner. Who do you ask? What do you ask them for? And what in it do you begin to care about?
 
+~covers
+int 130A | talk about; discuss sem about; do something about | t1 t2 form w1 w2 x1
+int 130B | ask for, wait for, apply for, search for, leave for | t3 t4 t6 form w3 w4 x2 x3
+int 130C | take care of, care for, care about | t5 t6 form w5 w6 q3
+int 130D | look for e look after | t5 form w5
+
+~why
+Muitos desses verbos parecem precisar de um empurrão até o objeto. Wait não espera nada sozinho, e por isso pede um for: a espera se estica em direção a alguém. Ask pergunta, e com for passa a pedir. Look dirige os olhos, for os manda procurar, after os põe atrás de uma criança, cuidando.
+
+Discuss mora do outro lado. Ele já vem com o assunto dentro, igual ao "discutir" do português. We discussed the plan, e o about sobra. Talk, que é vazio, precisa dele: we talked about the plan.
+= talk about, know about, do something about | digo o assunto | Do something about it: tomar uma providência. | What are you {talking about}? | Do que você está falando? | We have to {do} something {about} the noise.
+= discuss the plan | uso discuss, enter, answer ou marry | O verbo recebe o objeto direto. | Let's {discuss the price}. | Vamos discutir o preço. | They {discussed it} all night.
+= wait for, look for, ask for, apply for, pay for | quero que algo venha até mim | For aponta para o que se deseja. | {Wait for} me! | Espere por mim! | I'm {looking for} my gloves.
+= ask a question, ask the way, ask somebody the time | pergunto em vez de pedir | Sem for. Com for, é pedido. | Can I {ask you something}? | Posso te perguntar uma coisa? | {Ask her for} the key.
+= look after, take care of | cuido de alguém ou de algo | As duas dizem o mesmo. | Who's {looking after} the dog? | Quem está cuidando do cachorro? | {Take care of} yourself!
+= care about, leave for | algo me importa; parto para algum lugar | Leave sozinho é sair de. Leave for é partir para. | I {care about} you. | Eu me importo com você. | We {leave for} Chicago at six.
+? Por que Let's discuss about the price está errado? || Discuss já é "falar sobre". Em português também não se diz "discutir sobre o sobre".
+? Por que esquecemos o for de wait e pay? || Em português esses verbos são diretos: esperar alguém, pagar o jantar. O inglês marca o alvo: wait for, pay for.
+? Care for quer dizer "gostar"? || Em perguntas educadas, sim: Would you care for some tea? Na negativa também: I don't care for jazz. Sobre pessoas, é cuidar delas.
+! Assunto: about. Procura, espera, pedido: for. Cuidado: after.
+
 # b131 | B2 | It reminds me of you
 refs: int 131
 pt: verbo + about e of (dream, hear, think, remind, complain)
@@ -1484,6 +1751,27 @@ What do you think about when you can't sleep? What's the last thing you thought 
 ? [Corrija] He complained with his boss of the noise, and she remembered him that he was the noise. => He complained to his boss about the noise, and she reminded him that he was the noise.
 open: Call somebody you haven't heard from for ten years. What did you dream about them? What reminded you of them? You have to talk for a minute before they find out who you are.
 
+~covers
+int 131A | hear about, hear of, hear from | t2 form w2
+int 131B | think about, think of | t3 form w3 x2
+int 131C | dream about, dream of | t1 form w1 x1
+int 131D | complain to somebody about; complain of a pain | t5 form w5
+int 131E | remind about, remind of | t4 form w4 x3
+
+~why
+About dá voltas em torno de um assunto, com tempo e detalhes. Of toca de leve: a ideia passa, a pessoa existe, a lembrança vem. Think about the plan é gastar a noite nele. Think of a plan é ter a ideia num estalo. Hear about the fire é ficar sabendo da história. Hear of him é só saber que ele existe.
+
+O português liga esses verbos com "com", "em" e "de": sonhar com, pensar em, lembrar de. Nenhum with nem in entra aqui.
+= dream about you, dream of flying | escolho entre o sonho da noite e o desejo | Dormindo, about. Acordado, of ou about. | I {dreamed about} my old school. | Sonhei com minha antiga escola. | She {dreams of} living by the sea.
+= hear about, hear of, hear from | recebi uma notícia, sei que existe, ou tive contato | From traz a mensagem da própria pessoa. | Did you {hear about} Tyler? | Você soube do Tyler? | I've never {heard of} it.
+= think about it, think of a name | escolho entre refletir e ter uma ideia ou opinião | What do you think of it? pede opinião. | Let me {think about} it. | Deixe-me pensar nisso. | I can't {think of} his name.
+= remind me of, remind me about | algo se parece, ou alguém não me deixa esquecer | Of para a semelhança, about para o compromisso. | You {remind me of} my sister. | Você me lembra minha irmã. | {Remind me about} the meeting.
+= complain about, warn about | reclamo ou aviso, e digo o assunto | A pessoa vem com to em complain, e direta em warn. | He {complained to} the manager {about} the soup. | Ele reclamou da sopa com o gerente. | They {warned us about} the ice.
+? Por que I dreamed with my grandmother está errado? || With diria que vocês duas dormiram e sonharam juntas. Ela era o assunto do sonho: about.
+? Remember ou remind? || Remember é a sua memória trabalhando: I remember her. Remind é algo de fora que a acorda: this song reminds me of her.
+? What do you think of ou about? || Para a opinião, of. About também se ouve, com a ideia de "o que anda pensando sobre".
+! Dá voltas: about. Toca de leve: of. Veio da pessoa: from.
+
 # b132 | B2 | The trial of Rafael
 refs: int 132
 pt: verbo + of, for, from, on
@@ -1588,6 +1876,27 @@ What do people blame you for that you're secretly proud of?
 ? [Diga em inglês] Depende de você. => It depends on you. | That depends on you. | It's up to you.
 ? [Corrija] They thanked me of coming, accused my brother for lying and said that all depends from us. => They thanked me for coming, accused my brother of lying and said that it all depends on us. | They thanked me for coming, accused my brother of lying and said that everything depends on us.
 open: Hold a small trial for something that happened in your home this month. Accuse, defend, blame and forgive. The verdict depends on a witness nobody expected.
+
+~covers
+int 132A | accuse of, approve of, consist of | t1 form w1
+int 132B | pay for, thank for, apologize for, blame | t2 t3 form w2 w3 x3
+int 132C | suffer from, protect from | t4 form w4
+int 132D | depend on, rely on, live on, congratulate on | t5 form w5 w6 x1 x2
+
+~why
+On é apoio. Quem depende se apoia, e o que está embaixo sustenta: depend on, rely on, live on soup. For é troca ou motivo: pago for o jantar, agradeço for a ajuda, peço desculpa for o atraso. From é a origem do mal ou a distância dele: suffer from a cold, protect from the wind. Of mostra a matéria da acusação ou da coisa: accused of lying, made of wood.
+
+Blame deixa ver como a preposição organiza a cena. Culpar a pessoa pela coisa é for. Pousar a culpa em cima da pessoa é on.
+= accuse somebody of, approve of, consist of | digo do que é a acusação, a aprovação ou a composição | Depois, um nome ou -ing. | They {accused me of} lying. | Eles me acusaram de mentir. | My mom doesn't {approve of} him.
+= pay for, thank for, forgive for, apologize for | digo o motivo ou a troca | Mas pay the bill, pay the rent: o que é uma quantia vai direto. | {Thanks for} waiting. | Obrigado por esperar. | Who {paid for} the tickets?
+= blame him for it, blame it on him | digo de quem é a culpa | A pessoa primeiro, for. A coisa primeiro, on. | Don't {blame me for} the weather! | Não me culpe pelo tempo! | He {blamed} it {on} the dog.
+= suffer from, protect from | falo de um mal ou da proteção contra ele | From marca de onde vem o perigo. | She {suffers from} headaches. | Ela sofre de dores de cabeça. | The hat {protects} you {from} the sun.
+= it depends on the price, you can rely on her | uma coisa se apoia em outra | On, nunca of. | It {depends on} the weather. | Depende do tempo. | They {live on} rice and beans.
+= congratulations on, compliment somebody on | elogio uma conquista | O feito é o que sustenta o parabéns. | {Congratulations on} your new job! | Parabéns pelo novo emprego! | She {complimented} me {on} my English.
+? Por que It depends of está errado? || "Depender de" é a origem em português. O inglês vê uma coisa em cima da outra: on. Antes de uma pergunta, o on pode sumir: It depends how much it costs.
+? Pay the dinner ou pay for the dinner? || O que se recebe em troca pede for. O que é dinheiro devido, a conta, o aluguel, a multa, vai sem nada.
+? It's on me quer dizer o quê? || Que a conta se apoia em mim: eu pago.
+! Apoio: on. Troca ou motivo: for. Mal: from. Acusação: of.
 
 # b133 | B2 | On one knee
 refs: int 133
@@ -1696,3 +2005,25 @@ Finish these: "Something happened to me when", "I'd prefer silence to", "It turn
 ? [Diga em inglês] Você acredita em fantasmas? => Do you believe in ghosts?
 ? [Corrija] He translated the letter in English, divided it in two parts and insisted to read it. => He translated the letter into English, divided it into two parts and insisted on reading it.
 open: Tell the story of a frog that's turned into a banker. What happened to it? What does it believe in, what does it spend its money on, and what does it still prefer to money?
+
+~covers
+int 133A | believe in, specialize in, succeed in | t1 form w1
+int 133B | run into, crash into, divide into, translate into | t2 form w2 w3 usuk
+int 133C | fill with, provide with, collide with | t3 form w4
+int 133D | happen to, invite to, prefer to | t4 form w5 x1 x3
+int 133E | concentrate on, insist on, spend on | t5 form w6 x2
+
+~why
+Into é a preposição da mudança. Alguma coisa entra em outra e, às vezes, sai dali transformada: a car crashes into a wall, a frog turns into a prince, a book is translated into English. In fica parado dentro de um assunto: believe in, specialize in. On pousa e insiste, com todo o peso num ponto só: concentrate on, insist on, spend money on.
+
+Happen to surpreende o brasileiro, que diz "aconteceu com você". Em inglês o acontecimento é uma seta que chega até alguém: what happened to you?
+= believe in, specialize in, succeed in | digo a área ou aquilo em que tenho fé | Believe sem in é aceitar como verdade: I believe you. | Do you {believe in} luck? | Você acredita em sorte? | She {specializes in} old maps.
+= run into, bump into, crash into | algo bate ou alguém encontra alguém por acaso | O contato, de verdade ou no sentido figurado. | Guess who I {ran into}! | Adivinhe quem eu encontrei! | He {crashed into} a tree.
+= turn into, divide into, translate into | uma coisa vira outra ou outras | O resultado vem depois de into. | The rain {turned into} snow. | A chuva virou neve. | {Cut} it {into} four pieces.
+= fill with, cover with, provide with | digo o material | Depois de full, of. Depois de fill, with. | {Fill} the glass {with} water. | Encha o copo de água. | The car was {covered with} ice.
+= happen to, invite to, prefer tea to coffee | algo chega até alguém, ou é preferido a outra coisa | Prefer nunca leva than com dois nomes. | What {happened to} your hand? | O que aconteceu com a sua mão? | I {prefer} walking {to} driving.
+= concentrate on, insist on, spend on | ponho o peso num ponto só | Também work on, agree on. | {Concentrate on} the road! | Concentre-se na estrada! | How much do you {spend on} food?
+? Por que What happened with your car está errado? || With se entende, mas soa estrangeiro. O fato atinge o carro: to.
+? Believe her ou believe in her? || Believe her: ela diz a verdade. Believe in her: confio na capacidade dela.
+? I ran into your mother é grave? || Só se você estava dirigindo. A pé, quer dizer que a encontrou por acaso.
+! Vira ou bate: into. Assunto: in. Peso num ponto: on. Chega a alguém: to.

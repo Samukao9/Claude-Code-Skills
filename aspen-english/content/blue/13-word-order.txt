@@ -101,6 +101,26 @@ What do you like very much? What do you know very well? Put each object in its p
 ? [Corrija] I met last summer your cousin in Lima, and I liked very much him. => I met your cousin in Lima last summer, and I liked him very much. | Last summer I met your cousin in Lima, and I liked him very much.
 open: Give a speech of ten sentences in praise of somebody who's eaten your lunch. Keep every verb next to its object, and your temper in its place.
 
+~covers
+int 106A | verbo e objeto juntos | t1 t2 form w1 w2 x1 x2
+int 106B | o lugar depois do objeto | t4 form w3
+int 106C | o tempo depois do lugar, ou no começo | t3 t5 form w4 w5 x3
+
+~why
+O inglês perdeu quase todas as terminações que mostravam quem faz e quem recebe. O que sobrou para dizer isso foi a ordem. O verbo e o objeto precisam ficar colados porque é essa vizinhança que conta quem recebeu a ação. Pôr very much no meio dos dois é cortar o fio.
+
+O português ainda tem folga: "gosto muito da sua sopa", "comprei ontem um carro". Em inglês o advérbio espera a sua vez. Primeiro a ação completa, depois onde, por fim quando.
+draw: Verbo e objeto, depois lugar, depois tempo :: box -6 -2 she left her bag ; box -1.5 2 on the bus ; box 2.5 6 last night
+= I like your soup very much | o verbo tem um objeto | Nada entra entre os dois. | She speaks {English} well. | Ela fala bem inglês. | I lost {my keys} again.
+= we cleaned the kitchen, and I also washed the car | acrescento um advérbio pequeno | Also, always, really vão antes do verbo, e não depois. | I {really like} it. | Gosto muito disso. | He {also plays} the drums.
+= I left my hat on the bus | digo o lugar | Logo depois do objeto, ou do verbo se não houver objeto. | Put it {on the table}. | Ponha na mesa. | We walked {to the lake}.
+= we went to the lake on Sunday | digo o lugar e o tempo | Lugar primeiro. Em português tanto faz. | I'm going {home} {at six}. | Vou para casa às seis. | They live {here} {in winter}.
+= on Monday the lift opens | quero dar destaque ao tempo | O tempo pode abrir a frase inteira. Só não pode ficar no meio. | {Last week} he went to Chicago. | Semana passada ele foi a Chicago. | {Every day} she calls.
+? Por que I like very much your soup soa tão estrangeiro? || É a ordem natural do português, "gosto muito da". O ouvido inglês espera o objeto logo depois de like.
+? Por que o lugar vem antes do tempo? || O lugar pertence mais à ação: ir pede um destino. O tempo é a moldura, e moldura fica por fora.
+? E always, que não vai para o fim? || Os advérbios de frequência são curtos e têm cadeira própria, antes do verbo. A unidade seguinte cuida deles.
+! Ação completa, onde, quando.
+
 # b107 | B1 | Talk to the goat
 refs: int 107
 pt: a posição de always, also, probably, all, both
@@ -205,6 +225,28 @@ Finish these without stopping: "I've never", "I hardly ever", "I'll probably nev
 ? [Corrija] I go often to bed late, and I am tired always. => I often go to bed late, and I am always tired.
 open: Describe a very punctual ghost: what it always does, what it's never done, what it probably doesn't know about the family, and what they've all agreed not to say.
 
+~covers
+int 107A | advérbios no meio da frase | t1 t2 t3 form w1 w2 w3
+int 107B | antes do verbo; depois de be; antes de have to | t1 t2 form w1 w2 x1
+int 107C | depois do primeiro de dois verbos; probably not | t3 t4 form w3 w4 x3
+int 107D | all e both | t5 w5 x2
+int 107E | he always is, I never will | t6 w6
+
+~why
+Existe um ponto no meio da frase inglesa onde moram as palavras pequenas: always, never, also, still, probably. Para achá-lo, procure o primeiro auxiliar e pare logo depois dele. I have never seen, she will probably come. Se não há auxiliar, o ponto fica antes do verbo: she always forgets.
+
+Be é a exceção que ajuda a entender a regra. Ele se comporta como auxiliar mesmo quando é o único verbo, e por isso a palavra vem depois: he is never late.
+= she always forgets, I also ski | há um verbo só | Antes dele, e antes de have to. | We {usually eat} at seven. | A gente costuma comer às sete. | He {never has to} wait.
+= he's never late, we're always tired | o verbo é be | Depois dele. | I{'m still} hungry. | Ainda estou com fome. | They {were both} right.
+= I've never met him, you can also pay online | há dois verbos ou mais | Depois do primeiro. | She {doesn't usually} drive. | Ela não costuma dirigir. | It {will probably be} late.
+= I probably won't come | uso probably ou definitely com uma negativa | Eles vão antes do won't ou do don't. | You {probably don't} remember. | Você provavelmente não lembra. | I {definitely can't} go.
+= we all laughed, they've both left | all e both falam do sujeito | No mesmo ponto das outras. | My friends {are all} here. | Meus amigos estão todos aqui. | We {both like} it.
+= he always is, I never will | o verbo principal ficou subentendido | Sem nada depois, a palavra pula para antes do auxiliar. | "Be careful!" "I {always am}." | "Cuidado!" "Eu sempre tomo." | She says she'll stop, but she {never does}.
+? Por que I drink always coffee está errado? || Drink e coffee são verbo e objeto, e nada entra entre eles. Always tem a cadeira da frente: I always drink coffee.
+? Por que probably won't, e não won't probably? || Provável é a negativa inteira: é provável que eu não vá. Por isso probably fica de fora dela.
+? Always pode abrir a frase? || Só em ordens: Always lock the door. Sometimes, usually e often podem abrir qualquer frase.
+! Ache o primeiro auxiliar ou o be, e ponha depois. Não achou? Antes do verbo.
+
 # b108 | B1 | He still isn't here
 refs: int 108
 pt: still, yet, already, anymore (ainda, já, não mais)
@@ -307,6 +349,26 @@ What have you already done that you thought you'd never do? What haven't you don
 ? [Diga em inglês] Eu ainda não decidi. => I haven't decided yet. | I still haven't decided.
 ? [Corrija] He don't live here more, but his dog is yet in the yard. => He doesn't live here anymore, but his dog is still in the yard. | He no longer lives here, but his dog is still in the yard.
 open: A sailor is found on an island after thirty years. Tell him what still exists, what doesn't anymore, what has already been forgotten, and what people haven't learned yet.
+
+~covers
+int 108A | still | t1 t5 form w1 w5
+int 108B | not ... anymore, no longer | t2 form w2 x1
+int 108C | yet; yet e still | t3 t5 form w3 x2 q1
+int 108D | already | t4 form w4 x3 usuk
+
+~why
+Essas quatro palavras comparam o que acontece com o que se esperava. Still: já devia ter parado, e continua. Anymore: continuava, e parou. Yet: esperamos, e nada. Already: chegou antes da hora. Uma régua, com a expectativa no centro.
+
+O português usa "ainda" para duas delas: "ainda está aqui", "ainda não chegou". O inglês separa a primeira, still here, da segunda, not here yet.
+= it's still raining | algo continua | No meio da frase. | Are you {still} hungry? | Você ainda está com fome? | She {still lives} there.
+= she doesn't live here anymore | algo era e não é mais | Not no verbo, anymore no fim. No longer é a versão escrita. | I {don't} smoke {anymore}. | Não fumo mais. | They're {no longer} open.
+= is he here yet?, not yet | algo era esperado e ainda não veio | Em perguntas e negativas, no fim. | I {haven't} eaten {yet}. | Ainda não comi. | Is it ready {yet}?
+= it's already dark | algo veio mais cedo do que se pensava | No meio ou no fim. | We{'re already} late. | Já estamos atrasados. | He's finished {already}!
+= he still hasn't called | a espera passou do limite | Still antes da negativa mostra impaciência. | You {still haven't} answered me. | Você ainda não me respondeu. | It {still doesn't} work!
+? Isn't here yet e still isn't here são iguais? || O fato é o mesmo, o humor muda. A primeira espera. A segunda já olhou o relógio três vezes.
+? Por que I don't live there more está errado? || More é quantidade. Para o tempo que acabou existe anymore. O português usa "mais" para os dois.
+? Como pergunto "já"? || Depende do que você espera. Have you eaten yet? quer saber. Have you already eaten? se espanta: tão cedo?
+! Continua: still. Parou: anymore. Falta: yet. Veio cedo: already.
 
 # b109 | B2 | Even Jim
 refs: int 109
@@ -412,3 +474,23 @@ Tell a story in which everybody changes, even the furniture.
 ? [Diga em inglês] Ela foi trabalhar mesmo estando doente. => She went to work even though she was sick. | Even though she was sick, she went to work. | She went to work although she was sick. | Although she was sick, she went to work.
 ? [Corrija] Even I called him three times, he didn't answered me even. => Even though I called him three times, he didn't even answer me. | Even though I called him three times, he didn't even answer.
 open: Write the shortest speech that could make a whole town cry, even the goat. Then say it aloud, twice, more slowly the second time.
+
+~covers
+int 109A | even: o que surpreende | t1 form w1
+int 109B | no meio da frase; not even | t2 form w2 x2
+int 109C | even cheaper | t3 form w3 x3
+int 109D | even though, even when, even if | t4 t5 form w4 w5 x1
+
+~why
+Even marca o ponto mais distante de uma escala. Todos riram, os amigos, os vizinhos, even the goat. A palavra avisa: não era de esperar que chegasse até aqui. O português diz "até" para cima e "nem" para baixo. O inglês usa even para os dois, com um not na frente para descer: not even.
+
+Sozinho, even não junta frases. Ele precisa de um conector ao lado: even though para o fato, even if para a hipótese.
+= even Jim laughed | algo ou alguém surpreende | Colado ao que surpreende. | {Even} my grandma skis. | Até minha avó esquia. | He wears shorts, {even} in winter.
+= he can't even boil water | nem o mínimo acontece | No meio, depois do auxiliar. | They {didn't even} say hello. | Nem disseram oi. | I {don't even} know her.
+= even colder, even more expensive | algo já era assim, e o outro é mais ainda | Antes do comparativo. | Today is {even worse}. | Hoje está pior ainda. | It's {even bigger} than I thought.
+= even though it was true | contrasto com um fato | É o although com mais força. | {Even though} he's rich, he never pays. | Mesmo sendo rico, ele nunca paga. | I went, {even though} I was sick.
+= even if it rains | contrasto com uma possibilidade | Pode acontecer ou não, e nada muda. | I'll go {even if} you don't. | Vou mesmo que você não vá. | {Even if} I knew, I wouldn't say.
+? Por que Even he was tired, he went on está errado? || Even só dá destaque. Para ligar duas frases falta o conector: even though he was tired.
+? Even though ou even if? || Aconteceu mesmo? Even though it rained. Não se sabe ou não aconteceu? Even if it rains.
+? Even he was tired pode existir? || Pode, com outro sentido e sem segunda frase: até ele estava cansado, ele, que nunca se cansa.
+! Até, nem, ainda mais: even. Mesmo sendo: even though. Mesmo que: even if.

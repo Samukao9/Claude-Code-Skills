@@ -100,6 +100,24 @@ What happens to people who never change their minds? And to those who always do?
 ? [Corrija] I have a neighbor which he plays the drums, and that he plays is terrible. => I have a neighbor who plays the drums, and what he plays is terrible. | I have a neighbor that plays the drums, and what he plays is terrible.
 open: You find a path that isn't on any map. Who made it? Give three theories, each about a person who had a different reason.
 
+~covers
+int 90A | who para pessoas; a oração logo depois do nome | t1 t3 form w1 x3
+int 90B | that e which para coisas | t1 form w2 x2 usuk
+int 90C | who e that no lugar de he, she, it | t2 q1 x1
+int 90D | what: a coisa que | t4 form w3 q3
+
+~why
+Você tem duas frases sobre a mesma pessoa: I met a man. He sells ladders. Para juntar, who tira o he da cadeira e se senta no lugar dele: a man who sells ladders. A cadeira é uma só. Quem deixa o he ali põe dois na mesma cadeira.
+
+O português usa "que" para tudo. O inglês pergunta antes: é gente ou é coisa? Gente, who. Coisa, that ou which. E sempre logo depois do nome, para não restar dúvida sobre quem é descrito.
+= the woman who lives next door | digo de que pessoa estou falando | That também se ouve na fala. | I know a guy {who fixes} skis. | Conheço um cara que conserta esquis. | {People who smoke} can sit outside.
+= the bus that goes to the airport | digo de que coisa estou falando | That é o mais comum. Which cabe também. | We need a door {that locks}. | Precisamos de uma porta que tranque. | The keys {that were} here are gone.
+= what happened, what she said | digo "a coisa que" numa palavra | What já inclui o nome, então nenhum nome vem antes. | {What you need} is sleep. | O que você precisa é de sono. | I heard {what he said}.
+? Por que the man who he lives next door está errado? || Who já é o he. É o mesmo homem, com outra roupa, e não pode aparecer duas vezes.
+? People who live, a man who lives: quem decide o -s? || O nome antes do who. Who não tem número, só repete o que recebeu.
+? Quando uso what e quando uso that? || Olhe para trás. Se há um nome ou everything antes, that: everything that happened. Se não há nada, what: what happened.
+! Gente: who. Coisa: that. "O que", sem nome antes: what.
+
 # b091 | B1 | The sign we found
 refs: int 91
 pt: quando dá para tirar o that
@@ -201,6 +219,25 @@ Describe the place you're sitting in through things you can't see from here.
 ? [Diga em inglês] O trabalho que ela quer é em Chicago. => The job she wants is in Chicago. | The job that she wants is in Chicago.
 ? [Corrija] The movie what we saw it was long, and the man I was sitting next was asleep. => The movie we saw was long, and the man I was sitting next to was asleep. | The movie that we saw was long, and the man I was sitting next to was asleep.
 open: Tell a love story using only things: the umbrella she lent him, the bus they missed, the soup neither of them liked.
+
+~covers
+int 91A | who e that como sujeito ficam | t2 w1
+int 91B | como objeto podem cair | t1 t3 form w2 x1 x3
+int 91C | a preposição no fim | t4 form w3
+int 91D | everything they said, what they said | t5 w4 x2
+
+~why
+O inglês só deixa cair o que não faz falta. Em the man I met, a palavra I logo depois de man avisa: começou outra frase, e nela o homem é quem recebe. O that não acrescenta nada. Já em the man that called, se você o tira, sobra the man called, uma frase completa que diz outra coisa.
+
+O teste cabe numa pergunta: depois do nome vem uma pessoa ou vem um verbo? Se vem uma pessoa, pode cortar. Se vem um verbo, deixe.
+= the man that called, the keys that were here | depois do nome vem um verbo | Who e that são o sujeito, e ficam. | The guy {who called} is outside. | O cara que ligou está lá fora. | It's the bus {that goes} downtown.
+= the man I met, the car we rented | depois do nome vem uma pessoa | A conversa corta quase sempre. | This is the jacket {I bought}. | Esta é a jaqueta que comprei. | Everyone {she knows} skis.
+= the people we work with | o verbo tem uma preposição | Ela fica no fim, no lugar de sempre. | The bed {I slept in} was hard. | A cama em que dormi era dura. | Is that the guy {you told me about}?
+= everything he said, all I know, the only thing I need | o antecedente é all, everything ou the only | That ou nada, nunca what. | {All I have} is ten dollars. | Tudo que tenho são dez dólares. | {Nothing they do} works.
+? Por que the book that I bought it está errado? || That já é o livro. O it repetiria a mesma coisa no fim da frase. O português também não diz "o livro que eu comprei ele".
+? Por que a preposição não some junto? || Porque pertence ao verbo: sleep in, work with, talk about. Sem ela o sentido muda ou se perde.
+? Cortar o that é preguiça? || É o normal na conversa e aceito na escrita. Em frases longas, mantê-lo ajuda o leitor.
+! Depois do nome vem verbo? Fica. Vem pessoa? Pode cair.
 
 # b092 | B1 | The man whose thumb is in the picture
 refs: int 92
@@ -305,6 +342,25 @@ What was the day your life changed? Would you have known it by the weather?
 ? [Corrija] The reason because I came is to meet the author that his books changed my life. => The reason I came is to meet the author whose books changed my life. | The reason why I came is to meet the author whose books changed my life. | The reason that I came is to meet the author whose books changed my life.
 open: Introduce five people at a funeral to someone who never met the dead man. Use whose for each. By the fifth, we should know him.
 
+~covers
+int 92A | whose: cujo | t1 t2 form w1 x1
+int 92B | whom depois de preposição | t5 form w4 usuk
+int 92C | where para lugares | t3 form w2 x2
+int 92D | the day, the time, the reason | t4 form w3 x3
+
+~why
+Whose junta duas frases em que a segunda começa por his, her ou their. I met a man. His wife is a judge. O his se transforma em whose: a man whose wife is a judge. O português tem "cujo", bonito e quase sem uso, e no lugar dele se diz "que a mulher dele é". Essa tradução não funciona em inglês.
+
+Where faz com o lugar o que who faz com a pessoa. Ele já contém o "em": the hotel where we stayed é o hotel no qual ficamos.
+= a man whose wife is a judge | a segunda ideia fala de algo que pertence à pessoa | Depois de whose vem um nome, sem artigo. | That's the kid {whose bike} was stolen. | Esse é o menino que teve a bicicleta roubada. | I know a girl {whose name} is April.
+= the town where I grew up | falo do lugar em que algo acontece | Pode ser trocado por that e uma preposição no fim. | This is the spot {where he fell}. | Foi neste lugar que ele caiu. | Is there a place {where we can} eat?
+= the day we met, the reason I called | falo de dia, ano, vez ou motivo | O that ou o why podem ficar, e quase sempre caem. | That was the year {I moved} here. | Foi o ano em que me mudei para cá. | {The last time} I saw her, she was fine.
+= the person to whom I spoke | escrevo num tom formal | Depois da preposição só cabe whom. Na conversa, the person I spoke to. | {To whom} it may concern: | A quem possa interessar: | friends {with whom} I grew up
+? Whose ou who's? || Who's é who is ou who has. Troque por his: se a frase funciona, é whose.
+? Por que the hotel where we stayed in está errado? || O in já mora dentro do where. Ou where we stayed, ou that we stayed in.
+? Por que the reason because não se diz? || Reason já é o motivo, e because diria o motivo de novo. The reason I'm late is the snow.
+! His vira whose. There vira where. Cada um já leva o que substitui.
+
 # b093 | B2 | Joan, who hated surprises
 refs: int 93
 pt: informação extra, com vírgulas
@@ -403,6 +459,23 @@ Meanwhile, what would they put between yours?
 ? [Diga em inglês] O Walt, que tem 68 anos, nunca esquiou. => Walt, who is 68, has never skied. | Walt, who is sixty-eight, has never skied. | Walt, who is 68 years old, has never skied. | Walt, who is sixty-eight years old, has never skied.
 ? [Corrija] My father, that he is a cook, was born in Rio, that is a beautiful city. => My father, who is a cook, was born in Rio, which is a beautiful city.
 open: Write the back cover of a novel in four sentences. Everything the publisher wants to hide should be between commas.
+
+~covers
+int 93A | a oração que identifica e a que acrescenta | t1 t3 t5 form w1 w2
+int 93B | sem that e sem cortes entre vírgulas | t2 form w2 x1 x2
+int 93C | whose e where nos dois tipos | t4 w3 x3
+
+~why
+As vírgulas funcionam como parênteses. O que está dentro delas é um comentário, e a frase viveria sem ele. My brother, who lives in Ohio, is an architect: tenho um irmão só, e aproveito para contar onde mora. Sem vírgulas, a oração escolhe um entre vários: my brother who lives in Ohio, e não o outro.
+
+That fica fora dos parênteses porque o seu trabalho é escolher, apontar qual. Para comentar, who e which.
+= the woman who lives next door is a doctor | sem a oração, ninguém saberia quem é | Sem vírgula, sem pausa. | {The bus that goes} downtown is late. | O ônibus que vai para o centro está atrasado. | Is this the hotel {you told me about}?
+= Joan, who hated surprises, left early | já se sabe quem é, e acrescento algo | Vírgula dos dois lados, voz mais baixa. Só who e which. | Walt, {who is eighty}, skis every day. | O Walt, que tem oitenta anos, esquia todo dia. | We ate at Lou's, {which was full}.
+= Lisa, whose car had broken down; Paris, where we met | acrescento algo sobre posse ou lugar | Whose e where aceitam as vírgulas. | We went back to Madison, {where} she was born. | Voltamos a Madison, onde ela nasceu. | Tyler, {whose dog} bit me, apologized.
+? Como sei se preciso de vírgula? || Tire a oração. Se o ouvinte ainda sabe de quem se fala, era comentário, com vírgulas. Nome próprio quase sempre pede vírgula, porque já identifica.
+? Por que Lake Michigan, that is huge está errado? || That serve para escolher, e só existe um Lake Michigan. Não há o que escolher: which is huge.
+? Por que ali não posso cortar o who, como em the man I met? || O corte funciona quando as duas partes formam um bloco. As vírgulas separam os blocos, e o comentário precisa de uma porta de entrada.
+! Escolhe qual: sem vírgula, that serve. Comenta: com vírgula, só who e which.
 
 # b094 | B2 | Thirty-one turns, none of which is steep
 refs: int 94
@@ -507,6 +580,24 @@ Tell a story in which every sentence ends with a comment: which was strange, whi
 ? [Corrija] We had fifty guests, most of them didn't know us, what was a relief. => We had fifty guests, most of whom didn't know us, which was a relief.
 open: Describe a collection (keys, letters, enemies) in seven sentences. Count, divide, comment. In the last one, tell us which piece is missing.
 
+~covers
+int 94A | to whom, without which; a preposição no fim | t4 form w3 x3
+int 94B | all of whom, most of which | t1 t2 form w1 w2 x1
+int 94C | which: a frase inteira | t3 form w4 x2
+
+~why
+Aqui a oração faz conta. I have two keys. Neither of them works. Para unir as duas, o them se transforma em which, e o resto fica como estava: two keys, neither of which works. Com pessoas, them vira whom. Trocar a palavra e pôr uma vírgula é tudo o que muda.
+
+O which que vem depois de uma vírgula tem um segundo emprego. Ele engole a frase inteira: He never says thank you, which makes me angry. O que me irrita é o fato, não uma palavra.
+= three sons, all of whom ski | acrescento uma quantidade sobre pessoas | All, most, many, some, one, two, none, both, neither, e depois of whom. | We hired six people, {two of whom} quit. | Contratamos seis pessoas, das quais duas saíram. | She has friends, {many of whom} I know.
+= ten eggs, most of which were broken | acrescento uma quantidade sobre coisas | A mesma construção com which. | I tried four keys, {none of which} worked. | Testei quatro chaves, e nenhuma funcionou. | They have two cars, {one of which} is mine.
+= the map without which we'd be lost | escrevo com a preposição na frente | Tom formal. Falando, ela volta para o fim. | the day {on which} it began | o dia em que começou | the friend {with whom} I live
+= it snowed all night, which helped | comento a frase inteira | Which, com vírgula antes. Em português: "o que". | She passed, {which} surprised everybody. | Ela passou, o que surpreendeu todo mundo. | It's free, {which} is nice.
+? Por que what makes me angry está errado ali? || What quer dizer "a coisa que" e abre uma ideia nova. Para apontar o que acabou de ser dito, o inglês usa which.
+? Por que with who I spoke está errado, se who I spoke with está certo? || Colado depois da preposição, o who vira whom. Longe dela, na frente da oração, a fala aceita who.
+? Preciso usar of whom na conversa? || Não. Duas frases resolvem: She has two cats. Both of them are blind. A forma unida é para escrever.
+! Them vira whom ou which. A frase inteira vira which.
+
 # b095 | B2 | A box buried under the sign
 refs: int 95
 pt: "o homem sentado ali", "a caixa enterrada aqui"
@@ -609,3 +700,21 @@ If there were a box buried with your name on it, what would be written on the li
 ? [Diga em inglês] A mulher deitada no chão está rindo. => The woman lying on the floor is laughing.
 ? [Corrija] There's a car park in front of the house painting green, and two children sat on it. => There's a car parked in front of the house painted green, and two children sitting on it. | There's a car parked in front of the house painted green and two children sitting on it. | There's a car parked in front of the green house, and two children sitting on it.
 open: A box opened after a hundred years. List what's in it: things wrapped, folded, broken, signed; somebody smiling in a photograph. Then say who buried it, and for whom.
+
+~covers
+int 95A | a woman talking to Tom | t1 t3 form w1 w2 x1 x2
+int 95B | a boy injured in the accident | t2 form w3 x3
+int 95C | there's somebody waiting; nothing left | t4 w4
+
+~why
+O inglês gosta de podar. The man who is waiting outside perde who is, e o que sobra basta: the man waiting outside. O português poda igual com o gerúndio, "o homem esperando lá fora", e com o particípio, "a caixa enterrada no quintal".
+
+A terminação que fica conta a história. -ing: a pessoa está fazendo. -ed: fizeram com ela. A woman driving a truck dirige. A truck driven by a woman é dirigido.
+= the man waiting outside | alguém está fazendo algo no momento | O who is caiu. | Who's the kid {crying}? | Quem é a criança chorando? | I know the woman {talking} to Dev.
+= a path leading to the lake, a sign saying "Closed" | uma coisa faz isso sempre | Aqui não há movimento, e o -ing só descreve. | We got a letter {saying} no. | Recebemos uma carta dizendo que não. | a window {facing} the park
+= a box buried in 1988, the people invited | a ação caiu sobre a pessoa ou a coisa | Particípio, com sentido passivo. | The money {stolen} was never found. | O dinheiro roubado nunca foi achado. | a cabin {built} by hand
+= there's somebody coming, there's nothing left | mostro uma cena com there | Left quer dizer "que sobrou". | {There was} a car {parked} outside. | Tinha um carro estacionado lá fora. | {Is there} anyone {waiting}?
+? Por que The man talks to Grace is my uncle está errado? || Há dois verbos principais disputando a frase, talks e is. O que descreve precisa se encolher: talking.
+? Injured ou injuring? || Pergunte quem sofreu. The woman injured in the race se machucou. The woman injuring machucaria outros.
+? Todo who pode ser podado assim? || Só quando ele é o sujeito. The man I met já está podado de outro jeito, sem who e sem -ing.
+! Faz: -ing. Sofreu: particípio.
