@@ -1,0 +1,590 @@
+@ Questions | Perguntas
+
+# g043 | A2 | is it? have you? do they?
+refs: ess 43; bas 42; int 47
+pt: fazer perguntas em qualquer tempo
+goal: Build any question quickly, in any tense, with or without a question word.
+scene: You have ninety seconds with a famous skier. No time to stop and think.
+
+~teach
+All questions follow the same map: question word + helper + person + verb. || Guarde a ordem: palavra, ajudante, pessoa, verbo. Ela resolve quase tudo.
+? [Ponha em ordem] did / why / you / start / skiing => Why did you start skiing? || Palavra, ajudante, pessoa, verbo. || Why + did + you + start.
+If the sentence has a helper (is, have, can, will), move it. If it doesn't, add do, does or did. || Tem ajudante? Ele anda. Não tem? Chame do.
+? [Faça a pergunta] She can speak German. => Can she speak German? || Já existe um ajudante. || Can she speak...?
+Long subjects go in the same place: "Is the woman in the red jacket your coach?" || O sujeito pode ser comprido. O ajudante pula por cima dele inteiro.
+? [Faça a pergunta] The people at the hotel were friendly. => Were the people at the hotel friendly? || O sujeito é "the people at the hotel". || Were + sujeito inteiro + adjetivo.
+Negative questions show surprise: "Don't you like it?" "Aren't you cold?" || "Você não está com frio?": surpresa, ou convite a concordar.
+? You see a man in a T-shirt in the snow. You say: :: Aren't you cold? | Are you not a cold? | You no cold? || Pergunta de surpresa. || Aren't you cold?
+
+~form
+question word | helper | person | verb
+Where | {are} | they | going?
+How long | {have} | you | been here?
+What | {will} | she | say?
+Why | {did} | he | leave?
+
+~watch
+Why you didn't call me? => Why didn't you call me? :: Didn't vem antes de you.
+What time the train leaves? => What time does the train leave? :: Falta o ajudante does.
+Is coming your sister? => Is your sister coming? :: Is + sujeito + coming.
+
+~usuk
+In both countries, friends drop words in fast speech: "You coming?" "Want some?" Understand them. In an interview, use the full question.
+
+~say
+{Have you} always {been} this fast? | Você sempre foi tão rápida assim?
+{Isn't it} dangerous to train alone? | Não é perigoso treinar sozinha?
+{What would you} tell a beginner? | O que você diria a um iniciante?
+{Are the people} in your team your friends too? | As pessoas do seu time também são suas amigas?
+{When did you} last {cry}? | Quando foi a última vez que você chorou?
+{Who will} pay for this if the plan {doesn't work}? | Quem vai pagar por isso se o plano não funcionar?
+
+~words
+beginner | noun | a person who is starting to learn something | iniciante | Is this class for {beginners}? | beginner's luck = sorte de principiante
+coach | noun | a person who trains a team | treinador | Who is your {coach}? | coach (verb); em avião, coach = classe econômica
+dangerous | adjective | that can hurt you | perigoso | Isn't it {dangerous}? | danger (noun)
+interview | noun | a meeting with questions | entrevista | I have an {interview} at ten. | interview (verb); interviewer, interviewee
+advice | noun | an opinion about what to do | conselho | Do you have any {advice} for me? | incontável
+train | verb | to practice for a sport; to teach a job | treinar | How often do you {train}? | training (noun)
+
+~talk Ninety seconds
+Dev: Hi! How long have you been skiing?
+Skier: Since I was three.
+Dev: Were you ever afraid?
+Skier: Every single day. Aren't you afraid of anything?
+Dev: Interviews. What do you do when you're scared?
+Skier: I ask myself a question: what's the worst thing that can happen?
+Dev: And what's the answer?
+Skier: Usually a hospital. What's yours?
+Dev: Usually "We'll call you."
+? How long has she been skiing? => Since she was three. | Since she was 3.
+? What does Dev fear? :: job interviews | hospitals | skiing
+? Why is "We'll call you" the worst thing for Dev? :: It usually means "no". | He doesn't have a phone. | He hates phone calls.
+
+~read The girl with a hundred questions
+Mia is six, and she never walks. She floats behind you and asks. "Why is snow white? Does the moon follow our car? Have you ever eaten a crayon? What will happen if I don't blink?" Her father is a quiet man. "How do you answer all of them?" I asked him. "I don't," he said. "I ask her one back." Then he turned to her. "Mia, what do you think is under the snow?" She stopped. She was silent for eleven minutes. "Summer," she said at last.
+? How does the father deal with the questions? :: He asks her a question. | He answers all of them. | He walks away.
+? What is under the snow, according to Mia? => Summer. | The summer.
+? [Faça a pergunta] The moon follows our car. => Does the moon follow our car?
+
+~sound
+use: falling, rising
+words: why, who, when, ever
+line: Why did you start? Were you ever afraid?
+
+~role
+you: a student journalist with very little time
+they: a famous athlete who is tired of boring questions
+goal: Ask at least eight questions in five different tenses, and follow up on one answer.
+twist: The athlete says, "Ask me something nobody has ever asked."
+> Hi. You have ninety seconds. Go.
+> I've answered that a thousand times. What else?
+> Hmm. Ask me something nobody has ever asked me.
+
+~write
+Write ten questions for a person you would love to interview.
+- at least five different tenses or helpers
+- two negative questions
+- an order that goes from easy to deep
+
+~think
+Turn on the news in your head. What questions should the reporter ask, but doesn't?
+Which question do you hate? Why do people ask it?
+
+~test
+? [Faça a pergunta] They have finished the report. => Have they finished the report?
+? [Ponha em ordem] the / in / is / the / kitchen / man / your / uncle => Is the man in the kitchen your uncle?
+? [Diga em inglês] Por que você não me contou? => Why didn't you tell me?
+? [Corrija] How much costs this jacket? => How much does this jacket cost? | How much is this jacket?
+open: You find a stranger sleeping on your couch. Ask everything you need to know, politely and in the right order.
+
+# g044 | A2 | Who saw you? Who did you see?
+refs: ess 44; bas 43; int 47
+pt: quem fez, quem recebeu
+goal: Ask about the person who did something and the person who received the action.
+scene: Somebody kissed somebody at the Christmas party. The whole shop is investigating.
+
+~teach
+"Who" as subject: the person who does it. No do, no did: "Who called you?" || Who = quem fez. A frase fica na ordem normal, só troca o nome por who.
+? Who __ this mess? :: made | did make | did made || Você pergunta por quem fez. || Who made...? Sem did.
+"Who" as object: the person who receives it. Use the helper: "Who did you call?" || Who = a quem. Já existe outro sujeito (you), então precisa de did.
+? [Faça a pergunta] Lucia invited somebody. (who) => Who did Lucia invite? || Lucia é o sujeito. Quem ela convidou? || Who did Lucia invite?
+Look at the answer to choose. "Tyler called Maya." "Who called Maya?" Tyler. "Who did Tyler call?" Maya. || Mesma frase, duas perguntas.
+? "Grace met the president." Which question has the answer "Grace"? :: Who met the president? | Who did Grace meet? | Who did meet Grace? || A resposta é quem fez. || Who met...?
+The same works with "what": "What happened?" "What broke the window?" "What did you break?" || What como sujeito também dispensa did.
+? What {happened} to your car? (happen) || What é o sujeito. || What happened?
+
+~form
+asking about | question | answer
+the subject | {Who saw} you? | Maya saw me.
+the object | {Who did you see}? | I saw Maya.
+
+~watch
+Who did take my pen? => Who took my pen? :: Who é o sujeito: sem did.
+Who you met at the party? => Who did you meet at the party? :: O sujeito é you: did you meet.
+What did happen after that? => What happened after that? :: What como sujeito: what happened.
+
+~usuk
+"Whom" is very formal in both countries: "Whom did you see?" In real life everybody says "Who did you see?"
+
+~say
+{Who told} you that? | Quem te disse isso?
+{Who did you tell}? | Para quem você contou?
+{Who wants} the last piece? | Quem quer o último pedaço?
+{What made} you change your mind? | O que fez você mudar de ideia?
+{How many people know} about this? | Quantas pessoas sabem disso?
+{Who pays} when a bank fails, and {who does} the government {protect}? | Quem paga quando um banco quebra, e quem o governo protege?
+
+~words
+kiss | verb | to touch with your lips | beijar | Who {kissed} the snowman? | a kiss (noun)
+invite | verb | to ask someone to come | convidar | Who did you {invite}? | an invitation = um convite
+secret | noun | something you don't tell people | segredo | Who can keep a {secret}? | keep a secret; in secret
+gossip | noun | talk about other people's lives | fofoca | I love {gossip}. | gossip (verb); a gossip = fofoqueiro
+win | verb | to be the best in a game | ganhar, vencer | Who {won}? | win, won, won; win a prize, beat a person
+steal | verb | to take what isn't yours | roubar | Who {stole} my chair? | steal something; rob someone
+
+~talk The investigation
+Grace: Who kissed Tyler?
+Tyler: Nobody kissed me!
+Grace: Then who left red lipstick on your face?
+Tyler: I don't know. I was the elf. A lot of people hug the elf.
+Grace: Who did you dance with?
+Tyler: Your grandmother.
+Grace: Who else saw this?
+Tyler: Everybody saw it. She's a great dancer.
+Grace: Tyler. What color is my grandmother's lipstick?
+? Who did Tyler dance with? => Grace's grandmother. | With Grace's grandmother. | Her grandmother. | He danced with Grace's grandmother.
+? Who probably kissed Tyler? :: Grace's grandmother | Grace | the elf
+? "Everybody saw it." Which question does this answer? :: Who saw it? | Who did you see? | Who did see it?
+
+~read Who called whom?
+At 6:01 Dev's phone rang. It was his mother. She had called because his aunt had called her. His aunt had called because a neighbor had seen him on television. "Who saw me?" "Mrs. Pike." "Who did she tell?" "Everyone." "What was I doing?" "Falling, dear. In the background. Behind the weather man." So who made Dev famous? Nobody. The wind did. It pushed a woman, the woman pushed a tree, and the tree said hello to Dev.
+? Who saw Dev on television? => Mrs. Pike. | A neighbor. | Mrs. Pike did. | The neighbor.
+? What was Dev doing? :: falling | dancing | talking to the weather man
+? Who told Dev the news? :: his mother | his aunt | the weather man
+
+~sound
+use: h, reductions
+words: who, how, whose, he
+line: Who did he see, and who saw him?
+
+~role
+you: a detective at a party
+they: a guest who knows everything but answers only exact questions
+goal: Discover who took the cake, who saw it and who helped, asking about subjects and objects.
+twist: The guest says the thief is somebody you like.
+> Ask me anything, detective. But ask carefully.
+> Yes, I saw someone. You didn't ask who.
+> Are you sure you want to know? You're not going to like the answer.
+
+~write
+Write a mystery in the form of an interview.
+- five questions with "who" or "what" as the subject
+- five questions with do or did
+- an answer that changes everything
+
+~think
+Choose a famous event. Ask who did it, who saw it, who it helped and who it hurt.
+Who taught you the most important thing you know? What was it?
+
+~test
+? Who __ you to drive? :: taught | did teach | did taught
+? [Diga em inglês] Quem você viu ontem? => Who did you see yesterday?
+? [Diga em inglês] Quem viu você ontem? => Who saw you yesterday?
+? [Corrija] What did make you laugh? => What made you laugh?
+open: Your team won or lost something important. Interview the witnesses: who did what, who helped whom, what happened first.
+
+# g045 | A2 | Who is she talking to? What is it like?
+refs: ess 45; bas 44; int 47
+pt: a preposição no fim da pergunta
+goal: Ask questions that end in a preposition and ask for descriptions with "like".
+scene: Lucia has a new friend, and Dev wants the full report.
+
+~teach
+In English the little word stays at the end: "Who are you talking to?" "Where are you from?" || Em português ela vai na frente: "com quem", "de onde". Em inglês fica no fim.
+? [Ponha em ordem] waiting / who / for / you / are => Who are you waiting for? || A preposição fica no fim. || Who are you waiting for?
+Don't leave it out: "What are you looking at?" is not "What are you looking?" || Se o verbo pede preposição, ela aparece na pergunta também.
+? What are you thinking __? :: about | on | nothing || Think... || Think about: What are you thinking about?
+"What is it like?" asks for a description. The answer is an adjective or details. || "Como é?" Nada a ver com gostar.
+? "What's your boss like?" "__" :: She's strict but fair. | She likes coffee. | Yes, I like her. || É descrição, não gosto. || What's she like? pede descrição.
+"How is she?" asks about health or mood; "What does she look like?" asks about the body and face. || Três perguntas: como ela é, como ela está, como é a aparência dela.
+? You want to recognize a stranger at the airport. You ask: :: What does he look like? | What is he like? | How is he? || Aparência física. || What does he look like?
+
+~form
+statement | question
+She's talking {to} someone. | Who is she talking {to}?
+It's {from} Peru. | Where is it {from}?
+It is ... | What is it {like}?
+
+~watch
+From where are you? => Where are you from? :: From no fim.
+How is your new house? It's big and old. => What's your new house like? It's big and old. | What is your new house like? It's big and old. :: Para descrição, what... like.
+Who are you waiting? => Who are you waiting for? :: Wait pede for.
+
+~usuk
+At school some people learned that a sentence can't end in a preposition. It isn't true in modern English, on either side of the ocean.
+
+~say
+Who's this gift {for}? | Para quem é este presente?
+What are you so afraid {of}? | Do que você tem tanto medo?
+What's it {like} to live there? | Como é morar lá?
+Which team do you play {for}? | Em que time você joga?
+What does this button {do}, and what's that noise {like}? | O que este botão faz, e como é esse barulho?
+Who does this company really belong {to}? | A quem esta empresa pertence de verdade?
+
+~words
+belong | verb | to be somebody's property | pertencer | Who does it {belong} to? | belong to
+strict | adjective | wanting people to follow the rules | rigoroso | What's she like? Is she {strict}? | strict with
+friendly | adjective | kind and pleasant | simpático | He's very {friendly}. | é adjetivo, mesmo com -ly
+kind | noun | a type of something | tipo | What {kind} of music is it? | adjetivo kind = gentil
+look for | phrasal verb | to try to find | procurar | What are you {looking for}? | look at = olhar para; look after = cuidar de
+nervous | adjective | worried or afraid | nervoso, ansioso | What are you {nervous} about? | angry é "bravo"; nervous é ansioso
+
+~talk The full report
+Dev: So who were you having coffee with?
+Lucia: A friend.
+Dev: Where's he from?
+Lucia: Iowa.
+Dev: What's he like?
+Lucia: Quiet. Kind. A bit strange.
+Dev: What does he look like?
+Lucia: Tall, with a beard.
+Dev: What did you talk about?
+Lucia: Cows, mostly.
+Dev: Cows? What's there to say about cows?
+Lucia: A lot, Dev. What are you smiling about?
+? What did Lucia and her friend mostly talk about? => Cows. | About cows. | They talked about cows.
+? "What's he like?" Which answer fits? :: Quiet and kind. | Tall, with a beard. | He likes cows.
+? Why is Dev smiling? :: He thinks Lucia likes the man. | He loves cows. | He is from Iowa.
+
+~read What is it like?
+"What is it like, being blind?" the boy asked. His mother turned red. The man smiled. "What is it like, being able to see?" he said. The boy thought for a long time. "It's like... when you look at something, you don't have to touch it." "Ah," said the man. "Then being blind is like the opposite. I have to go near people to know what they're like. Yours is a good face, I think. What's your mother looking at?" "At me," said the boy. "Angry?" "No. Not anymore."
+? How does the man feel about the question? :: He isn't offended. | He is angry. | He doesn't understand.
+? How does the mother change? :: She is embarrassed and then she relaxes. | She gets angrier. | She leaves.
+? What is she looking {at}? Her son. (preposition)
+
+~sound
+use: thought-groups, linking
+words: like, for, about, from
+line: What's it like, and who's it for?
+
+~role
+you: a curious friend
+they: a person who has just come back from a first date and gives no details
+goal: Ask who, where, what about, what like, what for, until you have the whole picture.
+twist: The date was with somebody you know very well.
+> It was fine. Nothing special.
+> We talked. We ate. That's it.
+> Okay, there's one thing I didn't tell you. You know the person.
+
+~write
+You're going to live with a host family. Write an email to a student who lived there last year.
+- four questions that end in a preposition
+- three questions with "like"
+- one question you're a little embarrassed to ask
+
+~think
+What is it like to be the oldest or the youngest child? Describe it from the inside.
+Describe your city to somebody who has never seen a city.
+
+~test
+? [Faça a pergunta] He's afraid of something. (what) => What is he afraid of?
+? "What's the weather __ in Lima in July?" "Gray." :: like | how | as
+? [Diga em inglês] Com quem você mora? => Who do you live with?
+? [Corrija] What are you listening? => What are you listening to?
+open: A friend has just moved to another planet. Call and ask what everything is like there, who lives there, what people talk about and what they're afraid of.
+
+# g046 | A2 | what, which, how
+refs: ess 46; bas 45; int 47
+pt: que, qual, como, quão
+goal: Ask for exact information: which one, how tall, how often, what kind.
+scene: Fitting skis is a science: height, weight, age, level. You need numbers.
+
+~teach
+"What" + noun asks with open possibilities; "which" + noun asks about a small, known group. || Which = qual destes. What = que, qual, sem lista.
+? We have red and blue. __ color do you want? :: Which | How | Who || O grupo é conhecido: duas cores. || Which color...?
+"Which one" and "which of these" avoid repeating the noun. || Qual deles? = Which one?
+? These are both good. {Which one} is cheaper? (which / one) || Qual (deles)? || Which one...?
+"How" + adjective or adverb asks for a measure: how old, how tall, how far, how often, how fast. || How + adjetivo substitui "qual é a altura", "qual é a distância".
+? [Faça a pergunta] The mountain is 1,200 feet high. => How high is the mountain? || How + o adjetivo da frase. || How high is it?
+"What kind of", "what size", "what color", "what time": fixed pairs. || O substantivo vem colado em what.
+? [Diga em inglês] Que tipo de música você ouve? => What kind of music do you listen to? | What type of music do you listen to? | What kind of music do you like to listen to? || Listen pede uma preposição no fim. || What kind of music do you listen to?
+
+~form
+question | asks about
+{How tall} are you? | height
+{How far} is it? | distance
+{How often} do you ski? | frequency
+{Which} boot hurts? | one of two
+
+~watch
+How is your height? => How tall are you? | What is your height? | What's your height? :: Altura de pessoa: how tall.
+What of these is yours? => Which of these is yours? | Which one of these is yours? :: Grupo conhecido: which.
+How many years has your car? => How old is your car? :: Idade, até de coisas: how old.
+
+~usuk
+Americans give height in feet and inches ("I'm five ten") and weight in pounds. Boots in the shop use centimeters, so you'll need both.
+
+~say
+{How tall} are you, and {how much} do you weigh? | Quanto você mede e quanto pesa?
+{Which way} is the parking lot? | Para que lado fica o estacionamento?
+{How often} does the bus run? | De quanto em quanto tempo passa o ônibus?
+{What size} do you wear? | Que tamanho você usa?
+{How long} is the green run? | Que comprimento tem a pista verde?
+{How well} do you know this person, and {how much} did you lend him? | Até que ponto você conhece essa pessoa, e quanto emprestou para ela?
+
+~words
+weigh | verb | to have a weight | pesar | How much do you {weigh}? | weight (noun); GH mudo; rima com way
+height | noun | how tall someone is | altura | What's your {height}? | rima com night
+thick | adjective | not thin | grosso, espesso | How {thick} is the ice? | thick socks; opposite: thin
+wide | adjective | big from one side to the other | largo | How {wide} is your foot? | width (noun); opposite: narrow
+deep | adjective | going far down | fundo, profundo | How {deep} is the snow? | deep sleep, deep question
+pound | noun | a unit of weight, about half a kilo | libra (peso) | I weigh a hundred and fifty {pounds}. | escreve-se lb ou lbs
+
+~talk The science of skis
+Lucia: How tall are you?
+Guest: Five nine. In the morning, five ten.
+Lucia: How much do you weigh?
+Guest: How badly do you need to know?
+Lucia: It's for the bindings. They have to open when you fall.
+Guest: One ninety. Fine. Two hundred.
+Lucia: Thank you. How often do you ski?
+Guest: Every year. In my dreams.
+Lucia: And which is your stronger leg?
+Guest: Which one falls last?
+? Why does Lucia need his weight? :: for his safety | for the price | for a race
+? How much does he really weigh? => Two hundred pounds. | Two hundred. | 200 pounds. | 200. | He weighs two hundred pounds.
+? How often has he probably skied? :: almost never | every weekend | every day
+
+~read Numbers
+How far is it from here to the moon? About 240,000 miles. How deep is the ocean? Almost seven miles, at one dark point near Guam. How fast does hair grow? Half an inch a month. We love questions with numbers because they have an end. But which of these do you ask at three in the morning? None. At three in the morning you ask, "How well am I doing? How long will this last? Which door was the right one?" and no one has ever measured that.
+? Why do we like questions with numbers? :: They have a clear answer. | They are difficult. | They are about the moon.
+? What kind of questions do people ask at night? :: questions without exact answers | questions about hair | questions about the ocean
+? [Faça a pergunta] The lake is thirty feet deep. => How deep is the lake?
+
+~sound
+use: w, silent-letters
+words: which, weigh, height, what
+line: Which way is it, and how much does it weigh?
+
+~role
+you: a boot and ski fitter
+they: a customer who avoids numbers
+goal: Find out height, weight, foot size, level and experience with good questions, without offending anyone.
+twist: The customer's answers don't match reality.
+> I need skis. Nothing too fast. Nothing too slow.
+> Why do you need to know that? Is it going on the internet?
+> I'm an expert! Well, I watched an expert once.
+
+~write
+Write the questions for an online form that finds the perfect pet, job or city for someone.
+- three with how + adjective or adverb
+- three with which and a list of options
+- two with what kind of
+
+~think
+Describe your room with numbers: how wide, how high, how many, how old.
+Which is more difficult: speaking or listening? How much more? Why?
+
+~test
+? "__ do you go to the gym?" "Twice a week." :: How often | How long | How many
+? [Diga em inglês] Qual dessas malas é a sua? => Which of these suitcases is yours? | Which one of these suitcases is yours? | Which of those suitcases is yours? | Which suitcase is yours? | Which of these bags is yours?
+? [Corrija] How long is from here to the station? => How far is it from here to the station? | How far is it from here to the station?
+? {How fast} can this car go? A hundred and twenty. (how / fast)
+open: You want to buy a used car from a stranger. Ask everything: how old, how far, which, what kind, how often. Then decide.
+
+# g047 | A2 | How long does it take?
+refs: ess 47; bas 46; int 47
+pt: quanto tempo leva
+goal: Talk about how much time things need.
+scene: A family has two hours to ski and asks if it's possible. You do the math out loud.
+
+~teach
+"It takes" + time: "It takes ten minutes to get there." || "Leva dez minutos": o sujeito é it.
+? It {takes} an hour to drive to Madison. (take) || O sujeito é it, no presente. || It takes.
+To say who needs the time: "It takes me an hour." "It took him two days." || A pessoa vem logo depois do verbo: takes me, takes her.
+? It __ twenty minutes to put on the boots yesterday. :: took me | took to me | I took me || Passado + pessoa, sem to. || It took me twenty minutes.
+Question: "How long does it take?" "How long did it take you?" || Quanto tempo leva? Quanto tempo você levou?
+? [Faça a pergunta] It takes three hours to get to Chicago. => How long does it take to get to Chicago? || How long + ajudante + it + take. || How long does it take...?
+With things and people as subjects too: "The trip takes an hour." "I took two weeks to answer." || A frase com it é a mais comum; esta também existe.
+? [Diga em inglês] Levei uma semana para ler este livro. => It took me a week to read this book. | It took me one week to read this book. || Comece por it. || It took me a week to read this book.
+
+~form
+time | sentence
+present | {It takes} (me) an hour {to} get home.
+past | {It took} (me) an hour.
+future | {It will take} (me) an hour.
+question | How long {does it take}?
+
+~watch
+How long time does it take? => How long does it take? :: How long já inclui "tempo".
+I need two hours for arrive home. => It takes me two hours to get home. | I need two hours to get home. :: To + verbo, nunca "for arrive".
+Took me ten years to learn. => It took me ten years to learn. :: Falta o it.
+
+~usuk
+Same in both. Americans often measure distance in time: "How far is it?" "About twenty minutes."
+
+~say
+How long does {it take} to learn a language? | Quanto tempo leva para aprender uma língua?
+{It took} us an hour to find the car. | Levamos uma hora para achar o carro.
+{It won't take} long. | Não vai demorar.
+{It takes} two seconds to say thank you. | Leva dois segundos para dizer obrigado.
+{Take} your time. There's no hurry. | Não tenha pressa. Temos tempo.
+{It took} the company ten years to make a profit and a week to lose it. | A empresa levou dez anos para dar lucro e uma semana para perdê-lo.
+
+~words
+hurry | noun | when you need to do something quickly | pressa | I'm in a {hurry}. | hurry (verb): Hurry up!
+journey | noun | a trip, usually a long one | viagem, jornada | The {journey} takes two days. | nos EUA, trip é mais comum; journey soa longo ou poético
+at least | phrase | not less than | pelo menos | It takes {at least} an hour. | opposite: at most
+cook | verb | to make food | cozinhar | It takes hours to {cook} this. | a cook = cozinheiro; cooker (britânico) = fogão
+forever | adverb | for all time; a very long time | para sempre; uma eternidade | It took {forever}! | exagero comum: This is taking forever
+practice | noun | doing something again and again | prática, treino | It takes {practice}. | be out of practice = estar enferrujado
+
+~talk Two hours
+Dad: We have two hours. Can we ski?
+Lucia: Let's see. It takes ten minutes to fill out the forms.
+Dad: Okay.
+Lucia: It takes about fifteen minutes to fit one person. There are five of you.
+Dad: That's over an hour!
+Lucia: Then it takes kids twenty minutes to go to the bathroom in snow pants.
+Dad: And how long does it take to ski down?
+Lucia: The green run? About three minutes.
+Dad: So we'll ski for three minutes.
+Lucia: It'll take them all year to forget it, though.
+? How long does it take to ski down the green run? => About three minutes. | Three minutes. | It takes about three minutes. | 3 minutes.
+? Why does Lucia mention the bathroom? :: It's a real part of the time you need. | She needs to go. | The bathroom is closed.
+? What does her last line mean? :: The kids will remember it for a long time. | The kids will be angry. | The run is very long.
+
+~read How long it takes
+It takes nine months to make a baby and about eighteen years to miss one. It takes a second to break a glass, and all evening to find the last piece, with your foot. It took my aunt four days to knit this hat. It took me one bus ride to lose it. "How long will it take to make another one?" I asked. She didn't answer. She was already counting: one, two, three. That's how long it takes her, I think, to forgive someone.
+? What did the writer lose? :: the hat | a glass | the bus
+? How long does it take the aunt to forgive? :: a few seconds | four days | eighteen years
+? It {took} my aunt four days to knit the hat. (take)
+
+~sound
+use: t-d-i, linking
+words: take, took, time, it
+line: It took a lot of time, but it'll take a little less today.
+
+~role
+you: an organized person planning a day trip for a group
+they: a friend who thinks everything takes five minutes
+goal: Plan the day: say how long each thing takes, what is possible and what isn't.
+twist: The friend is already late.
+> We have the whole day! Let's have breakfast in Madison, ski, and see a movie in Milwaukee!
+> It takes five minutes to get dressed. Why are you laughing?
+> So what time do I have to be ready? I'm still in bed.
+
+~write
+Write instructions for a visitor: how to spend one perfect day in your city.
+- how long each activity and each trip takes
+- how long it took you to discover one special place
+- one thing that isn't worth the time
+
+~think
+How long did it take you to feel comfortable in English? In which situations are you still waiting?
+What takes one minute, but people never do it?
+
+~test
+? How long did it __ you to find a job? :: take | took | takes
+? [Diga em inglês] Vai demorar uns dez minutos. => It'll take about ten minutes. | It'll take around ten minutes. | It's going to take about ten minutes. | It'll take ten minutes or so.
+? [Corrija] I take one hour for go to work. => It takes me an hour to get to work. | It takes me one hour to get to work. | It takes me an hour to go to work. | It takes me one hour to go to work.
+? [Faça a pergunta] It took them two years to build the house. => How long did it take them to build the house? | How long did it take to build the house?
+open: Explain a process with many steps, such as moving house, making a traditional dish or getting a visa. Say how long each step takes and what always takes longer than you expect.
+
+# g048 | A2 | Do you know where it is?
+refs: ess 48; bas 47; int 48
+pt: perguntas dentro de perguntas
+goal: Ask politely with "Do you know...?", "Can you tell me...?" and "I wonder...".
+scene: A lost guest is too polite to ask a direct question.
+
+~teach
+Inside another sentence, a question goes back to normal order: "Where is it?" becomes "Do you know where it is?" || A inversão só acontece uma vez, no começo. Lá dentro, sujeito + verbo.
+? Do you know where __? :: my keys are | are my keys | is my keys || Dentro da frase, a ordem é normal. || where my keys are.
+Do, does and did disappear: "What does it mean?" becomes "I don't know what it means." || Some o ajudante e o S volta para o verbo.
+? [Diga em inglês] Eu não sei o que ela quer. => I don't know what she wants. || Sem does lá dentro. || what she wants.
+With yes/no questions, use "if": "Is he here?" becomes "Do you know if he's here?" || "Se" = if ou whether.
+? Can you tell me __ this bus goes downtown? :: if | that | does || A pergunta original é de sim ou não. || Can you tell me if...
+These beginnings sound polite: "Can you tell me...?" "Do you know...?" "I wonder..." || Perfeito para falar com desconhecidos e chefes.
+? [Ponha em ordem] tell / where / you / the / is / can / me / bathroom => Can you tell me where the bathroom is? || A pergunta de fora inverte; a de dentro, não. || where the bathroom is.
+
+~form
+direct question | inside a sentence
+Where {is he}? | I know where {he is}.
+What time {does it open}? | Do you know what time {it opens}?
+{Did she} call? | I wonder {if she called}.
+
+~watch
+Do you know what time is it? => Do you know what time it is? :: Lá dentro: it is.
+Can you tell me where does he live? => Can you tell me where he lives? :: Sem does: where he lives.
+I don't know if is open. => I don't know if it's open. | I don't know if it is open. :: Falta o sujeito it.
+
+~usuk
+Same in both. "I was wondering if..." is one of the softest ways to ask for something in American offices.
+
+~say
+Do you know {how much it costs}? | Você sabe quanto custa?
+I have no idea {what he's talking about}. | Não faço ideia do que ele está falando.
+Can you tell me {if there's} a pharmacy near here? | Você pode me dizer se tem uma farmácia aqui perto?
+I wonder {why she left}. | Eu me pergunto por que ela foi embora.
+Nobody remembers {who had} the key. | Ninguém se lembra de quem estava com a chave.
+Before you invest, ask {how they make} money and {who checks} the numbers. | Antes de investir, pergunte como eles ganham dinheiro e quem confere os números.
+
+~words
+wonder | verb | to want to know something | perguntar-se | I {wonder} if it's open. | no wonder = não é à toa; wonderful
+idea | noun | a thought | ideia | I have no {idea}. | I have no idea = não faço ideia
+pharmacy | noun | a store that sells medicine | farmácia | Is there a {pharmacy} near here? | também drugstore
+polite | adjective | with good manners | educado | She's too {polite} to complain. | politely (adverb)
+bother | verb | to interrupt or annoy someone | incomodar | Sorry to {bother} you. | Don't bother = não precisa; It bothers me
+exit | noun | the way out | saída | Do you know where the {exit} is? | emergency exit; exit (verb)
+
+~talk The polite guest
+Guest: Excuse me. I don't want to bother you, but I wonder if you know where the ski school is.
+Rafael: Sure. Do you see the red building?
+Guest: I'm not sure what you mean by "red".
+Rafael: Oh, are you color-blind?
+Guest: Yes. Do you know if it has a big sign?
+Rafael: It does. Can you tell me what time your lesson starts?
+Guest: Do you happen to know what time it is now?
+Rafael: Ten twenty.
+Guest: Then it started twenty minutes ago. I didn't want to bother anyone.
+? What time did his lesson start? => At ten. | Ten. | At ten o'clock. | At 10. | Ten o'clock.
+? Why is he late? :: He was too polite to ask for help. | He got up late. | He didn't know the date.
+? [Diga em inglês] Você sabe a que horas começa? => Do you know what time it starts? | Do you know when it starts?
+
+~read The librarian
+People don't come to the library with questions. They come with a small piece of one. "Do you know if you have a book with a blue cover?" "I don't remember who wrote it, but I know how it ends." Mrs. Hale has worked here for forty years. She never says "I don't know what you mean." She says, "Tell me where you were when you read it." Last week a man couldn't explain what he was looking for. She looked at his hands, and then she brought him a book about how to raise a child alone. "How did you know?" he asked. "I didn't," she said. "I wondered."
+? What does "a small piece of one" mean? :: People know only part of what they want. | The books are broken. | The questions are short.
+? How does Mrs. Hale help people? :: She asks about their life around the book. | She checks the computer. | She tells them to leave.
+? What did the man probably need? :: help with being a single father | a blue book | a job at the library
+
+~sound
+use: thought-groups, falling
+words: wonder, know, where, if
+line: I wonder where he is, and I don't know if he's okay.
+
+~role
+you: a visitor in a city you don't know
+they: a local who only answers very polite questions
+goal: Find the station, the price, the time and a good place to eat, using indirect questions.
+twist: The local answers with an indirect question of their own.
+> Yes? Can I help you?
+> Hmm, "Where is it?" is a little direct, isn't it? Try again.
+> Before I answer, I wonder if you could tell me why you're here.
+
+~write
+Write an email to a university or a company you don't know.
+- six indirect questions: Could you tell me..., I'd like to know if..., I was wondering...
+- a short introduction of yourself
+- a formal ending
+
+~think
+What don't you know about your grandparents? "I don't know where they met..."
+Take five direct questions and make them polite.
+
+~test
+? I can't remember where __ the car. :: I parked | did I park | parked I
+? [Diga em inglês] Você sabe se eles já chegaram? => Do you know if they've arrived yet? | Do you know if they've already arrived? | Do you know if they have arrived? | Do you know if they arrived? | Do you know if they're here yet?
+? [Corrija] Could you tell me how much costs a ticket? => Could you tell me how much a ticket costs? | Could you tell me how much a ticket is?
+? Do you know {what this word means}? (what does this word mean)
+open: You're at a police station in another country without documents, phone or money. Ask for everything you need, very politely.

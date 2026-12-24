@@ -271,7 +271,8 @@ table { border-collapse: collapse; width: 100%; }
 @media (min-width: 1000px) {
   .lesson, .cmd { grid-template-columns: minmax(0, 1fr) 250px minmax(0, 760px) minmax(0, 1fr); }
   .lesson-head { grid-column: 1 / -1; padding-inline: max(var(--gap), calc((100% - 1010px) / 2 + 20px)); }
-  .rail { grid-column: 2; position: sticky; top: 65px; padding: 20px 12px; max-height: calc(100dvh - 140px); overflow: auto; }
+  .rail { grid-column: 2; position: sticky; top: 65px; padding: 20px 12px; max-height: calc(100dvh - 140px); overflow: auto; scrollbar-width: thin; }
+  @media (max-height: 820px) and (pointer: fine) { .rail li button { min-height: 34px; } .rail ol { gap: 0; } }
   .rail > summary { display: none; }
   .stage { grid-column: 3; padding-top: 32px; }
   .cmd { display: grid; padding-inline: 0; }
