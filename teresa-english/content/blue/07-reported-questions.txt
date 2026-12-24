@@ -1,0 +1,624 @@
+@ Reported speech and questions | Discurso indireto e perguntas
+
+# b045 | B1 | She said that he had said
+refs: int 45
+pt: ele disse que (mudança de tempo)
+goal: Report what people said, moving the verb one step back, and know when to leave it alone.
+scene: March 31, seven in the morning. A sentence leaves the bakery and arrives at the hill as something else.
+
+~teach
+Reported speech usually moves one step back: am → was, do → did, will → would, can → could, have → had. || Quem conta em inglês recua o verbo um passo, mais ou menos como nós: "vou" vira "disse que ia".
+? "I'm tired," she said. = She said she __ tired. :: was | is being | has been || Am vira was. || She said she was tired.
+? "I'll call you." = He said he {would} call me. (will, one step back) || Will vira would. || He said he would call me.
+Past simple can stay or become past perfect: "I woke up late" = She said she woke up late, or had woken up late. || Passado: pode ficar igual ou virar had + particípio.
+? "I've lost my key." = He said he {had lost|'d lost} his key. (lose) || Have lost vira had lost. || He said he had lost his key.
+If it's still true, you don't have to change it: "She said Chicago is windy." || Se continua verdade, pode ficar no presente.
+? Which sentence is natural? :: Dev said his city is very windy. | Dev said me his city is windy. | Dev said that his city was be windy. || Ainda é verdade. || Dev said his city is very windy.
+But when reality is different, use the past: "You said you were hungry!" (and you aren't eating) || Se a realidade é outra, use o passado: Você disse que estava com fome!
+? [Diga em inglês] Você disse que não sabia nadar! => You said you couldn't swim! | You said you didn't know how to swim! | You said that you couldn't swim! || O que foi dito não bate com a realidade: passado. || You said you couldn't swim!
+
+~form
+direct | reported
+"I{'m} busy." | He said he {was} busy.
+"I {don't know}." | He said he {didn't know}.
+"I{'ve seen} it." | He said he {had seen} it.
+"I{'ll} wait. I {can} wait." | He said he {would} wait. He said he {could} wait.
+"{This}, {here}, {tomorrow}" | {that}, {there}, {the next day}
+
+~watch
+She said that she will come yesterday. => She said that she would come yesterday. | She said she would come yesterday. :: Will vira would.
+He said me that he was sick. => He told me that he was sick. | He said that he was sick. | He told me he was sick. :: Said me não existe.
+You said you like fish, but you haven't touched it! => You said you liked fish, but you haven't touched it! :: Realidade diferente: passado.
+
+~usuk
+In American conversation people report with "be like": "And she was like, 'No way!'" Say it with friends, never in an essay.
+
+~say
+She {said} she {was} fine. She {was} not fine. | Ela disse que estava bem. Ela não estava bem.
+He {said} he{'d} call, and he {said} it with his coat on. | Ele disse que ligaria, e disse isso já de casaco.
+You {said} it {was} easy! | Você disse que era fácil!
+My father always {said} that money {can't} swim. | Meu pai sempre dizia que dinheiro não sabe nadar.
+They {told} us they {had} never {seen} a crowd like that. | Eles nos disseram que nunca tinham visto uma multidão assim.
+In March he {said} prices {would} fall, and in April he {said} he {had never said} it. | Em março ele disse que os preços cairiam, e em abril disse que nunca tinha dito isso.
+
+~words
+claim | verb | to say something is true without proof | alegar, afirmar | He {claims} he saw it. | a claim; falso amigo: reclamar = complain
+bakery | noun | a store that makes bread | padaria | It started at the {bakery}. | baker, bake
+exaggerate | verb | to say something is bigger or worse than it is | exagerar | She always {exaggerates}. | exaggeration; ig-ZA-ger-ate
+source | noun | where information comes from | fonte | Who's your {source}? | a reliable source; source of income
+deny | verb | to say something isn't true | negar | He {denied} everything. | denial; deny + -ing
+word for word | phrase | in exactly the same words | palavra por palavra | Tell me {word for word}. | também: literalmente
+
+~talk The sentence
+Maya: Who told you the hill was sold?
+Tyler: Grace. She said the owner had signed last night.
+Maya: Grace?
+Grace: I said Rafael had said that he might sign.
+Rafael: I never said that! I said the baker told me his cousin had seen Mr. Lindgren with a pen.
+Maya: With a pen.
+Rafael: She said he looked sad. The cousin.
+Lucia: I was there. The baker said he'd bought a pie. A pie, Rafael. Not a pen.
+Rafael: My English was still asleep.
+Maya: So yesterday a man bought a pie, and today I've lost a mountain.
+Lucia: She also said he was leaving town.
+Maya: Leaving town? He has to sign by midnight!
+? What did Mr. Lindgren really buy? => A pie. | He bought a pie.
+? Why did the story change? :: Rafael heard "pen" instead of "pie". | The baker lied. | Maya made it up.
+? Mr. Lindgren said he {was} leaving town. (is, one step back)
+
+~read What the baker's cousin said
+She said it over the bread, quietly, the way you'd say it in a church. By eight the mailman had said it to a dog. At nine a man who sold tires told his wife that the whole valley had been bought by people from the moon, or from Maine; he said the line was bad. At ten the school heard that school was closed. My grandmother, who was deaf, told us that a very important pig was arriving by train, and we went, and stood on the platform in our good shoes, forty of us, and the mayor. He said he'd known for weeks. The train came in. An old man got off with a cardboard suitcase. He looked at us, at the mayor, at the flowers. "Somebody told me nobody would remember," he said. It was very quiet. "Welcome home," said my grandmother, who hadn't heard a word.
+? What did the grandmother think was arriving? => A pig. | An important pig. | A very important pig.
+? Why is the ending happy? :: The wrong rumor gave a lonely man a welcome. | The pig arrived safely. | The mayor knew the truth.
+? The mayor said he {had known|'d known} for weeks. (know, one step back)
+
+~sound
+use: ed-endings, reductions
+words: said he, told her, asked him, had said
+line: He said he'd call her, and she told him she'd heard that before.
+
+~role
+you: the person who started a rumor by accident
+they: an angry neighbor who heard the final version
+goal: Explain step by step what you said, what she said you said and what really happened.
+twist: The final version turns out to be true.
+> They told me you said I was moving to Alaska.
+> And who said I had eleven cats? Eleven!
+> Well. Funny you should say that. Look in this box.
+
+~write
+Write a rumor in five messages. Each person reports the one before and changes one thing.
+- said and told, one step back
+- at least one had + participle and one would
+- the last message is about something completely different
+
+~think
+What did people say about you when you were a child? Were they right?
+Report the last conversation you had, as if you were explaining it to the police.
+
+~test
+? "I can't find my glasses," said Walt. = Walt said he __ his glasses. :: couldn't find | can't found | didn't could find
+? You said you {were} hungry, but you haven't eaten anything. (be)
+? [Diga em inglês] Ela disse que já tinha visto o filme. => She said she had already seen the movie. | She said she'd already seen the movie. | She said that she had already seen the movie. | She said she'd already seen the film.
+? [Corrija] He said me that he will help, but he didn't came. => He told me that he would help, but he didn't come. | He told me he would help, but he didn't come. | He said that he would help, but he didn't come.
+open: Pass a message through seven people: a child, a lawyer, someone deaf, someone in love, a liar, a parrot and you. Tell us what each one said that the last one had said.
+
+# b046 | B2 | He told me to wait. She asked me not to.
+refs: int 46
+pt: mandou esperar, pediu para não
+goal: Choose say or tell, and report orders, requests, advice and warnings with to and not to.
+scene: Eight in the morning. The young reporter is writing down everything. He's already on his third notebook.
+
+~teach
+Tell + person: "He told me the truth." Say + words, no person: "He said goodbye." With say, the person needs "to": "He said something to me." || Tell precisa de pessoa. Say não: say something to me.
+? What did he __ to you? :: say | tell | talk || To you: say. || What did he say to you?
+? She {told} me she was happy. (say / tell) || Pessoa logo depois: tell. || She told me.
+Orders and requests: tell / ask + person + to: "She told me to sit down." || Mandou eu sentar, pediu para eu esperar: told me to, asked me to.
+? "Stay in bed," the doctor said to me. = The doctor {told} me {to stay} in bed. (two gaps) || Tell + pessoa + to. || told me to stay in bed.
+Negative: not to: "He asked me not to tell anyone." || Negativa: not antes do to.
+? "Don't shout," I said to him. = I told him __. :: not to shout | to don't shout | no shout || Not to + verbo. || I told him not to shout.
+Other verbs work the same way: warn, advise, remind, invite, beg, order. || Avisar, aconselhar, lembrar, convidar, implorar, ordenar: mesma estrutura.
+? He {warned} me not to open the door. (He said it was dangerous: warn) || Avisou do perigo. || He warned me not to.
+? [Diga em inglês] Ela me pediu para não contar ao Tyler. => She asked me not to tell Tyler. || Asked me not to. || She asked me not to tell Tyler.
+
+~form
+direct | reported
+"Wait here." | He told me {to wait} there.
+"Don't touch it." | He told me {not to touch} it.
+"Could you help?" | She asked me {to help}.
+"Goodbye." | He {said} goodbye {to} us.
+
+~watch
+He said me to sit down. => He told me to sit down. :: Ordem: tell.
+She asked me to not go. (in careful writing) => She asked me not to go. :: Not to.
+He told that he was tired. => He said that he was tired. | He told us that he was tired. | He said he was tired. | He told me that he was tired. :: Tell precisa de pessoa.
+
+~usuk
+Same in both. In American speech "said to" is common for instructions: "The sign said to wait." "Mom said to call her."
+
+~say
+I {told} you {not to} press that. | Eu te disse para não apertar isso.
+She {asked} me {to} be honest, and then she {told} me {to} leave. | Ela me pediu para ser sincero, e depois me mandou embora.
+Nobody {told} me anything. | Ninguém me disse nada.
+The sign {says to} push. The door {says to} think again. | A placa diz para empurrar. A porta diz para pensar melhor.
+He {begged} us {not to} open the letter. | Ele implorou que não abríssemos a carta.
+My professor {advised} us {to} read the footnotes, because that's where they {tell} you the truth. | Meu professor nos aconselhou a ler as notas de rodapé, porque é lá que eles contam a verdade.
+
+~words
+beg | verb | to ask with strong emotion | implorar | I'm {begging} you. | beggar; I beg your pardon
+footnote | noun | a note at the bottom of a page | nota de rodapé | It's in the {footnotes}. | foot + note
+order | verb | to tell someone officially to do something | ordenar, mandar | The judge {ordered} them to stop. | in order; an order = pedido, ordem
+quote | verb | to repeat someone's exact words | citar | Don't {quote} me on that. | quotation; a price quote = orçamento
+off the record | idiom | not to be published | extraoficialmente | This is {off the record}. | on the record = pode publicar
+honestly | adverb | in a way that tells the truth | sinceramente, honestamente | {Honestly}, I have no idea. | H mudo; honest, honesty
+
+~talk The third notebook
+Reporter: So Mr. Lindgren told you to wait?
+Maya: He told me not to worry.
+Reporter: Word for word?
+Maya: He said, "Don't worry, I'll be there." Then he asked me to feed his fish.
+Reporter: He asked you to feed his fish.
+Maya: Why are you writing that down?
+Reporter: My editor told me to write everything down. She warned me not to have opinions.
+Maya: Did she tell you to eat?
+Reporter: She didn't say.
+Maya: There's soup. Mrs. Novak asked me to tell everyone.
+Reporter: Can I quote her?
+Maya: She'll order you to.
+? What did Mr. Lindgren ask Maya to do? => Feed his fish. | To feed his fish. | He asked her to feed his fish.
+? What did the editor warn the reporter not to have? => Opinions. | Any opinions.
+? "Don't worry" → He told her... :: not to worry | to don't worry | that not worry
+
+~read Instructions from my mother
+My mother told me never to trust a man with clean boots. She told me to count my change, to salt the water, to look up. She asked me to look after my brother, and she asked him to look after me, and she told neither of us. When I left, she stood at the gate and warned me not to sit near the driver, not to sit at the back and not to sit next to anyone who said he was a poet. "What did she say?" asked the poet. I'd fallen asleep on him. "She told me not to talk to you," I said. He asked me to give her his regards. He had terrible boots. Years later, when she was very ill, I told her that. She asked me to come closer. She'd forgotten the names of the months by then, but she remembered the bus. "I told you to look up," she said, "and you were looking at boots."
+? Whom did the writer sit next to? => A poet. | The poet. | A poet with terrible boots.
+? What does the mother mean at the end? :: Pay attention to bigger things than rules. | The boots were clean. | The bus was late.
+? She told me {not to sit} near the driver. (not / sit)
+
+~sound
+use: weak-forms, ed-endings
+words: told him to, asked her not to, warned us, said to
+line: He told her to wait, she asked him not to shout, and they both said sorry.
+
+~role
+you: a messenger between two people who refuse to speak to each other
+they: each of the two, in turn
+goal: Report orders, requests and warnings accurately, and politely when they weren't polite.
+twist: Both ask you to say the same thing.
+> Tell him I'm not angry. And tell him not to come any closer.
+> What did she say? Did she ask you to say that, or did you make it up?
+> Ask her if she's eaten. No. Don't ask her. Tell her to eat.
+
+~write
+Write the instructions your family gave you the first time you traveled alone.
+- told me to, told me not to, asked me to
+- warn, remind, advise: one each
+- which one you disobeyed, and what happened
+
+~think
+What do adults always tell children not to do? What do they do themselves?
+What would you ask your future self to remember, and warn your past self not to buy?
+
+~test
+? He __ goodbye and left. :: said | told | asked
+? The police {told|ordered} us {not to move}. ("Don't move!") || dois espaços
+? [Diga em inglês] Eles me convidaram para jantar com eles. => They invited me to have dinner with them. | They invited me to dinner with them. | They invited me to eat dinner with them.
+? [Corrija] She said me to don't be late, and I told that I will try. => She told me not to be late, and I said that I would try. | She told me not to be late, and I said I would try. | She told me not to be late, and I told her that I would try. | She told me not to be late, and I told her I would try. | She told me not to be late, and I said I'd try.
+open: You've just come out of a room where a king, a cook and a child were all giving orders at once. Report to the people outside: who told whom to do what?
+
+# b047 | B1 | Who told you? Who did you tell?
+refs: int 47
+pt: fazer perguntas, quem fez e quem recebeu
+goal: Ask questions with the right order, know when who and what need no do, and end with a preposition.
+scene: Nine in the morning. Live television, sixty seconds, and a producer who talks in everybody's ear.
+
+~teach
+Put the auxiliary before the subject: "Are they coming?" "Has the bus left?" "Where did you go?" || Auxiliar antes do sujeito. Sem auxiliar? Do, does, did.
+? [Ponha em ordem] did / here / why / they / come => Why did they come here? || Did antes do sujeito. || Why did they come here?
+When who or what is the subject, no do: "Who called?" "What happened?" || Quem é o sujeito? Então sem do/did: Who called?
+? The window is broken. Who {broke} it? (break) || Who é o sujeito. || Who broke it?
+Compare: "Who called you?" (somebody called) and "Who did you call?" (you called) || Quem te ligou? / Para quem você ligou?
+? Grace called Dev. "Who __?" "Dev." :: did Grace call | called Grace | does Grace called || A pergunta é sobre quem recebeu. || Who did Grace call?
+Prepositions usually go at the end: "Who are you waiting for?" "What's it about?" || A preposição fica no fim: Who are you waiting for?
+? What are you looking {for}? (search) || Look for. || What are you looking for?
+Negative questions show surprise or expect yes: "Didn't you hear?" "Why don't we eat?" || Pergunta negativa: surpresa ou sugestão. Responda com yes ou no pelo fato.
+? [Diga em inglês] De quem você está falando? => Who are you talking about? || Preposição no fim. || Who are you talking about?
+
+~form
+kind | question
+be, have, can | {Is she} working? What {have you} done?
+do | {Do you} live here? What {did he} say?
+subject | {Who lives} here? {What happened}?
+preposition last | Who is she angry {with}?
+negative | {Haven't we} met? {Why didn't you} ask?
+
+~watch
+What means "wrench"? => What does "wrench" mean? :: Does ... mean.
+Who did tell you that? => Who told you that? :: Who sujeito: sem did.
+How long you are waiting? => How long have you been waiting? :: Have you been.
+
+~usuk
+"Whom" is correct after a preposition in formal English, but Americans say "Who are you talking to?" Nobody says "To whom are you talking?" without a bow tie.
+
+~say
+{Who's} in charge here? | Quem é o responsável aqui?
+{What happened} to your eyebrows? | O que aconteceu com as suas sobrancelhas?
+{Who does} she {think} she is? | Quem ela pensa que é?
+{What are} you so afraid {of}? | Do que você tem tanto medo?
+{Didn't} I {tell} you it was hot? | Eu não te disse que estava quente?
+{Who pays} when a bank fails, and {who did} the bank {pay} the year before? | Quem paga quando um banco quebra, e a quem o banco pagou no ano anterior?
+
+~words
+broadcast | noun | a program on radio or television | transmissão | It's a live {broadcast}. | broadcast (verb, sem -ed)
+eyebrow | noun | the line of hair above your eye | sobrancelha | He raised an {eyebrow}. | eyelash = cílio
+earpiece | noun | a small thing you wear in your ear to hear | ponto eletrônico, fone | I can't hear you, my {earpiece} fell out. | piece = pedaço, peça
+viewer | noun | a person who watches television | telespectador | Four million {viewers} are watching. | view = vista, opinião
+bow tie | noun | a tie in the shape of a butterfly | gravata-borboleta | He's wearing a {bow tie}. | bow rima com go aqui; bow (reverência) rima com now
+answer back | phrasal verb | to reply rudely | responder com grosseria | Don't {answer back}! | talk back também
+
+~talk Sixty seconds, live
+Anchor: We're live from Wisconsin. Who owns this mountain?
+Eleanor: Who wants to know?
+Anchor: About four million viewers, ma'am.
+Eleanor: Then why don't they buy a share?
+Anchor: What does a share cost?
+Eleanor: Two hundred dollars. What did your tie cost?
+Anchor: And what do people get for that?
+Eleanor: What do they get? What does anybody get? A piece of paper and a hill to look at.
+Anchor: Who gave you this idea?
+Eleanor: Nobody gave it to me. Who gave you yours?
+Anchor: Who... who are you waving to?
+Eleanor: My sister. Isn't this live?
+? How many people are watching? => Four million. | About four million. | 4 million.
+? Who is Eleanor waving to? => Her sister. | To her sister.
+? "Who gave you this idea?" Why is there no "did"? :: Who is the subject. | It's a mistake. | It's about the future.
+
+~read Questions my daughter asked on the train
+Who drives when he's asleep? What does the river do at night? Who told the cows? How long has that man been old? Doesn't he mind? What's under the under? If the train is going fast, why am I sitting still? Who did you belong to before me? Where do tunnels go when we're not in them? I answered the first three. The man, who'd been old since Milwaukee, leaned over. "What do you do," he asked her, "when you don't know?" She thought about it. "I ask," she said. "And who answers?" "She does." She pointed at me with her sandwich. "And who does she ask?" There was a field with one white horse in it, and it went by. My daughter turned around and looked at me, for the first time, as if I might have come from somewhere. "Who do you ask?" she said.
+? What does the daughter suddenly understand? :: Her mother is a person who doesn't know everything. | The train is late. | The man is her grandfather.
+? Who asked "And who answers?" => The old man. | The man. | The man on the train.
+? Who {told} the cows? (tell)
+
+~sound
+use: falling, rising
+words: who did, who told, what do, didn't you
+line: Who told you that? Who did you tell? And didn't I ask you not to?
+
+~role
+you: a detective, a talk show host or a very curious child
+they: a person with something to hide
+goal: Ask ten questions: some about who did it, some about who received it, two negative ones.
+twist: The other person begins to ask you.
+> Who told you I was there?
+> I'm not saying anything. What are you writing down?
+> Now I have a question. Who are you working for?
+
+~write
+Write an interview made only of questions. We must understand the whole story without one answer.
+- three with who or what as subject
+- three with a preposition at the end
+- two negative questions
+
+~think
+What question do you wish people asked you? What question are you tired of?
+Choose an object near you. Ask it eight questions. Which answer would you like to hear?
+
+~test
+? "Someone has eaten my soup!" "Really? Who __ it?" :: ate | did eat | does ate
+? Who {did} you {go} to the movies with? (go, past) || dois espaços
+? [Diga em inglês] O que aconteceu ontem à noite? => What happened last night?
+? [Corrija] Who did break the window? And what you were looking? => Who broke the window? And what were you looking for? | Who broke the window? And what were you looking at?
+open: You have one minute live with the oldest person in the world, and they answer every question with a question. Act out the interview.
+
+# b048 | B2 | Do you know where he is?
+refs: int 48
+pt: você sabe onde ele está? (pergunta dentro de pergunta)
+goal: Put a question inside another sentence with normal word order, and use if or whether.
+scene: Ten in the morning. The owner has disappeared, and the fish isn't talking.
+
+~teach
+Inside another sentence the order goes back to normal: "Where is he?" but "Do you know where he is?" || Dentro de outra frase, a ordem volta ao normal: where he is.
+? Do you know where __? :: the elevator is | is the elevator | does the elevator is || Sujeito + verbo. || where the elevator is.
+And do, does, did disappear: "What does he want?" but "I wonder what he wants." || Do, does e did somem: what he wants.
+? "Where does she live?" = I don't know where {she lives}. (two words) || Sem does. || where she lives.
+Yes/no questions need if or whether: "Do you know if they're open?" || Pergunta de sim ou não: if ou whether (se).
+? I have no idea __ he's coming or not. :: whether | that | what || Sim ou não. || whether he's coming or not.
+Reported questions work the same way: "He asked me where I had been." || Pergunta contada: He asked me where I was. Sem ponto de interrogação.
+? "How old are you?" = She asked me how old {I was}. (two words) || Ordem normal, um passo atrás. || how old I was.
+? [Diga em inglês] Você sabe a que horas a loja fecha? => Do you know what time the store closes? | Do you know when the store closes? || Sem does, com -s. || what time the store closes.
+
+~form
+direct | inside
+Where {is she}? | I wonder where {she is}.
+What {did he say}? | Can you tell me what {he said}?
+{Is it} open? | Do you know {if it's} open?
+"{Do you} drive?" | They asked me {if I drove}.
+
+~watch
+Do you know what time is it? => Do you know what time it is? :: Ordem normal: it is.
+I don't know what does it mean. => I don't know what it means. :: Sem does.
+He asked me did I have a car. => He asked me if I had a car. | He asked me whether I had a car. :: If + ordem normal.
+
+~usuk
+Same in both. Polite American questions love this: "Could you tell me where the restroom is?" (not "toilet").
+
+~say
+{Do you have any idea} how late {it is}? | Você tem ideia de como é tarde?
+I {wonder} who {they are}. | Fico me perguntando quem eles são.
+Nobody knows what {she does} all day. | Ninguém sabe o que ela faz o dia todo.
+He {asked} me {if} I{'d ever been} in love, and I {asked} him {if} he {wanted} fries. | Ele me perguntou se eu já tinha me apaixonado, e eu perguntei se ele queria batata frita.
+{Can you tell me} why there{'s} a goat in the elevator? | Pode me dizer por que há um bode no elevador?
+Investors always ask how much they{'ll make}, and never {whether} they {can} sleep. | Investidores sempre perguntam quanto vão ganhar, e nunca se vão conseguir dormir.
+
+~words
+restroom | noun | a public bathroom | banheiro (público) | Do you know where the {restroom} is? | nos EUA; toilet = o vaso
+whether | conjunction | if (one of two possibilities) | se (ou não) | I don't know {whether} to laugh. | mesmo som de weather
+wonder | verb | to ask yourself | perguntar-se | I {wonder} why he left. | no wonder = não é à toa; wonderful
+aquarium | noun | a glass box for fish | aquário | The key was in the {aquarium}. | a-QUAR-ium
+curious | adjective | wanting to know | curioso | I'm just {curious}. | curiosity killed the cat
+whereabouts | noun | the place where someone is | paradeiro | His {whereabouts} are unknown. | palavra de polícia; sempre com -s
+
+~talk The fish knows
+Maya: Can you tell me when you last saw him?
+Mrs. Olsen: I'm his neighbor, dear, not his calendar.
+Maya: Do you know where he went?
+Mrs. Olsen: He asked me if I could water the plants. I asked him how long he'd be gone.
+Maya: And what did he say?
+Mrs. Olsen: He asked me whether plants get lonely.
+Maya: Do you have any idea what he took with him?
+Mrs. Olsen: A folding chair and a pie.
+Maya: A folding chair? Do you remember what he was wearing?
+Mrs. Olsen: Boots. Big ones. And he wanted to know if the ice was still thick.
+Maya: The ice. Mrs. Olsen, do you know which lake?
+Mrs. Olsen: There are fifteen thousand of them. Ask the fish.
+? What did Mr. Lindgren take with him? => A folding chair and a pie. | A chair and a pie.
+? Where is he, probably? :: fishing on a frozen lake | at the airport | at the bank
+? She asked him how long {he'd be|he would be} gone. (two words)
+
+~read The night clerk
+People ask me where the ice machine is. They ask what time breakfast ends and whether the pool is warm, and I tell them, and they go on standing there. Nobody comes down at three in the morning because of ice. A woman once asked me if I knew how to fold a map. A man wanted to know which room he was in; it was written on his key. "I wonder if it's snowing in Duluth," he said. I said I didn't know whether it was. We listened to the machine make its ice. I've worked here nineteen years, and I've learned what the question is. It's never the one with the question mark. So I ask if they take sugar. I ask how far they've come. "How do you know what to say to them?" my wife asks me, at seven, when I get in and she's getting up, and we have eleven minutes. I tell her I don't know. I ask her if she slept.
+? What do the guests really want at three in the morning? => Company. | To talk. | Someone to talk to. | They want to talk. | They want company.
+? What happens between the clerk and his wife? :: He asks her the same kind of question. | They argue about the hotel. | She works at the hotel, too.
+? I wonder {if|whether} it's snowing in Duluth.
+
+~sound
+use: thought-groups, falling
+words: where it is, what she wants, if he knows, whether
+line: Do you know where it is, who she is, and why they're all looking at us?
+
+~role
+you: a tourist who has lost a bag, a hotel or a husband
+they: a helpful person who never knows
+goal: Ask only indirect questions: do you know, could you tell me, I wonder, any idea.
+twist: The helpful person has been wearing your hat the whole time.
+> I'm not sure whether I should tell you this.
+> Do you remember what it looked like? And what color it was?
+> Funny you should ask where I got it.
+
+~write
+Write a very polite letter to someone who owes you an explanation.
+- six indirect questions, all different
+- two with if or whether
+- one reported question: you asked me ...
+
+~think
+What do you still not know about your parents? Begin: I've never asked them ...
+What do scientists not know yet? Which answer would change your week?
+
+~test
+? Could you tell me how much __? :: this costs | does this cost | costs this
+? They asked me {if|whether} I had any experience.
+? [Diga em inglês] Eu não sei o que ele quer. => I don't know what he wants.
+? [Corrija] She asked me where did I work and do I know who is the manager. => She asked me where I worked and if I knew who the manager was. | She asked me where I worked and whether I knew who the manager was. | She asked me where I work and if I know who the manager is.
+open: You wake up in a place you've never seen, in someone else's shoes. The first person you meet is suspicious. Find out everything without asking one direct question.
+
+# b049 | B1 | I hope so. So do I.
+refs: int 49
+pt: eu também, espero que sim, acho que não
+goal: Answer without repeating the verb: I do, I haven't, so am I, neither can I, I think so, I hope not.
+scene: Eleven in the morning, on a frozen lake. Two people in one car who agree about everything except the direction.
+
+~teach
+Short answers and contrasts use the auxiliary: "Are you cold?" "I am." "He likes it, but I don't." || Repita só o auxiliar, não o verbo.
+? She thinks it's funny, but I {don't}. (one word, negative) || Presente: don't. || but I don't.
+Surprise: "I've met the president." "Have you? When?" || Interesse ou surpresa: devolva o auxiliar em forma de pergunta: Ah, é?
+? "I got married last week." "__? To who?" :: Did you | Have you | Were you || Passado simples. || Did you?
+Me too: So + auxiliary + I. Me neither: Neither + auxiliary + I. || Eu também: So do I. Eu também não: Neither do I.
+? "I'm exhausted." "So {am} I." || Repete o be. || So am I.
+? "I can't swim." "__" :: Neither can I. | So can't I. | Neither I can. || Neither + auxiliar + sujeito. || Neither can I.
+I think so, I hope so, I guess so, I'm afraid so. Negative: I don't think so, but I hope not, I guess not, I'm afraid not. || Acho que sim, espero que sim. Espero que não: I hope not. Acho que não: I don't think so.
+? "Is it going to break?" "I {hope not}." (I don't want it to) || Com hope: not. || I hope not.
+? [Diga em inglês] Acho que não. => I don't think so. || Com think: I don't think so. || I don't think so.
+
+~form
+meaning | positive | negative
+short | Yes, I {do}. | No, I {haven't}.
+me too, me neither | {So} am I. | {Neither} am I.
+think | I think {so}. | I {don't} think {so}.
+hope, guess, afraid | I hope {so}. | I hope {not}.
+
+~watch
+"I love cheese." "I also." => "I love cheese." "So do I." | "I love cheese." "Me too." :: So do I.
+"I don't like it." "Me too." => "I don't like it." "Neither do I." | "I don't like it." "Me neither." :: Negativa: neither.
+I think that yes. => I think so. :: Acho que sim: I think so.
+
+~usuk
+"Me too" and "Me neither" are the everyday American answers. "So do I" is a little more careful. "I suppose so" is more British; Americans say "I guess so".
+
+~say
+"I love you." "{So does} my dentist." | "Eu te amo." "Meu dentista também."
+You don't believe me, {do} you? Nobody {does}. | Você não acredita em mim, acredita? Ninguém acredita.
+I {hope not}, but I {think so}. | Espero que não, mas acho que sim.
+He can't cook. {Neither can} I. We eat a lot of apples. | Ele não sabe cozinhar. Nem eu. Comemos muita maçã.
+"I've never told anyone this." "{Haven't} you?" | "Nunca contei isso a ninguém." "Não contou?"
+"Will rates go up?" "I{'m afraid so}." "{So is} everybody. That's why they will." | "Os juros vão subir?" "Receio que sim." "Todo mundo receia. É por isso que vão."
+
+~words
+frozen | adjective | turned to ice | congelado | The lake is {frozen}. | freeze, froze, frozen; frozen food
+direction | noun | the way someone goes | direção | We're going in the wrong {direction}. | directions = instruções de caminho
+so do I | phrase | I do, too | eu também | "I hate it." "{So do I}." | mude o auxiliar: so am I, so can I, so did I
+I'm afraid so | phrase | yes, and I'm sorry about it | receio que sim | Is it broken? {I'm afraid so}. | I'm afraid not = receio que não
+binoculars | noun | glasses for seeing far things | binóculos | Give me the {binoculars}. | sempre plural
+crack | noun | a thin line where something is breaking | rachadura | There's a {crack} in the ice. | crack a joke; crack (verb)
+
+~talk Two people in one car
+Rafael: Is that him?
+Lucia: I don't think so. That's a tree.
+Rafael: So was the last one. I'm hungry.
+Lucia: So am I.
+Rafael: I didn't sleep.
+Lucia: Neither did I. Do you think he'll sign?
+Rafael: I hope so.
+Lucia: I hope so, too. Rafael, are we on the lake?
+Rafael: I don't think so.
+Lucia: It's very flat.
+Rafael: So is Wisconsin.
+Lucia: That man is sitting on a chair next to a hole.
+Rafael: Oh. Then I'm afraid so.
+? Where are they driving? => On the lake. | On the ice. | On a frozen lake. | On the frozen lake.
+? What do they agree about? :: being hungry and tired | the map | the music
+? "I didn't sleep." "Neither {did} I."
+
+~read The agreeing club
+We meet on Tuesdays, and we agree. "It's cold," says Harold, and we all say, "It is." "I never liked Paris." "Neither did I." None of us has been there. It isn't a joke; it's in the rules. You have to go home and disagree with your wives, your sons and the radio, and for one hour a week you can put it down, like a bag. "I think I'm getting old." "So do I." "So am I." There were twelve of us. "He was a good man." "He was." Last week a woman came. She sat down and took off her gloves. "I think this is the stupidest thing I've ever heard," she said. We looked at Harold. Harold looked at the rules. It took a long time. "So do I," said Harold, and somebody laughed, and it went around the table and came back. She's coming again on Tuesday. She says she isn't. I hope so.
+? What is the rule of the club? => They have to agree. | Members must agree. | You must agree with everyone. | Everybody has to agree.
+? Why is Harold's answer clever? :: He follows the rule and still tells the truth. | He makes her leave. | He changes the rules.
+? "I never liked Paris." "Neither {did} I."
+
+~sound
+use: contrast-stress, linking
+words: so do I, so am I, neither can I, I hope so
+line: So do I, so does she, and neither of us knows why.
+
+~role
+you: a person on a first date who wants to have everything in common
+they: a date who begins to test you
+goal: React with so do I, neither have I, did you?, I hope so, I don't think so.
+twist: The two of you really have one strange thing in common.
+> I love silence, snakes and cold soup.
+> I've never owned a pillow.
+> Have you? Really? Then what's the name of your snake?
+
+~write
+Write a conversation in an elevator between two strangers who agree about everything, until one word.
+- so and neither with five different auxiliaries
+- I think so, I hope not, I'm afraid so
+- three surprised answers: Did you? Has she? Aren't they?
+
+~think
+What does everyone like that you don't? What have you done that your friends haven't?
+Will robots write poems people cry over? Is that good? Answer first in three words, then in three minutes.
+
+~test
+? "I've never been to Asia." "__" :: Neither have I. | So have I. | Neither did I.
+? "Is she going to be all right?" "I {hope so}. We're all worried." (two words)
+? [Diga em inglês] "Estou cansada." "Eu também." => "I'm tired." "So am I." | "I'm tired." "Me too."
+? [Corrija] "I don't speak Greek." "So do I. And you like it?" "I think yes." => "I don't speak Greek." "Neither do I. Do you like it?" "I think so." | "I don't speak Greek." "Neither do I. And do you like it?" "I think so." | "I don't speak Greek." "Me neither. Do you like it?" "I think so."
+open: Two spies from enemy countries share a table by accident. They discover, one short answer at a time, that they have the same life.
+
+# b050 | B1 | You can swim, can't you?
+refs: int 50
+pt: né? não é? (perguntinhas no fim)
+goal: Add the right tag to a sentence, and use the melody to ask or to agree.
+scene: Eleven twenty-six. The ice makes a noise like a very large stomach.
+
+~teach
+English builds its tag from the verb of the sentence. Positive sentence, negative tag: "It's cold, isn't it?" || O nosso "né?" serve para tudo; em inglês a tag muda. Frase afirmativa, tag negativa: repita o auxiliar e o pronome.
+? You're from Recife, {aren't} you? || Are vira aren't. || aren't you?
+Negative sentence, positive tag: "You don't smoke, do you?" || Frase negativa, tag afirmativa.
+? She hasn't left yet, __? :: has she | hasn't she | did she || Hasn't pede has. || has she?
+No auxiliary? Use do, does, did: "They won, didn't they?" || Sem auxiliar: do, does, did.
+? He drives a truck, {doesn't} he? || Drives: does. || doesn't he?
+Special ones: "Let's go, should we?" is rare; say "Let's go, okay?" "I'm late, aren't I?" "Nobody called, did they?" || Casos especiais: I'm... aren't I? Nobody... did they?
+? I'm on the list, {aren't} I? || Com I am, a tag é aren't I. || aren't I?
+Voice down = I'm sure, agree with me. Voice up = a real question. || Voz descendo: só confirme. Voz subindo: quero saber mesmo.
+? You want a real answer. Your voice at the end goes __. :: up | down | nowhere || Pergunta de verdade: sobe. || up
+? [Diga em inglês] Você sabe nadar, né? => You can swim, can't you? | You know how to swim, don't you? || Can: can't you. || You can swim, can't you?
+
+~form
+sentence | tag
+It{'s} good, | {isn't} it?
+You {didn't} see it, | {did} you?
+She {works} here, | {doesn't} she?
+We {should} go, | {shouldn't} we?
+Nobody {knows}, | {do} they?
+
+~watch
+You are Brazilian, isn't it? => You're Brazilian, aren't you? | You are Brazilian, aren't you? :: Repita o sujeito: aren't you.
+He likes you, isn't he? => He likes you, doesn't he? :: Likes: doesn't.
+You don't have a light, don't you? => You don't have a light, do you? :: Negativa: tag positiva.
+
+~usuk
+The British use tags all the time. Americans use fewer; they often say "right?" or "huh?": "Cold, huh?" "You're new, right?"
+
+~say
+You{'re not} going to cry, {are you}? | Você não vai chorar, vai?
+That {was} close, {wasn't it}? | Essa foi por pouco, não foi?
+You {didn't} tell her, {did you}? | Você não contou para ela, contou?
+We{'ve} met before, {haven't we}? | A gente já se conhece, não é?
+Nobody {saw} us, {did they}? | Ninguém nos viu, viu?
+If everyone at the bank {knew}, then it {wasn't} really a secret, {was it}? | Se todo mundo no banco sabia, então não era bem um segredo, era?
+
+~words
+close call | idiom | a dangerous thing that almost happened | foi por pouco | That was a {close call}. | também: That was close!
+bait | noun | food used to catch fish | isca | Pie makes terrible {bait}. | take the bait = morder a isca
+stomach | noun | where food goes in your body | estômago, barriga | My {stomach} is making noises. | STUM-ak; stomachache
+fisherman | noun | a person who catches fish | pescador | He's a quiet {fisherman}. | fishermen (plural); fishing rod = vara
+weekday | noun | any day except Saturday and Sunday | dia de semana | It's a {weekday}, isn't it? | on weekdays
+huh | phrase | right? (American, informal) | né? | Pretty cold, {huh}? | só na fala, entre amigos
+
+~talk On the ice
+Lucia: Mr. Lindgren? You are Mr. Lindgren, aren't you?
+Lindgren: You didn't drive onto the ice, did you?
+Rafael: It's thick, isn't it?
+Lindgren: It was, in February.
+Lucia: You know what day it is, don't you?
+Lindgren: It's Tuesday, isn't it?
+Lucia: It's the thirty-first.
+Lindgren: Ah.
+Rafael: You haven't signed anything, have you?
+Lindgren: No. Pie?
+Lucia: You're going to sign for us, aren't you? Tonight?
+Lindgren: That noise wasn't your stomach, was it, young man?
+Rafael: No, sir. It was yours, wasn't it?
+Lindgren: Then we'd better walk very slowly to the trees, hadn't we?
+? What day is it? => The thirty-first. | March 31. | Tuesday. | Tuesday, March 31. | The thirty-first of March. | March thirty-first.
+? What was the noise? => The ice. | The ice was cracking. | The ice breaking. | It was the ice.
+? "You didn't drive onto the ice, did you?" Mr. Lindgren is... :: worried | happy | bored
+
+~read Isn't it
+They'd been married so long that most of it had worn away, and what was left was the end of the sentences. "Isn't it," he'd say, at the window. "It is," she'd say. "Didn't they?" "They did." We found it funny, my sister and I. We used to do it in the car. "Wouldn't you?" "I would!" When she died, he went on for a while. "Hasn't it," he'd say to the garden, and he'd leave the space, exactly as long as she would have needed. You could have put your hand in it. I didn't know what to do. One evening the light was doing something to the wall across the street, making it look as if it were made of honey, and he put his cup down. "Doesn't it," he said. My sister was washing the dishes. She didn't turn around. "It does," she said, in my mother's voice, and he picked up his cup again, and he drank.
+? What does "the space" mean? => The silence for his wife's answer. | The time she needed to answer. | The pause for her answer. | The pause where his wife would answer. | A pause for his wife's answer.
+? What does the sister do for her father? :: She gives the answer their mother would give. | She washes his cup. | She tells him to stop.
+? "Didn't they?" "They {did}."
+
+~sound
+use: rising, falling
+words: isn't it, aren't you, did they, wasn't she
+line: You locked the door, didn't you? You did lock it, didn't you?
+
+~role
+you: someone who is almost sure of everything
+they: a stranger who is not who you think
+goal: Confirm ten facts with tags; let your voice rise when you begin to doubt.
+twist: The stranger knows more about you than you know about them.
+> We've met, haven't we? In Denver?
+> You were wearing yellow, weren't you? And you lost something.
+> You still have it, don't you?
+
+~write
+Write a scene with two old friends on a bench: every line ends with a tag or answers one.
+- ten tags with at least six different auxiliaries
+- one with nobody or nothing
+- one that is really a question, and hurts
+
+~think
+Say five things you're almost sure about your best friend, with tags. Which one would surprise them?
+What do people always say to you with a tag? "You're the quiet one, aren't you?"
+
+~test
+? You won't tell anyone, __? :: will you | won't you | do you
+? He used to work here, {didn't} he?
+? [Diga em inglês] Está frio, né? => It's cold, isn't it? | It's cold, right? | It's cold, huh?
+? [Corrija] You live here, isn't it? You don't have a car, don't you? => You live here, don't you? You don't have a car, do you?
+open: You're stuck in an elevator with someone famous, and you don't want to ask directly who it is. Find out, using only sentences with tags.
