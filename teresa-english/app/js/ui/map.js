@@ -122,7 +122,6 @@ function unitRow(app, u, here, study) {
 /** @param {{study: (id: string, step?: string) => void, paste: () => void}} act */
 export function mapScreen(app, { study, paste }) {
   const { segments, units, byId } = app.index, state = app.store.get(), here = place(state, units), u = byId[here.unit];
-  document.documentElement.dataset.run = u.run;
   const hero = h('div', { class: 'here' },
     h('p', { class: 'where' }, runSign(u.run), here.fresh ? `Pista verde, unidade 1 de ${units.length} até o topo do C2` : `${nameOf(u)}, etapa ${stepIndex(here.step) + 1} de 13: ${stepOf(here.step).en}`),
     h('h1', { lang: 'en' }, u.title),

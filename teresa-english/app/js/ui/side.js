@@ -9,18 +9,28 @@ import { aiReady, aiStatus, ask, explainAi } from '../ai.js';
 
 let pane = null, back = null;
 
+/** Below this width the pane covers the page, and what it covers must not take the focus. */
+const beside = matchMedia('(min-width: 1240px)');
+const cover = () => { for (const el of document.querySelectorAll('.top, #main')) el.inert = !!pane && !beside.matches; };
+beside.addEventListener('change', cover);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing && pane && !document.querySelector('dialog[open]')) closeSide(); });
+
 function openPane(title, tools, ...body) {
   back ??= document.activeElement;
   pane?.remove();
-  pane = h('aside', { class: 'side', 'aria-label': title }, h('div', { class: 'side-head' }, h('h2', {}, title), tools, button('Fechar', { icon: 'cross', kind: 'quiet', on: closeSide })), body);
-  pane.addEventListener('keydown', e => { if (e.key === 'Escape') closeSide(); });
+  const head = h('h2', { tabindex: '-1' }, title);
+  pane = h('aside', { class: 'side', 'aria-label': title }, h('div', { class: 'side-head' }, head, tools, button('Fechar', { icon: 'cross', kind: 'quiet', on: closeSide })), body);
   document.body.append(pane);
   document.body.classList.add('has-side');
+  cover();
+  if (!beside.matches) head.focus();
 }
 export function closeSide() {
-  pane?.remove();
+  if (!pane) return;
+  pane.remove();
   pane = null;
   document.body.classList.remove('has-side');
+  cover();
   back?.isConnected && back.focus();
   back = null;
 }
@@ -61,7 +71,7 @@ export function openTeresa(where, message) {
   if (!turns.length) log.append(h('p', { class: 'muted' }, 'Pergunte qualquer coisa sobre o que está na tela. A atividade espera por você no mesmo ponto.'));
   turns.forEach(([who, text]) => bubble(who, text));
   openPane('Teresa', null, h('div', { class: 'talkbox' }, log, form));
-  if (!coarse() && !message) field.focus();
+  if (!coarse() && !(message && beside.matches)) field.focus();
   const prompt = () => chatPrompt({ ...where(), turns });
 
   async function send(text) {

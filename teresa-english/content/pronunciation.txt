@@ -114,3 +114,58 @@ ope | OW1 P
 scooch | S K UW1 CH
 uff | UH1 F
 belém | B EH0 L EH1 M
+// CMUdict gives these two main stresses. The strong syllable is the one said here.
+// Letters said one by one: the last one is strong.
+a.m | EY2 EH1 M
+p.m | P IY2 EH1 M
+d.k | D IY2 K EY1
+dcf | D IY2 S IY2 EH1 F
+fbi | EH2 F B IY2 AY1
+g.b.c | JH IY2 B IY2 S IY1
+h.c | EY2 CH S IY1
+j.s | JH EY2 EH1 S
+ls | EH2 L EH1 S
+mba | EH2 M B IY2 EY1
+ok | OW2 K EY1
+rsvp | AA2 R EH2 S V IY2 P IY1
+t.b | T IY2 B IY1
+t.h | T IY2 EY1 CH
+tv | T IY2 V IY1
+uv | Y UW2 V IY1
+// Strong at the end.
+thirteen | TH ER2 T IY1 N
+fourteen | F AO2 R T IY1 N
+fourteenth | F AO2 R T IY1 N TH
+seventeen | S EH2 V AH0 N T IY1 N
+nineteen | N AY2 N T IY1 N
+nineteenth | N AY2 N T IY1 N TH
+downhill | D AW2 N HH IH1 L
+downstairs | D AW2 N S T EH1 R Z
+downtown | D AW2 N T AW1 N
+engineer | EH2 N JH AH0 N IH1 R
+halfway | HH AE2 F W EY1
+homemade | HH OW2 M M EY1 D
+lemonade | L EH2 M AH0 N EY1 D
+lemonades | L EH2 M AH0 N EY1 D Z
+mankind | M AE2 N K AY1 N D
+nearby | N IH2 R B AY1
+outdoors | AW2 T D AO1 R Z
+outside | AW2 T S AY1 D
+overdue | OW2 V ER0 D UW1
+overhear | OW2 V ER0 HH IY1 R
+overheard | OW2 V ER0 HH ER1 D
+overnight | OW2 V ER0 N AY1 T
+thereby | DH EH2 R B AY1
+worthwhile | W ER2 TH W AY1 L
+// Strong at the beginning, or in the middle.
+baseball | B EY1 S B AO2 L
+coworker | K OW1 W ER2 K ER0
+coworkers | K OW1 W ER2 K ER0 Z
+everyday | EH1 V R IY0 D EY2
+foregone | F AO1 R G AO2 N
+forthright | F AO1 R TH R AY2 T
+somewhat | S AH1 M W AH2 T
+upside | AH1 P S AY2 D
+duration | D UH0 R EY1 SH AH0 N
+relocation | R IY2 L OW0 K EY1 SH AH0 N
+rereading | R IY2 R IY1 D IH0 NG

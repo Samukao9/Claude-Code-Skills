@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks } from './validate.mjs';
-import { pronounce, parsePronunciation, parseSounds } from './pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseSounds } from './pron.mjs';
 import { toEntry } from '../app/js/core/phonetics.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -22,6 +22,7 @@ const say = (word, where) => {
   if (w in pron || overrides[w]?.arpa === '-') return; // '-' marks a word that is not English
   const arpa = pronounce(w, dictionary, overrides);
   if (!arpa) { errors.push(`${where}: no pronunciation for "${w}" (add it to content/pronunciation.txt)`); pron[w] = ''; return; }
+  if (!oneStress(arpa)) errors.push(`${where}: "${w}" has two main stresses in the dictionary, ${arpa} (choose one in content/pronunciation.txt)`);
   const o = overrides[w];
   pron[w] = o?.other ? [arpa, o.other, o.note] : arpa;
 };
@@ -52,8 +53,8 @@ for (const s of Object.values(sounds)) {
   const ipa = w => w.split(' ').map(x => toEntry([].concat(pron[x.toLowerCase()])[0]).ipa).join(' ');
   for (const [a, b] of s.pairs ?? []) if (ipa(a).replace(/[ˈˌ]/g, '') === ipa(b).replace(/[ˈˌ]/g, '')) errors.push(`sound ${s.id}: "${a}" and "${b}" sound the same`);
 }
-const books = {};
-for (const f of fs.readdirSync(path.join(content, 'books')).filter(f => f.endsWith('.json'))) books[f.slice(0, -5)] = JSON.parse(read(`books/${f}`));
+// In the order the learner meets them.
+const books = Object.fromEntries([...new Set(units.flatMap(u => u.refs.map(r => r.book)))].filter(k => fs.existsSync(path.join(content, 'books', `${k}.json`))).map(k => [k, JSON.parse(read(`books/${k}.json`))]));
 const { errors: wrong, loose } = checkBooks(units, books);
 errors.push(...wrong);
 // The last level goes beyond the books, so by then no exercise may be left out.

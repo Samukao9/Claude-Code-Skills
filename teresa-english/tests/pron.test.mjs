@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pronounce, parsePronunciation, parseSounds } from '../tools/pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseSounds } from '../tools/pron.mjs';
 
 const dict = { boot: 'B UW1 T', watch: 'W AA1 CH', rent: 'R EH1 N T', snow: 'S N OW1', pants: 'P AE1 N T S', board: 'B AO1 R D', live: 'L AY1 V', call: 'K AO1 L', walk: 'W AO1 K', make: 'M EY1 K', stop: 'S T AA1 P', happy: 'HH AE1 P IY0', slow: 'S L OW1' };
 
@@ -28,6 +28,12 @@ test('builds a compound from two known words, with the first one stronger', () =
 
 test('admits when it does not know', () => {
   assert.equal(pronounce('zzyzx', dict, {}), null);
+});
+
+test('a word with two main stresses teaches the wrong rhythm, so it has to be settled by hand', () => {
+  assert.ok(!oneStress('N IH1 R B AY1'));
+  assert.ok(oneStress('N IH2 R B AY1'));
+  assert.ok(oneStress('DH AH0'));
 });
 
 test('reads the override file', () => {

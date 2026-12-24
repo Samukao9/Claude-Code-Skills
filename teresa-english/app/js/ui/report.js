@@ -33,7 +33,7 @@ function testRows(acts, answers) {
 const CLOSING = {
   open: 'A próxima unidade só abre quando você autorizar. Se preferir, reforce antes o que ainda não está firme.',
   closed: 'Você já encerrou esta unidade.',
-  last: 'Esta é a última unidade da montanha. Encerre quando estiver satisfeito com ela.',
+  last: 'Esta é a última unidade da montanha. Encerre quando quiser.',
   lastClosed: 'Você encerrou a última unidade da montanha. As quatro pistas continuam abertas, e REVISAR traz o que ainda não está firme.',
 };
 

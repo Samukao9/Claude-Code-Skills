@@ -69,7 +69,7 @@ const CONTROL = {
   pick(a, check) {
     const { q, ctx } = a;
     const [before, after] = q.stem.split('__');
-    const blank = h('span', { class: 'blank', 'aria-label': 'lacuna' });
+    const blank = h('span', { class: 'blank', role: 'img', 'aria-label': 'lacuna' });
     let stem = [q.stem];
     if (after !== undefined) stem = [before, blank, after];
     else if (ctx.target && q.stem.includes(ctx.target)) { const i = q.stem.indexOf(ctx.target); stem = [q.stem.slice(0, i), h('mark', {}, ctx.target), q.stem.slice(i + ctx.target.length)]; }
@@ -90,7 +90,7 @@ const CONTROL = {
           b.lastChild.className === 'mark' && b.lastChild.remove();
           if (good || out || picked) b.append(h('span', { class: 'mark' }, icon(out ? 'cross' : 'check'), h('span', { class: 'visually-hidden' }, out ? 'descartada' : good ? 'certa' : 'escolhida')));
         }
-        if (over && at.mode === 'learn') { blank.textContent = q.options[0]; blank.removeAttribute('aria-label'); }
+        if (over && at.mode === 'learn') { blank.textContent = q.options[0]; blank.removeAttribute('role'); blank.removeAttribute('aria-label'); }
       },
       lock() {},
     };

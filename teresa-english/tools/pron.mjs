@@ -31,6 +31,9 @@ export function pronounce(word, dict, overrides) {
   return null;
 }
 
+/** CMUdict often gives a compound two main stresses. A learner needs to know which one is the strong one. */
+export const oneStress = arpa => (arpa.match(/1/g) ?? []).length <= 1;
+
 const lines = text => text.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('//'));
 
 export function parsePronunciation(text) {

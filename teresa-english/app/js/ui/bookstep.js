@@ -147,7 +147,7 @@ export function book(a, env) {
     }
 
     return [
-      h('p', { class: 'muted' }, `${b.name}, ${spanOf(page, ctx.pieces.at(-1)[0])}${open ? ` (${page} do PDF)` : ''}. ${ctx.to ? `Itens ${ctx.from} a ${ctx.to}. O exemplo resolvido pode ficar em branco.` : 'Exercício de resposta livre.'}`),
+      h('p', { class: 'muted' }, `${b.name}, ${spanOf(page, ctx.pieces.at(-1)[0])}${open ? ` (${page} do PDF)` : ''}. ${ctx.to ? `Itens ${ctx.from} a ${ctx.to}.${ctx.from <= 1 ? ' O exemplo resolvido pode ficar em branco.' : ''}` : 'Exercício de resposta livre.'}`),
       open && sheet(ctx.book, ctx.pieces, `Exercício ${ctx.n} do ${b.name}`),
       open && h('div', { class: 'row' }, button('Ver a explicação do livro', { icon: 'book', on: () => env.openBook(ctx.book, ctx.read) }), button('Ver a página inteira', { on: () => env.openBook(ctx.book, page) })),
       h('div', { class: 'items' }, rows.map(r => r.el)), tools, out,

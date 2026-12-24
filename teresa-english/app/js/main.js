@@ -4,7 +4,7 @@ import { mapScreen } from './ui/map.js';
 import { lessonScreen, command, forget, redoPending, flushDrafts, nowDoing } from './ui/lesson.js';
 import { progressScreen, notebookScreen, settingsScreen, finishDialog, pasteDialog } from './ui/pages.js';
 import { closeSide } from './ui/side.js';
-import { COMMANDS, stepStatus } from './core/session.js';
+import { COMMANDS, place, stepStatus } from './core/session.js';
 import { STEPS } from './core/plan.js';
 import { mergeStates } from './core/progress.js';
 import { createStore } from './core/store.js';
@@ -66,6 +66,7 @@ function draw() {
   stop();
   closeSide();
   document.body.classList.toggle('in-lesson', r === 'aula');
+  document.documentElement.dataset.run = app.index.byId[place(store.get(), app.index.units).unit].run;
   $('nav').replaceChildren(...PAGES.map(([key, name, i]) => h('a', { href: `#${key}`, 'aria-current': key === r ? 'page' : null, data: ['mapa', 'progresso'].includes(key) ? { keep: '1' } : {} }, icon(i), h('span', {}, name))));
   if (r === 'aula') { const { el, ready } = lessonScreen(app, { onCommand }); lessonReady = ready; main.replaceChildren(el); }
   else main.replaceChildren({ mapa: mapScreen, progresso: progressScreen, caderno: notebookScreen, ajustes: settingsScreen }[r](app, actions));

@@ -52,7 +52,6 @@ export function pasteDialog(app, onDone) {
 
 export function progressScreen(app, { study, redo, paste, next }) {
   const state = app.store.get(), { segments, byId, units } = app.index, here = place(state, units), u = byId[here.unit];
-  document.documentElement.dataset.run = u.run;
   const counts = Object.keys(RUNS).map(run => {
     const all = segments.filter(x => x.run === run).flatMap(x => x.units);
     return { run, all: all.length, closed: all.filter(id => state.closed.includes(id)).length };
@@ -61,10 +60,10 @@ export function progressScreen(app, { study, redo, paste, next }) {
   return page('Progresso', here.fresh ? 'Ainda não há histórico aqui.' : `Você está na ${nameOf(u).toLowerCase()}, etapa ${stepIndex(here.step) + 1} de 13.`,
     here.fresh && h('div', { class: 'empty' }, h('p', {}, 'Comece a primeira aula ou cole o último registro para retomar de onde parou.'), h('div', { class: 'row' }, button('Começar', { kind: 'main', on: () => study() }), button('Colar meu registro', { on: paste }))),
     part('As quatro pistas', h('ul', { class: 'runs' }, counts.map(c => h('li', { data: { run: c.run } }, runSign(c.run), h('strong', {}, `${RUNS[c.run].name}, ${RUNS[c.run].level}`), h('span', { class: 'muted' }, `${c.closed} de ${c.all} unidades`), h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * c.closed) / c.all}%` })))))),
-    !here.fresh && part('Nesta unidade', h('p', {}, en(u.title), `, ${u.pt}.`), h('div', { class: 'tablewrap' }, h('table', { class: 'meter' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Situação'), h('th', { scope: 'col' }, 'Respostas'))),
+    !here.fresh && part('Nesta unidade', h('p', {}, en(u.title), h('br'), h('span', { class: 'muted' }, u.pt)), h('div', { class: 'tablewrap' }, h('table', { class: 'meter' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Situação'), h('th', { scope: 'col' }, 'Respostas'))),
       h('tbody', {}, unitReport(state, u.id).map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, statusTag(r.status)), h('td', {}, String(r.n))))))), h('p', { class: 'small muted' }, `${STATUS.solid[1]}: oito em cada dez respostas recentes saíram sem ajuda. Menos de três respostas ainda não dizem nada.`)),
     part('Pendências', state.pend.length ? h('ul', { class: 'errs' }, state.pend.slice(-30).reverse().map(p => h('li', {}, h('p', {}, h('strong', {}, p.why), h('br'), h('span', { class: 'muted' }, `${byId[p.unit]?.title ?? p.unit}, ${stepOf(p.step)?.en ?? ''}`)), h('div', { class: 'row' }, button('Fazer agora', { on: () => redo(p) }), button('Tirar da lista', { kind: 'quiet', on: e => { app.store.update(s => ({ ...s, pend: s.pend.filter(x => x.id !== p.id) })); e.currentTarget.closest('li').remove(); } }))))) : h('p', { class: 'muted' }, 'Nada pulado nem ilegível.')),
-    part('Erros que voltam', open.length ? h('p', {}, `${open.length} ${open.length === 1 ? 'ponto aberto' : 'pontos abertos'}. O mais frequente: `, en(open.toSorted((a, b) => b.n - a.n)[0].fix), '.') : h('p', { class: 'muted' }, 'Nenhum erro em aberto.'), open.length > 0 && h('div', { class: 'row' }, button('Revisar agora', { icon: 'again', on: () => study('REVISAR') }), h('a', { class: 'btn', href: '#caderno' }, 'Ver no caderno'))),
+    part('Erros que voltam', open.length ? h('p', {}, `${open.length} ${open.length === 1 ? 'ponto aberto' : 'pontos abertos'}. O mais frequente: `, en(open.toSorted((a, b) => b.n - a.n)[0].fix)) : h('p', { class: 'muted' }, 'Nenhum erro em aberto.'), open.length > 0 && h('div', { class: 'row' }, button('Revisar agora', { icon: 'again', on: () => study('REVISAR') }), h('a', { class: 'btn', href: '#caderno' }, 'Ver no caderno'))),
     part('Registro', h('p', {}, 'Um texto curto com unidade, etapa, erros, vocabulário e próxima atividade.'), h('div', { class: 'row' }, button('Gerar registro', { icon: 'flag', kind: 'main', on: () => finishDialog(app, next()) }), button('Colar um registro', { on: paste }))));
 }
 
@@ -74,15 +73,30 @@ export function notebookScreen(app, { study }) {
   const saved = Object.entries(state.mine).filter(([k]) => k.startsWith('w:')).map(([k, v]) => ({ key: k, ...v }));
   const words = h('div', { class: 'part' }), errors = state.errors;
   const texts = Object.entries(state.mine).filter(([k, v]) => typeof v === 'string' && v.trim().split(/\s+/).length > 3 && /^[a-z]\d{3}:(writing|thinking|reading|vocab|grammar|final):/.test(k));
+  let turn = 0;
+  /** A few cards at a time, so that what comes after the vocabulary stays in reach. */
   async function drawWords(all) {
-    const list = met.filter(w => all || w.strength < 3).sort((a, b) => a.strength - b.strength || b.at - a.at).slice(0, 60);
-    const cards = await Promise.all(list.map(async x => { const w = (await loadUnit(x.unit).catch(() => null))?.words.find(y => y.w === x.w); return w && wordCard(w); }));
-    words.replaceChildren(list.length ? h('div', { class: 'wordlist' }, cards.filter(Boolean)) : h('p', { class: 'muted' }, all ? 'As palavras aparecem aqui depois que você as encontra na etapa Vocabulary.' : 'Nenhuma palavra pedindo reforço.'));
+    const mine = ++turn;
+    const list = met.filter(w => all || w.strength < 3).sort((a, b) => a.strength - b.strength || b.at - a.at);
+    if (!list.length) { words.replaceChildren(h('p', { class: 'muted' }, all ? 'As palavras aparecem aqui depois que você as encontra na etapa Vocabulary.' : 'Nenhuma palavra pedindo reforço.')); return; }
+    const grid = h('div', { class: 'wordlist' }), left = h('p', { class: 'small muted', role: 'status' });
+    let shown = 0;
+    const next = button('Mostrar mais palavras', { on: async () => { const from = grid.children.length; await add(); grid.children[from]?.focus(); } });
+    async function add() {
+      const batch = list.slice(shown, shown += 8);
+      const found = await Promise.all(batch.map(async x => (await loadUnit(x.unit).catch(() => null))?.words.find(y => y.w === x.w)));
+      grid.append(...found.filter(Boolean).map(w => { const card = wordCard(w); card.tabIndex = -1; return card; }));
+      left.textContent = `${Math.min(shown, list.length)} de ${list.length} palavras.`;
+      next.hidden = shown >= list.length;
+    }
+    await add();
+    if (mine !== turn) return; // the other list was asked for in the meantime
+    words.replaceChildren(grid, h('div', { class: 'row' }, next, left));
   }
   const filter = h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Quais palavras mostrar' }, [['Para reforçar', false], ['Todas', true]].map(([t, all], i) => h('button', { type: 'button', 'aria-pressed': String(i === 0), on: { click: e => { [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawWords(all); } } }, t)));
   drawWords(false);
   return page('Caderno', 'O que você já encontrou e o que ainda tropeça.',
-    part('Erros recorrentes', errors.length ? [h('div', { class: 'row' }, button('Praticar os abertos', { icon: 'again', kind: 'main', on: () => study('REVISAR') })), h('ul', { class: 'errs' }, errors.slice(0, 40).map(e => h('li', {}, h('p', { class: 'small muted' }, `${byId[e.unit]?.title ?? ''}. ${e.n} ${e.n === 1 ? 'vez' : 'vezes'}. ${e.open ? 'Em aberto' : 'Resolvido'}.`), fixList([['Você escreveu', e.mine], ['Correção', e.fix], ['Mais natural', e.natural], ['Por quê', e.why, true]]))))] : h('p', { class: 'muted' }, 'Quando algo não sair, a sua frase e a correção ficam aqui e voltam nas revisões.')),
+    part('Erros recorrentes', errors.length ? [h('div', { class: 'row' }, button('Praticar os abertos', { icon: 'again', kind: 'main', on: () => study('REVISAR') })), h('ul', { class: 'errs' }, errors.slice(0, 40).map(e => h('li', {}, h('p', { class: 'small muted' }, en(byId[e.unit]?.title ?? ''), ` (${e.n} ${e.n === 1 ? 'vez' : 'vezes'}, ${e.open ? 'em aberto' : 'resolvido'})`), fixList([['Você escreveu', e.mine], ['Correção', e.fix], ['Mais natural', e.natural], ['Por quê', e.why, true]]))))] : h('p', { class: 'muted' }, 'Quando algo não sair, a sua frase e a correção ficam aqui e voltam nas revisões.')),
     part('Vocabulário', met.length > 0 && filter, words),
     saved.length > 0 && part('Palavras que você guardou', h('ul', { class: 'errs' }, saved.map(w => h('li', {}, h('div', { class: 'word' }, en(w.w, 'b', 'big'), w.ipa && h('span', { class: 'ipa' }, `/${w.ipa}/`)), en(w.ex, 'p'), h('div', { class: 'row' }, !noVoice() && hear(w.w), button('Tirar', { kind: 'quiet', on: e => { app.store.update(s => { const mine = { ...s.mine }; delete mine[w.key]; return { ...s, mine }; }); e.currentTarget.closest('li').remove(); } })))))),
     texts.length > 0 && part('Seus textos', h('ul', { class: 'errs' }, texts.slice(-30).reverse().map(([k, v]) => h('li', {}, h('p', { class: 'small muted' }, `${byId[k.slice(0, 4)]?.title ?? ''}, ${stepOf(k.split(':')[1])?.en ?? ''}`), h('p', { class: 'en', lang: 'en', style: 'white-space:pre-wrap' }, v))))));
@@ -93,7 +107,7 @@ const VOICE = { claude: 'Voz do Claude.', browser: 'Voz do navegador, em inglês
 
 export function settingsScreen(app, { paste, saveProfile }) {
   const p = { ...app.learner }, live = [];
-  const watch = (on, fn) => { const node = h('div'); const draw = () => node.replaceChildren(...[fn()].flat().filter(Boolean)); draw(); live.push(on(() => (node.isConnected ? draw() : null))); return node; };
+  const watch = (on, fn) => { const node = h('div', { class: 'shelf' }); const draw = () => node.replaceChildren(...[fn()].flat().filter(Boolean)); draw(); live.push(on(() => (node.isConnected ? draw() : null))); return node; };
   const input = (key, label, hint, area) => h('label', { class: 'lab' }, label, h(area ? 'textarea' : 'input', { class: 'field pt', type: area ? null : 'text', rows: area ? 3 : null, value: null, on: { input: e => { p[key] = e.target.value; } } }), hint && h('span', { class: 'small muted' }, hint));
   const fields = [input('name', 'Seu nome'), input('level', 'Nível aproximado', 'Por exemplo: perto do B1.'), input('about', 'Sobre você', 'Trabalho, estudos, interesses e situações em que usa inglês. A Teresa usa isto para escolher exemplos e simulações.', true)];
   ['name', 'level', 'about'].forEach((k, i) => { fields[i].querySelector('.field').value = p[k] ?? ''; });
