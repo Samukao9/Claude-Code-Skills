@@ -1,0 +1,115 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { parseUnits } from '../tools/parse.mjs';
+import { validateUnit, collectWords, checkBooks, checkCovers } from '../tools/validate.mjs';
+
+const read = () => parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8')).units;
+const sounds = new Set(['contractions', 'th-voiced', 'rising', 'falling', 'final-nasals', 'linking']);
+const problems = change => { const u = structuredClone(read()[0]); change(u); return validateUnit(u, { sounds }).join('\n'); };
+
+test('real units pass', () => {
+  for (const u of read()) assert.deepEqual(validateUnit(u, { sounds }), []);
+});
+
+test('a missing or thin step is reported', () => {
+  assert.match(problems(u => { delete u.role; }), /role/);
+  assert.match(problems(u => { u.say.length = 3; }), /say/);
+  assert.match(problems(u => { u.test.qs.length = 1; }), /test/);
+});
+
+test('a "mistake" that the checker would accept is reported', () => {
+  assert.match(problems(u => { u.watch[0] = { wrong: 'I am 22.', right: ["I'm 22."], why: 'x' }; }), /watch 1/);
+});
+
+test('a transformation whose answer equals the prompt is reported', () => {
+  assert.match(problems(u => { u.test.qs[1] = { k: 'full', stem: 'We are ready.', answers: ["We're ready."] }; }), /same as the prompt/);
+});
+
+test('repeated options, British spelling, unknown sounds and stray marks are reported', () => {
+  assert.match(problems(u => { u.teach.flatMap(t => t.qs).find(q => q.options).options = ['are', 'is', 'is']; }), /repeated option/);
+  assert.match(problems(u => { u.say[0].en = 'My favourite colour is blue.'; }), /British spelling/);
+  assert.match(problems(u => { u.sound.use = ['nope']; }), /unknown sound/);
+  assert.match(problems(u => { u.words[0].ex = 'I am afraid.'; }), /words afraid/);
+  assert.match(problems(u => { u.test.qs[0] = { k: 'gap', stem: ['My phone __ old, but the photos ', ['are'], ' good.'] }; }), /stray blank/);
+});
+
+test('American words that only look British are left alone', () => {
+  for (const s of ['A realistic plan needs realism.', 'He sent a telegram to the center.', 'Many organisms live here.', 'She only drinks Earl Grey.']) assert.doesNotMatch(problems(u => { u.role.they = s; }), /British/, s);
+  for (const s of ['I realised it late.', 'The organisation grew.', 'She apologises a lot.', 'The earl wore a grey hat.']) assert.match(problems(u => { u.role.they = s; }), /British/, s);
+});
+
+test('collects every English word that needs a pronunciation', () => {
+  const words = collectWords(read()[0]);
+  for (const w of ['afraid', "they're", 'penguin', 'recife']) assert.ok(words.has(w), w);
+  for (const w of ['português', 'não', '22']) assert.ok(!words.has(w), w);
+});
+
+test('every exercise of a book by chapters belongs to exactly one unit', () => {
+  const books = { azar: { pages: 567, offset: 14, chapters: 20, units: {}, ex: [1, 2, 3, 5].map(n => ({ c: 2, n, crop: [[30, 0, 1]] })) } };
+  const unit = (id, ...refs) => ({ id, at: `x:${id}`, refs });
+  const azar = (ex, pages = [12, 20]) => ({ book: 'azar', chapter: 2, pages, ex });
+  assert.deepEqual(checkBooks([unit('k001', azar([1, 5]))], books), { errors: [], loose: [] });
+  assert.deepEqual(checkBooks([unit('k001', azar([1, 2]))], books).loose, ['2.3', '2.5']);
+  assert.match(checkBooks([unit('k001', azar([1, 3])), unit('k002', azar([3, 5]))], books).errors[0], /2\.3 is already in k001/);
+  assert.match(checkBooks([unit('k001', azar([1, 6]))], books).errors[0], /no exercise 2\.6/);
+  assert.match(checkBooks([unit('k001', azar([1, 2], [18, 20]))], books).errors[0], /2\.1 is on page 16/);
+  assert.match(checkBooks([unit('g001', { book: 'ess', unit: 9 })], { ess: { units: { 1: {} } } }).errors[0], /ess has no unit 9/);
+});
+
+test('a unit of a book that the course forgets is reported', () => {
+  const books = { bas: { units: { 1: {}, 2: {}, 3: {} } } }, unit = (id, n) => ({ id, at: 'x:1', refs: [{ book: 'bas', unit: n }] });
+  assert.deepEqual(checkBooks([unit('g001', 1), unit('g002', 1)], books).loose, ['bas 2', 'bas 3']);
+  assert.deepEqual(checkBooks([unit('g001', 1), unit('g002', 2), unit('g003', 3)], books).loose, []);
+});
+
+const WHY = `
+~covers
+ess 1A | formas | t1 form
+ess 1B | it | t2
+
+~why
+Be diz o que alguém é e como está.
+draw: agora :: bar -2 2 I'm cold ; now
+= am | o sujeito é I | Tem um dono só. | {I'm} ready. | Estou pronto. | {I'm} from Recife.
+= is | o sujeito é um só | Troque por he, she ou it. | The floor {is} wet. | O chão está molhado. | Maya {is} upstairs.
+? Por que "are" com "you"? || Porque nasceu plural.
+? Por que o sujeito é obrigatório? || Porque o verbo não mostra quem é.
+! Quem é o sujeito?
+`;
+const rooted = change => { const u = structuredClone(read()[0]); Object.assign(u, (({ why, covers }) => ({ why, covers }))(parseUnits(`# g001 | A1 | x\n${WHY}`).units[0])); change?.(u); return validateUnit(u, { sounds }).join('\n'); };
+
+test('a unit with its reasons passes, and each weak spot is reported', () => {
+  assert.equal(rooted(), '');
+  assert.match(rooted(u => { u.why.core = []; }), /why: needs the idea/);
+  assert.match(rooted(u => { u.why.uses.length = 1; }), /why: needs at least 2 uses/);
+  assert.match(rooted(u => { u.why.asks.length = 1; }), /why: needs at least 2 questions/);
+  assert.match(rooted(u => { delete u.why.tip; }), /why: needs "!"/);
+  assert.match(rooted(u => { u.why.uses[1].when = 'o sujeito é I'; }), /why use 2: same situation as another use/);
+  assert.match(rooted(u => { u.why.uses[0].ex = 'I am ready.'; }), /why use 1: mark the form with \{\}/);
+  assert.match(rooted(u => { u.why.uses[0].more = 'My favourite {is} blue.'; }), /British spelling "favourite"/);
+  assert.match(rooted(u => { u.why.asks[0].q = 'Are com you'; }), /why question 1: must be a question/);
+  assert.match(rooted(u => { u.why.asks[0].a = 'Nasceu plural \u2013 e ficou.'; }), /use plain quotes and no dashes/);
+});
+
+test('a place that the unit does not have is reported', () => {
+  assert.match(rooted(u => { u.covers[0].in = ['t9']; }), /covers "formas": there is no t9/);
+  assert.match(rooted(u => { u.covers[0].in = ['usuk']; delete u.usuk; }), /there is no usuk/);
+});
+
+test('the words of the examples in the reasons get a pronunciation too', () => {
+  const u = read()[0];
+  u.why = { core: ['x'], uses: [{ form: 'am', when: 'a', why: 'b', ex: "{I'm} upstairs.", pt: 'x', more: '{I\'m} downstairs.' }], asks: [], tip: 'x' };
+  const words = collectWords(u);
+  assert.ok(words.has('upstairs') && words.has('downstairs'));
+});
+
+test('every lettered section and every chart of the books has a unit that teaches it', () => {
+  const books = { ess: { units: { 1: { s: [0.1, 0.5] } } }, azar: { units: {}, charts: [['2-1', 27, 0.1], ['2-2', 27, 0.3]] } };
+  const unit = (id, refs, ...at) => ({ id, at: `x:${id}`, refs, covers: [{ at, pt: 'x', in: ['t1'] }] });
+  const ess = { book: 'ess', unit: 1 }, azar = { book: 'azar', chapter: 2, pages: [13, 14] };
+  assert.deepEqual(checkCovers([unit('g001', [ess], 'ess 1A', 'ess 1B'), unit('k001', [azar], 'azar 2-1', 'azar 2-2')], books), { errors: [], loose: [] });
+  assert.deepEqual(checkCovers([unit('g001', [ess], 'ess 1A'), unit('k001', [azar], 'azar 2-2')], books).loose, ['ess 1B', 'azar 2-1']);
+  assert.match(checkCovers([unit('g001', [ess], 'ess 1C')], books).errors[0], /ess has no section 1C/);
+  assert.match(checkCovers([unit('g001', [], 'ess 1A')], books).errors[0], /ess 1A is not in the unit's refs/);
+});

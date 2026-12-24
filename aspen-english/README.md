@@ -1,0 +1,68 @@
+# Aspen: inglês do A1 ao C2
+
+App de navegador em que a professora Aspen leva um brasileiro do A1 ao C2 em inglês americano. O curso é um mapa de pistas de esqui com 330 unidades, e cada unidade tem 13 etapas, da gramática à avaliação final. O app mostra uma atividade por vez, dá pista antes da solução, corrige e retoma do ponto exato. Quem decide o ritmo é o aluno: não há horário, meta diária nem cronômetro.
+
+## Usar
+
+O app foi feito para rodar como artifact privado no claude.ai, sem instalação. Ali o Claude corrige os textos, faz o outro personagem nas conversas e responde perguntas, e o progresso acompanha a conta em qualquer aparelho. Para criar o seu, rode o build e peça ao Claude Code um artifact com a pasta `aspen-english/app`.
+
+Na primeira vez, abra Ajustes, escreva o seu perfil e abra os seus PDFs. O app reconhece cada livro pelo número de páginas e guarda o arquivo só naquele aparelho. Depois disso, basta apertar Continuar.
+
+## Rodar no computador
+
+Com Node.js 22, dentro de `aspen-english/`:
+
+```bash
+npm install
+```
+
+```bash
+npm run build
+```
+
+```bash
+npm run serve
+```
+
+O endereço é http://localhost:4173. Fora do claude.ai, as respostas fechadas continuam corrigidas, a voz é a do navegador e o progresso fica naquele navegador. A correção de textos dá lugar a uma lista de conferência e a um texto pronto para levar a uma conversa.
+
+## Testar
+
+```bash
+npm test
+```
+
+```bash
+npm run e2e
+```
+
+O segundo comando usa o app como um aluno usaria e precisa do Playwright com o Chromium. Três variáveis de ambiente são opcionais:
+
+| Variável | Para quê |
+|---|---|
+| `AXE_DIR` | pasta com o `axe.min.js`; verifica a acessibilidade de cada tela |
+| `TERESA_BOOKS` | pasta com `essential.pdf` e `azar.pdf`; testa a etapa do livro com os arquivos reais |
+| `PDFJS_DIR` | cópia do PDF.js 3.11.174; dispensa a internet |
+
+## Onde está cada coisa
+
+| Pasta | O que tem |
+|---|---|
+| `content/` | unidades, sons, pronúncias e mapas dos livros. O formato está em [`content/FORMAT.md`](content/FORMAT.md) |
+| `tools/` | valida `content/` e gera `app/data/` |
+| `app/js/core/` | as regras das aulas, sem tela, testadas no Node |
+| `app/js/ui/` | as telas |
+| `app/js/{ai,voice,book,data,platform}.js` | a porta única para Claude, voz, PDF, dados e recursos do claude.ai |
+| `tests/` | testes do Node e do navegador |
+
+[`PROMPT.md`](PROMPT.md) é o prompt para o Claude Code recriar ou evoluir o app. Ele traz o contrato pedagógico, o endereço de cada parte dos livros e as falhas das digitalizações. O porquê das decisões está na [spec](../docs/superpowers/specs/2026-12-24-aspen-english-design.md).
+
+## Livros
+
+Os PDFs são do aluno. O repositório e o artifact guardam só números de página e a posição dos exercícios, nunca texto, imagem ou gabarito. O texto das unidades é original.
+
+## Limites
+
+- O app mostra o que o reconhecimento de voz entendeu e toca a gravação ao lado do modelo. Ele não dá nota de sotaque.
+- O registro diz o que o aluno já usa sem ajuda. Ele não certifica nível.
+- As respostas do Claude, a voz, o ditado, o microfone e o uso em dois aparelhos foram testados com substitutos, ainda não no claude.ai. Também falta testar com um leitor de tela de verdade.
