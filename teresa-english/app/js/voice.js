@@ -32,7 +32,8 @@ export function pickBrowserVoices(list) {
 
 const synth = globalThis.speechSynthesis ?? null;
 const listeners = new Set();
-let tts = null, dictation = null, playing = false, denied = false, run = 0;
+// `halt` ends whatever has the microphone or the learner's own recording playing.
+let tts = null, dictation = null, playing = false, denied = false, run = 0, halt = null;
 export const prefs = { source: 'auto', rate: 1 };
 
 const setPlaying = p => { if (p !== playing) { playing = p; listeners.forEach(fn => fn(p)); } };
@@ -47,12 +48,23 @@ export async function initVoice() {
 
 export const voiceSource = () => (denied ? 'denied' : tts && prefs.source !== 'browser' ? 'claude' : synth && pickBrowserVoices(synth.getVoices()).length ? 'browser' : synth ? 'maybe' : 'none');
 
+const BREATH = 200;
+/** A long text in pieces that end where a sentence ends. Chrome's online voices go silent after some seconds of one piece. */
+export function breaths(text) {
+  const out = [];
+  for (const s of text.split(/(?<=[.!?]["')]?)(?<!\b(?:Mr|Mrs|Ms|Dr|St|[A-Z])\.) (?=["'(]?[A-Z])/)) {
+    if (out.length && out.at(-1).length + s.length < BREATH) out.push(`${out.pop()} ${s}`); else out.push(s);
+  }
+  return out;
+}
+
 function speakInBrowser(lines, rate, mine, onLine) {
   const voices = pickBrowserVoices(synth.getVoices());
   const people = [...new Set(lines.map(l => l.who))];
-  return lines.reduce((before, l, i) => before.then(() => new Promise((ok, no) => {
+  const pieces = lines.flatMap((l, i) => breaths(l.text).map(text => ({ i, who: l.who, text })));
+  return pieces.reduce((before, l) => before.then(() => new Promise((ok, no) => {
     if (mine !== run) return ok();
-    onLine?.(i);
+    onLine?.(l.i);
     const u = new SpeechSynthesisUtterance(l.text), k = people.indexOf(l.who);
     u.lang = 'en-US';
     u.rate = Math.max(0.5, Math.min(1.5, rate * 0.95));
@@ -93,8 +105,12 @@ export async function speak(what, { rate = 1, onLine } = {}) {
   } finally { if (mine === run) setPlaying(false); }
 }
 
+/** Silence: nothing is played, heard or recorded after this. */
 export function stop() {
   run++;
+  const end = halt;
+  halt = null;
+  end?.();
   try { tts?.stop?.(); } catch { /* nothing was playing */ }
   synth?.cancel?.();
   setPlaying(false);
@@ -110,15 +126,16 @@ export const canListen = () => !refused && !!(dictation || Recognition);
 /** Call straight from a click. `onText` gets the whole text so far. */
 export function listen({ onText, onEnd }) {
   stop();
-  let settled = '', closed = false, halt = () => {};
+  let settled = '', closed = false;
   const join = extra => `${settled} ${extra}`.trim().replace(/\s+/g, ' ');
-  const end = code => { if (closed) return; closed = true; off.forEach(f => typeof f === 'function' && f()); if (code === 'not_granted') refused = true; onEnd?.(code); };
+  const end = code => { if (closed) return; closed = true; if (halt === session) halt = null; off.forEach(f => typeof f === 'function' && f()); if (code === 'not_granted') refused = true; onEnd?.(code); };
   const off = [];
+  let session;
   if (dictation) {
     off.push(dictation.onPartial(({ text }) => onText(join(text))), dictation.onFinal(({ text }) => { settled = join(text); onText(settled); }));
     off.push(dictation.onState(({ state, reason }) => { if (state === 'idle' && reason !== undefined) end(); }));
     dictation.start({ language: 'en-US' }).catch(e => end(e?.code ?? 'failed'));
-    halt = () => Promise.resolve(dictation.stop()).catch(() => {}).then(() => end());
+    session = () => Promise.resolve(dictation.stop()).catch(() => {}).then(() => end());
   } else {
     const r = new Recognition();
     Object.assign(r, { lang: 'en-US', interimResults: true, continuous: true });
@@ -130,25 +147,38 @@ export function listen({ onText, onEnd }) {
     r.onerror = e => end(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'not_granted' : e.error === 'no-speech' ? 'silent' : 'failed');
     r.onend = () => end();
     try { r.start(); } catch { end('failed'); }
-    halt = () => r.stop();
+    session = () => r.stop();
   }
-  return { stop: () => halt() };
+  if (!closed) halt = session;
+  return { stop: session };
 }
 
 export const explainListen = code => (code === 'not_granted' ? 'O microfone não está liberado nesta página. Você pode digitar.'
   : code === 'silent' ? 'Não ouvi nada. Tente de novo, mais perto do microfone.' : code ? 'O reconhecimento de voz falhou. Tente de novo ou digite.' : '');
 
-let noMic = false;
+let noMic = false, tape = '';
 export const canRecord = () => !noMic && !!(globalThis.navigator?.mediaDevices?.getUserMedia && globalThis.MediaRecorder);
 
-/** Records the learner for their own comparison. The audio stays in memory and is never sent. */
+/** Records the learner for their own comparison. The audio stays in memory and is never sent. `done` gives its address when it ends, whoever ends it. */
 export async function record() {
   stop();
+  const mine = run;
   let stream;
   try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { if (e?.name !== 'AbortError') noMic = true; throw { code: 'not_granted' }; }
+  const free = () => stream.getTracks().forEach(t => t.stop());
+  if (mine !== run) { free(); throw { code: 'cancelled' }; }
   const rec = new MediaRecorder(stream), parts = [];
   rec.ondataavailable = e => e.data.size && parts.push(e.data);
-  const done = new Promise(ok => { rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); ok(URL.createObjectURL(new Blob(parts, { type: rec.mimeType }))); }; });
+  const done = new Promise(ok => { rec.onstop = () => { free(); URL.revokeObjectURL(tape); ok(tape = URL.createObjectURL(new Blob(parts, { type: rec.mimeType }))); }; });
+  const end = () => { if (halt === end) halt = null; if (rec.state !== 'inactive') rec.stop(); return done; };
+  halt = end;
   rec.start();
-  return { stop: () => { if (rec.state !== 'inactive') rec.stop(); return done; } };
+  return { stop: end, done };
+}
+
+export function playBack(url) {
+  stop();
+  const player = new Audio(url);
+  halt = () => player.pause();
+  player.play().catch(() => { /* stopped before it began */ });
 }

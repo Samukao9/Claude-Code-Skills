@@ -3,7 +3,10 @@
 const PARTICIPLES = new Set(('been gone done had got gotten made seen taken given come become begun broken brought built bought caught chosen cut driven eaten ' +
   'fallen felt found flown forgotten heard held hidden hit hurt kept known left lent let lost meant met paid put read ridden rung risen run said sold sent ' +
   'shown shut sung sat slept spoken spent stolen stood swum taught told thought thrown understood woken worn won written grown drawn drunk led set').split(' '));
-const NOT_PARTICIPLE = new Set('tired red bed need excited interested bored scared worried married surprised annoyed disappointed embarrassed confused'.split(' '));
+const NOT_PARTICIPLE = new Set(('tired red bed excited interested bored scared worried married surprised annoyed disappointed embarrassed confused ' +
+  'need feed speed breed bleed heed weed seed succeed proceed exceed').split(' '));
+/** One form for the base and the participle: "I'd put" is "I would put" or "I had put". */
+const ONE_FORM = new Set('put let cut hit hurt shut set read run come become overcome cost bet quit split beat spread bid burst cast upset'.split(' '));
 const ADVERBS = new Set('not never always already just ever also probably really still only often usually recently finally'.split(' '));
 
 const IRREGULAR_NEGATIVES = { "can't": 'can not', cannot: 'can not', "won't": 'will not', "shan't": 'shall not' };
@@ -14,19 +17,21 @@ const BRITISH = {
   licence: 'license', programme: 'program', cheque: 'check', tyre: 'tire', mum: 'mom', learnt: 'learned', behaviour: 'behavior',
   labour: 'labor', honour: 'honor', jewellery: 'jewelry', metre: 'meter', metres: 'meters', litre: 'liter', litres: 'liters', okay: 'ok', till: 'until',
 };
+const MONTHS = 'january february march april may june july august september october november december'.split(' ');
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
-const NUMBERS = new Map(ONES.map((w, i) => [w, i]));
-TENS.forEach((t, i) => { if (t) { NUMBERS.set(t, i * 10); for (let j = 1; j < 10; j++) NUMBERS.set(`${t} ${ONES[j]}`, i * 10 + j); } });
+const ORDINALS = 'zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth'.split(' ');
+const NUMBERS = new Map([...ONES.map((w, i) => [w, i]), ...TENS.map((w, i) => [w, i * 10]).slice(2)]);
+const SCALES = { hundred: 100, thousand: 1000, million: 1e6, billion: 1e9 };
 
 const straight = s => s.replace(/[\u2018\u2019\u02BC`\u00B4]/g, "'").replace(/[\u201C\u201D]/g, '"');
 
 /** Words as the learner typed them, without surrounding punctuation. */
 export function tokens(s) {
   return straight(String(s ?? ''))
-    .replace(/\$\s?(\d[\d,.]*\d|\d)/g, '$1 dollars').replace(/(\d)\s?%/g, '$1 percent').replace(/(\d),(\d{3})/g, '$1$2')
+    .replace(/\$\s?(\d[\d,.]*\d|\d)(\s(?:thousand|million|billion|trillion)\b)?/gi, '$1$2 dollars').replace(/(\d)\s?%/g, '$1 percent').replace(/(\d),(\d{3})/g, '$1$2')
     .split(/[\s\u2014\u2013/-]+/)
-    .map(w => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '').replace(/^'+(?!\p{L})|(?<!s)'+$/gu, ''))
+    .map(w => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '').replace(/^'+(?!\p{L})|(?<!s)'+$/giu, ''))
     .filter(w => /[\p{L}\p{N}]/u.test(w));
 }
 
@@ -38,15 +43,66 @@ function nextMeaningful(list, i) {
   return list[j];
 }
 
+/** The number that starts at `i`, in words or digits, and where it ends: "two hundred and eleven" -> [211, i + 4]. */
+function numberAt(list, i) {
+  if (/^\d+$/.test(list[i]) && !SCALES[list[i + 1]]) return [list[i], i + 1];
+  let sum = 0, part = null, j = i;
+  for (; j < list.length; j++) {
+    const w = list[j], n = /^\d+$/.test(w) ? (part === null ? +w : undefined) : NUMBERS.get(w);
+    if (n !== undefined) {
+      const fits = part === null || (part >= 100 && part % 100 === 0) || (part % 100 >= 20 && part % 10 === 0 && n > 0 && n < 10);
+      if (!fits) break;
+      part = (part ?? 0) + n;
+    } else if (SCALES[w] && part !== null) {
+      if (w === 'hundred') part *= 100; else { sum += part * SCALES[w]; part = null; }
+    } else if (w === 'a' && part === null && !sum && SCALES[list[j + 1]]) part = 1;
+    else if (!(w === 'and' && (part === null ? sum > 0 : part >= 100 && part % 100 === 0) && NUMBERS.has(list[j + 1]))) break;
+  }
+  return part === null && !sum ? null : [String(sum + (part ?? 0)), j];
+}
+
+/** One spelling for what can be written in more than one: numbers, years, times, dates, British words. */
+function canonical(words) {
+  const out = [];
+  let digits = false;
+  for (let i = 0; i < words.length;) {
+    const w = words[i], found = numberAt(words, i);
+    if (found) {
+      // "nineteen ninety-five" and "seven ten" are said in pieces and written together.
+      if (digits) out.push(out.pop() + found[0]); else out.push(found[0]);
+      digits = true;
+      i = found[1];
+      continue;
+    }
+    if (digits && /^oh?$/.test(w) && NUMBERS.has(words[i + 1])) { out.push(`${out.pop()}0`); i++; continue; }
+    if (digits && w === "o'clock") { i++; continue; }
+    let next = BRITISH[w] ?? w;
+    const nth = ORDINALS.indexOf(w), written = /^(\d+)(?:st|nd|rd|th)$/.exec(w)?.[1];
+    if (nth > 0 || written) {
+      const tens = digits && nth < 10 && +out.at(-1) % 10 === 0 ? +out.pop() : 0;
+      next = MONTHS.includes(out.at(-1)) ? String(tens + (written ? +written : nth)) : `${tens + (written ? +written : nth)}th`;
+    }
+    out.push(next);
+    digits = false;
+    i++;
+  }
+  return out.map(w => (w === '1' ? 'one' : w));
+}
+
+/** Times, abbreviations and decimals as they are said. */
+const spelled = s => straight(String(s ?? ''))
+  .replace(/\b(\p{L})((?:\.\p{L})+)\b\.?/gu, (_, a, rest) => a + rest.replaceAll('.', ''))
+  .replace(/\b(\d{1,2}):00\b/g, '$1').replace(/\b(\d{1,2}):(\d\d)\b/g, '$1 $2')
+  .replace(/(\d)([ap]m)\b/gi, '$1 $2').replace(/(\d)\.(\d)/g, '$1 point $2');
+const lowered = s => canonical(tokens(spelled(s)).map(w => w.toLowerCase()));
+
+/** "What's he done?": after a question word, the participle comes behind the subject. */
+const QUESTION = new Set('what where who how why when'.split(' '));
+const behindSubject = (list, i) => nextMeaningful(list, /^(the|an?|my|your|his|her|our|their)$/.test(list[i + 1]) ? i + 2 : i + 1);
+
 /** Every full form a sentence can stand for: "he's gone" -> "he is gone", "he has gone". */
 function readings(s) {
-  const low = tokens(s).map(w => w.toLowerCase());
-  const merged = [];
-  for (let i = 0; i < low.length; i++) {
-    const pair = `${low[i]} ${low[i + 1]}`;
-    if (NUMBERS.has(pair)) { merged.push(String(NUMBERS.get(pair))); i++; }
-    else merged.push(NUMBERS.has(low[i]) && low[i] !== 'one' ? String(NUMBERS.get(low[i])) : BRITISH[low[i]] ?? low[i]);
-  }
+  const merged = lowered(s);
   let out = [[]];
   const add = options => { out = out.flatMap(r => options.map(o => r.concat(o.split(' ')))).slice(0, 64); };
   merged.forEach((w, i) => {
@@ -60,13 +116,13 @@ function readings(s) {
     else if (m[2] === 're') add([`${m[1]} are`]);
     else if (m[2] === 've') add([`${m[1]} have`]);
     else if (m[2] === 'll') add([`${m[1]} will`]);
-    else if (m[2] === 'd') add([`${m[1]} ${next === 'better' || isParticiple(next) ? 'had' : 'would'}`]);
-    else add(isParticiple(next) ? [`${m[1]} is`, `${m[1]} has`, w] : [`${m[1]} is`, w]);
+    else if (m[2] === 'd') add(ONE_FORM.has(next) ? [`${m[1]} had`, `${m[1]} would`] : [`${m[1]} ${next === 'better' || isParticiple(next) ? 'had' : 'would'}`]);
+    else add(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(merged, i))) ? [`${m[1]} is`, `${m[1]} has`, w] : [`${m[1]} is`, w]);
   });
   return out.map(r => r.join(' '));
 }
 
-const plain = s => tokens(s).map(w => w.toLowerCase()).join(' ');
+const plain = s => lowered(s).join(' ');
 
 function editDistance(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -118,7 +174,7 @@ function typosOnly(diff, isWord) {
     if (d.op === 'same') continue;
     if (d.op !== 'changed') return null;
     const got = d.a.toLowerCase(), want = d.b.toLowerCase();
-    if (want.length < 4 || isWord(got) || sameVerb(got, want) || editDistance(got, want) > (want.length > 7 ? 2 : 1)) return null;
+    if (want.length < 4 || /\d/.test(got + want) || isWord(got) || sameVerb(got, want) || editDistance(got, want) > (want.length > 7 ? 2 : 1)) return null;
     typos.push({ got: d.a, want: d.b });
   }
   return typos.length && typos.length <= 2 ? typos : null;

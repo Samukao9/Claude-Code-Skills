@@ -1,30 +1,35 @@
 // Keeps the learner's state on this device and, when there is one, in the private database.
-import { newState, mergeStates, parseRegister } from './progress.js';
+import { newState, mergeStates, sortErrors, sortPending, parseRegister } from './progress.js';
 
 const UNIT_KEY = /^[a-z]\d{3}(?=:)/;
 const PREFIX = 'teresa:';
+/** The database refuses these for what one document is; the others can still go. */
+const REFUSED = ['invalid_argument', 'too_large'];
 
 /** One document for the learner and one per unit, so none of them grows past what the database accepts. */
 export function split(state) {
-  const { units, mem, mine, ...rest } = state;
+  const { units, mem, mine, errors, pend, ...rest } = state;
   const parts = { main: { ...rest, mem: {}, mine: {} } };
   const part = unit => (parts[unit] ??= { steps: {}, mem: {}, mine: {} });
   const home = key => { const unit = UNIT_KEY.exec(key)?.[0]; return unit ? part(unit) : parts.main; };
   for (const [unit, u] of Object.entries(units)) part(unit).steps = u.steps;
-  for (const [k, v] of Object.entries(mem)) home(k).mem[k] = v;
+  // Mistakes ("e:") used to be here too; each one keeps its own count now.
+  for (const [k, v] of Object.entries(mem)) if (!k.startsWith('e:')) home(k).mem[k] = v;
   for (const [k, v] of Object.entries(mine)) home(k).mine[k] = v;
+  for (const [name, list] of [['errors', errors], ['pend', pend]]) for (const x of list) (home(`${x.unit}:`)[name] ??= []).push(x);
   return parts;
 }
 
 export function join({ main = {}, ...parts }) {
-  const { mem = {}, mine = {}, ...rest } = main;
+  const { mem = {}, mine = {}, errors = [], pend = [], ...rest } = main;
   const state = { ...newState(), ...rest, units: {}, mem: { ...mem }, mine: { ...mine } };
   for (const [unit, p] of Object.entries(parts)) {
     if (Object.keys(p.steps ?? {}).length) state.units[unit] = { steps: p.steps };
     Object.assign(state.mem, p.mem);
     Object.assign(state.mine, p.mine);
   }
-  return state;
+  const every = name => Object.values(parts).flatMap(p => p[name] ?? []);
+  return { ...state, errors: sortErrors([...errors, ...every('errors')]), pend: sortPending([...pend, ...every('pend')]) };
 }
 
 const parse = json => { try { return JSON.parse(json); } catch { return null; } };
@@ -36,7 +41,7 @@ const decode = docs => join(Object.fromEntries(Object.entries(docs).map(([k, v])
  */
 export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}) {
   const listeners = new Set();
-  let local = false, state = newState(), kept = {};
+  let local = false, deeds = 0, state = newState(), kept = {};
   let remote = null, ready = false, sent = {}, timer = 0, status = 'local', sending = null;
 
   try {
@@ -60,19 +65,23 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
     } catch { local = false; tell(); }
   }
 
+  let due = false;
+  /** One answer can change several things: they are written once, right after them. */
+  const keepSoon = () => { if (due) return; due = true; queueMicrotask(() => { due = false; keep(); }); };
+
   async function send() {
+    const refused = {};
     setStatus('syncing');
     try {
       for (let again = true; again;) {
         again = false;
         for (const [name, json] of Object.entries(encode(state))) {
-          if (sent[name] === json) continue;
-          await remote.save(name, json);
-          sent[name] = json;
+          if (sent[name] === json || refused[name] === json) continue;
+          try { await remote.save(name, json); sent[name] = json; } catch (e) { if (!REFUSED.includes(e?.code)) throw e; refused[name] = json; }
           again = true;
         }
       }
-      setStatus('synced');
+      setStatus(Object.keys(refused).length ? 'offline' : 'synced');
     } catch { setStatus('offline'); }
   }
   /** Sends what changed, one document at a time. Safe to call at any moment. */
@@ -97,19 +106,25 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
     clearTimeout(timer);
     if (ready) timer = setTimeout(flush, wait);
   }
+  /** Nothing goes out before the first real read: until then, each change asks for it again. */
+  const soon = () => { if (!remote) return; clearTimeout(timer); timer = setTimeout(ready ? flush : sync, wait); };
 
   return {
     get local() { return local; },
+    /** How many things the learner did here. Opening the lesson where it was is not one of them. */
+    get deeds() { return deeds; },
     get: () => state,
     status: () => status,
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
-    update(fn) {
+    /** `quiet` is for what the page does by itself: it must not make this device look like the last one used. */
+    update(fn, { quiet = false } = {}) {
       const next = fn(state);
       if (next === state) return state;
-      state = { ...next, saved: now() };
-      keep();
+      state = quiet ? next : { ...next, saved: now() };
+      if (!quiet) deeds++;
+      keepSoon();
       tell();
-      if (ready) { clearTimeout(timer); timer = setTimeout(flush, wait); }
+      soon();
       return state;
     },
     connect(r) { remote = r; return sync(); },
@@ -129,7 +144,7 @@ export function createStore({ storage = null, now = Date.now, wait = 1200 } = {}
         ...s,
         pos: reg.pos,
         closed: [...new Set([...s.closed, ...reg.closed])],
-        errors: [...reg.errors.filter(e => !s.errors.some(x => x.fix === e.fix)).map(e => ({ ...e, unit: reg.pos.unit, why: '', tag: e.fix.toLowerCase(), fixed: 0, open: true })), ...s.errors],
+        errors: [...reg.errors.filter(e => !s.errors.some(x => x.fix === e.fix)).map(e => ({ ...e, unit: reg.pos.unit, why: '', tag: e.fix.toLowerCase(), fixed: 0, open: true, at: s.clock })), ...s.errors],
       }));
       return 'register';
     },

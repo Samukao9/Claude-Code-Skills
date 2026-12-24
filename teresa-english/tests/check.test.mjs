@@ -10,6 +10,7 @@ const verdict = (answer, accepted, opts = {}) => checkAnswer(answer, [].concat(a
 
 test('ignores case, final punctuation, extra spaces and curly quotes', () => {
   assert.equal(verdict('  i’m   COLD ', "I'm cold."), 'right');
+  assert.equal(verdict("MY PARENTS' HOUSE", "My parents' house."), 'right');
 });
 
 test('treats a contraction and its full form as the same answer', () => {
@@ -29,6 +30,47 @@ test('reads \'d as "had" before a participle or "better", and as "would" elsewhe
   assert.equal(verdict('I would like this', "I'd like this."), 'right');
   assert.equal(verdict('You had better go', "You'd better go."), 'right');
   assert.equal(verdict('I had like this', "I'd like this."), 'wrong');
+});
+
+test('when the verb has one form for both, \'d can be "would" or "had"', () => {
+  assert.equal(verdict('I would come every day', "I'd come every day."), 'right');
+  assert.equal(verdict('He told her he had put it somewhere safe', "He told her he'd put it somewhere safe."), 'right');
+  assert.equal(verdict('I would put a chair on it', "I'd put a chair on it."), 'right');
+  assert.equal(verdict('She would succeed', "She'd succeed."), 'right');
+  assert.equal(verdict('We had agreed on it', "We'd agreed on it."), 'right');
+});
+
+test('a question with \'s can stand for "has" when a participle comes later', () => {
+  assert.equal(verdict('What has he done?', "What's he done?"), 'right');
+  assert.equal(verdict("Where's she gone?", 'Where has she gone?'), 'right');
+  assert.equal(verdict('What has he doing?', "What's he doing?"), 'wrong');
+});
+
+test('times, abbreviations and round hours can be written either way', () => {
+  assert.equal(verdict('The bus leaves at 7:10', 'The bus leaves at seven ten.'), 'right');
+  assert.equal(verdict('it opens at nine-thirty', 'It opens at 9:30.'), 'right');
+  assert.equal(verdict('At 3 am', 'At three a.m.'), 'right');
+  assert.equal(verdict('At 3 A.M.', 'At 3 a.m.'), 'right');
+  assert.equal(verdict('She lives in the US', 'She lives in the U.S.'), 'right');
+  assert.equal(verdict('at 7', "At seven o'clock."), 'right');
+  assert.equal(verdict('at 7:00', 'At seven.'), 'right');
+  assert.equal(verdict('I was born on May 9', 'I was born on May 9th.'), 'right');
+  assert.equal(verdict('at 7:10', 'At 7:20.'), 'wrong');
+  assert.equal(verdict('three hundred', '300'), 'right');
+  assert.equal(verdict('in nineteen ninety-five', 'In 1995.'), 'right');
+  assert.equal(verdict('two thousand eight', '2008'), 'right');
+  assert.equal(verdict('two thousand and nine', '2008'), 'wrong');
+  assert.equal(verdict('She was born in 1996', 'She was born in 1995.'), 'wrong', 'a wrong number is never a typo');
+  assert.equal(verdict('It costs $2 million', 'It costs two million dollars.'), 'right');
+  assert.equal(verdict('It opens at seven oh five', 'It opens at 7:05.'), 'right');
+  assert.equal(verdict('a hundred people', 'One hundred people.'), 'right');
+  assert.equal(verdict('She lives on the 21st floor', 'She lives on the twenty-first floor.'), 'right');
+  assert.equal(verdict('I was born on July seventh', 'I was born on July 7.'), 'right');
+  assert.equal(verdict('I have 1 brother', 'I have one brother.'), 'right');
+  assert.equal(verdict('Rates rose 0.25%', 'Rates rose zero point two five percent.'), 'right');
+  assert.equal(verdict('Give me the red one', 'Give me the red one.'), 'right');
+  assert.equal(verdict('Six hundred eleven', '611.'), 'right');
+  assert.equal(verdict('I have two', 'I have too.'), 'wrong');
 });
 
 test('an affirmative contraction cannot close a sentence', () => {

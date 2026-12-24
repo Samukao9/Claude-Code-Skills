@@ -169,7 +169,8 @@ test('questions written during the lesson become activities with their own ids',
 
 test('REVISAR brings mistakes and weak items without filling up with the current unit', () => {
   const acts = reviewItems({ errors: [{ tag: 'age', mine: 'I have 22 years.', fix: "I'm 22.", natural: "I'm twenty-two.", why: 'x' }], review: ['g002:s1', 'g001:w:line', 'q1:s1'], units: env.units });
-  assert.deepEqual(acts.map(a => a.mem), ['e:age', 'g002:s1', 'g001:w:line']);
+  assert.deepEqual(acts.map(a => a.mem), [undefined, 'g002:s1', 'g001:w:line'], 'a mistake keeps its own count, apart from the memory');
+  assert.equal(acts[0].settle, 'age');
   assert.deepEqual(acts[0].q.answers, ["I'm 22.", "I'm twenty-two."]);
 });
 

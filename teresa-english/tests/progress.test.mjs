@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates } from '../app/js/core/progress.js';
+import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates, pending, dropPending, write } from '../app/js/core/progress.js';
 
 const INDEX = { g001: { id: 'g001', n: 1, title: 'am, is, are', book: 'Essential, unidade 1, PDF p. 9 e 10' }, g002: { id: 'g002', n: 2, title: 'Questions with be' } };
 const answer = (s, id, code, extra = {}) => record(s, { unit: 'g001', step: 'grammar', id, code, ...extra });
@@ -28,7 +28,7 @@ test('skipping an activity leaves a pending item and no evidence', () => {
   const s = answer(newState(), 'g001:say1', 'k', { why: 'sem microfone' });
   assert.equal(s.clock, 0);
   assert.equal(s.units.g001.steps.grammar.ev, '');
-  assert.deepEqual(s.pend, [{ unit: 'g001', step: 'grammar', id: 'g001:say1', why: 'sem microfone' }]);
+  assert.deepEqual(s.pend, [{ unit: 'g001', step: 'grammar', id: 'g001:say1', why: 'sem microfone', at: 0 }]);
   assert.deepEqual(answer(s, 'g001:say1', '1').pend, []);
 });
 
@@ -119,4 +119,31 @@ test('the same device synced twice keeps one copy of each pending item, and both
   const s = record(newState(), { unit: 'g001', step: 'book', id: 'g001:book:ess:1.1:1', code: 'k', why: 'Exercício 1.1' });
   assert.equal(mergeStates({ ...s, saved: 2 }, { ...s, saved: 1 }).pend.length, 1);
   assert.deepEqual(mergeStates({ ...s, saved: 2, prefs: { rate: 0.85 } }, { ...s, saved: 1, prefs: { book: 'bas', rate: 1 } }).prefs, { book: 'bas', rate: 0.85 });
+});
+
+test('after joining two devices the latest mistakes still come first', () => {
+  const e = tag => ({ unit: 'g001', mine: 'a', fix: 'b', why: '', tag });
+  const base = { ...answer(newState(), 'a', '1'), saved: 1 };
+  const one = { ...addError(base, e('one')), saved: 2 };
+  const two = { ...addError(answer(base, 'b', '1'), e('two')), saved: 1 };
+  assert.deepEqual(mergeStates(one, two).errors.map(x => x.tag), ['two', 'one']);
+  assert.deepEqual(mergeStates(two, one).errors.map(x => x.tag), ['two', 'one']);
+});
+
+test('a register with a step that does not exist still opens the unit', () => {
+  const text = registerText({ ...newState(), pos: { unit: 'g001', step: 'book', i: 0 } }, INDEX).replace('3 de 13', '31 de 13');
+  assert.equal(parseRegister(text, INDEX).pos.step, 'grammar');
+});
+
+test('what the learner takes away stays away, whichever device sees it next', () => {
+  const both = { ...write(answer(newState(), 'say1', 'k', { why: 'sem microfone' }), 'w:boot', { w: 'boot' }), saved: 1 };
+  assert.equal(pending(both).length, 1);
+  const phone = { ...write(dropPending(both, 'say1'), 'w:boot', ''), saved: 2 };
+  assert.deepEqual(pending(phone), []);
+  for (const joined of [mergeStates(both, phone), mergeStates(phone, both)]) {
+    assert.deepEqual(pending(joined), []);
+    assert.equal(joined.mine['w:boot'], null);
+  }
+  const again = answer(phone, 'say1', 'k', { why: 'sem microfone' });
+  assert.equal(pending(again).length, 1, 'skipping it once more brings it back');
 });

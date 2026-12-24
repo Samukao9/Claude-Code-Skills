@@ -56,6 +56,7 @@ export function closeUnit(state, unit, units) {
 
 /** What a review will bring: open mistakes and the items that most need it, from units `has` says are here. */
 export function reviewPlan(state, has, { errors = 3, items = 8 } = {}) {
-  const keys = queue(state.mem, state.clock, { atLeast: Infinity }).map(m => m.id).filter(id => !id.startsWith('e:') && has(id.split(':')[0]));
-  return { errors: state.errors.filter(e => e.open).slice(0, errors).map(e => e.tag), keys: keys.slice(0, items) };
+  const open = state.errors.filter(e => e.open).slice(0, errors).map(e => e.tag);
+  const keys = queue(state.mem, state.clock, { atLeast: Infinity }).map(m => m.id).filter(id => !open.includes(id) && has(id.split(':')[0]));
+  return { errors: open, keys: keys.slice(0, items) };
 }

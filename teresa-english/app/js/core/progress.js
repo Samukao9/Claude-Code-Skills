@@ -14,6 +14,13 @@ export function mastery(ev) {
   return last.reduce((sum, c) => sum + WEIGHT[c], 0) / last.length >= 0.8 ? 'solid' : 'weak';
 }
 
+/** Something left for later: a skipped activity, or an item nobody could read. */
+export const owe = (state, { unit, step, id, why }) => ({ ...state, pend: [...state.pend.filter(p => p.id !== id), { unit, step, id, why, at: state.clock }] });
+export const pending = state => state.pend.filter(p => !p.gone);
+/** What is taken off the list stays marked, or another device would bring it back. The same goes for an erased text. */
+export const dropPending = (state, id) => ({ ...state, pend: state.pend.map(p => (p.id === id ? { ...p, gone: true } : p)) });
+export const write = (state, key, value) => ({ ...state, mine: { ...state.mine, [key]: value === '' || value === undefined ? null : value } });
+
 /**
  * `code`: 1 first try, 2 with help, 0 missed, s and n marked by the learner, k skipped, - only read.
  * Without `id` it is extra practice: it counts as evidence, not as a lesson activity.
@@ -25,13 +32,12 @@ export function record(state, { unit, step, id, code, mem, why }) {
   const u = state.units[unit] ?? { steps: {} };
   const s = u.steps[step] ?? { done: [], ev: '' };
   const done = !id || s.done.includes(id) ? s.done : [...s.done, id];
-  const pend = state.pend.filter(p => p.id !== id);
   return {
     ...state,
     clock,
     units: { ...state.units, [unit]: { ...u, steps: { ...u.steps, [step]: { ...s, done, ev: silent ? s.ev : (s.ev + code).slice(-KEPT) } } } },
     mem: mem && !silent ? touch(state.mem, mem, code, clock) : state.mem,
-    pend: skipped ? [...pend, { unit, step, id, why }] : pend,
+    pend: skipped ? owe(state, { unit, step, id, why }).pend : state.pend.filter(p => p.id !== id),
   };
 }
 
@@ -45,9 +51,18 @@ export function unitReport(state, unit) {
 export function addError(state, { unit, mine, fix, natural, why, tag }) {
   const key = tag ?? fix.toLowerCase();
   const old = state.errors.find(e => e.tag === key);
-  const next = { unit, mine, fix, ...(natural && { natural }), why, tag: key, n: (old?.n ?? 0) + 1, fixed: 0, open: true };
+  const next = { unit, mine, fix, ...(natural && { natural }), why, tag: key, n: (old?.n ?? 0) + 1, fixed: 0, open: true, at: state.clock };
   return { ...state, errors: [next, ...state.errors.filter(e => e !== old)] };
 }
+
+/** The latest mistakes first, one entry for each. */
+export function sortErrors(errors) {
+  const byTag = new Map();
+  for (const e of errors) if (!(byTag.get(e.tag)?.n > e.n)) byTag.set(e.tag, e);
+  return [...byTag.values()].sort((a, b) => (b.at ?? -1) - (a.at ?? -1));
+}
+
+export const sortPending = pend => [...pend].sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
 
 export function settleError(state, tag, ok) {
   return {
@@ -92,7 +107,7 @@ export function registerText(state, index, { next = '' } = {}) {
     `Vocabulário: ${list(state.words.slice(-24))}`,
     'Erros recorrentes:',
     ...(open.length ? open.map(e => `- "${e.mine}" -> "${e.fix}" (${e.n}x)`) : ['- nenhum']),
-    `Pendências: ${list([...new Set(state.pend.map(p => `${p.unit} ${stepOf(p.step)?.en ?? p.step}: ${p.why}`))], 'nenhuma')}`,
+    `Pendências: ${list([...new Set(pending(state).map(p => `${p.unit} ${stepOf(p.step)?.en ?? p.step}: ${p.why}`))], 'nenhuma')}`,
     `Próxima atividade: ${next || 'escolher a unidade'}`,
     '',
     'Para retomar: cole este registro em uma conversa nova e escreva CONTINUAR.',
@@ -106,7 +121,7 @@ export function parseRegister(text, index) {
   if (!/REGISTRO DA TERESA/i.test(text) || !unit || !index[unit]) return null;
   const n = Number(/^(\d+) de 13/.exec(field('Etapa') ?? '')?.[1] ?? 1);
   const errors = [...text.matchAll(/^- "(.+)" -> "(.+)" \((\d+)x\)$/gm)].map(([, mine, fix, times]) => ({ mine, fix, n: +times }));
-  return { pos: { unit, step: STEPS[n - 1].key, i: 0 }, closed: longList(field('Unidades encerradas') ?? ''), errors };
+  return { pos: { unit, step: STEPS[n - 1]?.key ?? 'grammar', i: 0 }, closed: longList(field('Unidades encerradas') ?? ''), errors };
 }
 
 const allDone = state => new Set(Object.values(state.units).flatMap(u => Object.values(u.steps).flatMap(s => s.done)));
@@ -118,7 +133,7 @@ function mergeKeyed(a, b, pick) {
   return out;
 }
 
-/** Joins the progress of two devices. `saved` is the moment of the last save and only decides which resume point wins. */
+/** Joins the progress of two devices. `saved` is when the learner last did something there; it only decides which resume point wins. */
 export function mergeStates(a, b) {
   const [older, newer] = (a.saved ?? 0) > (b.saved ?? 0) ? [b, a] : [a, b];
   const units = mergeKeyed(older.units, newer.units, (x, y) => ({
@@ -126,7 +141,6 @@ export function mergeStates(a, b) {
     steps: mergeKeyed(x.steps, y.steps, (p, q) => ({ done: union(p.done, q.done), ev: q.ev.length >= p.ev.length ? q.ev : p.ev, ...((p.full || q.full) && { full: true }) })),
   }));
   const doneLater = allDone(newer);
-  const byTag = mergeKeyed(Object.fromEntries(older.errors.map(e => [e.tag, e])), Object.fromEntries(newer.errors.map(e => [e.tag, e])), (x, y) => (x.n > y.n ? x : y));
   return {
     ...older, ...newer,
     clock: Math.max(a.clock, b.clock),
@@ -134,8 +148,8 @@ export function mergeStates(a, b) {
     closed: union(older.closed, newer.closed),
     words: union(older.words, newer.words),
     mem: mergeKeyed(older.mem, newer.mem, (x, y) => (x.at > y.at ? x : y)),
-    errors: Object.values(byTag),
-    pend: [...newer.pend, ...older.pend.filter(p => !doneLater.has(p.id) && !newer.pend.some(x => x.id === p.id))],
+    errors: sortErrors([...older.errors, ...newer.errors]),
+    pend: sortPending([...newer.pend, ...older.pend.filter(p => !doneLater.has(p.id) && !newer.pend.some(x => x.id === p.id))]),
     mine: { ...older.mine, ...newer.mine },
     ...((older.prefs || newer.prefs) && { prefs: { ...older.prefs, ...newer.prefs } }),
   };

@@ -68,6 +68,13 @@ test('a review brings open mistakes first and then the weakest items, never the 
   assert.deepEqual(plan, { errors: ['age'], keys: ['g001:s1', 'g001:s2'] });
 });
 
+test('a sentence that is already an open mistake does not come twice in the same review', () => {
+  let s = newState();
+  s = addError(s, { unit: 'g001', mine: 'It cold.', fix: "It's cold.", why: '', tag: 'g001:s1' });
+  for (const [id, code] of [['s1', '0'], ['s2', '0'], ['s3', '1']]) s = record(s, { unit: 'g001', step: 'grammar', id, code, mem: `g001:${id}` });
+  assert.deepEqual(reviewPlan(s, () => true, { items: 2 }), { errors: ['g001:s1'], keys: ['g001:s2', 'g001:s3'] });
+});
+
 test('a pending item opens its own activity, not one whose id starts the same way', () => {
   const acts = ['1', '6', '11'].map(n => ({ id: `g002:book:ess:+2:${n}` }));
   assert.equal(actOf(acts, 'g002:book:ess:+2:11'), acts[2]);

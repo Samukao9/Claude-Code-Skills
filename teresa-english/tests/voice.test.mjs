@@ -1,6 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { castVoices, pickBrowserVoices } from '../app/js/voice.js';
+
+/** A browser with a microphone: enough of it to see when it is on. */
+class Recognition { start() { Recognition.on = this; } stop() { Recognition.on = null; this.onend?.(); } }
+class Recorder { constructor(stream) { this.stream = stream; this.state = 'inactive'; } start() { this.state = 'recording'; } stop() { this.state = 'inactive'; this.onstop?.(); } }
+const track = { on: false, stop() { this.on = false; } };
+class Player { constructor(url) { this.url = url; Player.last = this; } async play() { this.on = true; } pause() { this.on = false; } }
+globalThis.Audio = Player;
+globalThis.SpeechRecognition = Recognition;
+globalThis.MediaRecorder = Recorder;
+Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { mediaDevices: { getUserMedia: async () => { track.on = true; return { getTracks: () => [track] }; } } } });
+const { castVoices, pickBrowserVoices, breaths, listen, record, playBack, stop } = await import('../app/js/voice.js');
 
 test('people in one conversation never share a voice, and a character keeps theirs', () => {
   const a = castVoices(['Walt', 'Lucia']);
@@ -27,4 +37,40 @@ test('the browser voice is American first, then any English, never another langu
   assert.equal(picked[0].name === 'Fred', false);
   assert.deepEqual(pickBrowserVoices([v('Daniel', 'en-GB'), v('Luciana', 'pt-BR')]).map(x => x.name), ['Daniel']);
   assert.deepEqual(pickBrowserVoices([v('Luciana', 'pt-BR')]), []);
+});
+
+test('leaving the activity turns the microphone off, whether it was listening or recording', async () => {
+  let ended = 0;
+  listen({ onText() {}, onEnd: () => ended++ });
+  assert.ok(Recognition.on);
+  stop();
+  assert.equal(Recognition.on, null);
+  assert.equal(ended, 1);
+  const live = await record();
+  assert.equal(track.on, true);
+  stop();
+  assert.equal(track.on, false);
+  const url = await live.stop();
+  assert.match(url, /^blob:/, 'what was recorded is still there');
+  assert.equal(await live.done, url);
+  playBack(url);
+  assert.equal(Player.last.on, true);
+  stop();
+  assert.equal(Player.last.on, false);
+});
+
+test('leaving while the browser still asks for the microphone does not leave it on afterwards', async () => {
+  const asked = record();
+  stop();
+  await assert.rejects(asked, { code: 'cancelled' });
+  assert.equal(track.on, false);
+});
+
+test('a long text goes to the browser voice in breaths, and nothing is lost on the way', () => {
+  const text = 'The line was long at 7 a.m. and nobody moved. Mr. Hanson had a thermos. He offered it to the first person who smiled. Nobody smiled. So he drank it himself, slowly, and the line got longer, and the sun came up over the hill as if it had paid for a ticket.';
+  const parts = breaths(text);
+  assert.ok(parts.length > 1);
+  assert.equal(parts.join(' '), text);
+  assert.ok(parts.every(p => p.length <= 220));
+  assert.deepEqual(breaths('Hi there.'), ['Hi there.']);
 });

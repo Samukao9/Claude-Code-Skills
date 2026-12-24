@@ -1,6 +1,6 @@
 // Pieces shared by the activities: hearing, speaking, corrections, word cards.
 import { h, icon, button, toast, copyText } from './dom.js';
-import { speak, stop, isPlaying, voiceSource, explainVoice, canListen, listen, explainListen, canRecord, record } from '../voice.js';
+import { speak, stop, isPlaying, voiceSource, explainVoice, canListen, listen, explainListen, canRecord, record, playBack } from '../voice.js';
 import { annotate } from '../core/phonetics.js';
 import { lookup, ipaOf } from '../data.js';
 import { diffWords } from '../core/check.js';
@@ -56,20 +56,15 @@ export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
 export function compare(text) {
   if (!canRecord()) return null;
   const box = h('div', { class: 'row' });
-  let live = null;
-  const idle = url => {
-    const parts = [button(url ? 'Gravar de novo' : 'Gravar e comparar', { icon: 'record', on: begin })];
-    if (url) {
-      const player = new Audio(url);
-      parts.push(hear(text, { label: 'Modelo' }), button('Minha gravação', { icon: 'play', on: () => { stop(); player.currentTime = 0; player.play(); } }));
-    }
-    box.replaceChildren(...parts);
-  };
+  const idle = url => box.replaceChildren(button(url ? 'Gravar de novo' : 'Gravar e comparar', { icon: 'record', on: begin }),
+    ...(url ? [hear(text, { label: 'Modelo' }), button('Minha gravação', { icon: 'play', on: () => playBack(url) })] : []));
   async function begin() {
-    try { live = await record(); } catch { toast('O microfone não está liberado nesta página.'); box.replaceChildren(); return; }
-    const end = button('Terminar gravação', { icon: 'stop', kind: 'live', on: async () => { end.disabled = true; idle(await live.stop()); } });
+    let live;
+    try { live = await record(); } catch (e) { if (e?.code !== 'cancelled') { toast('O microfone não está liberado nesta página.'); box.replaceChildren(); } return; }
+    const end = button('Terminar gravação', { icon: 'stop', kind: 'live', on: live.stop });
     box.replaceChildren(end);
     end.focus();
+    idle(await live.done);
   }
   idle(null);
   return box;
@@ -78,7 +73,7 @@ export function compare(text) {
 /** The learner's text with the wrong words underlined, or the corrected one with the new words marked. */
 export function marked(text, other, side) {
   const diff = side === 'a' ? diffWords(text, other) : diffWords(other, text);
-  return h(side === 'a' ? 'span' : 'span', { class: side === 'a' ? 'mine' : 'en', lang: 'en', style: 'white-space:pre-wrap' },
+  return h('span', { class: side === 'a' ? 'mine' : 'en', lang: 'en', style: 'white-space:pre-wrap' },
     marks(text, diff, side).map(m => (m.hole ? h('span', { class: 'hole', role: 'img', 'aria-label': 'falta uma palavra' }) : m.off ? h(side === 'a' ? 'u' : 'ins', {}, m.text) : m.text)));
 }
 

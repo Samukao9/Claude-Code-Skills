@@ -10,19 +10,28 @@ const assert = require('node:assert/strict');
 const PORT = 4300 + (process.pid % 500), URL = `http://127.0.0.1:${PORT}/`;
 const PDFJS = process.env.PDFJS_DIR;
 
-/** What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device. */
-const FAKE = ({ docs, reply }) => {
+/**
+ * What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device; `slow` is how long the database takes.
+ * `reply.wait` holds each answer until __let() is called; `reply.deaf` ignores a cancelled request, as a late answer would.
+ */
+const FAKE = ({ docs, reply, slow = 0 }) => {
+  window.__reply = reply;
+  window.__held = [];
+  window.__let = () => window.__held.splice(0).forEach(go => go());
+  window.__spoken = [];
+  SpeechSynthesis.prototype.speak = u => { window.__spoken.push(u.text); setTimeout(() => u.onend?.(), 5); };
   const snap = (id, d) => ({ id, exists: !!d, data: () => d });
   window.__docs = docs;
   const kinds = {
     user: { id: async () => 'u1' },
     db: {
-      collection: () => ({ get: async () => ({ metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
+      collection: () => ({ get: async () => (await new Promise(ok => setTimeout(ok, slow)), { metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
       doc: p => { const id = p.split('/').pop(); return { get: async () => snap(id, window.__docs[id]), set: async d => { window.__docs[id] = d; } }; },
     },
     sample: Object.assign(async (input, opts) => {
       window.__asked = [...(window.__asked ?? []), input];
       window.__images = opts?.images?.map(b => b.size) ?? [];
+      if (reply.wait) await new Promise((ok, no) => { window.__held.push(ok); if (!reply.deaf) opts?.signal?.addEventListener('abort', () => no(Object.assign(new Error('cancelled'), { code: 'cancelled' }))); });
       if (reply.fail) throw Object.assign(new Error(reply.fail), { code: reply.fail });
       const text = typeof input === 'string' ? input : input.map(m => m.content).join('\n');
       return { text: /role play/i.test(text) && !/JSON/.test(text) ? 'No kidding! Is this your first winter?' : reply.text, truncated: false };
@@ -124,6 +133,16 @@ async function run() {
     await page.getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
     await page.waitForSelector('.stage .act');
   }
+
+  /** Progress made on some other device, as the database holds it. */
+  const elsewhere = async state => {
+    const [{ split }, { newState }] = await Promise.all(['store', 'progress'].map(m => import(`../app/js/core/${m}.js`)));
+    return Object.fromEntries(Object.entries(split({ ...newState(), saved: 1, ...state })).map(([k, v]) => [k, { json: JSON.stringify(v) }]));
+  };
+  const unitNow = async page => (await current(page)).id;
+  const toStep = async (page, name) => { await page.locator('.rail button', { hasText: name }).click(); await page.waitForFunction(n => document.querySelector('.rail [aria-current]').textContent.startsWith(n), name); };
+  const saved = async page => { const all = await page.stored(); return Object.fromEntries(JSON.parse(all['teresa:parts'] ?? '[]').map(k => [k, JSON.parse(all[`teresa:${k}`])])); };
+  const FIXED = JSON.stringify({ praise: '', corrected: "I'm 22.", natural: '', fixes: [{ mine: 'I have 22 years.', fix: "I'm 22.", why: 'Idade usa be.', tag: 'idade', kind: 'error' }], retry: '' });
 
   const cases = {
     async 'first visit: a wrong answer gets a hint, a second try, and reload comes back to the same place'() {
@@ -243,6 +262,112 @@ async function run() {
       await page.waitForSelector('.stage .act');
       await page.go('caderno');
       assert.match(await page.locator('main').innerText(), /My first day was long/);
+    },
+    async 'an answer that comes late neither takes the screen nor counts for something else'() {
+      const page = await screen({ claude: { reply: { wait: true, deaf: true, text: FIXED } } });
+      await page.go('aula');
+      await toStep(page, 'Writing');
+      await page.locator('.stage textarea').first().fill('I have 22 years.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=A Teresa está lendo o seu texto');
+      await toStep(page, 'Grammar');
+      await page.evaluate(() => window.__let());
+      await page.waitForTimeout(150);
+      assert.equal(await page.locator('.stage .btn.main', { hasText: 'Continuar' }).isVisible(), false, 'the question on screen is still open');
+      let state = await saved(page);
+      assert.equal(state.g001.steps.grammar?.ev ?? '', '');
+      await page.locator('.cmd textarea').fill('aprofundar');
+      await page.locator('.cmd textarea').press('Enter');
+      await page.waitForSelector('text=A Teresa está escrevendo exercícios novos');
+      await toStep(page, 'Listening');
+      await page.evaluate(() => { window.__reply.text = JSON.stringify({ items: [{ instr: 'Corrija', stem: 'He are cold.', answers: ["He's cold."], hint: '', why: '' }] }); window.__let(); });
+      await page.waitForTimeout(150);
+      assert.deepEqual([(await current(page)).step, await page.locator('.detour').count()], ['listening', 0]);
+      assert.equal((await saved(page)).main.pos.step, 'listening');
+      await toStep(page, 'Speaking');
+      await press(page, 'Começar a cena');
+      await toStep(page, 'Reading');
+      await page.evaluate(() => window.__let());
+      await page.waitForTimeout(150);
+      assert.deepEqual(await page.evaluate(() => window.__spoken), [], 'nobody speaks after the scene is gone');
+    },
+    async 'looking at another page and coming back finds the activity as it was, with the answer that arrived meanwhile'() {
+      const page = await screen({ claude: { reply: { wait: true, text: FIXED } } });
+      await page.go('aula');
+      await toStep(page, 'Writing');
+      await page.locator('.stage textarea').first().fill('I have 22 years.');
+      await press(page, 'Corrigir');
+      await page.go('caderno');
+      const title = await page.title();
+      await page.evaluate(() => { scrollTo({ top: 200 }); window.__let(); });
+      await page.waitForTimeout(150);
+      assert.equal(await page.title(), title);
+      await page.go('aula');
+      assert.match(await page.locator('.stage').innerText(), /Idade usa be/);
+      assert.equal(await page.locator('.stage textarea').first().inputValue(), 'I have 22 years.');
+      assert.ok(await page.locator('.stage .btn.main', { hasText: 'Continuar' }).isVisible());
+    },
+    async 'one request at a time: the shortcut does not send twice, and a second question waits in its field'() {
+      const page = await screen({ claude: { reply: { wait: true, text: FIXED } } });
+      await page.go('aula');
+      await toStep(page, 'Writing');
+      await page.locator('.stage textarea').first().fill('I have 22 years.');
+      await page.locator('.stage textarea').first().press('Control+Enter');
+      await page.locator('.stage textarea').first().press('Control+Enter');
+      assert.equal(await page.evaluate(() => window.__asked.length), 1);
+      await page.evaluate(() => { window.__let(); window.__reply.text = 'Because age uses be.'; });
+      await page.waitForSelector('text=Idade usa be.');
+      await page.locator('.cmd textarea').fill('Why not have?');
+      await page.locator('.cmd textarea').press('Enter');
+      await page.locator('.side textarea').fill('And hunger?');
+      await page.locator('.side textarea').press('Enter');
+      assert.equal(await page.evaluate(() => window.__asked.length), 2);
+      assert.equal(await page.locator('.side textarea').inputValue(), 'And hunger?');
+      await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+      await page.locator('.cmd textarea').fill('And thirst?');
+      await page.locator('.cmd textarea').press('Enter');
+      assert.equal(await page.locator('.side textarea').inputValue(), 'And thirst?', 'the question waits its turn');
+      await page.evaluate(() => window.__let());
+      await page.waitForSelector('.side .bubble:not(.me) >> text=Because age uses be.');
+      assert.equal(await page.locator('.side .bubble').count(), 2);
+    },
+    async 'a double click on Continuar goes one activity ahead, not two'() {
+      const page = await screen();
+      await page.go('aula');
+      await answer(page, await current(page));
+      await page.locator('.stage .foot .btn.main:visible').dblclick();
+      await page.waitForTimeout(100);
+      assert.equal((await current(page)).i, 2);
+      assert.equal((await saved(page)).g001.pend, undefined, 'nothing was skipped');
+    },
+    async 'a new device opens where the other one stopped, whether the database is quick or slow'() {
+      const docs = await elsewhere({ clock: 40, pos: { unit: 'g005', step: 'grammar', i: 0 }, closed: ['g001', 'g002', 'g003', 'g004'] });
+      const [quick, slow] = await Promise.all([screen({ claude: { docs, slow: 300 } }), screen({ claude: { docs, slow: 3600 } })]);
+      await Promise.all([
+        quick.go('aula').then(async () => assert.equal(await unitNow(quick), 'g005', 'the first thing on screen is already the right unit')),
+        slow.go('aula').then(async () => {
+          assert.equal(await unitNow(slow), 'g001');
+          await slow.waitForFunction(() => /outro aparelho/.test(document.getElementById('toast').textContent));
+          await slow.waitForFunction(() => document.querySelector('.lesson-head h1').textContent !== 'am, is, are');
+          assert.equal(await unitNow(slow), 'g005');
+        }),
+      ]);
+    },
+    async 'when a unit does not load, the lesson says so and tries again'() {
+      const page = await screen();
+      await page.go('aula');
+      await page.route('**/data/units/green-02.json', r => r.abort());
+      const first = await page.evaluate(() => import('/js/data.js').then(d => d.loadIndex()).then(x => x.units.find(u => u.segment === 'green-02').id));
+      await page.go('mapa');
+      const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), first);
+      await page.locator('input[type=search]').fill(title);
+      await page.locator('.units a:visible', { hasText: title }).first().click();
+      await page.getByRole('button', { name: /Estudar esta unidade/ }).click();
+      await page.waitForSelector('text=A aula não carregou');
+      await page.unroute('**/data/units/green-02.json');
+      await page.getByRole('button', { name: 'Tentar de novo' }).click();
+      await page.waitForSelector('.stage .act-head .origin');
+      assert.equal(await unitNow(page), first);
     },
     async 'two devices: answers from both survive'() {
       const one = await screen({ claude: {} });
