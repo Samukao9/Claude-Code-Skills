@@ -57,8 +57,8 @@ for (const s of Object.values(sounds)) {
 const books = Object.fromEntries([...new Set(units.flatMap(u => u.refs.map(r => r.book)))].filter(k => fs.existsSync(path.join(content, 'books', `${k}.json`))).map(k => [k, JSON.parse(read(`books/${k}.json`))]));
 const { errors: wrong, loose } = checkBooks(units, books);
 errors.push(...wrong);
-// The last level goes beyond the books, so by then no exercise may be left out.
-if (loose.length && units.some(u => u.run === 'double')) errors.push(`exercises in no unit: ${loose.join(', ')}`);
+// The last level goes beyond the books, so by then nothing in them may be left out.
+if (loose.length && units.some(u => u.run === 'double')) errors.push(`parts of the books in no unit: ${loose.join(', ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -80,4 +80,4 @@ write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}
 write('sounds.json', rows(Object.values(sounds)));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB${loose.length ? `; ${loose.length} book exercises still in no unit` : ''}`);
+console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}`);

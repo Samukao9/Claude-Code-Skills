@@ -45,7 +45,7 @@ test('collects every English word that needs a pronunciation', () => {
 });
 
 test('every exercise of a book by chapters belongs to exactly one unit', () => {
-  const books = { ess: { units: { 1: {} } }, azar: { pages: 567, offset: 14, chapters: 20, units: {}, ex: [1, 2, 3, 5].map(n => ({ c: 2, n, crop: [[30, 0, 1]] })) } };
+  const books = { azar: { pages: 567, offset: 14, chapters: 20, units: {}, ex: [1, 2, 3, 5].map(n => ({ c: 2, n, crop: [[30, 0, 1]] })) } };
   const unit = (id, ...refs) => ({ id, at: `x:${id}`, refs });
   const azar = (ex, pages = [12, 20]) => ({ book: 'azar', chapter: 2, pages, ex });
   assert.deepEqual(checkBooks([unit('k001', azar([1, 5]))], books), { errors: [], loose: [] });
@@ -53,5 +53,11 @@ test('every exercise of a book by chapters belongs to exactly one unit', () => {
   assert.match(checkBooks([unit('k001', azar([1, 3])), unit('k002', azar([3, 5]))], books).errors[0], /2\.3 is already in k001/);
   assert.match(checkBooks([unit('k001', azar([1, 6]))], books).errors[0], /no exercise 2\.6/);
   assert.match(checkBooks([unit('k001', azar([1, 2], [18, 20]))], books).errors[0], /2\.1 is on page 16/);
-  assert.match(checkBooks([unit('g001', { book: 'ess', unit: 9 })], books).errors[0], /ess has no unit 9/);
+  assert.match(checkBooks([unit('g001', { book: 'ess', unit: 9 })], { ess: { units: { 1: {} } } }).errors[0], /ess has no unit 9/);
+});
+
+test('a unit of a book that the course forgets is reported', () => {
+  const books = { bas: { units: { 1: {}, 2: {}, 3: {} } } }, unit = (id, n) => ({ id, at: 'x:1', refs: [{ book: 'bas', unit: n }] });
+  assert.deepEqual(checkBooks([unit('g001', 1), unit('g002', 1)], books).loose, ['bas 2', 'bas 3']);
+  assert.deepEqual(checkBooks([unit('g001', 1), unit('g002', 2), unit('g003', 3)], books).loose, []);
 });

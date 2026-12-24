@@ -1,7 +1,7 @@
 @ Passive and verb forms | Voz passiva e formas do verbo
 
 # g021 | A2 | is done, was done
-refs: ess 21; int 40
+refs: ess 21; bas 20; int 40
 pt: a voz passiva
 goal: Say what is done or what happened when the person isn't important.
 scene: A guest wants to know everything about the skis: where they are made, when they were checked, who touched them.
@@ -96,7 +96,7 @@ What was invented in your country? Explain it to a foreigner.
 open: Explain how something is made or prepared, from beginning to end: a dish, a product or a holiday tradition.
 
 # g022 | A2 | is being done, has been done
-refs: ess 22; int 41
+refs: ess 22; bas 21; int 41
 pt: passiva em andamento e com resultado
 goal: Say what is being fixed now and what has already been fixed.
 scene: The lodge is being renovated, and guests keep asking what is open.
@@ -195,7 +195,7 @@ Think of a mistake that has been made many times in history. Explain it.
 open: You manage a hotel, a store or a school that is full of problems. A journalist calls. Explain what has been done, what is being done and what hasn't been decided.
 
 # g023 | A2 | be, have, do: the helpers
-refs: ess 23
+refs: ess 23; bas 22
 pt: os três verbos ajudantes
 goal: Choose the right helper verb quickly in any tense.
 scene: Tyler plays a game with Rafael: he says half a sentence, and Rafael must find the missing helper.
@@ -292,7 +292,7 @@ Describe a photo from three angles: what is happening, what has happened, what p
 open: Interview a very old tree or a very old building. Ask eight questions using be, have and do, and answer some of them.
 
 # g024 | A2 | regular and irregular verbs
-refs: ess 24
+refs: ess 24; bas 23
 pt: verbos regulares e irregulares
 goal: Use the three forms of the most common verbs without stopping to think.
 scene: Mrs. Novak learned English with songs. She teaches Lucia to group irregular verbs by sound.

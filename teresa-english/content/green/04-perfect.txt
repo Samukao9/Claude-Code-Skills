@@ -191,7 +191,7 @@ Explain "just", "already" and "yet" to a friend, using a pizza.
 open: You are moving to another country tomorrow. Tell a friend what you've already done, what you haven't done yet and what you've just remembered.
 
 # g017 | A2 | Have you ever?
-refs: ess 17; int 8
+refs: ess 17; bas 16; int 8
 pt: experiências de vida
 goal: Talk about things you have or haven't done in your life.
 scene: A long lift ride with a stranger, and a good question.
@@ -285,7 +285,7 @@ Imagine you are ninety. What have you done with your life?
 open: Interview yourself for a podcast about ordinary people with extraordinary experiences. Ask and answer four "Have you ever" questions with details.
 
 # g018 | A2 | How long have you?
-refs: ess 18; int 11
+refs: ess 18; bas 17; int 11
 pt: há quanto tempo (e continua)
 goal: Say how long something that started in the past has continued until now.
 scene: A guest asks how long you have lived here. Your first answer comes out wrong.
@@ -381,7 +381,7 @@ What have you been thinking about lately?
 open: At a dinner, someone asks about your life now: home, studies, work, friends, habits. Answer with how long for everything.
 
 # g019 | A2 | for, since, ago
-refs: ess 19; int 12
+refs: ess 19; bas 18; int 12
 pt: por, desde, há
 goal: Place events in time: how long, since when, how long ago.
 scene: Two coworkers try to remember when everything started.
@@ -477,7 +477,7 @@ What haven't you done for a long time? Do you miss it?
 open: Tell the story of a friendship or a relationship: when it started, how long it lasted or has lasted, and what has happened since a certain moment.
 
 # g020 | A2 | I have done or I did?
-refs: ess 20; int 13
+refs: ess 20; bas 19; int 13
 pt: present perfect ou passado simples
 goal: Move between experience and story without mixing the two tenses.
 scene: A job interview. The manager starts with "Have you ever...?" and then wants the details.

@@ -92,12 +92,12 @@ export function validateUnit(u, { sounds }) {
   return out;
 }
 
-/** Checks what the units take from the books. `loose` lists the exercises of a book by chapters that no unit has yet. */
+/** Checks what the units take from the books. `loose` lists the units and exercises of the books that nobody has yet. */
 export function checkBooks(units, books) {
-  const errors = [], owner = new Map();
+  const errors = [], owner = new Map(), used = new Set();
   for (const u of units) for (const r of u.refs) {
     const book = books[r.book], say = text => errors.push(`${u.at} ${u.id}: ${text}`);
-    if (r.unit) { if (!book?.units[r.unit]) say(`${r.book} has no unit ${r.unit}`); continue; }
+    if (r.unit) { if (!book?.units[r.unit]) say(`${r.book} has no unit ${r.unit}`); used.add(`${r.book} ${r.unit}`); continue; }
     const [from, to] = r.pages.map(p => pageOf(book, p));
     if (!from || !to) { say(`${r.book} has no page ${r.pages[from ? 1 : 0]}`); continue; }
     if (!r.ex) continue;
@@ -109,5 +109,9 @@ export function checkBooks(units, books) {
       owner.set(n, u.id);
     }
   }
-  return { errors, loose: Object.values(books).flatMap(b => b.ex ?? []).map(e => `${e.c}.${e.n}`).filter(n => !owner.has(n)) };
+  const loose = [
+    ...Object.entries(books).flatMap(([k, b]) => Object.keys(b.units).map(n => `${k} ${n}`)).filter(n => !used.has(n)),
+    ...Object.values(books).flatMap(b => b.ex ?? []).map(e => `${e.c}.${e.n}`).filter(n => !owner.has(n)),
+  ];
+  return { errors, loose };
 }
