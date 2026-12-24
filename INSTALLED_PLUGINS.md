@@ -222,7 +222,7 @@
 
 - **Source:** https://github.com/vercel-labs/skills
 - **Location:** `.claude/skills/find-skills/` (tracked in `skills-lock.json`)
-- **Description:** Finds and installs skills from the open ecosystem with `npx skills find <query>`. Search needs network access to `skills.sh` and `www.skills.sh`.
+- **Description:** Finds and installs skills from the open ecosystem with `npx skills find <query>`. Search needs network access to `skills.sh` and `www.skills.sh`. Behind a proxy, such as Claude Code on the web, run it as `NODE_USE_ENV_PROXY=1 npx skills find <query>`.
 
 ## graphify (Graphify-Labs)
 
@@ -238,5 +238,19 @@
 - **Source:** https://github.com/mattpocock/skills
 - **Location:** `.claude/skills/` (tracked in `skills-lock.json`)
 - **grill-me** — Interviews you to sharpen a plan or design (`/grill-me`). Requires **grilling**, installed with it.
-- **tdd** — Test-driven development. Can call the optional `codebase-design` skill, which is not installed.
+- **tdd** — Test-driven development. Can call **codebase-design**, also installed.
 - **code-review** — Reviews changes against repo standards and the original spec. Shares its name with Claude Code's built-in `/code-review`.
+- **improve-codebase-architecture** — Finds architecture improvements (`/improve-codebase-architecture`). Uses **codebase-design** and **domain-modeling**, installed with it.
+- **setup-matt-pocock-skills** — Configures these skills for a repo, such as its issue tracker (`/setup-matt-pocock-skills`). Not run yet.
+
+## agent-browser (vercel-labs)
+
+- **Source:** https://github.com/vercel-labs/agent-browser
+- **Location:** `.claude/skills/agent-browser/` + CLI (`npm i -g agent-browser`)
+- **Description:** Browser automation: navigate, click, fill forms, take screenshots, extract data.
+
+## HyperFrames (heygen-com)
+
+- **Source:** https://github.com/heygen-com/hyperframes
+- **Location:** `.claude/skills/` (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`)
+- **Description:** Creates videos from HTML. Some `media-use` features need a HeyGen account or other API keys.
