@@ -22,6 +22,12 @@ A tag turns a sentence into "don't you agree?". Positive sentence, negative tag,
 A negative question already hopes for a yes, or can't believe a no. || Pergunta negativa: já se espera o sim, ou se estranha o não.
 ? You're sure that you've met. "__ we met before?" :: Haven't | Have | Don't || Esperando o sim. || Haven't we met before?
 
+How joins another word to measure almost anything: how far, how fast, how often, how long, how soon. Which chooses from a known group, whose asks for the owner, and what is open. || How + outra palavra mede quase tudo. Which escolhe dentro de um grupo conhecido, whose pergunta o dono, what deixa em aberto.
+? How __ do you write home? About once a week. :: often | long | far || A resposta diz quantas vezes. || How often do you write home?
+? There are two keys. __ one opens the cellar? :: Which | What | Whose || O grupo é conhecido: duas chaves. || Which one opens the cellar?
+In speech, a yes-or-no question can drop its helping verb and its you: "Going out?", "Want some tea?", "Finish your work?" || Na fala, a pergunta de sim ou não pode perder o auxiliar e o you.
+? "__ to see the cave?" In full: "Do you want to see the cave?" :: Want | Wanting | You wants || Caem o do e o you, e o verbo fica na base. || Want to see the cave?
+
 ~form
 direct | inside a sentence
 Where {is} it? | I wonder where it {is}.
@@ -107,6 +113,32 @@ What do people never tell you when you ask them how they are?
 ? [Diga em inglês] Você não contou para ninguém, contou? => You didn't tell anybody, did you? | You didn't tell anyone, did you? | You haven't told anybody, have you? | You haven't told anyone, have you?
 ? [Corrija] I wonder where are they, and if they will to come. => I wonder where they are, and whether they'll come. | I wonder where they are, and if they'll come.
 open: You find a locked box in your new house. Say what you know, what you don't know, what you wonder, and whom you'd ask, without asking one direct question.
+
+~covers
+azar 12-1 | orações que fazem papel de nome | t1 t3 w1
+azar 12-2 | orações com palavra de pergunta | t1 t3 form w1 w3 x1
+azar 12-3 | orações com whether e if | t2 form w2 x2 q2
+azar 12-4 | palavra de pergunta + to | t4 form w4
+azar B-2 | palavras de pergunta | t7
+azar B-3 | perguntas encurtadas da fala | t8
+azar B-4 | perguntas negativas | t6 w6 q3
+azar B-5 | question tags | t5 form w5 x3 q4
+
+~why
+Uma pergunta guardada dentro de outra frase deixa de perguntar. Ela vira um bloco que ocupa o lugar de um nome: I know the answer, I know what she said. Por isso perde a ordem de pergunta e o do. O sinal de interrogação só fica se a frase de fora perguntar: Do you know what she said?
+
+As tags fazem o caminho contrário. Pegam uma afirmação e penduram uma pergunta no fim, para puxar a concordância de quem ouve. O português tem um "né?" que serve para tudo. O inglês repete o auxiliar da própria frase e troca o sinal: she's late, isn't she?
+= I don't know where she lives | guardo uma pergunta dentro de outra frase | Ordem normal, sem do, does ou did. | I wonder {who she is}. | Queria saber quem é ela. | Tell me {what happened}.
+= I wonder whether they won, if they won | a pergunta guardada era de sim ou não | Whether or not põe as duas saídas na mesa. | I'm not sure {if he's coming}. | Não sei se ele vem. | Ask her {whether it's true}.
+= what they did is legal, whether she comes doesn't matter | o bloco inteiro é o sujeito | Verbo no singular. Nesse lugar, whether, nunca if. | {What he said} surprised me. | O que ele disse me surpreendeu. | {Where they live} is a secret.
+= I don't know what to say, show me how to do it | falo do que se deve ou se pode fazer | Palavra de pergunta + to. | Tell me {how to open} it. | Me diga como abrir. | I can't decide {whether to go}.
+= it's late, isn't it? you don't smoke, do you? | puxo a concordância da outra pessoa | Frase positiva, tag negativa, e o contrário. | You're coming, {aren't you}? | Você vem, não vem? | Nobody called, {did they}?
+= aren't you cold? didn't she tell you? | já espero um sim, ou não acredito no que vejo | A opinião vai dentro da pergunta. | {Haven't} we met before? | A gente já não se conhece? | {Don't} you like it?
+? Por que I'd like to know what time is it está errado? || I'd like to know já faz a pergunta. A parte de dentro volta à ordem normal: what time it is.
+? Whether ou if? || Depois de know, wonder e ask, qualquer um. No começo da frase, antes de to e colado em or not, só whether.
+? Aren't you coming? Como respondo? || Responda aos fatos e esqueça a negativa. Se você vem, Yes, I am. Se não vem, No, I'm not.
+? Qual é a tag de I'm late, de everyone e de there is? || I'm late, aren't I? Everyone left, didn't they? There's a key, isn't there? O sujeito vira pronome, e there continua there.
+! A pergunta está dentro de outra frase? Desfaça a ordem de pergunta.
 
 # k020 | C1 | She said she was at the dentist's
 refs: azar c12 p248-262 e11-33
@@ -216,6 +248,27 @@ Report the last conversation that you overheard on a bus. What did they imply?
 ? [Corrija] He said me that he will call yesterday, but he didn't. => He told me that he would call yesterday, but he didn't. | He said that he would call yesterday, but he didn't. | He told me he'd call yesterday, but he didn't. | He said he'd call yesterday, but he didn't.
 open: Two people have told you two different versions of the same evening. Report both of them, with their exact verbs, and say which one you believe.
 
+~covers
+azar 12-5 | orações com that; it is obvious that | t1 w1
+azar 12-6 | aspas e pontuação | t6 w2 q4
+azar 12-7 | discurso indireto: tempos, ordens e perguntas | t2 t3 t4 t5 form w3 w4 w5 w6 x1 x2 x3 q2 q3
+
+~why
+Quem conta o que outra pessoa disse está em outro ponto do tempo. Ela falou ontem, e o "agora" dela já é passado para mim. Por isso os verbos dão um passo para trás: am vira was, will vira would. O português faz igual, "estou com frio" vira "disse que estava com frio". Mudam junto as palavras que apontam: I vira she, here vira there, tomorrow vira the next day.
+
+Say olha para as palavras. Tell olha para quem ouve, e por isso exige uma pessoa logo depois: tell me, tell them.
+= I think he's right, it's obvious that she knows | encaixo uma frase inteira dentro de outra | That só marca o começo, e na fala some. Quando abre a frase, ele fica: That she knows is obvious. | {It's true that} he left. | É verdade que ele foi embora. | I'm sure {you're right}.
+= she said, "I'm tired" | repito as palavras exatas | Vírgula antes, maiúscula dentro, ponto antes de fechar as aspas. | "{I'm hungry}," he said. | "Estou com fome", disse ele. | She asked, "{Where's} Walt?"
+= she said she was tired, he told me it was free | conto com as minhas palavras | Say sem pessoa, tell com pessoa. Os tempos recuam um passo. | He said he {would} call. | Ele disse que ligaria. | They told us it {had closed}.
+= he just said he's coming, she said the door is locked | o que foi dito continua valendo | Acabou de ser dito, ou ainda é verdade: o recuo é opcional. | She says she{'s} busy. | Ela diz que está ocupada. | He said it{'s} true.
+= she told me to sit down, he asked us not to laugh | passo adiante uma ordem ou um pedido | Pessoa + to. O not vem antes do to. | They told us {to wait}. | Mandaram a gente esperar. | I asked her {not to go}.
+= he asked where I was going, if I was tired | conto uma pergunta | Ordem normal, com if quando a resposta é sim ou não. | She asked me {what I wanted}. | Ela me perguntou o que eu queria. | He asked {if it was} open.
+? Por que He said me está errado? || Say recebe as palavras. A pessoa só entra com to, ou troca-se de verbo: He said to me, He told me.
+? Must, should e might recuam? || Must vira had to. Should, ought to e might já são formas de passado, e ficam como estão.
+? Preciso recuar sempre? || Com she says, nada muda. Com she said, o recuo é o normal, e some quando o fato ainda vale e você quer mostrar isso.
+? O ponto fica dentro ou fora das aspas? || Nos Estados Unidos, vírgula e ponto ficam dentro: "Come in," she said. A interrogação só entra se a pergunta for de quem falou.
+! Quem ouviu está na frase? Tell. O agora de quem falou já passou? Um passo para trás.
+
 # k021 | C1 | We insist that the alphabet be changed
 refs: azar c12 p263-266 e34-37
 pt: subjuntivo (insist that he be) e palavras com -ever
@@ -320,3 +373,22 @@ However old you get, what do you hope you'll never stop doing?
 ? [Diga em inglês] Ele insistiu que ela ficasse para o jantar. => He insisted that she stay for dinner. | He insisted she stay for dinner.
 ? [Corrija] My boss suggested me to take a vacation, however I wanted to go. => My boss suggested that I take a vacation, wherever I wanted to go. | My boss suggested that I take a vacation wherever I wanted to go. | My boss suggested I take a vacation wherever I wanted to go.
 open: You're founding a town. Stipulate five things: what must be done, what must not be done, and what happens to whoever breaks the rules.
+
+~covers
+azar 12-8 | o subjuntivo depois de insist, suggest, it's important | t1 t2 t3 t4 form w1 w2 w3 x1 x2 q1 q2
+azar 12-9 | palavras com -ever | t5 form w4 w5 x3 q3 q4
+
+~why
+O be de I insist that he be here é um sobrevivente. O inglês antigo tinha subjuntivo, como o português tem "que ele esteja", e foi perdendo as terminações até sobrar a forma base. A ideia ficou. Depois de insistir, pedir, propor e recomendar vem uma vontade, e a forma nua avisa isso. He is here é notícia. That he be here é desejo.
+
+O -ever solta a palavra de pergunta. Who procura uma pessoa, e whoever aceita qualquer uma. O português diz "quem quer que" e "seja qual for". O inglês faz isso com quatro letras coladas no fim.
+= they insist that he sign, I recommend that she go | peço, proponho ou exijo | Demand, ask, suggest, propose, request. A mesma forma para todas as pessoas. | I suggested that he {see} a doctor. | Sugeri que ele fosse ao médico. | She asked that we {be} quiet.
+= it's important that he be told, it's essential that it work | digo que algo é necessário | Important, vital, essential, necessary, critical. | It's vital that she {know}. | É essencial que ela saiba. | It's important that they {be} there.
+= he asked that we not laugh, she insists that it be locked | nego essa vontade, ou ponho a frase na passiva | Not antes da forma base, sem do. Na passiva, be + particípio. | They asked that he {not smoke}. | Pediram que ele não fumasse. | I insist that it {be paid}.
+= whoever comes is welcome, eat whatever you like | aceito qualquer pessoa ou coisa | Anyone who, anything that. | Take {whichever} you want. | Leve o que você quiser. | {Whoever} did this is in trouble.
+= call whenever you like, dress however you please | deixo livre a hora, o lugar ou o modo | Antes de um adjetivo, however diz "por mais que": however hard it is. | You can sit {wherever} you like. | Você pode se sentar onde quiser. | Come {whenever} you want.
+? Por que I suggest you to wait está errado? || Suggest e recommend não aceitam pessoa + to. Depois deles vem uma frase inteira, I suggest that you wait, ou -ing, I suggest waiting.
+? E se eu esquecer o subjuntivo? || Na fala, muita gente diz It's important that he is on time. Na escrita americana cuidada, espera-se be. Os britânicos põem should: that he should be on time.
+? Por que Whatever happens, e não However happens? || Happens pede um sujeito, uma coisa que aconteça: whatever. However fala do modo: However it happens, call me.
+? Whoever ou whomever? || Whomever quando é objeto: whomever you meet. É raro e muito formal, e whoever serve quase sempre.
+! Conto um fato ou uma vontade? Vontade: forma base, sem -s.

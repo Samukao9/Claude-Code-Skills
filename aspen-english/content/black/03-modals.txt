@@ -105,6 +105,32 @@ Ask three people for the same favor: your boss, your brother and a king.
 ? [Corrija] You must to tell me before! I had to have known. => You should have told me before! I should have known. | You should have told me earlier! I should have known.
 open: You're training somebody to replace you, at work, at home or in your family. Tell them what they have to do, what they must never do, and what you should have done yourself.
 
+~covers
+azar 9-1 | os modais: forma base, sem -s e sem to | q1 w3 x3 form
+azar 9-2 | May I, Could I, Can I | w1
+azar 9-3 | Would you, Could you, Will you, Can you | w2
+azar 9-4 | would you mind + -ing; would you mind if I + passado | t1 w2 q2
+azar 9-5 | must, have to, have got to | t3 w3 q4
+azar 9-6 | must not e don't have to | t2 w4 x1
+azar 9-7 | should, ought to, had better | t4 form w5 x2 q3
+azar 9-8 | should have + particípio | t5 w6
+
+~why
+Um modal mede força: quanto se empurra alguém numa direção. Must empurra com a lei atrás. Should empurra com um conselho. Had better mostra o buraco no caminho. May abre a porta. Quem ouve percebe a força antes de entender o resto, e por isso trocar um pelo outro muda a relação entre as pessoas.
+
+Nos pedidos acontece o contrário: quer-se parecer leve. O inglês faz isso com o passado. Could you e would you mind falam de agora, e a forma de passado afasta o pedido um passo, como quem bate na porta e recua para não assustar.
+= may I come in?, could I borrow a pen? | peço licença para fazer algo | May e could têm a mesma cortesia. Can é para quem já se conhece. | {Could I} use your phone? | Posso usar o seu telefone? | {Can I} sit here?
+= could you pass the salt?, would you mind opening it? | peço que a outra pessoa faça algo | Depois de would you mind vem -ing. Com if I, vem o passado: would you mind if I opened it? | {Would you mind closing} the door? | Você se importaria de fechar a porta? | {Could you} say that again?
+= you must sign here, I have to go, I've got to run | algo é obrigatório | Must fica para a lei, a placa e a urgência. No dia a dia, have to. | I {have to} get up at six. | Preciso me levantar às seis. | All visitors {must} sign in.
+= you must not tell her, you don't have to come | separo o proibido do dispensável | A primeira fecha a porta. A segunda deixa você escolher. | You {don't have to} shout. | Você não precisa gritar. | You {mustn't} tell anyone.
+= you should rest, you'd better hurry | aconselho, ou aviso de uma consequência ruim | Ought to diz o mesmo que should e soa mais antigo. | You{'d better} see a doctor. | É melhor você ir ao médico. | We {should} leave soon.
+= I had to leave, I should have called | olho para trás: foi preciso, ou foi um erro | Must não tem passado, e had to faz o serviço. Should have lamenta o que não se fez. | You {should have called} me. | Você devia ter me ligado. | I {had to} work yesterday.
+? Por que he must, sem -s, e nunca must to? || Quase todos os modais nasceram de formas de passado, e passado não leva -s: he sang, he must. O to também nunca entrou. Ele só aparece em ought to e nas expressões have to, be able to e be supposed to.
+? Por que Would you mind se responde com no? || A pergunta é "você se importaria?". No, not at all quer dizer que pode. Na conversa também se ouve sure, e o tom resolve.
+? Had better não é passado? || Só na forma. You'd better go fala de agora, e esse 'd é de had. A negativa vem depois dele: you'd better not go.
+? Por que não ouço have to inteiro? || Na fala, have to soa "hafta", got to soa "gotta", ought to soa "oughta" e should have soa "shoulda". Mustn't perde o primeiro T: "MUSS-ent".
+! É lei, conselho ou aviso? Depois do modal, o verbo vai sem to.
+
 # k014 | C1 | They're not supposed to meet
 refs: azar c9 p166-173 e18-27
 pt: be supposed to; sugestões com let's, shall we, could e should
@@ -209,6 +235,27 @@ What was today supposed to be like?
 ? [Diga em inglês] Não é para você ler isso. => You're not supposed to read that. | You're not supposed to read this. | You aren't supposed to read this. | You aren't supposed to read that.
 ? [Corrija] How about to go home? We don't supposed to be here. => How about going home? We're not supposed to be here. | How about going home? We aren't supposed to be here.
 open: Two people who haven't spoken for years are stuck in the same elevator, and you're between them. What are you supposed to do, what could you do, and what do you do?
+
+~covers
+azar 9-9 | be supposed to | t1 t2 t3 form w1 w2 w3 x1
+azar 9-10 | let's, why don't, shall I, shall we | t5 w4 usuk q2
+azar 9-11 | could e should em sugestões; should have e could have | t4 w5 w6 q4
+
+~why
+Supposed to esconde uma voz passiva. Suppose é supor, e I'm supposed to be here é "supõe-se que eu esteja aqui": alguém, sem nome, espera isso de mim. A expressão fala do combinado e deixa os fatos para a frase seguinte. Quem diz it was supposed to be a secret já está contando que não foi.
+
+Nas sugestões, a diferença está no espaço que se deixa para a outra pessoa. Could põe mais uma ideia na mesa. Should já escolheu. Let's coloca os dois no mesmo barco, e recusar fica mais difícil.
+= the game is supposed to start at ten | digo o combinado, o horário ou a regra | Alguém espera isso. No passado, quase sempre conta que falhou. | The bus {was supposed to} come at six. | Era para o ônibus chegar às seis. | You{'re supposed to} knock.
+= you're not supposed to park here | digo que não pode, em tom leve | A regra existe, e os dois sabem que há quem a quebre. | We{'re not supposed to} be here. | A gente não devia estar aqui. | You're {not supposed to} know.
+= this soup is supposed to be good for you | passo adiante o que dizem | Aqui aparece o suppose original: as pessoas supõem. | It{'s supposed to} snow tonight. | Dizem que vai nevar hoje à noite. | The movie is {supposed to} be great.
+= let's go, let's not argue, why don't we eat? | proponho algo para nós | Let's é let us: verbo na base, e o not logo depois. | {Let's not} talk about it. | Não vamos falar disso. | {Why don't we} take the stairs?
+= you could ask Grace, we could walk | ofereço uma ideia entre outras | Could deixa a porta aberta. | You {could} call her, or you {could} write. | Você podia ligar para ela, ou escrever. | We {could} eat out.
+= you should ask Grace, maybe you should rest | digo o que acho melhor | Maybe amacia. Com have + particípio, o conselho chega tarde: you should have asked. | Maybe you {should} talk to her. | Talvez você devesse falar com ela. | You {should have} told me.
+? Por que supposed com -d, se eu não ouço o D? || Ele encosta no T de to, e os dois soam como um só. Na escrita fica, porque é um particípio, como em it is known.
+? Shall we? ainda se usa nos Estados Unidos? || Pouco: Shall we dance? ou Let's go, shall we? No dia a dia se diz Should I open it?, Do you want me to open it? e Let's go, okay?
+? Por que How about we to split está errado? || About é preposição e pede -ing: How about splitting it? A fala aceita também uma frase inteira: How about we split it?
+? You could have called e you should have called são iguais? || A primeira lembra uma chance que havia. A segunda cobra.
+! O que era para acontecer? E eu ofereço, ou já empurro?
 
 # k015 | C1 | It must have been a woman
 refs: azar c10 p174-187 e1-14
@@ -316,6 +363,27 @@ Look at the objects on your table. What would a detective infer?
 ? [Corrija] It must have a reason. They must to have been afraid. => There must be a reason. They must have been afraid. | There must have been a reason. They must have been afraid.
 open: You find a suitcase with a wig, eleven train tickets, a child's drawing and a key. Who must the owner be? What might they have been doing? What can't be true?
 
+~covers
+azar 10-1 | certeza no presente | t1 form w1 w2 x1 q1
+azar 10-2 | certeza na negativa | t2 form w3
+azar 10-3 | certeza sobre o passado | t3 t5 form w4 x3
+azar 10-4 | certeza sobre o futuro; should have para uma espera que falhou | t4 w5 q3
+
+~why
+Quase nunca se sabe. Quase sempre se deduz. O inglês tem uma régua para isso, e cada modal diz quanta certeza você põe na frase: must perto do topo, may, might e could no meio, can't lá embaixo. Must é a conclusão a que as pistas obrigam. Obrigação e dedução usam a mesma palavra porque, nos dois casos, não sobra outra saída. O português também faz assim: você deve sair, ela deve estar doente.
+
+Para o passado, o modal fica como está. Quem vai para trás é o verbo, com have + particípio: she must be sick hoje, she must have been sick ontem.
+= she must be sick | as pistas só levam a um lugar | Quase certeza. Quem sabe mesmo diz she's sick. | You didn't sleep. You {must be} tired. | Você não dormiu. Deve estar com sono. | This {must be} the place.
+= she might be sick, he could be in the kitchen | é uma possibilidade entre várias | May, might e could valem menos da metade da certeza. | It {might be} the cat. | Pode ser o gato. | He {may be} at home.
+= he can't be hungry, he must not be hungry, he may not be hungry | nego com a mesma régua | Can't e couldn't: impossível. Must not: tudo indica que não. May not e might not: talvez não. | That {can't be} right. | Isso não pode estar certo. | She {must not know}.
+= she must have been sick, they might have left | deduzo o que já passou | Have + particípio depois de qualquer modal da régua. | Somebody {must have seen} us. | Alguém deve ter visto a gente. | He {couldn't have done} it.
+= she should do well, they ought to be here by nine | espero algo do futuro com bons motivos | Com should have, a espera falhou: they should have arrived by now. | It {should be} easy. | Deve ser fácil. | The bus {should be} here soon.
+? Maybe ou may be? || Maybe, uma palavra, é talvez e abre a frase: Maybe he's sick. May be, duas, é modal + verbo: He may be sick.
+? Por que It must have a mistake está errado? || O português usa "ter" para dizer que algo existe. O inglês usa there be: There must be a mistake.
+? Posso dizer It must rain tomorrow? || Para o futuro, must soa como ordem. Use should, might ou will probably: It'll probably rain.
+? Might é mais fraco do que may? || Quase nada. Na fala americana, might e could aparecem mais, e may soa um pouco mais formal.
+! Sei, deduzo ou só imagino?
+
 # k016 | C1 | He'd whistle on the stairs
 refs: azar c10 p188-207 e15-34
 pt: modais com -ing, would e used to, would rather, modais combinados
@@ -422,3 +490,27 @@ What will you be able to do in a year that you can't do today?
 ? [Diga em inglês] Eu prefiro ficar em casa. (rather) => I'd rather stay home. | I'd rather stay at home. | I would rather stay in.
 ? [Corrija] You will must wait. The doctor should be operate now. => You'll have to wait. The doctor should be operating now. | You will have to wait. The doctor must be operating now. | You'll have to wait. The doctor should be operating right now.
 open: Tell about a room that doesn't exist anymore. What used to be there, what would happen every evening, and what might be happening there now?
+
+~covers
+azar 10-5 | modal + be + -ing; modal + have been + -ing | t1 t2 form w1 w2
+azar 10-6 | can e could: capacidade, sentidos, possibilidade, permissão | w3 q4
+azar 10-7 | would e used to para ações repetidas | t3 w4 x3 q2
+azar 10-8 | would rather | t4 form w5 x2 q1
+azar 10-9 | dois modais numa frase só | t5 form w6 x1
+azar 10-10 | o quadro de todos os modais | form q3 w1 w3
+
+~why
+Atrás de um modal vem sempre um verbo na forma base, e essa forma pode trazer bagagem. Be sleeping põe a suposição dentro da ação. Have slept a leva para o passado. Have been sleeping faz as duas coisas. A ordem nunca muda: modal, have, be, verbo. Quem guarda essa fila monta qualquer frase da unidade.
+
+A mesma regra explica por que will can não existe. Will pede uma forma base, e can não tem nenhuma. Be able to e have to têm, e entram no lugar de can e de must.
+= she must be sleeping, they might be watching us | adivinho o que está acontecendo agora | Modal + be + -ing. | Be quiet. She {might be sleeping}. | Silêncio. Ela pode estar dormindo. | He {must be working} late.
+= he must have been sleeping | adivinho o que estava acontecendo | Modal + have been + -ing. | They {must have been arguing}. | Eles deviam estar discutindo. | I {might have been dreaming}.
+= I can see the lake, he could lift a car | alguém é capaz, ou percebe pelos sentidos | Can agora, could no passado. Can diz também o que é possível e, em tom informal, o que é permitido. | I {can hear} music. | Estou ouvindo música. | She {could read} at four.
+= my father would tell us stories | lembro o que se repetia, dentro de uma história | Só ações. Um estado pede used to: we used to live here. | Every summer we{'d swim} in the lake. | Todo verão a gente nadava no lago. | He{'d whistle} on the stairs.
+= I'd rather walk than drive | digo o que prefiro | Forma base depois de rather e depois de than. No passado, I'd rather have walked. | I{'d rather stay} home. | Prefiro ficar em casa. | I'd {rather not} say.
+= you'll be able to see it, we might have to wait | preciso de duas ideias de modal na mesma frase | A segunda troca de roupa: can vira be able to, must vira have to. | I won't {be able to} come. | Não vou poder ir. | She may {have to} work.
+? Por que I'd rather you stayed, com passado, se falo de agora? || O passado afasta o desejo dos fatos: você ainda não disse que fica. É o mesmo passado de I wish you stayed.
+? When I was a child, I would have a dog: o que se entende? || Que a pessoa teria um cachorro, se alguma coisa fosse diferente. Ter é estado, e o costume de um estado pede used to have.
+? Como guardar tantos modais? || Dê dois ofícios a cada um. Com pessoas, ele mexe na liberdade: must obriga, may permite, should aconselha. Com fatos, ele mede a certeza: must conclui, may supõe, should espera.
+? I can see ou I'm seeing? || Com os sentidos, can: I can see a light. I'm seeing someone já é outra história, a de um namoro.
+! Modal, depois have, depois be, depois o verbo.

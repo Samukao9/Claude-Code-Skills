@@ -83,6 +83,9 @@ export function validateUnit(u, { sounds }) {
   };
   u.teach.forEach((t, i) => t.qs.forEach(q => checkQuestion(`teach ${i + 1}`, q)));
   if (!u.teach.every(t => t.qs.length)) bad('teach', 'every idea needs a question');
+  u.teach.forEach((t, i) => { const j = u.teach.findIndex(x => x.en === t.en); if (j < i) bad(`teach ${j + 1} and ${i + 1}`, 'same idea'); });
+  const asked = new Set();
+  u.teach.forEach((t, i) => t.qs.forEach(q => { const k = JSON.stringify(q); if (asked.has(k)) bad(`teach ${i + 1}`, 'the unit already asks one of these questions'); asked.add(k); }));
   for (const [name, qs] of [['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]]) (qs ?? []).forEach(q => checkQuestion(name, q));
   u.watch.forEach((x, i) => { if (checkAnswer(x.wrong, x.right).verdict === 'right') bad(`watch ${i + 1}`, `the checker accepts "${x.wrong}"`); });
   u.say.forEach((s, i) => { if (!s.target.includes('{')) bad(`say ${i + 1}`, 'no {target}'); });
@@ -119,6 +122,7 @@ function checkWhy(u, bad) {
 const PLACES = {
   t: u => u.teach.length, x: u => u.watch.length, w: u => u.why?.uses.length ?? 0, q: u => u.why?.asks.length ?? 0,
   form: u => u.form.length, usuk: u => (u.usuk ? 1 : 0), words: u => u.words.length, talk: u => (u.talk ? 1 : 0), read: u => (u.read ? 1 : 0), say: u => u.say.length,
+  pdf: u => u.refs.filter(r => r.unit || r.ex).length,
 };
 const has = (u, place) => { const m = /^([txwq])(\d+)$/.exec(place); return m ? +m[2] >= 1 && +m[2] <= PLACES[m[1]](u) : place in PLACES && place.length > 1 && PLACES[place](u) > 0; };
 

@@ -108,6 +108,27 @@ What would you do under no circumstances? What if somebody paid you?
 ? [Corrija] Never I had seen nothing so beautiful. => Never had I seen anything so beautiful. | I had never seen anything so beautiful. | Never have I seen anything so beautiful.
 open: Give the speech of your life, at the end of a long dinner. Thank one person, admit one thing, and turn at least three sentences around.
 
+~covers
+azar D-1 | not, no e os advérbios que já negam | t1 t3 form w1 w2 w3
+azar D-2 | uma negativa por oração | t2 x1 q1 q2
+azar D-3 | a negativa no começo da frase | t4 t5 form w4 w5 x2 x3 q4
+
+~why
+O português nega em coro: "não vi ninguém", "não tenho nada". No inglês padrão, cada oração tem lugar para uma negativa só. Se o not já está no verbo, as outras palavras ficam na forma any. Se a negativa está no nome, com no, nobody ou nothing, o verbo fica afirmativo.
+
+Ela costuma morar no meio da frase, colada ao auxiliar. Quando vai para a frente, para ganhar peso, puxa o auxiliar atrás de si, e a frase fica com a ordem de uma pergunta: Never have I seen this. Quem ouve percebe a ordem trocada e já sabe que vem ênfase.
+= I haven't been paid, she doesn't eat cheese | nego o verbo | Not vem depois do primeiro auxiliar, ou de be. Sem auxiliar, entra do. | He {hasn't} been told. | Não contaram a ele. | She {doesn't} eat cheese.
+= I have no idea, nobody called | nego o nome | O verbo fica afirmativo. É mais seco e mais forte que not any. | There's {no} milk. | Não tem leite. | {Nobody} called.
+= I hardly know him, she rarely cries | nego quase tudo | Hardly, barely, scarcely, rarely e seldom já são negativos, e dispensam o not. | I can {hardly} hear you. | Mal consigo ouvir você. | We {rarely} eat out.
+= never have I, not once did he, hardly had we | quero dar peso à negativa | Ela abre a frase e puxa o auxiliar. É da escrita e dos discursos. | {Never have I} been so cold. | Nunca senti tanto frio. | {Not once did he} smile.
+= only then did I, not until noon did it stop | uma restrição vale por uma negativa | Quem inverte é a oração principal: Only when he left did she cry. | {Only then did I} understand. | Só então entendi. | {Not until} noon {did it} stop.
+= neither do I, nor did we | concordo com uma negativa | A mesma inversão, em tamanho de bolso. Na conversa, me neither. | He can't swim, and {neither can I}. | Ele não sabe nadar, nem eu. | She didn't go, {nor did I}.
+? Por que I don't have no money está errado, se tanta música diz assim? || Em muitos dialetos americanos, a segunda negativa reforça a primeira, como em português. O inglês padrão ficou com uma só, e é ele que uma prova ou uma entrevista espera.
+? Duas negativas na mesma frase são sempre um erro? || Cada oração tem direito à sua: I don't know why he isn't here está certo.
+? No ou not a? || He's not a doctor informa a profissão. He's no doctor julga: de médico, ele não tem nada.
+? De onde sai o did de Not once did he smile? || A inversão precisa de um auxiliar para trocar de lugar com o sujeito. Se a frase não tem nenhum, entra o do, como numa pergunta.
+! Esta oração já tem uma negativa?
+
 # k039 | C1 | Acquainted with, addicted to, afraid of
 refs: azar c21 pA21-A23 e21-24
 pt: verbos e adjetivos com preposição fixa
@@ -212,6 +233,26 @@ What do you depend on, and what are you tired of depending on?
 ? [Diga em inglês] Depende do que você quer. => It depends on what you want. | That depends on what you want. | Depends on what you want.
 ? [Corrija] I'm not used with this, and nobody apologized of the noise. => I'm not used to this, and nobody apologized for the noise.
 open: Introduce somebody whom you love through what they're proud of, afraid of, good at, tired of, devoted to and incapable of.
+
+~covers
+azar E-1 | verbos e adjetivos com a sua preposição | t1 t2 t3 t4 t5 t6 form w1 w2 w3 w4 w5 w6 w7 x1 x2 x3
+
+~why
+A preposição guarda um desenho do espaço. From afasta, e anda com o que impede, protege ou livra: prevent, hide, recover. To aponta para um alvo: committed, opposed, used. With põe ao lado, on apoia, in põe dentro, for dá uma razão, e of diz de que se trata.
+
+O desenho ajuda a lembrar, embora não adivinhe tudo. Em depend on, o português viu uma origem, "depender de", e o inglês viu um apoio. Por isso a palavra se aprende já com o par. E, depois da preposição, o verbo vai com -ing, mesmo que ela seja to.
+= used to, committed to, opposed to | algo se volta para um alvo, a favor ou contra | Esse to é preposição: to the cold, to seeing you. | She's {used to} the cold. | Ela está acostumada com o frio. | He's {opposed to} the merger.
+= prevent from, hide from, recover from | algo se afasta ou é impedido | From marca a distância. | He's {hiding from} the goat. | Ele está se escondendo da cabra. | The noise {kept} me {from} sleeping.
+= agree with, familiar with, filled with | há companhia, contato ou conteúdo | Com pessoas, quase sempre with. | I {agree with} Walt. | Concordo com o Walt. | The room was {filled with} smoke.
+= apologize for, responsible for, known for | dou a razão, a culpa ou a troca | For olha para o porquê. | He {apologized for} the noise. | Ele pediu desculpas pelo barulho. | The town is {known for} its cheese.
+= afraid of, capable of, tired of | digo de que se trata | Medo, culpa, orgulho, ciúme e capacidade vão com of. | I'm {afraid of} heights. | Tenho medo de altura. | She's {proud of} you.
+= depend on, insist on, count on | algo se apoia em outra coisa | On é a superfície que segura. | It {depends on} the weather. | Depende do tempo. | You can {count on} me.
+= interested in, succeed in, involved in | alguém está dentro de um assunto ou de uma atividade | In faz do assunto um lugar. | I'm {interested in} old maps. | Tenho interesse em mapas antigos. | She {succeeded in} opening it.
+? Por que I look forward to see you está errado? || Esse to é preposição, como em I look forward to Friday. No lugar do nome cabe um -ing: to seeing you.
+? Angry with ou angry about? || With a pessoa, about o assunto: I'm angry with him about the money. At também serve para a pessoa.
+? Agree with, agree to ou agree on? || Concordo com alguém, with. Aceito uma proposta, to. Chegamos juntos a um preço, on.
+? Como guardo tantos pares? || Escreva uma frase sua para cada um. Quando travar, volte ao desenho: apontar, afastar, acompanhar, apoiar, entrar.
+! Qual é o par desta palavra? E o que vem depois: um nome ou um -ing?
 
 # k040 | C1 | To whom it may delight
 refs: azar c21 pA24-A26 e25-27
@@ -320,3 +361,24 @@ What would you write on the back of your own envelope?
 ? [Diga em inglês] Além de cozinhar bem, ela canta. => Besides cooking well, she sings. | In addition to cooking well, she sings. | Besides being a good cook, she sings.
 ? [Corrija] In the conclusion, besides of the noise, we had problems such as rats, etc. => In conclusion, besides the noise, we had problems such as rats. | In conclusion, in addition to the noise, we had problems such as rats.
 open: Close this season. Write your own final report: what you did, what you learned, for example what, whom you'd like to thank, and one thing, namely the most important one.
+
+~covers
+azar F-1 | for example, for instance, e.g. e such as | t1 t2 form w1 w2 x1 q1 q3
+azar F-2 | moreover, furthermore, in addition; besides e beside | t4 t5 form w4 w5 x2 q2
+
+~why
+Quem lê não vê o seu rosto nem ouve a sua voz. Estas palavras fazem o trabalho dos dois e avisam o que está chegando. For example promete um caso. Namely promete a lista inteira. Moreover promete mais um argumento do mesmo lado.
+
+Repare no que cada uma segura. Such as, besides e in addition to seguram um nome. For example, moreover e likewise comentam uma frase inteira, e por isso vivem perto de vírgulas. É a mesma divisão que separa because of de therefore.
+= fruit such as mangoes, such towns as this | dou exemplos dentro da frase | Com vírgula, os exemplos são um extra. Sem vírgula, dizem de quais eu falo. | Wear something warm, {such as} a coat. | Vista algo quente, como um casaco. | I like words {such as} snowball.
+= for example, for instance, e.g. | comento a frase com um caso | Vírgulas em volta. E.g. fica para parênteses e notas. | Goats, {for example}, eat paper. | As cabras, por exemplo, comem papel. | Walt, {for instance}, never calls.
+= namely, that is, i.e. | digo exatamente quem ou o quê | A lista fica completa. I.e. é "isto é", e e.g. é "por exemplo". | One man knew, {namely} Herman. | Um homem sabia, a saber, Herman. | I need one thing, {namely} sleep.
+= moreover, furthermore, in addition | somo um argumento, de preferência mais pesado | Ponto antes, vírgula depois. Na fala, also, plus ou and. | It's warm. {Furthermore}, it's free. | É quente. Além disso, é de graça. | It's old. {In addition}, it leaks.
+= besides cooking, in addition to the rent | somo um nome ou um -ing | Besides é "além de". Beside, sem s, é "ao lado de". | {Besides} cooking, he sings. | Além de cozinhar, ele canta. | {In addition to} the rent, we pay for water.
+= likewise, similarly | digo que com o próximo é igual | O argumento é o mesmo, e só muda a pessoa ou a coisa. | Walt stayed. {Likewise}, Dev stayed. | Walt ficou. Dev fez o mesmo. | She's shy. {Similarly}, her son says little.
+= in conclusion, to sum up, finally | aviso que vou acabar | Uma vez por texto. | {To sum up}, nobody was hurt. | Em resumo, ninguém se feriu. | {Finally}, thank you all.
+? Por que such as não combina com etc.? || Os dois dizem que há outros além destes. Escolha um.
+? Besides ou beside? || Beside me está ao meu lado. Besides me quer dizer "além de mim". Um s separa o lugar da soma.
+? Posso dizer like no lugar de such as? || Na fala, sim: cities like Boston. Num texto formal, such as evita a dúvida entre "como Boston" e "parecidas com Boston".
+? Por que in the conclusion está errado na hora de terminar? || In conclusion é uma fórmula sem artigo, "para concluir". In the conclusion fala de uma parte do texto: She thanks him in the conclusion.
+! O que vem agora: um exemplo, a lista inteira, mais um argumento ou o fim?

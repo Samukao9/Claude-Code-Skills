@@ -106,6 +106,26 @@ If you could keep either your memories or your plans, which would you give up?
 ? [Corrija] Both the baker or the priest likes to swim, dancing and they gossip. => Both the baker and the priest like to swim, dance and gossip. | Both the baker and the priest like swimming, dancing and gossiping. | Both the baker and the priest like to swim, to dance and to gossip.
 open: Two brothers, two shops or two countries have to share one thing. Tell how they do it, with at least three pairs.
 
+~covers
+azar 16-1 | paralelismo | t1 t2 w1
+azar 16-2 | both... and, not only... but also, either... or, neither... nor | t3 t4 form w2 w3 w4 x1 x2 x3 q1
+azar 16-3 | duas orações inteiras com and, but, or, nor, so, for, yet | t5 w5 q2 q3 q4
+
+~why
+And, but e or são balanças. Os dois pratos precisam receber peças da mesma forma, porque quem lê já espera no segundo o que viu no primeiro: nome com nome, -ing com -ing. He likes swimming and to run tropeça nessa espera.
+
+Os pares, como both e and ou either e or, avisam cedo que vêm duas coisas. O que vier depois da primeira palavra tem de vir também depois da segunda: not only rich but also patient. Neither já traz o não dentro dele. O português nega duas vezes, "não gosto nem de", e o inglês padrão nega uma.
+= she raised her hand and spoke, old but comfortable | junto peças da mesma forma | Não é preciso repetir o auxiliar, o to ou o artigo. | He's {waving and shouting}. | Ele está acenando e gritando. | I want {to eat and sleep}.
+= both my mother and my sister are here | as duas coisas valem, e quero dar peso a isso | Verbo no plural. | {Both} the soup {and} the bread were cold. | Tanto a sopa quanto o pão estavam frios. | It takes {both} time {and} money.
+= not only cheap but also good | a segunda coisa surpreende mais | O also pode cair. O verbo olha para o nome mais próximo. | It's {not only} cheap {but also} good. | Além de barato, é bom. | He {not only} sings {but also} dances.
+= either you or I, neither coffee nor tea | escolho uma de duas, ou recuso as duas | Aqui também o verbo olha para o vizinho. | {Neither} Maya {nor} her parents {were} home. | Nem Maya nem os pais estavam em casa. | It's {either} here {or} in the car.
+= it was late, so we left | junto duas frases inteiras | Vírgula + and, but, or, nor, so ou yet. For com sentido de porque é literário. | I knocked, {but} nobody answered. | Bati, mas ninguém atendeu. | It's cold, {yet} he's swimming.
+? Por que I don't like neither coffee nor tea está errado? || Há dois nãos. Fique com um: I don't like coffee or tea, ou I like neither coffee nor tea.
+? Por que uma vírgula sozinha não junta duas frases? || Para o leitor de inglês, a vírgula é uma pausa dentro de uma frase. It was late, we left pede um ponto, um ponto e vírgula ou um so.
+? O que nor faz no meio da frase? || Traz uma segunda negativa e puxa a ordem de pergunta: He doesn't smoke, nor does he drink.
+? Posso começar uma frase com And ou But? || Pode, e jornais e romances fazem isso. Num trabalho acadêmico, faça pouco.
+! Os dois lados têm a mesma forma?
+
 # k029 | C1 | Why Stan doesn't speak to Herman
 refs: azar c17 p359-367 e1-9
 pt: porque, já que, agora que, embora, ao passo que
@@ -212,6 +232,28 @@ What do you do, even though you know that it's silly?
 ? [Diga em inglês] Já que você está aqui, me ajude. => Since you're here, help me. | As you're here, help me. | Since you're here, give me a hand.
 ? [Corrija] Because of the bus was late, but we arrived on time. => Although the bus was late, we arrived on time. | Even though the bus was late, we arrived on time. | The bus was late, but we arrived on time.
 open: Choose two people who are very different and who can't live without each other. Compare them, explain them, and say what surprises you.
+
+~covers
+azar 17-1 | orações adverbiais e a vírgula | w1 w2 w4
+azar 17-2 | because, now that, since | t1 form w1 w2 w3 x2 q2
+azar 17-3 | even though | t2 t5 form w4 x1 x3 q1
+azar 17-4 | while e whereas | t4 form w5
+
+~why
+Uma razão pode ser nova ou já conhecida. Because traz a razão como novidade, e por isso gosta do fim da frase. Since e as lembram uma razão que os dois já sabem, e costumam vir na frente. Now that apresenta uma razão que acabou de nascer.
+
+Although conta a história contrária: havia motivo para o resultado ser outro, e não foi. Ele já anuncia a surpresa sozinho, e um but ficaria sobrando. While e whereas só põem dois fatos lado a lado, e a comparação fica por conta de quem ouve.
+= he left because it was late | dou uma razão que a outra pessoa não sabe | Responde a why. No fim da frase, sem vírgula. | I was late {because} I missed the bus. | Cheguei tarde porque perdi o ônibus. | We ran {because} it was raining.
+= since it's late, stay here | a razão já é conhecida | Quando a oração vem na frente, leva vírgula. As faz o mesmo, em tom formal. | {Since} you're here, help me. | Já que você está aqui, me ajude. | {As} it was Sunday, we slept.
+= now that the snow is gone, we can talk | a razão é recente | Alguma coisa acabou de mudar. | {Now that} he's gone, tell me. | Agora que ele foi embora, me conte. | I sleep better {now that} it's quiet.
+= even though he was tired, he danced | o resultado surpreende | Although, though e even though, do mais formal ao mais forte. | {Although} it was cheap, it was good. | Embora fosse barato, era bom. | I went, {even though} I was sick.
+= she's early, whereas he's always late | ponho dois fatos lado a lado | Contraste sem surpresa. A vírgula fica mesmo no meio. | I love snow, {while} she hates it. | Eu adoro neve, enquanto ela detesta. | Stan talks, {whereas} Herman listens.
+= despite the rain, because of the noise | o que vem depois é só um nome | In spite of também. Com um verbo, -ing: despite being late. | {Despite} the cold, they swam. | Apesar do frio, eles nadaram. | We woke up {because of} the goat.
+? Por que Although it was raining, but we went está errado? || Although e but dizem a mesma coisa, e uma frase só tem lugar para um. "Embora chovesse, mas saímos" também soa mal em português.
+? Since é razão ou tempo? || Os dois. Com have, quase sempre é tempo: I haven't slept since he left. Com o presente dos dois lados, é razão.
+? Even though ou even if? || Even though fala de um fato: está chovendo, e eu vou. Even if fala de uma hipótese: pode chover, e eu vou do mesmo jeito.
+? O que faz o though no fim da frase? || É um "mas" que chega atrasado: The room was small. Nice, though. É da fala, e muito americano.
+! A razão é nova, conhecida ou recente? Ou o resultado surpreende?
 
 # k030 | C1 | Only if they shake hands
 refs: azar c17 p367-373 e10-19
@@ -320,6 +362,29 @@ What do you always carry with you, just in case?
 ? [Corrija] Unless you don't hurry, we'll miss it, even you run. => Unless you hurry, we'll miss it, even if you run.
 open: Two old enemies agree to be friends, on certain conditions. Write the terms, read them out loud, and say which one will be broken first.
 
+~covers
+azar 17-5 | if e as palavras de condição | t1 form w1
+azar 17-6 | whether or not e even if | t3 form w3
+azar 17-7 | in case e in the event that | t4 form w4 x2 q1 q2
+azar 17-8 | unless | t2 form w2 x1 q3
+azar 17-9 | only if | t5 form w5 x3 q4
+
+~why
+Toda condição é uma porta, e cada palavra a descreve de um jeito. If: se ela abrir. Unless: a menos que ela feche. Even if: aberta ou fechada, eu passo. Only if: é a única porta do prédio. In case: nem olhei para a porta, só levei o casaco.
+
+Em todas, a metade da condição fica no presente, como acontece com when. O will mora do outro lado. Quando only if abre a frase, a outra metade ganha ordem de pergunta, porque only põe todo o peso na frente: Only if you cry will I stay.
+= if it rains, we'll stay | uma condição possível | Presente na condição, will no resultado. | {If} you call, I'll come. | Se você ligar, eu vou. | {If} it breaks, tell me.
+= I'll go unless it snows | só uma coisa me impediria | Unless já traz o não: if it doesn't snow. | Don't call {unless} it's urgent. | Não ligue, a menos que seja urgente. | I'll go {unless} you need me.
+= I'll go even if it snows, whether it snows or not | a condição não muda nada | Even if olha para o pior caso. Whether or not olha para os dois. | {Even if} you're right, be kind. | Mesmo que você tenha razão, seja gentil. | We're leaving, {whether} you like it {or not}.
+= take a coat in case it snows | faço antes, por precaução | In the event that é das placas e dos contratos. Um should deixa a hipótese mais remota: in case you should need me. | Write it down {in case} you forget. | Anote, para o caso de esquecer. | I brought two, {just in case}.
+= only if you ask will she answer | existe uma só condição | Na frente, inverte a outra metade. No meio, nada muda. | I'll sing {only if} you sing. | Só canto se você cantar. | {Only if} it snows will we stop.
+= as long as you drive, provided that it's legal | digo sim, com uma exigência | As long as na conversa, provided that nos contratos. | You can stay {as long as} you're quiet. | Você pode ficar, desde que não faça barulho. | It's fine {provided that} you ask first.
+? Por que in case that I forget está errado? || In case já faz a ligação sozinho. O that só aparece na expressão formal in the event that.
+? In case ou if? || Take an umbrella if it rains: espere a chuva e só então pegue. Take an umbrella in case it rains: leve agora.
+? Por que unless you don't come diz o contrário do que quero? || Unless é "se não". Com outro not dentro, a frase vira do avesso.
+? Por que o verbo troca de lugar depois de Only if? || Quando uma restrição vai para a frente, o auxiliar vai atrás dela: Only then did I understand. O mesmo acontece com never: Never have I seen this.
+! Que porta é essa: possível, única, indiferente ou só por precaução?
+
 # k031 | C1 | Walking down, he hit his head
 refs: azar c18 p374-379 e1-7
 pt: orações reduzidas de tempo e de causa: while walking, having lost
@@ -426,6 +491,26 @@ Having learned what you know now, what would you tell yourself at twelve?
 ? [Diga em inglês] Não sabendo a resposta, ele sorriu. => Not knowing the answer, he smiled.
 ? [Corrija] Before to sleep, the moon was seen by me. => Before going to sleep, I saw the moon. | Before sleeping, I saw the moon. | Before falling asleep, I saw the moon. | Before I went to sleep, I saw the moon.
 open: Somebody walks down a dark staircase to meet somebody they haven't seen for half a lifetime. Tell it step by step, with as few whens and becauses as you can.
+
+~covers
+azar 18-1 | o que é encurtar uma oração; o sujeito escondido | t1 t6 form x2 q2
+azar 18-2 | before, after, since e while + -ing | t2 form w2 x1 q1 q3
+azar 18-3 | -ing sozinho: ao mesmo tempo | t3 w1
+azar 18-4 | -ing e having: a causa | t3 t4 t5 form w3 w4 x3 q4
+
+~why
+Quando as duas metades têm o mesmo sujeito, repetir é desperdício. While I was walking, I saw Dev. Corta-se I was, e fica while walking. Às vezes até o while cai, e o -ing sozinho já diz "enquanto" ou "porque". O gerúndio português faz igual: andando pela rua, vi Dev.
+
+O preço é um cuidado. O sujeito sumiu, e quem lê vai procurá-lo na outra metade. Walking down the street, a tree fell on him: pela gramática, quem passeava era a árvore.
+= while walking, he sang | duas ações correm ao mesmo tempo | While pode cair. When também aceita: when leaving, lock the door. | {Crossing} the lake, we saw a fox. | Atravessando o lago, vimos uma raposa. | I fell {while skating}.
+= before leaving, after eating, since coming here | digo a ordem | Before, after e since funcionam como preposições, e pedem -ing. | {After eating}, they slept. | Depois de comer, eles dormiram. | I've slept badly {since moving} here.
+= having no money, she walked | dou a razão | Because some junto com o sujeito. Be vira being. | {Not knowing} the way, we asked. | Sem saber o caminho, perguntamos. | {Being} shy, he said nothing.
+= having eaten, he left | uma coisa terminou antes da outra | Having + particípio: antes, e às vezes por causa disso. | {Having read} it twice, I understood. | Depois de ler duas vezes, entendi. | {Having lost} the key, she knocked.
+? Por que Before to leave está errado? || Before pede -ing, como qualquer preposição. Ou monte a frase inteira: before you leave.
+? Por que Looking out of the window, the train arrived é engraçado? || Quem olha pela janela é o trem. Diga quem olhava: Looking out of the window, I saw the train.
+? After finishing ou after having finished? || Tanto faz. After já mostra a ordem, e o have só a reforça.
+? Onde fica o not? || Na frente de tudo: Not having a key, Not knowing what to say.
+! Quem é o sujeito da outra metade? É essa pessoa que faz o -ing?
 
 # k032 | C1 | Upon reading page thirty-three
 refs: azar c18 p380-384 e8-12
@@ -534,6 +619,21 @@ What do you do upon waking? Say it again as you'd say it to a friend.
 ? [Corrija] Upon to open the door, a cat was sitting in my chair. => Upon opening the door, I saw a cat sitting in my chair. | When I opened the door, a cat was sitting in my chair. | Upon opening the door, I found a cat sitting in my chair.
 open: Give a two-minute speech at the unveiling of a statue, and the statue is of the most ordinary person you know.
 
+~covers
+azar 18-5 | upon e on + -ing | t1 t2 t3 t4 t5 form w1 w2 w3 x1 x2 x3
+
+~why
+Upon é on com roupa de cerimônia. A ideia das duas é contato: uma ação encosta na outra, e não sobra espaço entre elas. Upon hearing the news, she sat down: no instante em que ouviu, sentou-se. O português faz isso com "ao": ao ouvir a notícia.
+
+Por ser contato, vale para um momento. Dormir dura, e pede while. Acordar acontece num ponto, e aceita upon: while sleeping, upon waking. E o sujeito continua escondido, como na unidade anterior. Quem faz o -ing é o sujeito da outra metade.
+= upon arriving, on hearing the news | uma coisa acontece no instante da outra | Tom solene: cerimônias, relatórios, romances. | {Upon opening} the door, he froze. | Ao abrir a porta, ele ficou imóvel. | {On seeing} her, he smiled.
+= upon arrival, upon request, on my return | no lugar do -ing há um nome | Fórmulas de hotéis, aeroportos e contratos. | Please pay {upon arrival}. | Pague na chegada, por favor. | It's free {upon request}.
+= when she got there, as soon as he heard | conto a mesma coisa na conversa | When para o momento, as soon as para a pressa. | Call me {as soon as} you land. | Me ligue assim que pousar. | {When} I saw it, I laughed.
+? Por que In arriving, call me está errado? || O "ao" de "ao chegar" corresponde a on ou upon: Upon arriving. E numa conversa ninguém fala assim. Diga When you get there, call me.
+? Por que Upon arriving home, my dog bit me está errado? || O sujeito escondido seria o cachorro, como se fosse ele quem chegou. Com When I got home, my dog bit me, cada um fica com o seu verbo.
+? On, by ou in antes de -ing? || On é o instante: On leaving, lock the door. By é o meio: You save time by waiting. In é o durante: In helping her, I learned a lot.
+! É um instante ou dura? E o tom é de cerimônia?
+
 # k033 | C1 | There is, consequently, no merger
 refs: azar c19 p385-394 e1-15
 pt: because of, due to, therefore, so... that, such... that, so that
@@ -641,6 +741,28 @@ What's the bottleneck in your day?
 ? [Corrija] Because of it was late, I ran for not miss the train. => Because it was late, I ran so that I wouldn't miss the train. | Because it was late, I ran so as not to miss the train. | Because it was late, I ran in order not to miss the train.
 open: Explain why you're here today, learning English, by going back six causes. Begin with something as small as a hen.
 
+~covers
+azar 19-1 | because of e due to | t1 form w1 x1 q1
+azar 19-2 | therefore e consequently | t2 t3 form w2 q2
+azar 19-3 | os padrões e a pontuação | form w1 w2 q2
+azar 19-4 | so... that e such... that | t4 t5 form w3 w4 x2 q3
+azar 19-5 | so that | t6 w5 x3 q4
+
+~why
+A mesma causa pode entrar na frase de três jeitos, e a pontuação acompanha. Because encaixa uma oração inteira. Because of segura só um nome. Therefore não segura nada: é um advérbio, que abre uma frase nova e aponta para a anterior. Por isso pede um ponto ou um ponto e vírgula antes dele.
+
+So e such medem. So mede uma qualidade, e such mede a coisa inteira, com o nome dentro: so cold, such a cold day. O that que vem depois conta até onde a medida chegou.
+= because of the rain, due to a mistake | a causa é um nome | Due to e owing to são da escrita e dos avisos. | We stayed {because of} the snow. | Ficamos por causa da neve. | It closed {due to} the storm.
+= it rained; therefore, we stayed | tiro uma conclusão numa frase nova | Consequently e as a result também. Na conversa, so. | He didn't pay. {As a result}, he had to leave. | Ele não pagou. Por isso, teve de sair. | I was sick. I, {therefore}, stayed home.
+= it's so cold that the lake froze | digo até onde vai uma qualidade | So + adjetivo, advérbio, many, much, few ou little. | I'm {so sleepy that} I can't think. | Estou com tanto sono que não consigo pensar. | He ate {so much that} he couldn't move.
+= such a cold day that we went home | digo até onde vai a coisa inteira | Such + a + adjetivo + nome. Sem a, se o nome é plural ou não se conta. | It was {such good soup that} I had two bowls. | A sopa era tão boa que tomei duas tigelas. | She has {such} nice friends.
+= I wrote it down so that I wouldn't forget | digo para quê, com uma oração inteira | Can ou will para agora, could ou would no passado. O that pode cair. | Speak up {so that} we can hear. | Fale mais alto para a gente ouvir. | I left early {so} I could get a seat.
+? Por que Due to he was sick está errado? || Due to termina em preposição, e preposição segura um nome: due to his illness. Para uma oração inteira, because he was sick.
+? Por que não ponho só uma vírgula antes de therefore? || Therefore não junta frases, só comenta a segunda. Quem junta é o ponto e vírgula, ou uma conjunção: It rained, so we stayed.
+? So good a party existe? || Existe em textos antigos e formais. No dia a dia, such a good party.
+? I speak slowly for you understand: como se conserta? || "Para você entender" é uma oração, com sujeito e verbo. Em inglês ela pede so that: I speak slowly so that you can understand.
+! Depois vem um nome, uma oração ou uma frase nova?
+
 # k034 | C1 | Nevertheless, we'd like to be paid
 refs: azar c19 p395-411 e16-39
 pt: contraste: nevertheless, despite, however, on the other hand, otherwise
@@ -746,3 +868,26 @@ What's the best argument against your favorite idea?
 ? [Diga em inglês] Apesar da chuva, fomos à praia. => Despite the rain, we went to the beach. | In spite of the rain, we went to the beach. | We went to the beach despite the rain. | We went to the beach in spite of the rain.
 ? [Corrija] Despite of he is rich, he doesn't has friends. On the other side, he has a boat. => Although he is rich, he doesn't have friends. On the other hand, he has a boat. | Despite being rich, he doesn't have friends. On the other hand, he has a boat. | Even though he is rich, he doesn't have friends. On the other hand, he has a boat. | Although he's rich, he has no friends. On the other hand, he has a boat. | Despite being rich, he has no friends. On the other hand, he has a boat.
 open: Defend something that everybody hates: Mondays, rain, a cold soup, a loud neighbor. Admit every drawback, and win nevertheless.
+
+~covers
+azar 19-6 | contraste com resultado inesperado | t1 t2 form w1 w2 x1 x2 q1 q2
+azar 19-7 | contraste direto | t3 t4 form w3 w4 x3 q3 q4
+azar 19-8 | otherwise e or else | t5 form w5
+azar 19-9 | o quadro dos conectivos | form w1 w2 w3 w5
+azar F-2 | moreover, furthermore, in addition to, besides | w6
+
+~why
+O contraste nasce de uma expectativa. Quem ouve it was raining já imagina todo mundo em casa, e nevertheless avisa que não foi assim. A escolha da palavra depende do que vem depois dela: although com uma oração, despite com um nome, but entre duas orações, nevertheless numa frase nova. O sentido quase não muda. Mudam a construção e o tom.
+
+However e on the other hand servem também para um contraste sem surpresa, primeiro um lado, depois o outro. E otherwise guarda uma condição inteira numa palavra só: "se você não fizer isso".
+= it rained; nevertheless, we swam | a segunda frase contraria a expectativa | Nonetheless é igual. Na fala, but com anyway ou still. | It was late. {Nevertheless}, she stayed. | Era tarde. Mesmo assim, ela ficou. | It was late, {but} she stayed {anyway}.
+= despite the rain, in spite of being late | a surpresa cabe num nome ou num -ing | Para uma oração inteira, despite the fact that. | {Despite the fact that} he's ninety, he skis. | Apesar de ter noventa anos, ele esquia. | We won {in spite of} the noise.
+= she's rich; he, however, is poor | ponho um lado e depois o outro | However passeia pela frase, sempre com as suas vírgulas. | It's old. {However}, it works. | É velho. No entanto, funciona. | She's tall; her brother, {however}, is short.
+= on the one hand, on the other hand | peso os dois lados de uma questão | A imagem é a das duas mãos, cada uma com um argumento. | It's far. {On the other hand}, it's quiet. | É longe. Por outro lado, é tranquilo. | {On the one hand}, it's cheap.
+= hurry; otherwise, you'll miss it | aviso o que acontece se não for assim | Or else na conversa, às vezes em tom de ameaça. | Write it down. {Otherwise}, I'll forget. | Anote. Senão, eu esqueço. | Stop, {or else} I'm leaving.
+= it's cheap; moreover, it's good | somo mais um argumento ao mesmo lado | Moreover, furthermore e in addition são da escrita. Na fala, besides ou plus. | {In addition to} the soup, there's bread. | Além da sopa, tem pão. | It's late. {Besides}, it's cold.
+? Por que Despite of está errado? || In spite of tem of, e despite não tem. A mistura dos dois dá despite of. Escolha um.
+? Por que Despite he was tired está errado? || Despite segura um nome ou um -ing: despite being tired. Para uma oração, although he was tired.
+? But ou however? || But junta duas orações depois de uma vírgula. However abre uma frase nova, com ponto antes e vírgula depois: It rained. However, we swam.
+? Por que on the other hand, e não on the other side? || O inglês pesa argumentos nas mãos. On the other side é um lugar: on the other side of the road.
+! Qual era a expectativa? E o que vem depois: nome, oração ou frase nova?

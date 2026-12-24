@@ -19,6 +19,10 @@ Money, time and distance count as one thing. People, police and cattle are alway
 ? Ten thousand dollars __ too much for a cow. :: is | are | were || Uma quantia só. || Ten thousand dollars is too much.
 ? The police {are} asking about the goat again. (be) || Police é plural. || The police are asking.
 
+The final -s has three sounds: /s/ after a voiceless sound (works, books), /z/ after a voiced one (needs, cows), and a whole extra syllable after a hissing sound (boxes, watches, washes, changes). || O -s soa /s/ depois de som surdo, /z/ depois de som sonoro, e ganha uma sílaba depois de um chiado: S, Z, X, SH, CH e o fim de change.
+? Which word has an extra syllable at the end? :: watches | works | needs || Procure o chiado antes do -s. || Watch, watches: two syllables.
+? She {carries} the cheese, and he {carries} the blame. (carry) || Consoante + Y: o Y vira -ies. || She carries the cheese, and he carries the blame.
+
 ~form
 singular verb | plural verb
 {the number} of cows is | {a number} of cows are
@@ -106,6 +110,30 @@ Describe your family as if it were a small country: its population, its governme
 ? [Corrija] The number of people who speaks two languages are growing. => The number of people who speak two languages is growing.
 open: Present the results of an imaginary survey about your street, your office or your classmates. Give numbers, fractions and at least one discrepancy that nobody can explain.
 
+~covers
+azar 6-1 | -s e -es: uso, som e grafia | t6 q4
+azar 6-2 | o núcleo do sujeito; every e each; as well as; -ing como sujeito | t1 t2 form w1 w2 w6 x1 x3
+azar 6-3 | some of, one of, none of; the number of e a number of | t3 t4 form w3 w4 x2 q1
+azar 6-4 | there is e there are | w5 q2
+azar 6-5 | news, the United States, quantias; people, police, the rich | t5 form w6 w7 q3
+
+~why
+O verbo obedece a um nome só, e o inglês gosta de escondê-lo atrás de outros. Em the number of visitors has fallen, visitors está mais perto e fala mais alto, mas quem manda é number. Corte mentalmente tudo o que vai de of até o verbo, e o dono aparece.
+
+Depois vem a pergunta do sentido: vejo uma coisa ou várias? Dez mil dólares são uma quantia. The news é um noticiário. A polícia é um monte de gente. A gramática segue a imagem que se tem na cabeça, e é por isso que britânicos e americanos discordam sobre times.
+= a box of photos was found | o núcleo é singular, e há um plural no caminho | With e as well as não somam: só conta o primeiro nome. | My dog, as well as my cats, {likes} fish. | Meu cachorro, assim como os meus gatos, gosta de peixe. | The woman with the keys {is} late.
+= every cow has a name, each of them knows | olho um por um | Mesmo com dois nomes ligados por and. | Every man and woman {votes}. | Todo homem e toda mulher vota. | One of my friends {is} here.
+= half of the cheese is, half of the cows are | digo uma parte | O nome depois de of decide. | Some of the money {is} mine. | Parte do dinheiro é minha. | Most of the rooms {are} empty.
+= the number of, a number of | escolho entre um número e "vários" | The number é o número. A number of é uma quantidade de gente ou de coisas. | A number of people {were} late. | Várias pessoas se atrasaram. | The number of students {is} fifteen.
+= there's a fly, there are two flies | apresento alguma coisa | There não é o sujeito. O verbo olha para o que vem depois. | {There are} seven continents. | Existem sete continentes. | {There's} a book on the chair.
+= the news is bad, physics is hard, ten dollars is enough | a palavra tem -s, e penso numa coisa só | Também the United States, measles, somas, distâncias e uma ação com -ing. | The United States {is} big. | Os Estados Unidos são grandes. | Growing flowers {is} hard work.
+= the police are here, the rich get richer, the English drink tea | a palavra não tem -s, e penso em muita gente | The + adjetivo ou nacionalidade: as pessoas assim. | The poor {have} many problems. | Os pobres têm muitos problemas. | The police {are} coming.
+? None of the boys is ou are? || As duas. A primeira é da escrita muito formal, que lê none como "nem um". A fala usa are.
+? There's two people outside está errado? || Na fala informal se ouve o tempo todo. Na escrita, there are two people.
+? Por que the United States is, no singular? || É um país só, com nome de plural. No século XIX ainda era comum escrever the United States are.
+? Por que o verbo ganha -s quando o nome perde? || O -s do nome marca o plural, e o do verbo marca o sujeito singular. Costuma aparecer um só: the cow eats, the cows eat.
+! Quem manda no verbo? E vejo uma coisa ou várias?
+
 # k008 | C1 | A sixty-five-year fight
 refs: azar c7 p99-107 e1-9
 pt: plurais difíceis, possessivos e um nome qualificando outro
@@ -124,6 +152,11 @@ Time also owns things: a week's vacation, ten years' work, today's paper. || O t
 ? They gave him a {month's} notice and a clock. (month) || Aviso de um mês. || a month's notice.
 Some plurals came with their suitcases: crisis, crises; analysis, analyses; thief, thieves; and one sheep, two sheep. || Plurais de fora ou irregulares: crises, analyses, thieves, sheep.
 ? The company has survived two world wars and three {crises}. (crisis) || Crisis, crises (KRY-seez). || three crises.
+
+Half, knife, leaf, loaf, shelf, thief and wolf change to -ves, but roof, chief, cliff and belief only add -s. Potato, tomato, hero and echo take -es; photo, piano, memo and video take -s. || Umas palavras em -f viram -ves, outras não. Umas em -o levam -es, outras só -s: as da cozinha e as do herói levam -es.
+? The thieves took two {loaves} of bread and all the photos of Gerald. (loaf) || Loaf muda como leaf e thief. || two loaves of bread.
+Words from Latin and Greek keep their old plurals in careful writing: criterion, criteria; phenomenon, phenomena; stimulus, stimuli; bacterium, bacteria; hypothesis, hypotheses. In everyday English, many take -s: formulas, cactuses, indexes. || Palavras do latim e do grego guardam o plural antigo na escrita cuidada. No dia a dia, muitas aceitam o -s.
+? There's only one __ here, but there are several strange __. :: criterion, phenomena | criteria, phenomenon | criterions, phenomenas || Singular em -on, plural em -a. || one criterion; several strange phenomena.
 
 ~form
 who or what | whose | what kind
@@ -212,8 +245,29 @@ Explain a very old fight in your family or your town, and don't take sides.
 ? [Corrija] My parents's friends have a two-floors house. => My parents' friends have a two-floor house. | My parents' friends have a two-story house.
 open: Draw two families, two teams or two towns in words: whose is whose, how old the feud is, and what each side's grandmother would say about it.
 
+~covers
+azar 7-1 | plurais regulares, irregulares e estrangeiros | t5 t6 t7 q4
+azar 7-2 | possessivos | t1 t2 form w1 w2 w3 q1
+azar 7-3 | um nome qualifica outro; número com hífen | t3 form w4 w5 x1 x2 q2 q3
+
+~why
+O apóstrofo é a cicatriz de uma letra que caiu. No inglês antigo o dono levava uma terminação, -es: cyninges, "do rei". A vogal sumiu da fala, e o sinal ficou marcando o lugar: king's. Quando os donos já são plural e terminam em -s, não há outro -s para acrescentar, e fica só o sinal: the kings' horses.
+
+O nome que qualifica outro faz um papel diferente. Cheese, em cheese factory, não é dono de nada. Diz o tipo, trabalha como adjetivo, e adjetivo em inglês não tem plural. Por isso a shoe store vende muitos sapatos com shoe no singular, e a ten-dollar pen custa dez dólares sem o -s.
+= my boss's office, the children's toys | há um dono, ou donos num plural sem -s | Acrescento 's. | It's {Thomas's} turn. | É a vez do Thomas. | the {women's} room
+= the sisters' house, my parents' car | os donos já terminam em -s | Só o apóstrofo, depois do -s. | the {ladies'} coats | os casacos das senhoras | my two {bosses'} offices
+= the Kowalskis live here | falo da família toda | The, um -s e nenhum apóstrofo, porque aí ninguém possui nada. | {The Kowalskis} are coming. | Os Kowalski vêm.
+= a cheese factory, an office building | digo de que tipo é | O primeiro nome fica no singular. | a bowl of {vegetable} soup | uma tigela de sopa de legumes | a {shoe} store
+= a ten-dollar pen, a three-year-old child | o tipo traz um número | Hífen e singular. | a {two-hour} test | uma prova de duas horas | a {five-page} letter
+= a week's vacation, today's paper | o tempo é o dono | Um período ou um dia. | ten {years'} work | o trabalho de dez anos | {tomorrow's} meeting
+? The boss's car ou the boss' car? || As duas existem. Escreva como você fala: se diz uma sílaba a mais, boss's.
+? Por que a three-year-old child, mas she's three years old? || Antes do nome a expressão virou adjetivo, e perdeu o -s. Depois do verbo, years volta a ser um nome que se conta.
+? Cheese factory ou factory of cheese? || O inglês põe o tipo na frente. O of fica para partes e quantidades: the roof of the factory, a pound of cheese.
+? Data é singular ou plural? || Nos textos científicos, plural: the data show. No resto, quase sempre singular: the data shows. Criteria e phenomena são só plural.
+! Um dono: 's. Vários com -s: s'. Só o tipo: nada, e no singular.
+
 # k009 | C1 | Not a cow. The cow.
-refs: azar c7 p108-117 e10-17
+refs: azar c7 p107-117 e10-17
 pt: artigos: a, the ou nada
 goal: Choose a, the or nothing at all, and hear what each one adds.
 scene: The interns visit the Kowalskis' farm. There are four hundred cows, and one of them is famous.
@@ -231,6 +285,10 @@ Many nouns count and don't count: cheese is a material, and a cheese is one, or 
 ? They make cheese. This is __ cheese that won a prize in 1961. :: a | some of | an || Um queijo específico, uma unidade. || This is a cheese that won a prize.
 With names, a and the play games: "She's a Kowalski" = one of the family. "Are you the Kowalski?" = the famous one. || Com nomes: a Kowalski = uma da família; the Kowalski = o famoso.
 ? "My name's Madonna." "Not __ Madonna?" :: the | a | one || A famosa. || Not the Madonna?
+
+Portuguese counts many things that English doesn't: advice, information, news, luggage, furniture, equipment, machinery, homework, traffic, progress, evidence. No a, no -s. Count the pieces: a piece of evidence. || Conselho, informação, móvel, bagagem, progresso, prova: em inglês não se contam. Sem a e sem -s; conte com a piece of.
+? They found two __ in the barn. :: pieces of evidence | evidences | evidence || Evidence não se conta; os pedaços, sim. || They found two pieces of evidence.
+? [Corrija] She gave me a good advice about furnitures. => She gave me good advice about furniture. | She gave me some good advice about furniture. | She gave me a good piece of advice about furniture. || Dois nomes que não se contam. || She gave me some good advice about furniture.
 
 ~form
 in general | one of them | that one
@@ -317,6 +375,30 @@ Describe your town to somebody who's looking for a bridge, a baker and the baker
 ? [Diga em inglês] O tempo é dinheiro. => Time is money.
 ? [Corrija] The people say that the money doesn't bring the happiness. => People say that money doesn't bring happiness. | People say money doesn't bring happiness.
 open: Choose something that you own and tell its biography. When was it a thing among other things? When did it become the one?
+
+~covers
+azar 7-4 | contáveis e incontáveis | t2 t7 w6
+azar 7-5 | conjuntos, massas e ideias; hair e a hair | t5 form w6 w7
+azar 7-6 | os incontáveis mais comuns | t7 w6
+azar 7-7 | em geral, indefinido, definido; the + espécie | t1 t2 t4 form w1 w3 w4 w5 x1
+azar 7-8 | primeira e segunda menção; o singular contável precisa de uma marca | t1 t3 w2 w3 x3 q1
+
+~why
+O artigo é um recado para quem ouve. A diz: esta você ainda não conhece. The diz: procure aí na memória, você sabe qual. Nenhum artigo diz: é a ideia em geral, não há o que procurar. Por isso a escolha depende menos do que você sabe e mais do que a outra pessoa sabe.
+
+O português põe artigo até nas ideias: a vida, o amor, a paciência. Em inglês, life, love e patience vão nus, porque ninguém está procurando uma vida em particular. The life that he had já tem uma: a dele.
+= we need a ladder, she's an engineer | apresento uma coisa entre muitas, ou digo o que alguém é | Profissão no singular também pede a. | There's {a} cow in the elevator. | Tem uma vaca no elevador. | He's {a} nurse.
+= I bought a pen; the pen broke | volto a algo que já apareceu | A na primeira vez, the dali em diante. | I saw a dog and a cat. {The} dog was asleep. | Vi um cachorro e um gato. O cachorro dormia.
+= close the door, the sun, the milk that we bought | só pode ser uma, pela situação ou pelo que vem depois | A outra pessoa sabe qual. | Where's {the} kitchen? | Onde fica a cozinha? | {the} end of the road
+= cows are patient, life is short | falo em geral | Plurais e incontáveis sem artigo. | I love {soup}. | Adoro sopa. | {Apples} are cheap here.
+= the blue whale, the telephone, the piano | falo da espécie, da invenção ou do instrumento | The + singular, em tom de enciclopédia. | Who invented {the} wheel? | Quem inventou a roda? | She plays {the} guitar.
+= some information, a piece of furniture | o nome não se conta em inglês | Conjuntos, massas e ideias. Nem a, nem -s. | I need {some advice}. | Preciso de um conselho. | {a cup of} coffee
+= her brown hair, a hair on his coat | o mesmo nome troca de sentido | Sem contar, a matéria. Contado, um exemplar. | There's {a hair} in my soup! | Tem um fio de cabelo na minha sopa! | I need more {light}.
+? Por que He works as engineer está errado? || Um nome contável no singular nunca anda sozinho. Pede a, the, my, this ou one na frente: as an engineer.
+? Por que a good knowledge of cheese, se knowledge não se conta? || Good e of cheese desenham um conhecimento com contorno, e o conjunto passa a valer como uma unidade.
+? Por que in the hospital, mas at school? || School, work e home contam como atividades, e vão sem artigo. The hospital, nos Estados Unidos, é tratado como lugar. Britânicos dizem in hospital.
+? Apples ou some apples? || Apples é a fruta em geral. Some apples são algumas, reais, que ainda não identifiquei.
+! A outra pessoa sabe qual? The. Ainda não? A. Em geral? Nada.
 
 # k010 | C1 | One cheese too many
 refs: azar c7 p118-130 e18-31
@@ -422,6 +504,29 @@ Describe a country in which there's a shortage of something strange.
 ? [Diga em inglês] A maioria das pessoas não lê o contrato. => Most people don't read the contract.
 ? [Corrija] There were less people than last year, and the most of them left early. => There were fewer people than last year, and most of them left early.
 open: Describe a party, a journey or a family dinner only through quantities: what there was plenty of, what ran out, and what there was one too many of.
+
+~covers
+azar 7-9 | expressões de quantidade com contáveis, incontáveis e os dois | t3 t5 form w6 q2 q3
+azar 7-10 | few e a few, little e a little | t1 form w1 w2 x3
+azar 7-11 | of obrigatório e of só com um grupo recortado | t2 w3 x1
+azar 7-12 | all (of) e both (of) | w4
+azar 7-13 | one, each, every; every one of | w5
+
+~why
+O a de a few é pequeno e muda a música toda. Few olha para o que falta: few friends, quase nenhum, que pena. A few olha para o que há: a few friends, alguns, que bom. O número pode ser o mesmo, três amigos. O que muda é a cara de quem conta. O português tem um par parecido em "poucos" e "uns poucos".
+
+O of segue outra lógica. Com nomes em geral ele não entra: most people. Quando se tira uma parte de um grupo já recortado por the, my ou these, é preciso dizer de onde ela sai: most of the people here.
+= few friends, little time | há pouco, e faz falta | Very aperta mais. Na conversa se diz not many e not much. | There's {very little} milk left. | Sobrou pouquíssimo leite. | {Few} people know that.
+= a few friends, a little time | há algum, e ajuda | Few com o que se conta, little com a massa. | I have {a little} money. | Tenho um pouco de dinheiro. | Give me {a few} minutes.
+= most people, most of the people here, most of them | falo do geral, ou tiro uma parte de um grupo recortado | Of só antes de the, my, these ou de um pronome. | {Many of my} books are old. | Muitos dos meus livros são velhos. | {Some of us} are hungry.
+= all the cows, all of them, both men | digo o grupo inteiro, ou os dois | Antes de the, o of é opcional. Antes de um pronome, obrigatório. Com o nome sozinho, não entra: all cows. | {Both of} us laughed. | Nós dois rimos. | {All the} doors are locked.
+= each cow, every one of the cows | conto um por um | Nome no singular depois de each e every. Com of vem o plural recortado, e o verbo continua no singular. | {Each of the} rooms has a window. | Cada um dos quartos tem uma janela. | {Every} student has a card.
+= a great deal of noise, a great many cows, plenty of time | digo "muito" e escolho o par certo | Deal com a massa, many com o que se conta. Plenty e a lot aceitam os dois. | There's {plenty of} room. | Tem espaço de sobra. | {a number of} problems
+= as many as 400, no fewer than nine | quero que o número cause espanto | A quantia é a mesma, dita com a sobrancelha erguida. | {As many as} ten people called. | Chegaram a ligar dez pessoas. | {as few as} two
+? Por que The most of the people está errado? || O most que compara leva the: the most people of any town. O most de "a maior parte" vai sem: most of the people.
+? Fewer ou less? || Fewer para o que se conta, less para a massa: fewer cows, less milk. Na fala, less invade os dois lados. Na escrita cuidada, não.
+? Three hundred ou three hundreds? || Depois de um número, hundred e dozen ficam sem -s: three hundred cows. O -s aparece sem número e com of: hundreds of cows.
+! Falta? Few, little. Tem algum? A few, a little. É parte de um grupo recortado? Of.
 
 # k011 | C1 | Somebody ate their own lunch
 refs: azar c8 p131-141 e1-12
@@ -532,6 +637,28 @@ Give the advice that "they" always give, and say who they are.
 ? [Corrija] Somebody forgot his phone, and my boss and me are looking for them. => Somebody forgot their phone, and my boss and I are looking for them. | Somebody has forgotten their phone, and my boss and I are looking for them.
 open: Somebody in your building has been doing something kind, or something terrible, for years, and nobody knows who. Describe them only through what they do.
 
+~covers
+azar 8-1 | formas dos pronomes; hers sem apóstrofo | t5 w6 x2
+azar 8-2 | pronomes com nomes genéricos e com somebody, everybody | t1 t2 w1 x1 q1
+azar 8-3 | coletivos: it ou they | w2
+azar 8-4 | reflexivos, ênfase e by yourself | t3 t4 form w3 w4 x3
+azar 8-5 | you, one e they impessoais | t6 w5
+
+~why
+Somebody é uma pessoa só, e não se sabe se é ele ou ela. O inglês formal resolvia com his. A fala sempre preferiu they, que não pergunta nada. Esse they no singular já aparece em Shakespeare, e hoje é aceito em quase toda parte. Com you aconteceu a mesma coisa, séculos antes: era só plural e passou a servir para um.
+
+O reflexivo é mais econômico que o nosso "se". Só aparece quando a ação sai da pessoa e volta de verdade para ela: he cut himself. Relaxar, lembrar-se, sentir-se, levantar-se não têm essa volta em inglês, e o verbo vai sozinho.
+= somebody left their umbrella | falo de uma pessoa sem saber quem é | Verbo no singular, they na retomada. | If anybody calls, tell {them} I'm out. | Se alguém ligar, diga que saí. | Everyone has {their} own key.
+= the team won its game, the team took off their boots | escolho entre o grupo como coisa e como gente | It para a unidade, they para as pessoas que a formam. | My family is great. {They}'re always ready to help. | Minha família é ótima. Eles estão sempre prontos para ajudar. | The company moved {its} office.
+= he cut himself, look at yourself | quem faz e quem recebe são a mesma pessoa | Com him, seria outro homem. | She bought {herself} a ring. | Ela comprou um anel para si mesma. | I talk to {myself}.
+= I did it myself, by myself | insisto em quem fez, ou digo que foi sozinho | O reflexivo de ênfase pode cair, e a frase continua inteira. | The boss {herself} called me. | A própria chefe me ligou. | He lives {by himself}.
+= you never know, they say it's haunted, one should be polite | falo das pessoas em geral | You na conversa, one nos textos solenes, they para "alguém lá". | How do {you} get there? | Como se chega lá? | {They} closed the road.
+= he and I, between you and me, that book is hers | escolho a forma pela posição na frase | Sujeito: I, he. Depois de verbo ou preposição: me, him. Dono sem o nome ao lado: mine, hers, sem apóstrofo. | Come with {Maya and me}. | Venha com a Maya e comigo. | Is this {yours}?
+? They com uma pessoa só não é erro? || Dicionários e manuais de estilo americanos já aceitam. Quem prefere evitar põe tudo no plural: Students should bring their books.
+? Between you and I: por que tanta gente diz? || Na escola corrigiam me and him are late, e ficou a impressão de que I é sempre mais fino. Tire o you da frase: ninguém diz between I.
+? Por que I can't concentrate myself está errado? || O "me" de "me concentrar" é um hábito do português. Concentrate, feel, relax, complain e remember já ficam com quem faz.
+! A ação volta para quem a fez? Só então, -self.
+
 # k012 | C1 | The other side of the other door
 refs: azar c8 p142-150 e13-21
 pt: another, the other, the others, each other, every other
@@ -636,3 +763,22 @@ What do you and your best friend know about each other that nobody else knows?
 ? [Diga em inglês] Eles não se falam há anos. (um com o outro) => They haven't spoken to each other for years. | They haven't spoken to each other in years. | They haven't talked to each other for years. | They haven't talked to each other in years.
 ? [Corrija] I've read one of the two books. Another is too long, and the others people didn't like it. => I've read one of the two books. The other is too long, and other people didn't like it. | I've read one of the two books. The other one is too long, and other people didn't like it.
 open: Tell the story of two neighbors, two shops or two languages that have lived next to each other for a hundred years. What does each of them say about the other?
+
+~covers
+azar 8-6 | another, other, others, the other, the others; another ten | t1 t2 t3 t4 form w1 w2 w3 w4 x1 x2
+azar 8-7 | each other, every other, the other day, one after the other, other than, in other words | t5 form w5 w6 x3 q3
+
+~why
+Another é an + other, duas palavras que grudaram, e isso explica quase tudo. Quem leva an é um só e ainda não foi identificado: mais um, ou um diferente. Quando entra the, o grupo está contado, e the other é o que sobrou. O português diz "outro" nos dois casos e deixa a conta para quem ouve.
+
+O -s segue a regra dos adjetivos. Na frente de um nome, other é adjetivo e não varia: other chairs. Sozinho, ele faz papel de nome, e aí pode ir para o plural: others.
+= another coffee, another door | quero mais um, ou um diferente | O an está lá dentro: sempre no singular. | Can I have {another} cup? | Pode me dar mais uma xícara? | Let's try {another} way.
+= the other sock, the others stayed | sobrou um só, ou o resto todo | The avisa que o grupo está contado. | One sock is here. Where's {the other}? | Uma meia está aqui. Cadê a outra? | Two left. {The others} stayed.
+= other people, others | falo de mais alguns, sem dizer quais | Com o nome ao lado, other. Sem ele, others. | Some agreed, and {others} laughed. | Uns concordaram, e outros riram. | Are there {other} questions?
+= another two weeks, another ten dollars | acrescento tempo, dinheiro ou distância | A quantia inteira conta como uma coisa. | We waited {another twenty minutes}. | Esperamos mais vinte minutos. | They drove {another} ten miles.
+= every other day, the other day | digo "dia sim, dia não", ou lembro de poucos dias atrás | Every other alterna. The other day é um passado recente e vago. | She calls me {every other} week. | Ela me liga semana sim, semana não. | I saw him {the other day}.
+= each other, one after the other, other than that, in other words | digo troca, fila, exceção ou explicação | Expressões prontas. | They don't trust {each other}. | Eles não confiam um no outro. | {Other than that}, it's fine.
+? Com dois irmãos, por que não another? || Depois do primeiro só resta um, e ele é conhecido: the other. Com três ou mais, another cabe.
+? Por que others chairs está errado? || Other ali qualifica chairs, e adjetivo inglês não leva -s. O plural já está em chairs.
+? Each other ou one another? || Hoje tanto faz. Uma regra antiga queria each other só para dois, e quase ninguém a segue.
+! Mais um? Another. O que faltava? The other. Outros quaisquer? Others.

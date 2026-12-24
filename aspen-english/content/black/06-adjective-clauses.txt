@@ -108,6 +108,33 @@ What kind of place is the opposite of the place where you grew up?
 ? [Corrija] The book which I told you about it was written by a man who his wife hated him. => The book which I told you about was written by a man whose wife hated him. | The book I told you about was written by a man whose wife hated him. | The book that I told you about was written by a man whose wife hated him.
 open: Open an old photograph album, a real one or an imaginary one. Introduce the people in it, only through what they did, what they owned, and what was done to them.
 
+~covers
+azar 13-1 | o que é uma oração adjetiva | t1 w1
+azar 13-2 | o pronome como sujeito | t1 w1 x1 q4
+azar 13-3 | o pronome como objeto | t2 t3 w2
+azar 13-4 | o pronome depois de preposição | t6 form w3 x3 q3
+azar 13-5 | os padrões mais comuns | w1 w2 q1
+azar 13-6 | whose | t4 form w4
+azar 13-7 | where | t5 form w5 x2 q2
+azar 13-8 | when | t5 form w5
+azar 13-9 | orações presas a someone, everything, the one, those | w6
+
+~why
+Uma oração adjetiva responde "qual?". O português resolve quase tudo com "que": a mulher que ligou, o queijo que ela fez. O inglês pergunta primeiro se é gente ou coisa, who ou which, e deixa that servir para os dois. Depois pergunta que emprego essa palavra tem dentro da oração. Se é o sujeito, precisa ficar: the woman who called. Se o sujeito já é outro, pode sair: the cheese she made.
+
+Essa palavra é um pronome. Ela já ocupa o lugar do nome dentro da oração, e por isso não sobra vaga para it ou him: the cheese that she made, e acabou.
+= the woman who called, the book that's on the table | a palavra é o sujeito da oração | Who é o mais comum para gente, that para coisas. Aqui ela não pode sair. | I like people {who laugh} a lot. | Gosto de gente que ri muito. | The bus {that stops} here is green.
+= the cheese she made, the man I saw | a oração já tem outro sujeito | That, which e whom podem sair, e na fala quase sempre saem. | The movie {we saw} was long. | O filme que vimos era longo. | The people {I met} were kind.
+= the lady I wrote to, the lady to whom I wrote | há uma preposição no meio | Na fala ela fica no fim. No texto formal vai para a frente, e só aceita whom ou which. | It's the song {I told you about}. | É a música de que eu falei. | The chair {I sat on} broke.
+= the woman whose brooch it was | digo de quem é alguma coisa | Whose ocupa o lugar de his, her, its ou their. O nome vem colado, sem the. | a man {whose name} I forget | um homem cujo nome eu esqueci | the team {whose bus} broke down
+= the cave where they met, the day we met | falo de um lugar ou de um momento | Where e when já trazem a preposição embutida. Com which ela volta: the house in which he lives. | That's the hotel {where} we stayed. | Aquele é o hotel onde ficamos. | I remember the day {when} it snowed.
+= everything he said, the only one who knew, those who need help | a oração se prende a um pronome | Someone, anybody, everything, the one, those. | There's {someone I want} you to meet. | Quero que você conheça uma pessoa. | {Anyone who wants} to come is welcome.
+? Who ou that para pessoas? || Os dois. Who é mais comum quando a pessoa é o sujeito, e that aparece muito na fala. Which, para gente, nunca.
+? Por que a town that people never sleep está errado? || As pessoas dormem na cidade, e a preposição sumiu. Where a traz embutida: a town where people never sleep. Com that, ela vai para o fim: a town that people never sleep in.
+? Preciso saber usar whom? || Precisa reconhecer. Whom vive nos textos formais, logo depois de uma preposição: to whom, with whom. Na fala, who ou nada.
+? A oração pode ficar longe do nome? || Ela se cola ao nome mais próximo. The book is mine that is on the table soa torto. The book that is on the table is mine.
+! Gente ou coisa? E a palavra é o sujeito? Se não for, pode sair.
+
 # k023 | C1 | It isn't a comma. It's cheese.
 refs: azar c13 p281-289 e20-32
 pt: vírgulas nas orações adjetivas, some of whom, e which = a frase toda
@@ -215,6 +242,27 @@ Which of your friends, all of whom you love, would you never lend money to?
 ? [Corrija] My father, that is seventy, has six bikes, most of them are broken. => My father, who is seventy, has six bikes, most of which are broken. | My father, who's seventy, has six bikes, most of which are broken.
 open: Write the last clause of a contract between two friends, two countries or two ghosts. Explain why one comma in it matters.
 
+~covers
+azar 13-10 | vírgulas nas orações adjetivas | t1 t2 t3 form w1 w2 x1 q1 q4
+azar 13-11 | quantidade + of whom, of which | t4 w3 x3 q3
+azar 13-12 | nome + of which | w4
+azar 13-13 | which para a frase inteira | t5 w5 x2 q2
+
+~why
+Os dois tipos de oração fazem serviços diferentes. Sem vírgulas, ela aponta: entre todos os pilotos, os que estavam cansados. Com vírgulas, ela comenta de passagem algo sobre alguém que já se conhece. O português faz a mesma distinção, com as mesmas vírgulas: os pilotos que estavam cansados dormiram; os pilotos, que estavam cansados, dormiram.
+
+O que o português não tem é a proibição. Entre vírgulas, that não entra e o pronome nunca some. That existe para colar a oração no nome e identificá-lo. Um comentário solto precisa de uma palavra que se sustente sozinha, who ou which. Na fala, as vírgulas são pausas, e a voz desce um pouco.
+= the pilots who were tired slept | a oração diz quais | Sem vírgulas: só alguns. That pode entrar, e o pronome objeto pode sair. | The man {who lives} here is a poet. | O homem que mora aqui é poeta. | I want the one {that} works.
+= the pilots, who were tired, slept | já se sabe quem é, e faço um comentário | Nomes próprios quase sempre pedem vírgulas. | Mrs. Novak, {who is ninety}, skis every day. | A senhora Novak, que tem noventa anos, esquia todo dia. | This lake, {which} I love, is deep.
+= forty guests, most of whom were asleep | falo de uma parte do grupo | Some of, none of, two of, all of + whom para gente, which para coisas. | I got ten letters, {none of which} I answered. | Recebi dez cartas, e não respondi nenhuma. | She has two sons, {both of whom} cook.
+= a table, the top of which is glass | falo de uma parte de uma coisa | Formal, da escrita. Na fala, whose: a table whose top is glass. | a book, {the end of which} I've forgotten | um livro cujo fim eu esqueci | a house, {the roof of which} leaks
+= he was late, which surprised me | comento a frase inteira | É o nosso "o que". Aparece na fala, e sempre depois de vírgula. | It's free, {which is} nice. | É de graça, o que é bom. | He didn't call, {which} hurt.
+? Por que My mother that is a doctor está errado? || That escolhe uma entre várias, e parece que há mais de uma mãe na história. A pessoa já está identificada: My mother, who is a doctor.
+? "O que me deixou triste": what ou which? || Which. What quer dizer "a coisa que" e não olha para trás: What he said was sad. Para comentar o que veio antes: He left, which was sad.
+? Both of which ou both of whom, para irmãs? || Whom, porque são pessoas. E depois de of não cabe who.
+? A vírgula muda mesmo o sentido? || My brother who lives in Recife called: tenho outros irmãos. My brother, who lives in Recife, called: tenho um só.
+! Tire a oração. Ainda se sabe de quem é a conversa? Então, vírgulas.
+
 # k024 | C1 | The table set for four
 refs: azar c13 p290-296 e33-42
 pt: orações adjetivas reduzidas: the man standing there, a letter written in 1974
@@ -320,3 +368,22 @@ Who was the first person to believe you? And the last?
 ? [Diga em inglês] Ela foi a única a rir. => She was the only one to laugh. | She was the only one who laughed. | She was the only person to laugh.
 ? [Corrija] The man was standing next to me had a hat was made of bread. => The man standing next to me had a hat made of bread. | The man who was standing next to me had a hat made of bread. | The man standing next to me had a hat that was made of bread.
 open: You walk down fifty steps and open a door that nobody has opened for sixty years. Describe what you see, from left to right, and who's sitting there.
+
+~covers
+azar 13-14 | qual oração aceita a redução | t1 form w1 x1 x2 q2 q3
+azar 13-15 | como reduzir: com be, sem be e entre vírgulas | t1 t2 t3 t4 t6 form w1 w2 w3 w5
+
+~why
+O inglês gosta de economizar, e uma oração adjetiva tem duas peças fáceis de dispensar: o pronome e o be. The man who is standing there perde who is e fica the man standing there. Nenhuma informação some, porque o -ing já diz que ele faz algo, e o particípio, em a letter written in 1974, já diz que fizeram algo com ela.
+
+Quando não há be para tirar, o verbo ganha -ing: people who live here vira people living here. O corte só vale quando o pronome é o sujeito. Em the man I met, o sujeito é outro, I, e não há o que cortar.
+= the man standing there, people living underground | alguém está fazendo algo, ou faz sempre | Cai who is. Sem be, o verbo vira -ing. | The girl {sitting} next to me sneezed. | A menina sentada ao meu lado espirrou. | Anyone {wanting} tea can have some.
+= a letter written in 1974, the key lost in 1961 | fizeram algo com aquilo | Cai which was, e fica o particípio. | The soup {made} by Grace is gone. | A sopa feita por Grace acabou. | a house {built} in 1890
+= the lamp on the shelf, a face full of flour | digo onde está ou como é | O lugar ou o adjetivo basta. | The keys {on the table} are mine. | As chaves em cima da mesa são minhas. | a box {full of} letters
+= the first to know, the only one to leave | digo quem foi o primeiro, o último ou o único | The first, the last, the only, the next + to. | She was the last {to arrive}. | Ela foi a última a chegar. | He's the next {to speak}.
+= my boss, a poet, smiled | explico um nome com outro nome | Entre vírgulas, cai who is. | Walt, {an old pilot}, told us. | Walt, um velho piloto, nos contou. | Grace, {the owner}, waved.
+? Por que the girl sitting, se digo "a menina sentada"? || Para posições do corpo o português usa o particípio. O inglês vê uma ação em curso: sitting, standing, lying, leaning.
+? The people work there are old: o que falta? || Sem who, work vira o verbo principal, e a frase fica com dois. Ponha who work ou corte para working.
+? Dá para encurtar the man I met? || O who já pode sair, e é só isso. A redução com -ing ou particípio pede que o pronome seja o sujeito.
+? Por que the first to know, e não the first knowing? || O to marca um lugar numa fila de fatos. O português também muda de forma: o primeiro a saber.
+! Tem who is, that are ou which was? Corte, e veja se ainda se entende.

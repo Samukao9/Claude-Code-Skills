@@ -109,6 +109,28 @@ Describe how your favorite dish is made, as if nobody made it.
 ? [Corrija] It was gave a prize to her, and the photograph was disappeared. => She was given a prize, and the photograph disappeared. | A prize was given to her, and the photograph disappeared.
 open: Tell the story of something that was lost, passed from hand to hand, and found again. Hide the culprit until the last line.
 
+~covers
+azar 11-1 | a formação da passiva; verbos sem passiva | t1 t5 form w3 x3 q3
+azar 11-2 | quando usar, e quando dizer by | t1 t2 w1 w2
+azar 11-3 | o objeto indireto como sujeito | t3 w4 x1 q2
+azar 11-4 | passiva com modais | t4 form w5
+
+~why
+Na voz passiva, quem recebe a ação sobe ao palco, e quem a fez fica nos bastidores. Isso serve quando não se sabe quem foi, quando não importa ou quando alguém prefere não dizer: Mistakes were made.
+
+A mecânica é uma só. Be carrega o tempo, e o particípio carrega o sentido. Conjugue be no tempo da frase ativa e ponha o particípio atrás: they are watching us, we are being watched. E só entra na passiva um verbo com objeto, porque é o objeto que sobe. Happen, die e arrive não têm ninguém para subir.
+= rice is grown here, the bridge was built in 1936 | quem fez é desconhecido, óbvio ou sem importância | A frase começa pelo que interessa. | English {is spoken} here. | Fala-se inglês aqui. | My bike {was stolen}.
+= the letter was written by Walt | quem fez é a notícia | By só entra se acrescenta algo. | The song {was written by} a child. | A música foi escrita por uma criança. | The prize was won {by Maya}.
+= we're being watched, it has been fixed | a passiva está em outro tempo | Be muda, e o particípio fica. | The road {is being repaired}. | A estrada está sendo consertada. | The door {has been} painted.
+= I was given a mop, she was told the truth | o verbo tem dois objetos, e começo pela pessoa | Give, offer, show, teach, tell, pay, send. | She {was offered} a job. | Ofereceram um emprego a ela. | We {were told} nothing.
+= it must be signed, it should have been sent | junto a passiva com um modal | Be + particípio para agora. Have been + particípio para o passado. | The window {can't be opened}. | A janela não pode ser aberta. | It {must have been written} in a hurry.
+= mistakes were made | escondo quem fez | A gramática é perfeita, e alguém escapou. | The money {was lost}. | O dinheiro se perdeu. | A decision {was made}.
+? Por que In Brazil speaks Portuguese está errado? || O "se" de "fala-se português" não tem par em inglês. A frase precisa de um sujeito: Portuguese is spoken in Brazil, ou They speak Portuguese in Brazil.
+? Como pode ser I was given a mop, se quem foi dado foi o esfregão? || O português só deixa subir o objeto direto. O inglês deixa subir também a pessoa, e prefere assim, porque gente chama mais atenção do que coisas.
+? An accident was happened existe? || Não. Happen não tem objeto, e sem objeto não há o que promover: An accident happened.
+? Devo evitar a passiva? || Os manuais americanos reclamam dela quando esconde quem fez. Em ciência, notícias e instruções, é a escolha natural.
+! Quem fez importa? Be no tempo da frase, mais o particípio.
+
 # k018 | C1 | Stuck with Mr. Whitlock
 refs: azar c11 p225-238 e18-29
 pt: passiva de estado, get + particípio, interested e interesting
@@ -128,6 +150,11 @@ Get + participle or adjective = the change: get lost, get married, get stuck, ge
 ? It was an {embarrassing} silence, and I was the {embarrassed} one. (embarrass) || O silêncio causa; eu sinto. || an embarrassing silence; the embarrassed one.
 The same pair works for things: a falling tree is on its way down, and a fallen tree has arrived. || A falling tree = em plena queda; a fallen tree = já caída.
 ? Be careful of the __ glass on the floor. :: broken | breaking | broke || Já quebrado. || the broken glass.
+
+The preposition draws the link: to for a bond or a limit (married to, related to, limited to), with for what fills or pleases (crowded with, pleased with), of for the material and for fear (made of, scared of), in for a place or a field (located in, interested in), from for distance (protected from, divorced from), and the word for itself when there is a purpose or a reason (known for, qualified for). || A preposição desenha a relação: to para laço ou limite, with para o que enche ou agrada, of para o material e o medo, in para lugar ou assunto, for para o motivo, from para a distância.
+? He was dressed __ black and very interested __ the cheese. :: in, in | of, for | with, on || Dentro da roupa e dentro do assunto. || dressed in black, interested in the cheese.
+? The attic was cluttered __ boxes, but at least we were protected __ the rain. :: with, from | of, by | from, with || O que enche, e o que fica longe. || cluttered with boxes; protected from the rain.
+? She's {engaged} to a pilot and {related} to a duke. (engage, relate) || Os dois são laços, e pedem to. || She's engaged to a pilot and related to a duke.
 
 ~form
 how it is | how it changes | who feels, what causes
@@ -214,3 +241,24 @@ What's the most confusing sign, form or kindness that you've ever seen?
 ? [Diga em inglês] Ela se casou com um médico. => She married a doctor. | She got married to a doctor.
 ? [Corrija] The lesson was interested, and I didn't get bore. => The lesson was interesting, and I didn't get bored.
 open: Tell about a time when you were stranded, lost or stuck. How did it happen, how did you feel, and what did you get used to?
+
+~covers
+azar 11-5 | passiva de estado | t1 form w1 q2 q3
+azar 11-6 | estados e as suas preposições | t2 t6 w2 x2 x3 q1
+azar 11-7 | get + adjetivo ou particípio | t3 form w3
+azar 11-8 | particípios como adjetivos: -ing e -ed | t4 t5 form w4 w5 x1
+
+~why
+Depois que alguém trancou a porta, a ação acabou e ficou um estado: the door is locked. O particípio virou adjetivo, como o nosso "trancada". Por isso não há by, e cada adjetivo desses escolhe a sua preposição. Quase sempre ela desenha a relação: married to liga, filled with enche, worried about dá voltas em torno do assunto.
+
+O par -ing e -ed divide os papéis. O -ing fica com quem provoca, e o -ed com quem sente. A boring speech provoca o bocejo de a bored audience. Quem diz I'm boring confessa que faz os outros bocejarem.
+= the door's locked, I'm lost, we're done | descrevo como está, depois da ação | Ninguém está fazendo nada. | The window {is broken}. | A janela está quebrada. | My keys {are gone}!
+= married to, known for, worried about | completo o estado com a sua preposição | Aprenda o par inteiro, como uma palavra só. | She's {satisfied with} the room. | Ela está satisfeita com o quarto. | It's {made of} wood.
+= get lost, get married, get hungry | conto a mudança | Get é passar a estar. É da fala: num texto formal, become ou be. | It{'s getting} dark. | Está escurecendo. | They {got stuck} in the snow.
+= a confusing sign, a confused guest | separo a causa de quem sente | O -ing provoca, o -ed sente. | The trip was {tiring}, and we were {tired}. | A viagem foi cansativa, e nós estávamos cansados. | I'm {bored}. This is {boring}.
+= falling leaves, fallen leaves | digo se está em curso ou se já terminou | O mesmo par, aplicado às coisas. | {boiling} water, {boiled} eggs | água fervendo, ovos cozidos | a {broken} promise
+? Por que married to, e não with? || To aponta até onde o laço chega: She's married to a dentist. Com o verbo sozinho, nada entra no meio: She married a dentist.
+? Is closed e was closed by the police: o que muda? || Is closed mostra a loja fechada. Was closed by the police conta o momento em que alguém fechou a porta.
+? I'm finished é passiva? || Só na forma. I'm finished, I'm done e it's gone são expressões fixas, sem frase ativa por trás.
+? I'm used to it e I used to do it têm relação? || Só no som. Be used to é ter o costume de algo, com um nome ou -ing depois. Used to do é um costume que acabou.
+! Quem provoca é -ing. Quem sente é -ed.

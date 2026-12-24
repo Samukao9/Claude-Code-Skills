@@ -34,6 +34,11 @@ test('repeated options, British spelling, unknown sounds and stray marks are rep
   assert.match(problems(u => { u.test.qs[0] = { k: 'gap', stem: ['My phone __ old, but the photos ', ['are'], ' good.'] }; }), /stray blank/);
 });
 
+test('an idea or a question that the unit has twice is reported', () => {
+  assert.match(problems(u => { u.teach.push(structuredClone(u.teach[0])); }), /teach 1 and \d+: same idea/);
+  assert.match(problems(u => { u.teach[1].qs.push(structuredClone(u.teach[0].qs[0])); }), /teach \d+: the unit already asks/);
+});
+
 test('American words that only look British are left alone', () => {
   for (const s of ['A realistic plan needs realism.', 'He sent a telegram to the center.', 'Many organisms live here.', 'She only drinks Earl Grey.']) assert.doesNotMatch(problems(u => { u.role.they = s; }), /British/, s);
   for (const s of ['I realised it late.', 'The organisation grew.', 'She apologises a lot.', 'The earl wore a grey hat.']) assert.match(problems(u => { u.role.they = s; }), /British/, s);
@@ -95,6 +100,13 @@ test('a unit with its reasons passes, and each weak spot is reported', () => {
 test('a place that the unit does not have is reported', () => {
   assert.match(rooted(u => { u.covers[0].in = ['t9']; }), /covers "formas": there is no t9/);
   assert.match(rooted(u => { u.covers[0].in = ['usuk']; delete u.usuk; }), /there is no usuk/);
+});
+
+test('a section that is only exercises is covered by the book step of a unit that has them', () => {
+  const azar = ex => [{ book: 'azar', chapter: 21, pages: ['A26', 'A30'], ...(ex && { ex }) }];
+  assert.equal(rooted(u => { u.covers[0].in = ['pdf']; u.refs = azar([28, 30]); }), '');
+  assert.equal(rooted(u => { u.covers[0].in = ['pdf']; u.refs = [{ book: 'ess', unit: 1 }]; }), '');
+  assert.match(rooted(u => { u.covers[0].in = ['pdf']; u.refs = azar(); }), /covers "formas": there is no pdf/);
 });
 
 test('the words of the examples in the reasons get a pronunciation too', () => {
