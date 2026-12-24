@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { printed, pageOf, refPages, span, imagesOf } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
-const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }] };
+const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }, { from: 482, offset: 481, prefix: 'AK' }, { from: 559, offset: 567 }] };
 
 test('the number printed on the page follows the scan, even where it skips a page', () => {
   assert.equal(printed(ess, 9), '10');
@@ -14,6 +14,9 @@ test('the number printed on the page follows the scan, even where it skips a pag
 test('an appendix with its own numbering keeps its letter', () => {
   assert.equal(printed(azar, 28), '14');
   assert.equal(printed(azar, 452), 'A1');
+  assert.equal(printed(azar, 483), 'AK2');
+  assert.equal(printed(azar, 560), '');
+  assert.equal(pageOf(azar, 'AK2'), 483);
 });
 
 test('what the learner types finds the page again', () => {
