@@ -97,6 +97,24 @@ Describe an invention that doesn't exist: it's a kind of..., it has a...
 ? What {a} nice surprise! (a / an)
 open: Present yourself and four people you know without saying their names: a job, a habit, an object and an animal for each one.
 
+~covers
+ess 64A, bas 63A | a para uma coisa entre várias | t1 w1
+ess 64B, bas 63B | an antes de som de vogal; an hour, a university | t2 form w2 x2
+ess 64C, bas 63C | dizer o que alguém ou algo é; profissões | t3 t4 w3 x1
+
+~why
+A e an são o número one encolhido. An é o mais antigo, e a é o que sobra dele quando a boca não precisa do n. Por isso o significado é "um qualquer": I need a pen, uma caneta, qualquer uma serve.
+
+Essa origem explica também por que o plural não leva a. Um não combina com vários.
+= a hat, a taxi | falo de uma coisa que ainda não foi escolhida | O ouvinte não sabe qual é, e tudo bem. | I'm looking for {a} pharmacy. | Estou procurando uma farmácia. | There's {a} bird on the roof.
+= an egg, an hour | a palavra seguinte começa com som de vogal | O n separa duas vogais que tropeçariam. Quem manda é o ouvido: em hour o h é mudo, e em university a primeira letra soa como "iu". | We waited for {an} hour. | Esperamos uma hora. | He has {a} useful idea.
+= I'm a student, she's an engineer | digo a profissão ou o que algo é | Em inglês você é um membro do grupo: um dos estudantes, uma das engenheiras. O artigo mostra isso. | My brother is {a} nurse. | Meu irmão é enfermeiro. | It's {an} old building.
+= they're students | são vários | Sem artigo nenhum. O -s já faz o serviço. | They're {good friends}. | Eles são bons amigos. | We're {tourists}.
+? Por que I am student está errado, se "sou estudante" está certo? || O português trata a profissão como um adjetivo, "sou alto, sou estudante". O inglês trata como um grupo a que você pertence, e um membro pede a.
+? Por que What a beautiful day!, com a? || Day se conta. Um dia é a day, mesmo na exclamação. Com o que não se conta, o a some: What beautiful weather!
+? Por que a one-way street, se one começa com o? || O som é de "u" consoante, como em wait. O olho vê uma vogal, o ouvido não.
+! É um só e qualquer um serve? A, ou an antes de som de vogal.
+
 # g065 | A1 | glove, gloves, foot, feet
 refs: ess 65; bas 64
 pt: plurais regulares e irregulares
@@ -197,6 +215,25 @@ What do you have too many of? What do you always have only one of?
 ? [Corrija] The mans and the womans bought two scissor. => The men and the women bought two pairs of scissors.
 open: Describe a family gathering or a market by numbers: how many people, children, dishes, knives, stories and arguments there were.
 
+~covers
+ess 65A, bas 64A | plural com -s, -es, -ies, -ves | t1 t2 form w1 w2
+ess 65B, bas 64B | jeans, scissors, a pair of | t4 w4 x3
+ess 65C, bas 64C | men, women, children, feet, mice, people | t3 form w3 x1
+ess 65D, bas 64D | people e police pedem verbo no plural | x2 q1
+
+~why
+O plural regular segue o conforto da boca. Boots sai de uma vez. Em boxs a língua travaria entre dois chiados, então entra uma vogal: boxes. Você ouve uma sílaba a mais, e a escrita só registra isso.
+
+Os irregulares vêm do inglês antigo, que fazia plural trocando a vogal de dentro: foot, feet. São poucos, e são palavras do dia a dia: gente, corpo, bicho. O uso constante guardou a forma velha.
+= boots, boxes, dishes | a palavra é regular | -s em geral, -es depois de s, sh, ch, x. O ouvido avisa: se precisa de sílaba nova, é -es. | We need more {boxes}. | Precisamos de mais caixas. | The {buses} are late.
+= cities, knives | a palavra termina em consoante e y, ou em f | O y vira i antes do -es. O f ganha voz e vira v, porque fica entre dois sons sonoros. | Those {knives} are sharp. | Aquelas facas estão afiadas. | She has two {babies}.
+= men, children, feet, people | a palavra é uma das antigas | A mudança já é o plural. Pôr -s por cima seria dizer duas vezes. | My {feet} are frozen. | Meus pés estão congelados. | Three {women} were waiting.
+= jeans, scissors, glasses | a coisa tem duas partes iguais | Duas pernas, duas lâminas, duas lentes: sempre plural. Para contar, use pair. | These {jeans} are too long. | Este jeans está comprido demais. | I need {a pair of} scissors.
+? Por que people are, se "o povo está" é singular? || People é o plural de person: são várias pessoas. Police segue a mesma ideia, porque se pensa nos policiais: The police are here.
+? Por que two childrens está errado? || Children já é plural. O final -ren tem a mesma função do -s, só que mais velho.
+? E sheep e fish, que não mudam? || São animais que se contavam em bandos, e a forma ficou igual: one sheep, ten sheep. Quem mostra o número é a palavra ao lado.
+! Precisa de sílaba nova? -es. É uma das antigas? A mudança já basta.
+
 # g066 | A2 | money, snow, a coffee
 refs: ess 66; bas 65; int 67
 pt: contável e incontável, parte 1
@@ -294,6 +331,23 @@ Money, time, love: what do you have more of? Can you count any of them?
 ? There {is} some cheese in the fridge. (be)
 open: You're stuck in a cabin for a week with five people. Say what food you have, how much of it there is, and plan the meals.
 
+~covers
+ess 66A, bas 65A | nomes contáveis: um, dois, plural | t1 form w1
+ess 66B, bas 65B | nomes incontáveis: sem a, sem plural; a piece of | t2 t3 t4 form w2 w3 w4
+
+~why
+O inglês divide o mundo em coisas que têm borda e coisas que não têm. Um ovo começa e termina, então se conta. Arroz, água e neve se espalham, e contar "uma neve" não faz sentido. Dinheiro também entra aqui: contam-se dólares, não money.
+
+O português faz quase a mesma divisão, só que é mais tolerante: "um pão", "dois cafés". Em inglês bread não tem borda. Quem tem borda é a fatia, o pacote, a xícara.
+= an egg, two eggs | a coisa se conta uma por uma | Aceita número, a e plural. A pergunta é how many. | I need {two towels}. | Preciso de duas toalhas. | There's {an apple} in my bag.
+= rice, money, snow | a coisa é uma massa, sem unidades naturais | Sem a, sem -s, e o verbo fica no singular. A pergunta é how much. | {The money is} on the table. | O dinheiro está na mesa. | We need {some bread}.
+= a bottle of water, a loaf of bread | quero contar algo que não se conta | O recipiente ou o pedaço empresta a borda. Conta-se a garrafa, e a água fica no singular. | Can I have {a glass of} milk? | Posso tomar um copo de leite? | Two {pieces of} pizza, please.
+= two coffees, a beer | faço um pedido | No balcão todos sabem que é um copo ou uma xícara. O inglês pula o recipiente. | {Two coffees}, please. | Dois cafés, por favor. | I'll have {a water}.
+? Por que I need a bread está errado, se eu digo "um pão"? || Em português "um pão" é a unidade, o pãozinho. Bread é a massa toda. A unidade tem nome próprio: a roll, a slice, a loaf.
+? Por que money não tem plural, se eu conto dinheiro todo dia? || Você conta notas e moedas, dollars and cents. Money é o nome da substância, como areia.
+? Por que The money are está errado? || Sem plural, o verbo só pode ser singular. Vale até para uma fortuna: All that money is hers.
+! Dá para pôr um número na frente? A, plural e many. Não dá? Some, singular e much.
+
 # g067 | A2 | advice, news, luggage, hair
 refs: ess 67; bas 66; int 68
 pt: contável e incontável, parte 2
@@ -309,6 +363,9 @@ To count: "a piece of advice", "two pieces of luggage", "a piece of furniture". 
 ? [Diga em inglês] Posso te dar um conselho? => Can I give you a piece of advice? | Can I give you some advice? | May I give you some advice? | May I give you a piece of advice? || A piece of... || a piece of advice.
 "Work" is uncountable; "job" is countable: "I need work", "I need a job". "Hair" is singular: "Her hair is long." || Um trabalho = a job. Cabelo = hair, singular; "a hair" é um fio.
 ? He's looking for __. :: a job | a work | jobs work || Com artigo a. || a job.
+
+Use a/an for one thing you can count. Use "some" for plurals and for nouns you can't count: "a towel", "some towels", "some advice". || "Some" serve aos dois grupos: vários que se contam (some towels) e o que não se conta (some advice).
+? I need __ information and __ map. :: some, a | an, a | some, some || Qual dos dois dá para contar? || Information não se conta: some information. Map se conta e é um só: a map.
 
 ~form
 English | to count it
@@ -391,6 +448,24 @@ How do you get news? How much of it do you believe?
 ? [Corrija] She gave me many advices about my works. => She gave me a lot of advice about my job. | She gave me a lot of advice about my work.
 ? I have to do two {pieces} of homework. (piece)
 open: You're moving to a new city next week. Ask an expert for information about housing, work, furniture, traffic and weather, and react to the advice.
+
+~covers
+ess 67A, bas 66A | a com um, some com vários e com o que não se conta | t5 w4
+ess 67B, bas 66B | a cake e some cake, a chicken e some chicken, some paper | q2
+ess 67C, bas 66C | advice, news, information, hair, furniture, weather, work | t1 t2 t3 t4 form x1 x2 x3
+
+~why
+O português conta conselhos, notícias, móveis e informações. O inglês pensa nessas coisas como massa, igual a água ou areia. Advice é o conselho em geral, não um item. Furniture é "a mobília". Quando traduzimos com a palavra coletiva, "a mobília está velha", o singular passa a fazer sentido.
+
+Não há como adivinhar a lista, mas ela é curta e cabe numa viagem: luggage, information, news, traffic, weather, advice, work, furniture.
+= advice, information, luggage | falo dessas coisas como um todo | Sem a, sem -s, com o verbo no singular. | The {information} is on the website. | As informações estão no site. | My {luggage} is lost.
+= a piece of advice, two pieces of luggage | quero contar uma, duas ou três | Piece é o pedaço que dá borda à massa. | Let me give you {a piece of advice}. | Deixa eu te dar um conselho. | We have {three pieces of luggage}.
+= the news is good, her hair is long | a palavra parece plural em português ou em inglês | News termina em s e é singular. Hair são muitos fios e se vê como um cabelo só. | The {news is} good! | As notícias são boas! | Your {hair looks} great.
+= some music, some shoes | falo de uma quantidade sem dizer qual | Some serve para o que não se conta e para o plural. Só não serve para um. | I need {some} new gloves. | Preciso de umas luvas novas. | Play {some} music!
+? Por que work não se conta e job se conta? || Work é o esforço, a atividade inteira. Job é o emprego, com contrato e endereço: I have two jobs and too much work.
+? Por que a chicken e some chicken são coisas diferentes? || A chicken é o bicho inteiro, com borda. Some chicken é a carne no prato. O mesmo vale para a cake e some cake, e para a paper, o jornal, e some paper, folhas para escrever.
+? Por que a hair existe na frase There's a hair in my soup? || Aí é um fio só, e um fio se conta. Para o cabelo da cabeça, hair no singular e sem a.
+! Está na lista das massas? Então sem a e sem -s. Para contar, a piece of.
 
 # g068 | A1 | a dog, the dog
 refs: ess 68; bas 67; int 70
@@ -490,6 +565,23 @@ Describe the room where you slept as a child: a bed, a window. Then say more abo
 ? Close {the} door, please. (a / the)
 open: Tell the most famous story from your childhood. Introduce each character and object, and keep the listener in control of who and what.
 
+~covers
+ess 68A, bas 67A | a para uma entre várias, the para a que os dois conhecem | t1 t3 form w1 w2 x1
+ess 68B, bas 67B | the quando só há uma possível | t2 t4 w3 w4 x2 x3
+
+~why
+O artigo é um aviso para quem ouve. A diz "você ainda não conhece esta coisa, vou apresentar". The diz "você sabe de qual estou falando". O falante faz esse cálculo o tempo todo, pensando na cabeça do outro.
+
+O português faz igual com "um" e "o", e o seu instinto acerta quase sempre aqui. Ele só falha quando falamos em geral, e isso fica para uma unidade adiante.
+= a dog | a coisa aparece na conversa pela primeira vez | O ouvinte abre uma ficha nova. | I saw {a dog} on the lift. | Vi um cachorro no teleférico. | There's {a letter} for you.
+= the dog | a coisa já apareceu | A ficha está aberta. Se você usar a de novo, o ouvinte imagina outro cachorro. | {The dog} was wearing boots. | O cachorro estava de botas. | I opened {the letter}.
+= the kitchen, the sun, the boss | só existe uma possível naquela situação | Numa casa há uma cozinha. No céu, um sol. Não é preciso apresentar. | Close {the door}, please. | Feche a porta, por favor. | {The moon} is huge tonight.
+= the woman at the door | o resto da frase diz qual é | A explicação vem depois do nome e resolve a dúvida na hora. | {The guy with the dog} is my neighbor. | O cara com o cachorro é meu vizinho. | {The keys on the table} are mine.
+? Por que I bought the car yesterday deixa a pessoa confusa? || Com the, você afirma que ela já sabe qual carro. Se nunca falou dele, ela vai perguntar: What car?
+? Por que Where's the bathroom?, se nunca falei do banheiro? || Numa casa se espera um banheiro, e os dois sabem disso. Na rua, sem essa certeza, a pergunta muda: Is there a bathroom near here?
+? Por que go to the bank, mesmo sem dizer qual? || É o banco da vida da pessoa, o de sempre. O the aqui marca um lugar conhecido na rotina de uma cidade.
+! Quem me ouve sabe qual é? The. Não sabe? A.
+
 # g069 | A2 | the sky, the piano, the top
 refs: ess 69; bas 68; int 71
 pt: quando usar the
@@ -587,6 +679,25 @@ If the internet disappeared for a year, what would people do?
 ? [Diga em inglês] Nós trabalhamos no mesmo prédio. => We work in the same building.
 ? [Corrija] The next week we'll be at top of the world. => Next week we'll be at the top of the world. | Next week we will be at the top of the world.
 open: Guide a friend by phone through a dark house or a new city: the first door on the left, the top of the stairs, the end of the street. Make the end surprising.
+
+~covers
+ess 69A, bas 68A | the quando só há um: the name, the best, the nearest | t1 q3
+ess 69B, bas 68B | the same | t2 form w2 x1
+ess 69C, bas 68C | the sun, the sky, the police, the top, the piano, the radio | t1 t2 t3 form w1 w2 w3
+ess 69D, bas 68D | sem the: television, breakfast, next week | t3 t4 form w4 x2
+
+~why
+The quer dizer "esse, que você conhece". Algumas coisas são únicas por natureza: o céu, o mundo, o topo de uma página, o primeiro da fila. Ninguém precisa apresentá-las, e por isso elas já nascem com the.
+
+As refeições e as datas vizinhas seguem outra lógica. Breakfast é uma rotina, como work. Next week já aponta para uma semana exata, e o the seria repetição.
+= the sky, the sun, the internet | só existe um | O artigo confirma o que todos sabem. | {The sky} is clear tonight. | O céu está limpo hoje à noite. | I read it on {the internet}.
+= the top, the end, the first, the same | falo de posição, ordem ou igualdade | Há um só topo e um só primeiro. Same também aponta para uma coisa já definida, então nunca anda sem the. | Sign at {the bottom}, please. | Assine embaixo, por favor. | We have {the same} boots.
+= the piano, the guitar | digo que instrumento alguém toca | O the pega o instrumento como categoria. Muitos músicos americanos deixam o artigo cair. | Dev plays {the drums}. | O Dev toca bateria. | She's learning {the violin}.
+= breakfast, next week, TV | falo de refeições, de datas vizinhas ou de ver TV | São rotinas ou já estão apontadas. O artigo não teria o que fazer. | Let's talk after {lunch}. | Vamos conversar depois do almoço. | I start {next week}.
+? Por que on TV sem the, e on the radio com the? || Watch TV fala da atividade, como have lunch. O rádio entrou na língua como o aparelho da sala, e o artigo ficou. É uma daquelas combinações para guardar de ouvido.
+? Por que last week não tem the, e the last week existe? || Last week é a semana passada, contada a partir de hoje. The last week of December é a última de uma lista, e a lista pede the.
+? Por que the best e the nearest sempre levam the? || Só um pode ser o melhor ou o mais perto. O superlativo já define qual é.
+! Só existe um, ou é o de sempre? The. É rotina ou data vizinha? Nada.
 
 # g070 | A2 | go to work, go home, go to the bank
 refs: ess 70; bas 69; int 72
@@ -687,6 +798,23 @@ When do you feel at home? Is it a place?
 ? He's sick and he's in {the} hospital in Denver. (American English: the / -)
 open: Describe where the members of your family are right now, what time it is there and what they're probably doing. Then say where you would like each of them to be.
 
+~covers
+ess 70A, bas 69A | work, school, bed, home sem the | t1 t3 form w1 w2 x1
+ess 70B, bas 69B | the bank, the movies, the doctor, the airport | t4 form w4 x2
+
+~why
+Compare He's in bed com He's sitting on the bed. Na primeira a cama nem aparece: ele está descansando. Na segunda ela é um móvel. Quando o lugar vira o nome de uma atividade, o the cai. Quando o lugar é um prédio ou um objeto, o the volta.
+
+É por isso que o preso está in prison, e o advogado que foi visitá-lo foi to the prison. O prédio é um só. O que muda é o motivo de estar lá.
+= go to work, in bed, at school | estou lá para o que o lugar serve | Trabalhar, dormir, estudar, rezar. A palavra diz a atividade. | Dev is still {in bed}. | O Dev ainda está na cama. | She walks {to school}.
+= go home, get home, at home | falo de casa | Com go e get, home já tem a direção dentro. Parado, at home. | I want to {go home}. | Quero ir para casa. | Is Maya {at home}?
+= the school, the hospital building | falo do prédio | Fui consertar o telhado, buscar um papel, tirar foto. Aí ele é um lugar como outro. | The bus stops at {the school}. | O ônibus para na escola. | There was a fire at {the church}.
+= the bank, the doctor, the movies | vou a um serviço da cidade | Nesses o the nunca caiu. Pense em "o de sempre". | I have to go to {the bank}. | Tenho que ir ao banco. | You should see {a doctor}, or go to {the dentist}.
+? Por que go to the work está errado? || Seria um trabalho em especial, uma obra, talvez. Para o seu emprego de todo dia, go to work.
+? Por que os americanos dizem in the hospital, se dizem in prison? || Não há lógica nova aí. Os britânicos tiraram o the de hospital, e os americanos não. Cada país congelou um jeito.
+? Por que go to bed, mas go to the bathroom? || Bed virou o nome de dormir. Bathroom continuou sendo um cômodo, mesmo quando todo mundo sabe o que se vai fazer lá.
+! Estou lá pelo que o lugar serve? Sem the. É o prédio, ou um serviço da cidade? The.
+
 # g071 | A2 | I like music. I like the music here.
 refs: ess 71; bas 70; int 73
 pt: falar em geral, sem the
@@ -782,6 +910,23 @@ What do most Brazilians believe about Americans? And the other way around?
 ? [Diga em inglês] A educação é mais importante que o dinheiro. => Education is more important than money.
 ? [Corrija] The history is my favorite subject, but the exams was hard. => History is my favorite subject, but the exams were hard. | History is my favorite subject, but the exam was hard.
 open: Have a debate with yourself: are people better than they were a hundred years ago? Use general ideas and specific cases.
+
+~covers
+ess 71A, bas 70A | sem the para ideias, coisas e pessoas em geral | t1 t3 t4 form w1 w3 x1 x2 x3
+ess 71B, bas 70B | flowers e the flowers | t2 form w2 q1
+
+~why
+Aqui o português e o inglês se separam. Nós dizemos "a vida é bela", "adoro os animais", "o café faz mal", com artigo para falar de tudo. Em inglês the sempre aponta, e apontar para "toda a vida do mundo" não dá. Sem artigo a palavra fica aberta e vale em geral.
+
+A pergunta que resolve é: quais? Se a resposta for "todos, em geral", nada. Se for "estes aqui", the.
+= life, cheese, dogs | falo de tudo que tem esse nome, em geral | Plural para o que se conta, singular para o que não se conta, sem artigo nos dois casos. | {Dogs} are loyal. | Os cachorros são leais. | {Coffee} keeps me awake.
+= the cheese on this pizza, the people here | falo de um grupo definido | Alguma coisa na frase ou na situação diz quais: aqui, nesta pizza, que você trouxe. | {The coffee} here is terrible. | O café daqui é horrível. | {The dogs} next door never sleep.
+= history, tennis, French | falo de matérias, esportes e línguas | São assuntos, e assunto é uma ideia geral. | She studies {biology}. | Ela estuda biologia. | Do you play {soccer}?
+= most people, most days | falo da maioria em geral | Most já escolhe a quantidade. O the só entra com most of: most of the people here. | {Most people} rent skis. | A maioria das pessoas aluga esquis. | {Most guests} are friendly.
+? Por que I love the animals faz alguém perguntar "quais animais?"? || O the promete que o ouvinte sabe quais são. Se vocês não falaram de nenhum, ele fica procurando.
+? Por que The life is beautiful está errado, e The life of a teacher is hard está certo? || Na segunda a frase diz de que vida se trata. O of a teacher define, e o que está definido recebe the.
+? Por que music I like, mas the music in this bar? || No bar há uma música tocando, e os dois ouvem. Isso define qual.
+! Quais? Todos em geral: nada. Estes: the.
 
 # g072 | A2 | Lake Michigan, the Mississippi
 refs: ess 72; bas 71; int 75; int 76
@@ -880,3 +1025,23 @@ Which place name do you love? What do you imagine when you hear it?
 ? [Corrija] The Mount Everest is in the Asia. => Mount Everest is in Asia.
 ? The boat sailed down {the} Nile. (the / -)
 open: You're a guide on a boat, a train or a plane. Tell the passengers what they can see: rivers, cities, mountains, borders. Include one thing that isn't on any map.
+
+~covers
+ess 72A, bas 71A | países, cidades, estados sem the; Republic, States, Kingdom com the | t1 t2 form w1 w2 x1
+ess 72B, bas 71B | nomes no plural: the Netherlands, the Alps | t2 w2
+ess 72C, bas 71C | oceanos, mares e rios | t3 form w3 x3
+ess 72D, bas 71D | ruas, aeroportos, parques; hotéis, museus, teatros | t1 t4 x2
+ess 72E, bas 71E | the ... of ..., the north | w4
+
+~why
+Um nome próprio já aponta sozinho: Brazil só existe um, então o the não teria trabalho. O português é diferente, "o Brasil", "a Itália", e daí vem o erro.
+
+O the reaparece quando o nome tem uma palavra comum dentro dele. States, Kingdom, Republic, River e Ocean são palavras de dicionário, e palavra comum precisa do artigo para apontar. The United States quer dizer literalmente "os estados que são unidos".
+= Brazil, Chicago, Main Street | o nome é próprio e simples | Continentes, países, estados, cidades, ruas, lagos e aeroportos entram aqui. | I'm from {Brazil}. | Sou do Brasil. | We landed at {Denver Airport}.
+= the United States, the Netherlands | o nome tem uma palavra comum ou está no plural | Um grupo de estados, de ilhas ou de montanhas: o plural chama o the. | He lives in {the United States}. | Ele mora nos Estados Unidos. | We hiked in {the Rockies}.
+= the Mississippi, the Pacific | é um rio, um mar ou um oceano | A palavra River ou Ocean está ali, mesmo quando ninguém diz. | {The Amazon} is enormous. | O Amazonas é enorme. | They crossed {the Atlantic}.
+= the University of Michigan, the north of Brazil | o nome tem of, ou é um ponto do mapa | O of define qual, como em the end of the street. Compare: Harvard University, sem of e sem the. | She studied at {the University of Utah}. | Ela estudou na Universidade de Utah. | It's colder in {the north}.
+? Por que Lake Michigan não tem the, e the Mississippi River tem? || Lake vem na frente e funciona como um título, igual a Mr. ou Mount. River vem depois do nome, como palavra comum.
+? Por que the Hilton, mas Central Park? || Hotéis, museus e teatros guardam a palavra comum escondida: the Hilton (Hotel). Parques e aeroportos viraram endereço, como as ruas.
+? E the Bronx, the Gambia? || São sobras de história, geralmente de um rio ou de uma família. Aprenda como apelidos.
+! Há uma palavra comum ou um plural no nome? The.

@@ -96,6 +96,23 @@ Take one simple sentence and make it longer five times: "She sings." "She sings 
 ? Which one is correct? :: We saw some friends at the lake on Friday. | We saw at the lake some friends on Friday. | We saw on Friday some friends at the lake.
 open: Tell a story in which the order of events changes everything: something arrived too late, was opened too early or was found in the wrong place.
 
+~covers
+ess 92A, bas 91A | verbo e objeto juntos | t1 t2 form w1 w2 x1 x3
+ess 92B, bas 91B | lugar antes de tempo | t3 t4 form w3 w4 x2
+
+~why
+O português marca muita coisa dentro das palavras, e por isso pode embaralhar a frase. O inglês quase não tem marcas. Quem diz o papel de cada palavra é a posição dela. Trocar a ordem é trocar o sentido, ou perdê-lo.
+
+O verbo e o que recebe a ação formam um bloco só. Nada entra no meio: nem very much, nem every day, nem well. Tudo isso espera a vez no fim, primeiro o como, depois o onde, depois o quando.
+= I like this song a lot | digo quanto ou como | O objeto vem colado no verbo, e a intensidade vem depois dele. | She {plays the piano} well. | Ela toca bem piano. | I {love this town} very much.
+= he drinks coffee every morning | digo com que frequência, com every, twice, once | Expressões com mais de uma palavra vão para o fim. | We {eat pizza} on Fridays. | A gente come pizza às sextas. | I {call my mom} every week.
+= I went to the dentist yesterday | digo onde e quando | O lugar completa o verbo ir, e por isso fica mais perto. O tempo fecha. | They moved {to Denver last year}. | Eles se mudaram para Denver no ano passado. | See you {at the lift at nine}.
+= last night, we stayed home | o tempo é o cenário da história | Ele pode abrir a frase. O resto da ordem não muda. | {Tomorrow} I start at ten. | Amanhã eu começo às dez. | {Last winter} it snowed for weeks.
+? Por que I like very much coffee está errado? || Very much entrou no meio do bloco like coffee. Tire de lá e ponha no fim.
+? Por que o português pode dizer "ela vai todo dia para a escola"? || Porque as nossas palavras carregam pistas, e a ordem fica livre para dar ênfase. Em inglês a ênfase se faz com a voz.
+? E se houver duas informações de tempo? || A menor vem primeiro: at nine on Monday morning.
+! Verbo e objeto colados. Depois como, onde, quando.
+
 # g093 | A2 | always, usually, often
 refs: ess 93; bas 92; int 107
 pt: a posição de always, also, never
@@ -191,6 +208,24 @@ What do Americans always do that Brazilians rarely do?
 ? [Diga em inglês] Eu geralmente estou em casa às oito. => I'm usually home at eight. | I'm usually at home at eight. | I am usually home at eight. | I'm usually home at 8.
 ? [Corrija] We are friends all and we speak also Spanish. => We are all friends and we also speak Spanish. | We're all friends, and we also speak Spanish.
 open: Compare two versions of yourself: who you usually are and who you have always wanted to be. Say what will probably happen.
+
+~covers
+ess 93A, bas 92A | que palavras são essas | t1 t4 form
+ess 93B, bas 92B | antes do verbo; depois de be | t1 t2 form w1 w2 x1 x2
+ess 93C, bas 92C | entre o auxiliar e o verbo | t3 form w3 x3
+
+~why
+Always, never, also, just e probably são palavras curtas que comentam o verbo. O lugar delas é o miolo da frase, encostadas nele. O truque é achar o miolo.
+
+Com um verbo comum, ele fica logo antes. Com um auxiliar, ele fica entre os dois. E com be, que é auxiliar de si mesmo, fica depois. As três regras são uma só: depois do primeiro auxiliar, ou do be, e antes do verbo principal.
+= I always lock the door | há só um verbo comum | A palavra entra entre a pessoa e o verbo. | We {usually eat} at seven. | A gente costuma comer às sete. | Dev {never complains}.
+= he is always late | o verbo é am, is, are, was ou were | Fica depois. O be ocupa a cadeira do auxiliar. | I'm {always} hungry. | Estou sempre com fome. | She was {often} alone.
+= I have never seen it, you can always call me | há um auxiliar e um verbo | Fica entre os dois, depois do primeiro auxiliar. | I'll {never} forget this. | Nunca vou esquecer isto. | They've {just} left.
+= we all live here, they are both nurses | digo que vale para o grupo todo ou para os dois | All e both seguem o mesmo caminho das outras. | We {all} speak English. | Todos nós falamos inglês. | You're {both} right.
+? Por que I go always to the gym está errado? || Em português o "sempre" cabe em qualquer canto. Em inglês ele tem vaga marcada: I always go.
+? Por que sometimes pode abrir a frase, e always não? || Sometimes, usually e often também servem de cenário: Sometimes I walk. Always e never comentam só o verbo, e no começo soariam como poesia.
+? Por que Do you often come here? tem often no meio? || Do é o auxiliar, come é o verbo. Entre eles, depois da pessoa, está o miolo.
+! Ache o be ou o primeiro auxiliar: vai depois dele. Não tem? Antes do verbo.
 
 # g094 | A2 | still, yet, already
 refs: ess 94; bas 93; int 108
@@ -291,6 +326,24 @@ What do old people still do that young people have already forgotten?
 ? [Corrija] I still didn't call her. She yet lives there? => I haven't called her yet. Does she still live there? | I still haven't called her. Does she still live there?
 open: Three friends are planning a trip that begins in an hour. Say what's already in the car, who isn't there yet and what is still going wrong.
 
+~covers
+ess 94A, bas 93A | still | t1 t4 form w1
+ess 94B, bas 93B | yet em negativas e perguntas; still comparado com yet | t2 t4 form w2 x1 x2
+ess 94C, bas 93C | already | t3 form w3 x3
+
+~why
+As três palavras comparam o que aconteceu com o que se esperava. Still diz que a coisa já devia ter acabado, e continua. Yet diz que a coisa ainda é esperada. Already diz que ela veio antes da hora.
+
+O português mistura "ainda" e "já" nos dois sentidos, "ainda está aqui" e "ainda não chegou". O inglês separa: o primeiro "ainda" é still, o segundo é yet.
+= it's still snowing | a situação continua | Fica no miolo, perto do verbo. | Are you {still} hungry? | Você ainda está com fome? | He {still} lives with his parents.
+= I haven't finished yet | ainda não aconteceu, mas vai acontecer | Só em negativas e perguntas, no fim da frase. | The bus isn't here {yet}. | O ônibus ainda não chegou. | I haven't met her {yet}.
+= I've already paid | aconteceu antes do que se esperava | Fica no miolo. Pode ir para o fim, com surpresa. | We've {already} eaten. | Já comemos. | It's {already} dark!
+= is it ready yet? | pergunto por algo que espero | Yet na pergunta é o "já" de quem está esperando. | Did you call her {yet}? | Você já ligou para ela? | Is lunch ready {yet}?
+? Por que Do you yet live here? está errado? || Yet olha para algo que não aconteceu. Morar aqui é uma situação que continua: Do you still live here?
+? Qual é a diferença entre Is it ready yet? e Is it already ready? || A primeira é espera. A segunda é espanto: nossa, já?
+? She still isn't here e She isn't here yet são iguais? || O fato é o mesmo. Com still há impaciência, porque ela já devia ter chegado.
+! Continua: still. Falta acontecer: yet. Veio cedo: already.
+
 # g095 | A2 | Give me that. Give it to me.
 refs: ess 95; bas 94
 pt: dar algo a alguém
@@ -388,3 +441,22 @@ What did your parents teach you? What have you taught them?
 ? [Diga em inglês] Ele me emprestou a bicicleta dele. => He lent me his bike. | He lent me his bicycle. | He loaned me his bike.
 ? [Corrija] Explain me the problem and I'll give to you an answer. => Explain the problem to me and I'll give you an answer.
 open: You win a million dollars and have one day to give it all away. Say who you'll give it to, what you'll buy for them, what you'll tell them and why.
+
+~covers
+ess 95A, bas 94A | os verbos com duas ordens | t1 t2 form
+ess 95B, bas 94B | give something to somebody | t1 t3 w1 w3
+ess 95C, bas 94C | give somebody something; buy e get com for | t1 t4 form w2 w4
+ess 95D, bas 94D | give it to me; as duas ordens comparadas | t3 x1 x2 x3 q2
+
+~why
+Dar envolve três: quem dá, a coisa e quem recebe. O inglês tem dois caminhos. No primeiro, a coisa vai até a pessoa, e a preposição to desenha o trajeto: give the book to Maya. No segundo, a pessoa vem colada no verbo, e a posição faz o trabalho do to: give Maya the book.
+
+A segunda ordem é mais comum quando a pessoa já é conhecida e a novidade é a coisa. O fim da frase guarda sempre o que é novo.
+= I gave the keys to Liz | quero destacar quem recebe | A coisa primeiro, e to antes da pessoa. | He sent the photos {to his mother}. | Ele mandou as fotos para a mãe. | Show your ticket {to the driver}.
+= I gave Liz the keys | quero destacar a coisa | A pessoa primeiro, sem to. | Can you {pass me the salt}? | Pode me passar o sal? | She {told us a story}.
+= give it to me, send them to her | a coisa é it ou them | O pronome é leve e conhecido, e fica perto do verbo. A pessoa vai para o fim, com to. | Give {it to me}. | Me dá isso. | I showed {them to Dev}.
+= I bought it for you, she made us soup | faço algo em benefício de alguém | Comprar, fazer e buscar não levam a coisa até a pessoa. A ação é por ela, e por isso é for. | I got coffee {for everybody}. | Peguei café para todo mundo. | I'll make {you a sandwich}.
+? Por que Give to me the keys está errado? || O to anuncia o segundo caminho, e nele a coisa vem antes: Give the keys to me. Sem o to, a pessoa vem na frente: Give me the keys.
+? Por que I explained him the rules não funciona, se I told him funciona? || Explain, describe e say só aceitam o caminho com to: I explained the rules to him. São verbos que entraram pelo francês e pelo latim e não ganharam a ordem curta.
+? Por que buy pede for, e sell pede to? || Quem vende entrega a coisa à pessoa. Quem compra faz um favor a ela.
+! It ou them? A coisa primeiro, e to. Senão, a pessoa logo depois do verbo.

@@ -16,9 +16,12 @@ scene: Lucia fills in the calendar for the season. Everybody wants the same days
 No preposition before next, last, this, every, tomorrow: "See you next Friday." || Próxima, passada, esta, toda: sem preposição. "In five minutes" = daqui a cinco minutos.
 ? We're leaving __. :: next Monday | on next Monday | in next Monday || Next dispensa preposição. || next Monday.
 
+"In" + a period of time = that much time from now: "in five minutes", "in two weeks". || "In five minutes" quer dizer "daqui a cinco minutos". O português também diz "em cinco minutos".
+? The show starts __ ten minutes. Let's go! :: in | at | after || Daqui a dez minutos. || In ten minutes = daqui a dez minutos.
+
 ~form
 word | use | examples
-{at} | clock, points | {at} 5:30, {at} night, {at} the weekend's end
+{at} | clock, points | {at} 5:30, {at} night, {at} the end of May
 {on} | days, dates | {on} Sunday, {on} July 4th, {on} Monday night
 {in} | months, years, parts | {in} June, {in} 2010, {in} the afternoon
 {no word} | next, last, this, every | last week
@@ -99,6 +102,27 @@ What time is it now in your favorite place? What happens there at this time, in 
 ? [Diga em inglês] A festa é na sexta à noite. => The party is on Friday night. | The party's on Friday night. | The party is Friday night.
 ? [Corrija] In Sunday we have dinner in seven. => On Sunday we have dinner at seven. | On Sundays we have dinner at seven.
 open: You're a detective reconstructing the last week of a missing painting: what happened on each day, at what time, and what happened in the years before.
+
+~covers
+ess 96A, bas 101A | at com horas, on com dias, in com meses, anos e estações | t1 t2 t3 form w1 w2 w3 x1
+ess 96B, bas 101B | at night, at the end of, at the moment; at Christmas | t1 w1 x3 usuk q1
+ess 96C, bas 101C | in the morning, on Monday morning | t2 t3 w2 x2
+ess 96D, bas 101D | sem preposição com this, last, next, every | t4 w4
+ess 96E, bas 101E | in five minutes, in six weeks | t5 q3
+
+~why
+O tamanho do tempo escolhe a palavra. At é a ponta de um alfinete: uma hora no relógio. On é uma folha do calendário: um dia, onde as coisas são postas em cima. In é uma caixa: um mês, um ano, uma estação, dentro da qual muita coisa cabe.
+
+É a mesma ideia do espaço, at the door, on the table, in the box. O inglês trata o tempo como um lugar.
+draw: At é um ponto, on é um dia, in é um período :: bar -5 5 in July ; box 1 2.4 on Friday ; dot 1.7 at 8:00
+= at eight, at noon, at night | é um ponto no relógio | Night entra aqui por costume antigo, como um momento só. | The lift opens {at nine}. | O teleférico abre às nove. | We had lunch {at noon}.
+= on Friday, on July 4th | é um dia ou uma data | Vale até com a parte do dia, porque o dia manda: on Friday morning. | I'm free {on Sunday}. | Estou livre no domingo. | The party is {on May 5th}.
+= in April, in 2030, in the morning | é um período maior ou uma parte do dia | Você está dentro dele. | It snows here {in October}. | Neva aqui em outubro. | I study {in the evening}.
+= next Friday, last week, every day | há next, last, this ou every antes | Essas palavras já apontam para o tempo certo. A preposição sobraria. | See you {next Friday}. | Até sexta que vem. | We ski {every weekend}.
+? Por que in the morning, mas at night? || Morning, afternoon e evening são faixas do dia em que se faz muita coisa. Night, para quem criou a expressão, era o ponto em que se dorme. In the night existe e quer dizer "durante a noite": I woke up in the night.
+? Por que in Monday at the morning tem dois erros? || Monday é um dia, então on. E a parte do dia se junta a ele sem nada no meio: on Monday morning.
+? In five minutes é "daqui a" ou "em cinco minutos de trabalho"? || Os dois, e o verbo mostra qual. I'll be back in five minutes é daqui a cinco. I did it in five minutes é a duração.
+! Ponto: at. Dia: on. Período: in.
 
 # g097 | A2 | from ... to, until, since, for
 refs: ess 97; bas 102; int 12; int 117
@@ -199,6 +223,26 @@ How long can you stay without your phone? Until when? What happens then?
 ? [Corrija] She works here since five years until now. => She has worked here for five years. | She's worked here for five years. | She has been working here for five years. | She's been working here for five years.
 open: Tell the history of a friendship: when it began, how long it lasted, what has happened since the last conversation and until when you'll wait.
 
+~covers
+ess 97A, bas 102A | from...to, from...until | t1 form w1
+ess 97B, bas 102B | until + o fim | t2 form w2 x3
+ess 97C, bas 102C | since + o começo, com o present perfect | t3 form w3 x1
+ess 97D, bas 102D | for + a duração | t4 form w4 x2
+
+~why
+Uma ação que dura tem três coisas para contar: onde começa, onde termina e quanto mede. Cada palavra cuida de uma. From e since marcam o começo, to e until marcam o fim, e for é a trena.
+
+Since é um caso à parte: ele não aceita um fim. "Desde segunda" quer dizer de segunda até agora, e por isso o verbo precisa do have, que liga o passado ao presente.
+draw: Since marca o começo, for mede, until marca o fim :: bar -4 0 for four hours ; dot -4 since 8:00 ; now ; aim 4 until 4:00
+= from nine to four | digo o começo e o fim | To e until servem aqui. | We're open {from Monday to Saturday}. | Abrimos de segunda a sábado. | I worked {from 2018 until 2023}.
+= until five, until I come back | digo quando a ação para | Ela continua sem parar até esse ponto. | Stay here {until} I call. | Fique aqui até eu ligar. | She slept {until} noon.
+= since Monday, since 2020 | digo quando começou, e ainda continua | O verbo vai para o present perfect. | I've lived here {since} March. | Moro aqui desde março. | It's been cold {since} Sunday.
+= for two hours, for a while | digo quanto durou | Vale em qualquer tempo verbal. | We talked {for} an hour. | Conversamos por uma hora. | He's been sick {for} a week.
+? Por que I'm here since three weeks tem dois erros? || Three weeks é uma medida, então for. E a situação começou no passado e continua, então I've been: I've been here for three weeks.
+? Por que não digo We walked until the station? || Until é um ponto no tempo. Para um ponto no espaço, to ou as far as.
+? Qual é a diferença entre until Friday e by Friday? || Until diz que a ação dura até lá: I'm staying until Friday. By é o prazo: I'll finish by Friday, na sexta ou antes.
+! Começo: since. Fim: until. Medida: for.
+
 # g098 | A2 | before, after, during, while
 refs: ess 98; bas 103; int 116
 pt: antes, depois, durante, enquanto
@@ -296,3 +340,22 @@ What happened to you before, during and after the most important day of your lif
 ? [Diga em inglês] Eu aprendi muito durante a viagem. => I learned a lot during the trip.
 ? [Corrija] While the flight, I slept, and after I ate. After arrive, I called her. => During the flight, I slept, and then I ate. After arriving, I called her. | During the flight, I slept, and then I ate. After I arrived, I called her.
 open: Tell the story of one night in three parts: before the lights went out, while they were out and after they came back.
+
+~covers
+ess 98A, bas 103A | before, during, after + nome | t1 t2 form w1 w2
+ess 98B, bas 103B | before, while, after + frase | t1 t3 form w1 w3
+ess 98C, bas 103C | during, while e for | t2 t3 x1 q1
+ess 98D, bas 103D | before going, after eating | t1 w4 x2 q2
+
+~why
+During e while querem dizer quase o mesmo, e a escolha depende só do que vem depois. During é preposição e segura um nome: during the movie. While é conjunção e segura uma frase inteira, com pessoa e verbo: while I was watching the movie.
+
+Before e after são mais livres. Aceitam o nome, a frase e o verbo com -ing.
+= before lunch, after the game | digo a ordem usando um acontecimento | O nome vem direto. | Let's meet {after} work. | Vamos nos ver depois do trabalho. | Wash your hands {before} dinner.
+= during the night | algo acontece dentro de um período com nome | Responde "quando?". Para "quanto tempo?", for. | It snowed {during} the night. | Nevou durante a noite. | Don't talk {during} the movie.
+= while I was sleeping | duas ações correm juntas | Depois vem uma frase com pessoa e verbo. | I read {while} I was waiting. | Li enquanto esperava. | Somebody called {while} you were out.
+= before leaving, after eating | a mesma pessoa faz as duas ações | Preposição pede -ing, nunca to. | Turn off the lights {before leaving}. | Apague as luzes antes de sair. | {After eating}, we went for a walk.
+? Por que I met him during I was traveling está errado? || I was traveling é uma frase, com pessoa e verbo. Ela pede while. Com um nome, volta o during: during my trip.
+? Por que before to go é erro, se em português é "antes de ir"? || O "de" português aceita o infinitivo. Em inglês a preposição só segura nomes, e o -ing transforma o verbo em um: before going.
+? Por que After I finish, e não After I will finish? || Before, after, when e while já põem a cena no futuro. O will aparece só na outra metade: After I finish, I'll help you.
+! Nome? During. Pessoa e verbo? While.

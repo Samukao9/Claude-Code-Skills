@@ -99,6 +99,24 @@ Describe a movie using only pronouns: "He loves her, but she..."
 ? Is this for Dev? Give it to {him}. (he)
 open: Tell the story of a love triangle, a football match or a robbery with at least four people. Use pronouns, but make sure we always know who is who.
 
+~covers
+ess 58A, bas 57A | I, he, she e me, him, her | t1 form w1 w2 x1
+ess 58B, bas 57B | it, they, them para coisas | t3 t4 w4 x2
+ess 58C, bas 57C | me, him, them depois de preposição; give it to me | t2 w3
+
+~why
+Em inglês a posição diz quem faz e quem recebe. Os pronomes ainda ajudam, com duas formas: uma para a cadeira do sujeito, outra para o resto da frase. I vê, me é visto.
+
+O português também tem as duas, "eu" e "me", mas na conversa quase todo mundo diz "eu vi ela". Traduzido ao pé da letra, sai I saw she, que em inglês não existe.
+= I, he, she, we, they | a pessoa faz a ação | Fica antes do verbo e nunca pode faltar. | {She} called at noon. | Ela ligou ao meio-dia. | {They} don't know us.
+= me, him, her, us, them | a pessoa recebe a ação | Fica depois do verbo. You e it não mudam. | Maya knows {him}. | A Maya conhece ele. | Can you help {us}?
+= with him, for us, to me | há uma preposição antes | Depois de for, to, with, at e between vem sempre a forma de quem recebe. | This is for {her}. | Isto é para ela. | Come with {us}!
+= it, them | falo de coisas já citadas | Uma coisa é it, várias são them, mesmo que sejam luvas ou chaves. | Where are my keys? I can't find {them}. | Cadê minhas chaves? Não acho. | I love {it}!
+? Por que I love está errado quando falo de um livro? || O português deixa o objeto no ar: "adorei". O verbo inglês pede o que foi amado. I love it.
+? Por que se diz It's me, se depois de be deveria ser I? || It is I foi a regra dos gramáticos por muito tempo. A língua falada escolheu me, a forma para quem não está na cadeira do sujeito, e hoje ninguém estranha.
+? Por que For me is difficult não funciona? || Falta o sujeito. For me é só um comentário. It's difficult for me traz o it para a cadeira.
+! Antes do verbo: I, he, she, we, they. Depois do verbo ou da preposição: me, him, her, us, them.
+
 # g059 | A1 | my, your, his, her, its
 refs: ess 59; bas 58
 pt: possessivos antes do substantivo
@@ -200,6 +218,24 @@ What is your country proud of? What are its people like about their food?
 ? My neighbors love {their} garden. (they)
 open: Present three couples or families you know. Say how they met, what their houses are like, what his or her job is and what is strange about their pets.
 
+~covers
+ess 59A, bas 58A | my, your, his, her, our, their antes do nome | t1 form w1
+ess 59B, bas 58B | his, her e their concordam com o dono | t2 w2 x1
+ess 59C, bas 58C | its e it's | t3 x3 q2
+
+~why
+O português combina o possessivo com a coisa: "meu carro, minha casa, meus tênis". O inglês não olha para a coisa. Ele olha para o dono. Uma mulher tem her car, her house, her shoes, sempre her.
+
+Por isso his e her resolvem uma dúvida que "seu" deixa no ar. "Ele encontrou seu irmão" pode ser o irmão de quem? He met his brother é o dele, he met her brother é o dela.
+= my, your, our, their | digo de quem é, antes do nome | Uma forma só para singular, plural, masculino e feminino. | {Our} cabin is small. | Nosso chalé é pequeno. | Where are {your} skis?
+= his, her | o dono é ele ou ela | Olhe para a pessoa, nunca para o que ela tem. | Tyler lost {his} phone. | O Tyler perdeu o celular dele. | Lucia called {her} father.
+= its | o dono é uma coisa, um lugar ou uma empresa | É o possessivo de it. | The town is proud of {its} lake. | A cidade tem orgulho do seu lago. | The dog hurt {its} leg.
+= my arm, your shoes | falo do corpo ou da roupa | O português diz "machuquei o braço", porque o dono é óbvio. O inglês faz questão de dizer. | I hurt {my} knee. | Machuquei o joelho. | Take off {your} boots.
+? Por que My brother and her wife está errado? || Wife é mulher, e daí vem o engano. O dono da frase é o irmão, e irmão pede his: my brother and his wife.
+? Por que its não tem apóstrofo, se Maya's tem? || Os possessivos dos pronomes nunca têm: his, hers, ours, its. It's com apóstrofo é sempre it is ou it has.
+? Por que Somebody forgot their phone, se é uma pessoa só? || Não se sabe se é ele ou ela. O inglês usa they e their para isso há séculos, e hoje é a escolha normal.
+! Quem é o dono? Só ele decide a palavra.
+
 # g060 | A1 | Whose is it? It's mine.
 refs: ess 60; bas 59
 pt: de quem é, é meu
@@ -298,6 +334,25 @@ Which is better: your phone or your friend's? Compare without repeating the noun
 ? [Corrija] A friend of me lost her's passport. => A friend of mine lost her passport.
 ? This is our table. That one is {theirs}. (they)
 open: You and two friends are separating after living together for years. Decide who keeps what, and defend what's yours.
+
+~covers
+ess 60A, bas 59A | mine, yours, his, hers, ours, theirs | t1 form w1
+ess 60B, bas 59B | com nome ou sem nome | t2 w1 w2 x1 x2
+ess 60C, bas 59C | a friend of mine | t4 w4
+ess 60D, bas 59D | whose | t3 w3 x3
+
+~why
+My não consegue ficar sozinho. Ele é como um cabide, precisa de um nome pendurado. Quando o nome já foi dito e não vale a pena repetir, entra a outra série, mine, yours, hers, que já traz o nome dentro.
+
+O português resolve com o artigo: "o meu", "a dela". Em inglês o artigo sobra, porque mine já é "o meu" inteiro.
+= mine, yours, hers, theirs | digo de quem é sem repetir o nome | Quase todas são a forma comum com -s. Mine é a exceção, e his não muda. | This locker is {mine}. | Este armário é meu. | Is that car {yours}?
+= my box, her room | o nome vem logo depois | Aqui vai a forma curta, o cabide. | It's {her} room. | É o quarto dela. | These are {our} seats.
+= whose is this?, whose boots are these? | pergunto quem é o dono | Whose é "de quem". Com ou sem o nome depois. | {Whose} jacket is this? | De quem é este casaco? | {Whose} are these keys?
+= a friend of mine | falo de um entre vários | A friend diz que é um, e of mine diz que é do meu grupo. My friend sozinho aponta para um amigo certo. | {A friend of mine} works there. | Um amigo meu trabalha lá. | I met {a cousin of hers}.
+? Por que That's the hers está errado? || Hers já quer dizer "o dela" ou "a dela", com artigo e tudo. That's hers.
+? Por que Whose e Who's soam iguais? || O som é o mesmo e a escrita é diferente. Who's é who is ou who has. Se dá para trocar por "de quem", é whose.
+? Por que a friend of mine, e não a friend of me? || Of me descreveria algo sobre mim, como a picture of me. Of mine diz "entre os que são meus".
+! Tem um nome depois? My, her, their. Não tem? Mine, hers, theirs.
 
 # g061 | A1 | I, me, my, mine
 refs: ess 61; bas 60
@@ -399,6 +454,23 @@ What is mine, what is yours and what is ours on the planet?
 ? This isn't our bill. It's __. :: theirs | their | them
 open: Two teams, two bands or two companies fight over one idea. Explain who gave what to whom, whose idea it was and who has it now.
 
+~covers
+ess 61A, bas 60A | as quatro formas de cada pessoa | t1 t2 t3 form w1 w2
+bas 60B | todas na mesma história | t4 w1 w2 w3 w4
+
+~why
+Cada pessoa tem quatro formas porque há quatro lugares na frase. Quem age, quem recebe, quem é dono com o nome ao lado e quem é dono sozinho. Aprender a tabela por linhas cansa. Aprender por lugares funciona: olhe para o buraco da frase e veja o que cabe.
+
+Só duas pessoas confundem. His serve em dois lugares, e her também, mas não nos mesmos dois.
+= I, he, she, they | a pessoa faz a ação | É o lugar antes do verbo. | {She} found a wallet. | Ela achou uma carteira. | {They} live next door.
+= me, him, her, them | a pessoa recebe a ação ou vem depois de preposição | É o lugar depois do verbo. | I gave {him} the keys. | Dei as chaves para ele. | We sat behind {them}.
+= my, his, her, their | há um nome logo depois | É o cabide que segura o nome. | {His} sister is a nurse. | A irmã dele é enfermeira. | I like {their} music.
+= mine, his, hers, theirs | não há nome depois | O dono fala por si, geralmente no fim da frase. | The blue one is {hers}. | O azul é dela. | Our cabin is next to {theirs}.
+? Por que her aparece em I called her e em her car? || São dois serviços com a mesma cara. No primeiro ela recebe a ação (ele seria him). No segundo ela é dona (ele seria his). Trocar por "ele" desfaz a dúvida.
+? Por que They sold them house está errado? || Them recebe ações e não pode segurar um nome. Quem segura é their.
+? Por que "o seu" vira yours, his, hers ou theirs? || O português usa "seu" para você, ele, ela e eles. O inglês obriga a escolher o dono. Pense em "dele", "dela", "deles", e a palavra aparece.
+! Que lugar é este: age, recebe, dono com nome ou dono sozinho?
+
 # g062 | A2 | myself, yourself, himself
 refs: ess 62; bas 61; int 80
 pt: a si mesmo, sozinho, um ao outro
@@ -498,6 +570,25 @@ How do people in your family show each other love?
 ? Nobody helped us. We did it {ourselves}. (we)
 open: Give advice to someone who will live alone for the first time: what they'll have to do by themselves, how not to hurt themselves and how neighbors can help each other.
 
+~covers
+ess 62A, bas 61A | myself, yourself, themselves | t1 t2 form w1
+ess 62B, bas 61B | him comparado com himself | t1 w1 q1
+ess 62C, bas 61C | by myself: sozinho | t3 w2
+ess 62D, bas 61D | each other comparado com themselves | t4 w3 x2
+
+~why
+Em inglês o pronome de depois do verbo aponta para outra pessoa. He hurt him conta que um homem machucou outro. Se quem fez e quem recebeu são a mesma pessoa, a língua precisa de um espelho, e o -self é esse espelho: he hurt himself.
+
+O português usa "se" para muito mais coisa: vestir-se, lembrar-se, casar-se, encontrar-se. Boa parte disso não leva espelho nenhum em inglês.
+= I cut myself, she's talking to herself | quem faz e quem recebe são a mesma pessoa | O -self concorda com quem fez. No plural ele vira -selves. | Be careful. Don't burn {yourself}. | Cuidado para não se queimar. | They blame {themselves}.
+= by myself, by herself | alguém está só ou faz sem ajuda | By aqui é "ao lado de": a única pessoa ao meu lado sou eu. | I live {by myself}. | Moro sozinho. | She carried it {by herself}.
+= each other | cada um faz para o outro | São duas pessoas e a ação vai e volta. | They love {each other}. | Eles se amam. | We've known {each other} for years.
+= get dressed, shower, meet | o português usa "se", e o inglês não usa nada | Vestir, tomar banho e encontrar já são coisas que se faz consigo ou com o outro. O espelho só aparece se houver surpresa. | I {got dressed} in the dark. | Me vesti no escuro. | Let's {meet} at six.
+? Por que He looked at him e He looked at himself são cenas diferentes? || Na primeira há dois homens. Na segunda há um homem e um espelho. A palavra decide quantas pessoas estão na sala.
+? Por que We know ourselves since 2010 está errado? || Ourselves diria que cada um se conhece por dentro. Para "nos conhecemos", a ação cruza: each other.
+? Por que Help yourself quer dizer "sirva-se"? || Help aqui guarda um sentido antigo, "servir comida". O espelho diz: sirva a você mesmo, não espere por mim.
+! São a mesma pessoa? -self. Vai e volta entre dois? Each other.
+
 # g063 | A1 | Maya's phone, the name of the street
 refs: ess 63; bas 62; int 79
 pt: posse com 's e of
@@ -595,3 +686,21 @@ Describe the house of a person you know: what's at the top, in the middle, at th
 ? [Corrija] The car of my brother is at the my uncle's. => My brother's car is at my uncle's. | My brother's car is at my uncle's place. | My brother's car is at my uncle's house.
 ? Have you read {today's} news? (today)
 open: Tell us about an object that has belonged to several people: whose it was first, whose it was later, whose it is now and what will happen at the end of the story.
+
+~covers
+ess 63A, bas 62A | 's para pessoas | t1 form w1 x1 x2
+ess 63B, bas 62B | friend's e friends' | t2 form w2
+ess 63C, bas 62C | of para coisas e lugares | t3 form w3 x3
+
+~why
+O 's é o que restou de um tempo em que os nomes ingleses mudavam no fim para mostrar o dono. Ele inverte a ordem do português. Nós dizemos a coisa e depois o dono, "o celular da Maya". O inglês diz o dono e depois a coisa: Maya's phone.
+
+A forma funciona bem para quem pode ser dono de verdade: gente, bichos, grupos. O fim de uma rua não pertence à rua, só faz parte dela, e aí o inglês usa of, com a mesma ordem do português.
+= Maya's phone, the dog's food | o dono é uma pessoa ou um animal | O 's faz o serviço do artigo e da preposição juntos. | {Walt's} boots are huge. | As botas do Walt são enormes. | That's {my boss's} car.
+= my parents' house, the children's room | os donos são mais de um | Se o plural já tem s, só o apóstrofo. Se não tem, 's inteiro. | We stayed at {my friends'} cabin. | Ficamos no chalé dos meus amigos. | Where is the {men's} room?
+= the end of the street, the name of the town | falo da parte de uma coisa ou de um lugar | Coisa não possui. Of mostra que uma pertence à outra como parte. | What's {the name of this lake}? | Qual é o nome deste lago? | I waited at {the top of the hill}.
+= Maya's, at Lucia's | o nome da coisa já é óbvio | O 's sozinho segura a ideia toda, como mine e hers. | "Is this your coat?" "No, it's {Dev's}." | "Este casaco é seu?" "Não, é do Dev." | We had dinner at {Lucia's}.
+? Por que The my father's car está errado? || Quem manda na coisa já foi dito: my father's. O artigo sobraria, como em "o do meu pai o carro".
+? Por que today's lunch e ten minutes' walk levam 's, se tempo não é gente? || Expressões de tempo ganharam esse direito pelo uso: today's news, last night's game. Vale guardar como um grupo à parte.
+? Por que dizem company's ou city's? || Empresas e cidades são feitas de pessoas, e as duas formas circulam: the city's problems, the problems of the city. Com objetos simples, fique com of.
+! O dono respira? 's. É parte de uma coisa? Of.

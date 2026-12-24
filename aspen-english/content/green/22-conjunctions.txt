@@ -16,6 +16,9 @@ Use one of them, not both: "Because it was late, so I left" is wrong. || Só um:
 When the subject is the same, you can drop it after and/but: "She came in and sat down." || Mesmo sujeito: não precisa repetir.
 ? She opened the window {and} looked out. (and / but / so) || Só acrescenta. || and looked out.
 
+In a list, use commas, and put "and" before the last thing: "a hat, a scarf and gloves". || Em uma lista, vírgulas, e and só antes do último item. Muitos americanos põem vírgula também antes do and.
+? We need __. :: salt, oil and rice | salt and oil and rice | salt, oil, rice || And aparece uma vez só. || Vírgulas, e and antes do último: salt, oil and rice.
+
 ~form
 word | idea | example
 {and} | more | cold {and} wet
@@ -99,6 +102,26 @@ Say something you love and hate at the same time, with but, so and because.
 ? [Diga em inglês] Estava chovendo, então ficamos em casa. => It was raining, so we stayed home. | It was raining, so we stayed at home.
 ? [Corrija] Because she was late, so she took a taxi but lost anyway the train. => Because she was late, she took a taxi but missed the train anyway. | She was late, so she took a taxi but missed the train anyway.
 open: Explain a decision that changed your life: what you wanted, but couldn't; what happened, so what you did; and why, really.
+
+~covers
+ess 109A, bas 95A | juntar duas frases com and, but, or, so, because | t1 form
+ess 109B, bas 95B | and, but, or; o sujeito que cai; vírgulas em listas | t1 t4 t5 form w1 w2 x2
+ess 109C, bas 95C | so: o resultado | t2 form w3 x1
+ess 109D, bas 95D | because: a razão | t2 form w4 x1 x3 q2
+ess 109E, bas 95E | várias conjunções na mesma frase | q3
+
+~why
+Frases curtas contam fatos soltos. As conjunções contam a relação entre eles. And põe um ao lado do outro, but vira o rumo, or abre dois caminhos. So e because falam da mesma dupla, causa e efeito, cada uma de um lado.
+
+É por isso que so e because não aparecem juntas. Uma já fez o trabalho. Em português "porque estava tarde, então eu saí" até passa na conversa. Em inglês soa repetido.
+= cold and wet | somo coisas ou ações do mesmo tipo | Se o sujeito é igual, ele não se repete. | She waved {and} smiled. | Ela acenou e sorriu. | He came in {and} sat down.
+= small but strong, now or later | mostro contraste ou escolha | But contraria o que se esperava. Or oferece. | It's sunny {but} freezing. | Está sol, mas está um gelo. | Do you want tea {or} coffee?
+= it rained, so we left | conto primeiro a causa e depois o resultado | So olha para a frente. Costuma ter vírgula antes. | I was hungry, {so} I made a sandwich. | Eu estava com fome, então fiz um sanduíche. | The lift broke, {so} we walked.
+= we left because it rained | conto o que houve e explico a razão | Because olha para trás. Depois vem uma frase com pessoa e verbo. | I'm late {because} the bus broke down. | Estou atrasado porque o ônibus quebrou. | She laughed {because} he fell.
+? Por que I no like tea está errado, mesmo depois de but? || But só junta. Cada metade continua sendo uma frase inteira, com o do na negativa: but I don't like tea.
+? Quando uso because of? || Quando a razão é um nome: because of the cold. Com pessoa e verbo, só because: because it was cold.
+? Posso usar várias na mesma frase? || Pode, desde que cada uma faça o seu serviço: It was late and I was tired, so I went to bed.
+! Resultado: so. Razão: because. Uma das duas, nunca as duas.
 
 # g110 | A2 | when I arrive, when I arrived
 refs: ess 110; bas 96; int 24
@@ -198,6 +221,23 @@ What will you do as soon as you speak perfect English? Why not now?
 ? [Corrija] When the class will end, we go eat until the bus will come. => When the class ends, we'll go eat until the bus comes. | When the class ends, we'll eat until the bus comes.
 open: Tell the story of a promise that begins with "when": who made it, what had to happen first, and what happened when the moment finally came.
 
+~covers
+ess 110A, bas 96A | when no começo ou no meio, com vírgula | t1 t4 form w1 w3
+ess 110B, bas 96B | presente depois de when, before, after, while, until para falar do futuro | t2 t3 form w2 w4 x1 x2
+
+~why
+When não faz pergunta aqui. Ele monta um cenário, e a outra metade conta o que acontece nele. Só essa outra metade precisa mostrar o futuro. O will aparece uma vez, no resultado, e basta.
+
+O português também marca o cenário com uma forma especial: "quando eu chegar". Chegar ali não é o presente nem o futuro comum. O inglês não tem essa forma e usa o presente simples no lugar dela. Sempre que você pensar em "chegar, tiver, puder" depois de "quando", em inglês é presente.
+= when I'm tired, I sing | falo de um hábito | Presente nas duas metades. When vale por "toda vez que". | {When I drink} coffee, I don't sleep. | Quando eu tomo café, não durmo. | I get nervous {when I speak} in public.
+= when I arrive, I'll call you | falo do futuro | Presente no cenário, will no resultado. | {When I get} home, I'll cook. | Quando eu chegar em casa, vou cozinhar. | I'll tell her {when I see} her.
+= when I got home, she was sleeping | falo do passado | As duas metades vão para o passado. | {When I opened} the door, the cat ran out. | Quando abri a porta, o gato saiu correndo. | It was snowing {when we left}.
+= until it stops, as soon as I can, before you go | uso outra palavra de tempo para o futuro | A regra é a mesma para todas. | Wait {until the rain stops}. | Espere até a chuva parar. | Call me {as soon as you land}.
+? Por que When I will finish está errado? || O will apareceria duas vezes para o mesmo futuro. O cenário fica no presente: When I finish school, I'll travel.
+? Quando uso a vírgula? || Quando o cenário vem primeiro. A vírgula marca a pausa entre as duas partes. Na ordem contrária não há pausa nem vírgula.
+? When I arrive e if I arrive são iguais? || When afirma que vai acontecer. If deixa em dúvida.
+! Em português é "quando eu chegar"? Em inglês, presente.
+
 # g111 | A2 | if we go, if you see her
 refs: ess 111; bas 97; int 36
 pt: se + presente
@@ -295,6 +335,24 @@ What will you do if you lose your phone tomorrow? And your job? And your keys?
 ? [Diga em inglês] Se fizer sol amanhã, vamos ao lago. => If it's sunny tomorrow, we'll go to the lake. | If it's sunny tomorrow, let's go to the lake. | If it's sunny tomorrow, we're going to the lake. | We'll go to the lake if it's sunny tomorrow.
 ? [Corrija] If you will be tired, go to the bed and I finish it. => If you're tired, go to bed and I'll finish it. | If you get tired, go to bed and I'll finish it.
 open: You have two job offers in two countries. Follow each one: if I take this one, then... Continue the chain until the age of eighty.
+
+~covers
+ess 111A, bas 97A | if no começo ou no meio; a resposta só com if | t1 t2 t4 form w1 w2 q3
+ess 111B, bas 97B | presente depois de if para o futuro | t1 form w1 x1 x3 q1
+ess 111C, bas 97C | if comparado com when | t3 w4 q2
+
+~why
+If abre uma possibilidade: talvez sim, talvez não. A frase fica com duas partes, a condição e o que ela provoca. O futuro mora no resultado, e a condição fica no presente, igual às frases com when.
+
+O português mostra a dúvida com uma forma própria, "se chover, se eu tiver". Todas essas formas viram presente simples em inglês, e a dúvida fica por conta do if.
+= if it rains, we'll stay | digo o que vai acontecer se a condição acontecer | Presente na condição, will no resultado. | {If you hurry}, you'll catch the bus. | Se você correr, pega o ônibus. | We'll cancel {if it snows}.
+= if you see him, say hi | dou uma ordem ou um conselho para o caso | A outra metade pode ser uma ordem, can, should ou might. | {If you're cold}, take my jacket. | Se estiver com frio, pegue meu casaco. | {If you need} help, call me.
+= if I drink coffee, I don't sleep | falo de algo que acontece sempre | Aqui as duas metades ficam no presente. | {If you heat} snow, it melts. | Se você aquece a neve, ela derrete. | {If I eat} late, I feel sick.
+= if I see her, when I see her | escolho entre dúvida e certeza | If diz que talvez aconteça. When diz que só falta o momento. | {If} he calls, tell me. | Se ele ligar, me avise. | {When} he calls, tell me.
+? Por que If I will have time está errado? || O if já põe a cena no futuro. O will fica só no resultado: If I have time, I'll help you.
+? Por que When I'm late tonight, don't wait assusta quem ouve? || Você está anunciando que vai se atrasar. Se ainda não sabe, If I'm late.
+? Posso responder só com a parte do if? || Pode, e é muito comum: "Are you coming?" "If I can."
+! "Se eu tiver, se chover": if e presente. O will vai para o outro lado.
 
 # g112 | A2 | if I had a million dollars
 refs: ess 112; bas 98; int 36; int 37
@@ -394,6 +452,25 @@ If animals could vote, what would they change first?
 ? [Corrija] If I would have a dog, I will call him Total. => If I had a dog, I would call him Total. | If I had a dog, I'd call him Total.
 open: Redesign the world: if you made the rules, how would people work, learn, eat and love? What would go wrong?
 
+~covers
+ess 112A, bas 98A | if + passado, would e could no resultado | t1 t2 t4 form w1 w4 x1 x2
+ess 112B, bas 98B | if I were you, if I was you | t3 w2 x3 usuk
+ess 112C, bas 98C | possível e irreal comparados | form w3 q2
+
+~why
+O passado em inglês marca distância. Distância no tempo, yesterday I had a car, ou distância da realidade, if I had a car. Na segunda o carro não ficou para trás. Ele nunca existiu, e o verbo recua um passo para mostrar isso.
+
+O português faz a mesma coisa com "se eu tivesse". Had é o nosso "tivesse", e would é o nosso "-ria": If I had time, I would go. Se eu tivesse tempo, eu iria.
+draw: O passado se afasta do agora ou se afasta do real :: now ; dot -3 last year I had a car ; aim 3 if I had a car
+= if I had, I would | imagino algo que não é verdade agora | Passado na condição, would no resultado. | {If I had} a boat, I{'d} live on it. | Se eu tivesse um barco, moraria nele. | She{'d} laugh {if she knew}.
+= if I were you | dou um conselho me pondo no lugar do outro | Were vale para todas as pessoas nesta frase. É a sobra de uma forma antiga, só para o irreal. | {If I were you}, I'd wait. | Se eu fosse você, esperaria. | {If I were you}, I'd say no.
+= if I have, I'll / if I had, I'd | escolho entre o possível e o imaginado | Presente se pode acontecer, passado se é só imaginação. | If I {win}, I{'ll} call you. | Se eu ganhar, ligo para você. | If I {won}, I{'d} call you.
+= if we had a car, we could go | falo do que seria possível | Could no lugar de would: "poderíamos". | {If I spoke} Japanese, I {could} work there. | Se eu falasse japonês, poderia trabalhar lá. | We {could} ski if it snowed.
+? Por que If I would be rich está errado? || O would é do resultado. A condição já tem a sua marca de irreal, que é o passado: If I were rich.
+? If I have time e If I had time respondem diferente a um convite? || A primeira é um talvez. A segunda é um não gentil: eu iria, mas não tenho tempo.
+? If I was you está errado? || Na fala é comum em todo lugar. Em prova, entrevista e texto, prefira were.
+! "Se eu tivesse, eu faria": if I had, I would.
+
 # g113 | A2 | a person who, a thing that
 refs: ess 113; bas 99; int 90
 pt: que, a pessoa que faz
@@ -491,6 +568,25 @@ Define "friend", "boss" and "weekend" so that a child would laugh.
 ? [Diga em inglês] Eu preciso de alguém que fale alemão. => I need someone who speaks German. | I need somebody who speaks German. | I need someone who can speak German.
 ? [Corrija] A thief is a person what he steals things who aren't his. => A thief is a person who steals things that aren't his. | A thief is a person that steals things that aren't his.
 open: Describe five people from your life without names: "the one who..." Make us want to meet one of them.
+
+~covers
+ess 113A, bas 99A | duas frases em uma | t3 form w1
+ess 113B, bas 99B | who para pessoas | t1 form w1 x1 x2
+ess 113C, bas 99C | that para coisas ou pessoas | t1 t2 form w2
+ess 113D, bas 99D | which para coisas | t2 w3 q2
+
+~why
+Às vezes um adjetivo não basta para dizer qual pessoa. Aí se usa uma frase inteira como se fosse um adjetivo, colada depois do nome: the woman who lives upstairs. O who faz dois serviços: gruda a frase no nome e ocupa a cadeira do sujeito dentro dela.
+
+Por isso não cabe mais um she ali. A cadeira está ocupada.
+= the woman who called | a pessoa faz a ação | Who aponta para gente. That também serve, mais na fala. | I know a guy {who fixes} skis. | Conheço um cara que conserta esquis. | The people {who live} here are nice.
+= the machine that makes snow | a coisa faz a ação | That é o mais comum nos Estados Unidos. | This is the key {that opens} the box. | Esta é a chave que abre a caixa. | I need a jacket {that keeps} me warm.
+= a book which changed my life | quero um tom mais escrito | Which só para coisas. Com vírgula antes, ele traz uma informação extra. | It's a law {which protects} the lake. | É uma lei que protege o lago. | The cabin, {which is} old, needs a roof.
+= somebody who, everything that | o nome é uma palavra geral | Para gente, who. Para coisas, that. | Is there anyone {who speaks} Spanish? | Tem alguém que fala espanhol? | Everything {that happened} was funny.
+? Por que The man what sold está errado? || "O que" confunde. What quer dizer "a coisa que" e não cola em um nome. Para pessoa, who ou that.
+? Por que a woman which soa ofensivo? || Which é para coisas. Usado com gente, parece tratar a pessoa como objeto.
+? Por que I know a girl speaks five languages não se entende bem? || O português também não deixa o "que" cair aqui. Sem o who, a frase tem dois verbos brigando pela mesma girl.
+! O who já é o sujeito. Não ponha outro.
 
 # g114 | A2 | the people we met
 refs: ess 114; bas 100; int 91
@@ -590,3 +686,21 @@ What's the thing you want most and talk about least?
 ? [Diga em inglês] O livro que você me deu é ótimo. => The book you gave me is great. | The book that you gave me is great.
 ? [Corrija] The hotel that we stayed in it was cheap, but the people worked there were great. => The hotel we stayed in was cheap, but the people who worked there were great. | The hotel that we stayed in was cheap, but the people who worked there were great. | The hotel we stayed in was cheap, but the people that worked there were great.
 open: Close this level with a speech: the people you've met in English, the mistakes you've made, the words you love and the things you still want to be able to say.
+
+~covers
+ess 114A, bas 100A | tirar who e that quando há outro sujeito | t1 t3 form w1 x3
+ess 114B, bas 100B | a preposição no fim; where | t4 form w2 w3 x1 x2
+ess 114C, bas 100C | quando who e that são obrigatórios | t2 form w4
+
+~why
+Olhe para o que vem logo depois do nome. Em the man I saw, vem outra pessoa, I. Isso já avisa que começou uma nova frase, e o that pode sumir. Em the man who called, vem um verbo. Se o who sumir, o ouvinte pensa que the man called é a frase toda.
+
+O português nunca tira o "que", e por isso the people we met parece faltar alguma coisa. Não falta. É assim que se fala.
+= the man I saw, the dress she's wearing | depois do nome vem outra pessoa fazendo a ação | O that é opcional, e quase sempre cai na fala. | The soup {you made} was great. | A sopa que você fez estava ótima. | I lost the gloves {I bought}.
+= the house I live in, the friends I travel with | o verbo tem uma preposição | Ela fica no fim, no lugar de sempre. | Who's the guy {you were talking to}? | Quem é o cara com quem você estava conversando? | That's the job {I dream about}.
+= the hotel where we stayed | falo de um lugar | Where já vale por "em que". A preposição não aparece. | This is the street {where I grew up}. | Esta é a rua onde eu cresci. | Is there a place {where we can talk}?
+= the man who called | depois do nome vem o verbo | Who ou that é obrigatório, porque é o sujeito. | The girl {who won} is from Peru. | A garota que ganhou é do Peru. | The dog {that bit} me ran away.
+? Por que the photo I told you about it está errado? || O it é a própria foto, que já foi dita na frente. Uma vez basta: the photo I told you about.
+? Por que with who I work não funciona? || Ou a preposição vai para o fim, the people I work with, ou a frase fica muito formal, com whom: the people with whom I work.
+? Como decido na hora? || Pergunte o que vem depois do nome. Uma pessoa: pode tirar. Um verbo: não pode.
+! Nome + pessoa: that cai. Nome + verbo: who fica.

@@ -99,6 +99,24 @@ Would you rather speak all languages or play all instruments?
 ? [Corrija] He rather to die that say sorry. => He'd rather die than say sorry. | He would rather die than say sorry.
 open: You can have only one: a quiet life or a famous one, a good memory or a good heart, a lot of time or a lot of money. Say which you'd rather have and convince someone who disagrees.
 
+~covers
+bas 33A | I'd rather + verbo: afirmativa, negativa e pergunta | t1 t2 t4 form w1 w2 w4
+bas 33B | I'd rather do comparado com I'd prefer to do | x1 q1
+bas 33C | rather...than | t3 form w3 x3
+
+~why
+Rather guarda um sentido antigo, "mais cedo, antes". I'd rather stay é "eu antes ficaria", como quem escolhe a primeira porta. O 'd é would, e quem segue would é o verbo puro, sem to.
+
+A expressão fala da vontade nesta situação, agora. Para gostos de sempre, prefer: I prefer tea.
+= I'd rather stay | digo o que escolheria agora | Soa mais leve do que I want, porque mostra uma preferência e não uma exigência. | {I'd rather walk}. | Prefiro ir a pé. | She{'d rather eat} at home.
+= I'd rather not | recuso com educação | O not vai antes do verbo, ou fecha a frase. | {I'd rather not} say. | Prefiro não dizer. | We{'d rather not wait} outside.
+= I'd rather read than watch TV | comparo duas opções | Than liga as duas, e os dois verbos ficam na forma simples. | I'd {rather cook than} clean. | Prefiro cozinhar a limpar. | He'd {rather lose than} cheat.
+= would you rather...? | ofereço uma escolha | O would vai para a frente, como em toda pergunta. | {Would you rather} drive? | Você prefere dirigir? | {Would you rather} sit here or outside?
+? Por que I'd rather to stay está errado, se I'd prefer to stay está certo? || Rather é um advérbio encaixado no would, e o verbo depende do would. Prefer é um verbo comum, e verbo comum pede to.
+? Por que I'd rather don't answer não existe? || Não há do depois de would. O not basta: I'd rather not answer.
+? Por que I rather tea está incompleto? || Faltam o would e um verbo. I'd rather have tea.
+! I'd rather + verbo puro. I'd prefer + to.
+
 # g116 | A1 | Come in! Don't worry! Let's go!
 refs: bas 34; int 35
 pt: ordens, pedidos e convites
@@ -195,3 +213,21 @@ What orders did you hear every day as a child? Which ones will you give?
 ? [Diga em inglês] Não vamos esperar mais. => Let's not wait anymore. | Let's not wait any longer.
 ? [Corrija] To be careful! Not jump! => Be careful! Don't jump! | Be careful. Don't jump.
 open: You have one minute of silence on every phone in the world. Tell people what to do, what not to do and what we should do together.
+
+~covers
+bas 34A | ordens, desejos e ofertas com o verbo simples | t1 t4 form w1 w2 q3
+bas 34B | don't | t2 form w3 x2
+bas 34C | let's e let's not | t3 form w4 x1 x3
+
+~why
+Numa ordem não há dúvida sobre quem deve agir: você. O inglês, que nunca deixa faltar o sujeito, aqui dispensa. É o único lugar em que a frase começa pelo verbo puro.
+
+O português tem formas para tu, você e vocês, e muda de novo na negativa. O inglês tem uma para todos. O que muda é o tom, e nele o please, a voz e uma pergunta fazem diferença.
+= wait here, turn left, be careful | dou uma ordem, uma instrução ou um conselho | O verbo na forma simples, incluindo be. | {Turn} left at the bank. | Vire à esquerda no banco. | {Be} nice to her.
+= have fun, sleep well, have a cookie | desejo algo bom ou ofereço | A forma é de ordem, e o sentido é de carinho. | {Have} a good trip! | Boa viagem! | {Take} another slice!
+= don't run, don't be late | peço para não fazer | Don't vale para tudo, até com be. | {Don't worry}. | Não se preocupe. | {Don't be} silly.
+= let's go, let's not wait | proponho algo que me inclui | Let's é let us, "deixe-nos". Já traz a ideia de "vamos". | {Let's eat} outside. | Vamos comer lá fora. | {Let's not} talk about it.
+? Por que Not touch that! está errado? || O not não anda sem auxiliar, e nas ordens o auxiliar é do: Don't touch that!
+? Por que Let's to dance está errado? || Let pede o verbo puro. O mesmo vale para let me go, let him try.
+? Wait here! soa grosseiro? || Depende da situação. Em uma instrução é neutro. Para pedir um favor, use Could you wait here? ou acrescente please.
+! Você: o verbo puro. Nós: let's. Não: don't.

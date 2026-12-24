@@ -96,6 +96,25 @@ What are "those days" for you? What was better? What is better these days?
 ? "It's my birthday." "Really? {That's|That is} great!" (pointing at the news)
 open: Show a visitor your workplace, school or neighborhood: what's this, what are those, who is that, and what happened in this place.
 
+~covers
+ess 73A, bas 72A | this, these perto; that, those longe | t1 form w1 w2 x1 x2
+ess 73B, bas 72B | com nome ou sem nome | t2
+ess 73C, bas 72C | that para o que aconteceu ou o que alguém disse | t4 w4 x3
+ess 73D, bas 72D | this is ao telefone e nas apresentações | t3 w3 usuk
+
+~why
+O inglês mede só duas distâncias: ao alcance da mão ou fora dela. O português tem três no papel (este, esse, aquele), e na conversa também acaba usando duas.
+
+A distância não precisa ser física. O que você está dizendo ou segurando é this. O que o outro acabou de dizer já saiu das suas mãos e virou that. É por isso que a resposta a uma boa notícia é That's great!
+= this, these | a coisa está perto de mim | This para uma, these para várias. | {These} boots hurt. | Estas botas machucam. | Is {this} your seat?
+= that, those | a coisa está longe de mim | That para uma, those para várias. | Who's {that} guy over there? | Quem é aquele cara ali? | {Those} mountains are in Canada.
+= this is Dev | apresento alguém ou digo quem fala ao telefone | A pessoa está do meu lado, ou sou eu mesmo. O português diz "aqui é o Dev". | Lucia, {this is} my brother. | Lucia, este é meu irmão. | Hi, {this is} Maya from the front desk.
+= that's great, that was fun | comento o que alguém disse ou o que acabou de acontecer | O fato já passou ou veio da outra pessoa. | "I got the job!" "{That's} wonderful!" | "Consegui o emprego!" "Que maravilha!" | {That was} a good movie.
+? Por que This boots está errado? || This é singular. O inglês quase não combina palavras em número, e esta é uma das poucas exceções: this boot, these boots.
+? Por que não respondo This is wonderful! quando alguém me dá uma notícia? || This puxaria a notícia para o seu lado, como se ela fosse sua. Funciona quando você mesmo está vivendo a coisa: provou o bolo e diz This is wonderful!
+? Por que se confunde this com these ao ouvir? || A vogal de this é curta e relaxada. A de these é longa e tensa, e o s dela vibra como z.
+! Está comigo? This, these. Está lá ou veio do outro? That, those.
+
 # g074 | A2 | one, ones
 refs: ess 74; bas 73
 pt: um, uns, para não repetir
@@ -193,6 +212,23 @@ Describe two of your jackets, friends or teachers. "The first one..., the other 
 ? [Diga em inglês] Quais você quer? Os que estão na mesa. => Which ones do you want? The ones on the table. | Which ones do you want? The ones that are on the table.
 ? [Corrija] I don't like this picture. I prefer that ones with the boat. => I don't like this picture. I prefer that one with the boat. | I don't like this picture. I prefer the one with the boat.
 open: Compare three things you use every day, an old one and a new one. Which ones would you save in a fire, and why?
+
+~covers
+ess 74A, bas 73A | one no lugar de a + nome | t1 w1 x2
+ess 74B, bas 73B | one e ones com adjetivo, which e this | t2 t3 form w2 w3 x1 x3
+
+~why
+O português deixa o adjetivo sozinho: "quero o vermelho". O adjetivo inglês não se sustenta sem um nome ao lado. Se você não quer repetir boot, precisa pôr alguma coisa no lugar, e essa coisa é one.
+
+One vale por "a boot", e ones vale por "boots". São substitutos, como it, com uma diferença: it retoma a mesma coisa, e one retoma o mesmo tipo de coisa.
+= I need one | quero uma coisa daquele tipo, qualquer uma | Vale por a mais o nome. | I don't have a pen. Do you have {one}? | Não tenho caneta. Você tem uma? | There's a pharmacy on Main and {one} near the school.
+= the red one, the black ones | uso um adjetivo sem repetir o nome | One segura o adjetivo no singular, ones no plural. | I like the green boots, not {the black ones}. | Gosto das botas verdes, não das pretas. | Give me {a bigger one}.
+= which one?, this one | aponto ou peço para apontar | Com these e those o ones costuma cair, porque o plural já está claro. | {Which one} is yours? | Qual é o seu? | I'll take {this one}.
+= the one on the left, the one with the cat | explico qual é | O the define, one ocupa o lugar do nome e o resto descreve. | {The one on the left} is broken. | O da esquerda está quebrado. | I want {the one you're wearing}.
+? Por que Do you have it? não serve quando peço uma caneta? || It seria uma caneta específica, a mesma de que falamos. Você quer uma caneta qualquer: Do you have one?
+? Por que não digo I prefer the white? || Falta o nome para o adjetivo descrever. The white one. A exceção são pessoas em geral, como the rich e the poor.
+? Por que não uso one para arroz ou leite? || One quer dizer um, e arroz não se conta. Repita o nome ou deixe só o tipo: White rice or brown?
+! O adjetivo ficou sem nome? Ponha one ou ones.
 
 # g075 | A2 | some, any
 refs: ess 75; bas 74; int 83
@@ -295,6 +331,25 @@ What don't you have any patience for?
 ? It's easy. {Any} child can do it. (some / any)
 open: Your house has no power for three days. Say what you have, what you don't have, what you'd ask your neighbors for and what you'd offer them.
 
+~covers
+ess 75A, bas 74A | some na afirmativa, any na negativa | t1 t2 form w1 w2 x1
+ess 75B, bas 74B | any nas perguntas; some em ofertas e pedidos | t3 form w3 w4 x2
+ess 75C, bas 74C | some e any sem o nome | q3
+ess 75D, bas 74D | something, somebody, anything, anybody | q1 x3
+
+~why
+Some fala de uma quantidade que existe, sem dizer quanto. Any fala de uma quantidade em aberto: pode ser qualquer uma, até zero. Por isso some anda com as afirmações, onde a coisa está lá, e any anda com as negativas e as dúvidas, onde talvez não haja nada.
+
+Essa ideia explica as exceções. Quem oferece café já tem o café e espera um sim, então diz some. Quem diz Come any day abre todos os dias de uma vez.
+= I have some money | a coisa existe, e não digo quanto | Vale para o que se conta no plural e para o que não se conta. | There are {some} messages for you. | Tem uns recados para você. | We bought {some} cheese.
+= I don't have any money | a quantidade é zero | O not nega, e any varre tudo: nem um pouco, nem um. | We don't have {any} towels. | Não temos nenhuma toalha. | I didn't see {any} snow.
+= do you have any...? | pergunto sem saber a resposta | Any deixa a porta aberta para sim e para não. | Do you have {any} questions? | Você tem alguma pergunta? | Are there {any} seats left?
+= would you like some...?, can I have some...? | ofereço ou peço, e espero um sim | A coisa está ali. Any pareceria duvidar da própria oferta. | Would you like {some} soup? | Quer sopa? | Can I have {some} water, please?
+? Por que I didn't see somebody soa errado? || Seguem o mesmo par: somebody e something na afirmativa, anybody e anything na negativa e nas dúvidas. I didn't see anybody.
+? Por que Take any seat tem any, se é afirmativa? || Porque nenhuma cadeira foi escolhida. Qualquer uma serve, e any é a palavra do "qualquer".
+? Posso usar os dois sozinhos? || Pode, quando o nome já foi dito: I made coffee. Do you want some? No, thanks, I don't want any.
+! A coisa existe? Some. Está em aberto ou é zero? Any.
+
 # g076 | A2 | not any, no, none
 refs: ess 76; bas 75; int 84
 pt: nenhum
@@ -391,6 +446,24 @@ What do you have none of, and don't miss?
 ? [Diga em inglês] Nenhum de nós sabia. => None of us knew.
 ? [Corrija] I didn't get no answer, so I have none choice. => I didn't get any answer, so I have no choice. | I got no answer, so I have no choice. | I didn't get an answer, so I have no choice.
 open: Describe the worst vacation, party or exam in history: what there wasn't, what nobody had, how many people enjoyed it.
+
+~covers
+ess 76A, bas 75A | not any e no + nome | t1 t2 form w1 w2 x1
+ess 76B, bas 75B | no com nome, none sozinho | t3 form w1 w3 x2 x3
+ess 76C, bas 75C | none e no one | t4 w3 w4
+
+~why
+"Não tem nenhum" usa duas negativas, e em português elas se ajudam. O inglês padrão faz a negativa uma vez e escolhe onde pôr: ou no verbo, there isn't any heat, ou na coisa, there's no heat. O sentido é o mesmo. A segunda forma soa um pouco mais definitiva.
+
+None é o no que ficou sem o nome. Ele responde a "quanto?" e "quantos?".
+= there's no heat | nego a coisa e deixo o verbo afirmativo | No fica colado no nome, sem a nem any. É curto, bom para avisos e reclamações. | I have {no idea}. | Não faço ideia. | There were {no seats} left.
+= there isn't any heat | nego o verbo | É a forma mais neutra na conversa. | There {isn't any} hot water. | Não tem água quente. | We {don't have any} plans.
+= none | respondo quanto ou quantos, sem repetir o nome | Vale por "no" e a coisa, juntos. | "How many are left?" "{None}." | "Quantos sobraram?" "Nenhum." | I looked for tickets, but there were {none}.
+= no one, nobody | respondo quem | No one é "nenhuma pessoa". Ele responde a who, e none responde a how many. | "Who called?" "{No one}." | "Quem ligou?" "Ninguém." | {Nobody} knows.
+? Por que I have none money está errado? || None já engoliu o nome. Com o nome presente, o cabide é no: no money.
+? Por que duas negativas na música, como I can't get no...? || Vários dialetos do inglês somam negativas, como o português. É um inglês vivo e com regras próprias. Num currículo ou numa prova, uma só.
+? No sozinho responde How many? || Não. No responde sim ou não. Para quantidade, None.
+! Já neguei no verbo? Any. Não neguei? No e o nome, ou none sozinho.
 
 # g077 | A2 | anybody, nobody, nothing
 refs: ess 77; bas 76; int 84
@@ -491,6 +564,25 @@ Is there anything you've never told anybody? Talk about why people keep secrets,
 ? It was dark, and I couldn't see {anything}. (thing)
 open: Tell a ghost story in which nobody sees anything, but everybody hears something.
 
+~covers
+ess 77A, bas 76A | nobody, no one, nothing e not anybody, not anything | t1 t2 form
+ess 77B, bas 76B | as duas maneiras de dizer o mesmo | t2 w2 w3
+ess 77C, bas 76C | nobody e nothing no começo da frase ou sozinhos | t3 w1 w4 x3
+ess 77D, bas 76D | uma negativa só | t1 x1 x2 q1
+
+~why
+Nobody e nothing já trazem o não dentro delas. Se elas aparecem, o verbo fica positivo: Nobody knows. É a diferença mais importante para quem fala português, porque "ninguém não sabe" soa estranho, mas "não sei nada" soa perfeito.
+
+No começo da frase não há escolha, porque o not ainda não apareceu para apoiar anybody. Anybody sozinho na frente quer dizer "qualquer um", o contrário de ninguém.
+= nobody came, nothing happened | a frase começa com "ninguém" ou "nada" | A negativa está no sujeito, e o verbo fica positivo e no singular. | {Nobody} lives there. | Ninguém mora lá. | {Nothing} works today.
+= I didn't see anybody | já há um not no verbo | O not nega, e a palavra seguinte passa para a família do any. É a forma mais comum. | I didn't tell {anybody}. | Não contei para ninguém. | She doesn't eat {anything} spicy.
+= I saw nobody, there's nothing to eat | deixo o verbo positivo e a negativa no fim | Diz o mesmo com mais peso, um pouco dramático. | There's {nothing} to do here. | Não há nada para fazer aqui. | I have {nobody} to call.
+= "Nobody." "Nothing." | respondo com uma palavra | Sozinhas elas bastam. | "Who's there?" "{Nobody}." | "Quem está aí?" "Ninguém." | "What did he say?" "{Nothing}."
+? Por que I don't know nothing está errado? || São duas negativas para um não. I don't know anything ou I know nothing.
+? Por que Anybody knows não quer dizer "ninguém sabe"? || Any é "qualquer". Anybody knows diria que qualquer pessoa sabe. Para zero pessoas no começo da frase, nobody.
+? Por que Nobody forgot their coat, com their? || Nobody é singular para o verbo e não tem sexo definido. O inglês usa they e their para retomar.
+! Começo da frase? Nobody, nothing. Já tem not? Anybody, anything.
+
 # g078 | A2 | somebody, anything, nowhere
 refs: ess 78; bas 77; int 83; int 84
 pt: alguém, algo, algum lugar
@@ -588,6 +680,25 @@ Is there anything that everybody loves? Try to find one thing.
 ? [Diga em inglês] Você viu alguém interessante na festa? => Did you see anybody interesting at the party? | Did you see anyone interesting at the party?
 ? [Corrija] There isn't nothing to do anywhere cold. Let's go in a warm somewhere. => There isn't anything to do anywhere cold. Let's go somewhere warm. | There's nothing to do anywhere cold. Let's go somewhere warm.
 open: You wake up in a place you've never seen. Describe it: is there anybody there? Is there anything to eat? Where can you go? What do you do first?
+
+~covers
+ess 78A, bas 77A | somebody, something, somewhere | t1 form w1
+ess 78B, bas 77B | a família inteira: some-, any-, no- com pessoas, coisas e lugares | t1 t2 form w1 w2
+ess 78C, bas 77C | something + adjetivo | t3 w3
+ess 78D, bas 77D | something to eat, nowhere to go | t4 w4
+
+~why
+São doze palavras montadas com sete peças. A primeira metade é some, any ou no, e segue as regras que você já conhece. A segunda diz do que se fala: body ou one para gente, thing para coisa, where para lugar.
+
+Por isso não vale decorar a lista. Escolha a primeira metade pela frase (existe, está em aberto, é zero) e a segunda pelo assunto.
+= somebody, something, somewhere | existe, e não digo quem, o que ou onde | A afirmativa pede some. | {Somebody} left a scarf here. | Alguém deixou um cachecol aqui. | They live {somewhere} near the lake.
+= anybody, anything, anywhere | nego ou pergunto | O mesmo any de sempre: em aberto ou zero. | Did {anybody} call? | Alguém ligou? | I can't find my hat {anywhere}.
+= something hot, nobody interesting | acrescento um adjetivo | O adjetivo vai depois. O lugar da frente já está ocupado pela primeira metade da palavra. | I need {something warm}. | Preciso de algo quente. | Let's go {somewhere quiet}.
+= something to eat, nowhere to sit | digo para que serve | O to aponta a utilidade, como em time to go. | Do you have {anything to read}? | Você tem alguma coisa para ler? | There's {nowhere to park}.
+? Por que I'm not going to nowhere está errado? || Já há um not, então anywhere. E where já significa "a algum lugar", o que dispensa o to: I'm not going anywhere.
+? Somebody ou someone? || São iguais. Someone aparece mais na escrita, somebody mais na fala.
+? Por que Somebody's coming tem is, no singular? || Some aqui é "algum". Alguém é uma pessoa só, mesmo que a gente não saiba quem.
+! Existe, está em aberto ou é zero? Pessoa, coisa ou lugar? Junte as duas metades.
 
 # g079 | A2 | every, all
 refs: ess 79; bas 78; int 88; int 89
@@ -687,6 +798,24 @@ What did you do all day last Sunday? What do you do every Sunday?
 ? Every seat {was} taken. (be, past)
 open: Describe your generation: what does everybody have, what does everybody want, what do they do every day and what makes every one of them different?
 
+~covers
+ess 79A, bas 78A | every + singular, comparado com all + plural | t1 t2 form w1 w2
+ess 79B, bas 78B | every day e all day | t3 w3 x1
+ess 79C, bas 78C | everybody, everything, everywhere com verbo no singular | t4 form w4 x2 x3
+
+~why
+Every passa por cada item da fila, um de cada vez: esta bota, a próxima, a próxima. Como olha para um só por vez, ele pede singular: every boot has a number. All pega o grupo de uma vez, como quem abraça a prateleira inteira, e por isso pede plural.
+
+O português usa "todo" para os dois e ainda para "o dia todo". O inglês separa: every day conta os dias, all day enche um dia do começo ao fim.
+= every boot, every guest | olho um por um, sem deixar nenhum de fora | Nome no singular e verbo no singular. | {Every room has} a heater. | Todo quarto tem aquecedor. | I call home {every Sunday}.
+= all guests, all the boots | pego o grupo inteiro de uma vez | Nome no plural. O the entra quando o grupo é conhecido. | {All the seats} are taken. | Todos os lugares estão ocupados. | {All dogs} need exercise.
+= all day, all night | digo que algo dura o período inteiro | Uma linha contínua, de ponta a ponta. | It snowed {all day}. | Nevou o dia todo. | We talked {all night}.
+= everybody, everything, everywhere | falo de todas as pessoas, coisas ou lugares, sem nome depois | Trazem o every dentro, e por isso o verbo é singular. | {Everybody is} here. | Todo mundo está aqui. | I looked {everywhere}.
+? Por que Everybody are happy está errado, se são muitas pessoas? || O every olha uma por uma, e o verbo concorda com essa uma. "Todo mundo está" é singular pelo mesmo motivo.
+? Por que All was closed soa como um livro antigo? || All sozinho, com o sentido de "tudo", saiu da conversa. Hoje se diz everything was closed.
+? Qual é a diferença entre every day e everyday? || Every day, separado, responde "com que frequência?". Everyday, junto, é adjetivo e quer dizer "comum": everyday shoes.
+! Um por um? Every e singular. O grupo todo? All e plural.
+
 # g080 | A2 | all, most, some, none of them
 refs: ess 80; bas 79; int 86
 pt: a maioria, alguns de nós
@@ -785,6 +914,24 @@ What do most Brazilians think about snow? And most Americans about Brazil?
 ? [Corrija] Most of students like all the holidays, but some them work. => Most students like holidays, but some of them work. | Most students like the holidays, but some of them work. | Most students like all the holidays, but some of them work.
 open: Describe your town, school or company as statistics and stories: what all, most, some and none of the people do. Then talk about one person who doesn't fit.
 
+~covers
+ess 80A, bas 79A | em geral e o grupo definido | t1 t2 form w1 w2 q1
+ess 80B, bas 79B | most e most of, some e some of, none of | t1 t2 form x1 x2
+ess 80C, bas 79C | most of them, none of us, some of it | t3 form w3 x3
+
+~why
+Imagine uma pizza. "Most people" fala da humanidade, sem pizza na mesa. "Most of the people here" corta um grupo que está à vista, e o of é a faca: ele separa uma parte de um todo que os dois conhecem.
+
+Por isso o of precisa de alguma coisa definida depois dele: the, my, these, ou um pronome, que é definido por natureza.
+= most people, some dogs | falo em geral, sem um grupo definido | Sem of e sem the. O nome vem direto. | {Most people} like snow. | A maioria das pessoas gosta de neve. | {Some days} are longer.
+= most of my friends, some of the rooms | falo de parte de um grupo que os dois conhecem | O of corta, e depois dele vem the, my ou these. | {Most of my friends} live here. | A maioria dos meus amigos mora aqui. | {Some of these} are broken.
+= all of us, none of them | o grupo é um pronome | O pronome já é definido, então o of é obrigatório. | {None of us} slept. | Nenhum de nós dormiu. | I read {some of it}.
+= all the people, all of the people | uso all com um grupo definido | Só all, both e half deixam o of cair antes de the e my. | {All the lights} went out. | Todas as luzes se apagaram. | {All of the shops} are closed.
+? Por que Most of people está errado? || O of prometeu um grupo definido, e people sozinho é a humanidade. Tire o of, most people, ou defina: most of the people here.
+? Por que The most of them não existe? || The most é superlativo: the most expensive. Para "a maioria", só most.
+? None of them is ou are? || As duas. Is olha para zero pessoa, are olha para o grupo. Na conversa, are ganha.
+! Há the, my ou pronome depois? Então of. Não há? Sem of.
+
 # g081 | A2 | both, either, neither
 refs: ess 81; bas 80; int 87
 pt: os dois, um ou outro, nenhum dos dois
@@ -881,6 +1028,25 @@ Coffee or tea, city or country, book or movie? Say why, or say why you want both
 ? [Corrija] Both of the hotels was full, and I didn't like neither. => Both of the hotels were full, and I didn't like either. | Both of the hotels were full, and I didn't like either of them.
 ? {Both} of us {are} tired. Let's stop. (two) (be)
 open: Two friends tell you opposite versions of the same story. Tell us what both of them say, what neither of them admits and which side you're on.
+
+~covers
+ess 81A, bas 80A | both, either e neither para dois | t1 t2 t3 w1 w2 w3
+ess 81B, bas 80B | both + plural, either e neither + singular | form w1 w2 w3
+ess 81C, bas 80C | both of, either of, neither of | t1 t4 x2
+ess 81D, bas 80D | both of them, neither of us | t1 t4 x1 x3
+
+~why
+O inglês tem palavras especiais para o número dois. Com três ou mais ele diz all, any e none. Com dois, os mesmos lugares são ocupados por both, either e neither. Se você ouvir either way, já sabe que existem só dois caminhos.
+
+Both junta os dois e pede plural. Either e neither pegam um de cada vez, este ou aquele, e pedem singular.
+= both | os dois, sem exceção | Vale por "os dois" ou "ambos", sem o the na frente. | {Both rooms} are free. | Os dois quartos estão livres. | We {both} laughed.
+= either | um ou outro, tanto faz | A escolha está aberta entre dois. | You can take {either bus}. | Você pode pegar qualquer um dos dois ônibus. | {Either day} works for me.
+= neither | nenhum dos dois | O n da frente é a negativa, então o verbo fica positivo. | {Neither bus} stops here. | Nenhum dos dois ônibus para aqui. | "Tea or coffee?" "{Neither}, thanks."
+= I don't like either of them | já há um not na frase | O not nega, e a palavra perde o n. É o mesmo par de nobody e not anybody. | I {don't know either} of them. | Não conheço nenhum dos dois. | We {didn't try either} restaurant.
+? Por que None of my parents está errado? || Pais são dois, e para dois a palavra é neither: Neither of my parents speaks English.
+? Por que Both of us doesn't smoke está errado? || Negar os dois juntos é trabalho de neither: Neither of us smokes.
+? Por que não digo The two are good? || Dá para entender, mas soa contado nos dedos. O inglês tem a palavra pronta: Both are good.
+! São dois? Os dois: both. Um deles: either. Nenhum: neither.
 
 # g082 | A2 | much, many, a lot of
 refs: ess 82; bas 81; int 85
@@ -981,6 +1147,24 @@ What do people in the US have a lot of? What don't they have much of?
 ? We don't have {many} chairs. (much / many)
 open: Explain the cost of living in two places you know: how much people earn, how many hours they work, how much things cost, and where life is better.
 
+~covers
+ess 82A, bas 81A | much com o que não se conta, many com o que se conta, a lot of com os dois | t1 t2 form w1 w2
+ess 82B, bas 81B | much quase não aparece em afirmativas | t2 w2 q1
+ess 82C, bas 81C | much e a lot sem o nome | t3 w3 x2
+
+~why
+"Muito" em português serve para tudo. O inglês pergunta primeiro se a coisa se conta. Many conta unidades: many people. Much mede uma massa: much time. A lot of não faz a pergunta, serve para as duas, e por isso é o que mais se ouve.
+
+Há um detalhe de registro. Em afirmativas, much soa como discurso de formatura. I drink much coffee ninguém diz.
+= how much money?, how many people? | pergunto a quantidade | A escolha entre os dois já diz se a coisa se conta. | {How many} hours did you sleep? | Quantas horas você dormiu? | {How much} snow is there?
+= a lot of friends, a lot of snow | afirmo que é muito | Funciona com qualquer nome, e a frase soa natural. | She has {a lot of} patience. | Ela tem muita paciência. | There are {a lot of} deer here.
+= a lot, much, sem nome | digo que faço algo muito ou pouco | O of só existe para segurar um nome. Sem nome, ele cai. A expressão vai no fim da frase. | I miss you {a lot}. | Sinto muito a sua falta. | He doesn't talk {much}.
+= too much, so many, very cold | passo do limite ou mostro espanto | Too é mais do que devia, so é muito mesmo, e very só anda com adjetivos. | That's {too much} salt. | É sal demais. | I have {so many} questions!
+? Por que I have much friends está errado? || São dois problemas: friends se conta, então seria many. E numa afirmativa a escolha natural é a lot of friends.
+? Por que I like very much this song está fora de ordem? || O inglês não separa o verbo do que se gosta. Primeiro this song, depois a intensidade: I like this song very much, ou a lot.
+? Por que There is a lot people está errado? || Com nome depois, a lot precisa do of. E people é plural: There are a lot of people.
+! Conta-se? Many. Não se conta? Much. Na dúvida, e nas afirmativas, a lot of.
+
 # g083 | A2 | a little, a few, little, few
 refs: ess 83; bas 82; int 85
 pt: um pouco, alguns, pouco, poucos
@@ -1076,3 +1260,22 @@ Describe your neighborhood at five in the morning: who is there, how much noise,
 ? [Diga em inglês] Só preciso de um pouco de ajuda. => I just need a little help. | I only need a little help. | I just need a little bit of help. | I need just a little help.
 ? [Corrija] There's a few milk and very little eggs. => There's a little milk and very few eggs.
 open: Tell us about a time when you had very little (time, money, information or hope) and a few people or things made the difference.
+
+~covers
+ess 83A, bas 82A | little com o que não se conta, few com o que se conta | t1 form
+ess 83B, bas 82B | a little e a few: um pouco, alguns | t1 t3 w1
+ess 83C, bas 82C | little e few sem a: quase nada | t2 t4 w2 w3 x2
+ess 83D, bas 82D | a ideia positiva e a negativa | t3 form q1
+
+~why
+Tudo está no a. A few conta para cima a partir do zero: tenho alguns, já é alguma coisa. Few conta para baixo a partir do que seria normal: tenho poucos, falta gente. É o copo meio cheio e o copo meio vazio.
+
+O português faz a mesma diferença com outras palavras: "tenho alguns amigos aqui" consola, "tenho poucos amigos aqui" lamenta.
+= a little time, a few friends | existe um tanto, e isso basta | O a põe a frase no lado positivo. | I speak {a little} Spanish. | Falo um pouco de espanhol. | We have {a few} minutes.
+= little time, few friends | falta, é quase nada | Sem o a, o que se nota é a ausência. Soa mais escrito. | {Few} guests know this trail. | Poucos hóspedes conhecem esta trilha. | There was {little} hope.
+= very little, not many | digo na conversa que é pouco | O very ou o not deixam claro o lado negativo, que o little sozinho pode esconder. | He eats {very little}. | Ele come muito pouco. | There are{n't many} seats left.
+= quite a few | é bastante gente ou bastante coisa | A expressão usa o jeito inglês de dizer pouco para dizer muito. | We had {quite a few} calls. | Recebemos bastantes ligações. | {Quite a few} people came.
+? Por que I have little time e I have a little time mudam a resposta de um convite? || A primeira é um não educado: estou sem tempo. A segunda é um sim com limite: posso, mas rapidinho.
+? Por que I have a few money está errado? || Few conta unidades. Money é massa e pede little: a little money.
+? Por que Give me little minutes não funciona? || Minutos se contam, então few. E você quer alguns, então com a: Give me a few minutes.
+! Conta-se? Few. Não se conta? Little. Quer dizer "algum"? Ponha o a.
