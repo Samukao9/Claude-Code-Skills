@@ -109,6 +109,23 @@ What would your grandparents do on Sunday afternoons? Tell it with would.
 ? [Corrija] I was almost calling you, because I felt your lack. => I was about to call you, because I missed you. | I almost called you, because I missed you. | I was just about to call you, because I missed you. | I nearly called you, because I missed you.
 open: Call somebody whom you've lost sight of. Say what you've been meaning to say, let them answer, and leave the door open when you hang up.
 
+~why
+O tempo de um verbo diz quando. Aqui ele diz também o que se sente. I've been meaning to call desenha uma linha que vem de longe e chega até agora, e essa linha comprida é a própria culpa: quis durante semanas e não liguei.
+
+O truque se repete na unidade toda. Uma forma feita para medir tempo passa a medir distância. Would leva a lembrança para longe e a amacia. I was hoping afasta o pedido, e o outro pode dizer não. O português faz isso em "eu queria te pedir", que é passado e fala de agora.
+draw: A intenção vem de longe e chega até agora :: wave -5 0 I've been meaning to call ; now
+= I've been meaning to call | confesso que fui adiando | Perfeito contínuo: a intenção vem de longe e continua. | I've {been meaning to} write. | Faz tempo que quero escrever. | I've {been meaning to} tell you.
+= I was about to leave | a ação parou um passo antes | Passado de be + about to + verbo. | I {was about to} call you. | Eu estava a ponto de ligar para você. | We {were about to} eat.
+= he's always losing things | um hábito me irrita ou me encanta | Always com o contínuo exagera de propósito. | He's {always losing} his keys. | Ele vive perdendo as chaves. | She's {always helping} people.
+= she would sit there for hours | lembro com carinho o que se repetia | Would conta ações, dentro de uma cena já aberta. | On Sundays we {would bake} bread. | Aos domingos a gente fazia pão. | He {would tell} the same story.
+= I was hoping, I was wondering | peço deixando uma saída | O passado afasta o pedido, e o não fica mais fácil. | I {was hoping} you could help. | Eu esperava que você pudesse ajudar. | I {was wondering} if you're free.
+= you're being very kind | falo de um comportamento de agora | Being é o que a pessoa faz, e pode parar de fazer. | He's {being} rude. | Ele está sendo grosso. | You're {being} very patient.
+? Por que I was almost calling you não serve? || O último passo antes da ação tem forma própria: I was about to call. Se a ação quase aconteceu, I almost called.
+? Como se diz "saudade"? || Com um verbo, miss: I miss you, I miss the sea. O inglês não tem um nome só para isso.
+? Would ou used to? || Os dois contam o que se repetia. Para um estado, só used to: I used to live there.
+? He's rude ou he's being rude? || He's rude descreve a pessoa. He's being rude fala deste momento, e deixa a porta aberta para ela parar.
+! O tempo deste verbo diz quando, ou diz o que eu sinto?
+
 # d016 | C2 | It's bound to end in doughnuts
 pt: modalidade avançada: do destino ao risco
 goal: Measure the future with more than will and might: bound to, liable to, may well, no way, might as well.
@@ -216,3 +233,19 @@ When did a foregone conclusion turn out to be wrong?
 ? [Diga em inglês] É bem provável que chova. => It's very likely to rain. | It may well rain. | It'll probably rain. | It's quite likely to rain. | It's highly likely to rain. | It's very likely that it'll rain. | It's highly likely that it'll rain. | It's very likely that it will rain. | It will probably rain. | It could well rain. | It might well rain.
 ? [Corrija] It's capable to snow, and he has the risk to fall. => It may snow, and he might fall. | It might snow, and he might fall. | It may snow, and he's liable to fall. | It might snow, and he's liable to fall. | It may well snow, and he might fall. | It may well snow, and he's liable to fall. | It's likely to snow, and he might fall. | It's likely to snow, and he's liable to fall. | It could snow, and he might fall. | It could snow, and he's liable to fall. | It may snow, and he may fall. | It may snow, and he could fall. | It may snow, and he's in danger of falling. | It might snow, and he's in danger of falling.
 open: Somebody's about to decide something about you: a job, a house, an exam. Tell a friend what's bound to happen, what may well happen, and what can't possibly.
+
+~why
+Entre will e might há uma régua inteira, e be + uma palavra + to deixa marcar o ponto exato. Bound é o particípio de bind, "amarrar": It's bound to rain, a chuva já está amarrada ao dia. Likely é o provável. Liable vem da lei, onde quer dizer "responsável por um dano", e por isso costuma anunciar coisa ruim.
+
+Os modais também aceitam reforço. Well aumenta a chance: it may well be true. As well mostra que não há nada melhor a fazer: we might as well stay. E There's no way fecha a porta.
+= it's bound to happen | tenho quase certeza | O destino já decidiu. | He's {bound to} forget. | Com certeza ele vai esquecer. | It's {bound to} snow tonight.
+= it's likely to rain, she's unlikely to come | falo do provável | Likely é adjetivo, e precisa de be. | It's {likely to} rain. | É provável que chova. | They're {unlikely to} agree.
+= it's liable to explode | há um risco | Quase sempre com coisa ruim. | That chair is {liable to} break. | Essa cadeira pode quebrar. | He's {liable to} say anything.
+= it may well be true | a chance é grande | Well fica entre may, might ou could e o verbo. | You {may well} be right. | É bem possível que você tenha razão. | It {could well} be hers.
+= there's no way, he can't possibly | fecho a porta | Depois de no way vem uma oração inteira. | {There's no way} I'm eating that. | De jeito nenhum eu vou comer isso. | She {can't possibly} know.
+= we might as well stay | não tenho motivo para fazer outra coisa | Vai sem entusiasmo. | We {might as well} walk. | Já que é assim, vamos a pé. | You {might as well} ask.
+= the king is to arrive at noon | alguém de cima decidiu | Be + to: programas, ordens, manchetes. | They {are to} meet at noon. | Está decidido que eles se encontram ao meio-dia. | He {is to} speak first.
+? Por que It's capable to rain está errado? || Capable fala de uma habilidade, e a chuva não tem nenhuma. "É capaz de chover" vira It might rain.
+? You should arrive at noon ou you are to arrive at noon? || A primeira é um conselho ou uma expectativa. A segunda é uma ordem.
+? May well ou might well? || Quase a mesma força. Might põe um grão a mais de dúvida.
+! Em que ponto da régua eu estou?

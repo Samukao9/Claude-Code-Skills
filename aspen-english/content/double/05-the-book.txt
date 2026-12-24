@@ -107,6 +107,21 @@ What does your family keep that's worth nothing to anybody else?
 ? [Corrija] The box of old letters are in a three-drawers desk. => The box of old letters is in a three-drawer desk. | The box of old letters is in a desk with three drawers.
 open: Describe a place that no longer exists, in noun phrases so full that we could find our way around it in the dark.
 
+~why
+Num grupo de palavras em inglês, a coisa principal fica no fim. A wedding cake knife é uma faca, e o que vem antes só diz de que tipo. O português abre com a coisa e vai explicando: uma faca de bolo de casamento. Por isso se lê da direita para a esquerda, e a tradução sai ao avesso.
+
+Na frente do nome só cabe o que é curto, e uma oração precisa encolher para entrar. A book that is stained with coffee vira a coffee-stained book. O que não encolhe vai para trás: in the corner, with the parrot, that nobody opened.
+= a beautiful old leather bag | uso vários adjetivos | Opinião primeiro, material por último. | She has a {beautiful old leather} bag. | Ela tem uma bela bolsa antiga de couro. | We sat at a {small round wooden} table.
+= a coffee-stained book, a handwritten note | uma oração inteira cabe numa palavra | Nome + particípio, quase sempre com hífen. | It was a {handwritten} note. | Era um bilhete escrito à mão. | He gave me a {coffee-stained} letter.
+= a ten-year-old book, a three-legged dog | um número entra antes do nome | Com hífens e sem -s. | It's a {two-hour} walk. | É uma caminhada de duas horas. | A {six-year-old} girl opened the door.
+= a wedding cake knife | um nome explica o outro | O último é a coisa. | She's a {ski school} teacher. | Ela dá aula numa escola de esqui. | I lost my {apartment} key.
+= the man in the corner with the parrot | o que não encolhe vai para trás | Lugar, depois o que a pessoa tem, depois a oração. | The woman {in the red coat} is Grace. | A mulher de casaco vermelho é a Grace. | The box {under the bed} is mine.
+? Por que a ten-year-old book não leva -s? || Antes do nome, ten-year-old virou adjetivo, e adjetivo em inglês não tem plural. Depois do verbo, o -s volta: It's ten years old.
+? Por que a ordem dos adjetivos é tão fixa? || Ela vai do que é opinião de quem fala ao que faz parte da própria coisa. Quem nasceu no inglês não conhece a lista, e estranha quando ela se quebra.
+? The list of guests is ou are? || Is. O verbo obedece a list, a coisa principal. Guests só está mais perto.
+? Quantas palavras posso empilhar? || Na frente, duas ou três. Os jornais vão mais longe por falta de espaço, e quem lê sofre.
+! Qual é a coisa de que estou falando? É ela que manda no verbo.
+
 # d018 | C2 | Her hands folded, her eyes shut
 pt: orações absolutas e particípios: pintar a cena de uma vez
 goal: Paint a moment in one stroke, with participles and with little clauses that have a subject and no real verb.
@@ -216,6 +231,21 @@ What do you do better with your eyes closed?
 ? [Corrija] Being raining, she waited with the eyes closed. => Since it was raining, she waited with her eyes closed. | As it was raining, she waited with her eyes closed. | Because it was raining, she waited with her eyes closed. | It was raining, so she waited with her eyes closed.
 open: Stop a film at its most beautiful second, and describe the picture: who's standing where, their hands, their eyes, and what's still moving.
 
+~why
+His coat was dripping, his hands were shaking, he signed: três frases, três passos. Sem o was, as duas primeiras deixam de ser acontecimentos e viram pintura, pendurada na frase por uma vírgula. His hands shaking, he signed. A cena não para, e quem lê vê tudo de uma vez.
+
+O português conhece o recurso: "as mãos trêmulas, ele assinou", "terminado o jantar, saíram". O -ing mostra o que está em curso. O particípio mostra o que foi feito ou já acabou. E há retratos sem verbo nenhum: hat in hand.
+= his hands shaking, her arms folded | pinto um detalhe da cena | Sujeito próprio + -ing ou particípio, com vírgula. | {His hands shaking}, he signed. | Com as mãos trêmulas, ele assinou. | She waited, {her arms folded}.
+= with everybody watching, with the window open | quero a mesma pintura num tom comum | With serve também na conversa. | {With everybody watching}, she sang. | Com todo mundo olhando, ela cantou. | He sleeps {with the window open}.
+= the dinner over, the work done | uma coisa acabou antes da outra | Particípio, ou só over. | {The work done}, they went home. | Terminado o trabalho, foram para casa. | {The dinner over}, nobody moved.
+= having lost the key, she knocked | a causa ficou para trás, e o sujeito é o mesmo | Having + particípio. | {Having slept} well, he smiled. | Depois de dormir bem, ele sorriu. | {Having lost} the key, she knocked.
+= hat in hand, he waited | o retrato dispensa o verbo | Fórmulas curtas, sem artigo. | He came in, {hat in hand}. | Ele entrou, de chapéu na mão. | She stood there, {glass in hand}.
+? Por que Being raining, we stayed está errado? || O sujeito escondido seria we, e nós não chovemos. Diga It was raining, so we stayed.
+? Por que with his eyes closed, e não with the eyes? || O inglês diz de quem são as partes do corpo.
+? De quem é a imagem em Walking in the park, a dog bit him? || Do cachorro, porque ele é o sujeito da frase. Para passar a imagem à pessoa: Walking in the park, he was bitten by a dog.
+? Uso isso numa conversa? || Com with, sim. As outras são de romance, de reportagem e de discurso.
+! De quem é esta imagem? Se for de outra pessoa ou coisa, ela precisa do próprio sujeito.
+
 # d019 | C2 | Strange as it may seem
 pt: concessão avançada: much as, for all, albeit, try as I might
 goal: Give the other side its due, and then turn the sentence around.
@@ -249,7 +279,7 @@ Although it was late, but we stayed. => Although it was late, we stayed. | It wa
 Despite he was tired, he danced. => Although he was tired, he danced. | Even though he was tired, he danced. | Despite being tired, he danced. | He was tired, but he danced. | Tired as he was, he danced. | Though he was tired, he danced. :: Despite + substantivo ou -ing.
 
 ~usuk
-On both sides, albeit lives in courts, in newspapers and in people who wear a scarf indoors. Say it aall-BEE-it, and don't say it too often.
+On both sides, albeit lives in courts, in newspapers and in people who wear a scarf indoors. Say it all-BEE-it, and don't say it too often.
 
 ~say
 {Much as} I admire your cooking, the smoke alarm disagrees. | Por mais que eu admire a sua comida, o alarme de incêndio discorda.
@@ -323,6 +353,22 @@ Much as you love your country, what can't you forgive it?
 ? [Diga em inglês] Por mais que eu tente, não consigo dormir. => Try as I might, I can't sleep. | No matter how hard I try, I can't sleep. | However hard I try, I can't sleep. | No matter how much I try, I can't sleep. | However much I try, I can't sleep.
 ? [Corrija] Despite he's rich, but he's alone. => Although he's rich, he's alone. | Even though he's rich, he's alone. | Despite being rich, he's alone. | He's rich, but he's alone. | Rich as he is, he's alone. | Though he's rich, he's alone. | In spite of being rich, he's alone.
 open: Defend something that everybody hates: Mondays, onions, your brother-in-law. Give away a lot, and win.
+
+~why
+Ceder um ponto é uma jogada. Quem diz Granted, it's old mostra que já viu o problema, e o que vem depois ganha força, porque a objeção chegou tarde. As formas desta unidade cedem com mais peso do que although.
+
+Para isso, várias mexem na ordem. Em Strange as it may seem, o adjetivo pula para a frente, e a frase reconhece a estranheza antes de qualquer outra coisa. For all his money faz uma conta: somado todo o dinheiro dele, ainda falta alguma coisa.
+= much as I like him, I can't agree | gosto ou quero, e mesmo assim não | Anda com verbos de sentimento: like, love, admire, want. | {Much as} I love snow, I'm cold. | Por mais que eu ame a neve, estou com frio. | {Much as} I'd like to, I can't.
+= for all his money, he's unhappy | havia muita coisa a favor, e não bastou | For all + um nome. | {For all} his faults, I trust him. | Apesar de todos os defeitos dele, confio nele. | {For all} her talk, she's shy.
+= strange as it may seem, tired as he was | reconheço uma qualidade antes de contrariar | Adjetivo + as + sujeito + verbo. | {Tired as he was}, he danced. | Por mais cansado que estivesse, ele dançou. | {Strange as it may seem}, I slept.
+= try as I might, come what may | uso uma fórmula pronta | Vêm inteiras, sem trocar peças. | {Try as I might}, I can't sleep. | Por mais que eu tente, não consigo dormir. | I'll be there, {come what may}.
+= a success, albeit a late one | diminuo uma palavra que acabei de usar | Albeit junta palavras. Para uma oração inteira, although. | It was a win, {albeit} a small one. | Foi uma vitória, ainda que pequena. | He helped, {albeit} slowly.
+= granted, even so, that said | cedo numa frase e retomo na outra | Granted entrega o ponto. Even so e that said pegam de volta. | It's ugly. {Even so}, I want it. | É feio. Mesmo assim, eu quero. | {Granted}, it's late. Stay anyway.
+? Por que Although it was late, but we stayed está errado? || As duas palavras fazem o mesmo serviço. Fique com uma.
+? O que é o as de Strange as it may seem? || É o nosso "por mais que": por mais estranho que pareça.
+? De onde vem albeit? || De all be it, algo como "ainda que seja". A expressão se fechou numa palavra só, com a força no meio.
+? Quando uso essas formas? || Num debate, num ensaio, num discurso. Na conversa, even though e anyway resolvem.
+! O que eu concedo primeiro, e o que guardo para o fim?
 
 # d020 | C2 | So be it
 pt: subjuntivo de fórmula e a língua das leis
@@ -433,6 +479,22 @@ If one sentence that began with "I hereby" could change something, what would yo
 ? [Corrija] Let no one touches the bell, lest it doesn't ring. => Let no one touch the bell, lest it ring. | Let no one touch the bell, lest it should ring.
 open: You've been made king or queen of a bus for a day. Read your laws aloud to the people, and punish one of them kindly.
 
+~why
+O inglês já teve um subjuntivo como o nosso, com formas próprias. Quase tudo caiu, e o resto congelou em fórmulas: God bless you, so be it, long live the king. O verbo sem -s é o fóssil. Em português a forma continua viva: Deus te abençoe, que seja, viva o rei.
+
+As leis guardam fósseis por outro motivo. Um texto que vai valer por muito tempo prefere palavras de sentido estável, como shall, lest e hereby. Ler essa língua é passá-la para o inglês de todo dia: you have to, so that it doesn't, by this letter.
+= so be it, God bless you, heaven forbid | desejo, aceito ou praguejo com uma fórmula | Verbo sem -s, com qualquer sujeito. | {God bless} you. | Deus te abençoe. | {Long live} the king!
+= let no one enter, let it be known | dou uma ordem ao mundo inteiro | Let + alguém + verbo sem to. | {Let} no one {enter}. | Que ninguém entre. | {Let} it {be} known.
+= lest the soup get cold | quero evitar alguma coisa | O não já está dentro de lest. | Speak softly, {lest} he wake. | Fale baixo, para que ele não acorde. | Hide it, {lest} they find it.
+= the guest shall bring a chair | leio uma lei, um contrato ou um regulamento | Shall, ali, é obrigação. | Every guest {shall} bring a chair. | Todo convidado deverá trazer uma cadeira. | No dog {shall} enter.
+= should it rain, should you need help | ponho uma condição sem if | Should pula para a frente. | {Should it rain}, we'll go inside. | Caso chova, vamos para dentro. | {Should you need} help, ring the bell.
+= I hereby resign | faço a coisa ao dizê-la | Hereby é "por estas palavras". | I {hereby} resign. | Por meio desta, eu me demito. | You are {hereby} invited.
+? Por que God bless you, e não God blesses you? || Blesses contaria um fato. Bless, sem -s, é um desejo.
+? Por que lest the children don't see está errado? || Lest já nega. Com don't, a frase pediria que as crianças vissem.
+? Shall ainda se usa fora das leis? || Nos Estados Unidos, quase só em convites: Shall we dance?
+? Preciso escrever assim? || Basta ler. Hoje muitos redatores de leis já trocam shall por must.
+! Isto é um fato, um desejo ou uma ordem?
+
 # d021 | C2 | The former, the latter and the milk
 pt: coesão: this, that, such, so, the former, the latter
 goal: Keep five people and five objects in one story, and don't lose any of them.
@@ -542,3 +604,19 @@ Which scattered things in your life turned out to belong together?
 ? [Diga em inglês] Ele chegou atrasado, o que me irritou. => He arrived late, which annoyed me. | He was late, which annoyed me. | He got there late, which annoyed me. | He came late, which annoyed me. | He arrived late, which irritated me. | He was late, which irritated me. | He got here late, which annoyed me. | He showed up late, which annoyed me.
 ? [Corrija] He has a boat and a bank. The last is bigger, what worries me. => He has a boat and a bank. The latter is bigger, which worries me. | He has a boat and a bank. The second is bigger, which worries me. | He has a boat and a bank. The bank is bigger, which worries me.
 open: Five objects were found in an empty car. Tie them together into one story, and don't let a single one get lost.
+
+~why
+Numa frase sozinha, todo mundo sabe quem é he. Numa história com cinco pessoas, não. Coesão é deixar claro, a cada passo, de quem e de que se está falando, sem repetir tudo. O inglês tem para isso palavras que apontam para trás: this, that, such, so, the former, the latter.
+
+O alvo de cada uma tem um tamanho. He aponta para uma pessoa, so para uma ação, this para uma ideia inteira. Quando há dois alvos possíveis, a palavra falha, e o remédio é dizer o nome outra vez.
+= this, that | aponto para uma ideia inteira | This costuma continuar o assunto, e that, fechá-lo. | He lied. {That} hurt her. | Ele mentiu. Isso a magoou. | Nobody paid. {This} is a problem.
+= this habit, that promise, such an answer | dou um nome ao que acabou de ser dito | O nome resume e também julga: this mistake, this adventure. | He sings at night. {This habit} worries us. | Ele canta à noite. Esse hábito nos preocupa. | {Such an answer} surprised me.
+= the former, the latter | havia exatamente duas coisas | A primeira e a segunda. É da escrita. | Tea or coffee? I prefer {the latter}. | Chá ou café? Prefiro o segundo. | Of the two roads, {the former} is safer.
+= she did so, please do so | retomo uma ação | Na conversa, did it, ou só did. | He told me to wait, and I {did so}. | Ele me disse para esperar, e eu esperei. | If you wish to leave, please {do so} now.
+= she arrived late, which made him angry | comento a frase inteira | Vírgula + which. | It rained, {which} was a surprise. | Choveu, o que foi uma surpresa. | He sings, {which} is brave.
+= the aforementioned gentleman | aponto para o que já foi citado, num texto de lei ou de polícia | Fora dali, soa como piada. | {The aforementioned} goat ran away. | A referida cabra fugiu. | See {the aforementioned} list.
+? Por que She arrived late, what made him angry está errado? || Quando comenta a frase anterior, o nosso "o que" vira which. What abre uma ideia: What made him angry was the noise.
+? Por que The last is locked não serve para duas portas? || Last é a última de uma fila. Com duas, the latter ou the second one.
+? Quando devo repetir o nome? || Quando o pronome pode ter dois donos. Em Walt told Dev that he was late, quem estava atrasado?
+? This ou that? || This fica perto, e avisa que vou continuar. That dá um passo de distância, e costuma encerrar.
+! Cada pronome tem um dono só?
