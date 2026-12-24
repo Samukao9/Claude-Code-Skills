@@ -21,13 +21,6 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
-    "context7-cli": {
-      "commit": "2c64c49ad2df86ee8977d9376e090c0d37e25bba",
-      "computedHash": "a99fb832b805a9006b039e56a7c5624f9eba7b87f61b7bd53fdc5f0ecb115f39",
-      "skillPath": "skills/context7-cli/SKILL.md",
-      "source": "upstash/context7",
-      "sourceType": "github"
-    },
     "context7-mcp": {
       "commit": "2c64c49ad2df86ee8977d9376e090c0d37e25bba",
       "computedHash": "8105830ecd307bf52bb7174e42a67a629cdb85a378d6e092145c8d5b8c7ab400",
@@ -40,13 +33,6 @@
       "computedHash": "e528181cc3ef908ba6267c47ec9877d4ac904fa5e74e7fdd106d4b067a687116",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
       "source": "mattpocock/skills",
-      "sourceType": "github"
-    },
-    "find-docs": {
-      "commit": "2c64c49ad2df86ee8977d9376e090c0d37e25bba",
-      "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1",
-      "skillPath": "skills/find-docs/SKILL.md",
-      "source": "upstash/context7",
       "sourceType": "github"
     },
     "find-skills": {

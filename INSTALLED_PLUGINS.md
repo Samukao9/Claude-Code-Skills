@@ -12,6 +12,8 @@
 /plugin install skills-extras --marketplace Samukao9/Claude-Code-Skills
 ```
 
+- **Cloud sessions:** the setup script of the cloud environment copies `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `find-skills`, `agent-browser` and `graphify` from this repository. It needs the repository to stay public and those folders to stay in `.claude/skills/`.
+
 ## claude-mem (thedotmack)
 
 - **Source:** https://github.com/thedotmack/claude-mem.git
@@ -44,20 +46,6 @@
 - **Template Library:** Access 2,709+ workflow templates and real-world examples
 - **Modes:** stdio (Claude Desktop/Code) and HTTP server
 - **Agents:** technical-researcher, deployment-engineer, n8n-mcp-tester, mcp-backend-engineer, context-manager, debugger, code-reviewer, test-automator
-
-## obsidian-skills (kepano)
-
-- **Source:** https://github.com/kepano/obsidian-skills.git
-- **Location:** `.claude/skills/` (project-level skills)
-- **Description:** Collection of agent skills for working with Obsidian note-taking app file formats and tools.
-
-### Skills
-
-- **obsidian-markdown** — Create/edit Obsidian Flavored Markdown with wikilinks, callouts, properties
-- **obsidian-bases** — Work with Obsidian Bases (`.base` files) including views and filters
-- **json-canvas** — Manage JSON Canvas files (`.canvas`) with nodes and connections
-- **obsidian-cli** — CLI interaction for vault operations
-- **defuddle** — Extract clean markdown from web pages to reduce token usage
 
 ## get-shit-done (gsd-build)
 
@@ -138,12 +126,6 @@
 ### Skills
 
 - **ui-ux-pro-max** — Core design intelligence (styles, palettes, typography, charts)
-- **ui-styling** — Tailwind, shadcn/ui theming, canvas fonts, responsive design
-- **design** — Logo, icon, CIP design with prompt engineering and generation scripts
-- **design-system** — Design tokens, component specs, slide generation
-- **brand** — Brand guidelines, visual identity, color management, messaging
-- **slides** — Presentation creation with layout patterns and copywriting formulas
-- **banner-design** — Banner sizes and styles reference
 
 ## notebooklm-py (teng-lin)
 
@@ -165,28 +147,9 @@
 ## skills (anthropics) — Official Anthropic Skills
 
 - **Source:** https://github.com/anthropics/skills.git
-- **Location:** `.claude/skills/` (project-level skills)
-- **Description:** Official collection of Claude Code skills by Anthropic covering document generation, design, development, and productivity.
-
-### Skills
-
-- **pdf** — Generate and manipulate PDF documents with forms support
-- **docx** — Create and edit Word documents
-- **xlsx** — Create and edit Excel spreadsheets
-- **pptx** — Create and edit PowerPoint presentations
-- **claude-api** — Build apps with Claude API (Python, TypeScript, Go, Java, PHP, Ruby, C#, curl)
-- **mcp-builder** — Build MCP servers with reference docs and scripts
-- **skill-creator** — Create new skills with agents, eval viewer, and templates
-- **web-artifacts-builder** — Build interactive web artifacts
-- **webapp-testing** — Test web applications with examples and scripts
+- **Location:** `.claude/skills/frontend-design/` (tracked in `skills-lock.json`)
 - **frontend-design** — Frontend UI/UX design patterns
-- **canvas-design** — Canvas-based design with bundled fonts
-- **brand-guidelines** — Create and apply brand guidelines
-- **theme-factory** — Generate themes with showcase PDF and templates
-- **algorithmic-art** — Create algorithmic art with templates
-- **doc-coauthoring** — Collaborative document co-authoring
-- **internal-comms** — Internal communications with examples
-- **slack-gif-creator** — Create Slack GIFs with Python
+- **Not copied here:** docx, xlsx, pptx, pdf and the other official skills. A signed-in claude.ai account already brings their current versions to the app and to Claude Code.
 
 ## context7 (upstash)
 
@@ -199,22 +162,10 @@
 
 - **CLI `ctx7`** — `ctx7 library <name> <query>` + `ctx7 docs <libraryId> <query>`
 - **MCP Server** — `resolve-library-id` and `query-docs` tools via `@upstash/context7-mcp`
-- **Skills:** `find-docs` (CLI-based), `context7-mcp` (MCP-based), `context7-cli` (setup/reference)
+- **Skill:** `context7-mcp`
 - **Command:** `/docs` — quick documentation lookup
 - **Agent:** `docs-researcher` — deep documentation research
 - **claude.ai connector:** Context7, signed in with a free account. It is the version that works in cloud sessions. Without an account, the CLI stops when its shared monthly quota runs out and the MCP server refuses to connect.
-
-## ralph (snarktank)
-
-- **Source:** https://github.com/snarktank/ralph.git
-- **Version:** 1.0.0
-- **Location:** `~/.claude/plugins/marketplaces/snarktank/` + `.claude/skills/`
-- **Description:** Autonomous agent system for spec-driven development. Generates PRDs and converts them to prd.json format for autonomous execution.
-
-### Skills
-
-- **prd** — Generate Product Requirements Documents from feature descriptions (triggers on `/prd`)
-- **ralph** — Convert existing PRDs to prd.json format for Ralph's autonomous loop (triggers on `/ralph`)
 
 ## ruflo / claude-flow (ruvnet)
 
