@@ -72,3 +72,6 @@ bia | B IY1 AH0
 ch | -
 ies | -
 mkx | -
+'ve | AH0 V
+'d | D
+e.p | IY2 P IY1
