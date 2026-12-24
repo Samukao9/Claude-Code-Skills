@@ -250,8 +250,8 @@ Grace: That'll be another dollar.
 ? How will Lucia feel about the city? :: She'll hate it first and then love it. | She'll leave after a month. | She'll never go there.
 ? Will Grace answer the last question for free? => No, she won't. | No.
 
-~read A letter from 1985
-In 1985 the children of Badger Bluff wrote letters to the future and put them in a metal box. Last week we opened it. "There will be no snow, only machines," wrote a boy called Jim. "People will live on the moon and they will miss their dogs." Another child wrote, "We will have phones in our pockets, but we won't have anything to say." She was nine. Jim fixes our lift now. He read his letter twice. "Well," he said, "I was right about the snow machines."
+~read A letter from 1965
+In 1965 the children of Badger Bluff wrote letters to the future and put them in a metal box. Last week we opened it. "There will be no snow, only machines," wrote a boy called Jim. "People will live on the moon and they will miss their dogs." Another child wrote, "We will have phones in our pockets, but we won't have anything to say." She was nine. Jim fixes our lift now. He read his letter twice. "Well," he said, "I was right about the snow machines."
 ? What did Jim get right? :: There are machines that make snow. | People live on the moon. | There are no dogs.
 ? What did the nine-year-old girl imagine? => Phones in our pockets. | People will have phones in their pockets. | Phones in people's pockets. | That we would have phones in our pockets.
 ? Which prediction is also a criticism? :: "We won't have anything to say." | "There will be no snow." | "People will live on the moon."
