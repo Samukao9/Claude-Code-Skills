@@ -100,6 +100,25 @@ Look at a person near you or in a picture. What are they doing, and what are the
 ? [Corrija] What he is doing in my office? The things get strange. => What is he doing in my office? Things are getting strange. | What's he doing in my office? Things are getting strange.
 open: Walk through a room, a street or a memory as if it were happening now. Say what everyone is doing, what is changing and what nobody is noticing.
 
+~covers
+int 1A | am, is, are + -ing: algo em andamento no momento em que se fala | t1 form w1
+int 1B | o meio de uma ação, mesmo que não seja neste segundo | t1 t2 w2 q1
+int 1C | today, this week, this year; mudanças em curso | t3 t4 w3 w4 x2 x3
+
+~why
+O -ing mostra a ação por dentro. Quem fala entrou no meio dela: já começou, ainda não acabou, e o fim não aparece na frase. O be diz em que tempo está essa janela, e com am, is, are ela está aberta agora.
+
+"Agora" tem o tamanho que você quiser. Pode ser este segundo, esta semana ou esta fase da vida. Por isso I'm reading a great book é verdade mesmo dirigindo: a leitura está aberta, com o marcador na página 80.
+draw: O falante está no meio: começou e ainda não terminou :: now ; bar -2.5 2.5 I'm learning to cook
+= the bus is leaving, it's raining | acontece enquanto falo | É o que se vê pela janela. | Quiet, the baby {is sleeping}. | Silêncio, o bebê está dormindo. | Why {are} you {laughing}?
+= I'm reading a great book | está em andamento, com pausas | A ação está aberta, mesmo que neste minuto eu faça outra coisa. | I{'m learning} to drive. | Estou aprendendo a dirigir. | She{'s writing} a novel.
+= I'm staying with my cousin | é temporário | A situação tem fim previsto. O simples diria que é assim a vida toda. | We{'re living} in a trailer this winter. | Estamos morando em um trailer neste inverno. | Dev {is working} nights this month.
+= it's getting colder | está mudando aos poucos | Combina com get, become, grow, rise, improve, change. | Your English {is improving}. | Seu inglês está melhorando. | Prices {are going up}.
+? Por que You're working hard today, e não You work hard today? || Today ainda está aberto. O simples falaria do seu jeito de ser, e today não combinaria com isso.
+? Por que What you are looking at? está errado, se todos entendem? || Porque a ordem é o que transforma a frase em pergunta. Sem trocar are e you, o ouvinte espera uma continuação: What you are looking at is my car.
+? Por que My English gets better since I came não funciona? || Since conta desde um ponto até hoje, e o presente simples não liga os dois. Diga que está mudando agora, is getting better, ou meça a mudança até hoje, has gotten better.
+! Já começou e ainda não acabou? Be + -ing.
+
 # b002 | B1 | How often do you do this?
 refs: int 2
 pt: presente simples: fatos, hábitos e promessas
@@ -200,6 +219,26 @@ Explain how money works to a visitor from another planet.
 ? [Corrija] She don't agrees with me, but I'm promising I listen. => She doesn't agree with me, but I promise I'll listen. | She doesn't agree with me, but I promise to listen.
 open: Explain the secret system behind something ordinary: how a line at the bank works, how a mother knows, how an office really decides things.
 
+~covers
+int 2A | o presente simples não diz o que se faz agora | t1 q1
+int 2B | verdades gerais e o que se repete; work e works | t1 t2 form w1 w2
+int 2C | do e does; do como verbo principal | t2 x1 x2 x3 q3
+int 2D | how often, twice a week | t3 form w3
+int 2E | I promise, I suggest, I apologize | t4 form w4 q2
+
+~why
+O presente simples tira o relógio da frase. She drives a bus vale às três da manhã, com ela dormindo. Ele não descreve uma cena. Descreve como o mundo é: fatos, rotinas, profissões, regras.
+
+Há um uso curioso. Quando você diz I promise, a promessa acontece ali, inteira, enquanto a frase sai da boca. Começou e terminou junto com as palavras. Como não há meio, não há -ing.
+= water boils at 212 degrees | é verdade em geral | Vale ontem, hoje e amanhã. | Bears {sleep} all winter. | Os ursos dormem o inverno todo. | This road {goes} to the lake.
+= I work nights, she drives a bus | é rotina ou profissão | A pessoa faz isso, mesmo que não esteja fazendo agora. | He {teaches} history. | Ele ensina história. | We {close} at ten.
+= twice a year, every three days | digo com que frequência | A pergunta é How often. A expressão longa vai para o fim. | I {see} my family twice a year. | Vejo minha família duas vezes por ano. | How often {do} you {cook}?
+= I promise, I agree, I suggest | ao falar, eu faço a ação | Prometer é dizer que se promete. A fala é o ato. | I {apologize} for the noise. | Peço desculpas pelo barulho. | I {suggest} we wait.
+? Por que She drives a bus pode ser verdade com ela dormindo? || A frase fala do que ela é e faz na vida. O momento atual pediria she's sleeping.
+? Por que I'm promising soa falso? || Parece que você está descrevendo a si mesmo prometendo, de fora. A promessa vale quando é feita: I promise.
+? Por que What do you do? tem dois do? || O primeiro é o auxiliar da pergunta, sem sentido próprio. O segundo é o verbo fazer. O mesmo acontece em She doesn't do anything.
+! Sem relógio: presente simples. Foto do momento: be + -ing.
+
 # b003 | B1 | It usually works. It isn't working.
 refs: int 3
 pt: hábito ou situação do momento
@@ -299,6 +338,23 @@ Who in your life is always doing something that drives you crazy? What would you
 ? [Diga em inglês] Você vive me interrompendo! => You're always interrupting me! | You are always interrupting me!
 ? [Corrija] Why do you look at me like that? I'm not knowing the answer. => Why are you looking at me like that? I don't know the answer.
 open: Describe a person by what they do, what they're doing at this moment and what they're always doing. Let us guess if you love them.
+
+~covers
+int 3A | o que está em curso e o que é geral; temporário e permanente | t1 t2 t3 form w1 w2 w3 x1 x3
+int 3B | I always do e I'm always doing | t4 w4 x2 q1
+
+~why
+Os dois presentes respondem a perguntas diferentes. O simples responde "como as coisas são?". O contínuo responde "o que está acontecendo?". A mesma máquina pode dar as duas respostas: it doesn't work, é uma máquina que não presta, it isn't working, hoje ela não quer saber de nada.
+
+Escolher é dizer ao ouvinte se ele pode contar com isso amanhã.
+= water boils, the water is boiling | separo a regra da cena | A regra vai em manuais. A cena pede uma reação. | Don't touch it. It{'s boiling}. | Não encosta. Está fervendo. | Snow {melts} at 32 degrees.
+= I live in Recife, I'm living here this month | separo o permanente do temporário | O contínuo põe um prazo na situação, mesmo sem dizer qual. | My parents {live} on a farm. | Meus pais moram em uma fazenda. | I{'m sharing} a room this season.
+= it doesn't work, it isn't working | separo o defeito de sempre do problema de agora | Um é característica, o outro é notícia. | The lift {isn't working} today. | O teleférico não está funcionando hoje. | This lighter {doesn't work}.
+= he's always losing his keys | reclamo de um exagero | Always com -ing não quer dizer toda vez. Quer dizer "vive fazendo isso", com irritação ou carinho. | You{'re always interrupting} me! | Você vive me interrompendo! | She{'s always helping} people.
+? Por que I always lose e I'm always losing dizem coisas diferentes? || I always lose at chess: em cem partidas, cem derrotas. I'm always losing my keys: acontece demais para o meu gosto.
+? Por que Usually I'm working in Madison está errado? || Usually fala do que é regra na sua vida, e regra pede o simples: Usually I work in Madison.
+? Como decido quando os dois parecem bons? || Pergunte se a pessoa pode contar com isso daqui a um ano. Se pode, simples.
+! Regra: simples. Notícia: be + -ing.
 
 # b004 | B1 | I think so. I'm thinking about it.
 refs: int 4
@@ -405,6 +461,26 @@ Describe a moment when someone was being nice, and you knew they wanted somethin
 ? [Corrija] I'm needing your help. I'm not remembering the password. => I need your help. I don't remember the password. | I need your help. I can't remember the password.
 open: Tell the story of a dinner where everyone knows something and nobody says it. What do they think, want, notice and pretend?
 
+~covers
+int 4A | verbos de estado, que não usam -ing | t1 w1 x1 x2
+int 4B | I think e I'm thinking | t2 form w2 x3
+int 4C | see, hear, smell, taste, look, feel | t4 form w4 q2
+int 4D | he's selfish e he's being selfish | t5 form w5 q3
+
+~why
+O -ing mostra uma ação por dentro, no meio. Só que alguns verbos não têm meio. Saber, gostar, pertencer: ou é, ou não é. Não dá para estar na metade de know. Por isso eles recusam o -ing, e não por capricho.
+
+Os verbos que aceitam os dois têm dois sentidos. Think é achar, um estado, ou pensar, um trabalho da cabeça. Have é possuir ou viver alguma coisa. O -ing avisa qual dos dois você quis dizer.
+= I know, I want, it belongs | digo o que sei, quero, sinto ou possuo | Não há progresso para mostrar. Vale mesmo que só dure um minuto. | I {need} a break right now. | Preciso de uma pausa agora. | This {seems} strange.
+= I think, I'm thinking | separo a opinião do ato de pensar | I think that é o que eu acho. I'm thinking about é o que ocupa minha cabeça. | I{'m thinking} of moving. | Estou pensando em me mudar. | I {think} it's a trap.
+= I have, I'm having | separo ter de viver um momento | Posse não aceita -ing. Almoço, festa e problema aceitam. | We{'re having} a good time. | Estamos nos divertindo. | She {has} two cats.
+= I can smell smoke, it tastes good | digo o que os sentidos captam | O sentido chega sozinho, ninguém o faz. O can é o jeito comum de dizer "estou sentindo". | I {can hear} music. | Estou ouvindo música. | This milk {smells} bad.
+= you're being rude | digo como alguém está agindo agora | O be no contínuo vira "comportar-se". Só serve para o que a pessoa controla. | Why {are} you {being} so nice? | Por que você está sendo tão legal? | He{'s being} careful.
+? Por que I'm loving it aparece na propaganda? || Porque quebra a regra de propósito. O estado vira um momento gostoso em andamento. Funciona como brincadeira, e só com alguns verbos.
+? Por que I'm seeing the dentist pode, e I'm seeing a man over there não? || No primeiro, see é "ter consulta com", uma ação marcada. No segundo é enxergar, e enxergar acontece sozinho.
+? Por que He's being sick não quer dizer "ele está doente"? || Being pede comportamento, e doença não se escolhe. He's sick. No inglês britânico, he's being sick quer dizer que está vomitando.
+! O verbo tem meio? Se não tem, sem -ing.
+
 # b005 | B1 | How it all began
 refs: int 5
 pt: passado simples
@@ -507,6 +583,25 @@ Tell the story of your name, your street or a scar.
 ? [Corrija] I didn't slept well because my neighbors was loud and they breaked a window. => I didn't sleep well because my neighbors were loud and they broke a window.
 open: Tell the story of how something began: a family, a business, a war between neighbors, a love. Finish with something nobody else in the story knows.
 
+~covers
+int 5A | uma vida contada no passado simples | t1 w1
+int 5B | regulares e irregulares | t2 form w2
+int 5C | did e didn't + verbo na forma simples; do como verbo principal | t3 form x1 x3 q1
+int 5D | was e were | t4 form w3 x2
+
+~why
+O passado simples fecha a porta. A ação aconteceu, acabou, e está em um ponto que os dois conhecem ou conseguem imaginar: last week, in 1791, when I was a kid. Nada liga aquele momento ao de agora.
+
+Em uma história, cada verbo no passado simples empurra o tempo um passo. He opened the door, looked inside and ran: três verbos, três passos, na ordem em que aconteceram. É por isso que ele é o motor das narrativas.
+= he died in 1791, I saw her last week | digo o que aconteceu num tempo terminado | A data pode estar na frase ou só na cabeça de quem fala. | We {met} in college. | Nós nos conhecemos na faculdade. | The show {ended} at midnight.
+= he opened the door, looked in and ran | conto uma história passo a passo | Cada verbo é um acontecimento depois do outro. | She {read} the letter and {cried}. | Ela leu a carta e chorou. | I {fell}, {got up} and {fell} again.
+= I was tired, the roads were icy | descrevo como as coisas eram | Was e were pintam o fundo e não chamam o did. | The house {was} empty. | A casa estava vazia. | {Were} you scared?
+= I lived there for ten years | a situação durou, mas acabou | A duração não importa. Dez anos também cabem no passado simples. | He {worked} here for a year. | Ele trabalhou aqui por um ano. | We {had} a dog when I was little.
+? Por que Did you went está errado? || O did já carrega o passado. Marcar de novo no verbo seria dizer duas vezes: Did you go?
+? Por que I was agree não existe? || O português diz "estar de acordo", e daí vem o be. Agree é um verbo inteiro: I agree, I agreed.
+? Por que os verbos mais usados são irregulares? || São os mais antigos. Quem se fala todo dia não perde a forma velha. Os verbos novos entram todos com -ed: I googled it.
+! Acabou, e eu sei quando? Passado simples.
+
 # b006 | B1 | While she was laughing, the lights went out
 refs: int 6
 pt: passado contínuo
@@ -608,3 +703,24 @@ What was happening in your street last night while you were sleeping?
 ? [Diga em inglês] O que você estava fazendo quando eu liguei? => What were you doing when I called?
 ? [Corrija] While I waited for the bus, it was starting to rain and I was wanting a taxi. => While I was waiting for the bus, it started to rain and I wanted a taxi.
 open: Freeze a past moment: a party, an accident, a goal, a goodbye. Say what everyone was doing at that second, and then let one thing happen.
+
+~covers
+int 6A | was e were + -ing: no meio da ação em um certo momento | t1 form w1
+int 6B | começou antes desse momento e não tinha acabado | t1 w1 q1
+int 6C | was doing e did: no meio ou completo | t3 w3 q2 x3
+int 6D | uma ação longa e outra que a interrompe; when em sequência | t2 t3 form w2 w4 x2
+int 6E | verbos de estado | t4 x1
+
+~why
+Este é o presente contínuo levado para trás. A mesma janela, aberta no meio de uma ação, só que em um ponto do passado. O começo e o fim ficam fora do quadro, e é por isso que ele raramente anda sozinho: precisa de um momento, at eleven, ou de um acontecimento, when you called.
+
+Nas histórias os dois passados se dividem. O contínuo pinta o cenário, e o simples faz as coisas acontecerem.
+draw: O longo é o cenário, o curto é o acontecimento :: now ; bar -5 -1 I was walking home ; dot -3 I saw it
+= at eleven I was sleeping | digo o que estava em andamento num certo momento | Às onze, a ação estava no meio. | What {were} you {doing} at midnight? | O que você estava fazendo à meia-noite? | This time last year I {was living} in Chile.
+= I was driving when I heard it | uma ação curta entra no meio de uma longa | A longa no contínuo, a curta no simples. | It {was snowing} when we landed. | Estava nevando quando pousamos. | He fell while he {was dancing}.
+= we were having dinner, we had dinner | separo o meio da ação completa | Com o contínuo, ela chegou e nós já comíamos. Com o simples, ela chegou e então jantamos. | When she came in, everybody {stood up}. | Quando ela entrou, todos se levantaram. | When she came in, I {was talking} to Dev.
+= I was cooking, he was singing | duas ações longas correm juntas | While costuma ligar as duas. | While I {was working}, they {were sleeping}. | Enquanto eu trabalhava, eles dormiam. | She {was laughing} and {crying}.
+? Por que I was living in Madison não diz se eu me mudei? || O contínuo deixa o fim fora do quadro. Ele só garante que naquele momento a situação estava aberta.
+? Por que What did you do when I called? é diferente de What were you doing? || A primeira pergunta pela reação: atendeu, desligou? A segunda pergunta o que a ligação interrompeu.
+? Por que I was knowing está errado, se foi por um bom tempo? || O tempo não importa. Know não tem meio, nem no presente nem no passado: I knew.
+! O cenário: was + -ing. O acontecimento: passado simples.

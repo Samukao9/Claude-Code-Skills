@@ -103,6 +103,24 @@ What will you do if tomorrow goes badly? What would you do if every day went wel
 ? [Corrija] If I will win the prize I would give you half. (imagined) => If I won the prize, I would give you half. | If I won the prize, I'd give you half.
 open: Everyone in your town receives one share of something: a forest, a bank, the moon. What will happen if they agree? What would happen if one of them refused?
 
+~covers
+int 36A | se for possível e se for só imaginado | t1 t2 t5 form w1 w2
+int 36B | if + passado para o que não se espera | t2 w2 w3 x2 x3
+int 36C | would não entra na metade do if; could e might | t3 t4 w4 x1 q1
+
+~why
+Quem escolhe o tempo é você, não o mundo. If I find your ring e if I found your ring falam do mesmo anel. Na primeira eu vou procurar embaixo do sofá. Na segunda estou apenas imaginando a cena. O passado avisa que saímos do chão.
+
+O português muda o verbo do mesmo jeito: "se eu achar" e "se eu achasse". Um pertence ao futuro possível, o outro à imaginação. Se você acerta em português, acerta em inglês.
+= if I find it, I'll call you | acho que pode acontecer | Presente no if, will no resultado. | If they {ask}, I{'ll say} yes. | Se perguntarem, digo que sim. | We{'ll miss} it if we {don't hurry}.
+= if I found a wallet, I'd call the police | só imagino a cena | Passado no if, would no resultado. | If you {won}, what {would} you {do}? | Se você ganhasse, o que faria? | I{'d be} scared if I {saw} a bear.
+= if I were the boss | imagino outra versão de agora | Não sou, e a frase sabe disso. | If I {were} taller, I{'d play} basketball. | Se eu fosse mais alto, jogaria basquete. | If it {weren't} so late, we{'d stay}.
+= if I won, I could quit | o resultado seria uma possibilidade | Could é "poderia", might é "talvez". | If I had time, I {could help}. | Se eu tivesse tempo, poderia ajudar. | If you asked, he {might agree}.
+? Por que if you would wait existe, se o would não entra no if? || Aí would guarda o sentido de querer: "se você quiser fazer a gentileza de esperar". É pedido, e não condição.
+? Por que What would happen if you don't go? soa torto? || Um pé está na imaginação, would, e o outro no possível, don't. Escolha um chão só: would e didn't, ou will e don't.
+? Uma pessoa pode dizer if I win e outra if I won sobre a mesma loteria? || Pode, e a gente descobre quem está mais otimista.
+! Pode acontecer: if I find, I'll. Só imagino: if I found, I'd.
+
 # b037 | B1 | I wish I knew
 refs: int 37
 pt: quem dera eu soubesse
@@ -203,6 +221,26 @@ If your best friend were an animal, a season and a kitchen object, what would th
 ? [Corrija] I wish I don't live so far. If I live closer, I'd come every day. => I wish I didn't live so far away. If I lived closer, I'd come every day. | I wish I didn't live so far. If I lived closer, I'd come every day.
 open: Three strangers can't sleep on the same night train. Each says one wish. Continue their conversation until the train stops.
 
+~covers
+int 37A | if I knew: irreal agora | t1 form w1 x3
+int 37B | I wish I knew | t2 t4 form w2 x1
+int 37C | were e was | t3 w3
+int 37D | sem would depois de if e wish | q1
+int 37E | could: seria capaz e era capaz | w4 x2
+
+~why
+Wish olha para o que falta. I wish I knew admite duas coisas: não sei, e queria saber. O verbo vai para o passado porque o desejo está fora da realidade, e fora da realidade é o lugar do passado.
+
+Repare que ele corrige o mundo ao contrário. Está frio: I wish it weren't. Não tenho irmãos: I wish I had one. O que é verdade vira negativa, e o que não é vira afirmativa.
+= if I knew, I'd tell you | imagino uma situação que não existe agora | Não sei, e por isso não conto. | If she {spoke} English, she{'d work} here. | Se ela falasse inglês, trabalharia aqui. | I{'d call} if I {had} a signal.
+= I wish I had more time | lamento como as coisas são | Em português: quem dera, queria tanto que. | I {wish} I {lived} closer. | Queria morar mais perto. | I {wish} we {didn't have to} go.
+= I wish it were Friday | uso be com wish ou if | Were para todos é a forma cuidada. Was é comum na fala. | I {wish} you {were} here. | Queria que você estivesse aqui. | If he {were} nicer, I'd help him.
+= I wish I could swim | lamento não poder ou não saber | Could aqui é "soubesse, pudesse". | I {wish} I {could} stay. | Quem dera eu pudesse ficar. | I {wish} I {could} remember her name.
+? Por que I wish I would have a car está errado? || Would é do resultado ou da vontade de outra pessoa. O que eu queria ter agora vai no passado: I wish I had.
+? Por que não digo I want I had? || Want é querer algo possível: I want a car. Wish com passado é para o que não é. O desejo vem com um suspiro.
+? I wish! sozinho quer dizer o quê? || "Quem me dera!" É a resposta para uma pergunta otimista demais: "Are you on vacation?" "I wish!"
+! O que é verdade, ao contrário e no passado: I wish + passado.
+
 # b038 | B2 | If I had known
 refs: int 38
 pt: se eu tivesse sabido
@@ -302,6 +340,26 @@ What do you wish you'd learned earlier? What would have been different?
 ? [Diga em inglês] Se eu soubesse que você estava doente, teria te visitado. => If I had known you were sick, I would have visited you. | If I'd known you were sick, I would have visited you. | If I'd known you were sick, I'd have visited you. | If I had known that you were sick, I would have visited you.
 ? [Corrija] If they would have left earlier, they didn't miss the flight. I wish they listened to me yesterday. => If they had left earlier, they wouldn't have missed the flight. I wish they had listened to me yesterday. | If they'd left earlier, they wouldn't have missed the flight. I wish they'd listened to me yesterday.
 open: Choose a day in history or in your family. Change one detail. Follow the consequences until this morning.
+
+~covers
+int 38A | if I had known, I would have | t1 form w1 x3
+int 38B | would não entra no if; os dois 'd | t2 x1 q1 usuk
+int 38C | I wish I had, I wish I hadn't | t3 form w3 x2
+int 38D | would do e would have done; could have, might have | t4 form w2 w4
+
+~why
+O passado simples já foi usado para imaginar o agora. Para imaginar o passado, é preciso recuar mais um degrau, e o degrau é had. If I knew, agora. If I had known, ontem. A escada tem só esses dois degraus.
+
+O português sobe a mesma escada: "se eu soubesse", "se eu tivesse sabido". E o resultado também: "eu iria", "eu teria ido". Had é o "tivesse", would have é o "teria".
+draw: O que não aconteceu, e o que teria vindo depois :: now ; dot -4 I didn't know ; aim -2 I would have come
+= if I had known, I would have come | imagino outro passado inteiro | Nada disso aconteceu. | If you{'d asked}, I{'d have said} yes. | Se você tivesse pedido, eu teria dito sim. | We {would have won} if he {hadn't fallen}.
+= if I had slept, I'd feel better | uma causa passada e um resultado de agora | Had no if, e would com o verbo simples. | If I {hadn't moved} here, I {wouldn't know} you. | Se eu não tivesse me mudado, não conheceria você. | If he {had listened}, we{'d be} home now.
+= I wish I hadn't sold it | me arrependo | O mundo ao contrário, um degrau atrás. | I {wish} I{'d said} yes. | Queria ter dito que sim. | She {wishes} she {hadn't left}.
+= I could have died, it might have worked | o resultado era só possível | Could e might no lugar de would. | If we'd left earlier, we {might have made} it. | Se tivéssemos saído antes, talvez tivéssemos conseguido. | You {could have told} me if you'd wanted.
+? Como sei se 'd é had ou would? || Olhe para a palavra seguinte. Particípio, had: I'd seen. Verbo simples ou have, would: I'd see, I'd have seen.
+? Por que If I would have known está errado, se tantos americanos dizem? || O would entrou por simetria com o outro lado da frase. Na fala passa, na escrita é marcado como erro.
+? Por que If you had asked, I had told you não funciona? || O português até aceita "se você tivesse pedido, eu tinha contado". Em inglês o resultado exige would have.
+! "Se eu tivesse": if I had. "Eu teria": I would have.
 
 # b039 | B2 | I wish you would stop that
 refs: int 39
@@ -406,3 +464,23 @@ What do you hope for this year, and what do you only wish for? What's the differ
 ? [Diga em inglês] Eu queria não ter vendido o carro. => I wish I hadn't sold the car. | I wish I hadn't sold my car.
 ? [Corrija] I hope it would stop snowing. I wish you a safe trip arrives. I wish I would be there. => I wish it would stop snowing. I hope you have a safe trip. I wish I were there. | I hope it stops snowing. I hope you have a safe trip. I wish I were there. | I wish it would stop snowing. I wish you a safe trip. I wish I were there.
 open: A well that grants wishes has one rule: it takes everything literally. Tell three wishes, how they were said and what went wrong.
+
+~covers
+int 39A | wish somebody luck; hope para o que pode acontecer | t1 form w1 x1 x2
+int 39B | wish + passado e wish + had | t2 w2
+int 39C | I wish I could, I wish I could have | w3 q2
+int 39D | I wish it would stop | t2 t3 form w4 x3
+int 39E | would só para mudanças, não para situações | t4 q1
+
+~why
+Hope e wish dividem os desejos pelo tamanho da chance. Hope aposta: pode dar certo, e o verbo fica no presente. Wish suspira: não é assim, ou não vai ser, e o verbo recua.
+
+Quando o desejo depende da vontade de outro, da chuva, do vizinho, do telefone que não toca, entra o would. I wish you would stop tem dentro dela um "você poderia, e não quer". Por isso soa como reclamação.
+= I wish you luck, I hope you win | desejo algo a alguém | Wish com um nome, hope com uma frase. | I {hope} you {feel} better soon. | Espero que você melhore logo. | We {wish} you a {happy new year}!
+= I wish I were taller, I wish I hadn't said it | lamento agora ou lamento o passado | Um degrau para agora, dois para antes. | I {wish} I {knew} her name. | Queria saber o nome dela. | I {wish} I{'d brought} a coat.
+= I wish I could stay, I wish I could have gone | lamento não poder | Could para agora, could have para o que passou. | I {wish} I {could help}. | Queria poder ajudar. | I {wish} I {could have seen} it.
+= I wish it would stop raining | quero que algo mude, e reclamo | Precisa de outra pessoa ou coisa no comando. | I {wish} he {would call}. | Queria que ele ligasse. | I {wish} you {wouldn't do} that!
+? Por que I wish I would have more friends está errado? || Would aponta para a vontade de quem age, e ter amigos não é um ato de teimosia. Situações vão no passado: I wish I had more friends.
+? Por que I wish I could, e nunca I wish I would? || Ninguém reclama da própria teimosia como se fosse de outro. Sobre mim, o que falta é poder: could.
+? Por que I wish you pass the exam não se diz, se se diz I wish you luck? || Wish dá uma coisa à pessoa, e luck é uma coisa. Uma frase inteira, com verbo, pertence a hope: I hope you pass.
+! Pode acontecer: hope. Queria que fosse: wish + passado. Queria que alguém mudasse: wish + would.

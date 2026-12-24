@@ -103,6 +103,24 @@ Report the last conversation you had, as if you were explaining it to the police
 ? [Corrija] He said me that he will help, but he didn't came. => He told me that he would help, but he didn't come. | He told me he would help, but he didn't come. | He said that he would help, but he didn't come.
 open: Pass a message through seven people: a child, a lawyer, someone deaf, someone in love, a liar, a parrot and you. Tell us what each one said that the last one had said.
 
+~covers
+int 45A | fala direta e fala relatada | t1 form w1
+int 45B | a troca dos tempos; o that que cai | t1 form w1 w2 x1
+int 45C | o passado simples pode ficar como está | t2 w3 q2
+
+~why
+Quem relata uma fala não está mais lá. A conversa aconteceu ontem, e tudo o que era presente naquela hora agora é passado. Os verbos recuam junto com o relógio: am vira was, will vira would, have vira had. As palavras de lugar e de tempo também se ajustam, porque today já é that day.
+
+O português faz igual: "ele disse que estava cansado, que viria no dia seguinte". Aqui, seguir o ouvido funciona.
+= he said he was busy | conto o que alguém disse | Um passo para trás no tempo. O that é opcional. | She {said} she {didn't know}. | Ela disse que não sabia. | They {told} us they {were leaving}.
+= she said she would wait, he said he could help | a fala tinha will ou can | Would e could são os passados deles. | He {promised} he {would call}. | Ele prometeu que ligaria. | I {said} I {couldn't go}.
+= she said she woke up late | a fala já estava no passado | Pode ficar como está. O had só entra se a ordem puder confundir. | He {said} he {lost} his keys. | Ele disse que perdeu as chaves. | She {said} she{'d never been} there.
+= she said Chicago is windy | o que foi dito continua sendo verdade | O presente pode ficar. Recuar também está certo. | He {said} his name {is} Walt. | Ele disse que o nome dele é Walt. | They {told} me the road {is} closed.
+? Por que She said that she will come yesterday está errado? || O dia de vir já passou, e will ainda olha para a frente. She said she would come yesterday.
+? Woke ou had woken? || Os dois. Na conversa quase todo mundo deixa o passado simples, porque ninguém se perde.
+? Por que You said you liked fish!, se a pessoa ainda deveria gostar? || O prato está intacto, e a fala não combina com o que se vê. O passado marca essa distância: foi o que você disse, não o que é.
+! A conversa ficou para trás, e os verbos vão com ela.
+
 # b046 | B2 | He told me to wait. She asked me not to.
 refs: int 46
 pt: mandou esperar, pediu para não
@@ -205,6 +223,26 @@ What would you ask your future self to remember, and warn your past self not to 
 ? [Diga em inglês] Eles me convidaram para jantar com eles. => They invited me to have dinner with them. | They invited me to dinner with them. | They invited me to eat dinner with them.
 ? [Corrija] She said me to don't be late, and I told that I will try. => She told me not to be late, and I said that I would try. | She told me not to be late, and I said I would try. | She told me not to be late, and I told her that I would try. | She told me not to be late, and I told her I would try. | She told me not to be late, and I said I'd try.
 open: You've just come out of a room where a king, a cook and a child were all giving orders at once. Report to the people outside: who told whom to do what?
+
+~covers
+int 46A | quando ainda é verdade, o verbo pode ficar | w5
+int 46B | o passado quando a realidade é outra | w4 q2
+int 46C | say e tell | t1 form w1 x1 x3
+int 46D | told me to, asked me not to | t2 t3 t4 form w2 w3 x2
+
+~why
+Tell aponta para uma pessoa. Tell me, tell him: o ouvinte vem colado, sem to. Say aponta para as palavras: say hello, say something. Se a pessoa precisar aparecer, ela vem com to, say it to me. Em português "dizer" e "contar" se misturam, e daí sai he said me.
+
+Ordens e pedidos relatados perdem as aspas e viram uma tarefa entregue a alguém. "Wait here" se torna he told me to wait. O português diz "mandou que eu esperasse", com uma frase inteira. O inglês entrega a pessoa e o to.
+= he told me the truth, he said goodbye | escolho entre a pessoa e as palavras | Tell com alguém, say com o que foi dito. | {Tell} them I'm sick. | Diga a eles que estou doente. | What did she {say to} you?
+= she told me to sit down, he asked me to help | relato uma ordem ou um pedido | Tell manda, ask pede. | The doctor {told him to} rest. | O médico mandou ele descansar. | I {asked her to} wait.
+= she asked me not to tell anyone | relato um pedido para não fazer | O not vai antes do to. | He {warned us not to} swim there. | Ele avisou para não nadarmos lá. | Mom {told me not to} worry.
+= you said it was free! | o que me disseram não bate com o que vejo | O verbo recua obrigatoriamente. | They {said} you {were} in Canada! | Disseram que você estava no Canadá! | She {said} it {was} easy!
+= he told me he works nights | o que me disseram continua valendo | O verbo pode ficar no presente. Recuar também está certo. | Dev {told} me he {wants} to move. | O Dev me disse que quer se mudar. | She {said} the store {opens} at ten.
+? Por que He said me está errado, se He told me está certo? || Said guarda as palavras, e me não é uma palavra que foi dita. Tell guarda o ouvinte.
+? Por que Lauren said you were in the hospital, com a pessoa ali na sua frente? || Você acabou de ver que não é verdade. Com are, a frase contradiria os seus olhos.
+? Existem casos em que tell não tem pessoa? || Alguns blocos prontos: tell the truth, tell a story, tell a lie, tell the time.
+! Pessoa: tell. Palavras: say. Ordem: told me to.
 
 # b047 | B1 | Who told you? Who did you tell?
 refs: int 47
@@ -310,6 +348,25 @@ Choose an object near you. Ask it eight questions. Which answer would you like t
 ? [Corrija] Who did break the window? And what you were looking? => Who broke the window? And what were you looking for? | Who broke the window? And what were you looking at?
 open: You have one minute live with the oldest person in the world, and they answer every question with a question. Act out the interview.
 
+~covers
+int 47A | o sujeito depois do primeiro auxiliar | t1 form w1
+int 47B | do, does e did; sem do quando who ou what é o sujeito | t1 t2 t3 form w1 w2 x1 x2
+int 47C | a preposição no fim; whom | t4 form w3 usuk
+int 47D | perguntas negativas | t5 form w4 q2
+
+~why
+Uma pergunta procura uma peça que falta. Se falta quem recebeu, a frase precisa se abrir: o auxiliar vai para a frente e deixa ver o buraco. Who did you call? Se falta quem fez, o who já senta na cadeira do sujeito, a primeira. Não há nada para mover, e o do não tem o que fazer: Who called?
+
+É a mesma palavra em dois lugares. O português decide pelo contexto, "quem você chamou?", "quem chamou você?". O inglês decide pelo did.
+= is she coming?, what did he say? | pergunto sobre qualquer coisa, menos o sujeito | Auxiliar, sujeito, verbo. | {Have} you {eaten}? | Você já comeu? | {Why did} the train {stop}?
+= who called?, what happened? | pergunto quem fez ou o que causou | A ordem é a da afirmativa. | {Who lives} here? | Quem mora aqui? | {How many people came}?
+= who are you waiting for? | o verbo tem uma preposição | Ela espera no fim, no lugar de sempre. | What are you {looking at}? | Para o que você está olhando? | Who did you {go with}?
+= didn't you hear?, why don't we eat? | mostro surpresa, espero um sim ou faço uma sugestão | A negativa conta o que eu esperava. | {Haven't} we {met}? | A gente já não se conhece? | {Isn't it} beautiful?
+? Por que What means wrench? está errado? || What aqui é o que se procura, e wrench é o sujeito. Falta abrir a frase com does: What does wrench mean?
+? Respondo yes ou no a Didn't you hear it? || Olhe para o fato e esqueça a negativa. Ouviu: Yes, I did. Não ouviu: No, I didn't.
+? Por que a preposição fica lá no fim? || Ela pertence ao verbo, wait for, look at. Quando o who corre para a frente, ela não vai atrás. Só no estilo muito formal: To whom?
+! Who fez: sem do. Who recebeu: com do.
+
 # b048 | B2 | Do you know where he is?
 refs: int 48
 pt: você sabe onde ele está? (pergunta dentro de pergunta)
@@ -411,6 +468,23 @@ What do scientists not know yet? Which answer would change your week?
 ? [Diga em inglês] Eu não sei o que ele quer. => I don't know what he wants.
 ? [Corrija] She asked me where did I work and do I know who is the manager. => She asked me where I worked and if I knew who the manager was. | She asked me where I worked and whether I knew who the manager was. | She asked me where I work and if I know who the manager is.
 open: You wake up in a place you've never seen, in someone else's shoes. The first person you meet is suspicious. Find out everything without asking one direct question.
+
+~covers
+int 48A | a pergunta dentro de outra frase; if e whether | t1 t2 t3 form w1 w2 w3 x1 x2
+int 48B | perguntas relatadas | t4 form w4 x3
+
+~why
+A ordem invertida é um sinal luminoso: ela avisa que vem uma pergunta. Em Do you know where he is? o sinal já foi dado no começo, com do you know. A segunda metade é só o assunto da pergunta, e volta para a ordem comum: he is.
+
+O do some pela mesma razão. Ele só existia para acender a luz. I wonder what he wants não acende nada, então wants fica com o seu -s e trabalha sozinho.
+= do you know where he is? | pergunto com educação, por meio de outra frase | A luz acende uma vez só, no início. | {Can you tell me} what time {it is}? | Você pode me dizer que horas são? | {Do you know} where {the keys are}?
+= I don't know what it means | a frase nem é uma pergunta | Afirmo que não sei, lembro, imagino. Termina com ponto. | {I wonder why} he {left}. | Me pergunto por que ele foi embora. | {I forgot} where {I parked}.
+= do you know if they're open? | a pergunta de dentro é de sim ou não | If ou whether ocupa o lugar vazio, como o nosso "se". | {I'm not sure if} she{'s coming}. | Não sei se ela vem. | {Ask him whether} he {needs} help.
+= he asked me where I had been | conto depois o que me perguntaram | Ordem comum, e o verbo recua junto com o tempo. | They {asked} me {if I had} a license. | Perguntaram se eu tinha carteira. | She {wanted to know} what {I was} doing.
+? Por que Do you know what time is it? soa errado, se What time is it? está certo? || Sozinha, a pergunta precisa se anunciar. Depois de do you know, ela já foi anunciada, e o is volta para trás de it.
+? If ou whether? || Na conversa, if. Whether combina com or not e com escolhas: I don't know whether to stay or go.
+? Por que esse rodeio é mais educado? || Você não exige a resposta. Pergunta só se a pessoa sabe, e ela pode dizer que não sem se constranger.
+! Uma luz só: a pergunta de fora inverte, a de dentro não.
 
 # b049 | B1 | I hope so. So do I.
 refs: int 49
@@ -515,6 +589,26 @@ Will robots write poems people cry over? Is that good? Answer first in three wor
 ? [Diga em inglês] "Estou cansada." "Eu também." => "I'm tired." "So am I." | "I'm tired." "Me too."
 ? [Corrija] "I don't speak Greek." "So do I. And you like it?" "I think yes." => "I don't speak Greek." "Neither do I. Do you like it?" "I think so." | "I don't speak Greek." "Neither do I. And do you like it?" "I think so." | "I don't speak Greek." "Me neither. Do you like it?" "I think so."
 open: Two spies from enemy countries share a table by accident. They discover, one short answer at a time, that they have the same life.
+
+~covers
+int 49A | o auxiliar no lugar do verbo que não se repete | t1 form w1
+int 49B | you have?, it did?: interesse e surpresa | t2 w2
+int 49C | so do I, neither can I | t3 form w3 w4 x1 x2
+int 49D | I think so, I hope not | t4 form w5 x3
+
+~why
+Em português a gente responde repetindo o verbo: "Você viu?" "Vi." "Ela gosta?" "Gosta." O inglês responde com o auxiliar: Did you see it? I did. É a mesma economia, com outra peça na mão.
+
+So do I traz a peça para a frente. So quer dizer "assim também", e puxa o auxiliar, como numa pergunta. Neither faz igual com o não. Quem ouve sabe na primeira palavra se você concorda ou se também não.
+= I am, she doesn't, but he will | respondo ou comparo sem repetir o verbo | O auxiliar da pergunta volta na resposta. | He likes it, but {I don't}. | Ele gosta, mas eu não. | "Can you swim?" "{I can}."
+= you did?, she isn't? | reajo com surpresa ou interesse | Devolvo o auxiliar em forma de pergunta. É o nosso "é mesmo?". | "I met the mayor." "{You did}?" | "Conheci a prefeita." "Conheceu?" | "He's leaving." "{He is}?"
+= so do I, so am I | concordo com uma frase afirmativa | So, auxiliar, pessoa. | "I'm tired." "{So am I}." | "Estou cansado." "Eu também." | She passed, and {so did he}.
+= neither do I, neither can I | concordo com uma frase negativa | O neither já é o não. O auxiliar vem afirmativo. | "I can't ski." "{Neither can I}." | "Não sei esquiar." "Eu também não." | He didn't call, and {neither did she}.
+= I think so, I hope not | dou uma opinião sem repetir a frase | So carrega a frase inteira nas costas. | "Is it open?" "{I think so}." | "Está aberto?" "Acho que sim." | "Will it snow?" "{I hope not}."
+? Por que I think that yes está errado? || O inglês não põe yes dentro de uma frase. Quem faz esse papel é so: I think so.
+? Por que I don't think so, mas I hope not? || Think passa a negativa para a frente, como em I don't think it will. Hope não aceita isso: ninguém deixa de esperar, espera-se que não.
+? So do I ou so I do? || So do I, "eu também", inverte. So I do existe e é outra coisa: "é verdade, faço mesmo", dito com surpresa.
+! Eu também: so + auxiliar + I. Eu também não: neither + auxiliar + I.
 
 # b050 | B1 | You can swim, can't you?
 refs: int 50
@@ -622,3 +716,23 @@ What do people always say to you with a tag? "You're the quiet one, aren't you?"
 ? [Diga em inglês] Está frio, né? => It's cold, isn't it? | It's cold, right? | It's cold, huh?
 ? [Corrija] You live here, isn't it? You don't have a car, don't you? => You live here, don't you? You don't have a car, do you?
 open: You're stuck in an elevator with someone famous, and you don't want to ask directly who it is. Find out, using only sentences with tags.
+
+~covers
+int 50A | o que é uma tag e como se monta | t1 t3 form w1 x1 x2
+int 50B | afirmativa com tag negativa e o contrário; yes e no na resposta | t1 t2 form w1 w2 q2 x3
+int 50C | a melodia: voz que desce, voz que sobe; pedir com you don't have, do you? | t5 w3 w4
+int 50D | will you?; aren't I? | t4 q3 w5
+
+~why
+O "né?" do português serve para tudo. O inglês monta um "né?" sob medida, com as peças da própria frase: o auxiliar dela e a pessoa dela. E ele vem com o sinal trocado. Se a frase afirma, a pontinha nega.
+
+A troca de sinal tem lógica. Você apresenta a sua versão e, logo em seguida, abre a porta para a versão contrária. You're new, aren't you? É como dizer: é isso, ou não é?
+= it's cold, isn't it? | espero um sim | Frase afirmativa, pontinha negativa. | She {works} here, {doesn't she}? | Ela trabalha aqui, né? | You{'ve met} Tyler, {haven't you}?
+= you don't smoke, do you? | espero um não | Frase negativa, pontinha afirmativa. | They {didn't} win, {did they}? | Eles não ganharam, né? | You {can't} swim, {can you}?
+= nice day, isn't it? | quero só companhia na opinião | A voz desce. É conversa de fila, ninguém espera informação. | He{'s} funny, {isn't he}? | Ele é engraçado, né? | That {was} close, {wasn't it}?
+= you haven't seen my keys, have you? | peço algo ou pergunto de verdade | A voz sobe. Com a negativa, o pedido fica leve. | You {don't have} a pen, {do you}? | Você não teria uma caneta, teria? | It {isn't} broken, {is it}?
+= wait here, will you?, let's go, okay? | quero que alguém faça algo | Depois de uma ordem, will you. | Close the door, {will you}? | Fecha a porta, tá? | Listen to me, {will you}?
+? Por que You are Brazilian, isn't it? está errado? || A pontinha é feita com as peças da frase. A pessoa é you e o verbo é are, então aren't you.
+? You're not going, are you? Respondo yes ou no? || Pense só no fato. Se vai, Yes, I am. Se não vai, No, I'm not. O português deixaria dizer "sim, não vou". O inglês não deixa.
+? Por que I'm late, aren't I?, se ninguém diz I are? || Am not não tem contração aceita. Ain't ficou malvisto, e aren't ocupou o lugar.
+! Mesmo auxiliar, mesma pessoa, sinal trocado.

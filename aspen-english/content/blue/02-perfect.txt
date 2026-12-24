@@ -18,6 +18,9 @@ Use it for news: "There's been an accident." "The police have arrested two men."
 Americans often use the simple past here: "I lost my key." "Did you eat yet?" Both are correct. || Nos EUA o passado simples também serve para notícias recentes.
 ? Which one also sounds natural in the US? "I've already eaten." = :: I already ate. | I already eat. | I was already eat. || Already + passado. || I already ate.
 
+Use it for a period that is still open: your life, "recently", "so far", "in the last few days", and after "the first time": "It's the first time I've driven in snow." || O período ainda não fechou: a vida, os últimos dias, até agora. Depois de "é a primeira vez que", o inglês também usa have.
+? This is the second time you __ your keys today. :: have lost | lose | are losing || A contagem vai até agora. || the second time you have lost: até agora, duas vezes.
+
 ~form
 subject | have/has | participle
 I, you, we, they | {have} ('ve) | {finished}, {seen}, {been}
@@ -100,6 +103,26 @@ What have you just learned? What haven't you understood yet?
 ? [Diga em inglês] Alguém roubou a minha bicicleta! => Someone has stolen my bike! | Somebody has stolen my bike! | Someone stole my bike! | Somebody stole my bike! | Someone's stolen my bike! | Somebody's stolen my bike!
 ? [Corrija] Maya have been to the store. She'll be back in ten minutes. => Maya has gone to the store. She'll be back in ten minutes. | Maya's gone to the store. She'll be back in ten minutes.
 open: You've been away for a year without news. Your best friend tells you everything that has happened. Give us the ten most important changes, from the smallest to the biggest.
+
+~covers
+int 7A | have e has + particípio | t1 form w1
+int 7B | um período que continua até agora: ever, never, na vida | t6 w2 q1
+int 7C | recently, so far, in the last few days, since | t6 w2
+int 7D | it's the first time I've | t6 w3 q3
+
+~why
+Have quer dizer ter, e o sentido original ainda está ali. I have lost my key é quase "tenho minha chave perdida": o que eu possuo agora é o resultado. Por isso este tempo se chama perfeito e presente ao mesmo tempo. A ação está completa, e ela me pertence hoje.
+
+O português não tem uma forma igual. "Tenho perdido" quer dizer outra coisa, repetição. Traduza pelo sentido, "perdi", e guarde a pergunta: isso ainda importa agora?
+draw: O passado que chega até o agora :: now ; dot -3 I lost my key ; link -3 0 I still can't get in
+= I've lost my key, she's gone home | o fato passado explica a situação de agora | Dizendo que perdi, estou dizendo que não consigo entrar. | He{'s broken} his arm. | Ele quebrou o braço. | They{'ve closed} the road.
+= I've never seen snow, she's called twice so far | conto o que houve até agora, sem dizer quando | O período começou lá atrás e ainda não fechou. | I{'ve met} a lot of people here. | Conheci muita gente aqui. | {Have} you {heard} from Ben lately?
+= it's the first time I've seen snow | conto quantas vezes algo já aconteceu | A contagem vai até o presente, incluindo esta vez. | It's the first time I{'ve driven} a truck. | É a primeira vez que dirijo uma caminhonete. | This is the third time you{'ve asked}.
+= he's gone to Peru, he's been to Peru | digo se a pessoa ainda está lá | Gone foi e não voltou. Been foi, viu e voltou. | {Have} you ever {been to} Canada? | Você já esteve no Canadá? | Where's Dev? He{'s gone to} the bank.
+? Por que I have lost my wallet yesterday está errado? || Have põe a frase no presente, e yesterday põe no passado. As duas não cabem juntas. Com data, I lost.
+? Por que a mesma notícia pode ser I've lost ou I lost nos Estados Unidos? || O americano deixa a situação mostrar que importa agora, e usa a forma mais curta. Entenda as duas, use a que sair.
+? Por que o português diz "é a primeira vez que dirijo", no presente? || Porque olha para a ação de agora. O inglês olha para a conta: até hoje, contando esta, uma vez.
+! Aconteceu, sem dizer quando, e conta agora? Have + particípio.
 
 # b008 | B1 | It has stopped. It stopped at noon.
 refs: int 8
@@ -202,6 +225,26 @@ Which invention has changed your life most? Who invented it, and why?
 ? [Corrija] They have built this church in 1850, and last year somebody has bought it. => They built this church in 1850, and last year somebody bought it. | This church was built in 1850, and last year somebody bought it.
 open: Report on a disaster, big or small: first the news, then exactly how it happened, then what has changed since.
 
+~covers
+int 8A | novidades com present perfect ou passado simples | t1 t4 w1
+int 8B | notícia e história antiga; dar a notícia e depois os detalhes | t1 t2 form x1 x2 x3 w2 w3
+int 8C | o resultado vale agora; se a situação mudou, passado simples | t3 form w4 q2
+int 8D | just, already e yet nos dois tempos | w5
+
+~why
+Uma conversa costuma ter dois momentos. Primeiro se entrega a notícia, e ela pertence ao presente: They've closed the road. Depois vêm as perguntas, quando, onde, por quê, e a câmera volta para lá. Dali em diante tudo é passado simples: A tree fell on it at six.
+
+Repare no caminho: have abre o assunto e quase nunca volta. Quem insiste no have durante os detalhes soa como se estivesse sempre começando a contar.
+= I've burned myself! | dou a notícia | A pessoa ainda não sabe, e o resultado está aqui. | Somebody{'s stolen} my skis! | Alguém roubou meus esquis! | Maya{'s had} a baby!
+= I picked up a hot pan | conto como, quando ou por quê | O assunto já está aberto, e agora importa a cena. | How {did} you {do} it? | Como você fez isso? | It {happened} last night.
+= Mozart was a composer | falo de história ou de coisas antigas | Não é notícia para ninguém, e nada ficou em aberto. | Who {invented} the zipper? | Quem inventou o zíper? | My grandfather {built} this cabin.
+= I lost my key, but I found it | o resultado já não vale | Com I've lost, o ouvinte entende que a chave continua perdida. | The lift {broke}, but it's fine now. | O teleférico quebrou, mas já está bom. | She {went} out, and now she's back.
+= I just ate, I've already paid, did you call yet? | uso just, already ou yet | Nos Estados Unidos os dois tempos servem, e o passado simples é o mais ouvido. | I {just saw} him. | Acabei de vê-lo. | {Have} you {eaten yet}?
+? Por que Who has written Hamlet? soa engraçado? || Parece que o livro acabou de sair e você procura o autor na sala. Hamlet é história: Who wrote?
+? Por que The lift has stopped faz a pessoa olhar para o teleférico? || Porque diz que ele está parado agora. The lift stopped conta só o que aconteceu, e ele pode já estar andando.
+? Por que How have you done it? está errado depois de I cut my finger? || Você pergunta pela cena, que tem hora e lugar. A cena é passada: How did you do it?
+! Notícia: have. Detalhes: passado simples.
+
 # b009 | B1 | It's been snowing all night
 refs: int 9
 pt: present perfect contínuo
@@ -302,6 +345,25 @@ Look at someone's shoes, hands or face. What have they been doing today?
 ? [Diga em inglês] Está nevando desde ontem. => It's been snowing since yesterday. | It has been snowing since yesterday.
 ? [Corrija] I'm trying to call you since hours. Where you have been? => I've been trying to call you for hours. Where have you been?
 open: Three neighbors haven't slept for a week, each for a different reason. Say what each has been doing, how long it's been going on and how the stories meet.
+
+~covers
+int 9A | uma atividade que acabou de parar e deixou marcas | t1 t4 form w1 x3
+int 9B | how long, for, since: continua até agora | t2 t3 w2 w3 x1 x2
+int 9C | I am doing e I have been doing | t4 w4 q1
+
+~why
+Três peças, e cada uma faz o seu trabalho. Have liga ao presente, been carrega o be no passado, e o -ing abre a ação por dentro. Somando, sai uma atividade que vem se estendendo até aqui.
+
+O português tem um primo próximo: "venho trabalhando muito", "tem nevado desde ontem". A diferença é que nós também dizemos "estou esperando há uma hora", no presente. Em inglês, com for e since, o presente sozinho não alcança o começo.
+draw: Uma atividade que vem do passado até agora :: now ; wave -4 0 it's been snowing ; dot -4 since six
+= I'm tired, I've been working | uma atividade recente explica o que se vê agora | Ela pode ter acabado. As marcas ficaram: suor, chão molhado, olhos vermelhos. | You're wet! {Have} you {been swimming}? | Você está molhado! Estava nadando? | He{'s been crying}.
+= it's been snowing for two days | digo há quanto tempo algo está acontecendo | Começou lá atrás e continua. | How long {have} you {been waiting}? | Há quanto tempo você está esperando? | I{'ve been learning} English since 2020.
+= she's been calling me every day | algo vem se repetindo | Não é uma ação sem parar, é uma série que ainda não fechou. | They{'ve been going} there for years. | Eles vão lá há anos. | I{'ve been sleeping} badly lately.
+= I'm working, I've been working | separo o agora do até agora | O primeiro pede silêncio. O segundo explica o cansaço. | Hurry, we{'re waiting}! | Rápido, estamos esperando! | We{'ve been waiting} for an hour!
+? Por que I'm waiting for an hour não quer dizer "estou esperando há uma hora"? || I'm waiting só mostra o agora. Quem ouve entende um plano: vou esperar por uma hora. Para medir até aqui, I've been waiting.
+? Por que It's been raining não garante que esteja chovendo? || O tempo diz que a chuva vinha até agora. Pode ter parado há um minuto. O chão molhado conta o resto.
+? Por que é been, e não being? || Have pede particípio, e o particípio de be é been. O -ing vai no verbo seguinte: been waiting.
+! "Há quanto tempo está...?": how long have you been + -ing.
 
 # b010 | B2 | I've been painting. I've painted the ceiling.
 refs: int 10
@@ -406,6 +468,25 @@ What have you been meaning to do for months? Why haven't you done it?
 ? [Corrija] I've been breaking my glasses. How long have you been having yours? => I've broken my glasses. How long have you had yours? | I broke my glasses. How long have you had yours?
 open: Someone has locked themselves in a room for a month. Neighbors describe what they've been hearing and smelling, and at last the door opens: say what this person has made.
 
+~covers
+int 10A | a atividade e a ação completa | t1 t2 form w1 w2
+int 10B | mãos sujas e bicicleta consertada; o que você tem feito | t1 t2 w1 w2 q1
+int 10C | how long com o contínuo, how many com o simples | t3 w3 x2 x3
+int 10D | know, have; want e mean no contínuo | t4 t5 w4 x1
+
+~why
+Os dois tempos olham para o mesmo trecho, do passado até agora, com perguntas diferentes. O contínuo quer saber em que você andou ocupado. O simples quer saber o que ficou pronto.
+
+Imagine as mãos e a parede. Mãos cheias de tinta: she's been painting, e ninguém garante que terminou. Parede azul: she's painted it. O contínuo suja, o simples entrega.
+= he's been writing all day | me interessa a atividade | Pode ter terminado ou não. A frase não conta. | Your eyes are red. {Have} you {been reading}? | Seus olhos estão vermelhos. Estava lendo? | Who{'s been using} my shovel?
+= he's written the letter | me interessa o resultado | Está pronto, e dá para mostrar. | I{'ve fixed} your bike. | Consertei sua bicicleta. | They{'ve eaten} all the cookies.
+= ten letters, twice, three pages | digo quantos ou quantas vezes | Só se contam coisas acabadas, e por isso é o simples. | She{'s read} it three times. | Ela leu três vezes. | How many fish {have} you {caught}?
+= I've known, I've been meaning to | o verbo é de estado, ou é mean ou want | Estados ficam no simples. Mean, com o sentido de pretender, e want aceitam o contínuo. | I{'ve been meaning} to call you. | Faz tempo que quero te ligar. | We{'ve had} this dog for years.
+? Por que What have you been doing? e What have you done? soam tão diferentes? || A primeira é conversa de amigo: o que tem feito da vida? A segunda, sozinha, parece um susto: o que você aprontou?
+? Por que I've read your book for a week está errado? || Read no simples promete o livro terminado. Uma semana mede a atividade: I've been reading it for a week.
+? Por que Somebody's been eating my cookies, se os biscoitos acabaram? || Quem fala pensa na atividade, em alguém que anda metendo a mão no pote. Se o que importa é o pote vazio, Somebody's eaten my cookies.
+! Ocupação: been + -ing. Coisa pronta ou contada: particípio.
+
 # b011 | B1 | How long have you known him?
 refs: int 11
 pt: há quanto tempo (e continua)
@@ -506,6 +587,26 @@ How long have you been interested in the things you love? What started it?
 ? [Diga em inglês] Eles estão casados há cinquenta anos. => They've been married for fifty years. | They have been married for fifty years. | They've been married for 50 years. | They've been married fifty years.
 ? [Corrija] I know her since school and we are friends for ages. => I've known her since school and we've been friends for ages. | I have known her since school and we have been friends for ages.
 open: Interview a tree, a bridge or a very old dog. How long has it been there? What has it seen, wanted and never said?
+
+~covers
+int 11A | começou no passado e continua: have been, e não are | t1 form w1 x1 x2 x3
+int 11B | simples ou contínuo com how long | t2 w2
+int 11C | live e work; always só com o simples | t3 w3 q2
+int 11D | haven't since, haven't for | t4 w4 usuk
+
+~why
+O português olha para a situação de agora e pendura o começo nela: "eu conheço ela há dez anos". Conheço, no presente. O inglês não aceita, porque o presente simples não tem passado nenhum dentro. Dez anos precisam de um tempo que cubra os dez anos, e esse tempo é have + particípio.
+
+Quando você ouvir "há" ou "desde" na sua cabeça, com algo que ainda é verdade, já troque o verbo antes de abrir a boca.
+draw: A situação cobre todo o trecho até agora :: now ; bar -5 0 I've known her ; dot -5 ten years ago
+= I've known her for years, she's been sick since Monday | o verbo é de estado | Know, be, have, like, own: ficam no simples. | How long {have} you {had} that car? | Há quanto tempo você tem esse carro? | They{'ve been} married since May.
+= I've been studying for hours | o verbo é uma ação | O contínuo mostra que ela vem até aqui. | He{'s been snoring} since ten. | Ele está roncando desde as dez. | How long {have} they {been arguing}?
+= I've lived here, I've been living here | o verbo é live ou work | Os dois servem. O simples soa mais permanente. Com always, só o simples. | I{'ve always lived} near the sea. | Sempre morei perto do mar. | She{'s worked} here since 2015.
+= I haven't seen him since May | algo não acontece desde um momento | A ausência também se estende até agora. | It {hasn't rained} for weeks. | Não chove há semanas. | We {haven't spoken} in years.
+? Por que How long do you know him? soa estranho? || Do you know é uma foto de hoje. How long pede um filme desde o começo: How long have you known him?
+? Por que always não aceita o contínuo aqui? || O -ing sugere algo temporário, e always é a vida inteira. I've always loved snow.
+? Por que He is dead since 2010 está errado? || A situação começou em 2010 e continua: He's been dead since 2010. Mais natural é contar o fato: He died in 2010.
+! "Há dez anos", e ainda é: have + particípio, nunca o presente.
 
 # b012 | B1 | It's been a long time since
 refs: int 12
@@ -731,6 +832,24 @@ What have you done today that you've never done before? If nothing, what could i
 ? [Corrija] It's the second time you ask me this. I have answered it yesterday. => It's the second time you've asked me this. I answered it yesterday. | This is the second time you've asked me this. I answered it yesterday.
 open: Two people on a long bus ride play "Have you ever...?" Write or tell the conversation, until one answer changes everything.
 
+~covers
+int 13A | tempo terminado: passado simples; when e what time | t1 t4 form w1 x1
+int 13B | tempo ainda aberto e tempo fechado: today e yesterday | t2 t3 t5 form w2 w3 w4 x2 x3
+
+~why
+Olhe para a palavra de tempo antes de olhar para o verbo. Yesterday, last week, in 2010 têm uma porta fechada. O que ficou atrás dela só se conta com o passado simples. Today, this week, ever, so far têm a porta aberta, e o que aconteceu ali ainda faz parte do agora.
+
+A manhã mostra bem isso. Às dez horas, Have you seen Maya this morning? Às três da tarde, a manhã fechou: Did you see Maya this morning?
+draw: Porta fechada e porta aberta :: now ; box -5 -3 last week ; bar -2 0 this week
+= I saw it last night, when did you arrive? | o tempo já terminou | Toda pergunta com when e what time cai aqui, porque procura um ponto fechado. | {Did} you {sleep} well last night? | Você dormiu bem esta noite? | They {moved} in 2010.
+= I've seen two foxes this week | o tempo ainda está aberto | Pode aparecer mais uma antes de domingo. | I{'ve had} three coffees today. | Tomei três cafés hoje. | It {hasn't snowed} this month.
+= have you ever, it's the best I've ever had | falo da vida inteira até agora | A vida de quem está vivo é um tempo aberto. | {Have} you {ever eaten} octopus? | Você já comeu polvo? | It's the worst movie I{'ve ever seen}.
+= she has written ten books, she wrote ten books | falo da obra de alguém | Com have, ela está viva e pode escrever o décimo primeiro. Com o passado, a conta fechou. | He{'s won} three medals. | Ele ganhou três medalhas. | Mozart {wrote} over 600 pieces.
+? Por que I have been to Lima in 2015 está errado, se eu fui mesmo? || In 2015 fechou a porta. Sem a data, a frase fica certa: I've been to Lima.
+? Por que I've lived there for ten years e I lived there for ten years não são iguais? || Na primeira eu ainda moro lá. Na segunda já saí.
+? Posso usar os dois na mesma conversa? || É o que se faz: Have you ever been to Chile? Yes, I went in 2018. A pergunta é aberta, a resposta traz a data.
+! When? Porta fechada: passado simples. Até agora? Have + particípio.
+
 # b014 | B1 | By the time we got there, it had closed
 refs: int 14
 pt: passado anterior ao passado
@@ -834,6 +953,25 @@ What had you already learned by the age of fifteen that nobody had taught you?
 ? [Corrija] She was angry because I have forgotten her birthday, and she already ate the cake. => She was angry because I had forgotten her birthday, and she had already eaten the cake. | She was angry because I'd forgotten her birthday, and she'd already eaten the cake.
 open: A detective enters an empty room: a warm cup, an open window, one shoe. Say what had happened, step by step, before anyone arrived.
 
+~covers
+int 14A | had + particípio: já tinha acontecido | t1 form w1 x1 x2
+int 14B | present perfect e past perfect comparados | t4 w3 q3
+int 14C | left e had left: a ordem dos fatos | t2 t3 t5 w2 w4 x3
+
+~why
+Uma história anda para a frente. Às vezes quem conta precisa voltar atrás para explicar alguma coisa, e o ouvinte tem que perceber a volta. O had é o aviso: isto aconteceu antes do ponto em que estamos.
+
+O português faz o mesmo com "tinha": ela tinha saído. A forma coincide, e a tradução costuma funcionar. O que muda é a dose. O inglês usa had só quando a ordem poderia confundir, e volta logo ao passado simples.
+draw: Had marca o que já tinha acontecido :: now ; dot -4 the store had closed ; dot -2 we got there
+= when we arrived, the movie had started | um fato já estava completo quando o outro aconteceu | Had fica no que veio primeiro. | By the time I called, she{'d left}. | Quando liguei, ela já tinha saído. | The snow {had melted} before March.
+= I was nervous, I had never flown before | explico uma situação do passado | A história está no passado, e a causa é mais antiga. | He was sad. He{'d lost} his dog. | Ele estava triste. Tinha perdido o cachorro. | We were late because we{'d missed} the bus.
+= I'm full, I've eaten; I was full, I'd eaten | levo o present perfect para o passado | Muda o agora, muda o have para had. | I knew her. We{'d met} before. | Eu a conhecia. Já tínhamos nos encontrado. | It was the first time I{'d seen} the ocean.
+= after she left, I cried | after ou before já mostram a ordem | O passado simples basta. Had seria possível, só que desnecessário. | We ate after the guests {left}. | Comemos depois que os hóspedes saíram. | I {locked} the door before I went out.
+? Por que When I arrived, Dev left e When I arrived, Dev had left contam histórias diferentes? || Na primeira ele me viu e foi embora. Na segunda não o encontrei. O had muda a ordem dos fatos.
+? Por que não ponho had em tudo que é antigo? || Had só existe em relação a outro ponto do passado. Se a história segue na ordem, cada fato vai no passado simples.
+? Por que It was the first time I had seen snow? || No presente se diz it's the first time I've seen. Contando depois, tudo recua um passo: was, had seen.
+! Preciso voltar atrás na história? Had + particípio, e logo retomo o passado simples.
+
 # b015 | B2 | He had been waiting for years
 refs: int 15
 pt: past perfect contínuo
@@ -932,6 +1070,26 @@ What had you been doing for years before you noticed that you'd stopped enjoying
 ? [Diga em inglês] Fazia uma hora que esperávamos quando ele ligou. => We had been waiting for an hour when he called. | We'd been waiting for an hour when he called.
 ? [Corrija] We walked since dawn when we were seeing the house. => We had been walking since dawn when we saw the house. | We'd been walking since dawn when we saw the house.
 open: Begin with this sentence: "When the door finally opened, they had been waiting for nineteen years." Continue.
+
+~covers
+int 15A | had been + -ing: vinha acontecendo antes | t1 t2 form w1
+int 15B | have been doing e had been doing | form w2 x1 x2
+int 15C | was doing e had been doing | t3 form w3
+int 15D | verbos de estado | t4 w4 x3
+
+~why
+Este é o has been doing contado depois. Hoje eu digo I'm tired, I've been working. Amanhã, contando a história, digo I was tired, I'd been working. Só o ponto de observação mudou, de agora para um momento do passado.
+
+Ele serve para mostrar o que vinha se acumulando até uma cena: a espera, o cansaço, a chuva. A cena vem no passado simples, e o had been mostra o peso que ela carrega.
+draw: A atividade vinha até um momento do passado :: now ; wave -5 -2 we'd been driving ; dot -2 the car broke down
+= the streets were wet, it had been raining | uma atividade anterior explica a cena | Ela já podia ter parado. As marcas ficaram. | Her eyes were red. She{'d been crying}. | Os olhos dela estavam vermelhos. Tinha chorado. | He was sweating. He{'d been running}.
+= we'd been waiting for an hour when he came | digo há quanto tempo algo durava até então | For e since funcionam como no presente. | I{'d been living} there for a month when it burned down. | Eu morava lá havia um mês quando pegou fogo. | How long {had} you {been driving}?
+= it was raining, it had been raining | separo o que acontecia do que vinha antes | Was mostra a chuva caindo naquela hora. Had been mostra as poças. | They {were arguing} when I came in. | Eles estavam brigando quando entrei. | They {had been arguing}, and nobody spoke.
+= we'd known each other for years | o verbo é de estado | Fica sem -ing, como em todos os tempos. | I{'d always wanted} a boat. | Eu sempre quis ter um barco. | She{'d had} that car since college.
+? Por que I was waiting for two hours when she arrived soa errado? || Was waiting mostra só o instante. Para medir o que veio antes, a frase precisa do had been: I'd been waiting for two hours.
+? Preciso mesmo deste tempo? || Para falar, quase sempre dá para contornar: It rained all morning, so the streets were wet. Para entender filmes e livros, sim, ele está em toda parte.
+? Como ouço o had, se ele some? || I'd been vira quase "aid bin". O been sem have audível, em uma história no passado, é had.
+! Has been + -ing hoje. Had been + -ing na história.
 
 # b016 | B1 | I have a plan. We're having a meeting.
 refs: int 16
@@ -1034,6 +1192,24 @@ Describe a day when you had no money, no plan and a great time.
 ? [Corrija] Yesterday I hadn't money and we made a discussion about it. => Yesterday I didn't have money and we had an argument about it. | Yesterday I didn't have any money and we had an argument about it.
 open: A family has one hour to leave the house and one suitcase. Say what they have, what they take and what conversation they're having while they pack.
 
+~covers
+int 16A | have e have got para posse, família, doença, compromisso | t1 t2 form w1 x3
+int 16B | perguntas e negativas com do e com got; o passado | t1 t4 form w2 x1
+int 16C | have breakfast, have a party, have an experience | t3 w3 x2 q2
+
+~why
+Have é o verbo mais ocupado do inglês. Ele possui (I have a car), vive experiências (we had a great time), obriga (I have to go) e monta tempos (I have seen). Dos quatro serviços, só o último é de auxiliar puro. Nos outros ele é um verbo comum e pede do.
+
+Got entrou para dar corpo a um have que tinha encolhido. I've é um sopro, some na fala. I've got devolveu o peso. Por isso ele é informal e só aparece no presente, onde o encolhimento acontece.
+= I have a plan, I've got a plan | possuo algo, ou algo faz parte da minha vida | Família, dor, tempo, problema, compromisso. Sem -ing. | She {has} three brothers. | Ela tem três irmãos. | I{'ve got} a meeting at two.
+= do you have?, I didn't have | pergunto, nego ou vou para o passado | O caminho americano usa do e did. | {Did} you {have} a pet as a kid? | Você teve bicho quando criança? | We {don't have} time.
+= have lunch, have a look, have a fight | vivo ou faço algo | Aqui é ação, aceita -ing, e o got não entra. | We{'re having} a barbecue. | Estamos fazendo um churrasco. | {Have} a look at this!
+= I've got it!, you've got a point | uso uma expressão pronta | Muitas ficaram congeladas com got. | You{'ve got} a point. | Você tem razão nisso. | {I've got} to go.
+? Por que Have you a pen? soa antigo? || Já foi o normal. O have fazia as próprias perguntas, como o be. Hoje ele pede do, e a forma velha sobrou em livros e canções.
+? Por que have a party, e não make a party? || A festa é um acontecimento que se vive com os outros. Make faria dela um objeto. Throw a party também se diz, e é bem americano.
+? Por que I'm having a headache soa estranho? || Dor de cabeça se tem, como um guarda-chuva. Alguns médicos perguntam Are you having any pain?, porque pensam em episódios que vêm e vão.
+! Posse: sem -ing. Experiência: com -ing, se quiser.
+
 # b017 | B1 | It used to be easy
 refs: int 17
 pt: costumava, antigamente
@@ -1135,3 +1311,25 @@ Compare your grandparents' lives with yours. What did they use to do that you ne
 ? [Diga em inglês] Onde você morava antes de vir para cá? => Where did you live before you came here? | Where did you use to live before you came here? | Where did you live before coming here?
 ? [Corrija] When I was a kid I use to play here, and I would have a red bike. => When I was a kid I used to play here, and I had a red bike. | When I was a kid I used to play here, and I used to have a red bike.
 open: A house that used to be full is empty now. Walk through its rooms: who used to sleep here, what would happen on Sundays, what the walls used to hear.
+
+~covers
+int 17A | used to: fazia e não faz mais | t1 form w1
+int 17B | hábitos e situações que mudaram | t1 w1 w2
+int 17C | não existe no presente | t4 w3 x1
+int 17D | did you use to, didn't use to | t2 form w4 x2
+int 17E | used to e was doing | t3 q2 x3
+int 17F | used to do e be used to doing | q1
+
+~why
+Used to conta duas coisas de uma vez: era assim, e não é mais. Quem diz I used to smoke já respondeu à pergunta seguinte. É o contraste entre duas épocas, e a mudança fica no meio.
+
+O português usa "eu fumava", que não diz se a pessoa parou. Por isso o hábito é traduzir com o passado simples e perder metade da informação. Quando você quer dar esse ar de "antigamente", use used to.
+draw: Era assim, e hoje não é mais :: now ; dots -5,-4.2,-3.4,-2.6 I used to smoke ; aim 1 I don't anymore
+= I used to dance every weekend | fazia com frequência e parei | Um hábito inteiro, visto de longe. | He {used to call} me every day. | Ele me ligava todo dia. | We {used to go} camping.
+= there used to be a mill here, I used to be shy | uma situação mudou | Serve também para o que não é ação: ser, ter, morar, gostar. | This {used to be} a farm. | Aqui era uma fazenda. | She {used to have} long hair.
+= I usually go | falo de um hábito de hoje | Used to não tem presente. Para agora, o presente simples com usually. | I {usually walk} to work. | Costumo ir a pé para o trabalho. | They {usually eat} late.
+= did you use to?, I didn't use to | pergunto ou nego | O did carrega o passado, e o d de used cai na escrita. | {Did} you {use to} play here? | Você brincava aqui? | I {didn't use to} like snow.
+? Por que I'm used to living alone é outra coisa? || Ali used é um adjetivo, "acostumado", e o to é preposição, com -ing. I used to live alone: eu morava, não moro mais. I'm used to living alone: moro, e não me incomoda.
+? Por que não digo I used to go to Peru twice? || Duas vezes é uma conta, não um hábito. Fatos contados vão no passado simples. E para uma cena em andamento, was going.
+? Would serve no lugar de used to? || Para ações que se repetiam, sim, e soa como lembrança: Grandma would sing to us. Para situações, não: she used to live here, nunca would live.
+! Era assim, e mudou: used to.

@@ -104,6 +104,27 @@ Imagine not having a name for one day. What would you enjoy? What would you risk
 ? [Corrija] She suggested to leave early to avoid to get stuck in traffic. => She suggested leaving early to avoid getting stuck in traffic. | She suggested that we leave early to avoid getting stuck in traffic.
 open: Interview a very old person about what they've finished, given up, missed, avoided and kept on doing, and what they still can't imagine not doing.
 
+~covers
+int 51A | verbos que pedem -ing; a negativa | t1 t2 form w1 w2 x1 x3
+int 51B | give up, put off, go on, keep on | t4 w3
+int 51C | verbo + alguém + -ing | t3 w4
+int 51D | having done | q2
+int 51E | deny that, suggest that, recommend that | w5 x2
+
+~why
+O -ing transforma a ação em coisa. Cooking é o ato de cozinhar, algo que já se conhece, que se pode apreciar, evitar, terminar. Verbos como enjoy, avoid, finish e miss olham para uma ação que já existe na experiência da pessoa. Por isso pedem o -ing.
+
+O to aponta para o outro lado, para o que ainda vai ser feito. Essa imagem não explica todos os casos, e ajuda em muitos: I enjoy cooking, porque já cozinhei; I decided to cook, porque ainda vou.
+= I enjoy reading, she finished eating | gosto, termino, sinto falta, imagino | A ação é real ou familiar, e o verbo fala dela. | I {miss working} here. | Sinto falta de trabalhar aqui. | Have you {finished packing}?
+= he avoids driving at night, would you mind waiting? | evito, nego, arrisco, me incomodo | Também são atitudes diante de uma ação conhecida. | We can't {risk losing} it. | Não podemos correr o risco de perder. | Do you {mind helping} me?
+= keep trying, he gave up smoking | continuo, paro, adio | Em português: seguir fazendo, largar de fazer, deixar para depois. | She {kept talking}. | Ela continuou falando. | Don't {put off calling} her.
+= I can't imagine Walt skiing | falo da ação de outra pessoa | A pessoa entra no meio, sem to. | Sorry to {keep you waiting}. | Desculpe fazer você esperar. | I {remember him laughing}.
+= he suggested that we go | prefiro uma frase inteira | Suggest, recommend, deny e admit também aceitam that. | She {denied that} she{'d taken} it. | Ela negou que tivesse pegado. | I {suggest} we {wait}.
+? Por que He suggested to go está errado? || Suggest põe uma ideia na mesa, para todos olharem. Ideias são coisas, então -ing: he suggested going. Ou uma frase: he suggested that we go.
+? Stealing ou having stolen? || They denied stealing já basta, porque a ordem é clara. Having stolen sublinha que foi antes, e soa mais formal.
+? Por que She stopped to talk to me quer dizer o contrário? || Stop doing é largar a ação. Stop to do é interromper outra coisa para fazer essa. Com to, ela parou no caminho e conversou com você.
+! Ação conhecida, apreciada, evitada ou terminada: -ing.
+
 # b052 | B1 | He refused to say
 refs: int 52
 pt: verbos seguidos de to
@@ -206,6 +227,26 @@ What do people pretend to like? What do they pretend not to know?
 ? [Diga em inglês] Decidimos não vender a casa. => We decided not to sell the house. | We've decided not to sell the house.
 ? [Corrija] She refused helping me, so I had to learn how fix it. => She refused to help me, so I had to learn how to fix it.
 open: Someone in your family pretends to be asleep, deaf or ill whenever it's useful. Tell us how they do it, what they've managed to avoid, and the day it failed to work.
+
+~covers
+int 52A | verbos que pedem to; not to | t1 t2 form w1 w2 x1 x2
+int 52B | seem, appear, pretend, claim; to be doing, to have done | t3 form w3
+int 52C | dare | usuk w4
+int 52D | what to do, how to get there | t4 form w5 x3
+
+~why
+O to é uma seta. Nasceu como preposição de direção, a mesma de go to the store, e guarda esse gesto: a pessoa está aqui, a ação está lá na frente. Decidir, prometer, esperar, recusar e planejar olham para algo que ainda não foi feito. A seta combina com todos.
+
+Por isso I decided going soa estranho. Decidir é escolher um caminho, e o caminho pede a seta: I decided to go.
+= I decided to stay, she offered to help | escolho, ofereço, prometo, planejo | A ação fica à frente. | We {agreed to share} the cost. | Combinamos de dividir a despesa. | He {promised to call}.
+= they refused to pay, I forgot to lock it, he managed to win | recuso, falho, consigo | A seta aparece, e o verbo conta se ela chegou ao alvo. | I can't {afford to lose} this job. | Não posso me dar ao luxo de perder esse emprego. | She {learned to ski} at five.
+= he seems to be sleeping, you seem to have forgotten | descrevo uma aparência | Depois do to cabe be com -ing, ou have com particípio. | They {pretended not to see} us. | Fingiram que não nos viram. | He {claims to have met} the president.
+= I didn't dare tell him, how dare you! | falo de ter coragem | Dare vive entre os dois mundos, com ou sem to. | Nobody {dared to speak}. | Ninguém se atreveu a falar. | I {wouldn't dare ask}.
+= I don't know what to do, show me how to open it | não sei qual é o caminho | Palavra de pergunta, to, verbo. Em português: "o que fazer, como abrir". | Tell me {where to go}. | Me diga aonde ir. | We couldn't decide {what to buy}.
+? Por que Teach me how play está errado? || Em português "como tocar" já tem o infinitivo na terminação -ar. Em inglês ela fica fora do verbo, e é o to: how to play.
+? Por que promise not to tell, e não promise to not tell? || O not fica melhor fora do par to e verbo. Na fala muita gente põe no meio, e na escrita cuidada ele vem antes.
+? Como decoro quais verbos pedem to? || Pergunte se a ação ainda está à frente quando a pessoa decide, promete ou espera. A maioria responde que sim. O resto entra pelo uso.
+! A ação ainda está na frente: to.
 
 # b053 | B1 | I want you to stay
 refs: int 53
@@ -310,6 +351,24 @@ Who makes you laugh, think, spend money? Who never lets you win?
 ? [Corrija] I want that she lets me to drive, but she says me to wait. => I want her to let me drive, but she tells me to wait.
 open: A machine arrives that does whatever you want people to do. Say who you'd use it on, what you'd make them do, what you'd let them keep, and who would persuade you to turn it off.
 
+~covers
+int 53A | want somebody to do, help, expect | t1 form w1 w2 x1 x3 usuk
+int 53B | tell, remind, warn, persuade, get somebody to | t2 form w3
+int 53C | make e let; be made to | t3 t4 form w4 q1 q3 x2
+
+~why
+Em português um desejo sobre outra pessoa pede uma segunda frase: "quero que você fique". O inglês faz tudo numa frase só. Põe a pessoa logo depois do want, como se ela fosse a coisa desejada, e aponta a seta para o que ela deve fazer: I want you to stay.
+
+Por isso him, her, them, e não he, she, they. Para o inglês essa pessoa é o objeto do querer.
+= I want you to stay, would you like me to help? | quero algo que depende de outra pessoa | O that não tem lugar aqui. | She {wants him to call}. | Ela quer que ele ligue. | We {expected them to win}.
+= can you help me move this? | alguém dá uma mão | O to depois de help é opcional, e quase todo americano o deixa cair. | {Help me find} my phone. | Me ajude a achar meu celular. | He {helped us carry} the skis.
+= remind me to buy milk, I got him to sign | aviso, convido, convenço, ensino, obrigo | Com get, a pessoa foi convencida com jeito. | They {warned us not to go}. | Avisaram para não irmos. | She {taught me to skate}.
+= she made me laugh, let me see | causo ou permito | Sem to. São os dois verbos mais curtos e mais diretos do grupo. | He {made us wait}. | Ele nos fez esperar. | Her parents won't {let her go}.
+? Por que make e let não usam to? || São verbos antigos, da mesma família de can e must, que também grudam no verbo sem nada no meio. Não há distância entre fazer rir e rir.
+? Por que Do you want I help you? está errado? || Depois de want só cabe uma coisa ou uma pessoa, nunca uma frase com sujeito e verbo. A pessoa vira me, e a ação ganha o to.
+? Por que o to volta em I was made to wait? || Na passiva a pessoa sai do meio, e make fica longe do segundo verbo. O to faz a ponte. Let não gosta dessa forma, e se diz I was allowed to.
+! Quero que você faça: I want you to do.
+
 # b054 | B2 | I remember doing it. Remember to do it.
 refs: int 54
 pt: lembrar de ter feito, lembrar de fazer
@@ -412,6 +471,26 @@ What do you regret not saying? What are you glad you forgot to do?
 ? [Corrija] I remember to play here when I was a child. Now I regret to sell the house. => I remember playing here when I was a child. Now I regret selling the house. | I remember playing here when I was a child. Now I regret having sold the house.
 open: Two very old friends disagree about the most important night of their lives. What does each remember doing? What did they both forget to tell the others?
 
+~covers
+int 54A | as duas listas lado a lado | w1
+int 54B | remember, regret e go on mudam de sentido | t2 t3 t4 form w2 w3 w4 w5 x1 x2 x3
+int 54C | begin, start, continue, bother sem diferença | t1 w1 q2
+
+~why
+Aqui a imagem das duas direções funciona de verdade. O -ing olha para trás, para uma ação que já aconteceu. O to olha para a frente, para uma que falta fazer. I remember locking the door: tranquei, e a cena está na memória. I remembered to lock the door: a obrigação veio primeiro à cabeça, e só depois a chave girou.
+
+Regret segue o mesmo mapa. I regret telling her lamenta o que foi dito. I regret to tell you lamenta o que será dito nos próximos dois segundos.
+draw: Remember olha para os dois lados :: now ; dot -4 locking it ; link -4 0 I remember locking it ; aim 4 remember to lock it
+= it started raining, it started to rain | começo, continuo, não me dou ao trabalho | Tanto faz. | Don't {bother calling}. | Não precisa ligar. | They {continued to talk}.
+= I remember meeting her | a ação já aconteceu e está na memória | Vale também para I'll never forget. | I {remember being} here before. | Lembro de já ter estado aqui. | I'll {never forget seeing} snow.
+= remember to call, I forgot to buy milk | há algo a fazer | Primeiro a lembrança, depois a ação. | {Remember to turn} it off. | Lembre-se de desligar. | Did you {remember to pay}?
+= I regret selling it, we regret to inform you | lamento o que fiz, ou lamento o que vou dizer | O segundo é de carta oficial. | He {regrets leaving} school. | Ele se arrepende de ter largado a escola. | I {regret to say} no.
+= he went on eating, he went on to win | sigo na mesma ação ou passo para outra | Com to, há uma nova etapa. | She {went on talking}. | Ela continuou falando. | He {went on to become} a doctor.
+? Por que I don't remember to have met him está errado, se em português é "não me lembro de ter conhecido"? || O nosso infinitivo olha para os dois lados. O to do inglês só olha para a frente. Para trás, -ing: I don't remember meeting him.
+? Por que se evita It's starting raining? || Dois -ing seguidos cansam o ouvido. It's starting to rain.
+? Forget segue o remember? || Segue: I forgot to call, a ligação não aconteceu. I'll never forget calling, ela aconteceu.
+! -ing: já foi. To: ainda vai ser.
+
 # b055 | B2 | Try pushing it. Try to push it.
 refs: int 55
 pt: tentar fazer, experimentar fazer; precisar; não conseguir deixar de
@@ -512,6 +591,25 @@ What in the world needs fixing, and what only needs listening to?
 ? [Diga em inglês] Tente colocar mais sal. (experimente) => Try adding more salt. | Try putting in more salt. | Try adding some more salt. | Try putting more salt in it. | Try adding a little more salt.
 ? [Corrija] The roof needs to repair, so I tried calling him for an hour, but he didn't help me fixing it. => The roof needs repairing, so I tried to call him for an hour, but he didn't help me fix it. | The roof needs to be repaired, so I tried to call him for an hour, but he didn't help me fix it. | The roof needs repairing, so I tried calling him for an hour, but he didn't help me fix it. | The roof needs to be repaired, so I tried calling him for an hour, but he didn't help me fix it.
 open: You're alone in a spaceship and a red light goes on. Speak to Earth: what are you trying to do, what have you tried doing, what needs fixing, and what can't you help seeing out the window?
+
+~covers
+int 55A | try to do e try doing | t1 form w1 w2 x1
+int 55B | need to do e needs doing | t2 form w3 w4 x2
+int 55C | help to do, can't help doing | t3 t4 form w5 x3 q2
+
+~why
+Try to do é esforço: o alvo está na frente, e talvez você não alcance. Try doing é experiência: fazer é fácil, a dúvida é se vai adiantar. O português separa com dois verbos, "tentar abrir" e "experimentar abrir".
+
+Needs fixing tem outra lógica. Fixing ali é quase um nome, "conserto". O carro precisa de conserto. Por isso a forma é ativa e o sentido é passivo: quem conserta não é o carro.
+= I tried to lift it, but I couldn't | faço um esforço por algo difícil | Muitas vezes a frase termina em fracasso. | I {tried to stay} awake. | Tentei ficar acordado. | {Try to be} on time.
+= try adding salt, have you tried turning it off? | testo uma solução para ver se funciona | É a frase de todo suporte técnico. | {Try calling} her at work. | Experimente ligar para o trabalho dela. | I {tried eating} less.
+= I need to rest | uma pessoa tem algo a fazer | Need pede a seta. | You {need to see} this. | Você precisa ver isto. | We don't {need to hurry}.
+= the car needs fixing, it needs to be fixed | uma coisa precisa que alguém cuide dela | As duas formas dizem o mesmo. | These boots {need drying}. | Essas botas precisam secar. | The door {needs to be painted}.
+= I can't help laughing | não consigo me controlar | Help aqui guarda um sentido antigo, "evitar". | He {can't help worrying}. | Ele não consegue deixar de se preocupar. | I {couldn't help overhearing}.
+? Por que The grass needs to cut está errado? || Diria que a grama precisa cortar alguma coisa. Ela é cortada: needs to be cut, ou needs cutting.
+? Por que I can't help quer dizer "não consigo evitar", e não "não posso ajudar"? || As duas leituras existem. Com -ing depois, ou em I can't help it, vale "evitar". Sozinho, ou com uma pessoa, vale "ajudar": I can't help you.
+? Como sei se foi tried to open ou tried opening? || Pergunte qual era a dificuldade. Se era abrir, to. Se abrir era fácil e o problema era outro, como o calor da sala, -ing.
+! Esforço: try to. Experiência: try + -ing.
 
 # b056 | B2 | I like to get it done
 refs: int 56
@@ -619,6 +717,25 @@ Which event in history would you like to have seen? Where would you have stood?
 ? [Corrija] I would like going out, but my cat hates be alone. => I would like to go out, but my cat hates being alone. | I'd like to go out, but my cat hates to be alone. | I'd like to go out, but my cat hates being alone.
 open: Write your own list for the person who will know you best: what you like, how you like it done, what you'd hate them to forget, and what you'd like to have told them sooner.
 
+~covers
+int 56A | like, love, hate: -ing ou to; situação real; bom hábito | t1 t2 t3 form w1 w2 w3 x2
+int 56B | would like, would love to do | t4 form w4 x1
+int 56C | would like to have done | t5 form w5 x3
+
+~why
+I like fala do seu gosto, que já existe. Would like fala de uma vontade que nasceu agora, com alvo na frente. Por isso would like só aceita a seta: I'd like to go. Já com like, a mesma ação pode ser vista como coisa conhecida ou como algo a repetir, e as duas formas servem.
+
+Quando a escolha pesa, o -ing descreve o que você vive e aprecia, e o to descreve o que você acha certo fazer. I like cleaning, gosto de limpar. I like to clean on Fridays, tenho esse costume, com gosto ou sem gosto.
+= I hate getting up early, I love to read | digo do que gosto ou não gosto em geral | As duas formas servem. | He {loves meeting} people. | Ele adora conhecer gente. | I {hate to wait}.
+= I like working here | falo de uma situação que estou vivendo | Só -ing: a experiência é real e está em curso. | Do you {like living} alone? | Você gosta de morar sozinho? | She {liked being} a teacher.
+= I like to check twice | conto o que acho bom fazer | Pode nem ser um prazer. | I {like to arrive} early. | Prefiro chegar cedo. | He {likes to pay} on time.
+= I'd like to go, we'd love to help | quero algo agora ou numa ocasião | Só to. | I{'d love to see} that. | Eu adoraria ver isso. | I{'d hate to lose} it.
+= I'd like to have seen your face | lamento não ter feito | O have joga a vontade para o passado. | We{'d love to have stayed}. | Teríamos adorado ficar. | I{'d hate to have missed} it.
+? Por que I would like having a coffee está errado? || Would like olha para um café que ainda não chegou. A seta aponta para ele: to have.
+? Would mind é diferente? || É a exceção do grupo. Mind pede -ing sempre: Would you mind closing the door?
+? Por que Do you like dance? soa torto? || Assim dance é o nome, "a dança". Para a ação: dancing ou to dance.
+! Gosto em geral: -ing ou to. Quero agora: would like to.
+
 # b057 | B1 | I'd rather walk
 refs: int 57
 pt: prefiro, preferiria; prefiro que você não
@@ -720,6 +837,25 @@ What would you rather people didn't say to you? What would you prefer to hear?
 ? [Diga em inglês] Prefiro ir a pé. (hoje) => I'd rather walk. | I'd prefer to walk. | I would rather walk.
 ? [Corrija] I prefer live in a small town than in a city, and I'd rather you don't laugh. => I prefer living in a small town to living in a city, and I'd rather you didn't laugh. | I'd rather live in a small town than in a city, and I'd rather you didn't laugh. | I prefer to live in a small town rather than in a city, and I'd rather you didn't laugh.
 open: Two passengers, one seat. Each would rather the other had it, or so they say. Act out their politeness until it becomes a war.
+
+~covers
+int 57A | prefer doing to doing, prefer to do rather than | t1 form w1 x1
+int 57B | would prefer to do | t2 form w2
+int 57C | would rather do than do; I'd rather not | t3 form w3 x2 usuk
+int 57D | would rather somebody do | t4 form w4 x3 q2 usuk
+
+~why
+Rather quer dizer "mais cedo, antes". É o mesmo caminho do português: "antes andar do que esperar". I'd rather walk põe uma coisa na frente da outra, e o than mostra quem ficou atrás.
+
+Prefer compara de outro modo, com to: prefer dogs to cats. O português também diz "prefiro cachorros a gatos", com "a", embora quase ninguém fale assim. Aqui o inglês segue a regra que a nossa escola ensina.
+= I prefer driving to flying | digo o que prefiro em geral | To liga as duas coisas. | She {prefers tea to coffee}. | Ela prefere chá a café. | I {prefer reading to watching} TV.
+= I'd prefer to wait | escolho para esta vez | Would na frente, to depois. | {Would} you {prefer to sit} outside? | Você prefere sentar lá fora? | We{'d prefer to pay} now.
+= I'd rather walk than wait | escolho para esta vez, na conversa | Sem to dos dois lados. | I{'d rather stay} home. | Prefiro ficar em casa. | He{'d rather die than ask}.
+= I'd rather you didn't tell her | prefiro que outra pessoa faça ou não faça | Passado com sentido de agora. É o recuo de quem não quer mandar. | I{'d rather} we {left} now. | Eu preferia que fôssemos agora. | I{'d rather} you {drove}.
+? Por que I'd rather to go está errado? || Would já é um auxiliar, e rather fica no meio sem mudar nada. É como dizer I would go: sem to.
+? You didn't tell ou you not tell? || A primeira é a mais ouvida. A segunda, com a forma simples, também aparece nos Estados Unidos, pelo mesmo caminho de I suggest that he go.
+? Posso responder só I'd rather not? || Pode, e é uma recusa educada e completa. Ninguém precisa saber por quê.
+! Prefer: X to Y. Would rather: X than Y, sem to.
 
 # b058 | B1 | Without saying a word
 refs: int 58
@@ -824,6 +960,24 @@ How could you make a stranger's day better without speaking?
 ? [Corrija] I'm looking forward to meet you. After to finish work, how about have a coffee? => I'm looking forward to meeting you. After finishing work, how about having a coffee? | I'm looking forward to meeting you. After finishing work, how about having coffee? | I'm looking forward to meeting you. After finishing work, how about a coffee?
 open: Explain to an alien how to make a friend: by doing what, without doing what, before and after doing what, instead of what.
 
+~covers
+int 58A | preposição + -ing | t1 t3 form w1 x3
+int 58B | before, after, by, without + -ing | t1 t2 form w2 w3 x1
+int 58C | to preposição e to do infinitivo | t4 form w4 x2
+
+~why
+Depois de uma preposição cabe um nome: without sugar, after lunch, for you. Se o que vem é uma ação, ela precisa virar nome, e o -ing faz isso: without asking, after eating, for helping. O português usa o infinitivo, "sem pedir, depois de comer", porque o nosso infinitivo já funciona como nome.
+
+A confusão mora no to, que tem duas profissões. Em want to go ele é a seta do verbo. Em look forward to ele é preposição, igual a for e of, e pede -ing como as outras.
+= good at drawing, tired of waiting, thanks for coming | a frase tem uma preposição antes da ação | Vale para todas, sem exceção. | I'm {interested in working} here. | Tenho interesse em trabalhar aqui. | {How about going} out?
+= before leaving, after eating, without paying | digo quando ou sem o quê | As duas ações são da mesma pessoa. | Lock up {before leaving}. | Tranque tudo antes de sair. | He left {without saying} goodbye.
+= I learned by watching | digo de que maneira algo se faz | By responde à pergunta how. Em português basta o gerúndio: "aprendi olhando". | You save money {by cooking} at home. | Você economiza cozinhando em casa. | He got in {by breaking} a window.
+= I look forward to seeing you | o to é preposição | Look forward to, be used to, object to, prefer tea to coffee. | I {look forward to meeting} you. | Estou ansioso para conhecer você. | She {objects to paying}.
+? Como descubro de que tipo é o to? || Troque a ação por it. I look forward to it funciona, então é preposição, e vem -ing. I want to it não funciona, então é a seta, e vem o verbo simples.
+? Por que Before to eat está errado? || Before já é a preposição. O to seria uma segunda, sem serviço. Before eating, ou before I eat.
+? Por que "obrigado por ajudar" é for helping? || For é a preposição do motivo, e a ajuda vira nome: thanks for the help, thanks for helping.
+! Preposição pede nome, e ação com -ing é nome.
+
 # b059 | B1 | I'm used to it. I'll get used to it.
 refs: int 59
 pt: estar acostumado a, acostumar-se a
@@ -922,6 +1076,24 @@ What are people getting used to today that they shouldn't?
 ? [Diga em inglês] Você se acostuma. => You get used to it. | You'll get used to it.
 ? [Corrija] I used to living alone, so I don't am used to share a bathroom. => I'm used to living alone, so I'm not used to sharing a bathroom. | I used to live alone, so I'm not used to sharing a bathroom.
 open: You wake up one day and everyone walks backwards. Tell us your first day, your first month and your first year.
+
+~covers
+int 59A | a história de quem se acostumou | t1 t2 w1 w2
+int 59B | be used to e get used to | t1 t2 form w1 w2 x3
+int 59C | used to doing, nunca used to do | t1 w1 q1 x1
+int 59D | be used to doing e used to do | t3 form w3 x2
+
+~why
+I'm used to it tem um adjetivo no meio. Used aqui quer dizer "acostumado", como tired ou bored, e o to é preposição: acostumado a. Por isso depois vem coisa ou -ing. I'm used to the cold, I'm used to waking up early.
+
+Be conta o estado, já me acostumei. Get conta o caminho, estou me acostumando. É a mesma dupla de be cold e get cold, be married e get married.
+= I'm used to the noise, I'm used to waiting | não é estranho para mim | Pode ser no presente, no passado ou no futuro. | She {is used to living} alone. | Ela está acostumada a morar sozinha. | I {wasn't used to} the cold.
+= you'll get used to it | passa a ser normal, aos poucos | A frase que todo recém-chegado ouve. | I{'m getting used to} the food. | Estou me acostumando com a comida. | He never {got used to driving} here.
+= I used to live alone | falo de um hábito ou de uma situação que acabou | Sem be, e com o verbo simples. | We {used to ski} every day. | Esquiávamos todo dia. | I {used to be} shy.
+? Por que I'm used to wake up early está errado? || O to é preposição, e preposição não aceita verbo simples. Faça o teste: I'm used to it. Então, waking.
+? Se eu disser I used to drive on the left, o que entendem? || Que você dirigia pela esquerda e hoje não dirige mais. Com I'm used to driving, entendem que hoje isso é fácil para você.
+? A pronúncia muda? || Não. Nos dois casos se diz "iústa", com S de sapo e sem o D. Quem decide é o be antes e o verbo depois.
+! Tem be ou get: acostumado, com -ing. Não tem: era assim e acabou.
 
 # b060 | B2 | Sorry for shouting
 refs: int 60
@@ -1027,6 +1199,23 @@ Who would you like to thank, and for doing what? Why haven't you?
 ? [Corrija] He apologized me for to be late and insisted to take a taxi. => He apologized to me for being late and insisted on taking a taxi.
 open: Give the speech of someone who has just won a prize for the worst year of their life: whom do they thank, for doing what, whom do they forgive, and what did nobody succeed in preventing?
 
+~covers
+int 60A | verbo + preposição + -ing | t1 t3 form w1 w2 x1
+int 60B | verbo + pessoa + preposição + -ing; a passiva | t2 t4 form w3 w4 x2 x3
+
+~why
+Cada verbo escolheu a sua preposição há muito tempo, e a imagem costuma ter sentido. Insist on: em cima, apertando. Succeed in: dentro do alvo. Prevent from: afastando da ação. Accuse of: a culpa pertence a alguém. Vale olhar a imagem, e depois guardar o par como uma palavra só.
+
+O que não muda é o que vem em seguida. Preposição pede nome, então a ação vem com -ing.
+= she insisted on driving, he succeeded in opening it | o verbo já vem com preposição | Think of, dream of, feel like, look forward to, decide against. | I don't {feel like cooking}. | Não estou com vontade de cozinhar. | We're {thinking of moving}.
+= I apologized for being late | falo do motivo de um pedido de desculpas | Desculpa-se com alguém, to, por algo, for. | He {apologized for not calling}. | Ele se desculpou por não ter ligado. | {Sorry for bothering} you.
+= thank you for coming, they stopped us from leaving | a pessoa entra entre o verbo e a preposição | Accuse of, blame for, congratulate on, forgive for, prevent from. | She {thanked me for waiting}. | Ela me agradeceu por esperar. | Snow {kept us from skiing}.
+= he was accused of cheating | a pessoa vira o assunto | A preposição fica onde estava. | We were {thanked for coming}. | Nos agradeceram por ter vindo. | She was {blamed for losing} it.
+? Por que I'm thinking to buy a car está errado? || O verbo think anda com of ou about, e a preposição puxa o -ing. Com to, a frase pede outro verbo: I'm planning to buy a car.
+? Por que thank for, e congratulate on? || Agradece-se em troca de algo, e essa troca é for. Os parabéns pousam sobre o feito, e pousar é on. Em congratulate, for também se ouve.
+? O not entra onde? || Logo antes do -ing: He accused me of not telling the truth.
+! Aprenda o par inteiro: insist on doing, accuse somebody of doing.
+
 # b061 | B2 | It's no use crying
 refs: int 61
 pt: não adianta, vale a pena, ter dificuldade em
@@ -1130,6 +1319,27 @@ What is there no point in arguing about? What's always worth arguing about?
 ? [Corrija] We wasted two hours to look for a hotel. It doesn't worth to travel without a reservation. => We wasted two hours looking for a hotel. It isn't worth traveling without a reservation. | We wasted two hours looking for a hotel. It's not worth traveling without a reservation.
 open: You're allowed to tell your younger self three things: something not worth worrying about, something worth fighting for and something there's no point in hiding.
 
+~covers
+int 61A | no point in, no use, no good | t1 form w1
+int 61B | worth doing, worth it | t2 form w2 x1
+int 61C | have trouble, have difficulty doing | t3 form w3 x2
+int 61D | spend, waste, be busy doing | t4 form w4 x3
+int 61E | go skiing, go shopping | t4 form w5 q3
+
+~why
+Todas essas expressões têm um espaço para um nome. No point in this. Worth the money. Trouble with the car. Quando o que ocupa o espaço é uma ação, ela entra como nome, com -ing: no point in waiting, worth seeing, trouble sleeping.
+
+Em algumas havia um in que o tempo apagou. I had trouble in sleeping virou I had trouble sleeping. O -ing ficou como prova.
+= there's no point in arguing, it's no use calling | digo que não vai adiantar | Em português: não adianta, de nada serve. | {It's no use crying}. | Não adianta chorar. | {What's the point of waiting}?
+= it's worth seeing, it isn't worth it | digo que compensa ou não compensa | Worth é adjetivo, então usa be. | The view {is worth seeing}. | Vale a pena ver a vista. | It {isn't worth fixing}.
+= I had trouble sleeping | conto uma dificuldade | Também a problem, a hard time, difficulty. | Did you {have trouble finding} us? | Vocês tiveram dificuldade para nos achar? | I{'m having a hard time breathing}.
+= he spent an hour looking, I'm busy packing | digo em que o tempo foi gasto | Spend, waste, be busy. | I {wasted a day waiting}. | Perdi um dia esperando. | She{'s busy cooking}.
+= let's go skating | falo de esportes e passeios | Go com -ing, sem to no meio. | We {went fishing}. | Fomos pescar. | Do you ever {go hiking}?
+? Por que It doesn't worth está errado? || Worth parece verbo por causa do nosso "valer". Em inglês é adjetivo, como good: it isn't good, it isn't worth.
+? Por que I spent hours to find it soa estranho? || To contaria para que você gastou as horas, como um objetivo. O que se quer dizer é em que elas passaram: finding.
+? Por que go to swim é diferente de go swimming? || Go swimming é o programa, a atividade. Go to swim diz que alguém foi a um lugar com a finalidade de nadar. Para passeios, só a primeira.
+! Um lugar de nome, uma ação: -ing.
+
 # b062 | B1 | What's it for?
 refs: int 62
 pt: para (fazer), para que, para quê
@@ -1231,6 +1441,26 @@ What do you do so that other people won't worry?
 ? [Diga em inglês] Para que serve isto? => What's this for? | What is this for?
 ? [Corrija] We went to the mall for buy a present, and we left early for that we don't miss the bus. => We went to the mall to buy a present, and we left early so that we wouldn't miss the bus. | We went to the mall to buy a present, and we left early so we wouldn't miss the bus.
 open: Empty your bag or your pockets in front of a border guard from the year 3000. Explain what each thing is for, and why you carry it.
+
+~covers
+int 62A | to para dizer a finalidade | t1 form w1 x1 x2
+int 62B | a place to park, something to eat, a chair to sit on | w2 q2
+int 62C | for + nome, to + verbo; for doing; what for | t2 t3 form w3 w4
+int 62D | so that | t4 form w5 x3
+
+~why
+A finalidade é um alvo, e a seta do to já existe para isso. I went out to buy milk: saí na direção de comprar leite. O português precisa de "para" e do infinitivo, duas peças. O inglês resolve com uma, porque to já é "para".
+
+For também aponta, só que para coisas: for milk, for you. Misturar os dois dá for to buy, que hoje soa a música de caubói.
+= I went out to buy milk | digo para que faço algo | Uma ação serve a outra. | She called {to say} hello. | Ela ligou para dar oi. | We stopped {to rest}.
+= a place to park, something to eat, someone to talk to | digo para que serve uma coisa, um lugar ou uma pessoa | Se o verbo tem preposição, ela fica no fim. | I need a pen {to write with}. | Preciso de uma caneta para escrever. | There's nothing {to be afraid of}.
+= I went out for milk, it's for cutting bread | aponto uma coisa ou o uso geral de um objeto | For com nome, ou com -ing para ferramentas. | {What's} this button {for}? | Para que serve este botão? | This is {for opening} bottles.
+= it's time for us to go | a finalidade ou o momento é de outra pessoa | For apresenta a pessoa, to apresenta a ação. | There's no chair {for him to sit on}. | Não tem cadeira para ele se sentar. | I left it {for you to read}.
+= I wrote it down so I wouldn't forget | a finalidade é uma frase, com outro sujeito, com can ou com not | So that é "para que". O that quase sempre cai. | Speak up {so} we {can} hear. | Fale alto para a gente ouvir. | He ran {so that} he {wouldn't} miss it.
+? Por que for buy está errado, se "para comprar" é o normal? || For só segura nomes. O verbo simples pertence ao to. For ganha dos dois lados quando aponta uma coisa: for milk.
+? Por que a chair to sit on, com on no fim? || A pessoa senta sobre a cadeira, sit on. Tire o on, e a cadeira fica sem apoio na frase.
+? Por que não digo I went to the kitchen for washing the dishes? || For com -ing descreve o uso de um objeto. O motivo de uma pessoa ir a um lugar é to: to wash the dishes.
+! Para fazer: to. Para uma coisa: for. Para que alguém possa: so.
 
 # b063 | B2 | It was nice of you to come
 refs: int 63
@@ -1337,6 +1567,28 @@ What was the kindest thing anyone ever did for you? Begin: It was ... of them to
 ? [Corrija] Was very rude from him to leave. He was the first arrive and the first leave. => It was very rude of him to leave. He was the first to arrive and the first to leave. | It was very rude of him to leave. He was the first person to arrive and the first person to leave.
 open: Describe a person who is easy to love and hard to live with, or the opposite. Use only facts, and let us decide which.
 
+~covers
+int 63A | it's hard to understand him, he's hard to understand | t1 t2 form w1 w2 x1
+int 63B | nice of you to | t3 form w3 x2
+int 63C | sorry to hear, glad to see | t4 form w4
+int 63D | the first to, the only one to | t5 form w5 x3
+int 63E | sure to, likely to, bound to | w6
+
+~why
+It's hard to understand him começa com um it vazio, e deixa o importante para o fim. He's hard to understand puxa a pessoa para a frente. O buraco que ela deixou no fim continua vazio, e enchê-lo de novo com him seria nomear a mesma pessoa duas vezes.
+
+It was nice of you guarda uma ideia bonita. Of diz de onde vem a gentileza: ela é parte de você. Em português também é "gentileza da sua parte".
+= it's hard to find work | digo como é fazer algo | O it só segura a frase. | It's {easy to get} lost here. | É fácil se perder aqui. | It's {dangerous to ski} alone.
+= work is hard to find, a nice place to live | ponho a coisa na frente | O verbo termina sem objeto. | She's {easy to talk to}. | É fácil conversar com ela. | That's a {hard question to answer}.
+= it was kind of you to call | elogio ou critico alguém pelo que fez | Kind, nice, generous, careless, rude, silly. | It was {rude of him to laugh}. | Foi grosseria dele rir. | That's {sweet of you to say}.
+= I was sorry to hear that | digo o que senti ao saber ou ver algo | Glad, happy, surprised, relieved, sad. | We're {glad to be} home. | Estamos felizes de estar em casa. | I was {surprised to see} her.
+= he was the last to leave | falo de ordem ou de um único | First, second, next, last, only. | She was {the first to arrive}. | Ela foi a primeira a chegar. | You're {the only one to ask}.
+= she's likely to win, it's bound to snow | digo quanto algo é provável | Likely é provável, sure e bound são quase certos. | He{'s sure to call}. | Com certeza ele vai ligar. | It{'s not likely to happen}.
+? Por que This book is easy to read it está errado? || This book já é o objeto de read, só que foi para a frente. O it repetiria o livro.
+? Of you ou for you? || It was nice of you to help elogia você. It's hard for you to help descreve a situação para você. Of fala do caráter, for fala das condições.
+? Nice to meet you e Nice meeting you são iguais? || To olha para a frente: o encontro está começando. Meeting olha para trás: ele acabou, e a pessoa se despede.
+! A coisa foi para a frente? Deixe o fim vazio.
+
 # b064 | B2 | I'm afraid to look. I'm afraid of falling.
 refs: int 64
 pt: medo de fazer, medo de que aconteça
@@ -1440,6 +1692,26 @@ What do you dream of doing? What do you hope to do? Why aren't they the same thi
 ? [Corrija] I'm interested to buy your car, but I'm afraid of ask the price. => I'm interested in buying your car, but I'm afraid to ask the price.
 open: Someone stands at the open door of an airplane with a parachute. Write what they're afraid of, afraid to do, sorry for and interested to see, in the last ten seconds.
 
+~covers
+int 64A | afraid to do e afraid of doing | t1 form w1 w2 x1
+int 64B | interested in doing e interested to hear | t2 form w3 x2
+int 64C | sorry for e sorry to | t3 form w4 q2 x3
+int 64D | want to, think of; hope to, dream of; allow to, prevent from | t4 form w5
+
+~why
+O mapa é o mesmo de remember. To aponta para uma ação que a pessoa tem à frente e pode escolher. I'm afraid to jump: o trampolim está ali, e eu não pulo. Of falling não é escolha, é um acontecimento temido, posto na mesa como uma coisa.
+
+O português diz "medo de" para tudo: medo de pular, medo de cair. Para separar, pergunte se a pessoa decide a ação. Se decide, to. Se a ação só acontece com ela, of com -ing.
+= I'm afraid to look | não quero fazer, por medo do resultado | A ação depende de mim. | People are {afraid to speak} up. | As pessoas têm medo de se manifestar. | I was {scared to ask}.
+= I'm afraid of falling | temo que algo aconteça | A ação não é uma decisão. | He's {afraid of losing} his job. | Ele tem medo de perder o emprego. | She's {scared of being} alone.
+= I'm interested in buying it, I was interested to hear that | tenho vontade de fazer algo, ou achei uma notícia curiosa | O segundo quase só anda com hear, see, read, know. | Are you {interested in joining} us? | Você tem interesse em vir com a gente? | I'd be {interested to know} why.
+= sorry to bother you, sorry for shouting | peço desculpas agora ou por algo que já fiz | To para o que acontece neste instante, for para trás. | {Sorry to keep} you waiting. | Desculpe fazer você esperar. | I'm {sorry for being} rude.
+= I hope to win, I dream of winning | escolho entre verbos vizinhos | Cada um com a sua peça: want to e think of, allow to e stop from. | She {allowed us to stay}. | Ela nos deixou ficar. | Nobody {stopped us from staying}.
+? Por que I'm afraid to be hit by a car soa estranho? || Ninguém escolhe ser atropelado. É um acidente que se teme: of being hit.
+? E sorry to hear that, que fala de algo passado? || A notícia entra no ouvido agora, e o pesar é por ouvi-la. Sorry for hearing não existe.
+? Por que interested to work here está errado? || Interested pede in, e preposição pede -ing. Se quiser a seta, troque a palavra: I'd like to work here.
+! Eu decido e não faço: afraid to. Pode me acontecer: afraid of + -ing.
+
 # b065 | B2 | I saw him climb. I saw him climbing.
 refs: int 65
 pt: vi alguém fazer, vi alguém fazendo
@@ -1540,6 +1812,23 @@ What have you caught yourself doing lately? What did somebody catch you doing on
 ? [Diga em inglês] Eu nunca vi você chorar. => I've never seen you cry. | I have never seen you cry. | I've never seen you crying.
 ? [Corrija] I saw her to cross the street, and then I heard a car to stopping. => I saw her cross the street, and then I heard a car stopping. | I saw her cross the street, and then I heard a car stop. | I saw her crossing the street, and then I heard a car stop.
 open: Describe a crowd watching something that we can't see. What do they see happen? What do you see them doing? Let us guess what it is.
+
+~covers
+int 65A | see somebody do: a ação inteira | t1 form w1 x1 x2
+int 65B | see somebody doing: a ação no meio; smell, find | t1 t2 t3 form w2 w3
+int 65C | a diferença entre as duas | t1 q1 x3
+
+~why
+Os sentidos registram, e o inglês registra com eles o tamanho da cena. I saw him fall é o vídeo completo: estava em pé, caiu, ficou no chão. I saw him falling é uma foto tirada no meio do ar. O verbo simples fecha a ação, o -ing a deixa aberta, como nos tempos que você já conhece.
+
+O português também tem as duas: "vi o menino cair", "vi o menino caindo". Só não use to: entre os olhos e a cena não há distância nenhuma.
+= I saw her leave, I heard it break | percebi a ação do começo ao fim | Verbo simples, sem to e sem -s. | Did you {hear me come} in? | Você me ouviu entrar? | I {watched him open} it.
+= I saw her waiting for a bus | peguei a ação no meio | O que veio antes e o que veio depois ficam de fora. | I could {hear them laughing}. | Dava para ouvir os dois rindo. | We {saw a bear crossing} the road.
+= I found him sleeping, I can smell something burning | descubro alguém no meio de algo, ou sinto um cheiro | Find, catch e smell só com -ing. | She {caught me lying}. | Ela me pegou mentindo. | Do you {smell gas leaking}?
+? As duas servem quando a ação é longa? || Servem. I heard it rain e I heard it raining podem contar a mesma noite. Com ações curtas a diferença aparece: I heard it break é um estalo.
+? Por que I saw him to leave está errado? || See, hear, feel e watch grudam no verbo, como make e let. O to criaria uma distância que os olhos não têm.
+? E na passiva? || Aí o to volta, He was seen to leave, ou fica o -ing, He was seen leaving. A segunda é a que se ouve.
+! Vi tudo: do. Vi um pedaço: doing.
 
 # b066 | B2 | Running up the stairs, he lost a shoe
 refs: int 66
@@ -1644,3 +1933,21 @@ Having lived this long, what do you know that you didn't know at fifteen?
 ? [Diga em inglês] Não sabendo o que fazer, liguei para a minha irmã. => Not knowing what to do, I called my sister.
 ? [Corrija] Opening the door, the cat ran out. Not have a phone, I couldn't call you. => When I opened the door, the cat ran out. Not having a phone, I couldn't call you. | Opening the door, I saw the cat run out. Not having a phone, I couldn't call you. | As I opened the door, the cat ran out. Not having a phone, I couldn't call you.
 open: The clock strikes twelve. In one paragraph, tell what ten people in the same building are doing, having done, and not wanting to say.
+
+~covers
+int 66A | duas ações juntas, uma dentro da outra | t1 form w1 w2
+int 66B | having done: uma antes da outra | t2 form w3 x2
+int 66C | -ing para explicar por quê | t3 form w4 x3
+
+~why
+Esta construção é uma economia. Se as duas ações têm o mesmo dono, você diz o dono uma vez só e pendura a segunda ação com -ing. She sat there reading. O leitor completa sozinho: ela estava sentada, e era ela que lia.
+
+O preço da economia é a clareza sobre o dono. Quem abre a frase com -ing promete que o sujeito virá logo depois da vírgula. Walking home, the rain started quebra a promessa, e a chuva sai andando para casa.
+= she sat there reading | duas coisas acontecem juntas | Em português é o mesmo gerúndio. | He came in {singing}. | Ele entrou cantando. | Don't just stand there {doing nothing}!
+= I hurt my knee skiing | uma coisa acontece durante a outra | No lugar de while I was. | She cut her finger {opening} a can. | Ela cortou o dedo abrindo uma lata. | He fell asleep {watching} TV.
+= having finished, we went home | uma ação termina antes de a outra começar | Tem ar de texto escrito. Na fala, after ou when. | {Having paid}, he left. | Depois de pagar, ele saiu. | {Having seen} it twice, I stayed home.
+= feeling tired, I went to bed | explico o motivo | A causa abre a frase, e a vírgula a separa. | {Not knowing} the way, we asked. | Sem saber o caminho, perguntamos. | {Being} the youngest, I went first.
+? Por que Finished the work, we went home está errado? || O português permite "terminado o trabalho, fomos embora". Em inglês, finished sozinho parece descrever a gente. Having finished the work mostra que foi uma ação nossa, já completa.
+? Por que Looking out the window, a bear was in the yard faz rir? || O dono de looking tem de ser o sujeito da frase, e o sujeito é o urso. I saw a bear conserta tudo.
+? Uso isso falando? || As duas primeiras, sim. As que abrem a frase são de livro e de e-mail. Na conversa, because I was tired.
+! Um dono só, duas ações: a segunda vai com -ing.

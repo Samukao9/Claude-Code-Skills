@@ -104,6 +104,25 @@ Tell about a time when you managed to do something that everybody thought was im
 ? [Corrija] After three tries I could start the car, but I didn't can stop it. => After three tries I was able to start the car, but I couldn't stop it. | After three tries I managed to start the car, but I couldn't stop it.
 open: Five people are stuck in an elevator. Each one can do one unusual thing. Tell how they managed to get out, and what they couldn't agree on.
 
+~covers
+int 25A | can: possível, permitido, sei fazer | t1 form w1
+int 25B | be able to onde can não tem forma | t1 form w2 x1 x3
+int 25C | could para habilidade no passado e com os sentidos | t2 t5 w3
+int 25D | could, was able to e managed to numa ocasião | t3 t4 form w4 x2 q1
+
+~why
+Can é um verbo incompleto. Só tem duas formas, can e could. Não há infinitivo, nem particípio, nem -ing. Quando a frase precisa de uma dessas, ele chama um substituto que tem todas: be able to. Daí I'd like to be able to sing, e I haven't been able to sleep.
+
+No passado aparece uma diferença que o português também sente. "Eu sabia nadar" é could swim. "Consegui sair" é was able to get out. Could fala do que a pessoa era capaz, não do que ela conseguiu.
+= I can swim, can I sit here? | falo do que sei fazer, do que é possível ou permitido agora | Um verbo só para as três ideias, igual ao nosso "poder" e "saber". | {Can} you {drive} a truck? | Você sabe dirigir caminhão? | You {can park} here.
+= to be able to, will be able to, have been able to | can não tem a forma de que preciso | Depois de to, will, might, have, só be able to. | I might {be able to} help. | Talvez eu possa ajudar. | She hasn't {been able to} walk.
+= she could read at four, I could smell smoke | falo de uma capacidade geral ou de um sentido no passado | Os sentidos contam como estado, mesmo que durem um segundo. | We {could see} the whole valley. | Dava para ver o vale inteiro. | He {could speak} five languages.
+= we were able to escape, I managed to open it | conto que algo deu certo uma vez | Managed acrescenta esforço: foi difícil, e consegui. | I finally {managed to} sleep. | Finalmente consegui dormir. | They {were able to} fix the lift.
+? Por que After an hour, we could open the safe soa incompleto? || Could só diz que era possível, e o ouvinte fica esperando se abriram ou não. Para o feito, was able to ou managed to.
+? E na negativa? || Não há dúvida nenhuma: não ter conseguido é o mesmo que não ter sido capaz. I couldn't open it serve para tudo.
+? Por que I will can está errado? || Will pede um verbo no infinitivo, e can não tem. Will be able to, ou só can: I can help you tomorrow.
+! Capacidade: could. Feito, uma vez: was able to, managed to.
+
 # b026 | B2 | You could have told me
 refs: int 26
 pt: poderia (agora) e poderia ter feito
@@ -205,6 +224,27 @@ What could your city do with one empty building? Give five ideas, from sensible 
 ? [Corrija] She could of been a doctor, but she didn't wanted. => She could have been a doctor, but she didn't want to. | She could've been a doctor, but she didn't want to.
 open: Two old friends sit on a bench and talk about everything they could have been, bought, said and burned. End with something they could still do before dinner.
 
+~covers
+int 26A | could para ações possíveis agora ou no futuro, em sugestões | t1 form w1 x2
+int 26B | could para o que não é para valer | t2 w2
+int 26C | could para o que talvez seja verdade ou aconteça | w3 q1
+int 26D | could have done: era possível e não aconteceu | t3 form w4 x1 x3
+int 26E | couldn't e couldn't have | t4 form w5 q2
+
+~why
+Recuar o verbo para o passado também serve para afastar da realidade. Can diz que a porta está aberta. Could diz que há uma porta, talvez, se alguém quiser. Por isso ele amacia sugestões: We could go to the lake.
+
+Com have e particípio, a porta fica para trás, fechada. You could have called fala de uma chance que existiu e que ninguém pegou. O tom faz o resto: alívio, inveja ou reclamação.
+= we could go to the lake | dou uma ideia sem pressionar | Can também serve, e é mais direto. | You {could ask} Lucia. | Você poderia perguntar à Lucia. | We {could take} turns.
+= I could sleep for a week | exagero, e todos sabem | Ninguém dorme uma semana. Can pareceria uma promessa. | I'm so hungry I {could eat} a horse. | Estou com tanta fome que comeria um boi. | I {could scream}!
+= it could be true, it could snow later | algo é possível, sem certeza | Can fala do que acontece em geral. Could fala deste caso. | Careful, that {could be} hot. | Cuidado, isso pode estar quente. | They {could be} anywhere.
+= you could have called, he could have died | era possível, e não aconteceu | O fato foi outro. | You {could have told} me! | Você podia ter me avisado! | We {could have won}.
+= I couldn't have done it without you | teria sido impossível | A frase imagina a situação sem a ajuda e nega. | It {couldn't have been} better. | Não poderia ter sido melhor. | She {couldn't have known}.
+? Por que It can be true soa errado, se "pode ser verdade" é tão comum? || Can diz que coisas assim acontecem em geral: Winters here can be long. Para uma dúvida sobre este caso, could, may ou might.
+? I couldn't do it é passado ou imaginação? || Pode ser os dois, e o contexto decide. I couldn't sleep last night é passado. I couldn't live in a big city é imaginação: eu não aguentaria.
+? Por que I could have went está errado? || Have pede particípio, e o de go é gone. Went só anda sozinho.
+! Chance aberta: could. Chance perdida: could have + particípio.
+
 # b027 | B2 | He must be lost. He can't have left.
 refs: int 27
 pt: deve ser, não pode ser (dedução)
@@ -305,6 +345,24 @@ Someone looks at you and deduces your life. What do they get wrong?
 ? [Diga em inglês] Não pode ser verdade. => It can't be true. | That can't be true. | This can't be true.
 ? [Corrija] I can't find my bag. I must left it on the bus. The driver mustn't have found it already. => I can't find my bag. I must have left it on the bus. The driver can't have found it already. | I can't find my bag. I must have left it on the bus. The driver couldn't have found it already.
 open: You enter an apartment: a birthday cake with one slice missing, a wet umbrella in July, the radio playing in Finnish. Deduce everything: who, when, why.
+
+~covers
+int 27A | must e must not para certezas tiradas de pistas | t1 t4 form w1 x1
+int 27B | must have done, must have been doing | t3 form w3 x3
+int 27C | can't e must not: impossível e improvável | t2 t4 form w2 q1 x2
+
+~why
+Must quer dizer obrigação. Aqui a obrigação é da lógica. As luzes estão acesas, o carro está na garagem: a conclusão é forçada, he must be home. O português fez o mesmo caminho com "deve": você deve ir, deve estar em casa.
+
+O contrário não é must not, é can't. Se a lógica fecha a porta, a coisa não pode ser. Must not também existe, um pouco mais fraco: as pistas apontam para o não.
+= you must be tired | tenho certeza por causa das pistas | Quem vê a cena conclui. Ninguém contou. | You {must be} Maya's sister. | Você deve ser a irmã da Maya. | It {must be} cold out there.
+= you can't be hungry | é impossível, pelo que sei | Você acabou de almoçar. A lógica não deixa. | That {can't be} right. | Isso não pode estar certo. | They {can't be} serious.
+= it must have rained, he can't have left | concluo sobre o passado | Have com particípio leva a dedução para trás. | I {must have left} it at home. | Devo ter deixado em casa. | She {must have been driving} all night.
+= he must be waiting | concluo sobre algo em andamento | Be com -ing entra depois de must. | They {must be having} fun. | Devem estar se divertindo. | You {must be joking}!
+? Por que You mustn't be hungry não funciona para "não pode estar com fome"? || Mustn't, junto, é proibição. Para o impossível, can't. Must not, separado, aparece nos Estados Unidos com o sentido de "acho que não": He must not like me.
+? Por que It must rained está errado? || Depois de must só cabe o verbo puro. O passado precisa do have para entrar: must have rained.
+? Must é mais forte do que is? || Mais fraco. He is home é fato visto. He must be home é conclusão, e por isso ainda admite surpresa.
+! As pistas obrigam: must. As pistas proíbem: can't. No passado, have + particípio.
 
 # b028 | B1 | She may know. She might have seen it.
 refs: int 28
@@ -409,6 +467,24 @@ Look at a stranger. Who might they be going to meet? What may have just happened
 ? [Corrija] Maybe she can have got lost. She may to be waiting for us. => She might have gotten lost. She may be waiting for us. | Maybe she got lost. She may be waiting for us. | She may have gotten lost. She may be waiting for us. | She might have gotten lost. She might be waiting for us.
 open: A letter arrives for someone who has never lived in your house. Before you open it, tell us everything it might be.
 
+~covers
+int 28A | may e might: talvez | t1 t2 t4 form w1 w2 x1 x3
+int 28B | may have e might have | t3 form w3 x2
+int 28C | could parecido com might; couldn't diferente de might not | t4 w4 q1
+
+~why
+Entre o certo e o impossível há um campo grande, e é ali que a maioria das conversas vive. May e might plantam uma placa de "talvez" na frente do verbo. O português usa "talvez" com o verbo mudado, "talvez ela saiba". Em inglês o verbo fica puro: she may know.
+
+Might é, na origem, o passado de may. Como could e would, ele recua um passo da realidade e soa um pouco mais incerto. Na fala americana essa diferença quase sumiu, e might ganhou.
+= it may be true, she might know | é possível agora | Vale por perhaps, com a frase no lugar. | He {might be} in the garage. | Talvez ele esteja na garagem. | They {may not know} yet.
+= he might be sleeping | talvez esteja acontecendo agora | Be com -ing depois de might. | Don't knock. They {might be sleeping}. | Não bata. Talvez estejam dormindo. | She {may be working} late.
+= she might have left it at home | talvez tenha acontecido | Have com particípio leva a dúvida para o passado. | I {might have met} him once. | Talvez eu o tenha conhecido uma vez. | They {may have gotten} lost.
+= it could be true, you could have dropped it | uso could com o mesmo sentido | Na afirmativa os três se trocam. | That {could be} the problem. | Esse pode ser o problema. | Someone {could have seen} us.
+? Por que She couldn't have known e She might not have known são tão diferentes? || Couldn't fecha a porta: era impossível ela saber. Might not deixa aberta: talvez não soubesse.
+? Por que maybe e may be não são a mesma coisa? || Maybe é uma palavra só, um "talvez" que abre a frase: Maybe he's sick. May be é o verbo: He may be sick.
+? Por que não digo It mights rain? || Might, must, can, should não mudam com he, she ou it. São verbos sem -s e sem to.
+! Talvez agora: might + verbo. Talvez antes: might have + particípio.
+
 # b029 | B1 | It might snow. We might as well wait.
 refs: int 29
 pt: pode ser que (futuro); já que é assim
@@ -509,6 +585,26 @@ When did you last say "we might as well"? What happened next?
 ? [Diga em inglês] Talvez neve amanhã. => It might snow tomorrow. | It may snow tomorrow. | Maybe it'll snow tomorrow. | Maybe it will snow tomorrow.
 ? [Corrija] Don't call at eight, I might eating. We might as well to meet at nine. => Don't call at eight, I might be eating. We might as well meet at nine.
 open: You have a free day in a city you don't know, no phone and twenty dollars. Say what you might do, what might go wrong and what you might as well try.
+
+~covers
+int 29A | may e might para planos e acontecimentos futuros | t1 form w1 x1 x3
+int 29B | might quando a situação não é real | w5 q1
+int 29C | might be -ing | t2 form w2
+int 29D | might as well | t3 form w4 x2 q2
+
+~why
+Quando o futuro ainda não se decidiu, will promete demais. Might guarda a porta aberta: I might go to Lima. Quem ouve entende que não deve contar com isso, e ninguém fica devendo nada.
+
+Might as well nasceu dessa ideia. O ônibus já foi. Esperar uma hora ou andar, tanto faz, então "é tão bom quanto" andar. A expressão carrega um dar de ombros: já que é assim, vamos.
+= I might go to Lima | um plano meu ainda está em dúvida | Entre I will e I won't. | We {might stay} home tonight. | Talvez a gente fique em casa hoje. | I {might not finish} today.
+= I might be sleeping then | talvez eu esteja no meio de algo num momento futuro | É o will be sleeping sem a certeza. | Call first. I {might be working}. | Ligue antes. Talvez eu esteja trabalhando. | They {may be skiing} by then.
+= take a hat, it might get cold | aviso sobre o que pode acontecer | O conselho vem com o motivo. | Drive slowly. There {might be} ice. | Dirija devagar. Pode ter gelo. | It {may take} a while.
+= we might as well walk | não há opção melhor | A vontade é pouca, e o motivo para não fazer também. | It's late. We {might as well} stay. | Está tarde. Já que é assim, ficamos. | You {might as well} ask.
+= if I had a boat, I might live on it | imagino algo que não é real, e nem assim tenho certeza | Aqui só might, porque may ficaria perto demais do possível. | If they paid more, I {might stay}. | Se pagassem mais, talvez eu ficasse. | If I were you, I {might wait}.
+? Por que If they paid me better, I may stay soa errado? || Paid coloca tudo no campo do irreal, e a outra metade precisa ir junto. Might é a forma recuada de may.
+? Might as well é um convite animado? || Não. É a melhor opção de um cardápio ruim. Para animar alguém, Let's walk!
+? Por que I'll might be late está errado? || Will e might disputam a mesma vaga, antes do verbo. Só um deles entra.
+! Futuro em dúvida: might. Sem opção melhor: might as well.
 
 # b030 | B1 | You have to. You must not.
 refs: int 30
@@ -612,6 +708,26 @@ Which rule at work or at school would you erase? Which one must never change?
 ? [Corrija] We must to leave at six yesterday, and we hadn't to say goodbye. => We had to leave at six yesterday, and we didn't have to say goodbye.
 open: Explain to a visitor from the future what people of our time have to do every day, don't have to do anymore and must never do at the dinner table.
 
+~covers
+int 30A | have to em todos os tempos | t1 t2 form w1 x3
+int 30B | must em regras escritas; had to no passado | t4 w2 x2
+int 30C | must not e don't have to | t3 form w3 w4 x1 q1
+int 30D | have got to | w5 usuk
+
+~why
+Must e have to dizem "é preciso", e a fonte costuma ser diferente. Must sai de quem fala: You must see this movie! Have to vem de fora: a regra, o chefe, a situação. Na conversa americana have to ficou com quase tudo, e must sobrou para placas, contratos e paixões.
+
+Na negativa os dois se separam de vez. Don't have to tira a obrigação, e você fica livre. Must not põe uma proibição. Trocar um pelo outro pode custar caro.
+= I have to go, she has to work | a situação obriga | Funciona em qualquer tempo, porque have é um verbo completo. | I {had to} walk home. | Tive que voltar a pé. | {Do} you {have to} leave?
+= helmets must be worn, you must try this! | leio uma regra ou insisto com entusiasmo | Na fala do dia a dia, must soa forte. | You {must see} this view! | Você tem que ver essa vista! | Doors {must stay} closed.
+= you don't have to come | não é preciso, você escolhe | A obrigação sumiu. Fazer continua permitido. | You {don't have to} pay now. | Você não precisa pagar agora. | We {didn't have to} wait.
+= you must not touch it, you can't park here | é proibido | Na fala, can't é o mais comum. Must not é placa ou aviso sério. | You {can't smoke} in here. | Não pode fumar aqui. | You {must not tell} anyone.
+= I've got to go | digo que tenho que fazer algo, na fala | Vira gotta. Só no presente. | We{'ve got to} hurry. | Temos que correr. | She{'s got to} be careful.
+? Por que You don't have to smoke here é uma frase engraçada? || Ela diz que fumar não é obrigatório, como se fosse um favor não acender. Para proibir, You can't smoke here.
+? Por que Yesterday I must work está errado? || Must não tem passado. Had to cobre o lugar dele.
+? Por que Have you to go? não se usa? || Have to segue o caminho dos verbos comuns, e a pergunta precisa de do: Do you have to go?
+! Livre para escolher: don't have to. Proibido: must not, can't.
+
 # b031 | B1 | You should have seen his face
 refs: int 31
 pt: deveria, deveria ter
@@ -712,6 +828,25 @@ What should you have said to someone, once? Say it now.
 ? [Diga em inglês] O que eu deveria fazer? => What should I do?
 ? [Corrija] You shouldn't to come yesterday. The doctor says you should have stay in bed. => You shouldn't have come yesterday. The doctor says you should have stayed in bed. | You shouldn't have come yesterday. The doctor says you should stay in bed.
 open: Judge a famous fairy tale: what should each character have done? Who should apologize to whom? How should it really end?
+
+~covers
+int 31A | conselho e opinião; I think you should | t1 t2 form w1 x1 x3
+int 31B | should I?, should we? | w2
+int 31C | o que se espera, o que não está certo | t3 form w3 q2
+int 31D | should have done | t4 form w4 x2
+
+~why
+Should compara o mundo como ele é com o mundo como devia ser. You should rest: no mundo certo, você está na cama. The bus should be here: no mundo certo, ele já chegou. É por isso que a mesma palavra dá conselhos e faz previsões.
+
+Com have e particípio, o mundo certo ficou para trás. I should have asked conta duas coisas: perguntar era o certo, e eu não perguntei. É a frase do arrependimento.
+= you should call her | dou um conselho ou uma opinião | É mais leve do que have to. A pessoa pode recusar sem ofender. | You {should get} some rest. | Você deveria descansar. | I don't think we {should wait}.
+= should I open the window? | ofereço ou peço uma sugestão | É o jeito americano, onde o britânico diria shall. | {Should} we {order} now? | Vamos pedir agora? | What {should} I {say}?
+= she should be here by now | espero que algo seja assim | Se não é, alguma coisa deu errado. | It {should be} easy to find. | Deve ser fácil de achar. | This {shouldn't take} long.
+= I should have asked | critico ou lamento o que passou | O certo não foi feito, ou o errado foi. | You {should have seen} his face! | Você tinha que ver a cara dele! | We {shouldn't have laughed}.
+? Por que I think you shouldn't go soa duro? || O inglês prefere negar o próprio pensamento: I don't think you should go. A opinião fica igual, e a porta, menos batida.
+? She should pass é conselho ou previsão? || Previsão: estudou, então é o que se espera. Com ações que a pessoa controla, costuma ser conselho.
+? Por que I should studied more está errado? || Falta o have, que é quem leva o conselho para o passado: I should have studied. Na fala, shoulda.
+! O certo agora: should. O certo que não aconteceu: should have + particípio.
 
 # b032 | B2 | I suggest that he go
 refs: int 32
@@ -817,6 +952,25 @@ What would you demand that your government do tomorrow?
 ? [Corrija] He recommended me to not go, and she suggested that he goes instead. => He recommended that I not go, and she suggested that he go instead. | He recommended I not go, and she suggested he go instead.
 open: You're a mediator between two enemies: neighbors, countries or a dog and a cat. Say what each side demands, what you recommend that they do and what it's essential that nobody mention.
 
+~covers
+int 32A | a forma simples depois de suggest that | t1 form w1
+int 32B | os verbos e expressões que a pedem | t1 t4 w1 w3
+int 32C | a negativa, o passado e o be | t2 t3 w2 q2 x2
+int 32D | outras construções com insist e suggest | t5 w4 x1 x3
+
+~why
+Quem sugere não descreve um fato, descreve uma vontade. I know that he goes conta o que acontece. I suggest that he go fala de algo que ainda não existe. O inglês marca essa diferença tirando o -s: o verbo fica nu, porque não está preso a ninguém nem a nenhum tempo.
+
+O português faz o mesmo com o subjuntivo, "sugiro que ele vá, que ele vá, que ele fosse". Você já sente a hora de usar. É só trocar "vá, esteja, faça" pela forma simples.
+= I suggest that he wait | sugiro, recomendo, insisto ou exijo | Vale para suggest, recommend, insist, demand, propose, ask. O that pode cair. | They {insisted} she {stay} for dinner. | Insistiram que ela ficasse para o jantar. | I {recommend} you {bring} gloves.
+= I insisted that she stay | o verbo principal está no passado | A forma simples não muda. Vontade não tem tempo. | He {asked} that we {be} quiet. | Ele pediu que ficássemos quietos. | The doctor {suggested} he {rest}.
+= it's essential that everyone be there | digo que algo é necessário | Important, essential, necessary, vital. | It's {vital} that you {not be} late. | É vital que você não se atrase. | It's {important} that he {know} this.
+= I suggest waiting, he insisted on paying | prefiro uma forma mais leve | Suggest com -ing, insist com on e -ing. São as mais comuns na conversa. | She {suggested going} by train. | Ela sugeriu ir de trem. | He {insisted on driving}.
+? Por que I recommend you to try soa errado, se I advise you to try está certo? || Cada verbo tem a sua construção. Advise, ask e tell pegam a pessoa e o to. Recommend e suggest pedem uma frase inteira: that you try.
+? Por que that he not go, sem does? || O do carrega tempo e pessoa, e aqui não há nenhum dos dois. O not vai sozinho antes do verbo.
+? Preciso falar assim? || Na conversa muitos dizem that he goes, ou fogem para suggest + -ing. Em e-mail de trabalho e prova americana, a forma simples é a esperada.
+! "Que ele vá, que ela seja": he go, she be.
+
 # b033 | B2 | We'd better go. It's time you knew.
 refs: int 33
 pt: é melhor (urgente); já está na hora
@@ -918,6 +1072,24 @@ What is it time your country, your family or your best friend did?
 ? [Diga em inglês] É melhor você levar um casaco. => You'd better take a coat. | You had better take a coat. | You'd better bring a coat. | You'd better take a jacket.
 ? [Corrija] We'd better to go now, or we lose the train. It's time you will buy a watch. => We'd better go now, or we'll miss the train. It's time you bought a watch.
 open: You have ten minutes to prepare a friend for the most important dinner of their life. Tell them what they'd better do, had better not mention, and what it's time they admitted.
+
+~covers
+int 33A | had better: é melhor, ou haverá problema | t1 t2 form w1 w2 x1 x2
+int 33B | had better e should | t3 q1
+int 33C | it's time to e it's time you did | t4 form w3 w4 x3 usuk
+
+~why
+Had better tem forma de passado e fala de agora. É aquele passo para trás que o inglês dá quando compara o que existe com outra possibilidade: ir é melhor do que ficar. A ameaça mora no que não se diz: se eu não for, alguma coisa ruim acontece.
+
+It's time you went usa o mesmo recuo. O verbo no passado mostra o mundo certo, em que você já foi. O mundo real está atrasado.
+= I'd better go | é aconselhável agora, por causa de um risco | Um caso concreto, com consequência perto. | You{'d better} take a map. | É melhor você levar um mapa. | We{'d better} hurry.
+= you'd better not | é melhor não fazer | O not vai depois de better. Dito com voz séria, é ameaça. | I{'d better not} eat that. | É melhor eu não comer isso. | He{'d better not} be late again.
+= it's time to go | chegou a hora | Neutro, sem reclamação. | {It's time to} wake up. | Está na hora de acordar. | {It's time for us to} leave.
+= it's time you told her | já devia ter sido feito | O passado marca o atraso. It's about time reforça. | {It's time} we {went} home. | Já passou da hora de irmos. | {It's about time} he {found} a job.
+? Por que não digo People had better read more? || Had better é para uma situação, com risco. Para uma opinião geral, should: People should read more.
+? Por que You'd not better está errado? || Had better anda como uma peça só, e nada entra no meio. A negativa vem depois: had better not.
+? Por que It's time you tell him não funciona? || Tell, no presente, não mostra atraso nenhum. Ou você usa o passado, told, ou muda a frase: It's time to tell him.
+! Risco agora: had better. Já passou da hora: it's time + passado.
 
 # b034 | B2 | I'd love to. He said he would.
 refs: int 34
@@ -1022,6 +1194,25 @@ What did people tell you adulthood would be like? What were they wrong about?
 ? [Corrija] She said she will help, but when I called, she didn't would answer. Would be better to go alone. => She said she would help, but when I called, she wouldn't answer. It would be better to go alone. | She said she'd help, but when I called, she wouldn't answer. It would be better to go alone.
 open: Describe the life someone promised you, or one you promised yourself: how it would look, what it would smell of, who would be there. Then open the real door.
 
+~covers
+int 34A | imaginar agora e imaginar o passado | t1 t2 form w1 w2 x2 x3
+int 34B | will e would; a promessa contada depois; a recusa | t3 t4 w3 w4 x1
+int 34C | would para o que se repetia | w5 q2
+
+~why
+Would é will com um passo para trás. O passo pode ser no tempo: she says she will come, she said she would come. Pode ser na realidade: I will stay é um plano, I would stay é um desejo com um "mas" escondido. A palavra é uma só, e o contexto diz para que lado foi o passo.
+
+O português tem uma terminação para isso, "-ria": ficaria, viria, diria. Ela também serve para os dois casos.
+= it would be nice, I'd live here | imagino algo que não é real | Há sempre uma condição no ar, dita ou não. | I{'d love} a hot shower. | Eu adoraria um banho quente. | That {would take} forever.
+= I'd have called, but | imagino um passado que não aconteceu | Would have e particípio: "teria ligado". | You {would have hated} it. | Você teria odiado. | I {wouldn't have said} that.
+= she said she would call | conto depois uma promessa ou uma previsão | O will de ontem vira would hoje. | He {promised} he{'d help}. | Ele prometeu que ajudaria. | I {knew} it {would snow}.
+= the car wouldn't start | conto uma recusa no passado | É o won't da porta emperrada, contado depois. | He {wouldn't listen}. | Ele não quis ouvir. | The baby {wouldn't sleep}.
+= every summer we would swim here | lembro algo que se repetia | Tem gosto de lembrança. Só com ações. | Grandpa {would tell} us stories. | O vovô contava histórias para a gente. | She{'d sit} there for hours.
+? Por que I would like that you come não funciona? || Want e would like não aceitam uma frase com that. Eles pegam a pessoa e o to: I'd like you to come.
+? Would e used to servem os dois para lembranças? || Para ações repetidas, sim. Para situações, só used to: we used to live here, nunca we would live here.
+? Por que Would be nice, sem it, está errado? || A cadeira do sujeito ficou vazia. It would be nice. No bate-papo escrito às vezes some, como em português.
+! "-ria": would. "Teria feito": would have done.
+
 # b035 | B1 | Could you do me a favor?
 refs: int 35
 pt: pedir, oferecer, convidar, pedir permissão
@@ -1123,3 +1314,22 @@ Say the same request to a friend, a boss, a king and a cat.
 ? [Diga em inglês] Você se importa de esperar cinco minutos? => Do you mind waiting five minutes? | Would you mind waiting five minutes? | Do you mind waiting for five minutes? | Would you mind waiting for five minutes?
 ? [Corrija] "Do you like to come to my house on Sunday?" "Yes! May you give me the address?" => "Would you like to come to my house on Sunday?" "Yes! Could you give me the address?" | "Would you like to come to my house on Sunday?" "Yes! Can you give me the address?"
 open: You're on the phone with the most powerful person in the world, and you need a small favor. Begin, ask, insist politely, offer something back and say goodbye.
+
+~covers
+int 35A | pedir que alguém faça algo | t1 form w1 x2
+int 35B | pedir uma coisa | t2 form w2 x3 usuk
+int 35C | pedir permissão | t3 form w3 q2
+int 35D | oferecer e convidar | t4 form w4 x1
+
+~why
+Educação, em inglês, é distância. Quanto mais o verbo se afasta do agora, mais espaço o outro tem para dizer não. Can you help me? está perto. Could you help me? recua um passo. Do you think you could possibly help me? já está na calçada.
+
+O português faz o mesmo com "poderia", e ainda usa "por favor" e diminutivos. O inglês confia mais no verbo. Um please no fim de um I want continua sendo um I want.
+= can you wait?, could you wait? | peço que alguém faça algo | Can entre amigos, could com quem não conheço. | {Could you} close the door? | Você poderia fechar a porta? | {Do you think you could} drive me home?
+= can I have, could I get | peço uma coisa | No balcão, é assim que se compra. | {Could we have} the check, please? | Pode trazer a conta, por favor? | {Can I get} two coffees?
+= can I sit here?, do you mind if I sit here? | peço permissão | May é o mais formal. | {Is it okay if} I park here? | Tudo bem se eu estacionar aqui? | {May I} ask you something?
+= would you like some tea?, would you like to come? | ofereço ou convido | Would like é o "gostaria". Sem o would, a pergunta vira pesquisa de gosto. | {Would you like} a seat? | Quer se sentar? | {Would you like to} dance?
+? Por que Do you like to go out with me? não é um convite? || Pergunta se, em geral, sair com você é agradável. Para uma noite específica, Would you like to?
+? Por que respondo No quando deixo alguém se sentar? || Do you mind pergunta se você se incomoda. No, go ahead quer dizer: não me incomodo, fique à vontade.
+? Por que May you open the door? está errado? || May pede ou dá permissão, e só combina com I e we nas perguntas. Quem abre a porta é o outro, então Could you.
+! Quanto mais longe do agora, mais educado: can, could, do you think you could.

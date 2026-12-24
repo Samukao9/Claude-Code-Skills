@@ -100,6 +100,23 @@ Plan a perfect day for a person you miss. What time does it start? Who are you m
 ? [Corrija] My train is leaving every day at six, and tomorrow I meet my boss at the station at five. => My train leaves every day at six, and tomorrow I'm meeting my boss at the station at five.
 open: You're the assistant of a very strange person: a magician, a dictator, a dog. Read their schedule for tomorrow aloud and solve two conflicts.
 
+~covers
+int 18A | presente contínuo para o que já está combinado | t1 t2 form w1 x1 x2
+int 18B | presente simples para horários e programas | t3 t4 form w2 w3 x3
+
+~why
+O inglês não tem um tempo só para o futuro. Ele escolhe a forma pela força que o futuro já tem agora. Um jantar marcado, com mesa reservada, já começou de certo jeito: I'm having dinner with Maya. Por isso leva o presente contínuo.
+
+Um horário de ônibus tem mais força ainda. Está impresso, não depende de ninguém, é quase uma lei. E lei é presente simples: The bus leaves at seven.
+= I'm seeing the lawyer on Friday | já combinei com alguém | Há outra pessoa, uma reserva, um bilhete. A palavra de tempo evita a confusão com o agora. | {Are} you {doing} anything tonight? | Você vai fazer alguma coisa hoje à noite? | We{'re getting} married in June.
+= the movie starts at 7:30 | falo de um horário ou de um programa | Trens, aulas, lojas, jogos. | What time {does} the store {open}? | A que horas abre a loja? | The season {ends} in April.
+= I start on Monday | meu plano é fixo como um horário | Trabalho novo, turno, prova. | I {finish} at six tomorrow. | Amanhã eu saio às seis. | We {fly} home on Sunday.
+= what are you doing tonight? | pergunto pelos planos de alguém | É a pergunta natural antes de um convite. | What {are} you {doing} this weekend? | O que você vai fazer neste fim de semana? | {Are} you {coming} to the party?
+? Por que I will play tennis tomorrow soa como se eu decidisse agora? || Will é a decisão nascendo. Se a quadra está reservada, a decisão já passou: I'm playing tennis.
+? Por que What do you do tonight? não funciona? || O presente simples pergunta pela rotina, e tonight é uma noite só. What are you doing tonight?
+? O português também faz isso? || Faz, e com mais liberdade: "viajo amanhã", "o filme começa às oito". Em inglês o primeiro vira contínuo e o segundo fica no simples.
+! Combinado com alguém: be + -ing. Impresso num horário: presente simples.
+
 # b019 | B1 | We're going to do this
 refs: int 19
 pt: be going to: intenção e sinais
@@ -200,6 +217,26 @@ Look out the window. What's going to happen in the next hour? What's your eviden
 ? [Diga em inglês] O que você vai fazer com o dinheiro? => What are you going to do with the money?
 ? [Corrija] Careful! This glass will fall! I was going warn you. => Careful! This glass is going to fall! I was going to warn you. | Careful! That glass is going to fall! I was going to warn you.
 open: Comment live on a disaster in slow motion: a wedding, a cake, a parade. Say what's going to happen, from what you can see, and what they were going to do instead.
+
+~covers
+int 19A | going to: já decidi | t1 form w1 x2 x3
+int 19B | I am doing e I am going to do | t2 q1
+int 19C | o que se vê agora mostra o que vai acontecer | t3 form w2 x1
+int 19D | was going to: pretendia e não fiz | t4 form w3
+
+~why
+I'm going to quit é, palavra por palavra, "estou indo para largar". A pessoa já está a caminho. O corpo ainda não chegou, mas a intenção partiu. O português usa a mesma imagem, "vou largar", e aqui a tradução ajuda.
+
+A previsão nasce da mesma ideia. Se as nuvens estão pretas, a chuva já está vindo pela estrada, e você a vê: It's going to rain.
+draw: A intenção já saiu, a ação ainda vem :: dot -2 I decided ; now ; link -2 3 ; aim 3 I'm going to quit
+= I'm going to learn Greek | já decidi, com ou sem data | A decisão veio antes da conversa. | We{'re going to} paint the kitchen. | Vamos pintar a cozinha. | I{'m not going to} wait.
+= look, it's going to fall! | vejo agora o sinal do que vem | A prova está diante dos olhos, ou no corpo: I'm going to sneeze. | Watch out! You{'re going to} slip! | Cuidado! Você vai escorregar! | She{'s going to} be tall.
+= I was going to call you | eu pretendia, e não fiz | O caminho foi interrompido. Muito usado para se desculpar. | I {was going to} tell you. | Eu ia te contar. | We {were going to} drive, but it snowed.
+= what are you going to do? | pergunto pela intenção | Diante de um problema, é a pergunta natural. | What {are} you {going to} say? | O que você vai dizer? | How long {are} they {going to} stay?
+? I'm leaving on Friday e I'm going to leave on Friday são iguais? || Quase. A primeira sugere passagem comprada e gente avisada. A segunda garante só a decisão.
+? Por que The baby will fall! não serve para um susto? || Will é opinião, coisa pensada. Para o que está acontecendo diante de você, going to.
+? Por que I'm going to go parece repetido, e é correto? || O primeiro go virou só a marca do futuro. O segundo é o verbo ir. Muita gente corta e diz I'm going to the store.
+! Já decidi, ou já dá para ver: going to.
 
 # b020 | B1 | I'll get it!
 refs: int 20
@@ -306,6 +343,24 @@ Which promises do people make and never keep? Make one that you'll keep.
 ? [Corrija] You look tired. I make the dinner and you will rest, yes? => You look tired. I'll make dinner and you'll rest, okay? | You look tired. I'll make dinner and you rest, okay?
 open: A friend has lost everything in a fire. People arrive one by one. What does each of them offer, promise and refuse to accept?
 
+~covers
+int 20A | I'll: decido enquanto falo; I think I'll | t1 form w1 q2
+int 20B | oferecer, concordar, prometer, pedir, recusar | t2 t3 t4 t5 form w2 w3 w4 x1 x3
+int 20C | will não serve para o que já estava decidido | x2 q1
+
+~why
+Will era um verbo inteiro, "querer", e ainda se vê isso em palavras como willing e good will. I'll help you guarda essa vontade: quero, e quero agora. É por isso que ele serve para tudo o que nasce de um impulso da pessoa, da oferta à promessa.
+
+E é por isso que a porta emperrada won't open. O inglês trata a porta como se ela não quisesse.
+= I'll get it, I'll have the soup | decido neste instante | O telefone tocou, o garçom chegou. A decisão nasce com a frase. | It's cold. I{'ll} close the window. | Está frio. Vou fechar a janela. | I think I{'ll} stay home.
+= I'll carry that, I'll pay you back | ofereço ou prometo | O português usa o presente, "eu carrego". Em inglês, sem o will, não é oferta. | I{'ll} drive you home. | Eu levo você para casa. | I{'ll} never tell.
+= it won't open, he won't listen | algo ou alguém se recusa | Won't é "não quer de jeito nenhum". | My car {won't} start. | Meu carro não quer ligar. | She {won't} talk to me.
+= will you hold this? | peço um favor direto | É mais seco do que would you ou could you. Serve com gente próxima. | {Will} you turn that down? | Você abaixa isso? | {Will} you marry me?
+? Por que I'll go to a party on Friday soa errado se já fui convidado? || Will diz que a ideia nasceu agora. O convite foi aceito na semana passada, então I'm going to a party.
+? Por que I think I'll go to bed, e não só I'll go? || I think amacia. Mostra que a decisão ainda está quente, e dá espaço para o outro dizer "já?".
+? Por que The bag looks heavy. I carry it está errado? || O presente simples diria que carregar é seu costume. Para oferecer, a vontade precisa aparecer: I'll carry it.
+! Nasceu agora, da minha vontade: will.
+
 # b021 | B1 | I don't think it will last
 refs: int 21
 pt: will: previsões e opinião
@@ -410,6 +465,24 @@ Which job will disappear first? Which one never will?
 ? [Corrija] I think he will not come, and probably I'll go home until ten. => I don't think he'll come, and I'll probably go home by ten. | I don't think he will come, and I'll probably go home by ten.
 open: Put five predictions about people you know into an imaginary jar. Then open it, ten years later, and tell us which ones came true.
 
+~covers
+int 21A | will para o que se sabe ou acredita, não para planos | t1 w1 q1
+int 21B | probably, I'm sure, I expect, I doubt, I wonder | t2 t3 t4 form w2 w3 x1 x2
+int 21C | will para supor o que está acontecendo agora | w4
+
+~why
+Ninguém sabe o futuro. O que se pode dizer é uma opinião, e o inglês costuma deixar isso à vista: I think, I'm sure, I doubt, probably. Will é a parte neutra da previsão, e a abertura mostra o quanto você aposta nela.
+
+Duas dessas aberturas têm hábitos próprios. Com I think, a negativa sobe para a frente: I don't think it will rain. Com I hope, o verbo costuma ficar no presente, porque o desejo já aponta para o futuro.
+= you'll be fine, she'll pass | digo o que acredito que vai acontecer | Não é plano de ninguém. É palpite, fé ou conhecimento. | This {will take} an hour. | Isto vai levar uma hora. | You{'ll love} her.
+= I doubt he'll come, she probably won't | mostro o tamanho da certeza | Probably vai depois de will e antes de won't. | I{'m sure} it{'ll be} okay. | Tenho certeza de que vai dar certo. | He{'ll probably} be late.
+= I hope it stops | desejo algo | Hope aceita o presente e o will. O presente é o mais comum. | I {hope} you {win}. | Tomara que você ganhe. | I {hope} it {doesn't} snow.
+= don't call now, she'll be asleep | suponho algo sobre agora | É uma previsão que se confere agora, e não amanhã. | That{'ll be} the pizza. | Deve ser a pizza. | Call later. He{'ll be} at work.
+? Por que Emily will work next week soa estranho, se ela tem mesmo que trabalhar? || Se já está na escala, é um arranjo: she's working next week. Will daria a impressão de que você está adivinhando.
+? Por que I think it won't rain soa estrangeiro? || Não está errado, e quase ninguém diz. O inglês prefere negar o pensamento: I don't think it will.
+? Por que by Monday, e não until Monday? || Until conta a duração: trabalho sem parar até segunda. By é o limite: na segunda já estará pronto.
+! Opinião sobre o futuro: will, com I think, I'm sure ou probably na frente.
+
 # b022 | B2 | I'll do it. I was already going to.
 refs: int 22
 pt: will ou going to
@@ -511,6 +584,23 @@ Give three predictions about today: one from evidence, two from opinion.
 ? [Corrija] "It's raining!" "Really? I'm going to get an umbrella then." "Look at that wind! That tree will fall!" => "It's raining!" "Really? I'll get an umbrella then." "Look at that wind! That tree is going to fall!"
 open: Hold a press conference as the new president of something small: a building, a street, a chess club. Announce what you're going to do, and answer three surprises on the spot.
 
+~covers
+int 22A | decisão nova e decisão anterior | t1 t3 form w1 w2 x1 x2
+int 22B | opinião e evidência | t2 form w3 w4 x3
+
+~why
+A diferença está no momento da decisão, e o ouvinte percebe. Alguém diz que acabou o pão. Se você responde I'll buy some, acabou de se oferecer. Se responde I'm going to buy some, você já sabia, e o assunto estava resolvido.
+
+Em previsões os dois quase se encostam. A pergunta passa a ser de onde vem a certeza: da sua cabeça ou do que está à vista.
+= I'll charge it | a ideia nasce agora | É resposta, oferta, impulso. | "We need milk." "{I'll go}." | "Falta leite." "Eu vou." | Okay, I{'ll tell} him.
+= I'm going to charge it | a decisão é de antes da conversa | Soa como informação. | "We need milk." "I know. I{'m going to} get some." | "Falta leite." "Eu sei. Vou comprar." | She{'s going to} quit.
+= I think it'll work, I think it's going to work | dou uma opinião | Os dois servem, sem diferença que alguém note. | It{'ll be} a long night. | Vai ser uma noite longa. | This {is going to} take hours.
+= he's going to crash! | a prova está diante de mim | Só going to. Will chegaria tarde. | Look at that sky! It{'s going to} pour. | Olha esse céu! Vai cair um temporal. | I{'m going to} sneeze!
+? Por que What will you do tonight? soa estranho entre amigos? || A pessoa provavelmente já tem planos, e will supõe que ela vá inventar um agora. What are you doing tonight?
+? Se eu trocar, alguém me entende mal? || Pode acontecer. I'm going to help you, dito depois de um pedido, parece que a ajuda já estava marcada, e perde o calor da oferta.
+? Por que no restaurante se ouve I'm going to have the burger? || O cliente leu o cardápio e já decidiu quando o garçom chegou. As duas formas são corretas ali.
+! Decidi agora: will. Já tinha decidido, ou estou vendo: going to.
+
 # b023 | B2 | This time tomorrow I'll be flying
 refs: int 23
 pt: futuro contínuo e futuro perfeito
@@ -609,6 +699,26 @@ What will the world have forgotten by 2100? What will people still be arguing ab
 ? [Diga em inglês] Você vai usar o carro hoje à noite? (pergunta educada) => Will you be using the car tonight? | Will you be using your car tonight?
 ? [Corrija] Don't call me at nine, I will watch the game. Call at eleven, it will finish. => Don't call me at nine, I'll be watching the game. Call at eleven, it will have finished. | Don't call me at nine, I'll be watching the game. Call at eleven. It'll have finished.
 open: Describe one minute in the future, from space: what will people be doing in five different cities, and what will each of them have just lost or found?
+
+~covers
+int 23A | will be doing e will have done na mesma cena | t1 t2 form
+int 23B | no meio da ação em um momento futuro | t1 w1 x1
+int 23C | will be -ing para o que faz parte do programa | t3 w3 usuk
+int 23D | will have done: pronto antes de um momento futuro | t2 w2 x2 x3
+
+~why
+As duas janelas que você já conhece, o meio da ação e a ação completa, podem ser levadas para a frente. Você escolhe um ponto no futuro, amanhã às dez, e olha o que haverá lá. Se a ação estiver pela metade, will be doing. Se já tiver acabado, will have done.
+
+Cada peça conserva o seu sentido. Will leva para o futuro, be com -ing abre a ação, have com particípio fecha.
+draw: Às dez, uma ação no meio e outra já pronta :: now ; dot 4 at ten ; bar 2.5 5.5 I'll be working ; link 0.8 4 I'll have eaten
+= this time tomorrow I'll be sleeping | em um momento futuro, a ação estará no meio | Costuma vir com this time, at ten, all day. | At noon we{'ll be flying} over Peru. | Ao meio-dia estaremos voando sobre o Peru. | Don't call at seven. I{'ll be cooking}.
+= by ten the movie will have ended | antes de um momento futuro, a ação estará completa | By é o companheiro natural. | By June I{'ll have saved} enough. | Até junho terei juntado o bastante. | They{'ll have left} by then.
+= I'll be passing by your house | algo vai acontecer no curso normal das coisas | Não é decisão nem favor. Já ia acontecer de qualquer jeito. | I{'ll be seeing} Dev later. | Vou ver o Dev mais tarde. | We{'ll be landing} shortly.
+= will you be using the car? | pergunto pelos planos sem fazer pressão | Will you use pareceria um pedido. Will you be using só quer saber. | {Will} you {be staying} long? | Você vai ficar muito tempo? | {Will} she {be joining} us?
+? Por que We'll have been married for ten years, com have been? || Hoje se diz we've been married for nine. Em maio, a conta fecha em dez, e o have vai para o futuro: we'll have been.
+? Por que Tomorrow at this time I will sleep está errado? || I will sleep contaria que você vai adormecer nessa hora. No avião, naquele momento, você já estará no meio do sono.
+? Isso se usa na conversa? || Will be doing, muito, até no caixa do mercado: Will you be paying by card? Will have done aparece menos, e quase sempre com by.
+! No meio: will be + -ing. Já pronto: will have + particípio.
 
 # b024 | B1 | I'll tell you when I've finished
 refs: int 24
@@ -713,3 +823,22 @@ What will you do the minute you've finished this unit?
 ? [Diga em inglês] Me ligue quando você tiver terminado. => Call me when you've finished. | Call me when you finish. | Call me when you're done. | Call me when you have finished. | Call me when you're finished.
 ? [Corrija] When I will have a job, I'll buy a car, but not until I will pay my debts. => When I have a job, I'll buy a car, but not until I've paid my debts. | When I get a job, I'll buy a car, but not until I've paid my debts. | When I have a job, I'll buy a car, but not until I pay my debts.
 open: Tell the chain of a very slow day in an office, a castle or a spaceship: nothing can begin until something else has ended. How does it finally start?
+
+~covers
+int 24A | presente depois de when, while, before, after, until, as soon as | t1 form w1 x1 x2
+int 24B | present perfect quando uma coisa termina antes da outra | t2 t3 w2 w3 q2
+int 24C | if e when | t4 w4 x3
+
+~why
+A frase tem duas metades, e só uma prevê. I'll call you é a previsão. When I get there é o endereço dela no tempo, um dado, e dado vai no presente. O inglês marca o futuro uma vez e confia no ouvinte para o resto.
+
+O have entra quando a ordem importa. When I've read it, you can have it: primeiro a leitura acaba, e só depois o livro muda de mão. Sem o have, as duas coisas poderiam se encostar.
+draw: Primeiro uma coisa termina, depois a outra começa :: now ; link 0.5 2.5 when I've read it ; dot 3.5 you can have it
+= when I get there, as soon as it stops | marco no tempo uma ação futura | Presente simples na metade do tempo, will na outra. | We'll leave {as soon as you're} ready. | Vamos sair assim que você estiver pronto. | Wait here {until I come} back.
+= when I've read it, after we've eaten | uma coisa precisa acabar antes da outra | O have fecha a primeira ação. | You can go out {when you've finished}. | Você pode sair quando tiver terminado. | Don't talk {until he's left}.
+= when I see her, I'll tell her | as duas coisas acontecem juntas | Presente simples, sem have. Ver e contar é quase o mesmo momento. | {When I pass} the store, I'll get milk. | Quando passar no mercado, compro leite. | {When you hear} the bell, run.
+= if it rains, when it rains | separo o talvez do certo | If abre uma dúvida, when só espera a hora. | {If} he comes, call me. | Se ele vier, me chame. | {When} spring comes, the lake opens.
+? Por que "quando eu souber" vira when I know, e não when I will know? || O português tem uma forma para isso, o futuro do subjuntivo: souber, chegar, tiver. O inglês cobre esse lugar com o presente simples.
+? When you finish ou when you've finished? || Os dois servem quando a ordem é clara. O americano prefere o curto. O have ajuda quando você quer sublinhar que tem de estar pronto.
+? Por que When not, start without me está errado? || When já afirma que vai acontecer, e o contrário de uma dúvida é if not.
+! "Quando eu fizer": when I do. "Quando eu tiver feito": when I've done.

@@ -101,6 +101,26 @@ Do you talk to yourself? In which language? Who wins?
 ? [Corrija] Relax yourself! We enjoyed very much, and nobody hurt himselves. => Relax! We enjoyed ourselves very much, and nobody hurt themselves. | Relax! We really enjoyed ourselves, and nobody hurt themselves. | Relax! We enjoyed ourselves very much, and nobody got hurt.
 open: Describe an evening on which everything went wrong and nobody was guilty: things that broke themselves, people who hurt themselves, and two who blamed each other.
 
+~covers
+int 80A | quem faz e quem recebe são a mesma pessoa | t1 t5 form w1 x3
+int 80B | feel, relax, concentrate, meet, wash, dress sem nada | t2 w2 x1 x2
+int 80C | themselves e each other | t3 w3
+int 80D | I did it myself: ênfase | t4 w4
+
+~why
+Myself é um espelho. A ação sai da pessoa e volta para ela mesma: I hurt myself. O inglês só usa o espelho quando precisa, isto é, quando a ação poderia cair em outro. Dá para machucar alguém, então I hurt myself avisa que o alvo fui eu.
+
+O português põe o "me" e o "se" por costume, mesmo onde não há alternativa: "eu me sinto, ele se levantou, nós nos conhecemos". Em inglês, sentir, levantar e relaxar já são assunto da própria pessoa, e o espelho fica na parede.
+= I hurt myself, she introduced herself | a mesma pessoa faz e recebe | Teste: a ação poderia ser feita a outro? Então o espelho informa algo. | He {cut himself} with a knife. | Ele se cortou com uma faca. | Take care of {yourself}.
+= I feel tired, relax!, we met in May | o português tem "se" ou "me", e o inglês não | Feel, relax, remember, concentrate, wake up, get up, sit down, get dressed. | {Hurry up}! | Se apresse! | She {got dressed} and left.
+= they looked at each other | um faz ao outro | Dois rostos frente a frente, e não dois espelhos. | We {help each other}. | Nós nos ajudamos. | They {love each other}.
+= I made it myself, the movie itself was bad | dou força: eu, e não outro | Dá para tirar sem estragar a frase. | Did you do this {yourself}? | Foi você mesmo que fez? | We painted it {ourselves}.
+= help yourself, make yourself at home | recebo alguém | Fórmulas prontas de boas-vindas. | {Help yourself} to some coffee. | Sirva-se de café. | Did you {enjoy yourselves}?
+? Por que I don't feel myself well está errado? || Feel já fala de quem sente. Feel yourself seria apalpar o próprio corpo.
+? They hurt themselves ou they hurt each other? || Na primeira cada um se machucou, talvez caindo. Na segunda brigaram.
+? Por que theirselves não existe? || Seria o mais lógico, igual a my-self e your-self. A língua ficou com them, como ficou com him em himself.
+! Volta para a mesma pessoa? Self. O português só pôs por costume? Nada.
+
 # b081 | B1 | A friend of mine, all by himself
 refs: int 81
 pt: um amigo meu, meu próprio, sozinho
@@ -201,6 +221,27 @@ Tell a story that begins, "A friend of mine", and let us guess whether it's real
 ? [Diga em inglês] Eu quero ter a minha própria empresa. => I want to have my own company. | I want my own company. | I'd like to have my own company. | I want to have my own business. | I want my own business.
 ? [Corrija] A cousin of me lives by his own and cuts the own hair. => A cousin of mine lives on his own and cuts his own hair. | A cousin of mine lives by himself and cuts his own hair. | A cousin of mine lives alone and cuts his own hair.
 open: You find a room of your own in a house you share with nine people. Describe it, defend it, and tell us who you let in first.
+
+~covers
+int 81A | a friend of mine, a friend of Tom's | t1 form w1 x1
+int 81B | my own room | t2 w2 x2
+int 81C | he cuts his own hair | t3 w3
+int 81D | on my own | t4 form w4
+int 81E | by myself | t4 form w5 x3
+
+~why
+A friend of mine parece ter um possessivo a mais, e tem uma explicação simples: um amigo, do meu grupo de amigos. Mine já significa "os meus". Então of mine é "dentre os meus". O português diz "um amigo meu", com o possessivo no fim, e soa parecido.
+
+Own reforça a posse. My room é o meu quarto, talvez dividido. My own room é meu e de mais ninguém. Por isso own não vive sem um dono na frente.
+= a friend of mine | apresento um entre vários | Com nomes, também: a friend of Tyler's. | That's {a cousin of ours}. | Aquele é um primo nosso. | It was {an idea of Lucia's}.
+= my own room, a room of my own | digo que algo é só da pessoa | Não é dividido nem emprestado. | She wants {her own} car. | Ela quer um carro só dela. | Use {your own} pen!
+= I cut my own hair | digo que a pessoa faz sem pagar ninguém | O assunto é a tarefa, e quem a faz é o próprio dono. | We grow {our own} tomatoes. | Plantamos nossos próprios tomates. | He fixes {his own} skis.
+= I live on my own | digo que alguém é independente | Sem ajuda, sem grupo, sem os pais. | She started the business {on her own}. | Ela começou o negócio sozinha. | You're {on your own} now.
+= he was sitting by himself | digo que alguém está sem companhia | É o "sozinho" de quem não tem ninguém ao lado. | I had lunch {by myself}. | Almocei sozinho. | Did you do it {all by yourself}?
+? Por que a friend of me está errado? || Of me falaria de mim como pessoa, a picture of me, uma foto em que apareço. O amigo é um dos meus: of mine.
+? Por que an own business não existe? || Own é o sublinhado de um possessivo, e sem possessivo não há o que sublinhar: my own business.
+? By my own e on myself existem? || São a mistura das duas, e nenhuma existe. As duplas são on my own e by myself.
+! Um dos meus: of mine. Só meu: my own. Sozinho: by myself, on my own.
 
 # b082 | B1 | There's a hole. It's raining.
 refs: int 82
@@ -304,6 +345,24 @@ What's the weather like in your best memory? How far is it from here?
 ? [Corrija] Has a problem with the car. Was snowing, and had a lot of ice on the road. => There's a problem with the car. It was snowing, and there was a lot of ice on the road. | There is a problem with the car. It was snowing, and there was a lot of ice on the road.
 open: Forecast the weather inside a house where a family of six is about to have dinner. What is there on the horizon? What's it going to be like by dessert?
 
+~covers
+int 82A | there apresenta, it retoma | t1 form w1 x1 x3
+int 82B | there com todos os tempos e modais | t2 form w2
+int 82C | it para tempo, distância e situação; it's dangerous to | t3 t4 t5 form w3 w4 x2 q2
+
+~why
+There e it são duas cadeiras vazias que o inglês põe no lugar do sujeito, e cada uma tem o seu serviço. There abre a porta para algo novo entrar: there's a hole in the roof. It segura um lugar para o que todos já conhecem, ou para o clima, a hora, a distância.
+
+Em português as duas cadeiras são invisíveis: "tem um buraco", "está chovendo", "é tarde". Traduzir palavra por palavra deixa a frase sem começo, e o ouvinte fica esperando.
+= there's a hole in the roof | digo que algo existe, pela primeira vez | É o "há, tem, existe". | {There's} a new café on Main Street. | Tem um café novo na Main Street. | {There were} no seats.
+= there must be a reason, there used to be a mill | digo que algo existia, vai existir ou deve existir | O there fica, e o be recebe o tempo ou o modal. | {There might be} ice on the road. | Pode ter gelo na estrada. | {There won't be} time.
+= it's raining, it's late, it's far | falo de clima, hora, distância ou da situação | Uma palavra que não aponta para nada, só segura a cadeira. | {It's} my turn. | É a minha vez. | {It takes} an hour.
+= it's dangerous to walk on ice | avalio uma ação | A ação, mais longa, vai para o fim. | {It's nice to} sit down. | É bom se sentar. | {It didn't take us long to} get here.
+? Por que Have a hole in the roof está errado? || O "tem" do português é o have de quem possui, e a frase não diz quem possui o buraco. Existência é there is.
+? There's rain ou it's raining? || A primeira conta quanto há, como uma coisa. A segunda descreve o céu fazendo algo. There was a storm, it was windy.
+? Por que It was a man at the door está errado? || It falaria de alguém já conhecido: "Who was it?" "It was Walt." Para pôr o homem em cena, there was.
+! Existe? There. O tempo, a hora, a situação? It.
+
 # b083 | B1 | Any questions?
 refs: int 83
 pt: some, any e "qualquer"
@@ -404,6 +463,27 @@ If you could live anywhere, where would it be? Is there something that stops you
 ? [Diga em inglês] Alguém esqueceu o casaco. => Someone forgot their coat. | Somebody forgot their coat. | Someone left their coat. | Somebody left their coat. | Someone has forgotten their coat. | Somebody has forgotten their coat. | Someone has left their coat. | Somebody has left their coat.
 ? [Corrija] If someone have some question, he can ask in some moment. => If anyone has any questions, they can ask at any time. | If anybody has any questions, they can ask at any time. | If anyone has a question, they can ask at any time. | If anybody has a question, they can ask at any time.
 open: You're opening a school where anyone can learn anything from somebody. Present it to parents who don't believe a word.
+
+~covers
+int 83A | some em afirmativas, any em negativas; never, without | t1 form w1 w2 x1 x2
+int 83B | some e any em perguntas | t2 w3
+int 83C | if any | t5 w4
+int 83D | any: não importa qual | t3 form w5
+int 83E | singular no verbo, they na retomada | t4 q3 x3
+
+~why
+Some tem algo concreto na mão: existe, em quantidade que não digo. Any não tem nada na mão, só levanta a possibilidade. É por isso que ele combina com a negativa, com a dúvida e com o if, os lugares onde a coisa talvez não exista.
+
+E se nada importa, tudo serve. Take any bus nasce daí: escolha um ônibus qualquer, não interessa qual. O "qualquer" e o "nenhum" do português saem do mesmo any.
+= there's some milk, somebody called | a coisa ou a pessoa existe | Não digo quanta nem quem. | I bought {some} apples. | Comprei umas maçãs. | {Something} is burning.
+= I don't have any, without any help | a frase é negativa | Not, never, hardly, without. Uma negação só. | She {didn't} say {anything}. | Ela não disse nada. | He {never} eats {any} fruit.
+= any questions?, would you like some tea? | pergunto sem saber, ou ofereço | Some na pergunta mostra que a coisa está ali, esperando um sim. | Is there {any} coffee? | Tem café? | Can I have {some} water?
+= if you need anything, call me | falo de uma possibilidade | If tem a mesma dúvida da pergunta. | {If anyone} calls, I'm out. | Se alguém ligar, não estou. | Sorry for {any} trouble.
+= take any bus, anyone can learn | não importa qual, quem ou onde | Any com força na voz. | Come {any time}. | Venha a qualquer hora. | I could eat {anything}.
+? Por que I don't know nothing está errado, se em português é "não sei nada"? || Em inglês duas negações brigam, e uma anula a outra. Anything existe para vir depois de um not.
+? Anybody could have come in: "ninguém" ou "qualquer um"? || Sem not por perto, é qualquer um. O verbo está na afirmativa, e a porta estava aberta.
+? Por que someone has e depois they? || Someone é uma pessoa, e o verbo concorda: has. Como não se sabe se é he ou she, a retomada é they: Someone has forgotten their hat.
+! Existe: some. Talvez não exista: any. Tanto faz: any, com força.
 
 # b084 | B1 | Nobody, none, nothing
 refs: int 84
@@ -510,6 +590,26 @@ Is doing nothing difficult? When did you last do it well?
 ? [Corrija] Nobody didn't tell me nothing, and I have none idea what to do. => Nobody told me anything, and I have no idea what to do. | No one told me anything, and I have no idea what to do.
 open: Write the speech of a politician who promises nothing, to nobody, and wins. Use every negative word you know, one at a time.
 
+~covers
+int 84A | no + nome, none sozinho ou com of | t1 t2 form w1 w2 x3
+int 84B | nobody, nothing, nowhere; uma negação só | t3 t4 form w3 w4 x1 x2
+int 84C | nobody ... they | t5 w5
+int 84D | nobody can e anybody can | q3
+
+~why
+O inglês tem dois lugares para o "não". Ele pode ficar no verbo, I don't have money, ou na coisa, I have no money. As duas frases dizem o mesmo, e cada uma gasta um "não" só. O português gosta de repetir, "não tenho nenhum, não vi ninguém", e o ouvido inglês faz a conta: menos com menos.
+
+Colocar o "não" na coisa costuma soar mais forte. There was nobody there é uma sala bem mais vazia do que there wasn't anybody there.
+= there are no buses | nego a coisa, com o nome logo depois | No é "nenhum", e só existe na frente de um nome. | We had {no time}. | Não tivemos tempo. | {No dogs} allowed.
+= none, none of us | o nome já foi dito | None fica sozinho ou com of. | "How much is left?" "{None}." | "Quanto sobrou?" "Nada." | {None of} my friends ski.
+= nobody knows, nothing happened | começo a frase pelo "ninguém" ou pelo "nada" | O verbo fica na afirmativa. | {Nobody} told me. | Ninguém me contou. | {Nowhere} was open.
+= I said nothing, I didn't say anything | escolho onde pôr o "não" | A segunda é a mais comum na conversa. | We {didn't} see {anyone}. | Não vimos ninguém. | There's {nothing} to eat.
+= nobody did their homework | retomo o nobody | They e their, porque pode ser qualquer pessoa. | {No one} likes {their} photo. | Ninguém gosta da própria foto. | {Nobody} called, did {they}?
+? Por que Nobody didn't come quer dizer que todos vieram? || Se não houve quem não viesse, então veio todo mundo. Uma negação basta: Nobody came.
+? No ou none? || No precisa de um nome logo depois, como my. None já o carrega dentro, como mine: no money, none.
+? Nobody can do it e Anybody can do it são contrários? || São. Nobody, nem uma pessoa sequer. Anybody, qualquer uma que você escolher na rua.
+! Um "não" por frase: no verbo ou na coisa.
+
 # b085 | B1 | A few problems. Quite a few.
 refs: int 85
 pt: muito, pouco, um pouco
@@ -612,6 +712,27 @@ What do you have too little of? What do few people know about?
 ? [Corrija] I have much homework, few patience and only few pencils. => I have a lot of homework, little patience and only a few pencils. | I have a lot of homework, little patience, and only a few pencils. | I have lots of homework, little patience and only a few pencils.
 open: Give the annual report of a very small country: how much, how many, how little, how few. The numbers are bad. Make the people clap.
 
+~covers
+int 85A | much, little, many, few, a lot of, plenty | t1 t2 form w1 w2 x3
+int 85B | much e many em perguntas e negativas; a lot of em tudo | t1 w1 w2 x2
+int 85C | little e few: quase nada | t3 form w3 x1
+int 85D | a little e a few: algum | t3 form w4
+int 85E | a diferença; only a few, very few | t3 t4 w3 w4 q1
+
+~why
+Few e a few contam talvez o mesmo número de pessoas. O que muda é para onde se olha. Few olha para o que falta: tão poucos. A few olha para o que há: alguns, e já dá para o gasto. O a acrescenta o copo meio cheio. O português separa do mesmo jeito: "poucos amigos", "uns amigos".
+
+Much tem uma timidez curiosa. Ele aparece à vontade em perguntas e negativas, e numa afirmativa soa a discurso. A conversa americana prefere a lot of, que serve para tudo.
+= how much?, not many | pergunto ou nego uma quantidade | Much para a massa, many para o que se conta. | I don't have {much time}. | Não tenho muito tempo. | Are there {many people}?
+= a lot of snow, lots of kids, plenty of chairs | afirmo uma quantidade grande | Plenty acrescenta "e sobra". | We had {a lot of} fun. | A gente se divertiu muito. | Relax, there's {plenty of} time.
+= few friends, very little hope | a quantidade é quase nenhuma, e isso é ruim | Very ajuda, e é assim que mais se ouve. | {Very few} people know. | Pouquíssima gente sabe. | There's {little} we can do.
+= a few friends, a little milk | há alguma quantidade, e serve | Only põe um limite: only a few. | I have {a few} questions. | Tenho algumas perguntas. | Add {a little} salt.
+= quite a few, a bunch of, a ton of | falo à vontade de quantidades | Quite a few, ao contrário do que parece, é bastante. | {Quite a few} people came. | Veio bastante gente. | I have {a ton of} work.
+? She has few problems ou She has a few problems: quem está melhor? || A primeira, que quase não tem problemas. A segunda tem alguns.
+? Por que We have much work soa estranho? || Numa afirmativa simples, much parece de documento. We have a lot of work. Com too, so e as ele volta a ser natural: too much work.
+? Por que plenty chairs está errado? || Plenty é uma quantidade, como a lot, e precisa do of para chegar ao nome: plenty of chairs.
+! Sem a: quase nada. Com a: algum.
+
 # b086 | B2 | Most of them want a hot tub
 refs: int 86
 pt: a maioria de, metade de, nenhum de
@@ -712,6 +833,26 @@ How much of what you worry about happens? Most of it, some of it, none of it?
 ? [Diga em inglês] A maioria das pessoas não lê o contrato. => Most people don't read the contract.
 ? [Corrija] The most of this apples are bad, but some them are OK. => Most of these apples are bad, but some of them are OK. | Most of these apples are bad, but some of them are okay.
 open: You've inherited half a house, most of a boat and all of a secret. Tell the people who own the rest what you propose.
+
+~covers
+int 86A | em geral, sem of | t1 form w1 x1
+int 86B | com of antes de the, my, these; all e half | t2 t4 t5 form w2 w4 x2
+int 86C | com it, us, you, them | t3 form w3 x3
+int 86D | sozinho, sem nome | w5
+
+~why
+Of tira um pedaço de um bolo que está na mesa. Most of my friends: aqui estão os meus amigos, e dali tiro a maior parte. Mas most people não fala de um bolo, fala das pessoas do mundo inteiro, sem borda e sem mesa. Não há de onde tirar, e o of não entra.
+
+O sinal do bolo na mesa é a palavrinha que vem antes do nome: the, my, these, those. Se ela aparece, o of aparece também. E it, us, you, them são sempre um bolo na mesa.
+= most people, some birds | falo em geral | Nome logo depois, sem the e sem of. | {Most stores} open at nine. | A maioria das lojas abre às nove. | {Some days} are hard.
+= most of my friends, some of these eggs | falo de um grupo determinado | O the, o my ou o these chamam o of. | {Many of the} runs are closed. | Muitas das pistas estão fechadas. | {None of my} keys fit.
+= all of us, none of it | o grupo está num pronome | Of obrigatório. | {Half of them} left early. | Metade deles saiu cedo. | I ate {all of it}.
+= all my life, half the money | uso all ou half com um nome | Aqui o of pode cair, porque all e half conseguem se apoiar direto em the e my. | I spent {half the day} in line. | Passei metade do dia na fila. | {All my} friends ski.
+= some have four doors, most were closed | o nome já ficou claro | A palavra anda sozinha. | We tried five shops. {Most} were closed. | Tentamos cinco lojas. A maioria estava fechada. | Two stayed, and {the rest} left.
+? Por que Most of people está errado? || Of precisa de um grupo com borda. People, sozinho, são todas as pessoas. Ou se tira o of, ou se põe o the: most of the people here.
+? Por que The most of my friends está errado? || "A maioria" leva artigo em português. Em inglês most já é a quantidade. The most existe, e é o superlativo: the most beautiful.
+? Por que all us não existe, mas all my friends existe? || All se apoia em the ou my. Us não tem onde apoiar, e o of vira o degrau. A outra saída é a ordem: we all.
+! Tem the, my, these ou them? Então tem of.
 
 # b087 | B2 | Neither of them won
 refs: int 87
@@ -815,6 +956,26 @@ Would you rather be right or be happy? Can you have either? Can you have both?
 ? [Diga em inglês] Nem o Jim nem a Sra. Novak querem falar primeiro. => Neither Jim nor Mrs. Novak wants to speak first. | Neither Jim nor Mrs. Novak wants to talk first. | Neither Jim nor Mrs. Novak want to speak first. | Neither Jim nor Mrs. Novak want to talk first.
 ? [Corrija] I invited my two cousins, but none of they came. Both was busy, or sick or lazy. => I invited my two cousins, but neither of them came. Both were busy, either sick or lazy. | I invited my two cousins, but neither of them came. They were both busy, or either sick or lazy. | I invited my two cousins, but neither of them came. Both were busy, or either sick or lazy.
 open: Two old rivals have to give one speech together, sentence by sentence. Neither will let the other finish. Write it, and end on a word they both say.
+
+~covers
+int 87A | both, neither, either com nome | t1 form w1 w2 w3
+int 87B | both of, neither of, either of | t2 w4 x1 x2
+int 87C | both and, neither nor, either or | t3 form w5 x3
+int 87D | dois ou mais de dois | t4 form q1
+
+~why
+O inglês tem um jogo de palavras só para pares: dois olhos, dois irmãos, dois restaurantes na esquina. Both é cem por cento, os dois. Neither é zero, nenhum dos dois. Either é um deles, tanto faz qual. Quando o grupo passa de dois, o jogo muda para all, none e any.
+
+O português só tem "ambos", e resolve o resto com "nenhum dos dois, qualquer um dos dois". Em inglês é uma palavra para cada ideia.
+= both roads are closed | os dois, juntos | Nome e verbo no plural. | {Both} my parents work. | Meus pais trabalham, os dois. | I like {both}.
+= neither road is safe | nem um nem outro | Já é negativa, então o verbo vai na afirmativa e no singular. | {Neither} answer is right. | Nenhuma das duas respostas está certa. | "Tea or coffee?" "{Neither}."
+= either day is fine | qualquer um dos dois serve | Um de cada vez, e por isso singular. | You can use {either} door. | Pode usar qualquer uma das duas portas. | I don't like {either} color.
+= both of them, neither of us, either of you | o par está num pronome ou num grupo com the | Como em most of them. | {Neither of us} slept. | Nenhum de nós dois dormiu. | Do {either of you} ski?
+= both Jim and Walt, neither here nor there, either now or never | digo os dois nomes | As palavras andam em dupla fixa. | It's {either} broken {or} off. | Ou está quebrado ou desligado. | She's {neither} rich {nor} famous.
+? Como escolho entre neither e none? || Conte. Dois hotéis cheios: neither of them had a room. Cinco hotéis cheios: none of them had a room.
+? Por que I don't like neither está errado? || Neither já é negativo, e don't também. Com not, usa-se either: I don't like either of them.
+? Por que Or you pay or you leave não funciona? || O português repete o "ou". O inglês abre a escolha com either e fecha com or: Either you pay or you leave.
+! Dois: both, neither, either. Três ou mais: all, none, any.
 
 # b088 | B1 | The whole pie, every slice
 refs: int 88

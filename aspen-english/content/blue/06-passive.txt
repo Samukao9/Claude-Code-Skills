@@ -103,6 +103,24 @@ How is the news made in your country? What is shown, and what is hidden?
 ? [Corrija] The painting did by a child and was sell for a million. => The painting was done by a child and was sold for a million. | The painting was made by a child and was sold for a million. | The painting was done by a child and sold for a million.
 open: Tell the life of a building or a bridge without saying who did anything, until the very last sentence, when one name appears.
 
+~covers
+int 40A | ativa e passiva: quem age ou o que acontece ao sujeito | t1 t2 form w1
+int 40B | sem dizer quem fez; by | t2 t3 w2 w3
+int 40C | be + particípio no presente e no passado | t4 form w4 x1 x2 x3
+
+~why
+A frase inglesa gosta de começar pelo que interessa. Se a conversa é sobre a casa, a casa vai para a frente, mesmo que ela não tenha feito nada: This house was built in 1935. O construtor fica de fora porque ninguém perguntou por ele.
+
+O português tem outra saída para isso, "construíram a casa, roubaram meu carro", com um sujeito que ninguém conhece. O inglês não pode deixar a cadeira vazia, e por isso usa a passiva muito mais do que nós.
+= our car was stolen | não sei quem fez, ou não vem ao caso | Em português seria "roubaram". | The road {was closed}. | Fecharam a estrada. | My phone {was made} in China.
+= the rooms are cleaned every day | descrevo um processo ou uma regra | Placas, manuais, notícias, ciência. | Breakfast {is served} at seven. | O café é servido às sete. | Pets {are not allowed}.
+= it was designed by Lucia | quero dizer quem fez, e essa é a novidade | By abre o fim da frase, o lugar do que é novo. | The song {was written by} a kid. | A música foi escrita por uma criança. | The fire {was caused by} a candle.
+= when was it built?, it wasn't damaged | pergunto ou nego | Só o be se mexe. O particípio fica parado. | {Was} anyone {hurt}? | Alguém se feriu? | The skis {weren't returned}.
+? Por que The house built in 1920 não é uma frase? || Falta o was. Sem ele, built só descreve a casa, como em the house built in 1920 is for sale.
+? Por que Our car was stolen, e não They stole our car? || As duas existem. They stole põe os ladrões em cena, e o ouvinte pode perguntar quem são they. Com a passiva, o assunto é o carro.
+? Todo verbo pode ir para a passiva? || Só os que têm quem receba a ação. Happen, arrive, sleep e disappear não têm: It happened, nunca it was happened.
+! O assunto recebeu a ação? Be + particípio.
+
 # b041 | B2 | It's being painted. It must be done.
 refs: int 41
 pt: está sendo, foi, deve ser feito
@@ -207,6 +225,25 @@ What do you like being asked? What do you hate being told?
 ? [Corrija] Our house was been built when the storm come. It should been finished in June. => Our house was being built when the storm came. It should have been finished in June.
 open: Two people wait outside a closed door behind which something important is being decided. Say what has been said, what might be happening and what will have to be done.
 
+~covers
+int 41A | depois de will, can, must, going to, want to | t1 form w1 x2 x3
+int 41B | should have been, might have been | t4 form w4
+int 41C | has been done, had been done | t2 form w2
+int 41D | is being done, was being done | t3 form w3 x1
+
+~why
+Parece uma lista de formas para decorar, e é uma peça só. Pegue qualquer tempo da ativa e ponha o verbo be nesse tempo. Depois, o particípio. Clean no contínuo é is cleaning, be no contínuo é is being, então is being cleaned. Clean com will é will clean, be com will é will be, então will be cleaned.
+
+Quem conjuga é sempre o be. O particípio fica no fim, imóvel, contando o que foi feito.
+= it must be cleaned, it can't be done | há um modal ou um to antes | Be na forma simples. | The door {must be locked}. | A porta tem que ser trancada. | I want {to be left} alone.
+= the meeting has been canceled | o resultado importa agora | Have com been, o particípio de be. | My room {has been cleaned}. | Meu quarto já foi limpo. | They{'ve been told}.
+= my car is being repaired | está acontecendo neste momento | Being é o -ing de be. | We{'re being followed}! | Estamos sendo seguidos! | The road {was being built} then.
+= it should have been cleaned | critico ou suponho algo do passado | Três auxiliares em fila, cada um com a sua ideia. | It {must have been stolen}. | Deve ter sido roubado. | He {could have been killed}.
+? Being ou been: como não trocar? || Olhe para o vizinho da esquerda. Depois de have, been. Depois de is ou was, being.
+? Por que A solution has to find quickly está errado? || Assim a solução é que procura alguma coisa. Ela é encontrada, então precisa do be: has to be found.
+? Por que quase ninguém diz it has been being repaired? || A forma existe na teoria e é pesada demais na boca. A língua contorna: They've been repairing it for weeks.
+! Ponha o be no tempo certo. Depois, o particípio.
+
 # b042 | B2 | I was given three reasons
 refs: int 42
 pt: me deram, fui informado, get + particípio
@@ -308,6 +345,25 @@ What do you enjoy being asked? What would you hate to be remembered for?
 ? [Diga em inglês] Nos mostraram a cidade inteira. => We were shown the whole city. | We were shown the entire city. | We were shown the whole town.
 ? [Corrija] To me was given a wrong address and I was got lost. => I was given the wrong address and I got lost. | I was given a wrong address and I got lost.
 open: Tell the story of a perfect stranger who arrives in a village and is treated like a king by mistake: what they were given, told, asked, and how they got caught.
+
+~covers
+int 42A | I was given, I was offered: a pessoa na frente | t1 form w1 x1 x2
+int 42B | being done depois de verbos e preposições | t2 form w2 x3
+int 42C | I was born | form w3 q2
+int 42D | get + particípio | t3 t4 w4 q3
+
+~why
+Em They gave me a book há dois que recebem: o livro e eu. O inglês deixa qualquer um dos dois virar o assunto, e prefere a pessoa, porque gente interessa mais do que livro. I was given a book.
+
+O português só aceita o livro: "me deram um livro", "foi-me dado um livro". Por isso I was given parece impossível no começo. Traduza como "ganhei" ou "me deram", e a frase se encaixa.
+= I was offered a job, we were told to wait | alguém me dá, conta, mostra ou paga algo | Give, offer, tell, show, teach, ask, pay. | I {was asked} three questions. | Me fizeram três perguntas. | She {was paid} in cash.
+= I hate being told what to do | a passiva vem depois de um verbo ou preposição que pede -ing | Being entra no lugar do -ing. | He's afraid of {being seen}. | Ele tem medo de ser visto. | I remember {being taken} there.
+= I was born in July | falo do nascimento | Ninguém nasce sozinho, e o inglês diz isso: a pessoa é trazida ao mundo. Passado, porque já aconteceu. | Where {were} you {born}? | Onde você nasceu? | Two babies {were born} last night.
+= he got hurt, we got robbed | conto na fala algo que aconteceu, quase sempre ruim | Get mostra a mudança. Combina com acontecimentos, nunca com estados. | My bag {got stolen}. | Minha bolsa foi roubada. | Did anyone {get hurt}?
+? Por que I was said to wait está errado? || Say não aceita a pessoa logo depois: ninguém said me. Quem aceita é tell, então I was told to wait.
+? Por que Where are you born? está errado? || Nascer foi um dia, no passado. Are born só serve para o geral: Many babies are born in spring.
+? Por que She gets liked by everybody não funciona? || Ser querido é uma situação, não um acontecimento. Get precisa de um momento em que algo muda: She gets invited everywhere.
+! Quem recebeu vai para a frente: I was given, I was told.
 
 # b043 | B2 | It's supposed to be haunted
 refs: int 43
@@ -413,6 +469,23 @@ What were you supposed to become? Who supposed it?
 ? [Corrija] She is said that she lived here. We don't supposed to touch anything. => She is said to have lived here. We're not supposed to touch anything. | It is said that she lived here. We're not supposed to touch anything.
 open: Report on a mysterious event for the evening news: what is known, what's believed, who's said to have done it, and what was supposed to happen instead.
 
+~covers
+int 43A | it is said that, he is said to | t1 t2 form w1 w2 x2
+int 43B | supposed to: dizem que; estava combinado; não é permitido | t3 t4 form w3 w4 x1 x3
+
+~why
+Às vezes você quer passar adiante uma informação sem assinar embaixo. O português diz "dizem que", com um sujeito que ninguém conhece. O inglês escrito diz it is said that. A pessoa de quem se fala também pode ir para a frente: he is said to be rich.
+
+Supposed to é a versão da conversa. Suppose é supor, e o que se supõe de alguém pode ser um boato ou um dever. It's supposed to be good, dizem que é bom. I'm supposed to be there at nine, contam comigo às nove. Nos dois casos, a realidade pode ser outra.
+= it is said that the house is haunted | relato o que se diz, num tom escrito | Também believed, known, reported, expected, thought. | {It is believed that} he left the country. | Acredita-se que ele saiu do país. | {It was reported that} two men escaped.
+= he is said to be rich, he is said to have stolen it | ponho a pessoa como assunto | To be para agora, to have done para antes. | She {is known to} cheat. | Sabe-se que ela trapaceia. | They {are thought to have} drowned.
+= it's supposed to be a great movie | passo adiante uma opinião que ouvi | Eu mesmo não vi. | This place {is supposed to be} haunted. | Dizem que este lugar é assombrado. | He{'s supposed to be} a genius.
+= I'm supposed to be on a diet, you're not supposed to park here | falo do plano, do dever ou da regra | Muitas vezes a frase confessa que não está sendo cumprido. | We {were supposed to} meet at six. | Era para a gente se encontrar às seis. | You{'re not supposed to} feed the ducks.
+? Por que I suppose to finish it today está errado? || I suppose é "eu suponho". Para o dever, os outros é que supõem algo de você, e aí é passiva: I'm supposed to.
+? Supposed to ou should? || Should é a minha opinião sobre o certo. Supposed to é o combinado ou a regra, que alguém fez.
+? Por que os jornais dizem allegedly o tempo todo? || Antes do julgamento ninguém pode ser chamado de ladrão. Allegedly quer dizer "é o que se alega", e protege o jornal de um processo.
+! Dizem que, ou era para: be supposed to.
+
 # b044 | B2 | I had it fixed
 refs: int 44
 pt: mandar fazer, mandei consertar
@@ -516,3 +589,22 @@ Describe your city in a hundred years: what will people have done by machines?
 ? [Diga em inglês] Onde você cortou o cabelo? (alguém cortou) => Where did you get your hair cut? | Where did you have your hair cut?
 ? [Corrija] He had stolen his car last night, and today he's putting a new lock. (he's the victim) => He had his car stolen last night, and today he's having a new lock installed. | He had his car stolen last night, and today he's getting a new lock installed.
 open: A billionaire has decided to have the perfect day made to order. List everything they had done, and tell us the one moment that nobody had arranged.
+
+~covers
+int 44A | have something done: outra pessoa faz para mim | t1 form w1 x1 x2
+int 44B | a ordem: have + objeto + particípio | t2 t4 form w2
+int 44C | get something done | t3 w3 x3 usuk
+int 44D | algo de ruim que me acontece | t5 w4 q2
+
+~why
+Em português "cortei o cabelo" serve para quem foi ao salão e para quem pegou a tesoura. O inglês separa. I cut my hair é a tesoura na sua mão. I had my hair cut é a tesoura na mão de outro.
+
+A ordem faz sentido se você ler devagar: I had my hair cut, eu tive o meu cabelo cortado. O objeto fica entre o have e o particípio porque é ele que recebe a ação.
+= I had my hair cut, we're having the house painted | alguém faz um serviço para mim | Cabeleireiro, oficina, dentista, fotógrafo. | She {had} her car {washed}. | Ela mandou lavar o carro. | We {have} the chimney {cleaned} every fall.
+= where did you have it done?, I don't want to have it cut | pergunto, nego ou mudo o tempo | Have é um verbo comum aqui, e chama o do. | {Did} you {have} your eyes {tested}? | Você fez exame de vista? | I{'ll have} it {sent} to you.
+= I need to get this repaired | falo do mesmo serviço em tom informal | Get é o que mais se ouve nos Estados Unidos. | I have to {get} my skis {waxed}. | Tenho que mandar encerar meus esquis. | {Get} your hair {cut}!
+= he had his wallet stolen | algo ruim acontece com as minhas coisas | Ninguém mandou. A frase põe a vítima como assunto. | We {had} our window {broken}. | Quebraram nossa janela. | She {had} her passport {stolen}.
+? Por que I had cut my hair e I had my hair cut são tão diferentes? || Na primeira, had cut fica junto e vira "eu tinha cortado", com as minhas mãos, antes de outra coisa. Na segunda, o cabelo no meio mostra que outro cortou.
+? Como sei se o ladrão foi contratado? || Pelo bom senso. Ninguém manda roubar a própria carteira, então had his wallet stolen é azar.
+? Por que não basta dizer I'll cut my hair at the salon? || O ouvinte entende que você vai ao salão com a sua tesoura. I'm getting my hair cut.
+! Outra pessoa faz: have ou get + coisa + particípio.
