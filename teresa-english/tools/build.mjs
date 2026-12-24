@@ -56,8 +56,8 @@ const books = {};
 for (const f of fs.readdirSync(path.join(content, 'books')).filter(f => f.endsWith('.json'))) books[f.slice(0, -5)] = JSON.parse(read(`books/${f}`));
 const { errors: wrong, loose } = checkBooks(units, books);
 errors.push(...wrong);
-// Once the units reach the appendix, no exercise may be left out.
-if (loose.length && units.some(u => u.refs.some(r => r.chapter > books[r.book].chapters))) errors.push(`exercises in no unit: ${loose.join(', ')}`);
+// The last level goes beyond the books, so by then no exercise may be left out.
+if (loose.length && units.some(u => u.run === 'double')) errors.push(`exercises in no unit: ${loose.join(', ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {

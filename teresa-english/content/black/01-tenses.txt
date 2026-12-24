@@ -1,7 +1,7 @@
 @ The tense system | O sistema dos tempos
 
 # k001 | C1 | Where are you standing?
-refs: azar c1 p1-11 e1-12
+refs: azar c1 p1-11 e1-12; azar c21 pA1-A8 e1-9
 pt: os doze tempos como um sistema só
 goal: See the twelve tenses as one system: a time, and the place you're looking from.
 scene: A day in April, six in the morning. Two interns are standing in front of a bank that opens on Monday.
@@ -319,7 +319,7 @@ Tell a story in which nobody does anything on purpose.
 open: It's three in the morning, and there's a noise downstairs. Tell what everybody in the house was doing, what they did next, and what was lying on the kitchen floor.
 
 # k004 | C1 | One dollar a year
-refs: azar c3 p34-50 e1-22
+refs: azar c3 p34-50 e1-22; azar c21 pA17 e17
 pt: present perfect, past perfect e as formas contínuas
 goal: Choose between I've done and I've been doing, use had done only when it helps, and look back from any point.
 scene: Two in the morning. In the accounts of a cheese company, somebody has been paying somebody one dollar a year since 1974.
