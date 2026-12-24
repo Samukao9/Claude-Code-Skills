@@ -51,6 +51,30 @@ function wordRecall(u, w, id) {
   return question(id, { k: 'gap', stem: gaps(w.ex), hint: w.pt }, { label: 'Que palavra é esta?', ctx: { clue: w.def }, after: { word: w }, mem: `${u.id}:w:${w.w}` });
 }
 
+/** The dialogue from Listening again, now with the learner in it. Only works with two voices. */
+function standIn(u, id) {
+  const [them, me, ...others] = new Set(u.talk.lines.map(l => l[0]));
+  if (!me || others.length) return [];
+  const role = {
+    you: `${me}, in "${u.talk.title}"`, they: `${them}, the other person in that conversation`,
+    goal: 'Have the same conversation in your own words, not with the lines you heard. Add one detail that was not there.',
+    twist: 'Ask about something that did not come up the first time.',
+    lines: u.talk.lines.filter(l => l[0] === them).map(l => l[1]), heard: u.talk.lines.map(l => l.join(': ')).join('\n'),
+  };
+  return [{ id: id('standin'), kind: 'role', origin: 'teresa', label: `Assuma o lugar de ${me}`, role, scene: u.scene, goal: u.goal, words: u.words.map(w => w.w), ctx: {} }];
+}
+
+/** The learner's own mistakes first, then what the memory asked for. `round` changes the shape of each item. */
+export function reviewItems({ errors, review, units }, round = 0) {
+  const out = errors.map(e => ({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [e.fix, ...(e.natural ? [e.natural] : [])], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag, mem: `e:${e.tag}` }));
+  review.forEach((key, i) => {
+    const [unit, ...item] = key.split(':');
+    const a = units[unit] && fromItem(units[unit], item.join(':'), round + i + 1);
+    if (a && !out.some(x => x.mem === a.mem)) out.push(a);
+  });
+  return out;
+}
+
 /** Rebuilds an activity from what the memory kept. `round` changes the shape of the exercise. */
 export function fromItem(u, item, round = 0) {
   const id = `${u.id}:r${round}:${item}`, mem = `${u.id}:${item}`;
@@ -110,9 +134,10 @@ const BUILD = {
   },
   book(u, id, env) {
     const out = [];
-    for (const ref of u.refs) {
+    const here = u.refs.filter(r => env.books[r.book]);
+    const chosen = here.find(r => r.book === env.bookPref) ?? here[0];
+    for (const ref of here.filter(r => r.book === chosen.book)) {
       const book = env.books[ref.book];
-      if (!book) continue;
       if (ref.pages) {
         out.push({ id: id(`${ref.book}:c${ref.chapter}`), kind: 'book', origin: 'livro', label: `${book.name}, capítulo ${ref.chapter}`, ctx: { book: ref.book, pages: range(ref.pages[0] + (book.offset ?? 0), ref.pages[1] + (book.offset ?? 0)), printed: ref.pages, chapter: ref.chapter } });
         continue;
@@ -139,7 +164,7 @@ const BUILD = {
     out.push({ id: id('transcript'), kind: 'transcript', origin: 'teresa', label: 'Agora leia o que você ouviu', ctx: { audio: { ...audio, hidden: false } } });
     return out;
   },
-  speaking: (u, id) => [{ id: id('role'), kind: 'role', origin: 'teresa', label: 'Simulação', role: u.role, scene: u.scene, goal: u.goal, words: u.words.map(w => w.w), ctx: {} }],
+  speaking: (u, id) => [...standIn(u, id), { id: id('role'), kind: 'role', origin: 'teresa', label: 'Simulação', role: u.role, scene: u.scene, goal: u.goal, words: u.words.map(w => w.w), ctx: {} }],
   pron(u, id, env) {
     const out = [];
     for (const key of u.sound?.use ?? []) {
@@ -179,15 +204,13 @@ const BUILD = {
   },
   thinking: (u, id) => u.think.map((p, i) => open(id(`t${i}`), p, { label: 'Pense em inglês', voiceFirst: true, checks: ['só em inglês', 'faltou palavra? explicou a ideia com as que já sabe'] })),
   review(u, id, env) {
-    const out = [];
-    const add = a => { if (a && !out.some(x => x.mem && x.mem === a.mem)) out.push({ ...a, id: id(a.id) }); };
-    env.errors.slice(0, 3).forEach(e => add({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [e.fix], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag, mem: `e:${e.tag}` }));
-    env.review.slice(0, 8).forEach((key, i) => {
-      const [unit, ...item] = key.split(':');
-      if (env.units[unit]) add(fromItem(env.units[unit], item.join(':'), i + 1));
-    });
+    const out = reviewItems(env).map(a => ({ ...a, id: id(a.id) }));
     const filler = [...u.words.map(w => `w:${w.w}`), ...u.say.map((_, i) => `s${i}`)];
-    for (const [i, item] of shuffle(filler, `${u.id}review`).entries()) { if (out.length >= 7) break; add(fromItem(u, item, i + 1)); }
+    for (const [i, item] of shuffle(filler, `${u.id}review`).entries()) {
+      if (out.length >= 7) break;
+      const a = fromItem(u, item, i + 1);
+      if (!out.some(x => x.mem === a.mem)) out.push({ ...a, id: id(a.id) });
+    }
     return out;
   },
   final(u, id) {
@@ -205,11 +228,14 @@ const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 /**
  * @param {object} u unit
  * @param {string} step key from STEPS
- * @param {{sounds: object, books: object, units: object, review: string[], errors: object[], mine: object}} env
+ * @param {{sounds: object, books: object, units: object, review: string[], errors: object[], mine: object, bookPref?: string}} env
  */
 export function buildStep(u, step, env) {
   return BUILD[step](u, x => `${u.id}:${step}:${x}`, env).map(a => ({ step, unit: u.id, ...a }));
 }
+
+/** Questions written on the spot, as activities of this unit. */
+export const fromQuestions = (u, qs, tag) => qs.map((q, i) => ({ step: 'grammar', unit: u.id, ...question(`${u.id}:${tag}:${i}`, q, { say: spoken(q), ...(q.lang && { stemLang: q.lang }) }) }));
 
 /** APROFUNDAR: new shapes for what the lesson already showed. `round` grows each time it is asked for. */
 export function extraPractice(u, round) {

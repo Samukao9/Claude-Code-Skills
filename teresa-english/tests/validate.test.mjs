@@ -27,7 +27,7 @@ test('a transformation whose answer equals the prompt is reported', () => {
 });
 
 test('repeated options, British spelling, unknown sounds and stray marks are reported', () => {
-  assert.match(problems(u => { u.teach[1].qs[0].options = ['are', 'is', 'is']; }), /repeated option/);
+  assert.match(problems(u => { u.teach.flatMap(t => t.qs).find(q => q.options).options = ['are', 'is', 'is']; }), /repeated option/);
   assert.match(problems(u => { u.say[0].en = 'My favourite colour is blue.'; }), /British spelling/);
   assert.match(problems(u => { u.sound.use = ['nope']; }), /unknown sound/);
   assert.match(problems(u => { u.words[0].ex = 'I am afraid.'; }), /words afraid/);

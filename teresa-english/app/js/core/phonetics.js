@@ -87,8 +87,10 @@ export function annotate(sentence, lookup) {
   const pauses = i => i === words.length - 1 || /[^'\s]/.test(words[i].post) || /[^'\s]/.test(words[i + 1]?.pre ?? '');
   const notes = [];
   const used = new Set();
+  // "There is a line" is weak; "over there" is a place and stays strong.
+  const opens = i => (!pauses(i) && /^(is|are|was|were|has|have|had|will|would|could|can|might|may|must|should|used|isn't|aren't|wasn't|weren't|won't)$/.test(words[i + 1].low)) || (i > 0 && !pauses(i) && /^(is|are|was|were|isn't|aren't|wasn't|weren't|will|has|have)$/.test(words[i - 1].low));
   words.forEach((x, i) => {
-    const weak = WEAK[x.low];
+    const weak = x.low === 'there' && !opens(i) ? null : WEAK[x.low];
     x.strong = !weak || (STRONG_AT_END.has(x.low) && pauses(i) && i > 0);
     x.ipa = weak && !x.strong ? weak : x.entry?.ipa;
     x.link = !pauses(i) && x.entry && !isVowel(lastPhone(x.entry)) && isVowelStart(words[i + 1].entry) ? '‿' : '';

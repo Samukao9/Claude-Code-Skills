@@ -1,0 +1,83 @@
+// The pane beside the lesson: a question to Teresa, or a page of the book.
+import { h, icon, button, textbox, coarse, toast } from './dom.js';
+import { copyForClaude } from './parts.js';
+import { dropzone, sheet } from './bookstep.js';
+import { isOpen } from '../book.js';
+import { chatPrompt } from '../core/prompts.js';
+import { aiReady, aiStatus, ask, explainAi } from '../ai.js';
+
+let pane = null, back = null;
+
+function openPane(title, tools, ...body) {
+  back ??= document.activeElement;
+  pane?.remove();
+  pane = h('aside', { class: 'side', 'aria-label': title }, h('div', { class: 'side-head' }, h('h2', {}, title), tools, button('Fechar', { icon: 'cross', kind: 'quiet', on: closeSide })), body);
+  pane.addEventListener('keydown', e => { if (e.key === 'Escape') closeSide(); });
+  document.body.append(pane);
+  document.body.classList.add('has-side');
+}
+export function closeSide() {
+  pane?.remove();
+  pane = null;
+  document.body.classList.remove('has-side');
+  back?.isConnected && back.focus();
+  back = null;
+}
+
+/** Any page of an open book. */
+export function openBook(books, key, page) {
+  const b = books[key];
+  if (!isOpen(key)) { openPane(b.name, null, h('div', { class: 'side-body' }, dropzone(books, { only: key }))); return; }
+  const view = h('div', { class: 'side-body' });
+  const input = h('input', { class: 'field pageno', type: 'number', inputmode: 'numeric', 'aria-label': 'Página do livro', on: { change: () => go(Number(input.value) + b.offset) } });
+  const go = p => {
+    page = Math.max(1, Math.min(b.pages, p || 1));
+    input.value = page - b.offset;
+    const jumps = (b.sections ?? []).map(s => button(s.name, { kind: 'quiet', on: () => go(s.from) }));
+    view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${page - b.offset} do ${b.name}`), h('div', { class: 'row' }, jumps));
+    view.scrollTop = 0;
+  };
+  openPane(b.name, h('div', { class: 'row pager' }, button('', { icon: 'back', kind: 'quiet', label: 'Página anterior', on: () => go(page - 1) }), input, button('', { icon: 'next', kind: 'quiet', label: 'Próxima página', on: () => go(page + 1) })), view);
+  go(page);
+}
+
+const turns = [];
+/**
+ * A side question. The activity on screen stays where it is.
+ * @param {() => {unit: object, step: string, activity: string, open: boolean, learner: object}} where
+ */
+export function openTeresa(where, message) {
+  const log = h('div', { class: 'side-body scene-chat', role: 'log', 'aria-live': 'polite', 'aria-label': 'Conversa com a Teresa' });
+  const field = textbox({ 'aria-label': 'Sua pergunta para a Teresa', placeholder: 'Em português ou em inglês' });
+  const form = h('form', { on: { submit: e => { e.preventDefault(); send(field.value.trim()); } } }, field, h('button', { type: 'submit', class: 'btn main', 'aria-label': 'Enviar' }, icon('send')));
+  field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); } });
+  const bubble = (who, text) => { const b = h('div', { class: `bubble chat ${who === 'you' ? 'me' : ''}`.trim() }, text); log.append(b); b.scrollIntoView({ block: 'end' }); return b; };
+  const note = (...kids) => { const n = h('div', { class: 'fb' }, kids); log.append(n); n.scrollIntoView({ block: 'end' }); return n; };
+  if (!turns.length) log.append(h('p', { class: 'muted' }, 'Pergunte qualquer coisa sobre o que está na tela. A atividade espera por você no mesmo ponto.'));
+  turns.forEach(([who, text]) => bubble(who, text));
+  openPane('Teresa', null, h('div', { class: 'talkbox' }, log, form));
+  if (!coarse() && !message) field.focus();
+  const prompt = () => chatPrompt({ ...where(), turns });
+
+  async function send(text) {
+    if (!text) return;
+    field.put('');
+    turns.push(['you', text]);
+    if (turns.length > 24) turns.splice(0, 2);
+    bubble('you', text);
+    if (!aiReady()) {
+      const ready = prompt().map(m => m.content).join('\n\n');
+      turns.pop();
+      if (aiStatus() === 'checking') toast('Ainda estou procurando o Claude nesta página. Tente de novo em instantes.');
+      note(h('p', {}, 'O Claude não está disponível nesta página. Leve a pergunta com o contexto da aula para uma conversa.'), copyForClaude(() => ready));
+      return;
+    }
+    const b = bubble('they', '…');
+    try {
+      const reply = await ask(prompt(), { onText: t => { b.textContent = t; log.scrollTop = log.scrollHeight; } });
+      b.textContent = reply;
+      turns.push(['they', reply]);
+    } catch (e) { b.remove(); turns.pop(); note(h('p', {}, explainAi(e)), button('Tentar de novo', { icon: 'again', on: ev => { ev.currentTarget.closest('.fb').remove(); log.lastElementChild?.remove(); send(text); } })); }
+  }
+  if (message) send(message);
+}

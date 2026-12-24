@@ -1,0 +1,278 @@
+// Drives the built app like a learner would. Usage: npm run build && npm run e2e
+// TERESA_BOOKS=<folder with essential.pdf> also checks the book step with the real file.
+const { chromium } = require('playwright');
+const { spawn } = require('node:child_process');
+const path = require('node:path');
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+
+const PORT = 4300 + (process.pid % 500), URL = `http://127.0.0.1:${PORT}/`;
+const PDFJS = process.env.PDFJS_DIR;
+
+/** What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device. */
+const FAKE = ({ docs, reply }) => {
+  const snap = (id, d) => ({ id, exists: !!d, data: () => d });
+  window.__docs = docs;
+  const kinds = {
+    user: { id: async () => 'u1' },
+    db: {
+      collection: () => ({ get: async () => ({ metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
+      doc: p => { const id = p.split('/').pop(); return { get: async () => snap(id, window.__docs[id]), set: async d => { window.__docs[id] = d; } }; },
+    },
+    sample: async input => {
+      window.__asked = [...(window.__asked ?? []), input];
+      if (reply.fail) throw Object.assign(new Error(reply.fail), { code: reply.fail });
+      const text = typeof input === 'string' ? input : input.map(m => m.content).join('\n');
+      return { text: /role play/i.test(text) && !/JSON/.test(text) ? 'No kidding! Is this your first winter?' : reply.text, truncated: false };
+    },
+  };
+  window.claude = { use: async name => kinds[name] ?? null };
+};
+
+async function run() {
+  const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
+  const browser = await chromium.launch();
+  const log = [];
+  const screen = async ({ width = 1280, height = 900, dark = false, claude, storage, touch = false } = {}) => {
+    const context = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: 'reduce', hasTouch: touch });
+    if (PDFJS) await context.route('https://cdnjs.cloudflare.com/**', r => r.fulfill({ path: path.join(PDFJS, r.request().url().split('/').pop()), contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' } }));
+    await context.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+    if (claude) await context.addInitScript(FAKE, { docs: {}, reply: {}, ...claude });
+    if (storage) await context.addInitScript(s => { for (const [k, v] of Object.entries(s)) if (!localStorage.getItem(k)) localStorage.setItem(k, v); }, storage);
+    const page = await context.newPage();
+    page.setDefaultTimeout(6000);
+    page.on('pageerror', e => log.push(`${e.message} ${(e.stack ?? '').split('\n')[1] ?? ''}`));
+    page.on('console', m => { if (m.type() === 'error' && !/fonts\.g|ERR_FAILED/.test(m.text() + m.location().url)) log.push(`console: ${m.text()} ${m.location().url}`); });
+    page.go = async hash => { await page.goto(`${URL}#${hash}`); await page.waitForSelector(hash === 'aula' ? '.stage .act' : 'main h1'); };
+    page.stored = () => page.evaluate(() => Object.fromEntries(Object.entries(localStorage)));
+    return page;
+  };
+
+  /** The activity on screen, with its answer, built by the app's own code. */
+  const current = page => page.evaluate(async () => {
+    const [{ buildStep, optionsOf }, { solutionOf }, { STEPS }, data] = await Promise.all(['core/steps', 'core/attempt', 'core/plan', 'data'].map(m => import(`/js/${m}.js`)));
+    const index = await data.loadIndex(), title = document.querySelector('.lesson-head h1').textContent, id = index.units.find(u => u.title === title).id;
+    const step = STEPS.find(s => s.en === document.querySelector('.rail [aria-current]').textContent.split(',')[0]).key;
+    const [, i, n] = /, (\d+) de (\d+)$/.exec(document.querySelector('.act-head .origin')?.textContent ?? '') ?? [];
+    if (!i) return { end: true, step, id };
+    const unit = await data.loadUnit(id);
+    const env = { sounds: await data.loadSounds(), books: await data.loadBooks(), units: {}, review: [], errors: [], mine: {} };
+    const a = step === 'review' ? null : buildStep(unit, step, env)[i - 1];
+    return { step, id, i: +i, n: +n, kind: a?.kind, q: a?.q, options: a?.q?.options && optionsOf(a), answer: a?.q && solutionOf(a.q), label: document.querySelector('.act-head h2').textContent };
+  });
+  const press = (page, name) => page.locator('.stage').getByRole('button', { name, exact: true }).first().click();
+
+  async function answer(page, a) {
+    const stage = page.locator('.stage');
+    if (a.kind === 'question') {
+      if (a.q.k === 'gap') { const blanks = a.q.stem.filter(Array.isArray); for (const [k, b] of blanks.entries()) await stage.locator('.gap').nth(k).fill(b[0]); }
+      if (a.q.k === 'full') await stage.locator('textarea').first().fill(a.q.answers[0]);
+      if (a.q.k === 'order') for (const w of a.answer.replace(/[.!?]$/, '').split(' ')) await stage.locator('.pieces:not(.answer) .piece', { hasText: new RegExp(`^${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
+      if (a.q.k === 'pick') await stage.locator('.option').nth(a.options.indexOf(a.q.options[0])).click();
+      else await press(page, a.step === 'final' ? 'Responder' : 'Conferir');
+    } else if (a.kind === 'pair') await stage.locator('.option').first().click();
+    else if (a.kind === 'open') {
+      await stage.locator('textarea').first().fill("It's cold here, but I'm happy. My boss isn't angry, and she's 30.");
+      await press(page, a.step === 'final' ? 'Entregar' : /português/.test(a.label) ? 'Comparar' : 'Corrigir');
+      await page.locator('.stage').getByRole('button', { name: /Está como eu queria|Diz a mesma coisa/ }).click();
+    } else if (a.kind === 'role') {
+      await press(page, 'Começar a cena');
+      for (let t = 0; t < 8 && await stage.locator('textarea').count(); t++) { await stage.locator('textarea').first().fill("I'm new here. Maya isn't here right now."); await press(page, 'Responder'); await page.waitForTimeout(30); }
+      await press(page, 'Encerrar e corrigir');
+      await press(page, 'Está como eu queria');
+    } else if (a.kind === 'book') {
+      await press(page, 'Estou com o livro em papel');
+      await stage.locator('textarea').first().fill("she's");
+      await press(page, 'Conferir');
+      await page.waitForTimeout(30);
+      const marks = stage.getByRole('button', { name: 'Certo', exact: true });
+      if (await marks.count()) { for (let k = await marks.count() - 1; k >= 0; k--) await marks.nth(k).click(); await press(page, 'Concluir a conferência'); }
+    } else if (['say', 'shadow', 'readaloud'].includes(a.kind)) await stage.getByRole('button', { name: /Saiu como eu queria|Sim, junto com o modelo|Li sem travar/ }).click();
+  }
+  const forward = page => page.locator('.stage .foot .btn.main:visible').click();
+
+  const cases = {
+    async 'first visit: a wrong answer gets a hint, a second try, and reload comes back to the same place'() {
+      const page = await screen();
+      await page.go('mapa');
+      await page.getByRole('button', { name: 'Começar a primeira aula' }).click();
+      await page.waitForSelector('.stage .option');
+      const a = await current(page);
+      assert.equal(a.step, 'grammar');
+      await page.locator('.option').nth(a.options.findIndex(o => o !== a.q.options[0])).click();
+      assert.match(await page.locator('.fb').innerText(), /Ainda não/);
+      assert.ok(await page.locator('.idea details').evaluate(d => d.open), 'the Portuguese note opens after a mistake');
+      await page.locator('.option:not([disabled])').nth(0).click();
+      if (await page.locator('.option:not([disabled])').count()) await page.locator('.option:not([disabled])').nth(0).click();
+      await forward(page);
+      const second = await current(page);
+      assert.equal(second.i, 2);
+      await page.locator('.gap').first().fill('He');
+      await press(page, 'Conferir');
+      await press(page, 'Pista');
+      await page.reload();
+      await page.waitForSelector('.stage .act');
+      assert.equal((await current(page)).i, 2);
+    },
+    async 'a whole unit, thirteen steps, ends in a report and only opens the next one when authorized'() {
+      const page = await screen();
+      await page.go('aula');
+      const kinds = new Set();
+      for (let guard = 0; guard < 160; guard++) {
+        const a = await current(page);
+        if (a.end) {
+          if (a.step === 'final') break;
+          await page.locator('.stage .btn.main').click();
+          await page.waitForSelector('.act-head .origin');
+          continue;
+        }
+        kinds.add(a.kind ?? a.step);
+        if (a.step === 'review') { await press(page, 'Pular por enquanto'); await page.waitForTimeout(20); continue; }
+        await answer(page, a);
+        await forward(page);
+        await page.waitForTimeout(20);
+      }
+      assert.deepEqual([...kinds].sort(), ['book', 'info', 'open', 'pair', 'question', 'readaloud', 'review', 'role', 'say', 'shadow', 'transcript']);
+      const report = await page.locator('.stage').innerText();
+      assert.match(report, /Domino/);
+      assert.match(report, /O teste, item por item/);
+      assert.ok(!/Para rever/.test(report), 'every test answer was right');
+      await press(page, 'Autorizar a próxima unidade');
+      await page.waitForFunction(() => document.querySelector('.lesson-head h1').textContent !== 'am, is, are');
+      const state = JSON.parse((await page.stored())[Object.keys(await page.stored()).find(k => /teresa/.test(k) && !/profile/.test(k))]);
+      assert.ok(JSON.stringify(state).includes('g001'));
+      await page.go('progresso');
+      assert.match(await page.locator('main').innerText(), /1 de \d+ unidades/);
+    },
+    async 'commands: detours keep the resume point and the register carries it to another browser'() {
+      const page = await screen();
+      await page.go('aula');
+      await press(page, 'Pular por enquanto');
+      const type = async t => { await page.locator('.cmd textarea').fill(t); await page.locator('.cmd textarea').press('Enter'); await page.waitForTimeout(150); };
+      await type('listening');
+      assert.equal((await current(page)).step, 'listening');
+      assert.ok(await page.locator('.detour').isVisible());
+      await type('teste');
+      assert.equal((await current(page)).step, 'final');
+      await type('CONTINUAR');
+      const back = await current(page);
+      assert.deepEqual([back.step, back.i], ['grammar', 2]);
+      await type('aprofundar');
+      assert.match(await page.locator('.detour').innerText(), /Aprofundar/);
+      await type('finalizar');
+      const register = await page.locator('.dialog textarea').inputValue();
+      assert.match(register, /REGISTRO DA TERESA/);
+      await page.keyboard.press('Escape');
+      await type('progresso');
+      await page.waitForSelector('text=As quatro pistas');
+      const other = await screen();
+      await other.go('mapa');
+      await other.getByRole('button', { name: 'Cole seu último registro' }).click();
+      await other.locator('.dialog textarea').fill('hello');
+      await other.getByRole('button', { name: 'Retomar daqui' }).click();
+      assert.match(await other.locator('.dialog [role=alert]').innerText(), /não parece um registro/);
+      await other.locator('.dialog textarea').fill(register);
+      await other.getByRole('button', { name: 'Retomar daqui' }).click();
+      await other.go('aula');
+      assert.equal((await current(other)).step, 'grammar');
+    },
+    async 'with Claude: the text is corrected, the mistake goes to the notebook, and a side question keeps the place'() {
+      const text = JSON.stringify({ praise: 'Clear and friendly.', corrected: "I'm 22. My boss is nice.", natural: "I'm 22, and my boss is great.", fixes: [{ mine: 'I have 22 years.', fix: "I'm 22.", why: 'Idade usa be.', tag: 'idade', kind: 'error' }], retry: 'Tell me how old your best friend is.' });
+      const page = await screen({ claude: { reply: { text } } });
+      await page.go('aula');
+      await page.locator('.rail button', { hasText: 'Writing' }).click();
+      await page.waitForSelector('.stage textarea');
+      await page.locator('.stage textarea').first().fill('I have 22 years. My boss is nice.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=Idade usa be.');
+      const asked = JSON.stringify(await page.evaluate(() => window.__asked));
+      assert.match(asked, /I have 22 years/);
+      await page.locator('.cmd textarea').fill('Why not have?');
+      await page.locator('.cmd textarea').press('Enter');
+      await page.waitForSelector('.side .bubble');
+      assert.equal((await current(page)).step, 'writing');
+      await page.go('caderno');
+      assert.match(await page.locator('main').innerText(), /I have 22 years/);
+    },
+    async 'when Claude refuses, nothing written is lost and the manual check takes over'() {
+      const page = await screen({ claude: { reply: { fail: 'rate_limited' } } });
+      await page.go('aula');
+      await page.locator('.rail button', { hasText: 'Writing' }).click();
+      await page.waitForSelector('.stage textarea');
+      await page.locator('.stage textarea').first().fill('My first day was long.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=/limite de uso/');
+      await press(page, 'Conferir eu mesmo');
+      await press(page, 'Está como eu queria');
+      await page.waitForTimeout(700);
+      await page.reload();
+      await page.waitForSelector('.stage .act');
+      await page.go('caderno');
+      assert.match(await page.locator('main').innerText(), /My first day was long/);
+    },
+    async 'two devices: answers from both survive'() {
+      const one = await screen({ claude: {} });
+      await one.go('aula');
+      await answer(one, await current(one));
+      await forward(one);
+      await one.waitForFunction(() => Object.keys(window.__docs).length >= 2, null, { timeout: 15000 });
+      await one.waitForTimeout(1500);
+      const docs = await one.evaluate(() => window.__docs);
+      const two = await screen({ claude: { docs } });
+      await two.go('aula');
+      await two.waitForFunction(() => /1 de|2 de/.test(document.querySelector('.act-head .origin')?.textContent ?? ''));
+      await two.go('mapa');
+      await two.waitForTimeout(400);
+      assert.match(await two.locator('.here').innerText(), /Continuar/);
+    },
+    async 'every screen fits from 360 to 1440 wide, in both themes, and every control has a name'() {
+      const seen = [];
+      await Promise.all([[360, 740], [768, 1024], [1440, 900]].map(async ([width, height], i) => {
+        const page = await screen({ width, height, dark: i % 2 === 1, touch: width < 800 });
+        for (const r of ['mapa', 'aula', 'progresso', 'caderno', 'ajustes']) {
+          await page.go(r);
+          await page.waitForTimeout(200);
+          const bad = await page.evaluate(() => {
+            const out = [];
+            if (document.documentElement.scrollWidth > innerWidth) out.push(`overflow ${document.documentElement.scrollWidth}`);
+            for (const el of document.querySelectorAll('a[href], button, input, textarea, select, summary')) {
+              const box = el.getBoundingClientRect();
+              if (!box.width || el.closest('[aria-hidden=true]') || el.getAttribute('aria-hidden') === 'true') continue;
+              const name = el.getAttribute('aria-label') || el.textContent.trim() || el.labels?.[0]?.textContent.trim();
+              if (!name) out.push(`no name: ${el.outerHTML.slice(0, 90)}`);
+              if (box.height < 40 && !el.closest('svg') && el.type !== 'checkbox' && !el.classList.contains('skip')) out.push(`small ${Math.round(box.height)}px: ${name?.slice(0, 40)}`);
+            }
+            return out;
+          });
+          seen.push(...bad.map(b => `${r} ${width}: ${b}`));
+        }
+      }));
+      assert.deepEqual(seen, []);
+    },
+  };
+  if (process.env.TERESA_BOOKS && PDFJS) cases['the real book: opens, shows the exercise, checks against the key'] = async () => {
+    const page = await screen();
+    await page.go('aula');
+    await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
+    await page.locator('input[type=file]').setInputFiles(path.join(process.env.TERESA_BOOKS, 'essential.pdf'));
+    await page.waitForSelector('.sheet canvas', { timeout: 20000 });
+    await page.waitForFunction(() => document.querySelector('.sheet canvas').height > 60, null, { timeout: 20000 });
+    await page.locator('.items textarea').nth(1).fill("they're");
+    await press(page, 'Conferir');
+    await page.waitForSelector('text=/Gabarito do exercício 1.1/');
+    if (process.env.SHOTS) await page.screenshot({ path: path.join(process.env.SHOTS, 'book.png'), fullPage: true });
+  };
+
+  const only = process.argv[2];
+  let failed = 0;
+  for (let tries = 0; tries < 50; tries++) { try { await fetch(URL); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
+  await Promise.all(Object.entries(cases).filter(([n]) => !only || n.includes(only)).map(async ([name, fn]) => {
+    const t = Date.now();
+    try { await fn(); console.log(`ok   ${name} (${((Date.now() - t) / 1000).toFixed(1)} s)`); } catch (e) { failed++; console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 14).join('\n     ')}\n     ${(e.stack ?? '').split('\n').filter(l => l.includes('e2e.cjs')).slice(0, 2).join(' ')}`); }
+  }));
+  if (log.length) { failed++; console.log(`FAIL errors in the page\n     ${[...new Set(log)].slice(0, 12).join('\n     ')}`); }
+  await browser.close();
+  server.kill();
+  process.exit(failed ? 1 : 0);
+}
+run();

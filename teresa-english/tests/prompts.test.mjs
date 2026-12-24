@@ -89,3 +89,8 @@ test('finds the JSON even when the reply wraps it in text or a code fence', asyn
   assert.deepEqual(readJson('Here it is: {"a":{"b":1}} Hope it helps.'), { a: { b: 1 } });
   assert.equal(readJson('no json here'), null);
 });
+
+test('a scene that repeats a conversation brings it along', () => {
+  const p = rolePrompt({ unit, role: { you: 'Lucia', they: 'Walt', goal: 'x', twist: 'y', lines: ['Hi'], heard: 'Walt: Morning! Is Maya here?' }, turns: [], learner });
+  assert.match(p[0].content, /Walt: Morning! Is Maya here\?/);
+});

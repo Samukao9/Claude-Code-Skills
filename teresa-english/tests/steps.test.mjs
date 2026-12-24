@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseUnits } from '../tools/parse.mjs';
 import { STEPS } from '../app/js/core/plan.js';
-import { buildStep, fromItem, extraPractice, optionsOf } from '../app/js/core/steps.js';
+import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
 const { units } = parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8'));
 const [u1, u2] = units;
@@ -94,4 +94,36 @@ test('options are shuffled the same way every time, and not always with the answ
   for (const a of picks) assert.deepEqual(optionsOf(a), optionsOf(a));
   const first = picks.filter(a => optionsOf(a)[0] === a.q.options[0]).length;
   assert.ok(first > 0 && first < picks.length * 0.7, `${first}/${picks.length}`);
+});
+
+test('the book step uses one book at a time: the preferred one, or the only one there is', () => {
+  const two = { ...books, bas: { name: 'Basic', units: { 1: { p: [14, 15], ex: [{ n: 1, items: 6, y0: 0.05, y1: 0.12, key: [[281, 0, 0.1, 0.3, 0.2]] }] } } } };
+  const used = pref => [...new Set(buildStep(u1, 'book', { ...env, books: two, bookPref: pref }).map(a => a.ctx.book))];
+  assert.deepEqual(used(undefined), ['ess']);
+  assert.deepEqual(used('bas'), ['bas']);
+  assert.deepEqual(used('int'), ['ess']);
+});
+
+test('questions written during the lesson become activities with their own ids', () => {
+  const acts = fromQuestions(u1, [{ k: 'full', instr: 'Diga em inglês', lang: 'pt', stem: 'Oi', answers: ['Hi.'] }], 'more1');
+  assert.equal(acts[0].id, 'g001:more1:0');
+  assert.equal(acts[0].unit, 'g001');
+  assert.equal(acts[0].stemLang, 'pt');
+  assert.equal(acts[0].kind, 'question');
+});
+
+test('REVISAR brings mistakes and weak items without filling up with the current unit', () => {
+  const acts = reviewItems({ errors: [{ tag: 'age', mine: 'I have 22 years.', fix: "I'm 22.", natural: "I'm twenty-two.", why: 'x' }], review: ['g002:s1', 'g001:w:line', 'q1:s1'], units: env.units });
+  assert.deepEqual(acts.map(a => a.mem), ['e:age', 'g002:s1', 'g001:w:line']);
+  assert.deepEqual(acts[0].q.answers, ["I'm 22.", "I'm twenty-two."]);
+});
+
+test('speaking starts by taking the place of someone from the conversation just heard', () => {
+  const s = buildStep(u1, 'speaking', env);
+  assert.deepEqual(s.map(a => a.kind), ['role', 'role']);
+  assert.equal(s[0].label, 'Assuma o lugar de Lucia');
+  assert.deepEqual(s[0].role.lines, u1.talk.lines.filter(l => l[0] === 'Walt').map(l => l[1]));
+  assert.ok(s[0].role.heard.includes('Lucia: She\'s in the back.'));
+  const crowd = { ...u1, talk: { ...u1.talk, lines: [...u1.talk.lines, ['Maya', 'Hi!']] } };
+  assert.equal(buildStep(crowd, 'speaking', env).length, 1);
 });

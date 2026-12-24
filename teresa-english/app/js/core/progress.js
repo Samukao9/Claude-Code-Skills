@@ -14,19 +14,23 @@ export function mastery(ev) {
   return last.reduce((sum, c) => sum + WEIGHT[c], 0) / last.length >= 0.8 ? 'solid' : 'weak';
 }
 
-/** @param {{unit: string, step: string, id: string, code: string, mem?: string, why?: string}} r */
+/**
+ * `code`: 1 first try, 2 with help, 0 missed, s and n marked by the learner, k skipped, - only read.
+ * Without `id` it is extra practice: it counts as evidence, not as a lesson activity.
+ * @param {{unit: string, step: string, id: string|null, code: string, mem?: string, why?: string}} r
+ */
 export function record(state, { unit, step, id, code, mem, why }) {
-  const skipped = code === 'k';
-  const clock = state.clock + (skipped ? 0 : 1);
+  const skipped = code === 'k', silent = skipped || code === '-';
+  const clock = state.clock + (silent ? 0 : 1);
   const u = state.units[unit] ?? { steps: {} };
   const s = u.steps[step] ?? { done: [], ev: '' };
-  const done = s.done.includes(id) ? s.done : [...s.done, id];
+  const done = !id || s.done.includes(id) ? s.done : [...s.done, id];
   const pend = state.pend.filter(p => p.id !== id);
   return {
     ...state,
     clock,
-    units: { ...state.units, [unit]: { ...u, steps: { ...u.steps, [step]: { done, ev: skipped ? s.ev : (s.ev + code).slice(-KEPT) } } } },
-    mem: mem ? touch(state.mem, mem, code, clock) : state.mem,
+    units: { ...state.units, [unit]: { ...u, steps: { ...u.steps, [step]: { ...s, done, ev: silent ? s.ev : (s.ev + code).slice(-KEPT) } } } },
+    mem: mem && !silent ? touch(state.mem, mem, code, clock) : state.mem,
     pend: skipped ? [...pend, { unit, step, id, why }] : pend,
   };
 }
@@ -107,7 +111,7 @@ export function mergeStates(a, b) {
   const [older, newer] = (a.saved ?? 0) > (b.saved ?? 0) ? [b, a] : [a, b];
   const units = mergeKeyed(older.units, newer.units, (x, y) => ({
     ...x, ...y,
-    steps: mergeKeyed(x.steps, y.steps, (p, q) => ({ done: union(p.done, q.done), ev: q.ev.length >= p.ev.length ? q.ev : p.ev })),
+    steps: mergeKeyed(x.steps, y.steps, (p, q) => ({ done: union(p.done, q.done), ev: q.ev.length >= p.ev.length ? q.ev : p.ev, ...((p.full || q.full) && { full: true }) })),
   }));
   const doneLater = allDone(newer);
   const byTag = mergeKeyed(Object.fromEntries(older.errors.map(e => [e.tag, e])), Object.fromEntries(newer.errors.map(e => [e.tag, e])), (x, y) => (x.n > y.n ? x : y));

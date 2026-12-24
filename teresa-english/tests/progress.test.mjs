@@ -92,3 +92,16 @@ test('a pending item solved on one device does not come back from the other', ()
   const fresh = { ...answer(newState(), 'other', '1'), saved: 3 };
   assert.equal(mergeStates(laptop, fresh).pend.length, 1);
 });
+
+test('reading an explanation marks it as seen without counting as evidence or as an answered activity', () => {
+  const s = record(newState(), { unit: 'g001', step: 'grammar', id: 'g001:grammar:usuk', code: '-' });
+  assert.deepEqual(s.units.g001.steps.grammar, { done: ['g001:grammar:usuk'], ev: '' });
+  assert.equal(s.clock, 0);
+  assert.deepEqual(s.pend, []);
+});
+
+test('extra practice counts as evidence but does not fill the list of lesson activities', () => {
+  const s = record(newState(), { unit: 'g001', step: 'grammar', id: null, code: '1', mem: 'g001:s1' });
+  assert.deepEqual(s.units.g001.steps.grammar, { done: [], ev: '1' });
+  assert.equal(s.mem['g001:s1'].n, 1);
+});

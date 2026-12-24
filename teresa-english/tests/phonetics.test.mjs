@@ -65,3 +65,11 @@ test('splits a long sentence into breath groups for shadowing', () => {
   assert.deepEqual(chunk('If the boots hurt, tell me before you leave the shop.'), ['If the boots hurt,', 'tell me', 'before you leave the shop.']);
   assert.deepEqual(chunk("I'm late."), ["I'm late."]);
 });
+
+test('"there" is weak when it only opens the sentence and strong when it is a place', () => {
+  const says = (s, i) => annotate(s, w => DICT[w] ? toEntry(DICT[w]) : w === 'there' ? toEntry('DH EH1 R') : null).words[i].ipa;
+  assert.equal(says('There is a line.', 0), 'ðɚ');
+  assert.equal(says('Is there a line?', 1), 'ðɚ');
+  assert.equal(says('The boots over there with them are wet.', 3), 'ðɛr');
+  assert.equal(says('It is there.', 2), 'ðɛr');
+});
