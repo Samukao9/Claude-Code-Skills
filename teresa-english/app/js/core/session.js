@@ -19,6 +19,9 @@ export function place(state, units) {
 
 export const doneIn = (state, unit, step) => new Set(state.units[unit]?.steps[step]?.done ?? []);
 
+/** The activity of a pending item. The id can carry a note after a colon, as in an unreadable item of a book. */
+export const actOf = (acts, id) => acts.find(a => a.id === id) ?? acts.find(a => id.startsWith(`${a.id}:`));
+
 export function firstOpen(acts, done, from = 0) {
   let i = from;
   while (i < acts.length && done.has(acts[i].id)) i++;

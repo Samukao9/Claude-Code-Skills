@@ -241,10 +241,12 @@ table { border-collapse: collapse; width: 100%; }
 .pair .option { grid-template-columns: 1fr; text-align: center; font-size: 1.5rem; min-height: 84px; }
 .sheet { background: #fff; border-radius: 8px; border: 1px solid var(--line); overflow: hidden; }
 .sheet canvas { display: block; width: 100%; height: auto; }
+.sheet[aria-busy]::before { content: "Abrindo a página"; display: block; padding: 20px; color: #33475c; }
 .sheet.dim { padding: 48px 20px; text-align: center; color: #33475c; }
 .items { display: grid; gap: 10px 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .items label { display: grid; grid-template-columns: 2.25rem 1fr; gap: 10px; align-items: center; font-weight: 700; }
-.items .note { grid-column: 2; font-weight: 400; }
+.items label.free { grid-template-columns: 1fr; }
+.items .note { font-weight: 400; }
 .items .field { min-height: 44px; }
 .items .right .field { border-color: var(--green); background: var(--right-bg); } .items .wrong .field { border-color: var(--patrol); background: var(--miss-bg); }
 .seg-ctl { display: inline-flex; justify-self: start; border: 1.5px solid var(--edge); border-radius: 8px; overflow: hidden; }

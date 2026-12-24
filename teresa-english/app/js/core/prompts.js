@@ -83,11 +83,11 @@ export function readJudge(v) {
   return { accept: v.accept, why: str(v.why) ? v.why : '', better: str(v.better) ? v.better : '' };
 }
 
-/** The first image is the exercise as printed, the second is the answer key. */
-export function bookPrompt({ n, from, to, answers, tries }) {
+/** Images: the exercise as printed, in `shots` pieces, then the answer key when the book has one. `to` is 0 when the exercise has no numbered items. */
+export function bookPrompt({ n, from, to, answers, tries, key = true, shots = 1 }) {
   return block(
     TERESA,
-    `The first image is exercise ${n} of the student's own grammar book. The second image is its answer key. The student did items ${from} to ${to}.`,
+    `The first ${shots > 1 ? `${shots} images are` : 'image is'} exercise ${n} of the student's own grammar book. ${key ? `The ${shots > 1 ? 'last' : 'second'} image is its answer key.` : 'The book gives no answer key for it: judge by what the directions ask and by correct American English.'} ${to ? `The student did items ${from} to ${to}.` : 'The student wrote one free answer, sent as item 0: judge it as a whole.'}`,
     quote(answers.join('\n')),
     `Check each item the student answered. Accept valid alternatives the key does not list, and American forms when the book is British. An item already solved as an example in the book is right.
 ${tries < 2 ? '"note" for a wrong item: a hint in Brazilian Portuguese, up to 20 words, pointing at what to look at. Do not reveal the right answer.' : '"note" for a wrong item: explain in Brazilian Portuguese, up to 30 words, with the right answer.'}

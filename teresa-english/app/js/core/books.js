@@ -1,0 +1,37 @@
+// Page numbers of a scanned book. A scan can skip pages, and an appendix can start over at A1:
+// `shift` lists the places where the distance between the PDF and the printed number changes.
+const parts = b => [{ from: 1, offset: b.offset }, ...(b.shift ?? [])];
+
+/** The number printed on a page of the PDF, or '' for the pages before the first one. */
+export function printed(book, page) {
+  const p = parts(book).filter(x => page >= x.from).at(-1), n = page - p.offset;
+  return n > 0 ? `${p.prefix ?? ''}${n}` : '';
+}
+
+/** The page of the PDF for a printed number, or null when the scan does not have it. */
+export function pageOf(book, text) {
+  const want = String(text).trim().toUpperCase(), n = Number(/\d+$/.exec(want)?.[0]);
+  for (const p of parts(book)) {
+    const page = n + p.offset;
+    if (page >= 1 && page <= book.pages && printed(book, page) === want) return page;
+  }
+  return null;
+}
+
+/** First and last page, in the PDF, of what a unit takes from a book. */
+export const refPages = (book, ref) => (ref.unit ? book.units[ref.unit].p : ref.pages.map(p => pageOf(book, p)));
+export const chapterName = (book, c) => (c > (book.chapters ?? Infinity) ? 'apêndice' : `capítulo ${c}`);
+
+/** "página 3", "páginas 3 e 4", "páginas 3 a 7" */
+export const span = (a, z, name = p => p) => (a === z ? `página ${name(a)}` : `páginas ${name(a)} ${z - a > 1 ? 'a' : 'e'} ${name(z)}`);
+
+/** Pieces of pages gathered into at most `max` images, each about a page tall so the print stays legible. */
+export function imagesOf(pieces, max) {
+  const out = [];
+  let tall = 0;
+  for (const p of pieces) {
+    const t = p[4] - p[2];
+    if (out.length && (tall + t <= 1.05 || out.length >= max)) { out.at(-1).push(p); tall += t; } else { out.push([p]); tall = t; }
+  }
+  return out;
+}

@@ -20,8 +20,11 @@ const MESSAGE = {
   sampling_disabled: 'O Claude não está disponível nesta conta. A aula continua sem ele.',
   rate_limited: 'O limite de uso do Claude foi atingido. Seu texto está guardado: tente de novo mais tarde ou siga pela conferência manual.',
   bad_reply: 'A resposta do Claude veio incompleta. Tente de novo.',
-  aborted: 'Pedido cancelado.',
+  cancelled: 'Pedido cancelado.',
+  session_expired: 'Sua sessão no Claude terminou. Entre de novo e repita o pedido: seu texto está guardado.',
+  refused: 'O Claude não quis responder a este texto. Mude o texto ou siga pela conferência manual.',
 };
+const GONE = ['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'];
 export const explainAi = e => MESSAGE[e?.code] ?? 'O Claude não respondeu agora. Seu texto está guardado: tente de novo ou siga pela conferência manual.';
 
 /** @returns {Promise<string>} */
@@ -31,7 +34,7 @@ export async function ask(input, { onText, signal, images } = {}) {
     const { text } = await sample(input, { cache: false, ...(signal && { signal }), ...(images && { images }), ...(onText && { onText: ({ text: t }) => onText(t) }) });
     return text;
   } catch (e) {
-    if (e?.code === 'not_granted' || e?.code === 'sampling_disabled') set('off');
+    if (GONE.includes(e?.code)) set('off');
     throw e;
   }
 }
@@ -45,6 +48,7 @@ export async function askFor(read, input, opts) {
   throw { code: 'bad_reply' };
 }
 
-export async function canSendImages() {
-  try { return !!(await sample?.limits?.())?.images; } catch { return false; }
+/** How many images one question can carry. 0 when this view cannot send any. */
+export async function imageLimit() {
+  try { return (await sample?.limits?.())?.images?.maxCount ?? 0; } catch { return 0; }
 }

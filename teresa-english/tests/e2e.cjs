@@ -19,12 +19,13 @@ const FAKE = ({ docs, reply }) => {
       collection: () => ({ get: async () => ({ metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
       doc: p => { const id = p.split('/').pop(); return { get: async () => snap(id, window.__docs[id]), set: async d => { window.__docs[id] = d; } }; },
     },
-    sample: async input => {
+    sample: Object.assign(async (input, opts) => {
       window.__asked = [...(window.__asked ?? []), input];
+      window.__images = opts?.images?.map(b => b.size) ?? [];
       if (reply.fail) throw Object.assign(new Error(reply.fail), { code: reply.fail });
       const text = typeof input === 'string' ? input : input.map(m => m.content).join('\n');
       return { text: /role play/i.test(text) && !/JSON/.test(text) ? 'No kidding! Is this your first winter?' : reply.text, truncated: false };
-    },
+    }, { limits: async () => ({ maxPromptBytes: 262144, ...(reply.images && { images: { maxCount: reply.images } }) }) }),
   };
   window.claude = { use: async name => kinds[name] ?? null };
 };
@@ -81,7 +82,9 @@ async function run() {
       await press(page, 'Encerrar e corrigir');
       await press(page, 'Está como eu queria');
     } else if (a.kind === 'book') {
-      await press(page, 'Estou com o livro em papel');
+      const paper = stage.getByRole('button', { name: 'Estou com o livro em papel' });
+      if (await paper.count()) await paper.click();
+      if (!await stage.locator('textarea').count()) return;
       await stage.locator('textarea').first().fill("she's");
       await press(page, 'Conferir');
       await page.waitForTimeout(30);
@@ -250,13 +253,44 @@ async function run() {
       assert.deepEqual(seen, []);
     },
   };
+  const drawn = page => page.waitForFunction(() => document.querySelector('.stage .sheet:not([aria-busy]) canvas'), null, { timeout: 20000 });
+  const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: path.join(process.env.SHOTS, `${name}.png`), fullPage: true });
+  /** Opens the book step of a unit with the PDF in place and goes to the activity with this label. */
+  async function bookAt(page, unit, file, label) {
+    await page.go('mapa');
+    const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), unit);
+    await page.locator('input[type=search]').fill(title);
+    await page.locator('.units a:visible', { hasText: title }).first().click();
+    await page.getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
+    await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
+    if (await page.locator('input[type=file]').count()) await page.locator('input[type=file]').setInputFiles(path.join(process.env.TERESA_BOOKS, file));
+    for (let k = 0; k < 90 && await page.locator('.act-head h2').textContent() !== label; k++) { await page.getByRole('button', { name: 'Pular por enquanto' }).click(); await page.waitForTimeout(10); }
+    assert.equal(await page.locator('.act-head h2').textContent(), label);
+  }
+  if (process.env.TERESA_BOOKS && PDFJS) cases['the real book: appendix and additional exercises come with the unit, and Claude gets the exercise and the key'] = async () => {
+    const page = await screen({ claude: { reply: { images: 5, text: JSON.stringify({ items: [{ n: 3, ok: true, note: '' }, { n: 4, ok: false, note: 'Olhe o sujeito: é plural.' }], unreadable: [] }) } } });
+    await bookAt(page, 'g005', 'essential.pdf', 'Apêndice 5, ortografia');
+    await drawn(page);
+    await page.evaluate(() => { document.getElementById('toast').hidden = true; });
+    await shot(page, 'book-appendix');
+    await bookAt(page, 'g002', 'essential.pdf', 'Exercício adicional 1');
+    await drawn(page);
+    await page.locator('.items textarea').nth(2).fill('Kate is a doctor.');
+    await page.locator('.items textarea').nth(3).fill('The children is asleep.');
+    await press(page, 'Conferir');
+    await page.waitForSelector('text=Olhe o sujeito: é plural.');
+    assert.equal(await page.evaluate(() => window.__images.length), 2);
+    assert.match(await page.evaluate(() => JSON.stringify(window.__asked.at(-1))), /exercise 1 of the student's own grammar book/);
+    await page.evaluate(() => { document.getElementById('toast').hidden = true; });
+    await shot(page, 'book-extra');
+  };
   if (process.env.TERESA_BOOKS && PDFJS) cases['the real book: opens, shows the exercise, checks against the key'] = async () => {
     const page = await screen();
     await page.go('aula');
     await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
     await page.locator('input[type=file]').setInputFiles(path.join(process.env.TERESA_BOOKS, 'essential.pdf'));
     await page.waitForSelector('.sheet canvas', { timeout: 20000 });
-    await page.waitForFunction(() => document.querySelector('.sheet canvas').height > 60, null, { timeout: 20000 });
+    await drawn(page);
     await page.locator('.items textarea').nth(1).fill("they're");
     await press(page, 'Conferir');
     await page.waitForSelector('text=/Gabarito do exercício 1.1/');

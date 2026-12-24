@@ -70,7 +70,7 @@ Describe the room you are in.
 open: Your boss calls. Explain where you are.
 
 # g002 | A1 | Questions with be
-refs: int 2; azar c1 p2-6
+refs: int 2; azar c1 p2-6; azar c2 p12-20 e1-9; azar c2 p26 e17; azar c21 pA18-A20 e18-20
 pt: perguntas
 goal: Ask.
 `;
@@ -83,7 +83,7 @@ test('reads the header', () => {
   assert.equal(units.length, 2);
   assert.deepEqual([u.id, u.level, u.title, u.pt, u.goal, u.scene], ['g001', 'A1', 'am, is, are', 'ser e estar no presente', 'Say who you are.', 'First morning at the rental counter.']);
   assert.deepEqual(u.refs, [{ book: 'ess', unit: 1 }, { book: 'bas', unit: 1 }]);
-  assert.deepEqual(second.refs, [{ book: 'int', unit: 2 }, { book: 'azar', chapter: 1, pages: [2, 6] }]);
+  assert.deepEqual(second.refs, [{ book: 'int', unit: 2 }, { book: 'azar', chapter: 1, pages: [2, 6] }, { book: 'azar', chapter: 2, pages: [12, 20], ex: [1, 9] }, { book: 'azar', chapter: 2, pages: [26, 26], ex: [17, 17] }, { book: 'azar', chapter: 21, pages: ['A18', 'A20'], ex: [18, 20] }]);
 });
 
 test('groups questions under the idea they practise', () => {

@@ -9,8 +9,9 @@ import { openBook, openTeresa } from './side.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
 import { STEPS, stepOf, stepIndex } from '../core/plan.js';
 import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/steps.js';
-import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf } from '../core/session.js';
+import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
 import { record, addError, settleError } from '../core/progress.js';
+import { printed, refPages, span } from '../core/books.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
 import { loadUnit, lookup, ipaOf } from '../data.js';
@@ -69,7 +70,7 @@ function extra(name, acts) {
 
 function describe(a) {
   const q = a.q;
-  const text = q ? [q.instr, Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem, q.options && `Options: ${q.options.join(' / ')}`, q.pieces && `Words: ${q.pieces.join(' / ')}`].filter(Boolean).join(' ') : a.prompt ?? a.text ?? a.role?.goal ?? (a.ctx.n ? `Book exercise ${a.ctx.n}, items ${a.ctx.from} to ${a.ctx.to}` : '');
+  const text = q ? [q.instr, Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem, q.options && `Options: ${q.options.join(' / ')}`, q.pieces && `Words: ${q.pieces.join(' / ')}`].filter(Boolean).join(' ') : a.prompt ?? a.text ?? a.role?.goal ?? (a.ctx.n ? `Book exercise ${a.ctx.no}${a.ctx.to ? `, items ${a.ctx.from} to ${a.ctx.to}` : ''}` : '');
   return `${a.label}. ${text} ${a.ctx.idea ? `Idea being taught: ${a.ctx.idea.en}` : ''}`.trim();
 }
 const where = () => ({ unit: run.unit, step: stepOf(run.step).en, activity: run.acts[run.i] ? describe(run.acts[run.i]) : 'End of the step.', open: !!run.acts[run.i] && !run.closed, learner: app.learner });
@@ -143,7 +144,7 @@ function bookChoice() {
   const keys = [...new Set(run.unit.refs.map(r => r.book))].filter(k => app.books[k]);
   if (keys.length < 2) return null;
   const now = run.acts[run.i].ctx.book;
-  return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Livro desta etapa' }, keys.map(k => h('button', { type: 'button', 'aria-pressed': String(k === now), on: { click: () => { update(s => ({ ...s, prefs: { ...s.prefs, book: k } })); openStep(run.unit.id, 'book', { detour: run.detour }); } } }, app.books[k].name.replace(/ Grammar in Use/, ''))));
+  return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Livro desta etapa' }, keys.map(k => h('button', { type: 'button', 'aria-pressed': String(k === now), on: { click: () => { update(s => ({ ...s, prefs: { ...s.prefs, book: k } })); openStep(run.unit.id, 'book', { detour: run.detour }); } } }, app.books[k].short)));
 }
 
 const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), button('Voltar para a aula', { on: resume }));
@@ -241,7 +242,7 @@ export async function command(name) {
 /** Opens one skipped activity again. */
 export async function redoPending(p) {
   const unit = await loadUnit(p.unit), acts = buildStep(unit, p.step, await envFor(unit, p.step));
-  const act = acts.find(a => p.id.startsWith(a.id));
+  const act = actOf(acts, p.id);
   if (!act) { update(s => ({ ...s, pend: s.pend.filter(x => x !== p) })); return; }
   run = { kind: 'step', unit, step: p.step, acts, i: acts.indexOf(act), detour: true };
   show();
@@ -270,11 +271,11 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeWord();
 
 function drawHead() {
   const u = app.index.byId[run.unit.id];
-  const books = [...new Map(run.unit.refs.filter(r => r.unit && app.books[r.book]?.units[r.unit]).map(r => [r.book, app.books[r.book].units[r.unit].p.map(p => p - app.books[r.book].offset)]))];
+  const books = [...new Map(run.unit.refs.filter(r => app.books[r.book]).map(r => [app.books[r.book], refPages(app.books[r.book], r)]))];
   document.documentElement.dataset.run = u.run;
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
-    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([k, p]) => `${app.books[k].name.replace(/ Grammar in Use/, '')}, páginas ${p[0]} e ${p[1]} (${p[0] + app.books[k].offset} e ${p[1] + app.books[k].offset} do PDF)`).join('; ')}.`));
+    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, [from, to]]) => `${b.short}, ${span(from, to, p => printed(b, p))} (${span(from, to).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`));
   document.title = `${run.unit.title} | Teresa`;
 }
 function drawRail() {

@@ -1,4 +1,5 @@
 // Content rules. Every message names the unit and the place, so a writer can fix it without reading code.
+import { pageOf, printed } from '../app/js/core/books.js';
 import { checkAnswer, tokens } from '../app/js/core/check.js';
 import { bare, gapsIn } from '../app/js/core/markup.js';
 
@@ -89,4 +90,24 @@ export function validateUnit(u, { sounds }) {
     if (/[{}|]| =>| ::/.test(s ?? '')) bad(where, `stray mark in "${s.slice(0, 60)}"`);
   }
   return out;
+}
+
+/** Checks what the units take from the books. `loose` lists the exercises of a book by chapters that no unit has yet. */
+export function checkBooks(units, books) {
+  const errors = [], owner = new Map();
+  for (const u of units) for (const r of u.refs) {
+    const book = books[r.book], say = text => errors.push(`${u.at} ${u.id}: ${text}`);
+    if (r.unit) { if (!book?.units[r.unit]) say(`${r.book} has no unit ${r.unit}`); continue; }
+    const [from, to] = r.pages.map(p => pageOf(book, p));
+    if (!from || !to) { say(`${r.book} has no page ${r.pages[from ? 1 : 0]}`); continue; }
+    if (!r.ex) continue;
+    if (!book.ex.some(e => e.c === r.chapter && e.n === r.ex[1])) say(`${r.book} has no exercise ${r.chapter}.${r.ex[1]}`);
+    for (const e of book.ex.filter(e => e.c === r.chapter && e.n >= r.ex[0] && e.n <= r.ex[1])) {
+      const n = `${e.c}.${e.n}`, page = e.crop[0][0];
+      if (owner.has(n)) say(`${n} is already in ${owner.get(n)}`);
+      if (page < from || page > to) say(`${n} is on page ${printed(book, page)}, outside pages ${r.pages.join(' to ')}`);
+      owner.set(n, u.id);
+    }
+  }
+  return { errors, loose: Object.values(books).flatMap(b => b.ex ?? []).map(e => `${e.c}.${e.n}`).filter(n => !owner.has(n)) };
 }

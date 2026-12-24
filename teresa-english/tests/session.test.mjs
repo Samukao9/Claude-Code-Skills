@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { commandOf, place, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan } from '../app/js/core/session.js';
+import { commandOf, place, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, actOf } from '../app/js/core/session.js';
 import { newState, record, mergeStates, addError } from '../app/js/core/progress.js';
 
 const units = [{ id: 'g001' }, { id: 'g002' }, { id: 'g003' }];
@@ -66,4 +66,11 @@ test('a review brings open mistakes first and then the weakest items, never the 
   s = record(s, { unit: 'q900', step: 'grammar', id: 'd', code: '0', mem: 'q900:s2' });
   const plan = reviewPlan(s, id => id === 'g001');
   assert.deepEqual(plan, { errors: ['age'], keys: ['g001:s1', 'g001:s2'] });
+});
+
+test('a pending item opens its own activity, not one whose id starts the same way', () => {
+  const acts = ['1', '6', '11'].map(n => ({ id: `g002:book:ess:+2:${n}` }));
+  assert.equal(actOf(acts, 'g002:book:ess:+2:11'), acts[2]);
+  assert.equal(actOf(acts, 'g002:book:ess:+2:6:Exercício adicional 2, item 7 ilegível'), acts[1]);
+  assert.equal(actOf(acts, 'g002:book:bas:2.1:1'), undefined);
 });

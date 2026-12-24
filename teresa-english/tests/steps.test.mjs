@@ -37,6 +37,61 @@ test('book exercises keep the original order and numbering, in small blocks', ()
   assert.deepEqual(b[0].ctx.pages, [9, 10]);
 });
 
+const azar = {
+  name: 'Azar', pages: 567, offset: 14, shift: [{ from: 452, offset: 451, prefix: 'A' }], chapters: 20, units: {}, ex: [
+    { c: 2, n: 1, items: 4, crop: [[27, 0.4, 0.9]], key: [[484, 0, 0.1, 1, 0.2]] },
+    { c: 2, n: 2, items: 11, crop: [[28, 0.5, 0.95], [29, 0.05, 0.6]], key: [], at: [[28, 0.6], [28, 0.65], [28, 0.7], [28, 0.75], [28, 0.8], [28, 0.85], [29, 0.06], [29, 0.1], [29, 0.2], [29, 0.3], [29, 0.4]] },
+    { c: 2, n: 3, items: 0, chart: 29, crop: [[30, 0.1, 0.5]], key: [] },
+    { c: 2, n: 4, items: 3, crop: [[30, 0.5, 0.9]], key: [] },
+    { c: 3, n: 1, items: 3, crop: [[40, 0.5, 0.9]], key: [] },
+    { c: 21, n: 18, items: 5, crop: [[470, 0.5, 0.9]], key: [] },
+  ],
+};
+const chapter = (ref, extra = {}) => buildStep({ ...u1, refs: [{ book: 'azar', chapter: 2, pages: [12, 20], ...ref }] }, 'book', { ...env, books: { azar: { ...azar, ...extra } } });
+
+test('a book by chapters gives the exercises of its range, in the order of the book', () => {
+  const b = chapter({ ex: [1, 3] });
+  assert.deepEqual(b.map(a => [a.label, a.ctx.from, a.ctx.to]), [['Exercício 2.1', 1, 4], ['Exercício 2.2', 1, 5], ['Exercício 2.2', 6, 11], ['Exercício 2.3', 0, 0]]);
+  assert.ok(b.every(a => a.origin === 'livro' && a.ctx.pages[0] === 26 && a.ctx.pages.at(-1) === 34));
+});
+
+test('a long exercise shows its directions and only the items of the block', () => {
+  const [, first, second] = chapter({ ex: [1, 3] });
+  assert.deepEqual(first.ctx.pieces, [[28, 0, 0.5, 1, 0.845]]);
+  assert.deepEqual(second.ctx.pieces, [[28, 0, 0.5, 1, 0.595], [28, 0, 0.845, 1, 0.95], [29, 0, 0.05, 1, 0.6]]);
+});
+
+test('an exercise says where its explanation and its key are', () => {
+  const b = chapter({ ex: [1, 3] });
+  assert.deepEqual([b[0].ctx.n, b[0].ctx.no, b[0].ctx.at, b[0].ctx.read], ['2.1', '1', 'capítulo 2, exercício 1', 26]);
+  assert.equal(b[3].ctx.read, 29);
+  const [x] = chapter({ chapter: 21, pages: ['A18', 'A20'], ex: [18, 20] });
+  assert.deepEqual([x.label, x.ctx.at, x.ctx.pages.at(-1)], ['Exercício 18 do apêndice', 'apêndice, exercício 18', 471]);
+  const [first] = buildStep(u1, 'book', env);
+  assert.deepEqual([first.ctx.n, first.ctx.no, first.ctx.at, first.ctx.read], ['1.1', '1.1', 'unidade 1, exercício 1.1', 9]);
+});
+
+test('without an exercise range a chapter is only a reading', () => {
+  const [a] = chapter({});
+  assert.equal(a.ctx.pieces, undefined);
+  assert.deepEqual(a.ctx.pages.slice(0, 2), [26, 27]);
+});
+
+const more = {
+  ...books.ess,
+  appendix: [{ name: 'Apêndice 2, verbos irregulares', pages: [238, 239], after: [1, 9] }, { name: 'Apêndice 7', pages: [245, 245], after: [9] }],
+  extra: [{ n: 1, after: 1, items: 8, crop: [[246, 0.5, 0.9]], key: [[291, 0, 0.1, 0.3, 0.2]] }, { n: 2, after: 2, items: 8, crop: [[247, 0.1, 0.3]], key: [] }],
+};
+
+test('appendices and additional exercises come in the unit that completes them', () => {
+  const b = buildStep(u1, 'book', { ...env, books: { ess: more } });
+  assert.deepEqual(b.slice(3).map(a => [a.label, a.ctx.from, a.ctx.to]), [['Apêndice 2, verbos irregulares', undefined, undefined], ['Exercício adicional 1', 1, 5], ['Exercício adicional 1', 6, 8]]);
+  assert.deepEqual(b[3].ctx.pages, [238, 239]);
+  assert.equal(b[4].ctx.at, 'exercícios adicionais, exercício 1');
+  assert.equal(b[3].ctx.look, true);
+  assert.equal(new Set(b.map(a => a.id)).size, b.length);
+});
+
 test('a unit without a mapped book says so instead of pretending', () => {
   const [a] = buildStep({ ...u1, refs: [] }, 'book', env);
   assert.equal(a.kind, 'info');

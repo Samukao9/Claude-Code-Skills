@@ -5,6 +5,7 @@ import { STATUS, statusTag } from './report.js';
 import { RUNS, nameOf } from './map.js';
 import { dropzone } from './bookstep.js';
 import { openBook } from './side.js';
+import { printed, refPages, span } from '../core/books.js';
 import { stepOf, stepIndex } from '../core/plan.js';
 import { unitReport, registerText } from '../core/progress.js';
 import { place } from '../core/session.js';
@@ -21,8 +22,8 @@ const part = (title, ...kids) => h('section', { class: 'part' }, h('h2', {}, tit
 export function register(app, next) {
   const { byId } = app.index, state = { ...app.store.get(), pos: place(app.store.get(), app.index.units) };
   const index = Object.fromEntries(Object.entries(byId).map(([id, u]) => {
-    const r = u.refs.find(x => x.unit && app.books[x.book]), p = r && app.books[r.book].units[r.unit].p.map(x => x - app.books[r.book].offset);
-    return [id, { ...u, book: r && `${app.books[r.book].name}, p. ${p[0]} e ${p[1]}` }];
+    const r = u.refs.find(x => app.books[x.book]), b = r && app.books[r.book];
+    return [id, { ...u, book: r && `${b.name}, ${span(...refPages(b, r), p => printed(b, p))}` }];
   }));
   return registerText(state, index, { next: next || `${stepOf(state.pos.step).en}, ${byId[state.pos.unit].title}` });
 }
@@ -97,7 +98,7 @@ export function settingsScreen(app, { paste, saveProfile }) {
   const fields = [input('name', 'Seu nome'), input('level', 'Nível aproximado', 'Por exemplo: perto do B1.'), input('about', 'Sobre você', 'Trabalho, estudos, interesses e situações em que usa inglês. A Teresa usa isto para escolher exemplos e simulações.', true)];
   ['name', 'level', 'about'].forEach((k, i) => { fields[i].querySelector('.field').value = p[k] ?? ''; });
   const rate = h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Velocidade da voz' }, [['Mais lenta', 0.85], ['Natural', 1], ['Mais rápida', 1.15]].map(([t, r]) => h('button', { type: 'button', 'aria-pressed': String(prefs.rate === r), on: { click: e => { prefs.rate = r; app.store.update(s => ({ ...s, prefs: { ...s.prefs, rate: r } })); [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); } } }, t)));
-  const shelf = () => [h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => h('li', {}, h('div', {}, h('strong', {}, b.name), h('br'), h('span', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`)), isOpen(k) ? h('div', { class: 'row' }, button('Abrir', { icon: 'book', on: () => openBook(app.books, k, b.offset + 1 > 0 ? b.offset + 1 : 1) }), button('Tirar deste aparelho', { kind: 'quiet', on: () => closeBook(k) })) : h('span', { class: 'muted small' }, 'Ainda não aberto aqui')))), dropzone(app.books, { title: 'Abrir um livro' })];
+  const shelf = () => [h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => h('li', {}, h('div', {}, h('strong', {}, b.name), h('br'), h('span', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`)), isOpen(k) ? h('div', { class: 'row' }, button('Abrir', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar deste aparelho', { kind: 'quiet', on: () => closeBook(k) })) : h('span', { class: 'muted small' }, 'Ainda não aberto aqui')))), dropzone(app.books, { title: 'Abrir um livro' })];
   return page('Ajustes', 'Tudo aqui fica no seu espaço particular.',
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Teresa passa a usar isto nas próximas atividades.'); } }))),
     part('Seus livros', h('p', {}, 'Abra cada PDF uma vez. O app reconhece o livro e mostra a página e o exercício certos na etapa PDF Exercises.'), watch(onBooks, shelf)),

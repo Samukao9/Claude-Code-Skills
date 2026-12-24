@@ -3,6 +3,7 @@ import { h, icon, button, textbox, coarse, toast } from './dom.js';
 import { copyForClaude } from './parts.js';
 import { dropzone, sheet } from './bookstep.js';
 import { isOpen } from '../book.js';
+import { printed, pageOf } from '../core/books.js';
 import { chatPrompt } from '../core/prompts.js';
 import { aiReady, aiStatus, ask, explainAi } from '../ai.js';
 
@@ -29,12 +30,16 @@ export function openBook(books, key, page) {
   const b = books[key];
   if (!isOpen(key)) { openPane(b.name, null, h('div', { class: 'side-body' }, dropzone(books, { only: key }))); return; }
   const view = h('div', { class: 'side-body' });
-  const input = h('input', { class: 'field pageno', type: 'number', inputmode: 'numeric', 'aria-label': 'Página do livro', on: { change: () => go(Number(input.value) + b.offset) } });
+  const input = h('input', { class: 'field pageno', type: 'text', inputmode: b.shift?.some(s => s.prefix) ? 'text' : 'numeric', placeholder: 'sem nº', 'aria-label': 'Página do livro', on: { change: () => {
+    const typed = input.value.trim(), p = pageOf(b, typed);
+    if (typed && !p) toast(`Este PDF não tem a página ${typed}.`);
+    go(p ?? page);
+  } } });
   const go = p => {
     page = Math.max(1, Math.min(b.pages, p || 1));
-    input.value = page - b.offset;
+    input.value = printed(b, page);
     const jumps = (b.sections ?? []).map(s => button(s.name, { kind: 'quiet', on: () => go(s.from) }));
-    view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${page - b.offset} do ${b.name}`), h('div', { class: 'row' }, jumps));
+    view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${printed(b, page)} do ${b.name}`), h('div', { class: 'row' }, jumps));
     view.scrollTop = 0;
   };
   openPane(b.name, h('div', { class: 'row pager' }, button('', { icon: 'back', kind: 'quiet', label: 'Página anterior', on: () => go(page - 1) }), input, button('', { icon: 'next', kind: 'quiet', label: 'Próxima página', on: () => go(page + 1) })), view);

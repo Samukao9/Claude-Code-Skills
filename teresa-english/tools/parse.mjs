@@ -31,8 +31,9 @@ export function parseQuestion(line) {
 function parseRef(s) {
   const m = /^(\w+) (\d+)$/.exec(s);
   if (m) return { book: m[1], unit: +m[2] };
-  const a = /^azar c(\d+) p(\d+)(?:-(\d+))?$/.exec(s);
-  return a ? { book: 'azar', chapter: +a[1], pages: [+a[2], +(a[3] ?? a[2])] } : null;
+  const a = /^azar c(\d+) p(A?\d+)(?:-(A?\d+))?(?: e(\d+)(?:-(\d+))?)?$/.exec(s);
+  const page = p => (p[0] === 'A' ? p : +p);
+  return a ? { book: 'azar', chapter: +a[1], pages: [page(a[2]), page(a[3] ?? a[2])], ...(a[4] && { ex: [+a[4], +(a[5] ?? a[4])] }) } : null;
 }
 
 const KEYED = { sound: ['use', 'words', 'line'], role: ['you', 'they', 'goal', 'twist'] };

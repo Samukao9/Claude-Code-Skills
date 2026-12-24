@@ -1,5 +1,6 @@
 // Turns one unit into the activities of its 13 steps. Same unit, same ids, same order, every time.
 import { bare, gapsIn as gaps } from './markup.js';
+import { refPages, chapterName } from './books.js';
 
 const BLOCK = 5;
 
@@ -108,6 +109,19 @@ function tableQuestion(u, id) {
 
 const pickIndexes = (n, wanted) => [...new Set(wanted.map(i => Math.min(i, n - 1)))].filter(i => i >= 0);
 
+const MARGIN = 0.005;
+/** What to show of an exercise for items `from` to `to`: its directions and those items, when the book says where each item is. */
+function piecesOf(e, from, to) {
+  const whole = e.crop.map(([p, y0, y1]) => [p, 0, y0, 1, y1]);
+  if (!e.at || (from <= 1 && to >= e.items)) return whole;
+  const before = (a, b) => a[0] < b[0] || (a[0] === b[0] && a[1] < b[1]);
+  const lift = ([p, y]) => [p, y - MARGIN];
+  const between = (a, b) => whole.map(([p, , y0, , y1]) => [p, 0, a && a[0] === p ? Math.max(y0, a[1]) : y0, 1, b && b[0] === p ? Math.min(y1, b[1]) : y1])
+    .filter(([p, , y0, , y1]) => (!a || !before([p, y1], a)) && (!b || before([p, y0], b)) && y1 - y0 > 0.005).map(r => r.map(v => Math.round(v * 1000) / 1000));
+  const end = to < e.items ? lift(e.at[to]) : null;
+  return from <= 1 ? between(null, end) : [...between(null, lift(e.at[0])), ...between(lift(e.at[from - 1]), end)];
+}
+
 const BUILD = {
   grammar(u, id) {
     const out = u.teach.flatMap((t, i) => t.qs.map((q, j) => question(id(`t${i}.${j}`), q, { mem: `${u.id}:t${i}.${j}`, ctx: { idea: { en: t.en, pt: t.pt, again: j > 0 } }, say: spoken(q) })));
@@ -133,25 +147,34 @@ const BUILD = {
     return out;
   },
   book(u, id, env) {
-    const out = [];
     const here = u.refs.filter(r => env.books[r.book]);
     const chosen = here.find(r => r.book === env.bookPref) ?? here[0];
-    for (const ref of here.filter(r => r.book === chosen.book)) {
-      const book = env.books[ref.book];
+    const out = here.filter(r => r.book === chosen.book).flatMap(ref => {
+      const book = env.books[ref.book], base = { kind: 'book', origin: 'livro' };
+      const reading = (key, label, [from, to], extra) => ({ id: id(`${ref.book}:${key}`), ...base, label, ctx: { book: ref.book, pages: range(from, to), ...extra } });
+      /** `n` names the exercise, `no` is the number printed next to it, `at` is where the key lists it, `read` is the page that explains it. */
+      const blocks = (e, key, { n, no, at, read }) => {
+        const many = Math.max(1, Math.ceil((e.items || 1) / BLOCK - 0.21));
+        return Array.from({ length: many }, (_, b) => {
+          const from = e.items ? b * BLOCK + 1 : 0, to = b === many - 1 ? e.items : from + BLOCK - 1;
+          return { id: id(`${ref.book}:${key}:${from}`), ...base, label: `Exercício ${n}`, ctx: { book: ref.book, pages, n, no, at, read, from, to, pieces: piecesOf(e, from, to), key: e.key ?? [] } };
+        });
+      };
+      if (ref.unit && !book.units?.[ref.unit]) return [];
+      const pages = refPages(book, ref);
       if (ref.pages) {
-        out.push({ id: id(`${ref.book}:c${ref.chapter}`), kind: 'book', origin: 'livro', label: `${book.name}, capítulo ${ref.chapter}`, ctx: { book: ref.book, pages: range(ref.pages[0] + (book.offset ?? 0), ref.pages[1] + (book.offset ?? 0)), printed: ref.pages, chapter: ref.chapter } });
-        continue;
+        const chapter = chapterName(book, ref.chapter), after = ref.chapter > book.chapters;
+        if (!ref.ex) return [reading(`c${ref.chapter}`, `${book.name}, ${chapter}`, pages, { chapter: ref.chapter })];
+        return (book.ex ?? []).filter(e => e.c === ref.chapter && e.n >= ref.ex[0] && e.n <= ref.ex[1])
+          .flatMap(e => blocks(e, `${e.c}.${e.n}`, { n: after ? `${e.n} do ${chapter}` : `${e.c}.${e.n}`, no: `${e.n}`, at: `${chapter}, exercício ${e.n}`, read: e.chart ?? pages[0] }));
       }
-      const unit = book.units?.[ref.unit];
-      for (const e of unit?.ex ?? []) {
-        const blocks = Math.max(1, Math.ceil((e.items || 1) / BLOCK - 0.21));
-        for (let b = 0, from = 1; b < blocks; b++) {
-          const to = b === blocks - 1 ? e.items : from + BLOCK - 1;
-          out.push({ id: id(`${ref.book}:${ref.unit}.${e.n}:${from}`), kind: 'book', origin: 'livro', label: `Exercício ${ref.unit}.${e.n}`, ctx: { book: ref.book, pages: unit.p, n: `${ref.unit}.${e.n}`, from, to, crop: [unit.p[1], e.y0, e.y1], key: e.key ?? [] } });
-          from = to + 1;
-        }
-      }
-    }
+      const unit = book.units[ref.unit];
+      return [
+        ...unit.ex.flatMap(e => { const n = `${ref.unit}.${e.n}`; return blocks({ ...e, crop: [[pages[1], e.y0, e.y1]] }, n, { n, no: n, at: `unidade ${ref.unit}, exercício ${n}`, read: pages[0] }); }),
+        ...(book.appendix ?? []).filter(x => x.after.includes(ref.unit)).map(x => reading(`a${x.pages[0]}`, x.name, x.pages, { look: true })),
+        ...(book.extra ?? []).filter(x => x.after === ref.unit).flatMap(e => blocks(e, `+${e.n}`, { n: `adicional ${e.n}`, no: `${e.n}`, at: `exercícios adicionais, exercício ${e.n}`, read: pages[0] })),
+      ];
+    });
     return out.length ? out : [info(id('none'), { label: 'Unidade sem livro', text: 'Esta unidade foi criada pela Teresa. Não há página nem exercício de livro para ela, então a prática extra vem das outras etapas.' })];
   },
   listening(u, id) {

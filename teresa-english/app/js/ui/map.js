@@ -2,6 +2,7 @@
 import { h, icon, button, runSign, dialog } from './dom.js';
 import { en } from './parts.js';
 import { stepList } from './report.js';
+import { printed, refPages, span, chapterName } from '../core/books.js';
 import { stepOf, stepIndex, STEPS } from '../core/plan.js';
 import { place, stepStatus } from '../core/session.js';
 
@@ -100,8 +101,7 @@ function openUnit(app, id, study) {
   const refs = u.refs.map(r => {
     const b = app.books[r.book];
     if (!b) return '';
-    const p = r.unit ? b.units[r.unit].p.map(x => x - b.offset) : r.pages;
-    return `${b.name}, ${r.unit ? `unidade ${r.unit}` : `capítulo ${r.chapter}`}, páginas ${p[0]} a ${p[1]}`;
+    return `${b.name}, ${r.unit ? `unidade ${r.unit}` : chapterName(b, r.chapter)}, ${span(...refPages(b, r), p => printed(b, p))}`;
   }).filter(Boolean);
   const begin = step => { d.close(); study(id, step); };
   const d = dialog(nameOf(u),

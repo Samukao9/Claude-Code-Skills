@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
-import { validateUnit, collectWords } from './validate.mjs';
+import { validateUnit, collectWords, checkBooks } from './validate.mjs';
 import { pronounce, parsePronunciation, parseSounds } from './pron.mjs';
 import { toEntry } from '../app/js/core/phonetics.js';
 
@@ -54,7 +54,10 @@ for (const s of Object.values(sounds)) {
 }
 const books = {};
 for (const f of fs.readdirSync(path.join(content, 'books')).filter(f => f.endsWith('.json'))) books[f.slice(0, -5)] = JSON.parse(read(`books/${f}`));
-for (const u of units) for (const r of u.refs) if (r.unit && !books[r.book]?.units[r.unit]) errors.push(`${u.at} ${u.id}: ${r.book} has no unit ${r.unit}`);
+const { errors: wrong, loose } = checkBooks(units, books);
+errors.push(...wrong);
+// Once the units reach the appendix, no exercise may be left out.
+if (loose.length && units.some(u => u.refs.some(r => r.chapter > books[r.book].chapters))) errors.push(`exercises in no unit: ${loose.join(', ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -76,4 +79,4 @@ write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}
 write('sounds.json', rows(Object.values(sounds)));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB`);
+console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB${loose.length ? `; ${loose.length} book exercises still in no unit` : ''}`);

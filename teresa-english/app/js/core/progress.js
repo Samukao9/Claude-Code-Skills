@@ -123,7 +123,8 @@ export function mergeStates(a, b) {
     words: union(older.words, newer.words),
     mem: mergeKeyed(older.mem, newer.mem, (x, y) => (x.at > y.at ? x : y)),
     errors: Object.values(byTag),
-    pend: [...newer.pend, ...older.pend.filter(p => !doneLater.has(p.id))],
+    pend: [...newer.pend, ...older.pend.filter(p => !doneLater.has(p.id) && !newer.pend.some(x => x.id === p.id))],
     mine: { ...older.mine, ...newer.mine },
+    ...((older.prefs || newer.prefs) && { prefs: { ...older.prefs, ...newer.prefs } }),
   };
 }

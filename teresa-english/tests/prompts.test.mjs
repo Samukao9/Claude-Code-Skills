@@ -46,6 +46,10 @@ test('judging an unexpected answer sends the question, the known answers and the
 test('book checking asks for hints and never for the answers', () => {
   const p = bookPrompt({ n: '1.2', from: 1, to: 5, answers: ['1 are', '2 is'], tries: 0 });
   assert.match(p, /do not reveal/i);
+  assert.match(p, /second image is its answer key/);
+  assert.match(bookPrompt({ n: '1', from: 1, to: 5, answers: ['1 are'], tries: 0, shots: 3 }), /first 3 images are exercise 1 .*last image is its answer key/);
+  assert.match(bookPrompt({ n: '2.3', from: 1, to: 4, answers: ['1. x'], tries: 0, key: false }), /book gives no answer key/i);
+  assert.match(bookPrompt({ n: '2.3', from: 0, to: 0, answers: ['0. x'], tries: 0, key: false }), /one free answer/i);
   assert.match(bookPrompt({ n: '1.2', from: 1, to: 5, answers: ['1 are'], tries: 2 }), /explain/i);
   assert.deepEqual(readBook({ items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] }, 5), { items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] });
 });

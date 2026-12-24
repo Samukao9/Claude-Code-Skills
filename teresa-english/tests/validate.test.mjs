@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseUnits } from '../tools/parse.mjs';
-import { validateUnit, collectWords } from '../tools/validate.mjs';
+import { validateUnit, collectWords, checkBooks } from '../tools/validate.mjs';
 
 const read = () => parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8')).units;
 const sounds = new Set(['contractions', 'th-voiced', 'rising', 'falling', 'final-nasals', 'linking']);
@@ -42,4 +42,16 @@ test('collects every English word that needs a pronunciation', () => {
   const words = collectWords(read()[0]);
   for (const w of ['afraid', "they're", 'penguin', 'recife']) assert.ok(words.has(w), w);
   for (const w of ['português', 'não', '22']) assert.ok(!words.has(w), w);
+});
+
+test('every exercise of a book by chapters belongs to exactly one unit', () => {
+  const books = { ess: { units: { 1: {} } }, azar: { pages: 567, offset: 14, chapters: 20, units: {}, ex: [1, 2, 3, 5].map(n => ({ c: 2, n, crop: [[30, 0, 1]] })) } };
+  const unit = (id, ...refs) => ({ id, at: `x:${id}`, refs });
+  const azar = (ex, pages = [12, 20]) => ({ book: 'azar', chapter: 2, pages, ex });
+  assert.deepEqual(checkBooks([unit('k001', azar([1, 5]))], books), { errors: [], loose: [] });
+  assert.deepEqual(checkBooks([unit('k001', azar([1, 2]))], books).loose, ['2.3', '2.5']);
+  assert.match(checkBooks([unit('k001', azar([1, 3])), unit('k002', azar([3, 5]))], books).errors[0], /2\.3 is already in k001/);
+  assert.match(checkBooks([unit('k001', azar([1, 6]))], books).errors[0], /no exercise 2\.6/);
+  assert.match(checkBooks([unit('k001', azar([1, 2], [18, 20]))], books).errors[0], /2\.1 is on page 16/);
+  assert.match(checkBooks([unit('g001', { book: 'ess', unit: 9 })], books).errors[0], /ess has no unit 9/);
 });

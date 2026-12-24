@@ -105,3 +105,9 @@ test('extra practice counts as evidence but does not fill the list of lesson act
   assert.deepEqual(s.units.g001.steps.grammar, { done: [], ev: '1' });
   assert.equal(s.mem['g001:s1'].n, 1);
 });
+
+test('the same device synced twice keeps one copy of each pending item, and both sets of preferences', () => {
+  const s = record(newState(), { unit: 'g001', step: 'book', id: 'g001:book:ess:1.1:1', code: 'k', why: 'Exercício 1.1' });
+  assert.equal(mergeStates({ ...s, saved: 2 }, { ...s, saved: 1 }).pend.length, 1);
+  assert.deepEqual(mergeStates({ ...s, saved: 2, prefs: { rate: 0.85 } }, { ...s, saved: 1, prefs: { book: 'bas', rate: 1 } }).prefs, { book: 'bas', rate: 0.85 });
+});
