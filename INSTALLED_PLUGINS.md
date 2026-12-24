@@ -232,3 +232,11 @@
 - **Description:** Turns code, docs and media into a queryable knowledge graph (`/graphify`).
 - **Not enabled:** the optional `PreToolUse` hooks and `CLAUDE.md` rules. `graphify install --project` adds them.
 - **Note:** chosen over `ronmkr/graph_fy`, an unofficial derivative that is not published on PyPI.
+
+## Matt Pocock skills (mattpocock)
+
+- **Source:** https://github.com/mattpocock/skills
+- **Location:** `.claude/skills/` (tracked in `skills-lock.json`)
+- **grill-me** — Interviews you to sharpen a plan or design (`/grill-me`). Requires **grilling**, installed with it.
+- **tdd** — Test-driven development. Can call the optional `codebase-design` skill, which is not installed.
+- **code-review** — Reviews changes against repo standards and the original spec. Shares its name with Claude Code's built-in `/code-review`.
