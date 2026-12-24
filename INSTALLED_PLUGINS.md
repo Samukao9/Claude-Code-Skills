@@ -217,3 +217,18 @@
 - **21 agent categories** — architecture, core, data, development, DevOps, documentation, GitHub, neural, optimization, reasoning, SPARC, swarm, testing
 - **MCP Server** — `claude-flow` for swarm coordination (40+ tools)
 - **Hooks** — SessionStart integration
+
+## find-skills (vercel-labs)
+
+- **Source:** https://github.com/vercel-labs/skills
+- **Location:** `.claude/skills/find-skills/` (tracked in `skills-lock.json`)
+- **Description:** Finds and installs skills from the open ecosystem with `npx skills find <query>`. Search needs network access to `skills.sh` and `www.skills.sh`.
+
+## graphify (Graphify-Labs)
+
+- **Source:** https://github.com/Graphify-Labs/graphify
+- **Version:** 0.9.133
+- **Location:** `.claude/skills/graphify/` + CLI (`uv tool install graphifyy`, double "y")
+- **Description:** Turns code, docs and media into a queryable knowledge graph (`/graphify`).
+- **Not enabled:** the optional `PreToolUse` hooks and `CLAUDE.md` rules. `graphify install --project` adds them.
+- **Note:** chosen over `ronmkr/graph_fy`, an unofficial derivative that is not published on PyPI.

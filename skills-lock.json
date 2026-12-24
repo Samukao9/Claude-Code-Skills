@@ -1,10 +1,17 @@
 {
-  "version": 1,
   "skills": {
+    "find-skills": {
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+      "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
     "remotion-best-practices": {
+      "computedHash": "8f908b421395af00139b339bb0802412b7af17fb049b469a50dbbfdac9a83f4e",
       "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "computedHash": "2f673b7710813ac07c71c0a54657f740078aec6585f15edf351494499e1f9ac3"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
