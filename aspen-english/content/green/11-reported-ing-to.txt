@@ -96,6 +96,24 @@ What did a teacher once say about you? Was it true?
 ? [Corrija] You told that you can drive! => You said that you could drive! | You said you could drive! | You told me that you could drive! | You told me you could drive!
 open: Two friends had a fight and each one called you. Tell a third friend what each of them said, and what you told them.
 
+~covers
+ess 49A, bas 48A | o verbo dá um passo para trás no passado | t1 t2 form w1 x3
+ess 49B, bas 48B | say e tell | t3 w2 w3 x1 x2
+ess 49C, bas 48C | com that ou sem that | t4 q3
+
+~why
+Quando conto hoje o que alguém disse ontem, olho para trás a partir de dois pontos. O momento da fala já passou, então os verbos dela passam junto. I'm tired, dito ontem, vira She said she was tired.
+
+O português faz a mesma coisa: "ela disse que estava cansada". Se você confia no seu ouvido em português, acerta quase sempre: "estou" vira "estava", "vou" vira "ia", "posso" vira "podia".
+draw: ela falou ontem, eu conto hoje :: dot -4 "I'm tired" ; link -4 0 ; dot 0 she said she was tired
+= she said she was tired, he said he liked it | conto o que alguém disse | Cada verbo dá um passo para o passado: am vira was, like vira liked, will vira would, can vira could. | Dev said he {was} busy. | O Dev disse que estava ocupado. | She said she {couldn't} come.
+= she said (that)... | não digo para quem ela falou | Say olha para as palavras. Depois dele vem direto o que foi dito. | Maya {said} it was fine. | A Maya disse que estava tudo bem. | He {said} the road was closed.
+= she told me (that)... | digo para quem ela falou | Tell olha para a pessoa e exige alguém logo depois, sem to. | She {told me} it was fine. | Ela me disse que estava tudo bem. | He {told everybody} the news.
+? Por que She said me está errado, se em português é "ela me disse"? || O português tem um verbo para os dois casos. O inglês reparte: com pessoa, tell. Se quiser manter say, a pessoa vai para depois, com to: She said it to me.
+? E se continua verdade? Posso dizer She said she lives in Denver? || Pode. Quando o fato ainda vale, muita gente deixa o presente na fala. A forma no passado nunca está errada.
+? Por que às vezes o that some? || Ele só liga as duas partes, e o ouvido já entende sem ele. Na conversa cai quase sempre. Em texto formal ou frase longa ele ajuda a respirar.
+! Há uma pessoa logo depois? Tell. Não há? Say.
+
 # g050 | A2 | work, working, to work
 refs: ess 50; bas 49; int 51; int 52
 pt: a forma do segundo verbo
@@ -192,6 +210,24 @@ What do you need to stop doing? What do you need to start doing?
 ? [Diga em inglês] Você deveria tentar dormir. => You should try to sleep. | You should try to get some sleep.
 ? [Corrija] We must to finish paint the wall. => We must finish painting the wall. | We have to finish painting the wall.
 open: Give a short speech to new workers: what they need to do, what they can do, what they should stop doing and what they'll enjoy.
+
+~covers
+ess 50A, bas 49A | verbo puro depois de will, can, must, should, do | t1 form w1 x2
+ess 50B, bas 49B | to + verbo depois de want, need, have, going, used, would like | t2 form w2 x1
+ess 50C, bas 49C | -ing depois de be e de enjoy, finish, stop | t3 form w3 x3
+
+~why
+Dois verbos seguidos precisam de um acordo, e quem manda é o primeiro. Cada verbo tem uma preferência fixa para o que vem depois. O português também funciona assim: "gosto de ir", "preciso ir", "tenho que ir".
+
+Há uma lógica por trás das três formas. O verbo puro vem depois dos auxiliares, que já fazem parte do verbo. O to aponta para a frente, para o que ainda vai acontecer. O -ing mostra a ação viva, já experimentada.
+= can go, should rest, did see | o primeiro verbo é um auxiliar | Can, will, should e do não têm vida própria. Eles se fundem ao verbo, e o to atrapalharia. | You should {rest}. | Você deveria descansar. | Does she {work} here?
+= want to go, need to rest | o primeiro verbo olha para a frente | Querer, precisar, planejar: a ação ainda não aconteceu. O to é a seta. | I need {to buy} a coat. | Preciso comprar um casaco. | She wants {to stay}.
+= enjoy skiing, finish eating | o primeiro verbo fala de uma ação que já existe | Só se curte, termina ou para o que está acontecendo ou já aconteceu. O -ing traz essa vida. | I enjoy {cooking}. | Gosto de cozinhar. | Have you finished {eating}?
+= help me carry it | o primeiro verbo é help | Help fica no meio do caminho e aceita as duas formas. Os americanos preferem sem to. | Can you help me {carry} this? | Você me ajuda a carregar isto? | He helped us {find} it.
+? Por que I need buy a coat está errado, se "preciso comprar" não tem nada no meio? || Em inglês need é um verbo comum, da turma do want. Ele não se funde com o seguinte, então o to liga os dois.
+? Por que She can to drive está errado? || Can é auxiliar, e o verbo gruda nele. Os auxiliares que pedem to são poucos e já vêm com ele: have to, used to, going to.
+? Como acerto um verbo que nunca vi? || Pergunte se a ação ainda está por vir. Se está, o palpite é to. Se já é uma experiência, o palpite é -ing. Depois guarde o par inteiro, como uma palavra só.
+! Quem é o primeiro verbo, e o que ele pede?
 
 # g051 | A2 | want to go, enjoy going
 refs: ess 51; bas 50; int 51; int 52; int 56
@@ -290,6 +326,25 @@ What do you keep doing even though you know it's a bad idea?
 ? [Corrija] He enjoys to tell stories and he wants telling you one. => He enjoys telling stories and he wants to tell you one.
 open: Talk about a big plan you once had: what you decided to do, what people suggested, what you refused to do and what you ended up enjoying.
 
+~covers
+ess 51A, bas 50A | want, plan, decide, hope, offer, promise + to | t1 form w1 x3
+ess 51B, bas 50B | enjoy, mind, finish, stop, suggest + -ing | t2 form w2 x1 x2
+ess 51C, bas 50C | like, love, hate, start com as duas formas | t3 form w3
+ess 51D, bas 50D | would like, would love + to | t4 w4
+
+~why
+Pense em para onde o verbo olha. Want, plan, hope, decide e promise olham para algo que ainda não existe, e o to aponta naquela direção. Enjoy, finish, stop e mind olham para algo que já está acontecendo ou já é conhecido, e o -ing mostra a ação viva.
+
+A lista é longa, mas quase todo verbo cai em um dos dois lados. Os que ficam no meio, como like e start, aceitam os dois sem mudar de sentido.
+= want to go, promise to call | o verbo olha para o futuro | Você quer, planeja ou promete o que ainda não fez. | We decided {to stay}. | Decidimos ficar. | I hope {to see} you soon.
+= enjoy going, don't mind waiting | o verbo olha para uma ação vivida ou em curso | Só dá para curtir, terminar ou suportar o que se experimenta. Suggest entra aqui também: a ideia é posta na mesa pronta. | I don't mind {waiting}. | Não me importo de esperar. | He suggested {taking} the bus.
+= like to go, like going | o verbo é like, love, hate, start ou begin | O gosto e o começo olham para os dois lados. Escolha a que soar melhor. | I love {skiing} at night. | Adoro esquiar à noite. | It started {to rain}.
+= I'd love to go | há um would antes | Would transforma o gosto em desejo, e desejo olha para a frente. As duas formas deixam de valer: só to. | {I'd love to visit} Alaska. | Eu adoraria conhecer o Alasca. | {Would you like to try} it?
+? Por que stop smoking e stop to smoke são coisas diferentes? || Stop smoking é parar de fumar: a ação que existia acaba. Stop to smoke é parar o que se fazia para fumar um cigarro: o to aponta para o motivo.
+? Por que She suggested to go home está errado? || O português diz "sugeriu ir", e o to parece natural. Em inglês suggest trata a ideia como coisa pronta: suggested going, ou suggested that we go.
+? Por que I'm looking forward to seeing you tem to e -ing? || Esse to é preposição, como em look at. Depois de preposição vem sempre nome ou -ing.
+! O primeiro verbo olha para a frente? To. Olha para a ação viva? -ing.
+
 # g052 | A2 | I want you to go, I told you to go
 refs: ess 52; bas 51; int 53
 pt: querer que alguém faça
@@ -386,6 +441,25 @@ Who makes you laugh the most? How?
 ? [Corrija] My boss wants that I work on Sunday. => My boss wants me to work on Sunday.
 ? I asked them {not to make} noise. (not / make)
 open: You're the director of a play, a team or a kitchen. Tell each person what you want them to do, react to their complaints and persuade the difficult one.
+
+~covers
+ess 52A, bas 51A | want e would like + pessoa + to | t1 form w1 x1
+ess 52B, bas 51B | ask, tell, expect, advise, teach, persuade + pessoa + to | t2 form w2 x2
+ess 52C, bas 51C | told me to e told me not to | t2 w2 q3
+ess 52D, bas 51D | make e let sem to; let's | t3 form w3 x3 q2
+
+~why
+O português abre outra frase: "quero que você venha". O inglês não usa "que" aqui. Ele estica a primeira frase, põe a pessoa na posição de quem recebe e liga a ação com to: I want you to come. You recebe o meu querer e, ao mesmo tempo, é quem vai agir.
+
+Por isso a pessoa aparece como me, him, her, us. Ela é o alvo do primeiro verbo.
+= I want you to come | quero que outra pessoa faça algo | Want, a pessoa, to, a ação. A mesma ordem serve para would like e need. | {I want you to meet} my brother. | Quero que você conheça meu irmão. | {Do you want me to wait}?
+= he asked me to wait | conto um pedido, uma ordem ou um conselho | Ask, tell, advise, teach e expect seguem o molde de want. É também o jeito de relatar uma ordem. | Maya {told us to leave}. | A Maya mandou a gente sair. | They {asked me to help}.
+= she made me laugh, let him try | alguém causa ou permite a ação | Make e let são tão curtos e usados que se fundem ao verbo seguinte, como os auxiliares. O to some. | That movie {made me cry}. | Aquele filme me fez chorar. | {Let me see} your ticket.
+= help me carry it | ajudo na ação | Help aceita os dois jeitos. Sem to é o mais americano. | {Help me find} my keys. | Me ajuda a achar minhas chaves. | She {helped him fill out} the form.
+? Por que I want that you come está errado? || Want só aceita uma coisa ou to com a ação. A frase com "que" não cabe depois dele. Hope aceita: I hope that you come.
+? Por que Let's go tem 's? || É let us encolhido: "deixe-nos ir". Virou o convite para fazer algo juntos, igual ao nosso "vamos". A negativa é let's not.
+? Como relato "ela disse para eu não esperar"? || O not entra antes do to: She told me not to wait.
+! Quem vai agir vem logo depois do verbo, como me, him, her. Depois, to. Só make e let dispensam o to.
 
 # g053 | A2 | I went to the store to buy milk
 refs: ess 53; bas 52; int 62
@@ -485,3 +559,21 @@ Why did you start learning English? Is the reason the same today?
 ? [Corrija] He's saving money for buy a car. => He's saving money to buy a car.
 ? She went to Chicago {for} an interview and {to} see her aunt. (to / for)
 open: Your grandmother doesn't understand your life abroad. Explain why you went, what each strange object in your room is for and who you have to talk to.
+
+~covers
+ess 53A, bas 52A | to + verbo responde por quê | t1 form w1
+ess 53B, bas 52B | to com verbo, for com nome | t1 t2 form w1 w2 x1 x2
+ess 53C, bas 52C | wait for, wait to | t4 w4
+
+~why
+"Para" em português serve para tudo: para comprar, para mim, para o leite. O inglês divide o serviço. Se depois vem uma ação, é to. Se depois vem uma coisa ou uma pessoa, é for.
+
+O to aqui é a mesma seta de want to go: ele aponta para o objetivo. I called to say thank you quer dizer que liguei e, na ponta da seta, estava o obrigado.
+= I came to help | digo o objetivo com uma ação | O to sozinho já significa "para". Acrescentar for seria dizer duas vezes. | I went out {to buy} bread. | Saí para comprar pão. | She's saving money {to travel}.
+= I came for the food | digo o objetivo com uma coisa | For pega o nome direto, sem verbo. | We stopped {for coffee}. | Paramos para um café. | I'm here {for the interview}.
+= something to eat, nothing to do | digo para que uma coisa serve | A ação vem depois do nome e explica a utilidade dele. | Do you have anything {to read}? | Você tem alguma coisa para ler? | It's time {to go}.
+= I'm waiting for the bus to come | espero que algo aconteça | Wait for traz quem eu espero, e to traz o que eu espero que faça. | We're {waiting for} Dev {to call}. | Estamos esperando o Dev ligar. | I can't {wait to} see you.
+? Por que I came here for study English está errado? || Study é uma ação, e o for não carrega verbos. To study ou, com um nome, for my studies.
+? E for -ing, nunca? || Existe, e diz para que serve um objeto: This knife is for cutting bread. Para o objetivo de uma pessoa, fique com to.
+? Por que os americanos dizem Go get your jacket? || Go e come, na forma simples, engoliram o to na fala. Funciona com go get, go see, come eat. Em She went to get, no passado, o to volta.
+! Depois vem uma ação? To. Vem uma coisa? For.

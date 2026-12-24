@@ -95,6 +95,24 @@ Explain the word "birthday" to a child.
 ? [Corrija] Where you was last night? => Where were you last night?
 open: Tell the story of the worst vacation or trip of your life. Say where you were, who was there, and what was wrong.
 
+~covers
+ess 10A, bas 10A | am e is viram was; are vira were | t1 form
+ess 10B, bas 10B | negativas e perguntas com was e were | t2 t3 form x1
+ess 10C, bas 10C | respostas curtas | w4
+
+~why
+O be é o verbo mais velho e mais usado do inglês, e por isso guarda formas que os outros perderam. No passado ele ainda tem duas: was e were. Os demais verbos têm uma só, igual para todo mundo.
+
+O português separa "era", "estava" e "fui". O inglês junta tudo em was e were, e quem conta como foi é o resto da frase. I was tired pode ser "eu estava cansado" ou "eu fiquei cansado", conforme a história.
+= was | o sujeito é I, he, she ou it | Am e is têm o mesmo passado. A diferença entre eu e ele, que existe no presente, some aqui. | I {was} so nervous on my first day. | Eu estava tão nervoso no meu primeiro dia. | The lift {was} closed all morning.
+= were | o sujeito é you, we, they ou mais de uma coisa | É o passado de are e segue o mesmo sujeito. You leva were mesmo para uma pessoa só. | You {were} right about the weather. | Você tinha razão sobre o tempo. | The boots {were} still wet.
+= wasn't, weren't | nego como algo era ou estava | O be continua se negando sozinho, sem didn't. | It {wasn't} my fault. | Não foi minha culpa. | We {weren't} alone in the cabin.
+= were you...?, where was...? | pergunto como era, onde estava, como foi | A troca é a mesma do presente: o be vai para a frente do sujeito. Did não entra. A resposta curta repete o be: Yes, I was. | {Were you} busy yesterday? | Você estava ocupado ontem? | "{Was} Dev there?" "No, he {wasn't}."
+? Por que não digo Did you was at the party? || Did é o ajudante dos verbos que não sabem se mover. O was sabe: ele mesmo vai para a frente. Were you at the party?
+? Por que I was born, com was, e não I born? || Em inglês nascer é algo que fazem com a gente: a mãe bears, e o bebê is born. Por isso a frase é passiva e precisa do be. Como o nascimento já aconteceu, o be fica no passado.
+? Por que I was home vale tanto como I was at home? || Nos Estados Unidos home funciona também como advérbio, parecido com "em casa" numa palavra só. A forma com at é a que os britânicos preferem.
+! O sujeito pede am ou is hoje? Então ontem é was. Pede are? Então é were.
+
 # g011 | A1 | worked, got, went
 refs: ess 11; bas 11; int 5
 pt: o passado simples
@@ -189,6 +207,25 @@ Take a famous fairy tale and tell it in five sentences.
 ? [Corrija] Last night we eat pizza and talk about you. => Last night we ate pizza and talked about you.
 ? I __ my phone in the taxi yesterday. :: left | leave | leaved
 open: Your boss was not at work yesterday. Tell her the story of the day, with one problem and how the team solved it.
+
+~covers
+ess 11A, bas 11A | uma forma só de passado para todas as pessoas | t1 w1
+ess 11B, bas 11B | verbos regulares com -ed e a escrita deles | t1 t3 form w1
+ess 11C, bas 11C | verbos irregulares | t2 form w2 x2
+
+~why
+O passado simples fecha a porta: a ação aconteceu, acabou e pertence a um momento que já terminou. Por isso ele combina com yesterday, last week e two days ago.
+
+A boa notícia é que o verbo não muda de pessoa para pessoa. I worked, she worked, they worked. O preço vem em outro lugar: os verbos mais comuns têm um passado próprio, que veio do inglês antigo e resistiu por ser dito o dia inteiro.
+draw: aconteceu e acabou :: dot -3 I bought a coat ; now
+= worked, opened, studied | o verbo é regular | O -ed serve para todos os sujeitos. Na escrita, y depois de consoante vira i (studied), e a consoante dobra para manter a vogal curta (stopped). | We {opened} two hours late. | Abrimos com duas horas de atraso. | She {studied} until midnight.
+= went, had, took, said | o verbo é um dos muito usados | Quanto mais um verbo é falado, mais a forma antiga resiste. É por isso que os irregulares são os que você precisa todo dia. | I {took} the wrong bus. | Peguei o ônibus errado. | He {said} nothing.
+= yesterday, last night, two weeks ago | digo quando a ação aconteceu | Um momento encerrado puxa o passado simples. O ago vem depois da quantidade de tempo e conta de agora para trás. | I {met} Lucia {two weeks ago}. | Conheci a Lucia há duas semanas. | It {snowed} {last night}.
+= first, then, after that, finally | conto uma história em ordem | O passado simples empurra a história: cada verbo é um passo que já terminou quando o próximo começa. | First I {fell}, and then Walt {fell} on me. | Primeiro eu caí, e depois o Walt caiu em cima de mim. | Finally we {found} the key.
+? Por que I buyed está errado, se worked está certo? || As crianças americanas também dizem buyed, porque a regra do -ed é forte. Buy guardou o passado antigo, bought. Esses verbos se aprendem um a um, e vale guardar em famílias: bought, brought, thought.
+? Por que "há duas semanas" é two weeks ago, e não before two weeks? || Before pede um ponto de comparação: before lunch, antes do almoço. Ago já traz esse ponto dentro dele, que é agora. Por isso ele anda sozinho, depois do tempo.
+? Por que read se escreve igual no passado? || A escrita ficou e o som mudou. No presente se diz como reed, no passado como red. Put, cut e hit nem o som mudam.
+! O momento já terminou? Passado simples, com a forma própria do verbo.
 
 # g012 | A1 | I didn't... Did you...?
 refs: ess 12; bas 12; int 5
@@ -288,6 +325,27 @@ Say five things you didn't do last week and why.
 ? "Who __ you this job?" "My cousin." :: gave | did give | did gave
 open: A friend disappeared from a party last night and came back at 4 a.m. Ask six or seven questions to find out what happened, and imagine the answers.
 
+~covers
+ess 12A, bas 12A | did e didn't + verbo puro | t1 t2 form
+ess 12B, bas 12B | do e does viram did | w1 q1
+ess 12C, bas 12C | depois de did o verbo volta à forma simples | t1 t2 x1 x2 q2
+ess 12D, bas 12D | ordem: palavra de pergunta, did, sujeito, verbo | t3 x3
+ess 12E, bas 12E | respostas curtas | form w4
+
+~why
+Did é o passado de do e does. Ele faz o mesmo serviço de ajudante e, de quebra, carrega o tempo da frase. Como o passado já está no did, o verbo não precisa repeti-lo e volta à forma do dicionário: Did you go?
+
+Aqui o inglês é mais simples do que no presente. Did vale para todo mundo, sem -s e sem exceção.
+= did you see...?, did it work? | pergunto sim ou não sobre algo que acabou | O did vai para a frente do sujeito e avisa duas coisas de uma vez: é pergunta e é passado. | {Did you lock} the door? | Você trancou a porta? | {Did it snow} last night?
+= I didn't go, they didn't come | nego algo no passado | O did segura o not. O verbo vem puro logo depois. | I {didn't hear} you. | Não ouvi você. | She {didn't bring} her skis.
+= where did you go?, how did it happen? | falta um pedaço da informação sobre o passado | A palavra de pergunta abre, o did vem em seguida, e o sujeito fica antes do verbo. | {Where did you buy} those boots? | Onde você comprou essas botas? | {What time did they leave}?
+= who called?, what happened? | não sei quem fez ou o que aconteceu | Who e what já são o sujeito e já estão na frente. Sem inversão, o ajudante é desnecessário e o verbo fica no passado. | {Who took} my jacket? | Quem pegou meu casaco? | {What happened} to your knee?
+= Yes, I did. No, I didn't. | respondo curto sobre o passado | O did volta e vale pela ação inteira. | "Did you eat?" "Yes, {I did}." | "Você comeu?" "Comi." | "Did they win?" "No, {they didn't}."
+? Por que o did serve para todas as pessoas? || Porque nenhum verbo inglês, tirando o be, marca a pessoa no passado. Do e does se juntam em did como work e works se juntam em worked.
+? Por que Did you went está errado? || O passado apareceria duas vezes. O did já diz que é passado, e went diria de novo. Uma marca por frase: Did you go?
+? Por que Who called you? não tem did, e Who did you call? tem? || Na primeira, who é quem ligou, o sujeito. Na segunda, o sujeito é you e who é a pessoa chamada. Só quando há outro sujeito o did precisa entrar.
+! Já tem did na frase? Então o verbo fica no dicionário.
+
 # g013 | A2 | I was doing
 refs: ess 13; bas 13; int 6
 pt: o que estava acontecendo
@@ -384,6 +442,25 @@ Describe the most beautiful night you remember. What was happening around you?
 ? I saw you at the bus stop. Who __ to? :: were you talking | did you talking | you were talking
 open: Describe the scene when you arrived in a new place for the first time. What were the people doing? What was the weather doing? What were you feeling?
 
+~covers
+ess 13A, bas 13A | uma ação no meio em um momento do passado | t1 w1
+ess 13B, bas 13B | was e were + -ing, na afirmativa, na negativa e na pergunta | t2 form x1 x2
+ess 13C, bas 13C | am, is, are + -ing comparado com was, were + -ing | w4 q1
+
+~why
+É a mesma dupla do presente, com o be no passado. O was leva você de volta a um momento e o -ing mostra a ação aberta naquele ponto. At six I was eating quer dizer que às seis o jantar já tinha começado e ainda não tinha acabado.
+
+O português tem duas formas para isso, "eu comia" e "eu estava comendo". A segunda é a que corresponde ao inglês quase sempre.
+draw: às seis, o jantar estava no meio :: wave -5 -1 I was eating ; dot -3 six o'clock ; now
+= I was sleeping, they were talking | a ação estava no meio em um momento do passado | Sem esse momento, dito ou subentendido, a forma fica solta. Alguém precisa saber de que hora se fala. | At midnight {we were driving} home. | À meia-noite estávamos dirigindo para casa. | {I was working} when you texted.
+= it was raining, people were running | monto o cenário de uma história | O -ing pinta o fundo sem fazer a história andar. Os acontecimentos vêm depois, no passado simples. | {It was snowing}, and {music was playing} in the lodge. | Nevava, e tocava música no chalé. | {Everybody was waiting} outside.
+= I wasn't listening, what were you doing? | nego ou pergunto pelo que estava acontecendo | Quem trabalha é o was ou o were, como em qualquer frase com be. O did fica de fora. | Sorry, {I wasn't listening}. | Desculpa, eu não estava ouvindo. | {What were you doing} on the roof?
+= I read, e não I was reading | a ação foi do começo ao fim | O passado simples mostra a ação inteira, com o final incluído. I was reading não conta se eu terminei. | I {read} the whole email. | Li o e-mail inteiro. | She {fixed} it in a minute.
+? Por que I'm working e I was working têm a mesma construção? || O -ing diz sempre a mesma coisa: a ação está aberta. Só o be muda de tempo, e com ele muda o momento para onde a gente olha.
+? Por que I was knowing the answer soa errado? || Saber é um estado e não tem meio para mostrar. O passado dele é simples: I knew the answer. O português confunde porque "eu sabia" usa a mesma terminação de "eu comia".
+? Por que What did you doing está errado? || Did pede o verbo puro e o -ing pede o be. São dois sistemas diferentes, e a frase precisa escolher um: What were you doing?
+! Naquela hora, a ação estava no meio? Was ou were, mais -ing.
+
 # g014 | A2 | I was doing, and then I did
 refs: ess 14; bas 14; int 6
 pt: a ação interrompida
@@ -478,3 +555,21 @@ Tell a small lie as a story. Give it a perfect scene.
 ? [Corrija] We was driving home when we was seeing a bear. => We were driving home when we saw a bear.
 ? When the boss came in, everybody __ working. Before that, they were playing cards. :: started | was starting | were starting
 open: Tell the story of an accident, a surprise or a funny moment. Begin with the scene, then the event, then what people did.
+
+~covers
+ess 14A, bas 14A | a ação longa e o acontecimento que chega no meio | t1 form w1 w2
+ess 14B, bas 14B | ação inteira comparada com ação em andamento | t3 t4 w3 q1
+
+~why
+Uma história precisa de fundo e de acontecimentos. O inglês dá uma forma para cada um. Was e were com -ing pintam o fundo, uma ação que já estava rolando. O passado simples traz o que aconteceu por cima dela.
+
+É a mesma divisão do português entre "eu esquiava" e "eu caí". Se você escolheria "-ava" ou "estava -ndo" em português, a tendência é usar -ing em inglês.
+draw: eu estava esquiando quando caí :: wave -5 0 I was skiing ; dot -2 I fell
+= I was walking | é a ação longa, que já estava acontecendo | Ela começou antes e serve de cenário. O ouvinte fica esperando o que vai acontecer no meio dela. | {I was walking} home when I saw a deer. | Eu estava voltando a pé para casa quando vi um cervo. | {We were eating} when the lights went out.
+= I saw, the phone rang | é o acontecimento que chega no meio | Ele é curto, tem começo e fim, e faz a história andar. | She was reading when {the phone rang}. | Ela estava lendo quando o telefone tocou. | {Tyler slipped} while he was showing off.
+= when I arrived, she left | uma coisa aconteceu logo depois da outra | Não há fundo, só dois passos em sequência. Os dois ficam no passado simples. | When {the alarm rang}, {everybody went} outside. | Quando o alarme tocou, todos saíram. | When {I dropped} it, {it broke}.
+= while, when | junto as duas partes | While quer dizer "durante o tempo em que" e gosta da ação longa. When marca o ponto e gosta da ação curta. | {While} I was cooking, Dev called. | Enquanto eu cozinhava, o Dev ligou. | I was cooking {when} Dev called.
+? Por que When I arrived, she was leaving é diferente de When I arrived, she left? || Na primeira ela já estava de saída quando cheguei, e deu tempo de dar tchau. Na segunda cheguei e então ela foi embora, talvez por minha causa. A forma do verbo conta a ordem.
+? Por que não posso dizer During I was working? || During é preposição e pede um nome: during the storm. While é conjunção e pede uma frase com sujeito e verbo: while I was working.
+? Por que I was fell está errado? || Cair é o acontecimento, curto e fechado, e fell já está no passado sozinho. O was só entra para apoiar um -ing ou um particípio.
+! Qual ação já estava rolando? Essa leva was ou were e -ing. A outra vai no passado simples.

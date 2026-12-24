@@ -96,6 +96,25 @@ You don't want to go to a party. Invent three believable plans.
 ? [Corrija] The train is leaving at 6:15 every morning. => The train leaves at 6:15 every morning.
 open: You and a friend try to find one free evening next week. Say your plans for each day and finally agree on a time and place.
 
+~covers
+ess 26A, bas 24A | am, is, are + -ing com sentido de futuro | t1 t4 w1 q1
+ess 26B, bas 24B | planos já combinados | t1 w1
+ess 26C, bas 24C | o presente simples só para horários e programas | t2 t3 x1 x2 x3 w3
+
+~why
+Um plano combinado já está em andamento, mesmo antes do dia. A mesa está reservada, o amigo está avisado, a passagem está comprada. O inglês enxerga essa preparação como parte da ação e usa a mesma forma do "agora": I'm meeting Dev at six.
+
+O presente simples fica para o que está impresso em algum lugar, como o horário do ônibus ou do filme. Ninguém combina nada com o ônibus. Ele sai às sete e dez todo dia.
+draw: combinado hoje para amanhã :: now ; link 0 4 it's arranged ; box 3 5 I'm meeting Dev
+= I'm meeting Dev, we're flying on Sunday | o plano já está combinado com alguém ou marcado | A palavra de tempo mostra que é futuro. Sem ela, a frase fala de agora. | {I'm seeing} the dentist on Friday. | Tenho dentista na sexta. | {We're having} a party tomorrow.
+= what are you doing tonight? | pergunto pelos planos de alguém | É a pergunta padrão antes de um convite. What do you do tonight? perguntaria por uma rotina. | {What are you doing} this weekend? | O que você vai fazer neste fim de semana? | {Are you working} tomorrow?
+= the bus leaves at 7:10 | é horário, tabela ou programa | O horário existe em geral, independentemente de mim. Por isso ele leva a forma do que vale em geral. | The movie {starts} at eight. | O filme começa às oito. | What time {does the flight land}?
+= I'm not going out | aviso que não tenho plano para sair | A negativa segue o be. Serve bem para recusar convite. | {I'm not going} out tonight. | Não vou sair hoje à noite. | {She isn't coming} on Sunday.
+? Por que a mesma forma serve para agora e para amanhã? || Nos dois casos algo já está em curso. Agora é a ação, amanhã é o combinado. A palavra de tempo tira a dúvida, e sem ela o ouvinte pensa em agora.
+? Por que Tomorrow I travel to Chicago soa estranho? || O português aceita "amanhã eu viajo". Em inglês o presente simples transforma a viagem em item de uma tabela, como se fosse o roteiro de uma excursão. Para a sua viagem: I'm traveling to Chicago tomorrow.
+? Qual é a diferença entre I'm meeting e I'm going to meet? || A primeira mostra o combinado, com hora ou pessoa. A segunda mostra só a decisão. Na prática os dois servem para planos, e a escolha raramente dá problema.
+! Está combinado? -ing. Está na tabela? Presente simples.
+
 # g027 | A1 | I'm going to
 refs: ess 27; bas 25; int 19
 pt: vou fazer: intenção e previsão visível
@@ -192,6 +211,25 @@ What are you going to be good at in five years?
 ? We __ take the bus, but we walked because it was a nice day. :: were going to | are going to | go to
 open: Announce a big change in your life to your family. Say what you've decided, how you're going to do it and what isn't going to change.
 
+~covers
+ess 27A, bas 25A | am, is, are going to + verbo | t1 t3 form
+ess 27B, bas 25B | intenção: já decidi | t1 w1 q1
+ess 27C, bas 25C | previsão com sinais visíveis | t2 w2
+
+~why
+A imagem é a de um caminho. Going to nasceu de "estar indo em direção a", e a pessoa que decidiu já está a caminho da ação, mesmo sentada no sofá. O português fez o mesmo com "vou aprender". Por isso essa forma chega fácil para brasileiros.
+
+Ela também serve quando o caminho se vê de fora. A escada balança, a nuvem está preta: a queda e a chuva já começaram a acontecer.
+draw: a decisão ou o sinal vem antes :: dot -2 I decided ; link -2 3 ; now ; aim 3 I'm going to learn
+= I'm going to learn | já decidi, antes de falar | A decisão ficou no passado e o caminho está aberto. | {I'm going to save} some money. | Vou juntar um dinheiro. | {She's going to quit} next month.
+= it's going to fall | vejo agora o sinal do que vai acontecer | A prova está na frente dos olhos: a nuvem, o relógio, a escada torta. | Watch out! {You're going to drop} it. | Cuidado! Você vai derrubar. | Look at that sky. {It's going to snow}.
+= are you going to tell her?, I'm not going to cry | pergunto ou nego uma intenção | Quem se move e quem recebe o not é o be. O going to fica inteiro. | {Are you going to eat} that? | Você vai comer isso? | {We're not going to wait}.
+= I was going to call | tinha a intenção, e não aconteceu | O be no passado leva a intenção para trás. O ouvinte já espera um "mas". | {I was going to call} you, but I fell asleep. | Eu ia te ligar, mas peguei no sono. | {We were going to ski}, but it rained.
+? Por que I going to buy a coat está errado? || O português diz "vou comprar" com uma palavra só para "vou". Em inglês, "vou" são duas: am e going. Sem o be a frase perde o verbo principal.
+? Por que I will going to não existe? || São dois futuros brigando pelo mesmo lugar. Escolha will com o verbo puro ou be going to com o verbo puro.
+? Por que I'm gonna go to the store tem go duas vezes? || O primeiro virou só marca de futuro. O segundo é o verbo de verdade, ir. Muita gente encurta para I'm going to the store.
+! Já decidi, ou já dá para ver? Am, is ou are, mais going to.
+
 # g028 | A1 | will, won't
 refs: ess 28; bas 26; int 21
 pt: o futuro que a gente prevê
@@ -286,6 +324,26 @@ What won't ever change, even in a thousand years?
 ? [Diga em inglês] Você acha que eles vão gostar? => Do you think they'll like it? | Do you think they're going to like it?
 ? [Corrija] I will be not there tomorrow. => I won't be there tomorrow. | I will not be there tomorrow.
 open: A friend is nervous about moving to another country. Predict what the first week, the first month and the first year will be like.
+
+~covers
+ess 28A, bas 26A | will e won't + verbo; a mesma situação ontem, hoje e amanhã | t1 t2 form x1 x3
+ess 28B, bas 26B | o que penso ou sei do futuro; probably, I think | t1 t3 w1 w2
+ess 28C, bas 26D | nada de will para o que já foi combinado ou decidido | t4 w4
+ess 28D | shall | usuk
+
+~why
+Will já foi um verbo com sentido próprio, "querer". Com o tempo virou só a marca do futuro, mas guardou um ar de opinião: quem fala está dizendo o que acha, sabe ou aceita sobre o que vem.
+
+Por isso ele combina com I think, probably e I'm sure. E por isso soa estranho para um compromisso marcado: ali já não há opinião, há um fato na agenda.
+draw: daqui, eu imagino o que vem :: now ; aim 4 it'll be fine
+= it'll be fine, you'll love it | digo o que acho que vai acontecer | Não há sinal visível nem plano, só a minha previsão. | {You'll love} this trail. | Você vai adorar esta trilha. | {It'll be} cold up there.
+= I'll probably stay, I don't think it'll rain | mostro quanta certeza tenho | Probably fica logo depois do will. Com think, o inglês prefere pôr a dúvida no começo: I don't think. | {She'll probably be} late. | Ela provavelmente vai se atrasar. | I'm sure {they'll understand}.
+= won't | acho que algo não vai acontecer | Will not encolheu de um jeito irregular. O som lembra "wount", com o o fechado. | It {won't take} long. | Não vai demorar. | You {won't believe} this.
+= I'm working on Saturday, e não I'll work | já está combinado ou decidido | O plano existe antes da frase. Quem responde com will parece estar decidindo naquela hora. | {I'm working} on Saturday. | Vou trabalhar no sábado. | {We're going to paint} the cabin.
+? Por que I don't think it'll be a problem, se em português eu digo "acho que não vai ser"? || O inglês leva o not para o verbo de opinião. I think it won't be é possível, e soa pesado ou contrariado.
+? Por que I will to call está errado? || Will é da família de can e should. Esses verbos não mudam com a pessoa e recebem o verbo puro, sem to.
+? Preciso saber shall? || Para entender, sim. Nos Estados Unidos ele sobrou em convites educados, Shall we?, e em contratos. Para falar do futuro, use will.
+! É só o que eu acho? Will. Já está decidido? Going to ou -ing.
 
 # g029 | A2 | I'll do it: offers, promises, quick decisions
 refs: ess 29; bas 26; int 20
@@ -385,6 +443,26 @@ What will you never do again? Tell the story.
 ? "What would you like?" "I {will have|'ll have} the chicken, please." (have)
 open: You and three friends are planning a trip at the last minute. Everyone has a problem. Offer, promise and decide until everything is solved.
 
+~covers
+ess 29A, bas 26C | oferecer e decidir na hora; I think I'll | t1 t2 w1 w2
+ess 29B | nada de I'll para o que decidi antes | t4 x3 q1
+ess 29C | Shall I?, Shall we? e o que o americano diz no lugar | usuk w5
+
+~why
+Aqui o will mostra a vontade nascendo. O telefone toca, e você decide naquele segundo: I'll get it. A frase é a própria decisão. Quem ouve sabe que você acabou de resolver aquilo.
+
+Do mesmo lugar vêm a oferta, a promessa e a recusa. Nas três existe uma vontade: a de ajudar, a de cumprir e a de não ceder. Até a porta emperrada entra nisso, The door won't open, como se ela não quisesse.
+draw: a decisão nasce na fala :: now ; dot 0 I'll get it ; link 0 2
+= I'll have the soup | decido enquanto falo | No restaurante ninguém planejou o prato. Por isso todo pedido sai com I'll have. | I'm tired. I think {I'll go} home. | Estou cansado. Acho que vou para casa. | {I'll take} the blue one.
+= I'll carry that for you | ofereço ajuda | A oferta surge da situação. O presente simples do português, "eu levo", não funciona: I carry seria um hábito. | {I'll drive} you home. | Eu te levo em casa. | {We'll clean} up. Go rest.
+= I won't forget, I'll pay you back | prometo | A palavra é dada na hora em que se fala. O will carrega o compromisso. | {I'll pay} you back on Friday. | Eu te pago na sexta. | {I won't tell} anyone.
+= it won't start, he won't listen | algo ou alguém se recusa | Won't aqui quer dizer "não quer". Serve para gente teimosa e para máquina teimosa. | The car {won't start}. | O carro não quer pegar. | She {won't answer} my texts.
+= do you want me to...?, should I...? | ofereço e espero a resposta | O livro ensina Shall I? Nos Estados Unidos essas duas são as naturais. | {Should I open} a window? | Quer que eu abra uma janela? | {Do you want me to wait}?
+? Por que I'm going to buy some não serve quando alguém diz que acabou o leite? || Going to conta uma decisão antiga. Se você acabou de saber, a decisão é nova: I'll buy some. Com going to, parece que você já sabia.
+? Por que Wait, I open the door está errado? || O português oferece no presente: "eu abro". Em inglês o presente simples descreve costume. A oferta precisa do I'll.
+? Por que não digo The computer doesn't want to turn on? || Dá para entender, mas soa como brincadeira. A forma comum para coisas que não obedecem é won't: The computer won't turn on.
+! Estou resolvendo, oferecendo ou prometendo agora? I'll.
+
 # g030 | A2 | I might
 refs: ess 30; bas 27; int 28; int 29
 pt: talvez
@@ -480,3 +558,22 @@ A friend buys a lottery ticket. What might change, and what won't?
 ? [Corrija] They might not to have a table for us. => They might not have a table for us.
 ? I'm not sure about dinner. I {might cook}, or I {might order} a pizza. (cook / order)
 open: Your friend asks what you're doing next summer. You have three ideas and no decision. Explain the possibilities, the problems and what might help you decide.
+
+~covers
+ess 30A, bas 27A | might + verbo puro | t1 x1 x3
+ess 30B, bas 27B | talvez eu faça, comparado com o plano certo | t1 t4 form w1
+ess 30C, bas 27C | might not | t2 w2
+ess 30D, bas 27D | may, e May I...? para pedir licença | t3 usuk w3
+
+~why
+Might põe o "talvez" dentro do verbo. O português deixa a dúvida para fora, "talvez eu vá", e ainda muda o verbo para "vá". O inglês troca só uma peça: I will go é certo, I might go é meio a meio.
+
+A palavra parece passado de may, e foi. Hoje as duas falam do futuro e do presente, e might é a mais comum na conversa americana.
+= I might go | pode acontecer, e eu não sei | A frase não promete nada. É a resposta honesta a um convite. | It {might snow} tonight. | Talvez neve hoje à noite. | "Are you coming?" "I {might}."
+= I might not go | pode não acontecer | O not vem logo depois. A contração mightn't existe nos livros, e ninguém a usa nos Estados Unidos. | We {might not have} time. | Talvez a gente não tenha tempo. | She {might not know} yet.
+= prices may change, may I sit here? | escrevo um aviso ou peço licença com cerimônia | May soa um degrau mais formal. Por isso ele aparece em placas, contratos e pedidos educados. | Prices {may change}. | Os preços podem mudar. | {May I} ask you something?
+= maybe I'll go | quero pôr a dúvida no começo da frase | Maybe é advérbio e fica na porta de entrada. O verbo depois dele segue normal, com will. | {Maybe I'll stay} home. | Talvez eu fique em casa. | {Maybe she's} sick.
+? Por que She mights call está errado? || Might é da família de can e will. Nenhum deles ganha -s nem aceita to depois.
+? Por que Maybe I go to the party soa incompleto? || O português muda o verbo depois de "talvez". O inglês precisa marcar o futuro de algum jeito: Maybe I'll go ou I might go.
+? Por que maybe e may be são coisas diferentes? || Junto é "talvez": Maybe he's late. Separado é may com o verbo be: He may be late. As duas frases dizem o mesmo com montagens diferentes.
+! Não sei se vai acontecer? Might e o verbo puro.

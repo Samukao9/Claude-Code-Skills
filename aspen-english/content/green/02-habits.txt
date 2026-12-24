@@ -94,6 +94,24 @@ Describe a strange scene, but only with questions.
 ? [Corrija] Why you are wearing my jacket? => Why are you wearing my jacket?
 open: A friend is on a video call from a very noisy place. Ask what is happening, who the people are and why your friend is there.
 
+~covers
+ess 4A, bas 4A | perguntas com am, is, are + -ing, com e sem palavra de pergunta | t1 t2 form
+ess 4B, bas 4B | o sujeito fica entre o be e o -ing | t2 x1 x2 q1
+ess 4C, bas 4C | respostas curtas | t4 w4
+
+~why
+A pergunta separa a dupla. O be vai para a frente do sujeito e o -ing fica onde estava: You are listening vira Are you listening? O inglês só muda de lugar a peça gramatical, nunca a palavra que descreve a ação.
+
+É a mesma troca de Are you ready? Quem já pergunta com be já sabe perguntar com -ing. Basta acrescentar a ação no fim.
+= are you leaving?, is it snowing? | quero saber se a ação está acontecendo | Só o be se move. O -ing não vai junto porque ele não sabe marcar pergunta, só diz qual é a ação. | {Are you listening} to me? | Você está me ouvindo? | {Is Rafael working} today?
+= what is he doing?, where are they going? | sei que algo acontece e falta um pedaço: o quê, onde, por quê | A palavra de pergunta abre a frase e a troca continua logo depois dela. Sem a troca, where they are going soa como pedaço de outra frase. | {What is Tyler doing} on the roof? | O que o Tyler está fazendo no telhado? | {Why are you wearing} my gloves?
+= who is singing? | não sei quem faz a ação | Aqui who é o próprio sujeito e já está na frente. Não sobra nada para inverter, então a ordem é a de uma afirmação. | {Who is singing} in the shower? | Quem está cantando no banho? | {Who's making} that noise?
+= Yes, I am. No, they aren't. | respondo curto a uma pergunta com -ing | A ação já foi dita na pergunta e não precisa voltar. Fica o be, que carrega o sim ou o não. | "Are you leaving?" "Yes, {I am}." | "Você está saindo?" "Estou." | "Is it snowing?" "No, {it isn't}."
+? Por que Where are those people going?, com o sujeito no meio? || Porque só o be sai do lugar. O sujeito, curto ou comprido, fica entre ele e o -ing. Se o sujeito tem cinco palavras, as cinco ficam ali: Where are the two guys from the bus going?
+? Por que Who are you waiting for? termina com for? || O português leva a preposição para a frente: "por quem você está esperando?". O inglês deixa a preposição junto do verbo a que ela pertence, wait for, mesmo que a frase acabe nela. For whom are you waiting? existe e soa como carta formal.
+? Por que What are you doing? e What do you do? são perguntas tão diferentes? || O -ing pergunta sobre este momento, e a resposta é uma ação: I'm fixing a boot. O presente simples pergunta sobre a vida em geral, e entre adultos isso quer dizer o trabalho: I work in rentals.
+! O be está na frente do sujeito e o -ing depois dele?
+
 # g005 | A1 | I do, I work, I like
 refs: ess 5; bas 5; int 2
 pt: rotina e fatos no presente
@@ -189,6 +207,25 @@ What is always true about Mondays? Give three facts.
 ? [Corrija] She have two jobs and work every night. => She has two jobs and works every night. | She has two jobs, and she works every night.
 ? [Escreva a forma com he/she] carry => carries
 open: Your friend wants to know if your job is good. Describe a normal week: what you do, what your boss does, and one thing that happens every single day.
+
+~covers
+ess 5A, bas 5A | I work, he works; goes, does, has, studies, finishes | t2 t3 form x1
+ess 5B, bas 5B | fatos, gostos e o que acontece sempre ou às vezes | t1 w1
+ess 5C, bas 5C | always, usually, often, sometimes e never antes do verbo | t4 x3 w4
+
+~why
+O presente simples diz o que vale em geral: hábitos, fatos, gostos. Ele não fala deste segundo. Snow melts in spring é verdade até em janeiro, quando nada está derretendo.
+
+O -s de he, she e it é o que sobrou de um sistema antigo de terminações, parecido com o nosso "trabalho, trabalhas, trabalha". O inglês perdeu todas menos essa. Ela não muda o sentido, só combina com o sujeito, e quem ouve sente falta quando ela some.
+draw: acontece várias vezes, antes e depois de agora :: dots -5,-3,-1,1,3,5 I work here ; now
+= I work, they work | o sujeito é I, you, we ou they e falo do que vale em geral | O verbo vai puro, sem nenhuma peça a mais. Quem fala já aparece no pronome, e isso basta. | We {open} at eight. | Nós abrimos às oito. | They {live} above the bakery.
+= she works, it costs | o sujeito é he, she, it ou algo que cabe neles | O teste é a troca: my boss vira she, the ticket vira it. Se a troca funciona, entra o -s. | Maya {knows} every guest by name. | A Maya conhece cada hóspede pelo nome. | The bus {leaves} at nine.
+= finishes, goes, studies, has | he, she ou it com verbo terminado em som de s, em o ou em consoante e y | O e entra para dar para pronunciar: finishs travaria a língua. Em study o y vira i antes do -es. Have encolheu para has de tanto uso. | My shift {finishes} at six. | Meu turno termina às seis. | Dev {studies} at night.
+= I usually walk, she never eats | digo com que frequência acontece | O advérbio mede o verbo e fica colado antes dele. Com be é o contrário, ele vem depois, porque o be ocupa o lugar dos auxiliares: she is always late. | I {usually walk} to work. | Eu normalmente vou a pé para o trabalho. | He {never wears} a hat.
+? Por que só he, she e it ganham -s? || As outras terminações eram fracas na fala e sumiram ao longo dos séculos. A de terceira pessoa ficou. É a única que você precisa lembrar, e o português tem uma para quase cada pessoa.
+? Por que I am agree está errado? || Agree já é um verbo completo e carrega o presente sozinho. O am entra com adjetivos e com -ing. No português "estou de acordo" tem um verbo e uma expressão, e é daí que vem a tentação.
+? Por que My family lives, com -s, se são várias pessoas? || O inglês americano trata family, team e company como uma unidade só, que cabe em it. Os britânicos às vezes pensam nas pessoas do grupo e dizem my family live.
+! O sujeito cabe em he, she ou it? Então o verbo leva -s.
 
 # g006 | A1 | I don't
 refs: ess 6; bas 6; int 2
@@ -286,6 +323,24 @@ Explain the word "vegetarian" without the word "meat".
 ? I'm not cold, and I __ your jacket. :: don't need | 'm not need | doesn't need
 open: A friend wants to visit you in winter. Be honest: say what the town doesn't have, what people don't do, and why it's still worth it.
 
+~covers
+ess 6A, bas 6A | don't e doesn't + verbo | t1 t2 form x1
+ess 6B, bas 6B | don't com I, you, we, they; doesn't com he, she, it | t2 form w2
+ess 6C, bas 6C | depois de don't e doesn't o verbo fica puro, mesmo quando é do | t2 t4 x2 q1
+
+~why
+O português nega com uma palavra: "não gosto". Em inglês o not só se encosta em verbos auxiliares, e like é um verbo comum. A solução foi pôr na frente um ajudante sem significado, o do. Ele existe para carregar o not: do not like, don't like.
+
+Com he, she e it, o -s também muda de carregador. Ele passa para o ajudante, que vira does, e o verbo volta à forma pura. O -s aparece uma vez só na frase.
+= I don't ski, they don't know | nego um verbo comum com I, you, we ou they | O do segura o not e o verbo vem puro depois dele. | I {don't drink} coffee. | Eu não tomo café. | We {don't open} on Christmas Day.
+= she doesn't work, it doesn't matter | nego um verbo comum com he, she ou it | O -s foi para o ajudante: does. Se ele já está ali, o verbo não precisa repetir. | This boot {doesn't fit}. | Esta bota não serve. | Walt {doesn't like} soup.
+= isn't, aren't, I'm not | o verbo da frase é be | O be já é auxiliar e aguenta o not sozinho. Chamar o do aqui seria pôr dois ajudantes para um serviço. | The lift {isn't} open. | O teleférico não está aberto. | {I'm not} hungry.
+= don't do, doesn't do | a ação negada é "fazer" | O primeiro do é o ajudante vazio. O segundo é o verbo de verdade, com sentido próprio. | He {doesn't do} his laundry. | Ele não lava a própria roupa. | I {don't do} mornings.
+? Por que She doesn't has está errado? || O does já tem o -s de she. O verbo que vem depois volta à forma do dicionário, e a forma do dicionário é have: She doesn't have.
+? Por que não posso dizer I no like, como em português? || No em inglês é uma palavra para substantivos (no money) ou uma resposta inteira. Para negar um verbo existe o not, e o not precisa de um auxiliar para se apoiar.
+? Por que os americanos quase nunca dizem I do not like it? || Na conversa a forma colada é a neutra. Do not por extenso soa como ênfase, bronca ou placa: Do not enter.
+! O verbo é be? Not direto. É outro? Don't ou doesn't, e o verbo puro.
+
 # g007 | A1 | Do you?
 refs: ess 7; bas 7; int 2
 pt: perguntas no presente
@@ -381,6 +436,27 @@ Explain what "small talk" is and why people do it.
 ? [Corrija] What time the shop close? => What time does the shop close?
 ? "__ she know the way?" "Yes, she does." :: Does | Do | Is
 open: You are on a long bus ride next to a stranger. Start a conversation and ask at least six questions that follow what the person might say.
+
+~covers
+ess 7A, bas 7A | do e does para perguntar | t1 t2 form
+ess 7B, bas 7B | ordem: do ou does, sujeito, verbo; how often, how much does it cost; usually na pergunta; what do you do | t1 t3 t4 q3 q4
+ess 7C, bas 7C | do com I, you, we, they; does com he, she, it | t2 w2 x3
+ess 7D, bas 7D | respostas curtas com do e does | w5
+
+~why
+Para perguntar, o inglês precisa de uma peça gramatical na frente do sujeito. O be tem essa liberdade, e os verbos comuns não têm. Por isso o do entra de novo como ajudante: ele vai para a frente e o verbo fica no lugar. Do you ski? tem o mesmo desenho de Are you ready?
+
+O português não tem nada parecido, então a tendência é esquecer o do. Vale tratar essa palavra como o ponto de interrogação falado: ela avisa que vem uma pergunta e não se traduz.
+= do you...?, do they...? | pergunto sim ou não com you, we ou they | O do vai na frente e o verbo fica puro, depois do sujeito. | {Do you have} a reservation? | Você tem reserva? | {Do they rent} snowboards?
+= does she...?, does it...? | pergunto sim ou não com he, she ou it | O -s da terceira pessoa sai do verbo e vai para o ajudante. Uma pergunta, um -s. | {Does this bus go} downtown? | Este ônibus vai para o centro? | {Does Maya know} about it?
+= where do you live?, how often does it run? | falta um pedaço da informação, como o lugar ou a frequência | A palavra de pergunta abre a frase, e o resto é igual a uma pergunta de sim ou não. | {Where do you live}? | Onde você mora? | {How often does the shuttle come}?
+= what do you do? | quero saber o trabalho de alguém | Literalmente é "o que você faz?", em geral, na vida. O primeiro do é ajudante, o segundo é "fazer". | "{What do you do}?" "I'm a student." | "O que você faz da vida?" "Sou estudante." | {What does your sister do}?
+= Yes, I do. No, she doesn't. | respondo curto a uma pergunta com do ou does | O ajudante da pergunta volta e representa o verbo inteiro. Yes, I like não fecha, porque like pede um complemento. | "Do you ski?" "Yes, {I do}." | "Você esquia?" "Esquio." | "Does he work here?" "No, {he doesn't}."
+? Por que What does this word mean?, e não What means this word? || Quem significa é this word, que é o sujeito e precisa do ajudante antes dele. What é só o pedaço que falta. A frase por trás é This word means... o quê?
+? Por que Does he works está errado? || O -s já foi usado em does. O verbo depois dele é sempre o do dicionário.
+? Por que How much does it cost to park here? tem um it? || O sujeito verdadeiro, to park here, é comprido e vai para o fim. O it segura a cadeira do sujeito até ele chegar.
+? Por que Do you usually walk?, com usually no meio? || O advérbio de frequência continua colado no verbo que ele mede. O do saltou para a frente, e o resto não saiu do lugar.
+! Tem do ou does antes do sujeito, e o verbo está puro?
 
 # g008 | A1 | I am doing or I do?
 refs: ess 8; bas 8; int 3; int 4
@@ -478,6 +554,26 @@ Explain the difference between "He's being nice" and "He's nice".
 ? This jacket {belongs} to a guest. (belong)
 open: Your grandmother calls. Explain your normal life here and everything unusual that is happening this week.
 
+~covers
+ess 8A, bas 8A | a mesma pessoa vista em geral e vista agora | t1 w1 w2
+ess 8B, bas 8B | I'm doing para o momento da fala | t1 t2 form x3
+ess 8C, bas 8C | I do para o que vale em geral | t1 form x2
+ess 8D, bas 8D | verbos que não usam -ing: know, want, like, need, understand, believe, remember | t3 form x1
+
+~why
+O inglês obriga você a escolher uma câmera. I work é a foto de documento: diz quem você é e o que costuma fazer. I'm working é o vídeo deste momento. O português deixa essa escolha mais solta, porque "trabalho" pode cobrir os dois casos.
+
+Alguns verbos não rendem vídeo. Saber, querer e gostar são estados: não têm começo, meio e fim que alguém possa filmar. Eles ficam no presente simples mesmo quando falo de agora.
+draw: em geral e neste momento :: dots -5,-3,-1,1,3,5 I work ; now ; wave -1 1 I'm working
+= I work | vale em geral, como um hábito ou um fato | A frase descreve a vida da pessoa e continua verdadeira nas férias dela. | I {work} nights. | Eu trabalho à noite. | Water {freezes} at 32 degrees.
+= I'm working | está no meio agora ou é só por um tempo | O -ing diz que a ação está aberta e que vai fechar. Por isso ele combina com this week e for now. | {I'm working} nights this week. | Estou trabalhando à noite esta semana. | {I'm staying} with a friend for now.
+= I know, I want, I need | o verbo é um estado: saber, querer, precisar, gostar, pertencer | Não há ação para mostrar em andamento. Ou a pessoa sabe, ou não sabe. | I {need} a day off. | Preciso de um dia de folga. | This glove {belongs} to Dev.
+= I'm having lunch, I'm thinking about it | have ou think querem dizer uma ação | Ter um carro é estado. "Ter" um almoço é comer, e comer se filma. Think como opinião é estado, e pensando no assunto é um processo. | {I'm having} lunch with Lucia. | Estou almoçando com a Lucia. | {I'm thinking} about your idea.
+? Por que I'm wanting a coffee soa estranho, se em português eu digo "estou querendo um café"? || O português estica o "estou -ndo" para suavizar o pedido. O inglês suaviza com outro recurso: I'd like a coffee. O want fica parado no presente simples.
+? Por que ouço I'm loving it, se love é estado? || É um uso novo e informal que transforma o gosto em experiência: estou curtindo agora. Funciona entre amigos e na propaganda. Numa prova ou num e-mail de trabalho, escreva I love it.
+? Por que I understand now não leva -ing, se tem now? || O now sozinho não obriga nada. Quem decide é o tipo de verbo. Entender é passar para o lado de quem sabe, e isso é estado.
+! Dá para filmar no meio? É por um tempo? Então -ing. Senão, presente simples.
+
 # g009 | A1 | I have, I've got
 refs: ess 9; bas 9; int 16
 pt: ter, em inglês americano
@@ -573,3 +669,21 @@ Describe somebody who has everything but isn't happy.
 ? [Passe para a negativa] He has a key. => He doesn't have a key. | He hasn't got a key.
 ? [Corrija] Does she has a plan? Yes, she have. => Does she have a plan? Yes, she does.
 open: You are moving to a new apartment with nothing in it. Say what you have, what you don't have, and what you want to ask your friends for.
+
+~covers
+ess 9A, bas 9A | I have e I've got com o mesmo sentido | t1 t3 form w1 w3
+ess 9B, bas 9B | haven't got e have you got, nas formas do inglês britânico | t3 usuk q2
+ess 9C, bas 9C | don't have e do you have | t2 form x2 w2
+
+~why
+Have é um verbo comum, como like ou work. Ele leva -s disfarçado em has e chama o do para negar e perguntar. É o caminho americano e funciona em qualquer situação.
+
+Existe outro jeito, I've got, que nasceu de "eu consegui" e passou a querer dizer "eu tenho". Nele o have é auxiliar, e por isso encolhe (I've) e se move sozinho. Os dois convivem, sem diferença de sentido.
+= I have, she has | digo o que alguém tem, em qualquer situação | Has é have com o -s da terceira pessoa. Serve para objetos, família, compromissos e dores: I have a headache. | Tyler {has} two jobs. | O Tyler tem dois empregos. | I {have} a dentist appointment at four.
+= do you have...?, I don't have | pergunto ou nego que alguém tem algo | Como have é verbo comum aqui, quem trabalha é o do. Nos Estados Unidos é a forma normal. | {Do you have} a charger? | Você tem um carregador? | She {doesn't have} a car.
+= I've got, he's got | falo do que tenho, em conversa relaxada | O got não quer dizer passado, embora tenha cara de passado. O conjunto inteiro significa "tenho". | {I've got} an idea. | Tenho uma ideia. | {He's got} a cold.
+= I had, I didn't have | conto o que alguém tinha antes | No passado o got sai de cena, porque I had got teria outro sentido. Sobra o verbo comum. | We {had} a great season. | Tivemos uma ótima temporada. | I {didn't have} my phone.
+? Por que In my town have a lake está errado? || Have precisa de um dono: alguém tem alguma coisa. Para dizer que algo existe em um lugar o inglês usa there is. O português usa "tem" para os dois, e a mistura vem daí.
+? Por que o meu livro britânico pergunta Have you got a pen? || Na Inglaterra I've got é tão comum que a pergunta segue o mesmo molde: o have auxiliar vai para a frente. Entenda quando ouvir. Nos Estados Unidos, pergunte Do you have a pen?
+? Por que I'm having a car não existe? || Possuir é estado, e estado não aceita -ing. I'm having só aparece quando have quer dizer viver ou consumir algo: having dinner, having fun.
+! Alguém é dono disso? Have. A coisa só existe no lugar? There is.

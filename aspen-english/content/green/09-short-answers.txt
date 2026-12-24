@@ -101,6 +101,24 @@ What did you say you would do this year? Did you? Haven't you?
 ? [Corrija] They wanted to leave, but we don't wanted. => They wanted to leave, but we didn't.
 open: Describe two people who are almost the same but aren't. Use as many short contrasts as you can.
 
+~covers
+ess 39A, bas 38A | o auxiliar no lugar da frase inteira | t1 form w1
+ess 39B, bas 38B | respostas com yes e no | t3 w3 x2
+ess 39C, bas 38C | do, does e did quando não há auxiliar | t2 w2 x1
+
+~why
+O inglês não gosta de repetir o que acabou de ser dito. Quando a segunda parte seria igual à primeira, ele guarda só o auxiliar, que serve de recibo da frase inteira. She isn't tired, but I am: tired fica subentendido.
+
+O português faz o contrário e repete o verbo: "Você mora aqui? Moro". Traduzido ao pé da letra, I live soa como uma declaração dramática de que estou vivo.
+= I am, she isn't, he can | a primeira frase já tem auxiliar | Basta devolver o mesmo auxiliar, com ou sem not. | Lucia isn't cold, but {I am}. | A Lucia não está com frio, mas eu estou. | Dev can swim, but Tyler {can't}.
+= I do, she doesn't, they did | a primeira frase tem um verbo comum, sem auxiliar | O do aparece para servir de recibo, no tempo certo. | I like mornings, but Rafael {doesn't}. | Eu gosto da manhã, mas o Rafael não. | We didn't go, but Maya {did}.
+= Yes, I do. No, I'm not. | respondo a uma pergunta | A afirmativa nunca encolhe, porque o auxiliar está no fim e leva a força da voz. | "Do you live here?" "Yes, {I do}." | "Você mora aqui?" "Moro." | "Has it stopped?" "No, {it hasn't}."
+= No, I'm not! Yes, I did! | discordo de quem falou | Inverta o sinal: a pessoa afirma, você nega com o mesmo auxiliar. A voz sobe em cima dele. | "You're late." "No, {I'm not}!" | "Você está atrasado." "Não estou, não!" | "You forgot." "No, {I didn't}."
+? Por que He likes snow, but I not está errado? || O not precisa de um auxiliar para se apoiar. O português deixa o "não" sozinho no fim, "mas eu não", e o inglês não deixa: but I don't.
+? Por que respondo Yes, I do, e não Yes, I like? || Like exige dizer o quê. O do dispensa, porque representa like it, live here ou o que quer que tenha sido perguntado.
+? Por que os britânicos dizem I might do? || Eles costumam pendurar um do depois do auxiliar. Os americanos param no auxiliar: I might.
+! Qual auxiliar estava na frase? Devolva o mesmo. Não havia? Do, does ou did.
+
 # g040 | A2 | You have? Is she? isn't it?
 refs: ess 40; bas 39; int 50
 pt: reagir e confirmar
@@ -199,6 +217,23 @@ Why do some people talk a lot and others never do? Explain your theory.
 ? [Diga em inglês] Você trabalha aqui, não é? => You work here, don't you? | You work here, right?
 ? [Corrija] They were late, didn't they? => They were late, weren't they?
 open: Imagine a first conversation with a new neighbor. Check what you already know about the person, react to the news and keep it going.
+
+~covers
+ess 40A, bas 39A | You have? Are you? Don't you? para mostrar interesse | t1 w1 x3
+ess 40B, bas 39B | isn't it?, did they? no fim da frase | t2 t3 t4 form w2 w3 x2
+
+~why
+Conversar é mostrar que você está ali. O português faz isso com "é mesmo?", "foi?", "sério?". O inglês devolve o auxiliar da frase que ouviu, em forma de pergunta. You have? prova que você escutou e pede mais.
+
+A tag do fim da frase, isn't it?, faz o serviço de "né?". A diferença é que ela muda conforme a frase. O sinal se inverte: afirmação com tag negativa, negação com tag positiva. Assim a pergunta fica equilibrada entre o sim e o não.
+= you have?, she is? | reajo a uma novidade | A ordem de afirmação com a voz subindo é o jeito americano. A ordem de pergunta, Have you?, também serve. | "I quit my job." "{You did?}" | "Pedi demissão." "Sério?" | "She's a pilot." "{She is?} Wow."
+= it's cold, isn't it? | digo algo positivo e peço confirmação | O auxiliar da frase volta com not. Se não havia, entra don't, doesn't ou didn't. | You work here, {don't you?} | Você trabalha aqui, não é? | She can drive, {can't she?}
+= you didn't tell her, did you? | digo algo negativo e peço confirmação | O sinal inverte de novo: agora a tag é positiva. Quem fala torce pelo não. | It isn't broken, {is it?} | Não está quebrado, está? | They haven't left, {have they?}
+= right? | quero confirmar sem pensar na gramática | É a tag que nunca muda e a mais usada entre americanos. | You're from Brazil, {right?} | Você é do Brasil, né? | The bus stops here, {right?}
+? Por que You live here, no? soa estrangeiro? || É a tradução do "não?" do português e do espanhol. O inglês espera o auxiliar da frase: don't you? Se a tag certa não vier na hora, right? resolve.
+? Por que She speaks French, isn't she? está errado? || Speaks não é be. Sem auxiliar na frase, quem aparece é o does: doesn't she?
+? Como a voz muda a pergunta? || Descendo no fim, você já sabe e só puxa conversa: It's cold, isn't it. Subindo, você quer mesmo saber.
+! Qual é o auxiliar? Repita com o sinal trocado.
 
 # g041 | A2 | me too, so am I, neither do I
 refs: ess 41; bas 40; int 49
@@ -299,6 +334,23 @@ Finish these and answer them as two people: "I've never...", "I can't...", "I'd 
 ? [Corrija] "I'm hungry." "So I am." => "I'm hungry." "So am I." | So am I. | Me too.
 open: You're looking for a new roommate. Talk to a candidate about habits, food, noise and money. Agree when you can and disagree politely when you can't.
 
+~covers
+ess 41A, bas 40A | too depois de afirmativa, either depois de negativa | t1 w1 w2
+ess 41B, bas 40B | so am I, neither do I | t2 t3 form w3 w4 x2
+
+~why
+O português tem um par simples: "eu também" e "eu também não". O inglês tem o mesmo par em três tamanhos. O curto, me too e me neither. O médio, com too ou either no fim. O elegante, so do I e neither do I.
+
+Nos três existe uma escolha escondida: a frase da outra pessoa era positiva ou negativa? Too e so concordam com o sim. Either e neither concordam com o não.
+= I like it too | concordo com algo positivo | Too vai no fim e quer dizer "do mesmo jeito". | I {work here too}. | Eu também trabalho aqui. | Rafael is {tired too}.
+= I don't like it either | concordo com algo negativo | A frase já tem o not, e either só acrescenta o "também". | I {don't ski either}. | Eu também não esquio. | We {can't see it either}.
+= so am I, so do I | concordo com algo positivo, sem repetir a frase | So puxa o auxiliar para antes da pessoa. É o auxiliar da frase que você ouviu. | "I'm freezing." "{So am I}." | "Estou congelando." "Eu também." | "I live downtown." "{So does Dev}."
+= neither do I, neither can he | concordo com algo negativo, sem repetir a frase | Neither já traz o não dentro dele, então o auxiliar vem positivo. | "I can't swim." "{Neither can I}." | "Não sei nadar." "Nem eu." | "I didn't go." "{Neither did we}."
+? Por que I don't like it. Me too soa errado? || Me too concorda com o sim. Para o não existe me neither. Se você disser me too, a pessoa entende e estranha.
+? Por que So I do não quer dizer "eu também"? || A inversão é que faz o "também". Sem ela, So I do quer dizer "é verdade, faço mesmo", como quem descobre algo sobre si.
+? Por que não digo neither don't I? || Seriam dois nãos. Neither já nega, e um não por frase é o limite do inglês padrão.
+! A frase da outra pessoa tinha não? Either ou neither. Não tinha? Too ou so.
+
 # g042 | A2 | isn't, haven't, don't: all the negatives
 refs: ess 42; bas 41
 pt: todas as negativas
@@ -398,3 +450,20 @@ What didn't you understand about the US before you came or before you studied it
 ? [Diga em inglês] Não se preocupe, não aconteceu nada. => Don't worry, nothing happened. | Don't worry. Nothing happened.
 ? [Corrija] Don't to be late, please. => Don't be late, please. | Please don't be late.
 open: Break some myths about your country. Say what people don't do, haven't got, can't understand and will never accept.
+
+~covers
+ess 42A, bas 41A | o not junto do auxiliar, em todos os tempos | t1 form w1
+ess 42B, bas 41B | don't, doesn't, didn't quando não há auxiliar | t2 w2 x3
+
+~why
+Toda negativa do inglês cabe em uma regra: o not se apoia no primeiro auxiliar da frase. Is, have, can, will e should já servem de apoio. Se não houver nenhum, a frase chama o do.
+
+Por isso não vale a pena decorar uma negativa para cada tempo. Procure o auxiliar. Achou, põe o not nele. Não achou, traga do, does ou did e devolva o verbo à forma do dicionário.
+= isn't, haven't, can't, won't | a frase já tem auxiliar | O not encosta no primeiro deles, e o resto não se mexe. | It {hasn't stopped} yet. | Ainda não parou. | You {shouldn't touch} that.
+= don't, doesn't, didn't | a frase só tem um verbo comum | O do carrega o tempo, a pessoa e o not. O verbo fica puro. | He {doesn't answer} my texts. | Ele não responde às minhas mensagens. | We {didn't see} the sign.
+= don't run!, don't be late | dou uma ordem negativa | A ordem não tem sujeito, e mesmo com be ela usa don't. | {Don't move}! | Não se mexa! | {Don't be} shy.
+= anybody, anything, ever | a frase já tem not e falta dizer "ninguém", "nada", "nunca" | O inglês padrão aceita uma negativa por frase. Com o not presente, as outras palavras passam para a família do any. | I {didn't see anybody}. | Não vi ninguém. | She {doesn't want anything}.
+? Por que I didn't do nothing está errado, se "não fiz nada" está certo? || Em português duas negativas se somam. No inglês padrão a segunda desfaz a primeira, e a frase diria que alguma coisa eu fiz. Escolha: I didn't do anything ou I did nothing.
+? Por que Don't be late, se o be nunca usa do? || A ordem é a exceção. Ela precisa de uma palavra que marque "não faça", e don't virou essa palavra para todos os verbos.
+? O que é ain't? || É uma contração antiga que vale por isn't, aren't, haven't e hasn't. Vive em músicas e em alguns dialetos. Entenda, e escreva a forma padrão.
+! Tem auxiliar? Not nele. Não tem? Do, does ou did com not.

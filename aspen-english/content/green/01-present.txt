@@ -218,6 +218,25 @@ Your guest looks unhappy. What are three possible reasons? Turn each one into a 
 ? [Ponha em ordem] so / why / you / quiet / are / today => Why are you so quiet today?
 open: A guest is sitting alone and looks worried. Start a conversation: ask about the person, the problem and the family.
 
+~covers
+ess 2A, bas 2A | perguntas de sim ou não com am, is e are | t1 form x1
+ess 2B, bas 2B | where, what, who, how e why antes do be; how old, how much; what's, who's, where's | t2 t4 w3
+ess 2C, bas 2C | respostas curtas com be | t3 form x3
+
+~why
+O inglês afirma sempre na mesma ordem: sujeito e depois verbo. Quando o be pula para a frente do sujeito, quem ouve percebe na hora que vem uma pergunta, antes mesmo da entonação. O português não precisa disso, porque "você está pronto" vira pergunta só com a voz.
+
+A troca acontece entre duas peças, be e sujeito. O resto da frase fica parado. As palavras de pergunta entram antes de tudo, porque dizem qual pedaço da informação está faltando.
+= are you...?, is it...? | a resposta esperada é sim ou não | O be vai para a frente e funciona como sinal de pergunta. You are passa a are you, e mais nada se mexe. | {Are you} ready for the first group? | Você está pronto para o primeiro grupo? | {Is the shop} open on Mondays?
+= where are...?, how old is...? | falta um pedaço da informação, como o lugar, a pessoa ou a idade | A palavra de pergunta ocupa o primeiro lugar porque é o assunto da resposta. Depois dela vale a mesma troca: be, sujeito. | {Where are} my goggles? | Onde estão meus óculos de neve? | {How old is} your brother?
+= what's, who's, where's | a palavra de pergunta encosta no is, na conversa | Na fala o is encolhe e gruda na palavra da frente, como em he's. Na escrita o are não encolhe assim: where are fica inteiro. | {Where's} the lost and found? | Onde fica o achados e perdidos? | {Who's} on the phone?
+= how much is...?, how much are...? | pergunto um preço | Quem decide a forma é a coisa vendida. Uma jaqueta pede is. Luvas, botas e calças são plurais em inglês e pedem are. | {How much are} these gloves? | Quanto custam estas luvas? | {How much is} that helmet?
+= Yes, I am. No, she isn't. | quero responder curto sem soar seco | Só yes ou só no parece má vontade. Repetir o sujeito com o be mostra que você ouviu a pergunta e custa duas palavras. | "Are you new here?" "Yes, {I am}." | "Você é novo aqui?" "Sou." | "Is Maya around?" "No, {she isn't}."
+? Por que Yes, I am, e não Yes, I'm? || A contração se apoia na palavra que vem depois. No fim da frase não vem nada, então o verbo carrega o peso da resposta e sai inteiro. Na negativa dá para contrair, porque o not ainda está lá: No, I'm not.
+? Por que How old are you?, se eu quero saber quantos anos a pessoa tem? || Idade é um estado em inglês: I'm 22. A pergunta segue a resposta. How old mede a idade como how tall mede a altura. Serve para um bebê de dois dias e não chama ninguém de velho.
+? Por que não basta subir a voz e dizer You're ready? || Dá para dizer, e os americanos dizem. Só que o sentido muda: quem fala assim já acha que a resposta é sim e quer confirmar, ou está surpreso. Para uma pergunta neutra, troque a ordem.
+! O be está antes do sujeito?
+
 # g003 | A1 | I am doing: right now
 refs: ess 3; bas 3; int 1
 pt: o que está acontecendo agora
@@ -314,3 +333,21 @@ Explain the difference between "I'm working" and "I'm at work".
 ? [Diga em inglês] Estou procurando um emprego em Chicago neste mês. => I'm looking for a job in Chicago this month.
 ? [Corrija] Why you are laughing? I not joking. => Why are you laughing? I'm not joking.
 open: You are lost in a big parking lot, talking to a friend on the phone. Describe what you can see and what people are doing, so your friend can find you.
+
+~covers
+ess 3A, bas 3A | am, is, are + -ing, na afirmativa e na negativa | t1 t3 form x1 x2
+ess 3B, bas 3B | ação em andamento agora e as mudanças de escrita do -ing | t1 t2 w1 w4 x3
+
+~why
+A forma tem duas peças. O be prende a frase ao momento de agora. O -ing mostra a ação aberta: já começou e ainda não terminou. She's working é um filme no meio da cena. O português faz a mesma dupla com "está" e "-ndo", e por isso ela soa familiar.
+
+A diferença aparece quando o português usa o presente simples para o momento, como em "já vou" ou "chove lá fora". O inglês pede a dupla inteira nesses casos: I'm coming, it's raining.
+draw: está nevando enquanto eu falo :: wave -3 3 it's snowing ; now
+= I'm working, she's working | a ação está no meio neste momento | O be sozinho só descreve (she's tired) e o -ing sozinho só dá nome à ação (working). A soma dos dois diz "no meio disso, agora". | Tyler {is fixing} a binding. | O Tyler está consertando uma fixação. | The phone {is ringing}!
+= I'm not working, it isn't snowing | digo que a ação não está acontecendo | O not entra depois do be, que é a peça gramatical da dupla. O -ing fica intacto. | It {isn't snowing} anymore. | Não está mais nevando. | {I'm not working} today.
+= I'm reading a book this week | a ação ocupa estes dias, mesmo que eu não a faça neste segundo | O agora do inglês é elástico. O livro começou e não acabou, então a ação está aberta, ainda que ele esteja na mochila. | {I'm reading} a great book this week. | Estou lendo um ótimo livro esta semana. | Lucia {is learning} to snowboard.
+= running, writing, lying | escrevo o -ing depois de run, write ou lie | A escrita protege o som. O n dobrado de running mantém a vogal curta. O e mudo de write já fez o trabalho dele e sai. Em lie, o ie vira y para não juntar três vogais. | She's {running} to the lift. | Ela está correndo para o teleférico. | He's {lying} on the snow, laughing.
+? Por que não posso dizer She working? || Working é só o nome da ação, sem tempo nem pessoa. Quem diz que é presente e que é ela é o is. Sem ele a frase fica como "ela trabalhando", à espera do verbo.
+? Por que It's snowing tem it, se ninguém neva? || Toda frase inglesa precisa de um sujeito na cadeira. Nos verbos de clima ninguém age, e o it ocupa o lugar sem significar nada.
+? Por que não dobro a letra em raining ou working? || A dobra só acontece quando há uma vogal só seguida de uma consoante só, no fim de uma sílaba forte: run, sit, stop. Em rain há duas vogais. Em work há duas consoantes. O som já está protegido.
+! A ação está no meio? Então be e -ing, os dois.

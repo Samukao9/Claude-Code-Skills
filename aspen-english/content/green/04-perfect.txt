@@ -94,6 +94,25 @@ What has changed most in you since you were fifteen?
 ? "Is Maya here?" "No, she __ to the bank." :: 's gone | 's been | have gone
 open: You come home after a month away. Walk through the house and say what has changed, what has disappeared and who has done it.
 
+~covers
+ess 15A | uma ação terminada com resultado agora | t2 w1
+ess 15B | have, has + particípio, na afirmativa, na negativa e na pergunta | t1 form x2 x3
+ess 15C | perdi, comprei, foi embora: o que isso muda agora | t2 t4 w1 w3
+
+~why
+O nome da forma explica a lógica. O have está no presente, e o particípio diz o que ficou pronto. I have lost my key é quase "eu tenho a chave perdida": a perda foi antes, e o problema é de agora.
+
+O português não tem um tempo assim. "Eu tenho perdido" quer dizer outra coisa, uma repetição. Por isso traduzimos com o passado: "perdi minha chave". O que decide é a pergunta: estou contando uma história ou mostrando como as coisas estão?
+draw: perdi antes e continuo sem a chave :: dot -3 I lost it ; link -3 0 ; now
+= I've lost, she's fixed | o fato é passado e o resultado está aqui agora | O foco é a situação presente. Quem ouve entende a consequência sem você dizer: não tenho a chave, o teleférico funciona. | {I've lost} my wallet. Can you help me look? | Perdi minha carteira. Você me ajuda a procurar? | {Tyler has fixed} the lift.
+= I haven't finished, has she called? | nego ou pergunto como a situação está agora | O have é o auxiliar, então ele mesmo recebe o not e vai para a frente na pergunta. | We {haven't started} yet. | Ainda não começamos. | {Has the bus left}?
+= she's gone to Chicago | a pessoa foi e está lá | Gone é o particípio de go, "foi embora". O resultado agora é a ausência dela. | Maya {has gone} home. | A Maya foi para casa. | Where {has everybody gone}?
+= she's been to Chicago | a pessoa foi e já voltou | Been conta a visita como experiência. Ela está aqui e pode contar como foi. | Dev {has been} to Canada twice. | O Dev já foi ao Canadá duas vezes. | {I've been} to the bank. Here's your change.
+? Por que I have seen her yesterday está errado? || Yesterday é um dia encerrado, e o have amarra a frase ao presente. As duas coisas brigam. Com a data vai o passado simples: I saw her yesterday.
+? Por que os americanos dizem I lost my key onde o livro diz I've lost my key? || Nos Estados Unidos o passado simples também cobre notícias recentes quando o resultado é óbvio pela situação. As duas formas são corretas lá, e a do livro é a que cai em prova.
+? Por que He has went não existe? || Depois do have vem sempre o particípio, a terceira forma: go, went, gone. Went é o passado e anda sozinho.
+! O que importa é como está agora? Have ou has, mais o particípio.
+
 # g016 | A2 | just, already, yet
 refs: ess 16; int 7
 pt: acabou de, já, ainda não
@@ -190,6 +209,25 @@ Explain "just", "already" and "yet" to a friend, using a pizza.
 ? [Corrija] Did you finished yet? => Did you finish yet? | Have you finished yet?
 open: You are moving to another country tomorrow. Tell a friend what you've already done, what you haven't done yet and what you've just remembered.
 
+~covers
+ess 16A | just: agora há pouco | t1 w1
+ess 16B | already: antes do esperado | t2 w2
+ess 16C | yet: até agora, em negativas e perguntas, no fim da frase | t3 form x2 w3
+
+~why
+As três palavras medem a distância entre um fato e a expectativa de quem fala. Just diz que faz um instante. Already diz que aconteceu mais cedo do que se pensava. Yet diz que ainda está para acontecer, ou pergunta se já aconteceu.
+
+O português usa "já" e "ainda" para quase tudo, e daí vem a confusão. "Já" numa afirmação é already. "Já" numa pergunta comum é yet.
+= I've just finished | aconteceu há um instante | Just quer dizer "exatamente, por pouco". Ele cola o fato no agora, e por isso fica no meio, entre have e o particípio. | The bus {has just left}. | O ônibus acabou de sair. | {I've just talked} to Maya.
+= they've already left | aconteceu antes do que se esperava | A palavra carrega uma surpresa ou um "não precisa mais". Fica no meio, colada no verbo. | {I've already paid}. | Eu já paguei. | She {has already seen} that movie.
+= I haven't eaten yet | não aconteceu até agora, mas deve acontecer | Yet olha para o tempo inteiro até este momento, e por isso espera o fim da frase. | The snow {hasn't melted yet}. | A neve ainda não derreteu. | We {haven't decided yet}.
+= have you eaten yet? | pergunto se algo esperado já aconteceu | Quem pergunta com yet acha que é hora. É o "já" das perguntas em português. | {Have you signed} the form {yet}? | Você já assinou o formulário? | {Has the mail come yet}?
+= I already ate, did you eat yet? | falo como um americano, com o passado simples | As três palavras já dizem que o fato toca o presente, e o have fica dispensável na fala. Em prova, use o have. | {I just got} here. | Acabei de chegar. | {Did you call} her {yet}?
+? Por que I didn't finish already está errado? || Already afirma que algo se cumpriu. Para o que ainda falta, a palavra é yet: I haven't finished yet.
+? E se eu perguntar Have you finished already? || A frase existe e mostra surpresa: "já terminou, tão rápido?". Com yet a pergunta é neutra.
+? Qual é a diferença entre yet e still? || I haven't eaten yet olha para o que falta. I still haven't eaten reclama que está demorando. O still vem antes do have, e o yet vai no fim.
+! Faz um instante? Just. Mais cedo do que se pensava? Already. Falta ou pergunto? Yet, no fim.
+
 # g017 | A2 | Have you ever?
 refs: ess 17; bas 16; int 8
 pt: experiências de vida
@@ -283,6 +321,26 @@ Imagine you are ninety. What have you done with your life?
 ? [Corrija] I have never saw a bear. => I have never seen a bear. | I've never seen a bear. | I never saw a bear.
 ? "Have you ever been to Peru?" "Yes, I __ there in 2021." :: went | have gone | have been
 open: Interview yourself for a podcast about ordinary people with extraordinary experiences. Ask and answer four "Have you ever" questions with details.
+
+~covers
+ess 17A, bas 16B | experiência em um período que vem do passado até agora | t1 w1
+ess 17B, bas 16C | ever nas perguntas, never na negação | t2 form x1 w2 w3
+ess 17C | gone e been | t4 x3 q3
+bas 16A | a forma: have ou has + particípio, regular ou irregular | form x2
+
+~why
+A sua vida é um período que começou lá atrás e ainda não acabou. Falar do que você já fez nela é falar de um tempo aberto, e é por isso que o have, no presente, entra na frase. O que conta é ter ou não ter a experiência. A data fica de fora.
+
+Assim que a data aparece, a conversa muda de tempo. Have you ever skied? Yes, I have. Quando? I skied last winter.
+draw: em algum momento, da infância até hoje :: box -6 0 my life ; dots -5,-3,-2 I've been to Peru ; now
+= I've been to Peru, she's tried it | conto algo que fiz na vida, sem dizer quando | Se a data não importa, o fato vira um item da sua bagagem. A bagagem você tem agora, daí o have. | {I've broken} my arm twice. | Já quebrei o braço duas vezes. | {Dev has worked} on a farm.
+= have you ever...? | pergunto se a experiência existe | Ever quer dizer "em qualquer momento". Ele abre o período inteiro e deixa a resposta livre. | {Have you ever slept} in a tent? | Você já dormiu em uma barraca? | {Has Walt ever smiled}?
+= I've never... | digo que a experiência não existe | Never é not mais ever, "em momento nenhum". Ele já nega, então o have fica na afirmativa. | {I've never seen} the ocean. | Eu nunca vi o mar. | {She's never driven} in snow.
+= I went last year, it was great | conto quando foi ou como foi | Agora existe um momento definido, já encerrado. A conversa passa para o passado simples. | I've been to Chicago. I {went} there in May. | Já fui a Chicago. Fui em maio. | "Have you tried it?" "Yes, and I {hated} it."
+? Por que os americanos perguntam Did you ever try it? || Na fala americana o passado simples também aceita ever, com o mesmo sentido. As duas perguntas funcionam. A forma com have é a neutra em qualquer país.
+? Por que I never have eaten sushi soa errado? || Never gosta do meio, entre o auxiliar e o verbo: I've never eaten sushi. A outra ordem só aparece com ênfase, em resposta: I never have!
+? Por que been to, e não been in, para lugares visitados? || O to guarda a ideia de ida, e been acrescenta a volta: fui e voltei. In descreve onde a pessoa está ou morou: I've been in Colorado for a month.
+! Digo quando foi? Passado simples. Só importa se já fiz? Have e particípio.
 
 # g018 | A2 | How long have you?
 refs: ess 18; bas 17; int 11
@@ -380,6 +438,24 @@ What have you been thinking about lately?
 ? She __ in Chicago for five years, and she still gets lost. :: has lived | lives | is living
 open: At a dinner, someone asks about your life now: home, studies, work, friends, habits. Answer with how long for everything.
 
+~covers
+ess 18A, bas 17A | is e has been: a situação começou antes e continua | t1 t2 w1 w2
+ess 18B, bas 17B | How long have you...? em vez de How long are you...? | t3 t4 x2 q1
+
+~why
+Quando algo começou no passado e continua, o português usa o presente: "moro aqui há dois meses". O inglês olha para o caminho inteiro, do começo até agora, e exige uma forma que cubra os dois pontos. É o que o have faz: I've lived here for two months.
+
+Dizer I live here for two months soa como um plano ou como uma frase pela metade. O ouvinte americano espera a linha que liga lá e aqui.
+draw: começou em outubro e ainda é verdade :: bar -4 0 I've lived here ; dot -4 October ; now
+= I've known her, I've had this car | é um estado que começou antes e continua | Saber, ter e ser não têm meio para filmar. Vai o have com o particípio, sem -ing. | {I've known} Maya for years. | Conheço a Maya há anos. | {He's had} that beard since college.
+= I've been waiting, it's been snowing | é uma ação que começou antes e ainda está rolando | Junta as duas ideias: have liga ao passado, been com -ing mostra o movimento. | {I've been waiting} for an hour. | Estou esperando há uma hora. | {It's been snowing} since noon.
+= how long have you...? | quero saber o tamanho do período | How long pede uma medida que vai do começo até agora, então a pergunta usa a mesma forma da resposta. | {How long have you worked} here? | Há quanto tempo você trabalha aqui? | {How long have they been} married?
+= I'm here, she's married | digo só como está agora, sem medir o tempo | Sem "há quanto tempo", basta o presente. A medida é que chama o have. | {I'm} in Colorado. | Estou no Colorado. | {They're} married.
+? Por que How long are you here? não quer dizer "há quanto tempo você está aqui"? || Quem ouve entende outra pergunta: por quanto tempo você vai ficar? O presente aponta para a estadia planejada. Para medir até agora, How long have you been here?
+? Por que lived e been living servem os dois? || Com live e work a ação é também um modo de vida, e as duas visões cabem. O -ing dá um ar mais temporário. Com know ou have só a forma simples funciona.
+? Por que aqui o americano não troca pelo passado simples? || Porque I lived here for two years diz que acabou, que ele já não mora. A continuação até hoje só aparece com o have.
+! Começou antes, continua agora e tem medida de tempo? Have ou has.
+
 # g019 | A2 | for, since, ago
 refs: ess 19; bas 18; int 12
 pt: por, desde, há
@@ -475,6 +551,24 @@ What haven't you done for a long time? Do you miss it?
 ? [Corrija] They are married since ten years. => They've been married for ten years. | They have been married for ten years.
 ? She quit her job three weeks {ago}. (for / since / ago)
 open: Tell the story of a friendship or a relationship: when it started, how long it lasted or has lasted, and what has happened since a certain moment.
+
+~covers
+ess 19A, bas 18A | for com a duração, since com o ponto de partida | t1 t2 form w1 w2 x1
+ess 19B, bas 18B | ago com o passado simples e a comparação com for | t3 t4 w3 x2
+
+~why
+O português resolve quase tudo com "há" e "desde": há três meses, desde maio. O inglês pergunta uma coisa a mais. Você está medindo um tamanho, marcando um começo ou contando para trás?
+
+For mede. Since marca o começo de uma linha que chega até agora. Ago pega o relógio de agora e volta até o momento em que algo aconteceu. Por isso for e since andam com o have, e ago anda com o passado simples.
+draw: três jeitos de olhar para o mesmo tempo :: dot -4 May ; bar -4 0 for seven months ; now
+= for three days, for a long time | digo o tamanho do período | Depois do for vem uma quantidade: duas horas, dez anos, muito tempo. Se dá para medir com fita, é for. | I've worked here {for seven months}. | Trabalho aqui há sete meses. | We drove {for six hours}.
+= since Monday, since I arrived | digo onde o período começou | Since é um alfinete no calendário: um dia, uma hora, um acontecimento. A linha sai dele e vem até agora. | I've worked here {since May}. | Trabalho aqui desde maio. | She's been sad {since you left}.
+= three hours ago, two weeks ago | digo quando algo aconteceu, contando de agora para trás | Ago vem depois da quantidade e marca um ponto encerrado. O verbo vai para o passado simples. | I started {two weeks ago}. | Comecei há duas semanas. | They called {ten minutes ago}.
+= I haven't seen him in years | nego que algo aconteceu durante o período | Depois de uma negativa, os americanos trocam o for por in com naturalidade. | I {haven't skied in years}. | Não esquio há anos. | She {hasn't called in weeks}.
+? Por que I'm here since three months tem dois erros? || Three months é tamanho, então pede for. E a situação vem de antes até agora, então pede have: I've been here for three months.
+? Por que since I arrived tem passado simples dentro de uma frase com have? || São dois tempos com funções diferentes. A chegada é um ponto encerrado, e o have cobre a linha que sai dele: I've been busy since I arrived.
+? Como digo "faz três anos que não vejo ele"? || O inglês não abre a frase com "faz". Ele nega o encontro dentro do período: I haven't seen him for three years. Também existe It's been three years since I saw him.
+! É um tamanho? For. É um começo? Since. Conto de agora para trás? Ago.
 
 # g020 | A2 | I have done or I did?
 refs: ess 20; bas 19; int 13
@@ -572,3 +666,23 @@ Which is more useful at work: success or failure? Give an example from your life
 ? [Corrija] When have you bought these skis? => When did you buy these skis?
 ? We __ three managers since I started here. :: have had | had | have
 open: Answer a full interview question: "Tell me about yourself and your work so far." Mix your experience until now with two finished stories.
+
+~covers
+ess 20A, bas 19C | com tempo encerrado, só o passado simples | t1 t3 x1 w1
+ess 20B, bas 19A | a mesma ação vista agora e vista no passado | t2 t4 w2 q1
+bas 19B | contar uma novidade com o have | w3
+bas 19D | just, already e yet com o have | w4
+
+~why
+Os dois tempos podem falar da mesma ação. O que muda é a janela pela qual você olha. O passado simples olha para um quarto fechado: ontem, em junho, quando eu era criança. O present perfect olha para um quarto cuja porta ainda está aberta: hoje, esta semana, a minha vida.
+
+Basta achar o tempo da frase, dito ou subentendido. Se ele acabou, passado simples. Se ele inclui agora, have.
+draw: um tempo que acabou e um que inclui agora :: box -6 -3 last week ; dot -4 I saw her ; box -1 1 this week ; now
+= I saw, we went, it was | o tempo já terminou | Yesterday, last year, in 2020 e when apontam para um quarto fechado. O have não consegue entrar lá. | I {met} her in June. | Conheci ela em junho. | {When did you arrive}?
+= I've met, we've visited | o período ainda inclui agora | This week, so far, ever e in my life continuam abertos. Pode acontecer de novo antes de acabar. | {I've met} a lot of people this year. | Conheci muita gente este ano. | {We've had} three storms so far.
+= they've closed the road | dou uma notícia fresca | A novidade interessa pelo efeito de agora. Muitos americanos usam o passado simples aqui também: They closed the road. | {They've closed} the north slope! | Fecharam a encosta norte! | {I've decided} to stay.
+= I've done it. I did it last night. | começo pela experiência e continuo com os detalhes | A conversa abre com o quarto aberto e entra no fechado quando chega a data ou o como foi. | {I've tried} it. I {didn't like} it. | Já provei. Não gostei. | {Have you seen} Dev? I {saw} him at noon.
+? Por que When have you arrived? está errado? || When pede um momento exato, e momento exato é quarto fechado. A pergunta precisa do passado simples: When did you arrive?
+? Por que I saw her this morning e I've seen her this morning podem estar certas as duas? || Depende da hora em que você fala. Às dez da manhã a manhã ainda está aberta, e o have cabe. À tarde ela já acabou, e fica I saw.
+? Por que em português eu digo "conheci" nos dois casos? || O nosso passado simples não olha para a janela, só diz que aconteceu. A informação extra que o inglês põe no verbo, o português deixa para "já", "até agora" e "este ano".
+! O tempo da frase acabou ou ainda inclui agora?

@@ -98,6 +98,24 @@ Which question do you hate? Why do people ask it?
 ? [Corrija] How much costs this jacket? => How much does this jacket cost? | How much is this jacket?
 open: You find a stranger sleeping on your couch. Ask everything you need to know, politely and in the right order.
 
+~covers
+ess 43A, bas 42A | o primeiro auxiliar troca de lugar com o sujeito | t1 t2 t3 w1 x3
+ess 43B, bas 42B | do, does, did quando não há auxiliar | t2 w2 x2
+ess 43C, bas 42C | Why isn't...?, Why don't...? | t4 x1 w4
+
+~why
+Toda pergunta do inglês cabe em um mapa de quatro casas: palavra de pergunta, auxiliar, pessoa, verbo. A primeira casa pode ficar vazia. As outras três, quase nunca.
+
+O português monta a pergunta com a voz, e por isso o brasileiro tende a manter a ordem da afirmação: Why you didn't call me? Para um americano, a troca entre pessoa e auxiliar é o sinal de que vem pergunta. Sem ela, a frase parece um comentário.
+= are you...?, have they...?, can she...? | a frase já tem auxiliar | O primeiro auxiliar pula para a frente da pessoa. Se houver outros, eles ficam. | {Has everybody arrived}? | Todo mundo chegou? | {Will they be waiting} for us?
+= do you...?, did it...? | a frase só tem um verbo comum | O do ocupa a casa do auxiliar e mostra o tempo. | {Did Walt pay}? | O Walt pagou? | {What time does it open}?
+= is the woman in the red jacket your coach? | o sujeito é comprido | O sujeito inteiro cabe na casa da pessoa, por maior que seja. O auxiliar vai na frente dele, e só ele. | {Are the boots by the door} yours? | As botas perto da porta são suas? | {Where does the guy with the dog live}?
+= don't you...?, why didn't you...? | mostro surpresa ou cobro uma explicação | O not viaja grudado no auxiliar. A pergunta já supõe a resposta. | {Aren't you} cold? | Você não está com frio? | {Why didn't you tell} me?
+? Por que Why you didn't call me? está errado? || A pessoa ficou antes do auxiliar, que é a ordem de afirmação. Troque os dois: Why didn't you call me?
+? Por que Is coming your sister? está errado, se "está vindo sua irmã?" está certo? || Em português o verbo inteiro pode ir na frente. Em inglês só o auxiliar se move, e a ação espera depois da pessoa: Is your sister coming?
+? Por que ouço You coming?, sem are? || Entre amigos, na fala rápida, o auxiliar some quando é óbvio. É um atalho da intimidade. Num hotel ou numa entrevista, diga inteiro.
+! Palavra de pergunta, auxiliar, pessoa, verbo. Está nessa ordem?
+
 # g044 | A2 | Who saw you? Who did you see?
 refs: ess 44; bas 43; int 47
 pt: quem fez, quem recebeu
@@ -193,6 +211,23 @@ Who taught you the most important thing you know? What was it?
 ? [Diga em inglês] Quem viu você ontem? => Who saw you yesterday?
 ? [Corrija] What did make you laugh? => What made you laugh?
 open: Your team won or lost something important. Interview the witnesses: who did what, who helped whom, what happened first.
+
+~covers
+ess 44A, bas 43A | Who saw Paul? e Who did Sylvia see? | t1 t2 t3 form
+ess 44B, bas 43B | who e what como sujeito ou como objeto | t1 t2 t4 w1 w2 x1 x2 x3
+ess 44C, bas 43C | who para pessoas, what para coisas | w3
+
+~why
+Toda ação tem dois lados: quem faz e quem recebe. Em Tyler called Maya, Tyler faz e Maya recebe. O inglês sabe quem é quem só pela posição, porque o verbo não ajuda e não existe o "a" de "o Tyler ligou para a Maya".
+
+A pergunta respeita isso. Se falta quem faz, who entra direto na primeira cadeira e a frase continua igual. Se falta quem recebe, a primeira cadeira já tem dono, e aí o did precisa entrar para abrir a pergunta.
+= who called you? | quero saber quem fez a ação | Who é o sujeito. Não há troca de lugar, então não há did. | {Who took} my pen? | Quem pegou minha caneta? | {Who lives} upstairs?
+= who did you call? | quero saber quem recebeu a ação | O sujeito é you. Who foi para a frente só porque é a pergunta, e o did faz a troca. | {Who did you invite}? | Quem você convidou? | {Who does she work} with?
+= what happened?, what did you break? | a pergunta é sobre uma coisa, um acontecimento ou uma ideia | What segue as mesmas duas regras de who. Muda só o que se procura. | {What broke} the window? | O que quebrou a janela? | {What did he say}?
+? Por que Who did take my pen? soa estranho? || O did só entra quando há outro sujeito para trocar de lugar. Aqui o sujeito é who. Com did, a frase vira ênfase: afinal, quem foi que pegou?
+? Por que What happened?, e nunca What did happen? || Quem aconteceu foi what. Ele é o sujeito, e a frase fica na ordem normal.
+? Por que Who lives here? tem -s, se podem ser várias pessoas? || Quem pergunta ainda não sabe quantas são. O inglês trata o desconhecido como um só, igual ao "quem mora aqui?" do português.
+! Falta quem fez? Sem did. Falta quem recebeu? Com did.
 
 # g045 | A2 | Who is she talking to? What is it like?
 refs: ess 45; bas 44; int 47
@@ -294,6 +329,23 @@ Describe your city to somebody who has never seen a city.
 ? [Corrija] What are you listening? => What are you listening to?
 open: A friend has just moved to another planet. Call and ask what everything is like there, who lives there, what people talk about and what they're afraid of.
 
+~covers
+ess 45A, bas 44A | a preposição no fim: Who is she talking to? | t1 t2 form w1 x1 x3
+ess 45B, bas 44B | What is it like? | t3 t4 w2 q2
+
+~why
+Em inglês a preposição é casada com o verbo ou com o adjetivo: talk to, look at, afraid of, from. Quando a palavra de pergunta vai para a frente, ela vai sozinha. A preposição fica em casa, ao lado do seu par, mesmo que a frase termine ali.
+
+O português faz o contrário e leva as duas juntas: "com quem", "de onde". Por isso o brasileiro ou traz a preposição para a frente, ou se esquece dela. As duas coisas saltam ao ouvido de um americano.
+= who are you talking to?, what are you looking at? | a pergunta envolve um verbo que pede preposição | Monte a afirmação primeiro: I'm talking to someone. Tire o someone, e o to continua onde estava. | {Who are you waiting for}? | Quem você está esperando? | {What are you afraid of}?
+= what is it like? | peço uma descrição | Like aqui é "como, parecido com". A resposta vem em adjetivos: big, old, noisy. | {What's} your new boss {like}? | Como é o seu novo chefe? | {What was} the weather {like}?
+= what does she look like? | pergunto pela aparência | Look like é "parecer". A resposta fala de altura, cabelo, roupa. | {What does he look like}? | Como ele é fisicamente? | "{What does she look like}?" "Tall, with short hair."
+= how is she? | pergunto como a pessoa está | How olha para o estado de agora: saúde e humor. | {How's} your mother? | Como está sua mãe? | {How was} your day?
+? Por que From where are you? está errado? || O from ficou longe do be, que é o par dele. Where are you from? Existe a forma com a preposição na frente, e ela soa como documento antigo.
+? Por que What is it like? não pergunta se eu gosto? || Porque o verbo da frase é is. Like só é "gostar" quando é ele o verbo: Do you like it?
+? Por que Who are you waiting? soa incompleto? || Wait não aceita pessoa direto, só com for. Sem ele, o ouvinte fica esperando o resto da frase.
+! Qual preposição o verbo pede? Deixe no fim.
+
 # g046 | A2 | what, which, how
 refs: ess 46; bas 45; int 47
 pt: que, qual, como, quão
@@ -392,6 +444,25 @@ Which is more difficult: speaking or listening? How much more? Why?
 ? [Corrija] How long is from here to the station? => How far is it from here to the station? | How far is it from here to the station?
 ? {How fast} can this car go? A hundred and twenty. (how / fast)
 open: You want to buy a used car from a stranger. Ask everything: how old, how far, which, what kind, how often. Then decide.
+
+~covers
+ess 46A, bas 45A | what com e sem nome: what color, what kind, what size | t4 w1
+ess 46B, bas 45B | which com nome, which sozinho para coisas, who para pessoas | t1 t2 w2 q2
+ess 46C, bas 45C | what ou which | t1 x2 q1
+ess 46D, bas 45D | how sozinho e how + adjetivo ou advérbio | t3 form w3 w4 x1 x3
+
+~why
+O português tem "qual" e "que" quase trocáveis. O inglês separa pelo tamanho da lista. What abre o mundo inteiro: qualquer resposta serve. Which aponta para um grupo que os dois já conhecem: estes três capacetes, a bota esquerda ou a direita.
+
+How mede. Colado em um adjetivo, ele pergunta o ponto da régua: how old, how far, how often. O português precisa de nomes, "qual a idade", "qual a distância". O inglês usa o próprio adjetivo.
+= what color, what size, what kind of music | a resposta pode ser qualquer uma | Não há lista na mesa. O nome vem colado em what, sem artigo. | {What size} are you? | Qual é o seu tamanho? | {What kind of} music do you like?
+= which boot, which one | escolho entre poucas opções que estão à vista | A pessoa olha para o grupo e aponta. One evita repetir o nome. | {Which} boot hurts? | Qual bota dói? | {Which one} is yours?
+= how tall, how far, how often | peço uma medida | O adjetivo dá o nome da régua, mesmo que a resposta seja pequena: um bebê também responde a how tall. | {How far} is the station? | A que distância fica a estação? | {How often} does it snow here?
+= how was it?, how do you get to work? | pergunto como foi ou de que jeito se faz | Sozinho, how pede uma opinião ou um modo. | {How} was the movie? | Como foi o filme? | {How} do you get to work?
+? Por que What color do you want?, e Which color do you want? || As duas existem. What imagina todas as cores do mundo. Which supõe que há três jaquetas na sua frente.
+? Por que Who is taller, Walt or Dev?, e não Which is taller? || Which sozinho aponta para coisas. Para pessoas, who. Com um nome junto, which volta a servir: Which doctor did you see?
+? Por que How is your height? está errado? || How is pergunta por um estado, como em How is your mother? A medida pede how com o adjetivo: How tall are you?
+! Há uma lista curta à vista? Which. O mundo inteiro? What. Uma medida? How mais adjetivo.
 
 # g047 | A2 | How long does it take?
 refs: ess 47; bas 46; int 47
@@ -492,6 +563,24 @@ What takes one minute, but people never do it?
 ? [Faça a pergunta] It took them two years to build the house. => How long did it take them to build the house? | How long did it take to build the house?
 open: Explain a process with many steps, such as moving house, making a traditional dish or getting a visa. Say how long each step takes and what always takes longer than you expect.
 
+~covers
+ess 47A, bas 46A | How long does it take? It takes ten minutes | t1 t3 form w1
+bas 46B | o tempo de ir de um lugar a outro, com by e from...to | w1 w2
+ess 47B, bas 46C | it took me two days to read it | t2 t4 w2 w3 x3
+
+~why
+O português diz "leva dez minutos" ou "demoro dez minutos". O inglês usa take, "tomar": a tarefa toma tempo de alguém. E, como toda frase precisa de sujeito, o it senta na frente e a tarefa vem no fim, com to.
+
+Quem perde o tempo entra logo depois do verbo, como quem recebe a conta: It takes me an hour. A ordem é sempre a mesma: it, take no tempo certo, pessoa, duração, to e a ação.
+= it takes ten minutes | digo quanto tempo algo leva em geral | O it guarda o lugar da tarefa. O plural dos minutos não muda o verbo. | {It takes} an hour by bus. | Leva uma hora de ônibus. | {It takes} years to learn that.
+= it takes me, it took him | digo quem gasta esse tempo | A pessoa vem na forma de quem recebe: me, him, us. | {It took me} two days to read it. | Levei dois dias para ler. | {It'll take us} an hour.
+= how long does it take? | pergunto a duração | How long já inclui a ideia de tempo. O does ajuda, porque take é um verbo comum. | {How long does it take} to dry? | Quanto tempo leva para secar? | {How long did it take you} to get here?
+= the trip takes an hour | a coisa que consome o tempo é o assunto | Sem o it, a própria viagem, o filme ou o conserto vira sujeito. | {The repair takes} a day. | O conserto leva um dia. | {The drive took} five hours.
+? Por que How long time está errado? || Long aqui já quer dizer "muito tempo". How long pergunta por tempo sozinho. Para distância, use how far.
+? Por que I need two hours for arrive está errado? || Duas trocas ajudam. Quem consome o tempo é a tarefa, então It takes me two hours. E a ação vem com to, nunca com for: to get home.
+? Por que os americanos respondem distância com minutos? || Quase tudo se faz de carro, e o que importa é o relógio. How far is it? About twenty minutes.
+! It, take no tempo certo, a pessoa, a duração, to e a ação.
+
 # g048 | A2 | Do you know where it is?
 refs: ess 48; bas 47; int 48
 pt: perguntas dentro de perguntas
@@ -588,3 +677,21 @@ Take five direct questions and make them polite.
 ? [Corrija] Could you tell me how much costs a ticket? => Could you tell me how much a ticket costs? | Could you tell me how much a ticket is?
 ? Do you know {what this word means}? (what does this word mean)
 open: You're at a police station in another country without documents, phone or money. Ask for everything you need, very politely.
+
+~covers
+ess 48A, bas 47A | dentro de outra frase, a pergunta volta à ordem normal | t1 form w1 x1
+ess 48B, bas 47B | do, does e did somem | t2 form w2 x2
+ess 48C, bas 47C | if e whether para perguntas de sim ou não | t3 w3 q3
+
+~why
+A troca entre auxiliar e pessoa é o sinal de pergunta, e uma frase só precisa de um sinal. Em Do you know where he is?, quem pergunta é Do you know. O pedaço de dentro, where he is, virou só um assunto, como the answer em Do you know the answer?
+
+Por isso ele volta à ordem de afirmação. O português não sente a diferença, porque "onde ele está" tem a mesma cara nos dois lugares. É aí que o erro nasce.
+= do you know where it is? | ponho uma pergunta com where, what ou how dentro de outra frase | A palavra de pergunta continua na frente do pedaço, e o verbo volta para depois da pessoa. | {Do you know where} Maya {is}? | Você sabe onde a Maya está? | {Can you tell me what time it is}?
+= I don't know what it means | a pergunta de dentro teria do, does ou did | O ajudante só servia para perguntar. Sem pergunta, ele sai e o verbo recupera o -s ou o passado. | I don't know {where she lives}. | Não sei onde ela mora. | Do you remember {what he said}?
+= do you know if he's here? | a pergunta de dentro é de sim ou não | Falta uma palavra para fazer a ligação, e o if ocupa o lugar. É o "se" do português. | Can you check {if it's open}? | Você pode ver se está aberto? | I wonder {if she got} my message.
+= can you tell me...?, I wonder... | quero perguntar com delicadeza | A frase de fora amortece: em vez de cobrar a resposta, você pergunta se a pessoa sabe. | {Can you tell me} where the restroom is? | Você pode me dizer onde fica o banheiro? | {I wonder} what time they close.
+? Por que Do you know what time is it? está errado, se What time is it? está certo? || Sozinha, a pergunta precisa da troca. Dentro de outra, a troca já foi feita em Do you know. Duas trocas parecem duas perguntas coladas.
+? Por que I don't know if is open perde a palavra it? || O português aceita "não sei se está aberto". Em inglês o pedaço de dentro também precisa de sujeito: if it's open.
+? If ou whether? || Na conversa, if. Whether aparece com or not e em textos mais cuidados: I don't know whether to go or not.
+! A pergunta está dentro de outra frase? Então pessoa antes do verbo.

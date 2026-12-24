@@ -94,6 +94,25 @@ Describe an animal by what it can and can't do. Don't say its name.
 ? __ I use your bathroom, please? :: Can | Do | Am
 open: You are stuck on a lift with a stranger for an hour. Talk about what each of you can do to help, and what you could do in your childhood that surprises people.
 
+~covers
+ess 31A, bas 28A | can + verbo, na afirmativa, na negativa e na pergunta | t1 t2 form x1 x2 x3
+ess 31B, bas 28B | saber fazer ou ter como fazer | t1 w1
+ess 31C, bas 28C | could e couldn't no passado | t3 w2
+ess 31D, bas 28D | pedidos e licença com can e could | t4 w3 w4
+
+~why
+Can quer dizer "tenho o que é preciso para isso". Às vezes é habilidade (I can swim), às vezes é circunstância (I can come on Friday), às vezes é licença (you can park here). O português separa "sei nadar", "consigo vir" e "pode estacionar". O inglês usa uma palavra só.
+
+Ele faz parte de um grupo pequeno de verbos que não mudam nunca: sem -s, sem do, sem to. A pergunta inverte a ordem e a negativa gruda o not.
+= I can swim, you can rent it here | alguém sabe fazer ou tem como fazer | O sentido certo vem da situação. Se é habilidade, traduza por "saber". | {I can drive} a truck. | Eu sei dirigir caminhão. | {You can see} the lake from here.
+= I could read, I couldn't sleep | falo de uma capacidade no passado | Could é o passado de can. Couldn't cobre também "não consegui" uma vez só. | At six, {I could ski}. | Com seis anos eu sabia esquiar. | {I couldn't find} the keys.
+= can I...?, could I...? | peço licença ou peço algo para mim | Com can o tom é de colega. Com could há uma distância respeitosa. | {Can I use} your phone? | Posso usar seu telefone? | {Could I have} the check, please?
+= can you...?, could you...? | peço que alguém faça algo | Could é o passado de can, e o passado afasta o pedido. O que está mais longe pressiona menos. | {Could you hold} this for a second? | Você poderia segurar isto um segundo? | {Can you help} me?
+? Por que She can to drive está errado? || Can já funciona como a primeira metade de uma dupla e recebe o verbo puro. O português também não põe nada: "ela sabe dirigir".
+? Por que é difícil distinguir can de can't? || Na frase, can perde a vogal e quase some: "I k'n go". Can't mantém a vogal aberta e forte, e o t muitas vezes nem se ouve. Preste atenção na vogal.
+? Por que I could find the keys yesterday soa errado? || Para uma vez em que deu certo, could não serve. Use was able to ou managed to: I was able to find the keys. Couldn't não tem essa restrição.
+! É poder, saber ou conseguir? Can e o verbo puro.
+
 # g032 | A2 | must
 refs: ess 32; bas 29; int 27
 pt: obrigação forte e dedução
@@ -190,6 +209,26 @@ Which rule in your country must change?
 ? He's holding a map upside down. He __ from here. :: can't be | mustn't | must to be
 open: You arrive home and everything is different: music, flowers, three pairs of shoes at the door. Think aloud. What must have changed? Who must be here? What can't be true?
 
+~covers
+ess 32A | must + verbo puro | t1 x1
+ess 32B, bas 29B | must para o que é necessário; had to no passado | t1 w1 q1
+ess 32C | mustn't, proibido | t2 form w2
+ess 32D | needn't e don't need to: não é preciso | q3
+bas 29A | must para o que concluo: she must be sick | t3 form w3 x2
+
+~why
+Must expressa uma pressão sem saída. Quando a pressão vem de uma regra, ele obriga: Helmets must be worn. Quando vem das evidências, ele conclui: You must be tired. Nos dois casos é como dizer "não vejo outra possibilidade".
+
+O português usa "deve" e "tem que" do mesmo jeito: "ela deve estar cansada". Nos Estados Unidos a conclusão é o uso mais ouvido na conversa, e a regra aparece mais no papel.
+= you must show your ticket | é uma regra, geralmente escrita | A ordem vem de uma autoridade, como uma placa, um contrato ou uma lei. Na fala o americano troca por have to. | All guests {must sign} this form. | Todos os hóspedes devem assinar este formulário. | You {must be} eighteen to rent a car here.
+= you must not touch this | é proibido | O not cai sobre a ação: a obrigação é de não fazer. | You {must not ski} past this sign. | É proibido esquiar depois desta placa. | Visitors {must not feed} the deer.
+= you must be tired | concluo que algo é verdade | Você olha as pistas e só resta uma explicação. | She {must be} new here. | Ela deve ser nova aqui. | That {must be} Walt at the door.
+= that can't be right | concluo que algo não é verdade | O contrário da conclusão com must é can't, porque a possibilidade é zero. | He {can't be} thirty! | Ele não pode ter trinta anos! | This {can't be} the right bus.
+? Como digo que algo foi obrigatório ontem? || Must não tem passado para obrigação. Quem cobre esse buraco é had to: We had to walk home.
+? Por que os americanos quase não dizem I must go? || Falado, must soa solene, como uma ordem que a pessoa dá a si mesma. No dia a dia sai I have to go ou I gotta go.
+? O livro ensina needn't. O que é? || É o contrário da obrigação: não precisa. You needn't pay quer dizer que é de graça, e you must not pay seria uma proibição. O americano diz you don't have to ou you don't need to.
+! É regra ou é a única explicação? Must e o verbo puro.
+
 # g033 | A2 | should
 refs: ess 33; bas 30; int 31
 pt: conselho e opinião
@@ -283,6 +322,29 @@ Should people work less? Give two reasons.
 ? [Corrija] I think you don't should worry. => I don't think you should worry. | I think you shouldn't worry.
 ? The package left on Tuesday. It {should arrive} today. (arrive)
 open: A younger cousin wants to spend a season working abroad and asks you for advice about money, language, friends and winter. What should your cousin do and not do?
+
+~covers
+ess 33A, bas 30A | should + verbo puro, shouldn't | form x1 x2
+ess 33B, bas 30B | é uma boa ideia, é o certo | t1 w1
+ess 33C | shouldn't: não é uma boa ideia | t2 w2
+ess 33D, bas 30C | I think you should, I don't think you should, do you think I should | t3 w3
+ess 33E | must é mais forte que should | x3 q1
+ess 33F | ought to | usuk
+bas 30D | should comparado com have to | q2
+bas 30E | Should I...?, Should we...? para sugerir | form x2 q3
+
+~why
+Should aponta o melhor caminho e deixa a pessoa livre. É o "deveria" do português, só que muito mais leve: em inglês ele aparece o dia todo, para livro, filme, remédio e bronca carinhosa.
+
+A mesma ideia de "o normal, o certo" explica o outro uso. The bus should be here soon diz que, se tudo correr como deve, o ônibus chega já.
+= you should call her | aconselho algo | Digo o que me parece bom, e a decisão é sua. | You {should see} a doctor. | Você deveria ver um médico. | We {should leave} early.
+= you shouldn't drive tonight | desaconselho algo | O not cai sobre a ação: melhor não. | You {shouldn't skip} breakfast. | Você não deveria pular o café da manhã. | We {shouldn't be} here.
+= I think you should..., maybe you should... | quero aconselhar sem mandar | A opinião vai para a frente e amacia tudo. Na negativa, o not também vai para a frente: I don't think you should. | {I think you should} rest. | Acho que você deveria descansar. | {I don't think you should} go alone.
+= it should be here soon | espero que algo aconteça | Pelo que sei, é o esperado. Se não acontecer, algo saiu do normal. | The road {should be} open by now. | A estrada já deve estar aberta. | It {shouldn't take} long.
+? Por que You must eat this cake! soa forte demais? || Must transforma o convite em obrigação. Entre amigos funciona com entusiasmo. Para sugerir, should é o tamanho certo, e you have to try this é o exagero simpático dos americanos.
+? Por que I should study e I have to study são diferentes? || Should admite que talvez eu não estude. Have to diz que não há escolha, porque a prova é amanhã.
+? Por que Do I should call him? está errado? || Should já é auxiliar e vai sozinho para a frente: Should I call him? O do só ajuda quem não sabe se mover.
+! É conselho ou o esperado? Should e o verbo puro.
 
 # g034 | A2 | I have to
 refs: ess 34; bas 31; int 30
@@ -378,6 +440,25 @@ What did your grandparents have to do that you don't have to?
 ? [Corrija] Yesterday I must stay home. => Yesterday I had to stay home. | I had to stay home yesterday.
 ? [Faça a pergunta] They have to pay for the lesson. => Do they have to pay for the lesson?
 open: Compare two jobs or two schools you know: what people have to do, don't have to do and can't do. Which one is better, and why?
+
+~covers
+ess 34A, bas 31A | have to e has to + verbo: é necessário | t1 form w1 x2
+ess 34B, bas 31B | had to no passado | t4 w3
+ess 34C, bas 31C | perguntas e negativas com do, does e did; don't have to: não é preciso | t2 t3 form w2 w4
+ess 34D, bas 31D | must e have to; have to é o mais comum na fala | x1 q1
+
+~why
+Aqui o have mostra algo que está nas suas mãos para fazer. I have a form to sign virou, com o uso, I have to sign a form. A obrigação vem de fora: o horário, o chefe, o aluguel, o corpo que precisa dormir.
+
+Por ser um have comum, ele se comporta como like ou work. Ganha -s disfarçado (has to) e chama o do para perguntar e negar. Repare no que a negativa diz: você não tem essa tarefa. Está livre para fazer ou não.
+= I have to, she has to | é necessário, porque alguma coisa de fora obriga | É o "ter que" do português, e o to corresponde ao "que". | I {have to get up} at five. | Tenho que acordar às cinco. | Maya {has to sign} it first.
+= you don't have to | não é preciso, fica a seu critério | A negativa cancela a obrigação e deixa a porta aberta. | You {don't have to tip} here. | Não precisa dar gorjeta aqui. | She {doesn't have to work} on Sundays.
+= I had to | foi necessário no passado | Had to serve também como passado de must, que não tem um. | We {had to walk} home. | Tivemos que voltar a pé. | I {had to wait} for an hour.
+= do you have to...?, did you have to...? | pergunto se algo é ou foi necessário | O have aqui é verbo comum, então o do faz a pergunta. | {Do you have to wear} a uniform? | Você tem que usar uniforme? | Why {did they have to leave}?
+? Por que you don't have to smoke e you must not smoke são tão diferentes? || O not cai em lugares diferentes. Na primeira ele cancela a obrigação: ninguém exige que você fume. Na segunda ele recai sobre fumar: a obrigação é não fumar. Num posto de gasolina só a segunda salva a sua vida.
+? Por que She haves to está errado? || Have encolheu para has séculos atrás, e isso vale para todos os usos dele: she has a car, she has to go.
+? O que é gotta? || É o que a boca faz com I've got to. Tem o mesmo sentido de I have to e é a forma mais comum entre amigos: I gotta go. Escreva have to.
+! Alguma coisa obriga? Have to. Só deixou de ser obrigatório? Don't have to.
 
 # g035 | A1 | Would you like...? I'd like...
 refs: ess 35; bas 32
@@ -475,3 +556,21 @@ What would you like to learn before you turn thirty?
 ? [Corrija] Would you like drink something? => Would you like to drink something? | Would you like something to drink?
 ? She {would like|'d like} a room with a view. (like)
 open: You're at a hotel at midnight: there's no reservation, your friend is hungry and you'd both like many things. Talk to the front desk politely and solve everything.
+
+~covers
+ess 35A, bas 32A | Would you like...? para oferecer; Would you like to...? para convidar | t2 t3 form w2 w3
+ess 35B, bas 32B | I'd like, um "eu quero" educado | t1 w1
+ess 35C, bas 32C | would you like comparado com do you like | t4 x2 w4
+
+~why
+Would afasta a frase da realidade: é o "-ria" do português. I want a coffee põe o desejo na mesa. I'd like a coffee diz "eu gostaria, se for possível", e deixa espaço para a outra pessoa. Educação, em inglês, costuma ser isso: colocar distância.
+
+O like muda de sentido por causa disso. Sozinho ele fala de gosto. Com would ele vira vontade.
+= I'd like a coffee | peço algo para mim | O 'd é would encolhido. Na fala ele quase some, mas quem escuta nota a falta. | {I'd like} a table for two. | Queria uma mesa para dois. | {We'd like} to check in.
+= would you like some water? | ofereço uma coisa | Some, e não any, porque quem oferece espera um sim. | {Would you like} some help? | Você quer ajuda? | {Would you like} the window seat?
+= would you like to sit down? | convido para uma ação | Com uma coisa, nada no meio. Com uma ação, entra o to. | {Would you like to join} us? | Quer se juntar a nós? | {Would you like to try} it on?
+= do you like coffee? | pergunto pelo gosto da pessoa, em geral | Sem would, a pergunta não oferece nada. A resposta pode ser yes sem que ninguém queira café agora. | {Do you like} spicy food? | Você gosta de comida picante? | {Does she like} the snow?
+? Por que Do you like a coffee? soa estranho para oferecer? || Do you like fala de gosto em geral, e a coffee é um café só. As duas partes não combinam. Para oferecer, Would you like a coffee?
+? Por que não digo I'd like that you help me? || Depois de want e would like, o inglês não usa "que". Ele põe a pessoa e a ação com to: I'd like you to help me.
+? I want é grosseiro? || Entre amigos, não. Com um cliente, um garçom ou um chefe soa como criança pedindo. I'd like e Can I get...? resolvem os dois lados do balcão.
+! É uma vontade de agora, dita com educação? Would like.
