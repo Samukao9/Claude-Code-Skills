@@ -22,6 +22,15 @@ export function pageOf(book, text) {
 export const refPages = (book, ref) => (ref.unit ? book.units[ref.unit].p : ref.pages.map(p => pageOf(book, p)));
 export const chapterName = (book, c) => (c > (book.chapters ?? Infinity) ? 'apêndice' : `capítulo ${c}`);
 
+/** "ess 7B" is section B of unit 7 and "azar 1-1" is a chart: the page of the PDF, how far down it starts, and its name. */
+export function sectionAt(books, text) {
+  const [key, at] = text.split(' '), b = books[key];
+  const chart = b?.charts?.find(c => c[0] === at), [, n, letter] = /^(\d+)([A-Z])$/.exec(at) ?? [];
+  if (chart) return { book: key, page: chart[1], y: chart[2], name: `${b.short}, quadro ${at}` };
+  const unit = b?.units?.[n], y = unit?.s[letter.charCodeAt(0) - 65];
+  return y === undefined ? null : { book: key, page: unit.p[0], y, name: `${b.short}, ${at}` };
+}
+
 /** "página 3", "páginas 3 e 4", "páginas 3 a 7" */
 export const span = (a, z, name = p => p) => (a === z ? `página ${name(a)}` : `páginas ${name(a)} ${z - a > 1 ? 'a' : 'e'} ${name(z)}`);
 

@@ -7,6 +7,8 @@ import { diffWords } from '../core/check.js';
 import { judgePrompt, readJudge } from '../core/prompts.js';
 import { aiReady, askFor, explainAi } from '../ai.js';
 import { isWord } from '../data.js';
+import { sectionAt } from '../core/books.js';
+import { leaffall } from './art.js';
 
 const PRAISE = ['Certo', 'Isso mesmo', 'Perfeito', 'Boa'];
 const whyOf = a => a.q.why ?? a.why;
@@ -34,7 +36,8 @@ function context(a, env) {
   const c = a.ctx, out = [];
   if (c.idea) {
     const pt = more('Em português', h('p', { class: 'pt' }, c.idea.pt));
-    out.push(Object.assign(h('div', { class: 'idea' }, en(c.idea.en, 'p'), pt), { explain: () => { pt.open = true; } }));
+    const places = (c.idea.from ?? []).map(t => sectionAt(env.books, t)).filter(Boolean);
+    out.push(Object.assign(h('div', { class: 'idea' }, en(c.idea.en, 'p'), pt, places.length > 0 && h('div', { class: 'row small' }, h('span', { class: 'muted' }, 'No livro:'), places.map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => env.openBook(x.book, x.page, x.y) } }, x.name)))), { explain: () => { pt.open = true; } }));
   }
   if (c.clue) out.push(h('p', {}, h('span', { class: 'muted' }, 'A palavra quer dizer: '), en(c.clue)));
   if (c.text) out.push(readingBox(c.text, env));
@@ -199,7 +202,7 @@ export function question(a, env, { practice = false } = {}) {
       a.say && !noVoice() && h('div', { class: 'row' }, hear(a.say, { label: 'Ouvir a frase' })),
       a.say && speechNotes(a.say),
       a.after?.word && wordCard(a.after.word),
-      at.status === 'revealed' && q.k !== 'pick' && button('Tentar de novo sem olhar', { icon: 'again', on: () => { const again = question(a, env, { practice: true }); body.replaceWith(again); again.start?.(); } }),
+      h('div', { class: 'row' }, at.status === 'revealed' && q.k !== 'pick' && button('Tentar de novo sem olhar', { icon: 'again', on: () => { const again = question(a, env, { practice: true }); body.replaceWith(again); again.start?.(); } }), at.status === 'revealed' && env.openRoot && button('Por que é assim?', { icon: 'root', on: env.openRoot })),
     ];
   }
 
@@ -226,6 +229,7 @@ export function question(a, env, { practice = false } = {}) {
       feedback.replaceChildren(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],
         typo && fixList(last.typos.map(t => [t.got, t.want])), after()));
     } else feedback.replaceChildren(verdict('miss', q.k === 'pick' ? 'A resposta era a outra' : 'Esta ainda não saiu', after()));
+    if (evidence(at) === '1') leaffall(feedback.firstChild);
     close(evidence(at));
   }
 

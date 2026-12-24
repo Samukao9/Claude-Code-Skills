@@ -48,6 +48,17 @@ export function unitReport(state, unit) {
   });
 }
 
+/** The same step of every unit, added up. `share` is how much came out, counting help as part. */
+export function skillReport(state) {
+  return STEPS.map(({ key }) => {
+    const ev = Object.values(state.units).map(u => u.steps[key]?.ev ?? '').join('');
+    return { step: key, n: ev.length, share: ev ? Math.round((100 * [...ev].reduce((sum, c) => sum + WEIGHT[c], 0)) / ev.length) / 100 : 0 };
+  });
+}
+
+/** The pass of the mountain: one stamp for each stretch of the runs. */
+export const passOf = (state, segments) => segments.map(x => { const done = x.units.filter(id => state.closed.includes(id)).length; return { ...x, done, full: done === x.units.length }; });
+
 export function addError(state, { unit, mine, fix, natural, why, tag }) {
   const key = tag ?? fix.toLowerCase();
   const old = state.errors.find(e => e.tag === key);

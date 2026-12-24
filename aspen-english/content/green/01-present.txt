@@ -17,6 +17,9 @@ To make it negative, put "not" after "be". You can say "she isn't" or "she's not
 Use "be" for age, and with hungry, thirsty, cold, hot, afraid and right. || Em português você "tem" fome e "tem" 22 anos. Em inglês você "é" 22 e "está" faminto.
 ? [Diga em inglês] Ele tem 22 anos e está com fome. => He's 22 and he's hungry. | He's 22 and hungry. | He's 22 years old and he's hungry. | He's 22 years old and hungry. || Troque "tem" e "está com" pelo mesmo verbo. || Idade e fome usam be: He's 22, he's hungry.
 
+Three little words join "is" all the time: that's, there's, here's. || Quem está atrás do balcão usa os três o dia inteiro: Here's your key, That's very kind of you, There's Maya.
+? {Here's|Here is} your helmet. It's a medium. || É o que se diz ao entregar alguma coisa. || "Here's" entrega: Here's your key. "There's" aponta quem ou o que aparece: Look! There's Walt.
+
 ~form
 subject | affirmative | negative
 I | {I'm} late | {I'm not} late
@@ -96,6 +99,26 @@ Look around you. Describe three things and say what is wrong with each one.
 ? [Diga em inglês] Estou com sede e com medo daquela pista. => I'm thirsty, and I'm afraid of that slope. | I'm thirsty and afraid of that slope. | I'm thirsty and I'm scared of that slope. | I'm thirsty and scared of that slope. | I'm thirsty, and I'm afraid of that run.
 ? [Corrija] My roommate have 30 years and is from Chile. => My roommate is 30 and is from Chile. | My roommate is 30 years old and is from Chile. | My roommate is 30, and he's from Chile. | My roommate is 30, and she's from Chile. | My roommate is 30 years old, and he's from Chile. | My roommate is 30 years old, and she's from Chile.
 open: Your landlady calls. Say who you are and where you are, and explain two things that are wrong with the apartment.
+
+~covers
+ess 1A, bas 1A | apresentar-se com am, is e are | t1 say talk read
+ess 1B, bas 1B | afirmativa, negativa e contrações; idade, clima e horas; interested in, afraid of | t2 t3 t4 form words
+ess 1C, bas 1C | that's, there's, here's | t5
+
+~why
+Be é o verbo que liga uma pessoa ou coisa a uma informação sobre ela: quem é, como está, onde está, quantos anos tem. Funciona como um sinal de igual: Rafael = cold, I = from Recife. Por isso um verbo só cobre o que o português divide entre "ser" e "estar". O inglês não marca se a informação é permanente ou passageira; quem mostra isso é o resto da frase.
+
+Já a escolha entre am, is e are não muda o sentido. Ela depende só do sujeito, como "sou", "é" e "são". Os outros verbos do inglês perderam quase todas essas terminações com o tempo. O be, de tanto ser usado, guardou as dele.
+= am | o sujeito é I | Am existe só para I. Nenhuma outra palavra pede am, então ver I já resolve a escolha. | {I'm} ready. | Estou pronto. | {I'm} from Recife, and this is my first winter.
+= is | o sujeito é uma pessoa ou coisa só, que dá para trocar por he, she ou it | A troca é o teste: my boss vira she, the door vira it. Se a troca funciona, a forma é is. | My boss {is} funny. | Minha chefe é engraçada. | The lift {is} closed because of the wind.
+= are | o sujeito é you, ou então mais de um | Se dá para trocar por we ou they, é are. You entra aqui mesmo quando é uma pessoa só. | The gloves {are} wet. | As luvas estão molhadas. | Maya and Dev {are} in the back room.
+= it's | a frase fala de clima, hora ou distância e ninguém faz nada | Toda frase inglesa precisa de alguém na cadeira do sujeito. Quando não há ninguém, o it senta ali só para ocupar o lugar. Ele não significa nada e não se traduz. | {It's} late. | Está tarde. | {It's} two miles to the next town.
+= isn't, aren't, I'm not | quero negar | O be se nega sozinho: basta pôr not depois dele. O don't fica para os outros verbos. | The shop {isn't} open yet. | A loja ainda não está aberta. | We {aren't} busy on Mondays.
+? Por que I'm hungry, e não I have hunger? || O português trata fome, sede, frio, medo e idade como coisas que a gente tem. O inglês trata como o estado em que a pessoa está, com um adjetivo: hungry, thirsty, cold, afraid, 22 years old. Estado pede be.
+? Por que you leva are até para uma pessoa só? || You era o plural, como "vocês". Para uma pessoa se dizia thou. O plural virou forma de respeito, tomou o lugar de thou e trouxe o verbo dele junto. "Você", que leva o verbo de "ele", tem uma história parecida.
+? Por que quase sempre I'm, e tão pouco I am? || Na fala, o peso vai para a informação e o be encolhe até grudar no sujeito. I am inteiro soa enfático, como quem insiste. No fim da frase não há contração, porque ali o verbo carrega a resposta: Yes, I am.
+? Por que não existe I amn't? || O m e o n juntos são difíceis de dizer, e o inglês padrão resolveu contraindo do outro lado: I'm not. As outras pessoas têm as duas opções, he isn't e he's not, com o mesmo sentido.
+! Quem é o sujeito: I, um só, ou you e mais de um?
 
 # g002 | A1 | Questions with be
 refs: ess 2; bas 2

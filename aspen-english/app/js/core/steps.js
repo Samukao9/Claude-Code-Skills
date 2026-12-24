@@ -271,6 +271,10 @@ export function buildStep(u, step, env) {
   return BUILD[step](u, x => `${u.id}:${step}:${x}`, env).map(a => ({ step, unit: u.id, ...a }));
 }
 
+/** A question that belongs to no unit, for the drills of the guide. */
+export const loose = (id, q, extra) => question(id, q, extra);
+export { shuffle, causesOf };
+
 /** Questions written on the spot, as activities of this unit. */
 export const fromQuestions = (u, qs, tag) => qs.map((q, i) => ({ step: 'grammar', unit: u.id, ...question(`${u.id}:${tag}:${i}`, q, { say: spoken(q), ...(q.lang && { stemLang: q.lang }) }) }));
 

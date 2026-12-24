@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates, pending, dropPending, write } from '../app/js/core/progress.js';
+import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates, pending, dropPending, write, skillReport, passOf } from '../app/js/core/progress.js';
 
 const INDEX = { g001: { id: 'g001', n: 1, title: 'am, is, are', book: 'Essential, unidade 1, PDF p. 9 e 10' }, g002: { id: 'g002', n: 2, title: 'Questions with be' } };
 const answer = (s, id, code, extra = {}) => record(s, { unit: 'g001', step: 'grammar', id, code, ...extra });
@@ -146,4 +146,18 @@ test('what the learner takes away stays away, whichever device sees it next', ()
   }
   const again = answer(phone, 'say1', 'k', { why: 'sem microfone' });
   assert.equal(pending(again).length, 1, 'skipping it once more brings it back');
+});
+
+test('skills add up the same step of every unit', () => {
+  let s = newState();
+  for (const [unit, step, code] of [['g001', 'listening', '1'], ['g001', 'listening', '1'], ['g002', 'listening', '0'], ['g002', 'listening', '2'], ['g001', 'writing', 's']]) s = record(s, { unit, step, id: null, code });
+  const of = k => skillReport(s).find(x => x.step === k);
+  assert.deepEqual(of('listening'), { step: 'listening', n: 4, share: 0.65 });
+  assert.deepEqual(of('writing'), { step: 'writing', n: 1, share: 0.8 });
+  assert.deepEqual(of('final'), { step: 'final', n: 0, share: 0 });
+});
+
+test('the pass has one stamp for each stretch, and it is full when all its units are closed', () => {
+  const s = { ...newState(), closed: ['g001', 'g002', 'b001'] };
+  assert.deepEqual(passOf(s, [{ key: 'green-01', run: 'green', units: ['g001', 'g002'] }, { key: 'blue-01', run: 'blue', units: ['b001', 'b002'] }]).map(x => [x.key, x.done, x.full]), [['green-01', 2, true], ['blue-01', 1, false]]);
 });

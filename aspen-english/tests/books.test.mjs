@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { printed, pageOf, refPages, span, whereIn, imagesOf } from '../app/js/core/books.js';
+import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
 const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }, { from: 482, offset: 481, prefix: 'AK' }, { from: 559, offset: 567 }] };
@@ -60,4 +60,12 @@ test('images for checking stay about a page tall and within the limit', () => {
   assert.deepEqual(imagesOf([half(1), half(2), full(3)], 5).map(g => g.length), [2, 1]);
   assert.deepEqual(imagesOf([full(1), full(2), full(3)], 5).map(g => g.length), [1, 1, 1]);
   assert.deepEqual(imagesOf([full(1), full(2), full(3)], 2).map(g => g.length), [1, 2]);
+});
+
+test('the name of a section leads to its place on the page', () => {
+  const books = { ess: { short: 'Essential', offset: -1, pages: 299, units: { 7: { p: [21, 22], ex: [], s: [0.1, 0.4] } } }, azar: { short: 'Azar', offset: 14, pages: 567, charts: [['1-1', 16, 0.547], ['A-5', 457, 0.1]] } };
+  assert.deepEqual(sectionAt(books, 'ess 7B'), { book: 'ess', page: 21, y: 0.4, name: 'Essential, 7B' });
+  assert.deepEqual(sectionAt(books, 'azar A-5'), { book: 'azar', page: 457, y: 0.1, name: 'Azar, quadro A-5' });
+  assert.equal(sectionAt(books, 'ess 7C'), null);
+  assert.equal(sectionAt(books, 'bas 7A'), null);
 });

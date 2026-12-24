@@ -45,7 +45,7 @@ function parseMark(s) {
   if (at.some(x => !Number.isFinite(x) || Math.abs(x) > 6)) return null;
   return { k, ...(k === 'dots' ? { at } : { ...(n > 0 && { a: at[0] }), ...(n > 1 && { b: at[1] }) }), ...(text && { text }) };
 }
-function parseDrawing(s) {
+export function parseDrawing(s) {
   const [cap, items] = s.split(' :: ').map(clean);
   const marks = parts(items ?? '', ';').map(parseMark);
   return marks.length && marks.every(Boolean) ? { cap, items: marks } : null;

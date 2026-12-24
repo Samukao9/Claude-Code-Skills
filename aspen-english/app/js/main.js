@@ -1,9 +1,14 @@
 // Boot, navigation and what every screen shares.
 import { h, icon, button, dialog, toast } from './ui/dom.js';
 import { mapScreen } from './ui/map.js';
-import { lessonScreen, command, forget, redoPending, flushDrafts, nowDoing, writing } from './ui/lesson.js';
+import { lessonScreen, command, forget, redoPending, practise, flushDrafts, nowDoing, writing } from './ui/lesson.js';
 import { progressScreen, notebookScreen, settingsScreen, finishDialog, pasteDialog } from './ui/pages.js';
+import { guideScreen } from './ui/guide.js';
+import { openFinder } from './ui/finder.js';
+import { listenKeys } from './ui/keys.js';
 import { closeSide } from './ui/side.js';
+import { s, symbols, tree, SKY } from './ui/art.js';
+import { applyLook, isDark, onLook } from './ui/look.js';
 import { COMMANDS, place, stepStatus } from './core/session.js';
 import { STEPS } from './core/plan.js';
 import { mergeStates } from './core/progress.js';
@@ -14,7 +19,7 @@ import { initVoice, prefs, stop } from './voice.js';
 import { restoreBooks } from './book.js';
 import { remoteStore, onClaude } from './platform.js';
 
-const PAGES = [['mapa', 'Mapa', 'map'], ['aula', 'Aula', 'lesson'], ['progresso', 'Progresso', 'chart'], ['caderno', 'Caderno', 'notebook'], ['ajustes', 'Ajustes', 'tune']];
+const PAGES = [['mapa', 'Mapa', 'map'], ['aula', 'Aula', 'lesson'], ['guia', 'Guia', 'guide'], ['caderno', 'Caderno', 'notebook'], ['progresso', 'Progresso', 'chart'], ['ajustes', 'Ajustes', 'tune']];
 const TOLD = {
   CONTINUAR: 'Retomar do ponto em que parei', APROFUNDAR: 'Mais exemplos e prática deste assunto', REVISAR: 'Trabalhar as dificuldades acumuladas',
   SPEAKING: 'Simular uma conversa desta unidade', LISTENING: 'Ouvir e responder', SHADOWING: 'Imitar a fala em blocos',
@@ -26,9 +31,10 @@ const store = createStore({ storage: box, bring: read => catchUp(read) });
 const app = { store, index: null, sounds: {}, books: {}, learner: {} };
 let remote = null, linked = null, at = '';
 
-const route = () => { const r = location.hash.slice(1); return PAGES.some(p => p[0] === r) ? r : 'mapa'; };
+/** "#guia/tempos" is the page "guia" with the path ["tempos"]. */
+const route = () => { const [r, ...path] = location.hash.slice(1).split('/').map(decodeURIComponent); return PAGES.some(p => p[0] === r) ? { r, path } : { r: 'mapa', path: [] }; };
 /** Draws at once, so that whoever asked can go on from there. */
-const goTo = r => { if (route() !== r) location.hash = r; draw(); };
+const goTo = r => { if (location.hash.slice(1) !== r) location.hash = r; draw(); };
 
 /** Without arguments, resumes. With a unit, moves the point there. With a command, runs it in the lesson. */
 async function study(what, step) {
@@ -41,7 +47,15 @@ async function study(what, step) {
   goTo('aula');
 }
 const paste = () => pasteDialog(app, () => { forget(); draw(); });
-const actions = { study, paste, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile };
+/** Practice that a page asks for. It ends with a way back to that page. */
+async function practice(name, make) {
+  const back = location.hash;
+  goTo('aula');
+  await lessonReady;
+  await practise(name, make, { back });
+}
+const setPrefs = change => { store.update(x => ({ ...x, prefs: { ...x.prefs, ...change } })); applyLook(store.get().prefs); };
+const actions = { study, paste, setPrefs, practise: practice, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile };
 
 function saveProfile(p) {
   app.learner = p;
@@ -62,20 +76,32 @@ async function onCommand(name) {
 
 let lessonReady = Promise.resolve();
 function draw() {
-  const r = route(), main = $('main');
+  const { r, path } = route(), main = $('main'), here = [r, ...path].join('/');
   flushDrafts();
   stop();
   closeSide();
   document.body.classList.toggle('in-lesson', r === 'aula');
-  document.documentElement.dataset.run = app.index.byId[place(store.get(), app.index.units).unit].run;
-  $('nav').replaceChildren(...PAGES.map(([key, name, i]) => h('a', { href: `#${key}`, 'aria-current': key === r ? 'page' : null, data: ['mapa', 'progresso'].includes(key) ? { keep: '1' } : {} }, icon(i), h('span', {}, name))));
+  const { run } = app.index.byId[place(store.get(), app.index.units).unit];
+  Object.assign(document.documentElement.dataset, { run, sky: SKY[run] });
+  $('nav').replaceChildren(...PAGES.filter(p => p[0] !== 'ajustes').map(([key, name, i]) => h('a', { href: `#${key}`, 'aria-current': key === r ? 'page' : null }, icon(i), h('span', {}, name))));
+  $('tools').lastChild.setAttribute('aria-current', r === 'ajustes' ? 'page' : 'false');
   if (r === 'aula') { const { el, ready } = lessonScreen(app, { onCommand }); lessonReady = ready; main.replaceChildren(el); }
-  else main.replaceChildren({ mapa: mapScreen, progresso: progressScreen, caderno: notebookScreen, ajustes: settingsScreen }[r](app, actions));
-  if (r !== 'aula') document.title = `${PAGES.find(p => p[0] === r)[1]} | Aspen: inglês do A1 ao C2`;
-  if (r !== at) { scrollTo({ top: 0 }); if (at) main.focus({ preventScroll: true }); }
-  at = r;
+  else main.replaceChildren({ mapa: mapScreen, guia: guideScreen, progresso: progressScreen, caderno: notebookScreen, ajustes: settingsScreen }[r](app, actions, path));
+  if (r !== 'aula') document.title = `${main.querySelector('.page h1')?.textContent ?? PAGES.find(p => p[0] === r)[1]} | Aspen: inglês do A1 ao C2`;
+  if (here !== at) { scrollTo({ top: 0 }); if (at) main.focus({ preventScroll: true }); }
+  at = here;
 }
 
+/** The parts of the page around the screens. */
+function drawFrame() {
+  document.body.prepend(symbols());
+  $('brand').prepend(s('svg', { viewBox: '-15 -46 30 48', 'aria-hidden': 'true' }, tree('gold-1', 0, 1, 46)));
+  const look = button('', { label: '', on: () => setPrefs({ look: isDark() ? 'light' : 'dark' }) });
+  const paint = () => { look.replaceChildren(icon(isDark() ? 'sun' : 'moon')); look.setAttribute('aria-label', isDark() ? 'Mudar para o modo claro' : 'Mudar para o modo escuro'); look.title = look.getAttribute('aria-label'); };
+  paint();
+  onLook(paint);
+  $('tools').replaceChildren(button('', { icon: 'search', label: 'Buscar no curso', title: 'Buscar no curso (tecla /)', on: openFinder }), look, h('a', { class: 'btn', href: '#ajustes', 'aria-label': 'Ajustes', title: 'Ajustes' }, icon('tune')));
+}
 const SYNC = { local: 'Salvo neste aparelho', syncing: 'Sincronizando', synced: 'Salvo e sincronizado', offline: 'Salvo neste aparelho, sem sincronizar' };
 function drawSync() {
   const lost = !store.local && !['synced', 'syncing'].includes(store.status());
@@ -91,7 +117,7 @@ async function catchUp(bring) {
   await bring();
   if (!at || JSON.stringify(store.get().pos) === pos) return;
   flushDrafts();
-  const inLesson = route() === 'aula';
+  const inLesson = route().r === 'aula';
   if (inLesson && (store.deeds !== deeds || writing())) { toast('Chegou o progresso de outro aparelho. Você continua onde está.'); return; }
   forget();
   if (inLesson || !typing()) draw();
@@ -111,10 +137,18 @@ async function connect() {
 const PATIENCE = 3000;
 
 async function start(data) {
-  if (data?.state) store.update(s => mergeStates(s, data.state), { quiet: true });
+  if (data?.state) store.update(x => mergeStates(x, data.state), { quiet: true });
   try { app.learner = JSON.parse(box?.getItem('teresa:profile') ?? '{}') ?? {}; } catch { app.learner = {}; }
-  const tune = s => { prefs.rate = s.prefs?.rate ?? 1; };
+  let worn = '';
+  /** The voice and the look follow what the learner chose, here or on another device. */
+  const tune = x => {
+    prefs.rate = x.prefs?.rate ?? 1;
+    const now = JSON.stringify([x.prefs?.look, x.prefs?.size]);
+    if (x.prefs && now !== worn) { worn = now; applyLook(x.prefs); }
+  };
   tune(store.get());
+  drawFrame();
+  listenKeys();
   const isNew = !store.get().pos;
   linked ??= connect();
   try {
@@ -126,8 +160,8 @@ async function start(data) {
   if (isNew && onClaude()) await Promise.race([linked.catch(() => {}), new Promise(ok => setTimeout(ok, PATIENCE))]);
   draw();
   drawSync();
-  store.subscribe(s => { drawSync(); tune(s); });
-  addEventListener('hashchange', () => { if (route() !== at) draw(); });
+  store.subscribe(x => { drawSync(); tune(x); });
+  addEventListener('hashchange', () => { const { r, path } = route(); if ([r, ...path].join('/') !== at) draw(); });
   $('skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
   addEventListener('pagehide', () => { flushDrafts(); store.flush(); });
   addEventListener('online', () => catchUp(() => store.sync()));

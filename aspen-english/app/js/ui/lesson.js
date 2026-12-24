@@ -5,23 +5,26 @@ import { question } from './question.js';
 import { open, role } from './open.js';
 import { say, pair, shadow, readaloud, transcript, info } from './sound.js';
 import { book } from './bookstep.js';
-import { openBook, openChat } from './side.js';
+import { openBook, openChat, openRoot } from './side.js';
+import { rootView } from './root.js';
+import { horizon, SKY } from './art.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
 import { showWord, closeWord } from './word.js';
 import { STEPS, stepOf, stepIndex } from '../core/plan.js';
 import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/steps.js';
 import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
 import { record, addError, settleError, owe, dropPending, write } from '../core/progress.js';
-import { whereIn } from '../core/books.js';
+import { whereIn, refPages } from '../core/books.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
 import { loadUnit } from '../data.js';
 import { stop } from '../voice.js';
 
-const RENDER = { question, open, role, say, pair, shadow, readaloud, transcript, info, book };
-const ORIGIN = { aspen: 'da Aspen', livro: 'do livro' };
+const root = (a, env) => { env.enable('Entendi a lógica'); return rootView(env.unit.why); };
+const RENDER = { question, open, role, say, pair, shadow, readaloud, transcript, info, book, root };
+const ORIGIN = { aspen: ['leaf', 'da Aspen'], livro: ['book', 'do livro'] };
 
-let app = null, run = null, frame = null, stage = null, rail = null, head = null;
+let app = null, run = null, frame = null, stage = null, rail = null, head = null, strip = null, pocket = null;
 /** Goes up whenever something else takes the stage: what was still loading for an earlier request is dropped. */
 let turn = 0;
 /** When what is on the stage got there. */
@@ -100,11 +103,17 @@ export const redoPending = p => load(() => bringUnit(p.unit, p.step), ({ unit, e
   show();
 });
 
-function startExtra(name, again, acts) {
+function startExtra(name, again, acts, back) {
   if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
-  run = { kind: 'extra', name, again, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
+  run = { kind: 'extra', name, again, back, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
   show();
 }
+
+/** Practice asked for on another page. `make(round)` brings the activities, and each new block is another round. */
+export function practise(name, make, { back, round = (get().clock % 997) + 1 } = {}) {
+  return load(() => make(round), acts => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, back));
+}
+const wayBack = () => run.back && h('a', { class: 'btn', href: run.back }, icon('back'), run.back.startsWith('#guia') ? 'Voltar para o guia' : 'Voltar para o caderno');
 
 function describe(a) {
   const q = a.q;
@@ -115,7 +124,9 @@ const where = () => ({ unit: run.unit, step: stepOf(run.step).en, activity: run.
 
 /** What the lesson offers to one activity. It keeps its own unit and step, even if an answer arrives after the learner left. */
 function envOf(a, foot) {
-  const { unit, kind } = run, at = { unit: unit.id, step: a.step ?? run.step };
+  // In a practice, an answer counts in the unit that taught it.
+  const { unit, kind } = run, home = kind === 'extra' && a.unit ? a.unit : unit.id, at = { unit: home, step: a.step ?? run.step };
+  const away = home !== unit.id && app.index.byId[home];
   let counted = false, left = false, owed = run.owed?.act === a.id ? run.owed.id : null;
   leaving.push(() => { left = true; });
   const extra = (code, id = null) => update(s => record(s, { ...at, id, code, mem: a.mem }));
@@ -137,7 +148,7 @@ function envOf(a, foot) {
     },
     enable: label => foot.enable(label, false, () => count('-')),
     extra: code => extra(code),
-    miss: e => update(s => addError(s, { unit: unit.id, ...e })),
+    miss: e => update(s => addError(s, { unit: home, ...e })),
     settle: (tag, ok) => update(s => settleError(s, tag, ok)),
     /** The latest words of the lesson, for the register. */
     learn: w => update(s => ({ ...s, words: [...s.words.filter(x => x !== w), w].slice(-60) })),
@@ -151,13 +162,16 @@ function envOf(a, foot) {
     /** To cancel a request: a button can do it, and leaving the activity does. */
     stopper() { const c = new AbortController(); this.onLeave(() => c.abort()); return c; },
     siblings: x => run.acts.filter(y => y.ctx?.n === x.ctx.n && y.ctx.book === x.ctx.book),
-    openBook: (key, page) => openBook(app.books, key, page),
+    openBook: (key, page, y) => openBook(app.books, key, page, y),
+    openRoot: away ? () => loadUnit(home).then(openRoot, () => toast('Esta parte não carregou. Verifique a conexão.')) : home === unit.id && unit.why && (() => openRoot(unit)),
     word: (word, event, context) => showWord(word, event, context, { onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openChat(where, text) }),
   };
 }
 
 function settle() {
   arrived = performance.now();
+  // Practice about something else: the tip and the steps of this unit step back.
+  frame.classList.toggle('elsewhere', run.kind === 'extra' && !!run.back);
   drawHead();
   drawRail();
   if (frame.isConnected) scrollTo({ top: 0 });
@@ -192,9 +206,9 @@ function show() {
   const first = run.kind === 'step' && run.step === 'grammar' && run.i === 0;
   stage.replaceChildren(...[
     run.detour && detourStrip(),
-    first && h('div', { class: 'opening' }, [['O que você vai conseguir', run.unit.goal], ['A cena', run.unit.scene]].map(([name, text]) => h('div', {}, h('p', { class: 'small muted' }, name), en(text, 'p')))),
-    h('div', { class: 'act' },
-      h('div', { class: 'act-head' }, title, h('span', { class: 'origin' }, `${ORIGIN[a.origin]}, ${run.i + 1} de ${run.acts.length}`)),
+    first && h('div', { class: 'opening' }, [['flag', 'O que você vai conseguir', run.unit.goal], ['talk', 'A cena', run.unit.scene]].map(([i, name, text]) => h('div', {}, h('p', { class: 'small muted' }, icon(i), name), en(text, 'p')))),
+    h('div', { class: 'act' }, h('div', { class: 'along', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * (run.i + 1)) / run.acts.length}%` })),
+      h('div', { class: 'act-head' }, title, h('span', { class: 'origin' }, icon(ORIGIN[a.origin][0]), `${ORIGIN[a.origin][1]}, ${run.i + 1} de ${run.acts.length}`)),
       a.kind === 'book' && bookChoice(), body,
       h('div', { class: 'row foot' }, next, skip, run.i > 0 && button('Voltar uma', { icon: 'back', kind: 'quiet', on: () => go(-1) }))),
   ].filter(Boolean));
@@ -211,7 +225,7 @@ function bookChoice() {
   return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Livro desta etapa' }, keys.map(k => h('button', { type: 'button', 'aria-pressed': String(k === now), on: { click: () => { update(s => ({ ...s, prefs: { ...s.prefs, book: k } })); openStep(run.unit.id, 'book', { detour: run.detour }); } } }, app.books[k].short)));
 }
 
-const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), button('Voltar para a aula', { on: resume }));
+const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), h('div', { class: 'row' }, wayBack(), button('Voltar para a aula', { on: resume })));
 
 function go(by) {
   run.i += by;
@@ -240,7 +254,7 @@ function paint(node) {
 }
 
 const showExtraEnd = () => paint(h('div', { class: 'act' }, h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, `${run.name}: fim deste bloco`)), h('p', {}, 'O que não saiu de primeira volta em outra forma nas próximas revisões.'),
-  h('div', { class: 'row' }, button('Voltar para a aula', { kind: 'main', on: resume }), button('Mais um bloco', { icon: 'again', on: run.again }))));
+  h('div', { class: 'row' }, button('Voltar para a aula', { kind: 'main', on: resume }), button('Mais um bloco', { icon: 'again', on: run.again }), wayBack())));
 
 function showUnitEnd() {
   const { units } = app.index, unit = run.unit, next = units[units.findIndex(u => u.id === unit.id) + 1];
@@ -289,13 +303,27 @@ export async function command(name) {
   if (run) await COMMAND[name]();
 }
 
+/** The three things a doubt may need, always one touch away. */
+function unitTools() {
+  const { unit } = run, ref = unit.refs.find(r => r.book === get().prefs?.book && app.books[r.book]) ?? unit.refs.find(r => app.books[r.book]);
+  return [unit.why && button('A raiz', { icon: 'root', on: () => openRoot(unit) }),
+    ref && button('Abrir o livro', { icon: 'book', on: () => openBook(app.books, ref.book, refPages(app.books[ref.book], ref)[0]) }),
+    button('Perguntar', { icon: 'chat', on: () => openChat(where) })].filter(Boolean);
+}
+
 function drawHead() {
   const u = app.index.byId[run.unit.id];
   const refs = run.unit.refs.filter(r => app.books[r.book]);
   const books = [...new Set(refs.map(r => r.book))].map(k => [app.books[k], refs.filter(r => r.book === k)]);
+  if (strip.dataset.unit !== u.id) {
+    Object.assign(strip.dataset, { unit: u.id, sky: SKY[u.run] });
+    strip.replaceChildren(horizon({ sky: SKY[u.run], seed: u.n + 3, h: 150 }));
+  }
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
-    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, at]) => `${b.short}, ${whereIn(b, at)} (${whereIn(b, at, p => p).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`));
+    h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, at]) => `${b.short}, ${whereIn(b, at)} (${whereIn(b, at, p => p).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`),
+    h('div', { class: 'unit-tools' }, unitTools()));
+  pocket.replaceChildren(...[run.unit.why && h('div', { class: 'wood' }, h('p', {}, 'Na hora de falar, pergunte'), h('p', {}, run.unit.why.tip)), ...unitTools()].filter(Boolean));
   if (!frame.isConnected) return;
   document.documentElement.dataset.run = u.run;
   document.title = `${run.unit.title} | Aspen`;
@@ -327,11 +355,13 @@ function commandBar(onCommand) {
 export function lessonScreen(theApp, { onCommand }) {
   app = theApp;
   if (!frame) {
+    strip = h('div', { class: 'strip' });
+    pocket = h('aside', { class: 'pocket', 'aria-label': 'À mão nesta unidade' });
     head = h('header', { class: 'lesson-head' });
     rail = h('details', { class: 'rail' });
     stage = h('div', { class: 'stage' });
     stage.addEventListener('click', e => { if (stray(e)) { e.preventDefault(); e.stopPropagation(); } }, { capture: true });
-    frame = h('div', {}, h('div', { class: 'lesson' }, head, rail, stage), commandBar(onCommand));
+    frame = h('div', {}, h('div', { class: 'lesson' }, strip, head, rail, stage, pocket), commandBar(onCommand));
   }
   return { el: frame, ready: run ? Promise.resolve().then(() => { drawHead(); drawRail(); }) : resume() };
 }

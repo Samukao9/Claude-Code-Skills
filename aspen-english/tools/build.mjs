@@ -4,9 +4,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
-import { validateUnit, collectWords, checkBooks } from './validate.mjs';
+import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
 import { pronounce, oneStress, parsePronunciation, parseSounds } from './pron.mjs';
+import { parseVerbs, parsePlaces, parseTenses, parseTopics } from './lists.mjs';
 import { toEntry } from '../app/js/core/phonetics.js';
+import { bare } from '../app/js/core/markup.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const content = path.join(root, 'content'), out = path.join(root, 'app', 'data');
@@ -53,12 +55,24 @@ for (const s of Object.values(sounds)) {
   const ipa = w => w.split(' ').map(x => toEntry([].concat(pron[x.toLowerCase()])[0]).ipa).join(' ');
   for (const [a, b] of s.pairs ?? []) if (ipa(a).replace(/[ˈˌ]/g, '') === ipa(b).replace(/[ˈˌ]/g, '')) errors.push(`sound ${s.id}: "${a}" and "${b}" sound the same`);
 }
+// The guide: verbs, places, tenses, and every unit under a subject.
+const ids = units.map(u => u.id), { groups: verbs, errors: e1 } = parseVerbs(read('verbs.txt')), { places, errors: e2 } = parsePlaces(read('places.txt')), { tenses, errors: e3 } = parseTenses(read('tenses.txt'), ids), { topics, errors: e4 } = parseTopics(read('topics.txt'), ids);
+errors.push(...e1, ...e2, ...e3, ...e4);
+for (const v of verbs.flatMap(g => g.verbs)) for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
+for (const t of [...places.map(p => bare(p.ex)), ...Object.values(tenses).flatMap(t => t.ex.map(e => e.en))]) for (const w of t.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, 'the guide');
+
 // In the order the learner meets them.
 const books = Object.fromEntries([...new Set(units.flatMap(u => u.refs.map(r => r.book)))].filter(k => fs.existsSync(path.join(content, 'books', `${k}.json`))).map(k => [k, JSON.parse(read(`books/${k}.json`))]));
 const { errors: wrong, loose } = checkBooks(units, books);
 errors.push(...wrong);
 // The last level goes beyond the books, so by then nothing in them may be left out.
 if (loose.length && units.some(u => u.run === 'double')) errors.push(`parts of the books in no unit: ${loose.join(', ')}`);
+
+// Every section of the books needs an activity that teaches it, and every unit its reasons.
+const owned = checkCovers(units, books), noWhy = units.filter(u => !u.why).map(u => u.id), strict = process.argv.includes('--strict');
+errors.push(...owned.errors);
+if (strict && owned.loose.length) errors.push(`${owned.loose.length} sections of the books taught in no activity: ${owned.loose.join(', ')}`);
+if (strict && noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(' ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -78,6 +92,19 @@ write('index.json', rows([
 ]));
 write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}:${JSON.stringify(pron[w])}`).join(',\n')}\n}\n`);
 write('sounds.json', rows(Object.values(sounds)));
+write('guide.json', `${JSON.stringify({ verbs, places, tenses, topics })}\n`);
+write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
+write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
+write('find.json', rows([
+  ...units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
+  ...units.flatMap(u => (u.why?.asks ?? []).map((a, i) => ({ k: 'ask', at: u.id, i, t: a.q }))),
+  ...units.flatMap(u => (u.why?.uses ?? []).map((x, i) => ({ k: 'use', at: u.id, i, t: x.form, s: x.when }))),
+  ...units.flatMap(u => u.words.map(w => ({ k: 'word', at: u.id, t: w.w, s: w.pt }))),
+  ...verbs.flatMap(g => g.verbs.map(v => ({ k: 'verb', at: v.b, t: `${v.b}, ${v.p}, ${v.pp}`, s: v.pt }))),
+  ...Object.entries(tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
+  ...Object.values(sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
+  ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
+]));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}`);
+console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB, search ${kb('find.json')} KB, guide ${kb('guide.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}${noWhy.length ? `; ${noWhy.length} units still without ~why` : ''}${owned.loose.length ? `; ${owned.loose.length} sections of the books still in no ~covers` : ''}`);

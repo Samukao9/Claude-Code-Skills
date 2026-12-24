@@ -1,6 +1,7 @@
 // The pane beside the lesson: a question to Aspen, or a page of the book.
 import { h, icon, button, textbox, coarse, toast } from './dom.js';
-import { copyForClaude } from './parts.js';
+import { en, copyForClaude } from './parts.js';
+import { rootView } from './root.js';
 import { dropzone, sheet } from './bookstep.js';
 import { isOpen } from '../book.js';
 import { printed, pageOf } from '../core/books.js';
@@ -36,10 +37,13 @@ export function closeSide() {
   back = null;
 }
 
-/** Any page of an open book. */
-export function openBook(books, key, page) {
+/** Why the forms of a unit are the way they are. */
+export const openRoot = unit => openPane('A raiz', null, h('div', { class: 'side-body' }, en(unit.title, 'p', 'stem'), rootView(unit.why)));
+
+/** Any page of an open book. `y` is how far down the page to begin, from 0 to 1. */
+export function openBook(books, key, page, y) {
   const b = books[key];
-  if (!isOpen(key)) { openPane(b.name, null, h('div', { class: 'side-body' }, dropzone(books, { only: key }))); return; }
+  if (!isOpen(key)) { openPane(b.name, null, h('div', { class: 'side-body' }, dropzone(books, { only: key, onOpen: () => openBook(books, key, page, y) }))); return; }
   const view = h('div', { class: 'side-body' });
   const input = h('input', { class: 'field pageno', type: 'text', inputmode: b.shift?.some(s => s.prefix) ? 'text' : 'numeric', placeholder: 'sem nº', 'aria-label': 'Página do livro', on: { change: () => {
     const typed = input.value.trim(), p = pageOf(b, typed);
@@ -50,7 +54,9 @@ export function openBook(books, key, page) {
     page = Math.max(1, Math.min(b.pages, p || 1));
     input.value = printed(b, page);
     const jumps = (b.sections ?? []).map(s => button(s.name, { kind: 'quiet', on: () => go(s.from) }));
-    view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${printed(b, page)} do ${b.name}`), h('div', { class: 'row' }, jumps));
+    const spot = y;
+    y = undefined; // only the page that was asked for has a place to show
+    view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${printed(b, page)} do ${b.name}`, { spot, onDraw: c => { if (spot) view.scrollTop = c.clientHeight * spot - 24; } }), h('div', { class: 'row' }, jumps));
     view.scrollTop = 0;
   };
   openPane(b.name, h('div', { class: 'row pager' }, button('', { icon: 'back', kind: 'quiet', label: 'Página anterior', on: () => go(page - 1) }), input, button('', { icon: 'next', kind: 'quiet', label: 'Próxima página', on: () => go(page + 1) })), view);

@@ -47,6 +47,9 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
   window.claude = { use: async name => kinds[name] ?? null };
 };
 
+/** Every kind of page of the guide. */
+const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
+
 async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
   const browser = await chromium.launch();
@@ -76,7 +79,7 @@ async function run() {
     const unit = await data.loadUnit(id);
     const env = { sounds: await data.loadSounds(), books: await data.loadBooks(), units: {}, review: [], errors: [], mine: {} };
     const a = step === 'review' ? null : buildStep(unit, step, env)[i - 1];
-    return { step, id, i: +i, n: +n, kind: a?.kind, q: a?.q, options: a?.q?.options && optionsOf(a), answer: a?.q && solutionOf(a.q), label: document.querySelector('.act-head h2').textContent };
+    return { step, id, i: +i, n: +n, kind: a?.kind, answerLang: a?.answerLang, q: a?.q, options: a?.q?.options && optionsOf(a), answer: a?.q && solutionOf(a.q), label: document.querySelector('.act-head h2').textContent };
   });
   const press = (page, name) => page.locator('.stage').getByRole('button', { name, exact: true }).first().click();
 
@@ -91,8 +94,8 @@ async function run() {
     } else if (a.kind === 'pair') await stage.locator('.option').first().click();
     else if (a.kind === 'open') {
       await stage.locator('textarea').first().fill("It's cold here, but I'm happy. My boss isn't angry, and she's 30.");
-      await press(page, a.step === 'final' ? 'Entregar' : /português/.test(a.label) ? 'Comparar' : 'Corrigir');
-      await page.locator('.stage').getByRole('button', { name: /Está como eu queria|Diz a mesma coisa/ }).click();
+      await press(page, a.step === 'final' ? 'Entregar' : /português|suas palavras$/.test(a.label) && a.answerLang === 'pt' ? 'Comparar' : 'Corrigir');
+      await page.locator('.stage').getByRole('button', { name: /Está como eu queria|Diz a mesma coisa|mesma razão/ }).click();
     } else if (a.kind === 'role') {
       await press(page, 'Começar a cena');
       for (let t = 0; t < 8 && await stage.locator('textarea').count(); t++) { await stage.locator('textarea').first().fill("I'm new here. Maya isn't here right now."); await press(page, 'Responder'); await page.waitForTimeout(30); }
@@ -110,6 +113,8 @@ async function run() {
     } else if (['say', 'shadow', 'readaloud'].includes(a.kind)) await stage.getByRole('button', { name: /Saiu como eu queria|Sim, junto com o modelo|Li sem travar/ }).click();
   }
   const forward = page => page.locator('.stage .foot .btn.main:visible').click();
+  /** Units open with the reasons. This goes past them, to the first question. */
+  const pastRoot = async page => { if ((await current(page)).kind === 'root') { await forward(page); await page.waitForSelector('.stage .option, .stage .gap, .stage textarea'); } };
 
   /** Answers everything in the unit on screen, up to its report. Returns the kinds of activity met on the way. */
   async function finishUnit(page) {
@@ -131,13 +136,17 @@ async function run() {
     throw new Error('the unit never ended');
   }
 
-  /** Finds a unit on the map by its title and starts it. */
-  async function openUnit(page, unit) {
+  /** Opens the list of its stretch on the map, then the unit. */
+  async function onMap(page, unit) {
     await page.go('mapa');
-    const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), unit);
-    await page.locator('input[type=search]').fill(title);
-    await page.locator('.units a:visible', { hasText: title }).first().click();
-    await page.getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
+    const [seg, title] = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => [x.byId[id].segment, x.byId[id].title]), unit);
+    await page.locator(`#seg-${seg} > summary`).click();
+    await page.locator(`#seg-${seg} .units a`, { hasText: title }).first().click();
+    await page.waitForSelector('.dialog');
+  }
+  async function openUnit(page, unit) {
+    await onMap(page, unit);
+    await page.locator('.dialog').getByRole('button', { name: /Estudar esta unidade|Continuar daqui/ }).click();
     await page.waitForSelector('.stage .act');
   }
 
@@ -158,7 +167,9 @@ async function run() {
       const page = await screen();
       await page.go('mapa');
       await page.getByRole('button', { name: 'Começar a primeira aula' }).click();
-      await page.waitForSelector('.stage .option');
+      await page.waitForSelector('.stage .root');
+      assert.match(await page.locator('.stage').innerText(), /Uso quando o sujeito é I/, 'the lesson opens with the reasons');
+      await pastRoot(page);
       const a = await current(page);
       assert.equal(a.step, 'grammar');
       await page.locator('.option').nth(a.options.findIndex(o => o !== a.q.options[0])).click();
@@ -168,19 +179,19 @@ async function run() {
       if (await page.locator('.option:not([disabled])').count()) await page.locator('.option:not([disabled])').nth(0).click();
       await forward(page);
       const second = await current(page);
-      assert.equal(second.i, 2);
+      assert.equal(second.i, 3);
       await page.locator('.gap').first().fill('He');
       await press(page, 'Conferir');
       await press(page, 'Pista');
       await page.reload();
       await page.waitForSelector('.stage .act');
-      assert.equal((await current(page)).i, 2);
+      assert.equal((await current(page)).i, 3);
     },
     async 'a whole unit, thirteen steps, ends in a report and only opens the next one when authorized'() {
       const page = await screen();
       await page.go('aula');
       const kinds = await finishUnit(page);
-      assert.deepEqual([...kinds].sort(), ['book', 'info', 'open', 'pair', 'question', 'readaloud', 'review', 'role', 'say', 'shadow', 'transcript']);
+      assert.deepEqual([...kinds].sort(), ['book', 'info', 'open', 'pair', 'question', 'readaloud', 'review', 'role', 'root', 'say', 'shadow', 'transcript']);
       const report = await page.locator('.stage').innerText();
       assert.match(report, /Domino/);
       assert.match(report, /O teste, item por item/);
@@ -197,8 +208,8 @@ async function run() {
       await openUnit(page, 'd032');
       await page.locator('.rail button', { hasText: 'PDF Exercises' }).click();
       await page.waitForFunction(() => /Unidade sem livro/.test(document.querySelector('.act-head h2')?.textContent ?? ''));
-      await page.locator('.rail button', { hasText: 'Grammar' }).click();
-      await page.waitForSelector('.stage .option');
+      await toStep(page, 'Grammar');
+      await page.waitForSelector('.stage .act-head .origin');
       await finishUnit(page);
       assert.match(await page.locator('.stage').innerText(), /última unidade da montanha/);
       await press(page, 'Encerrar a unidade');
@@ -209,7 +220,7 @@ async function run() {
     async 'commands: detours keep the resume point and the register carries it to another browser'() {
       const page = await screen();
       await page.go('aula');
-      await press(page, 'Pular por enquanto');
+      await forward(page);
       const type = async t => { await page.locator('.cmd textarea').fill(t); await page.locator('.cmd textarea').press('Enter'); await page.waitForTimeout(150); };
       await type('listening');
       assert.equal((await current(page)).step, 'listening');
@@ -359,7 +370,7 @@ async function run() {
         const rail = name => [...document.querySelectorAll('.rail button')].find(b => b.textContent.startsWith(name)).click();
         rail('Writing');
         await new Promise(ok => setTimeout(ok, 60));
-        rail('Grammar');
+        rail('Vocabulary');
         await new Promise(ok => setTimeout(ok, 60));
         document.querySelector('.stage .option').firstChild.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: n }));
         return document.querySelectorAll('.stage .fb').length;
@@ -405,7 +416,7 @@ async function run() {
       const page = await screen({ claude: { reply: { wait: true, deaf: true, text: JSON.stringify({ accept: true, why: 'Também serve.', better: '' }) } } });
       await page.go('aula');
       let a = await current(page);
-      while (a.q?.k !== 'full') { await press(page, 'Pular por enquanto'); a = await current(page); }
+      while (a.q?.k !== 'full') { if (a.kind === 'root') await forward(page); else await press(page, 'Pular por enquanto'); a = await current(page); }
       await page.locator('.stage textarea').first().fill('Banana boats sing.');
       await press(page, 'Conferir');
       await press(page, 'Minha resposta também vale');
@@ -460,12 +471,14 @@ async function run() {
       const says = text => page.waitForFunction(t => document.getElementById('sync').textContent === t, text);
       await page.go('aula');
       await says('Salvo e sincronizado');
+      await pastRoot(page);
+      await says('Salvo e sincronizado');
       await page.context().setOffline(true);
       await answer(page, await current(page));
       await forward(page);
       await says('Salvo neste aparelho, sem sincronizar');
       const { i } = await current(page);
-      assert.equal(i, 2);
+      assert.equal(i, 3);
       assert.equal(await page.evaluate(() => /g001:t0/.test(window.__docs.g001?.json ?? '')), false);
       await page.context().setOffline(false);
       await says('Salvo e sincronizado');
@@ -538,10 +551,7 @@ async function run() {
       await page.go('aula');
       await page.route('**/data/units/green-02.json', r => r.abort());
       const first = await page.evaluate(() => import('/js/data.js').then(d => d.loadIndex()).then(x => x.units.find(u => u.segment === 'green-02').id));
-      await page.go('mapa');
-      const title = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => x.byId[id].title), first);
-      await page.locator('input[type=search]').fill(title);
-      await page.locator('.units a:visible', { hasText: title }).first().click();
+      await onMap(page, first);
       await page.getByRole('button', { name: /Estudar esta unidade/ }).click();
       await page.waitForSelector('text=A aula não carregou');
       await page.unroute('**/data/units/green-02.json');
@@ -553,7 +563,7 @@ async function run() {
       await slow.route('**/data/units/green-01.json', async r => { await new Promise(ok => setTimeout(ok, 1500)); await r.continue(); });
       await slow.goto(`${URL}#aula`);
       await slow.waitForFunction(() => /Abrindo a aula/.test(document.getElementById('toast').textContent));
-      await slow.waitForSelector('.stage .option');
+      await slow.waitForSelector('.stage .act');
 
       const other = await screen({ storage: await here({ clock: 9, pos: { unit: 'g001', step: 'grammar', i: 0 }, mem: { [`${first}:s0`]: { s: 0, at: 1, n: 1, x: 1 } } }) });
       await other.go('aula');
@@ -617,11 +627,130 @@ async function run() {
       assert.ok(await cards.nth(8).evaluate(el => el === document.activeElement), 'the focus goes to the first new word');
       assert.equal(await page.evaluate(() => document.documentElement.dataset.run), 'blue');
     },
+    async 'light and dark: the button changes it, the choice stays after a reload and wins over what the viewer sets, and the settings give it back to the system'() {
+      const page = await screen({ dark: true }), back = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+      const dark = async () => { const [r, g, b] = (await back()).match(/[\d.]+/g).map(Number); return r + g + b < 300; };
+      await page.go('mapa');
+      assert.equal(await dark(), true, 'it follows the system');
+      await page.locator('#tools').getByRole('button', { name: /modo claro/i }).click();
+      assert.equal(await dark(), false);
+      await page.reload();
+      await page.waitForSelector('main h1');
+      assert.equal(await dark(), false);
+      await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+      assert.equal(await dark(), false);
+      await page.evaluate(() => { delete document.documentElement.dataset.theme; });
+      await page.go('ajustes');
+      await page.getByRole('button', { name: 'Automático' }).click();
+      assert.equal(await dark(), true);
+      await page.getByRole('button', { name: 'Maior' }).click();
+      const size = () => page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));
+      assert.ok(await size() > 17);
+      await page.getByRole('button', { name: 'Claro', exact: true }).click();
+      await page.reload();
+      await page.waitForSelector('main h1');
+      assert.deepEqual([await dark(), await size() > 17], [false, true]);
+    },
+    async 'the search finds a reason, a verb by its past and a word, and takes the learner there'() {
+      const page = await screen();
+      await page.go('mapa');
+      await page.keyboard.press('/');
+      const field = page.locator('.dialog input');
+      await field.fill('por que are');
+      await page.locator('.dialog .found a').first().click();
+      await page.waitForSelector('.ask[open]');
+      assert.equal(await page.locator('.dialog').count(), 0);
+      assert.match(await page.locator('.ask[open]').innerText(), /are/);
+      await page.keyboard.press('/');
+      await field.fill('went');
+      await page.locator('.dialog .found a').first().click();
+      await page.waitForSelector('#verbo-go.reached');
+      await page.keyboard.press('/');
+      await field.fill('zzzz');
+      await page.waitForSelector('text=Nada com essas palavras');
+      await page.keyboard.press('Escape');
+      assert.equal(await page.locator('.dialog').count(), 0, 'one Escape leaves the search, even with something written');
+      await page.keyboard.press('/');
+      await field.fill('atrasado');
+      await page.locator('.dialog .found button').first().click();
+      await page.waitForSelector('.dialog .word');
+      await page.keyboard.press('Escape');
+      assert.equal(await page.locator('.dialog').count(), 0);
+    },
+    async 'the guide practises any tense, verb or reason, counts it where it belongs and gives the lesson back as it was'() {
+      const page = await screen({ storage: await here({ clock: 3, pos: { unit: 'g002', step: 'vocab', i: 1 } }) });
+      await page.go('guia/tempos');
+      await page.locator('.bench').getByRole('button', { name: 'They' }).click();
+      await page.locator('.bench input').fill('went');
+      await page.locator('.bench input').press('Enter');
+      assert.match(await page.locator('.bench').innerText(), /forma de go/);
+      await page.locator('.bench').getByRole('button', { name: 'Negativa' }).click();
+      await page.locator('[data-tense=present-perfect]').click();
+      assert.match(await page.locator('.tense-detail').innerText(), /They have not gone[\s\S]*They haven't gone/);
+      await page.go('guia/verbos');
+      await page.locator('main input').fill('trazer');
+      assert.equal(await page.locator('.verbs tbody tr:visible').count(), 1);
+      await page.locator('main input').fill('');
+      await page.locator('.family').first().getByRole('button', { name: 'Treinar esta família' }).click();
+      await page.waitForSelector('.detour >> text=Verbos');
+      const verb = /particípio de (\w+)/.exec(await page.locator('.act-head h2').innerText())[1];
+      for (const i of [0, 1]) await page.locator('.stage .gap').nth(i).fill(verb);
+      await press(page, 'Conferir');
+      await page.waitForSelector('.fb.right');
+      let state = await saved(page);
+      assert.equal(state.main.mem[`verb:${verb}`].s > 0, true);
+      assert.equal(state.guia.steps.grammar.ev, '1');
+      assert.equal(state.g002, undefined, 'the unit of the lesson has nothing to do with it');
+      assert.deepEqual([state.main.pos.unit, state.main.pos.step], ['g002', 'vocab']);
+      await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
+      await page.waitForSelector('.family');
+      await page.go('guia/gramatica/g001');
+      await page.getByRole('button', { name: 'Treinar os porquês' }).click();
+      await page.waitForSelector('.detour >> text=Porquês');
+      await page.keyboard.press('1');
+      assert.equal(await page.locator('.stage .fb').count(), 1, 'the number keys pick an option');
+      while (await page.locator('.stage .option:not([disabled])').count() && !await page.getByRole('button', { name: 'Por que é assim?' }).count()) await page.locator('.stage .option:not([disabled])').first().click();
+      state = await saved(page);
+      assert.equal(state.g001.steps.grammar.ev.length, 1);
+      await page.locator('.detour').getByRole('button', { name: 'Voltar para a aula' }).click();
+      await page.waitForFunction(() => document.querySelector('.rail [aria-current]').textContent.startsWith('Vocabulary'));
+      const now = await current(page);
+      assert.deepEqual([now.id, now.i], ['g002', 1]);
+    },
+    async 'a scene chosen in the guide is the one that opens, and the words of a stretch can be practised'() {
+      const page = await screen();
+      await page.go('guia/conversas/g001');
+      const scene = page.locator('#cena-g001'), goal = await scene.locator('.goal').innerText();
+      await scene.getByRole('button', { name: 'Conversar' }).click();
+      await page.waitForSelector('.detour >> text=Conversa');
+      assert.ok((await page.locator('.stage').innerText()).includes(goal));
+      await page.go('guia/palavras');
+      await page.locator('details.seg').first().locator('summary').click();
+      await page.getByRole('button', { name: 'Treinar estas palavras' }).first().click();
+      await page.waitForSelector('.detour >> text=Palavras');
+      assert.match(await page.locator('.act-head .origin').innerText(), /1 de 10/);
+    },
+    async 'every section of the four books has a place in the course'() {
+      const page = await screen();
+      await page.go('guia/livros');
+      const all = await page.evaluate(() => import('/js/data.js').then(d => d.loadBooks()).then(b => Object.fromEntries(Object.entries(b).map(([k, x]) => [k, x.charts ? x.charts.length : Object.values(x.units).reduce((n, u) => n + u.s.length, 0)]))));
+      for (const [k, name] of [['ess', 'Essential'], ['bas', 'Basic'], ['int', 'Intermediate'], ['azar', 'Azar']]) {
+        await page.getByRole('button', { name, exact: true }).click();
+        const seen = await page.evaluate(async () => {
+          for (const d of document.querySelectorAll('main details.seg')) d.open = true;
+          await new Promise(ok => setTimeout(ok, 100));
+          const rows = [...document.querySelectorAll('.shelf-rows li')].filter(x => !x.querySelector('.muted'));
+          return [rows.length, rows.filter(x => !/^#guia\/gramatica\/[gbkd]\d{3}$/.test(x.querySelector('a')?.getAttribute('href') ?? '')).map(x => x.textContent)];
+        });
+        assert.equal(seen[0], all[k], name);
+        if (k !== 'azar') assert.deepEqual(seen[1], [], name);
+      }
+    },
     async 'every screen fits from 360 to 1440 wide, in both themes, and every control has a name'() {
       const seen = [];
       await Promise.all([[360, 740], [768, 1024], [1440, 900]].map(async ([width, height], i) => {
         const page = await screen({ width, height, dark: i % 2 === 1, touch: width < 800 });
-        for (const r of ['mapa', 'aula', 'progresso', 'caderno', 'ajustes']) {
+        for (const r of ['mapa', 'aula', ...GUIDE, 'progresso', 'caderno', 'ajustes']) {
           await page.go(r);
           await page.waitForTimeout(200);
           const bad = await page.evaluate(() => {
@@ -632,7 +761,7 @@ async function run() {
               if (!box.width || el.closest('[aria-hidden=true]') || el.getAttribute('aria-hidden') === 'true') continue;
               const name = el.getAttribute('aria-label') || el.textContent.trim() || el.labels?.[0]?.textContent.trim();
               if (!name) out.push(`no name: ${el.outerHTML.slice(0, 90)}`);
-              if (box.height < 40 && !el.closest('svg') && el.type !== 'checkbox' && !el.classList.contains('skip')) out.push(`small ${Math.round(box.height)}px: ${name?.slice(0, 40)}`);
+              if (box.height < 40 && !el.closest('svg') && !(el.tagName === 'A' && el.closest('p')) && el.type !== 'checkbox' && !el.classList.contains('skip')) out.push(`small ${Math.round(box.height)}px: ${name?.slice(0, 40)}`);
             }
             return out;
           });
@@ -743,14 +872,15 @@ async function run() {
     await drawn(page);
     assert.equal(await page.locator('.items textarea').nth(1).inputValue(), "they're");
   };
-  if (process.env.AXE_DIR) cases['axe finds nothing on any screen, dialog or kind of activity, in both themes'] = async () => {
+  if (process.env.AXE_DIR) for (const [name, view] of [['light, on a desk', { width: 1280 }], ['dark, on a phone', { width: 390, height: 844, touch: true, dark: true }]]) cases[`axe finds nothing on any screen, dialog or kind of activity: ${name}`] = async () => {
     const found = new Set();
     const reply = { text: JSON.stringify({ praise: 'Clear.', corrected: "I'm 22.", natural: "I'm 22 years old.", fixes: [{ mine: 'I have 22 years.', fix: "I'm 22.", why: 'Idade usa be.', tag: 'idade', kind: 'error' }, { mine: 'nice', fix: 'great', why: 'Mais natural.', tag: 'estilo', kind: 'style' }], retry: '' }) };
-    await Promise.all([{ width: 1280 }, { width: 390, height: 844, touch: true, dark: true }].map(async view => {
+    {
       const page = await screen({ ...view, claude: { reply } });
+      // Addresses of pages start with # too, and axe takes the ones out of view for skip links. Only the real one counts.
       const check = async where => {
         if (!await page.evaluate(() => !!window.axe)) await page.addScriptTag({ path: path.join(process.env.AXE_DIR, 'axe.min.js') });
-        const bad = await page.evaluate(() => axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'], resultTypes: ['violations'], preload: false }).then(r => r.violations.flatMap(v => v.nodes.map(n => `${v.id}: ${n.html.slice(0, 90)}`))));
+        const bad = await page.evaluate(() => axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'], resultTypes: ['violations'], preload: false }).then(r => r.violations.flatMap(v => v.nodes.filter(n => v.id !== 'skip-link' || n.html.includes('class="skip"')).map(n => `${v.id}: ${n.html.slice(0, 90)}`))));
         bad.forEach(b => found.add(`${where} ${view.width}: ${b}`));
       };
       const step = async name => { const list = page.locator('.rail'); if (!await list.evaluate(d => d.open) && view.touch) await list.locator('> summary').click(); await list.locator('button', { hasText: name }).click(); await page.waitForTimeout(40); };
@@ -786,12 +916,15 @@ async function run() {
       await page.getByRole('button', { name: /FINALIZAR/ }).click();
       await check('register');
       await page.keyboard.press('Escape');
-      for (const r of ['mapa', 'progresso', 'caderno', 'ajustes']) { await page.go(r); await page.waitForTimeout(200); await check(r); }
-      await page.go('mapa');
-      await page.locator('input[type=search]').fill('Where are you standing');
-      await page.locator('.units a:visible').first().click();
+      for (const r of ['mapa', ...GUIDE, 'progresso', 'caderno', 'ajustes']) { await page.go(r); await page.waitForTimeout(250); await check(r); }
+      await page.keyboard.press('/');
+      await page.locator('.dialog input').fill('por que');
+      await page.waitForSelector('.dialog .found a');
+      await check('search');
+      await page.keyboard.press('Escape');
+      await onMap(page, 'g002');
       await check('unit');
-    }));
+    }
     assert.deepEqual([...found], []);
   };
 

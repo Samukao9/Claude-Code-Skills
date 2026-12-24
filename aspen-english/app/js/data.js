@@ -30,6 +30,12 @@ export async function loadUnit(id) {
 
 export const loadSounds = async () => Object.fromEntries((await get('sounds.json')).map(s => [s.id, s]));
 export const loadBooks = () => get('books.json');
+/** Verbs, places, tenses and subjects. */
+export const loadGuide = () => get('guide.json');
+export const loadTalks = () => get('talks.json');
+/** What each section of the books teaches, and in which unit. */
+export const loadShelf = () => get('shelf.json');
+export const loadFind = () => get('find.json');
 
 let pron = null;
 const entries = new Map();

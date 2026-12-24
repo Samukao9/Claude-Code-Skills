@@ -7,7 +7,7 @@ import { bookPrompt, readBook } from '../core/prompts.js';
 import { printed, span, imagesOf } from '../core/books.js';
 
 /** Where to drop the PDF. The file stays on the device. */
-export function dropzone(books, { title = 'Abra o PDF do livro', only } = {}) {
+export function dropzone(books, { title = 'Abra o PDF do livro', only, onOpen } = {}) {
   const say = h('p', { role: 'status', class: 'small' });
   const take = async file => {
     if (!file) return;
@@ -15,7 +15,7 @@ export function dropzone(books, { title = 'Abra o PDF do livro', only } = {}) {
     try {
       const { key, name } = await openFile(file), other = only && key !== only;
       say.textContent = other ? `Este é o ${name}, que ficou guardado para as atividades dele. Aqui é o ${books[only].name}.` : '';
-      if (!other) toast(`${name} aberto.`);
+      if (!other) { toast(`${name} aberto.`); onOpen?.(); }
     } catch (e) { say.textContent = explainBook(e, books); }
   };
   const input = h('input', { type: 'file', accept: 'application/pdf,.pdf', class: 'visually-hidden', tabIndex: -1, 'aria-hidden': 'true', on: { change: e => take(e.target.files[0]) } });
@@ -28,16 +28,16 @@ export function dropzone(books, { title = 'Abra o PDF do livro', only } = {}) {
   return box;
 }
 
-/** A piece of a page, drawn as wide as the space it has. */
-export function sheet(key, pieces, label) {
+/** A piece of a page, drawn as wide as the space it has. `spot` marks how far down something starts. */
+export function sheet(key, pieces, label, { spot, onDraw } = {}) {
   const canvas = h('canvas', { role: 'img', 'aria-label': label });
-  const box = h('div', { class: 'sheet', 'aria-busy': 'true' }, canvas);
+  const box = h('div', { class: 'sheet', 'aria-busy': 'true' }, canvas, spot !== undefined && h('i', { class: 'spot', style: `top:${spot * 100}%` }));
   let width = 0;
   const paint = async () => {
     const w = Math.round(box.clientWidth * Math.min(2, devicePixelRatio || 1));
     if (!w || w === width || !isOpen(key)) return;
     width = w;
-    try { await draw(key, pieces, canvas, w); box.removeAttribute('aria-busy'); } catch { box.replaceChildren(h('p', { class: 'dim' }, 'Não consegui desenhar esta página.')); }
+    try { await draw(key, pieces, canvas, w); box.removeAttribute('aria-busy'); onDraw?.(canvas); onDraw = null; } catch { box.replaceChildren(h('p', { class: 'dim' }, 'Não consegui desenhar esta página.')); }
   };
   new ResizeObserver(paint).observe(box);
   return box;

@@ -516,7 +516,7 @@ scene: Rafael finds a letter in a rented jacket. It has been in the pocket for n
 ~teach
 "Since" + the start of the period: since April, since I was born. "For" + the length: for six months, for ages. || Since + ponto de início. For + duração.
 ? I've had this cold __ last Tuesday. :: since | for | from || Ponto de início. || since last Tuesday.
-You can leave out "for" (not usually in negatives): "I've been here six months." Not with all: "I've been here all day." || For pode sumir. Com all, nunca use for: all day.
+You can leave out "for" (not usually in negatives): "I've been here six months." In negatives, "in" can take its place: "I haven't slept in two days." Never use for with all: "I've been here all day." || For pode sumir na afirmativa. Na negativa ele fica, ou dá lugar a in. Com all, nunca use for: all day.
 ? [Corrija] It has rained for all day. => It has rained all day. | It's rained all day. | It has been raining all day. | It's been raining all day. || All day dispensa for. || all day.
 "When did it start?" (past) and "How long has it been snowing?" (present perfect). || Quando: passado simples. Há quanto tempo: present perfect.
 ? When {did} you last {see} him? (see) || When + passado simples. || When did you last see him?
@@ -606,6 +606,28 @@ When did you last change your mind about something important?
 ? [Diga em inglês] Quando você o conheceu? => When did you meet him?
 ? [Corrija] When have you started to learn? I study since three months. => When did you start to learn? I've been studying for three months. | When did you start learning? I've been studying for three months.
 open: Tell the story of two people who have been apart for a long time: when it began, how long it has lasted, what neither of them has done since, and what happens today.
+
+~covers
+int 12A | for com duração, since com ponto de início | t1
+int 12B | for que pode sumir, in nas negativas, all sem for | t2 x2
+int 12C | When...? com passado simples, How long...? com present perfect | t3 form x1
+int 12D | It's been ... since | t4 form x3
+
+~why
+For e since respondem à mesma pergunta, How long?, medindo por lados diferentes. For estica uma fita métrica: dois dias, três horas, uma vida. Since finca uma estaca no começo e deixa a corda aberta até agora: desde segunda, desde abril, desde que cheguei. O português mistura os dois no "há" e no "faz", e daí vem a confusão.
+
+O tempo do verbo segue a mesma lógica. Se o período ainda não acabou, ele toca o agora, e o inglês exige o have: I've been here for two hours. When pergunta por um ponto que ficou para trás, por isso pede o passado simples.
+draw: O mesmo período, medido de dois jeitos :: bar -4 0 for two hours ; dot -4 since eight o'clock ; now
+= for | digo quanto tempo durou, em horas, dias ou anos | Depois de for vem uma quantidade que dá para contar. Não importa quando começou, só o tamanho. | I've been here {for} two hours. | Estou aqui há duas horas. | They've known each other {for} ten years.
+= since | digo em que ponto começou, e a situação continua até agora | Depois de since vem um ponto no calendário ou no relógio, ou uma frase no passado que marca o começo. | I've been here {since} eight. | Estou aqui desde as oito. | She's worked here {since} she finished school.
+= When did ...? | pergunto o momento em que algo aconteceu | O momento já passou e ficou lá. O passado simples não liga com o agora. | {When did} it start snowing? | Quando começou a nevar? | {When did} you two meet?
+= How long have ...? | pergunto o tamanho de um período que ainda está aberto | A situação continua, então o verbo precisa encostar no presente. É o have que faz essa ligação. | {How long have} you worked here? | Há quanto tempo você trabalha aqui? | {How long have} you had that cough?
+= It's been ... since | conto o tempo que passou desde a última vez | It's aqui é it has. O sujeito é o próprio tempo, e o since aponta para a última vez, que fica no passado simples. | {It's been} a year {since} I saw them. | Faz um ano que não os vejo. | {It's been} ages {since} we went skiing.
+? Por que não digo since two hours? || Since pede um ponto, e two hours é um tamanho. Ou você dá o tamanho com for (for two hours), ou dá o ponto (since eight, ou two hours ago em outra frase).
+? Por que I'm here since April soa errado para um americano? || I'm here fala só do agora. Como a situação começou em abril e veio até hoje, o verbo tem que cobrir o caminho todo: I've been here since April. O português resolve com o presente, "estou aqui desde abril", e o inglês não.
+? Por que all day não aceita for? || All já diz que o período está inteiro. For all day mediria duas vezes. Vale para all night, all week e all my life.
+? Por que o verbo depois de since vai para o passado? || Porque a frase depois de since marca a estaca, um momento que acabou: since I arrived. O have fica na outra parte, a que chega até agora.
+! O que vem depois é um tamanho ou um ponto de partida?
 
 # b013 | B1 | Have you ever? When did you?
 refs: int 13

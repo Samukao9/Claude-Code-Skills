@@ -6,7 +6,8 @@ import { STEPS } from '../app/js/core/plan.js';
 import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
 const { units } = parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8'));
-const [u1, u2] = units;
+/** Two units before anyone wrote their reasons. */
+const [u1, u2] = units.map(({ why, covers, ...u }) => u);
 const sounds = Object.fromEntries(['contractions', 'th-voiced', 'rising', 'falling', 'final-nasals', 'linking'].map(id => [id, { id, ipa: 'x', name: id, mouth: 'm', trap: 't', words: ['this', 'that', 'they'], pairs: id === 'th-voiced' ? [['they', 'day'], ['then', 'den'], ['those', 'doze']] : [], line: 'They are here.' }]));
 const books = { ess: { name: 'Essential', units: { 1: { p: [9, 10], ex: [{ n: 1, items: 6, y0: 0.09, y1: 0.16, key: [[263, 0, 0.1, 0.3, 0.2]] }, { n: 2, items: 9, y0: 0.17, y1: 0.28, key: [[263, 0, 0.2, 0.3, 0.3]] }] } } } };
 const env = { sounds, books, units: { g001: u1, g002: u2 }, review: [], errors: [], mine: {} };
