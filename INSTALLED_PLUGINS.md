@@ -1,5 +1,17 @@
 # Installed Claude Code Plugins
 
+## minhas-skills (this repository)
+
+- **Location:** `.claude-plugin/marketplace.json`
+- **Plugins:** `hyperframes` (HeyGen's bundle, read from its own repository) and `skills-extras` (find-skills, agent-browser and graphify, kept in `plugins/skills-extras/`)
+- **claude.ai account:** open https://claude.ai/customize/plugins, choose **Add > Add marketplace** and enter `Samukao9/Claude-Code-Skills`. Then add both plugins.
+- **Claude Code on a computer, without the account:**
+
+```text
+/plugin install hyperframes --marketplace Samukao9/Claude-Code-Skills
+/plugin install skills-extras --marketplace Samukao9/Claude-Code-Skills
+```
+
 ## claude-mem (thedotmack)
 
 - **Source:** https://github.com/thedotmack/claude-mem.git
@@ -190,6 +202,7 @@
 - **Skills:** `find-docs` (CLI-based), `context7-mcp` (MCP-based), `context7-cli` (setup/reference)
 - **Command:** `/docs` — quick documentation lookup
 - **Agent:** `docs-researcher` — deep documentation research
+- **claude.ai connector:** Context7, signed in with a free account. It is the version that works in cloud sessions. Without an account, the CLI stops when its shared monthly quota runs out and the MCP server refuses to connect.
 
 ## ralph (snarktank)
 
@@ -242,6 +255,7 @@
 - **code-review** — Reviews changes against repo standards and the original spec. Shares its name with Claude Code's built-in `/code-review`.
 - **improve-codebase-architecture** — Finds architecture improvements (`/improve-codebase-architecture`). Uses **codebase-design** and **domain-modeling**, installed with it.
 - **setup-matt-pocock-skills** — Configures these skills for a repo, such as its issue tracker (`/setup-matt-pocock-skills`). Not run yet.
+- **claude.ai plugin:** Skills For Real Engineers (`mattpocock-skills`), the author's official plugin. It also has the skills that these ones call, such as grill-with-docs, triage, to-spec and to-tickets.
 
 ## agent-browser (vercel-labs)
 
@@ -254,3 +268,10 @@
 - **Source:** https://github.com/heygen-com/hyperframes
 - **Location:** `.claude/skills/` (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`)
 - **Description:** Creates videos from HTML. Some `media-use` features need a HeyGen account or other API keys.
+- **Use:** name it in the request, as in "use HyperFrames to make a video". Otherwise Claude may pick another tool.
+
+## Remotion (remotion-dev)
+
+- **Source:** https://github.com/remotion-dev/skills
+- **Location:** `.claude/skills/remotion-best-practices/` (tracked in `skills-lock.json`) and the claude.ai plugin `remotion`
+- **Description:** Creates videos with React.

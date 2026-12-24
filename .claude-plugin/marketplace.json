@@ -1,0 +1,41 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "minhas-skills",
+  "description": "HyperFrames, Find Skills, Agent Browser and Graphify as Claude plugins.",
+  "owner": {
+    "name": "Samukao9"
+  },
+  "plugins": [
+    {
+      "name": "hyperframes",
+      "displayName": "HyperFrames",
+      "description": "Creates videos from HTML. HeyGen's official bundle, with HyperFrames CLI, HyperFrames Registry and Media Use.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "path": "skills"
+      },
+      "homepage": "https://hyperframes.heygen.com",
+      "license": "Apache-2.0",
+      "category": "development",
+      "skills": [
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./reverse-any-video",
+        "./style-sampling",
+        "./figma",
+        "./slideshow",
+        "./remotion-to-hyperframes"
+      ]
+    },
+    {
+      "name": "skills-extras",
+      "displayName": "Skills extras",
+      "description": "Find Skills, Agent Browser and Graphify.",
+      "source": "./plugins/skills-extras",
+      "category": "development"
+    }
+  ]
+}
