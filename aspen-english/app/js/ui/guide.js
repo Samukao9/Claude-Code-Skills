@@ -1,19 +1,20 @@
 // The guide: everything the lessons teach, to look up in any order.
 import { h, icon, button, runSign } from './dom.js';
-import { en, hear, noVoice } from './parts.js';
-import { page, part, later, fold, reach, choice } from './page.js';
+import { en, hearRow } from './parts.js';
+import { page, part, later, fold, reach, choice, unitLink } from './page.js';
 import { finder } from './finder.js';
-import { rootView, formed } from './root.js';
+import { rootView, formed, lit } from './root.js';
 import { place, PLACES } from './places.js';
 import { openBook, openChat } from './side.js';
 import { tensesPart, verbsPart, soundsPart } from './lab.js';
+import { listsPart } from './lists.js';
 import { s, tree } from './art.js';
 import { isOpen } from '../book.js';
 import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
 import { sectionAt, printed, chapterName } from '../core/books.js';
 import { causeDrill, wordDrill } from '../core/drills.js';
 import { fromItem, buildStep } from '../core/steps.js';
-import { bare, gapsIn } from '../core/markup.js';
+import { bare } from '../core/markup.js';
 import { stepStatus } from '../core/session.js';
 import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
@@ -21,6 +22,7 @@ const PARTS = {
   gramatica: ['root', 'Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
   tempos: ['time', 'Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
   verbos: ['verbs', 'Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
+  listas: ['list', 'Listas', 'Preposições, phrasal verbs, plurais e outras, por grupo', listsPart],
   sons: ['ear', 'Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
   lugares: ['place', 'Lugares e caminhos', 'In, on, at e os outros, desenhados', placesPart],
   conversas: ['talk', 'Conversas', 'Todas as simulações do curso', talksPart],
@@ -40,8 +42,6 @@ function index() {
 }
 
 /* Grammar */
-
-const unitLink = (app, id) => { const u = app.index.byId[id]; return h('li', {}, h('a', { href: `#guia/gramatica/${id}` }, runSign(u.run, RUNS[u.run].name), en(u.title), h('span', { class: 'pt' }, u.pt), h('span', { class: 'n' }, u.level))); };
 
 function grammarPart(app, actions, [id, spot]) {
   if (app.index.byId[id]) return rootPage(app, actions, id, spot);
@@ -67,7 +67,7 @@ function rootPage(app, actions, id, spot) {
         reach(el);
       });
       return [why,
-        unit.form.length > 1 && part('A forma', h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, unit.form[0].map(c => h('th', { scope: 'col' }, c)))), h('tbody', {}, unit.form.slice(1).map(r => h('tr', {}, r.map(c => h('td', { lang: 'en' }, gapsIn(c).map(p => (Array.isArray(p) ? h('mark', {}, p[0]) : p)))))))))),
+        unit.form.length > 1 && part('A forma', h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, unit.form[0].map(c => h('th', { scope: 'col' }, c)))), h('tbody', {}, unit.form.slice(1).map(r => h('tr', {}, r.map(c => h('td', { lang: 'en' }, lit(c))))))))),
         unit.watch.length > 0 && part('Tropeços comuns', h('ul', { class: 'errs' }, unit.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, x.why))))),
         unit.usuk && part('Americano e britânico', en(unit.usuk, 'p')),
         shelf.length > 0 && part('Nos livros', h('ul', { class: 'shelf-rows' }, shelf)),
@@ -80,7 +80,7 @@ function rootPage(app, actions, id, spot) {
 
 const MOVES = new Set(['into', 'out of', 'onto', 'off', 'through', 'across', 'along', 'around', 'past', 'to', 'from', 'toward', 'up', 'down']);
 function placesPart(app, actions, [name]) {
-  const card = p => h('li', { class: 'place-card', id: `lugar-${p.w.replaceAll(' ', '-')}` }, place(p.w), h('div', {}, h('h3', { class: 'en', lang: 'en' }, p.w), h('p', { class: 'muted small' }, p.pt)), h('div', { class: 'ex' }, !noVoice() && Object.assign(hear(bare(p.ex), { label: '', kind: 'quiet' }), { ariaLabel: `Ouvir: ${bare(p.ex)}` }), h('div', {}, formed(p.ex), h('p', { class: 'muted small' }, p.tr))));
+  const card = p => h('li', { class: 'place-card', id: `lugar-${p.w.replaceAll(' ', '-')}` }, place(p.w), h('div', {}, h('h3', { class: 'en', lang: 'en' }, p.w), h('p', { class: 'muted small' }, p.pt)), h('div', { class: 'ex' }, hearRow(bare(p.ex)), h('div', {}, formed(p.ex), h('p', { class: 'muted small' }, p.tr))));
   return page({ title: 'Lugares e caminhos', lead: 'A bola dourada é aquilo de que a frase fala.', back: HOME, seed: 31 },
     h('p', {}, 'O português resolve quase tudo com "em". O inglês pergunta que imagem está na cabeça de quem fala: um espaço que envolve (in), uma superfície que encosta (on) ou só um ponto no mapa (at). ', h('a', { href: '#guia/gramatica/g099' }, 'Ver o porquê completo'), '.'),
     later(loadGuide, ({ places }) => {

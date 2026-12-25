@@ -16,14 +16,14 @@ const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]
 export const soundWaits = () => toast('Para ouvir, toque no botão de som que apareceu no canto da tela.');
 
 /**
- * A button that speaks. Clicking the one that is playing stops it.
+ * A button that speaks. Clicking the one that is playing stops it. `only` leaves just the icon, for long lists.
  * @param {string | [string, string][]} what
  */
-export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kind = '', onLine, onDone } = {}) {
-  const text = h('span', {}, label);
+export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kind = '', only = false, onLine, onDone } = {}) {
+  const text = only ? null : h('span', {}, label), calling = `Ouvir: ${typeof what === 'string' ? what : what.map(l => l[1]).join(' ')}`;
   let mine = false;
-  const b = h('button', { type: 'button', class: `btn ${kind}`.trim(), on: { click: run } }, icon(name), text);
-  const show = on => { mine = on; b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); text.textContent = on ? 'Parar' : label; };
+  const b = h('button', { type: 'button', class: `btn ${only ? 'only' : ''} ${kind}`.replace(/\s+/g, ' ').trim(), 'aria-label': only ? calling : null, on: { click: run } }, icon(name), text);
+  const show = on => { mine = on; b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); if (only) b.setAttribute('aria-label', on ? 'Parar' : calling); else text.textContent = on ? 'Parar' : label; };
   async function run() {
     if (mine && isPlaying()) { stop(); show(false); return; }
     const p = speak(toLines(what), { rate, onLine, onWait: soundWaits });
@@ -33,6 +33,8 @@ export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kin
   return b;
 }
 export const hearSlow = (what, opts = {}) => hear(what, { label: 'Devagar', rate: 0.75, icon: 'slow', ...opts });
+/** The sound button of a row in a list, or nothing where there is no voice. */
+export const hearRow = text => !noVoice() && hear(text, { only: true, kind: 'quiet' });
 export const noVoice = () => voiceSource() === 'none' || voiceSource() === 'denied';
 /** The note that takes the place of the sound buttons, with what to do instead. */
 export const silent = instead => h('p', { class: 'muted small' }, `${explainSilence()} ${instead}`);

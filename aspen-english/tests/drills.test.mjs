@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { verbDrill, wordDrill, soundDrill, tenseDrill, causeDrill } from '../app/js/core/drills.js';
+import { verbDrill, wordDrill, soundDrill, tenseDrill, causeDrill, listDrill } from '../app/js/core/drills.js';
 import { checkAnswer } from '../app/js/core/check.js';
 import { parseUnits } from '../tools/parse.mjs';
 
@@ -64,4 +64,23 @@ test('each answer counts where it belongs: in the unit that taught it, or in the
   assert.deepEqual(home(verbDrill(groups, {}, 1)), ['guia grammar']);
   assert.deepEqual(home(tenseDrill(['past-simple'], {}, {}, 1)), ['guia grammar']);
   assert.deepEqual(home(soundDrill([{ id: 'h', name: 'H', pairs: [['hear', 'ear']] }], 1)), ['guia pron']);
+});
+
+const list = { key: 'plurais', groups: [{ name: 'A vogal muda', why: 'O plural antigo mexia na vogal.', items: [{ en: 'foot, {feet}', pt: 'pé', ex: 'My {feet} hurt.', tr: 'Meus pés doem.' }, { en: 'tooth, {teeth}', pt: 'dente' }] }, { name: 'Iguais', why: 'O grupo vale mais.', items: [{ en: 'deer', pt: 'veado' }] }] };
+
+test('a list asks for the marked part of the sentence, or of the item when it has no sentence', () => {
+  const acts = listDrill(list, list.groups, {}, 1), of = en => acts.find(a => a.mem === `list:plurais:${en}`);
+  assert.equal(acts.length, 2, 'what has nothing marked is only to read');
+  assert.deepEqual(of('foot, feet').q.stem, ['My ', ['feet'], ' hurt.']);
+  assert.equal(of('foot, feet').say, 'My feet hurt.');
+  assert.equal(of('foot, feet').q.hint, 'Meus pés doem.');
+  assert.deepEqual(of('tooth, teeth').q.stem, ['tooth, ', ['teeth']]);
+  assert.match(of('tooth, teeth').q.hint, /dente/);
+  for (const a of acts) { assert.equal(a.q.why, 'O plural antigo mexia na vogal.'); assert.equal(a.unit, 'guia'); }
+});
+
+test('a list brings first what is weak, from the groups that were asked for', () => {
+  const mem = { 'list:plurais:foot, feet': { s: 4, at: 1 } };
+  assert.equal(listDrill(list, list.groups, mem, 1, 1)[0].mem, 'list:plurais:tooth, teeth');
+  assert.equal(listDrill(list, [list.groups[1]], {}, 1).length, 0);
 });

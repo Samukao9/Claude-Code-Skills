@@ -1,12 +1,13 @@
-// Search over everything the course teaches: units, reasons, words, verbs, sounds.
+// Search over everything the course teaches: units, reasons, words, verbs, lists, sounds.
 import { h, icon, dialog } from './dom.js';
 import { en, wordCard } from './parts.js';
-import { search } from '../core/find.js';
+import { search, slug } from '../core/find.js';
 import { loadFind, loadUnit } from '../data.js';
 
 const LOOK = {
   unit: ['lesson', 'Unidade', r => `#guia/gramatica/${r.at}`], ask: ['root', 'Por quê', r => `#guia/gramatica/${r.at}/p${r.i}`], use: ['root', 'Quando usar', r => `#guia/gramatica/${r.at}/u${r.i}`],
   word: ['words', 'Palavra'], verb: ['verbs', 'Verbo irregular', r => `#guia/verbos/${r.at}`], tense: ['time', 'Tempo verbal', r => `#guia/tempos/${r.at}`],
+  list: ['list', 'Lista', r => `#guia/listas/${r.at}/${encodeURIComponent(slug(r.t))}`],
   sound: ['ear', 'Som', r => `#guia/sons/${r.at}`], place: ['place', 'Lugar', r => `#guia/lugares/${encodeURIComponent(r.at)}`],
 };
 const inEnglish = r => !['ask', 'sound'].includes(r.k);

@@ -7,6 +7,12 @@ const box = (x, y, w, t) => s('rect', { class: 'thing', x, y, width: w, height: 
 const floor = (y = 62) => s('path', { class: 'floor', d: `M6 ${y}H90` });
 const arrow = d => s('path', { class: 'move', d, 'marker-end': 'url(#tip)' });
 const DRAW = {
+  of: () => [s('circle', { class: 'thing hollow', cx: 48, cy: 36, r: 26 }), s('path', { class: 'ball', d: 'M48 36V10A26 26 0 0 1 74 36z' })],
+  for: () => [s('path', { class: 'thing', d: 'M68 12h4v50h-4zM72 12l18 9-18 9z' }), arrow('M24 48H58'), ball(12, 48)],
+  with: () => [s('ellipse', { class: 'thing hollow', cx: 48, cy: 36, rx: 36, ry: 24 }), s('circle', { class: 'thing', cx: 36, cy: 36, r: 11 }), ball(58, 36)],
+  about: () => [s('circle', { class: 'thing', cx: 48, cy: 36, r: 12 }), s('circle', { class: 'gap-line', cx: 48, cy: 36, r: 26 }), ball(66, 17)],
+  by: () => [box(20, 26, 34, 36), ball(63, 53), floor()],
+  away: () => [box(8, 20, 20, 36), arrow('M46 28H84'), arrow('M84 50H40'), ball(38, 28)],
   in: () => [s('path', { class: 'thing hollow', d: 'M26 24v34h44V24' }), ball(48, 48)],
   on: () => [box(22, 36, 52, 24), ball(48, 27)],
   at: () => [s('circle', { class: 'thing hollow', cx: 48, cy: 36, r: 22 }), s('path', { class: 'floor', d: 'M48 6v10M48 56v10M18 36h10M68 36h10' }), ball(48, 36)],
@@ -22,6 +28,7 @@ const DRAW = {
   opposite: () => [box(12, 24, 20, 34), s('path', { class: 'gap-line', d: 'M38 42h20' }), ball(74, 42), s('path', { class: 'floor', d: 'M48 14v50' })],
   into: () => [s('path', { class: 'thing hollow', d: 'M42 24v34h40V24' }), arrow('M12 18C30 4 58 6 61 42'), ball(12, 26)],
   'out of': () => [s('path', { class: 'thing hollow', d: 'M14 24v34h40V24' }), arrow('M34 44C36 6 64 4 82 24'), ball(34, 48)],
+  out: () => DRAW['out of'](),
   onto: () => [box(44, 40, 40, 22), arrow('M12 34C24 6 56 4 63 34'), ball(12, 44)],
   off: () => [box(12, 40, 40, 22), arrow('M32 26C46 2 76 12 80 50'), ball(32, 31)],
   through: () => [s('path', { class: 'thing', d: 'M40 8h16v16H40zM40 46h16v18H40z' }), arrow('M8 35H86'), ball(14, 35)],

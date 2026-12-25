@@ -1,6 +1,9 @@
 // The frame of the pages outside the lesson.
-import { h, icon, button } from './dom.js';
+import { h, icon, button, runSign } from './dom.js';
+import { en } from './parts.js';
 import { horizon } from './art.js';
+import { plain } from '../core/find.js';
+import { RUNS } from '../core/plan.js';
 
 /** Title on the snow, under the same sky as the run the learner is in. `back` is [address, name]. */
 export function page({ title, lead, back, seed = 5 }, ...parts) {
@@ -25,6 +28,9 @@ export function later(bring, make) {
   return box;
 }
 
+/** A unit in a list, with its sign, its name in the two languages and its level. */
+export const unitLink = (app, id) => { const u = app.index.byId[id]; return h('li', {}, h('a', { href: `#guia/gramatica/${id}` }, runSign(u.run, RUNS[u.run].name), en(u.title), h('span', { class: 'pt' }, u.pt), h('span', { class: 'n' }, u.level))); };
+
 /** One choice out of a few. */
 export function choice(label, options, now, onPick) {
   return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': label }, options.map(([value, text, name]) => h('button', { type: 'button', 'aria-pressed': String(value === now), on: { click: e => {
@@ -39,6 +45,21 @@ export function fold(title, extra, make, { open = false, id } = {}) {
   const d = h('details', { class: 'seg', id, on: { toggle: () => { if (d.open) fill(); } } }, h('summary', {}, h('span', {}, title), extra && h('span', { class: 'count' }, extra), icon('down')), box);
   if (open) { fill(); d.open = true; }
   return d;
+}
+
+/**
+ * Groups that share a reason, and a field that leaves only the rows with what was typed. Each row keeps its words in data-find.
+ * @param {{name: string, why: string, mark?: Element, label: string, drill?: () => void, table: HTMLElement}[]} groups
+ */
+export function families(groups, { label, hint, none }) {
+  const all = groups.map(g => h('section', { class: 'family' }, h('div', { class: 'family-head' }, g.mark, h('h2', {}, g.name), h('p', {}, g.why), g.drill && h('div', { class: 'row' }, button(g.label, { icon: 'again', on: g.drill }))), h('div', { class: 'tablewrap' }, g.table)));
+  const nothing = h('p', { class: 'muted', role: 'status', hidden: true }, none);
+  const field = h('input', { class: 'field', type: 'search', 'aria-label': label, placeholder: hint, autocomplete: 'off', spellcheck: 'false', on: { input: () => {
+    const q = plain(field.value);
+    for (const f of all) { const rows = [...f.querySelectorAll('tbody tr')]; for (const r of rows) r.hidden = !r.dataset.find.includes(q); f.hidden = rows.every(r => r.hidden); }
+    nothing.hidden = all.some(f => !f.hidden);
+  } } });
+  return [h('div', { class: 'ask-field' }, icon('search'), field), nothing, all];
 }
 
 /** Brings to view what the address names, and says which one it is. */

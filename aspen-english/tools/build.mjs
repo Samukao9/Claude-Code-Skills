@@ -6,7 +6,7 @@ import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
 import { pronounce, oneStress, parsePronunciation, parseSounds } from './pron.mjs';
-import { parseVerbs, parsePlaces, parseTenses, parseTopics } from './lists.mjs';
+import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists } from './lists.mjs';
 import { toEntry } from '../app/js/core/phonetics.js';
 import { bare } from '../app/js/core/markup.js';
 
@@ -58,6 +58,9 @@ for (const s of Object.values(sounds)) {
 // The guide: verbs, places, tenses, and every unit under a subject.
 const ids = units.map(u => u.id), { groups: verbs, errors: e1 } = parseVerbs(read('verbs.txt')), { places, errors: e2 } = parsePlaces(read('places.txt')), { tenses, errors: e3 } = parseTenses(read('tenses.txt'), ids), { topics, errors: e4 } = parseTopics(read('topics.txt'), ids);
 errors.push(...e1, ...e2, ...e3, ...e4);
+const lists = fs.readdirSync(path.join(content, 'lists')).filter(f => f.endsWith('.txt')).sort().flatMap(f => { const got = parseLists(read(`lists/${f}`), f, ids); errors.push(...got.errors); return got.lists; });
+const itemsOf = l => l.groups.flatMap(g => g.items);
+for (const l of lists) for (const x of itemsOf(l)) for (const w of `${bare(x.en)} ${bare(x.ex ?? '')}`.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, `list ${l.key}, ${bare(x.en)}`);
 for (const v of verbs.flatMap(g => g.verbs)) for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
 for (const t of [...places.map(p => bare(p.ex)), ...Object.values(tenses).flatMap(t => t.ex.map(e => e.en))]) for (const w of t.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, 'the guide');
 
@@ -69,10 +72,10 @@ errors.push(...wrong);
 if (loose.length && units.some(u => u.run === 'double')) errors.push(`parts of the books in no unit: ${loose.join(', ')}`);
 
 // Every section of the books needs an activity that teaches it, and every unit its reasons.
-const owned = checkCovers(units, books), noWhy = units.filter(u => !u.why).map(u => u.id), strict = process.argv.includes('--strict');
+const owned = checkCovers(units, books), noWhy = units.filter(u => !u.why).map(u => u.id);
 errors.push(...owned.errors);
-if (strict && owned.loose.length) errors.push(`${owned.loose.length} sections of the books taught in no activity: ${owned.loose.join(', ')}`);
-if (strict && noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(' ')}`);
+if (owned.loose.length) errors.push(`${owned.loose.length} sections of the books taught in no activity: ${owned.loose.join(', ')}`);
+if (noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(' ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -89,9 +92,12 @@ for (const s of segments) write(`units/${s.key}.json`, rows(units.filter(u => u.
 write('index.json', rows([
   ...segments.map(s => ({ type: 'segment', ...s })),
   ...units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
+  ...lists.map(l => ({ type: 'list', key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length })),
 ]));
 write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}:${JSON.stringify(pron[w])}`).join(',\n')}\n}\n`);
 write('sounds.json', rows(Object.values(sounds)));
+fs.mkdirSync(path.join(out, 'lists'));
+for (const l of lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
 write('guide.json', `${JSON.stringify({ verbs, places, tenses, topics })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
 write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
@@ -104,7 +110,8 @@ write('find.json', rows([
   ...Object.entries(tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
   ...Object.values(sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
   ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
+  ...lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
 ]));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB, search ${kb('find.json')} KB, guide ${kb('guide.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}${noWhy.length ? `; ${noWhy.length} units still without ~why` : ''}${owned.loose.length ? `; ${owned.loose.length} sections of the books still in no ~covers` : ''}`);
+console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB, search ${kb('find.json')} KB, guide ${kb('guide.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}`);

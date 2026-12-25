@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseVerbs, parsePlaces, parseTopics, parseTenses } from '../tools/lists.mjs';
+import { parseVerbs, parsePlaces, parseTopics, parseTenses, parseLists } from '../tools/lists.mjs';
 
 test('verbs come in families, each with its reason', () => {
   const { groups, errors } = parseVerbs('// note\n= Nada muda | O verbo já terminava em t.\nput put put | pôr\nget got gotten/got | conseguir, ficar\n');
@@ -38,4 +38,26 @@ test('a tense needs its moment, its reason, its drawing and units that exist', (
   assert.deepEqual(tenses['past-simple'].ex, [{ en: 'I went.', pt: 'Eu fui.' }]);
   assert.match(parseTenses(good, ['g002']).errors.join(), /g001/);
   assert.match(parseTenses(good.replace('why: porque sim\n', ''), ['g001']).errors.join(), /missing why/);
+});
+
+const LIST = '# plurais | Plurais que fogem da regra | Restos de um inglês antigo | g065\n= A vogal de dentro muda | O plural antigo mexia na vogal.\nfoot, {feet} | pé | My {feet} hurt. | Meus pés doem.\ntooth, {teeth} | dente\n= Iguais nos dois | O grupo vale mais que o bicho.\ndeer | veado\n';
+
+test('a list has groups with a reason, and items with or without a sentence', () => {
+  const { lists, errors } = parseLists(LIST, 'plurals.txt', ['g065']);
+  assert.deepEqual(errors, []);
+  assert.deepEqual(lists, [{ key: 'plurais', name: 'Plurais que fogem da regra', lead: 'Restos de um inglês antigo', units: ['g065'], groups: [
+    { name: 'A vogal de dentro muda', why: 'O plural antigo mexia na vogal.', items: [{ en: 'foot, {feet}', pt: 'pé', ex: 'My {feet} hurt.', tr: 'Meus pés doem.' }, { en: 'tooth, {teeth}', pt: 'dente' }] },
+    { name: 'Iguais nos dois', why: 'O grupo vale mais que o bicho.', items: [{ en: 'deer', pt: 'veado' }] }] }]);
+});
+
+test('a list refuses what the learner could not use', () => {
+  const wrong = (from, to) => parseLists(LIST.replace(from, to), 'plurals.txt', ['g065']).errors.join();
+  assert.match(wrong('g065', 'g999'), /plurals\.txt:1 .*g999/);
+  assert.match(wrong(' | O plural antigo mexia na vogal.', ''), /plurals\.txt:2/);
+  assert.match(wrong(' | Meus pés doem.', ''), /plurals\.txt:3 .*translation/);
+  assert.match(wrong('My {feet} hurt.', 'My feet hurt.'), /plurals\.txt:3 .*mark/);
+  assert.match(wrong('tooth, {teeth} | dente', 'foot, {feet} | pé'), /plurals\.txt:4 .*twice/);
+  assert.match(wrong('My {feet} hurt.', 'My favourite {feet} hurt.'), /favourite/);
+  assert.match(wrong('deer | veado\n', ''), /Iguais nos dois.*empty/);
+  assert.match(parseLists('deer | veado\n', 'plurals.txt', []).errors.join(), /outside/);
 });

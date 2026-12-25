@@ -1,7 +1,7 @@
 // Three workbenches of the guide: tenses, irregular verbs and sounds.
 import { h, icon, button } from './dom.js';
-import { en, hear, noVoice } from './parts.js';
-import { page, part, later, reach, choice, fold } from './page.js';
+import { en, hear, hearRow, noVoice } from './parts.js';
+import { page, part, later, reach, choice, fold, families } from './page.js';
 import { timeline } from './timeline.js';
 import { s } from './art.js';
 import { conjugate, contracted, TENSES } from '../core/tenses.js';
@@ -12,7 +12,6 @@ import { loadGuide, ipaOf, isWord } from '../data.js';
 
 const HOME = ['#guia', 'Guia'];
 const irregularOf = groups => Object.fromEntries(groups.flatMap(g => g.verbs.map(v => [v.b, [v.p, v.pp]])));
-const play = (text, label = '') => !noVoice() && Object.assign(hear(text, { label, kind: 'quiet' }), { ariaLabel: `Ouvir: ${text}` });
 
 /* Tenses */
 
@@ -46,9 +45,9 @@ function bench3(app, actions, { verbs, tenses }) {
       h('div', { class: 'row-name' }, h('strong', {}, 'Fora da grade')), ...Object.keys(TENSES).filter(k => TENSES[k].time === 'other').map(cell));
     const t = tenses[bench.tense], pieces = make(bench.tense), short = contracted(pieces);
     detail.replaceChildren(...[h('h2', {}, t.pt[0].toUpperCase() + t.pt.slice(1), ' ', TENSES[bench.tense].en !== t.pt && h('span', { class: 'en muted', lang: 'en' }, TENSES[bench.tense].en)),
-      h('div', { class: 'ex big' }, play(short ?? spokenOf(pieces)), h('div', {}, h('p', { class: 'stem' }, sentence(pieces)), short && h('p', {}, h('span', { class: 'muted' }, 'Na fala: '), en(short)))),
+      h('div', { class: 'ex big' }, hearRow(short ?? spokenOf(pieces)), h('div', {}, h('p', { class: 'stem' }, sentence(pieces)), short && h('p', {}, h('span', { class: 'muted' }, 'Na fala: '), en(short)))),
       h('p', { class: 'when' }, `Uso quando ${t.when}.`), h('p', { class: 'measure' }, t.why), timeline(t.draw),
-      h('ul', { class: 'ex-list' }, t.ex.map(x => h('li', { class: 'ex' }, play(x.en), h('div', {}, en(x.en, 'p', 'formed'), h('p', { class: 'muted small' }, x.pt))))),
+      h('ul', { class: 'ex-list' }, t.ex.map(x => h('li', { class: 'ex' }, hearRow(x.en), h('div', {}, en(x.en, 'p', 'formed'), h('p', { class: 'muted small' }, x.pt))))),
       h('div', { class: 'row' }, button('Treinar este tempo', { icon: 'again', kind: 'main', on: () => drill([bench.tense], t.pt) }), ...t.units.map(u => h('a', { class: 'btn', href: `#guia/gramatica/${u}` }, icon('root'), en(app.index.byId[u].title))))].filter(Boolean));
   }
   const drill = (keys, name) => actions.practise(`Tempos: ${name}`, round => tenseDrill(keys, tenses, irregular, round));
@@ -78,17 +77,11 @@ export function verbsPart(app, actions, [verb]) {
     const { mem } = app.store.get(), total = verbs.reduce((n, g) => n + g.verbs.length, 0), firm = verbs.flatMap(g => g.verbs).filter(v => mem[`verb:${v.b}`]?.s >= 3).length;
     const drill = (name, groups) => actions.practise(name, round => verbDrill(groups, app.store.get().mem, round));
     const form = text => h('td', { lang: 'en' }, text.split('/').map(w => h('span', { class: 'form-of' }, en(w), h('span', { class: 'ipa small' }, ipaOf(w) && `/${ipaOf(w)}/`))));
-    const row = v => h('tr', { id: `verbo-${v.b}`, data: { find: plain(`${v.b} ${v.p} ${v.pp} ${v.pt}`) } }, h('th', { scope: 'row' }, play(`${v.b}, ${v.p.replace('/', ', ')}, ${v.pp.split('/')[0]}`)), form(v.b), form(v.p), form(v.pp), h('td', { class: 'pt' }, v.pt, mem[`verb:${v.b}`]?.s >= 3 && h('span', { class: 'tag solid small' }, icon('check'), 'firme')));
-    const families = verbs.map(g => h('section', { class: 'family' }, h('div', { class: 'family-head' }, h('h2', {}, g.name), h('p', {}, g.why), h('div', { class: 'row' }, button('Treinar esta família', { icon: 'again', on: () => drill(`Verbos: ${g.name}`, [g]) }))),
-      h('div', { class: 'tablewrap' }, h('table', { class: 'verbs' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Base', 'Passado', 'Particípio', 'Em português'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.verbs.map(row))))));
-    const none = h('p', { class: 'muted', hidden: true }, 'Nenhum verbo irregular com essas letras. Se ele existe em inglês, é regular: passado e particípio em -ed.');
-    const filter = h('input', { class: 'field', type: 'search', 'aria-label': 'Filtrar verbos', placeholder: 'Filtrar: bring, trouxe, trazer', autocomplete: 'off', spellcheck: 'false', on: { input: () => {
-      const q = plain(filter.value);
-      for (const f of families) { const rows = [...f.querySelectorAll('tbody tr')]; rows.forEach(r => { r.hidden = !r.dataset.find.includes(q); }); f.hidden = rows.every(r => r.hidden); }
-      none.hidden = families.some(f => !f.hidden);
-    } } });
+    const row = v => h('tr', { id: `verbo-${v.b}`, data: { find: plain(`${v.b} ${v.p} ${v.pp} ${v.pt}`) } }, h('th', { scope: 'row' }, hearRow(`${v.b}, ${v.p.replace('/', ', ')}, ${v.pp.split('/')[0]}`)), form(v.b), form(v.p), form(v.pp), h('td', { class: 'pt' }, v.pt, mem[`verb:${v.b}`]?.s >= 3 && h('span', { class: 'tag solid small' }, icon('check'), 'firme')));
+    const table = g => h('table', { class: 'verbs' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Base', 'Passado', 'Particípio', 'Em português'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.verbs.map(row)));
     if (verb) requestAnimationFrame(() => reach(document.getElementById(`verbo-${verb}`)));
-    return [h('div', { class: 'row' }, button('Treinar todas', { icon: 'again', kind: 'main', on: () => drill('Verbos irregulares', verbs) }), h('span', { class: 'muted' }, `${total} verbos em ${verbs.length} famílias${firm ? `, ${firm} já firmes` : ''}.`)), h('div', { class: 'ask-field' }, icon('search'), filter), none, families];
+    return [h('div', { class: 'row' }, button('Treinar todas', { icon: 'again', kind: 'main', on: () => drill('Verbos irregulares', verbs) }), h('span', { class: 'muted' }, `${total} verbos em ${verbs.length} famílias${firm ? `, ${firm} já firmes` : ''}.`)), 
+      families(verbs.map(g => ({ name: g.name, why: g.why, label: 'Treinar esta família', drill: () => drill(`Verbos: ${g.name}`, [g]), table: table(g) })), { label: 'Filtrar verbos', hint: 'Filtrar: bring, trouxe, trazer', none: 'Nenhum verbo irregular com essas letras. Se ele existe em inglês, é regular: passado e particípio em -ed.' })];
   }));
 }
 
@@ -110,7 +103,7 @@ export function soundsPart(app, actions, [id]) {
     VOWELS.map(v => touch(v, `left:${pc(v[2])};top:${pc(v[3])}`)));
   const pairs = (name, some) => actions.practise(name, round => soundDrill(some, round));
   tell(VOWELS[1], chart.querySelectorAll('.sound-btn')[1]);
-  const card = x => fold([h('span', { class: 'ipa' }, x.ipa.split(' ').map(i => `/${i}/`).join(' ')), ` ${x.name}`], '', () => [h('p', {}, x.mouth), h('p', {}, h('strong', {}, 'O tropeço comum: '), x.trap), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, play(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
+  const card = x => fold([h('span', { class: 'ipa' }, x.ipa.split(' ').map(i => `/${i}/`).join(' ')), ` ${x.name}`], '', () => [h('p', {}, x.mouth), h('p', {}, h('strong', {}, 'O tropeço comum: '), x.trap), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
   if (id) setTimeout(() => reach(document.getElementById(`som-${id}`)), 60);
   return page({ title: 'Sons', lead: 'O português tem sete vogais. O inglês americano usa treze no mesmo espaço da boca.', back: HOME, seed: 91 },
     part('Vogais', h('p', { class: 'measure' }, 'O desenho é a sua boca vista de lado: à esquerda, os dentes; em cima, a boca quase fechada. As manchas são as vogais do português. Quando duas vogais do inglês caem na mesma mancha, o ouvido brasileiro junta as duas, e é por isso que ship e sheep parecem iguais. Toque em uma para ouvir.'), h('div', { class: 'vowel-bench' }, chart, told),

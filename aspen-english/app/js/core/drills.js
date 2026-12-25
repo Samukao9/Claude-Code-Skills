@@ -1,5 +1,6 @@
-// Practice that crosses units: verbs, words, sounds, tenses and reasons. It asks first for what is weak or was never seen.
+// Practice that crosses units: verbs, words, lists, sounds, tenses and reasons. It asks first for what is weak or was never seen.
 import { fromItem, loose, shuffle, causesOf } from './steps.js';
+import { bare, gapsIn } from './markup.js';
 import { conjugate } from './tenses.js';
 
 /** Where the answers of what belongs to no unit are counted. */
@@ -17,6 +18,14 @@ export function verbDrill(groups, mem, round, n = 10) {
   return byNeed(all, v => `verb:${v.b}`, mem, round).slice(0, n).map(v => loose(`verb${round}:${v.b}`,
     { k: 'gap', stem: [`${v.b}, `, forms(v.p, v.b === 'be'), ', ', forms(v.pp)], hint: `Família: ${v.group.name}. ${v.group.verbs.length > 1 ? `Mesma ideia de ${v.group.verbs.filter(x => x !== v).slice(0, 2).map(x => x.b).join(' e ')}.` : ''}`.trim(), why: v.group.why },
     { label: `Passado e particípio de ${v.b}: ${v.pt}`, unit: GUIDE, step: 'grammar', mem: `verb:${v.b}`, say: `${v.b}, ${v.p.replace('/', ' ')}, ${v.pp.split('/')[0]}` }));
+}
+
+/** The items of these groups that have something marked to complete: in their sentence, or in themselves. */
+export function listDrill(list, groups, mem, round, n = 10) {
+  const all = groups.flatMap(group => group.items.map(x => ({ ...x, group, name: bare(x.en), stem: gapsIn(x.ex ?? x.en) }))).filter(x => x.stem.some(Array.isArray));
+  return byNeed(all, x => `list:${list.key}:${x.name}`, mem, round).slice(0, n).map(x => loose(`list${round}:${x.name}`,
+    { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why },
+    { label: 'Complete', unit: GUIDE, step: 'grammar', mem: `list:${list.key}:${x.name}`, say: bare(x.ex ?? x.en) }));
 }
 
 export function wordDrill(units, mem, round, n = 10) {

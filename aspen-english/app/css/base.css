@@ -12,7 +12,7 @@
   --gold: light-dark(#f4b533, #ffc94d);
   --gold-deep: light-dark(#c9851a, #b37d1c);
   --gold-soft: light-dark(#fdf0cf, #38301b);
-  --gold-ink: light-dark(#6e4a00, #ffd67a);
+  --gold-ink: light-dark(#6e4a00, #ffd67a); --glow: light-dark(#f6cd79, #8a6f33);
   --on-gold: #1c1503;
   --green: light-dark(#17704a, #5fcb95);
   --blue: light-dark(#1d59b3, #8ab7ff);
@@ -55,6 +55,7 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 h1, h2, h3, h4 { line-height: 1.18; font-weight: 700; text-wrap: balance; }
 a { color: inherit; }
+mark { color: inherit; background: linear-gradient(transparent 70%, var(--glow) 70% 94%, transparent 94%); }
 button { font: inherit; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
@@ -82,6 +83,7 @@ button { font: inherit; }
 .btn.main:active { border-bottom-width: 1.5px; padding-top: 10.5px; }
 .btn.quiet { background: transparent; border-color: transparent; padding-inline: 10px; }
 .btn.quiet:hover { background: var(--raised); }
+.btn.only { width: 44px; padding: 0; }
 .btn.live { color: var(--patrol); border-color: var(--patrol); }
 .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .field { width: 100%; min-height: 48px; padding: 10px 14px; font: 400 1.25rem/1.45 var(--en); color: var(--ink); background: var(--surface); border: 1.5px solid var(--edge); border-radius: 10px; resize: none; }

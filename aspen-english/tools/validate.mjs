@@ -7,6 +7,7 @@ const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 const POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'phrase', 'phrasal verb', 'idiom', 'conjunction', 'pronoun']);
 const BRITISH = /\b(colou?rs?|favou?rites?|neighbou?rs?|centre|theatre|travell(?:ing|ed|er)|cancelled|(?<!Earl )grey|(?:organ|real|apolog|recogn|critic|emphas|special|priorit)is(?:e|es|ed|er|ers|ing|ation|ations)|cheque|tyres?|mum|behaviou?r|labour|honour|jewellery|metres?|litres?|programme|whilst|flat ?mate)\b/i;
 const BRITISH_ONLY = w => /our|re\b|ll|grey|is|que|yr|mum|mme|whilst|flat/i.test(w) && !/^(color|colors|favorite|favorites|neighbor|neighbors|behavior)$/i.test(w);
+const FANCY = /[\u2013\u2014\u201C\u201D\u2018\u2019]/;
 const LEAST = { teach: 3, watch: 2, say: 6, words: 5, think: 2 };
 
 /** Every English string of a unit, with a name for its place. The US/UK note may show British spelling on purpose. */
@@ -48,6 +49,12 @@ export function collectWords(u) {
   const out = new Set();
   for (const [, s] of english(u)) for (const w of tokens(s)) if (!/\d/.test(w)) out.add(w.toLowerCase());
   return out;
+}
+
+/** What is wrong with an English text the learner will read, or ''. The course is in American English, with the punctuation of a keyboard. */
+export function textProblem(s = '') {
+  const british = BRITISH.exec(s)?.[0];
+  return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : FANCY.test(s) ? `use plain quotes and no dashes: "${s.slice(0, 50)}"` : '';
 }
 
 export function validateUnit(u, { sounds }) {
@@ -94,15 +101,13 @@ export function validateUnit(u, { sounds }) {
     if (gapsIn(w.ex).filter(Array.isArray).length !== 1) bad(`words ${w.w}`, 'the example needs exactly one {word}');
   }
   for (const [where, s] of english(u)) {
-    const british = BRITISH.exec(s ?? '')?.[0];
-    if (british && BRITISH_ONLY(british)) bad(where, `British spelling "${british}"`);
-    if (/[\u2013\u2014\u201C\u201D\u2018\u2019]/.test(s ?? '')) bad(where, `use plain quotes and no dashes: "${s.slice(0, 50)}"`);
+    const problem = textProblem(s);
+    if (problem) bad(where, problem);
     if (/[{}|]| =>| ::/.test(s ?? '')) bad(where, `stray mark in "${s.slice(0, 60)}"`);
   }
   return out;
 }
 
-const FANCY = /[\u2013\u2014\u201C\u201D\u2018\u2019]/;
 /** The reasons: the idea, the uses, the "why" questions and what to ask yourself. */
 function checkWhy(u, bad) {
   const w = u.why, texts = [...w.core, w.tip, ...w.uses.flatMap(x => [x.form, x.when, x.why, x.pt]), ...w.asks.flatMap(x => [x.q, x.a])];

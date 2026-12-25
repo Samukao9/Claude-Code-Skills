@@ -5,6 +5,7 @@
 .measure { max-width: 68ch; }
 h2.line { display: flex; align-items: center; gap: 10px; }
 .reached { border-radius: 12px; box-shadow: 0 0 0 6px color-mix(in oklab, var(--gold) 34%, transparent); }
+tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, transparent); }
 
 /* the signpost at the parting of the ways */
 .signpost { position: relative; }
@@ -34,7 +35,7 @@ h2.line { display: flex; align-items: center; gap: 10px; }
 .ask-field { position: relative; }
 .ask-field > .icon { position: absolute; left: 16px; top: 50%; translate: 0 -50%; color: var(--muted); pointer-events: none; }
 .ask-field .field { padding-left: 50px; min-height: 56px; border-radius: 14px; }
-.finder .row { gap: 0 16px; }
+.finder .row { gap: 0 16px; } .finder > .small:empty { position: absolute; } .found:empty { display: none; }
 .found { display: grid; }
 .found a, .found button { width: 100%; display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; min-height: 52px; padding: 8px 10px; text-align: left; text-decoration: none; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .found a:hover, .found button:hover { background: var(--raised); }
@@ -76,16 +77,25 @@ h2.line { display: flex; align-items: center; gap: 10px; }
 
 /* irregular verbs */
 .family { display: grid; gap: 8px 32px; padding-top: 28px; border-top: 1px solid var(--line); }
-.family-head { display: grid; gap: 8px; align-content: start; } .family-head h2 { font-size: 1.375rem; }
+.family-head { display: grid; gap: 8px; align-content: start; } .family-head h2 { font-size: 1.375rem; } .family-head .place { width: 96px; margin-left: -6px; }
 .verbs { width: 100%; } .verbs th, .verbs td { padding: 4px 12px 4px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.verbs .btn:focus-visible { outline-offset: -3px; }
 .verbs thead th { font-size: .9375rem; font-weight: 600; color: var(--muted); } .verbs th[scope="row"], .verbs thead th:first-child { width: 48px; padding-right: 4px; }
-.verbs th .btn { width: 44px; padding: 0; } .verbs th .btn span:empty, .place-card .btn span:empty, .tense-detail .ex .btn span:empty { display: none; }
 .form-of { display: block; line-height: 1.25; padding: 2px 0; } .form-of .en { display: block; font-size: 1.1875rem; } .form-of .ipa { display: block; line-height: 1.2; } .verbs .pt { color: var(--muted); line-height: 1.3; }
 @media (min-width: 1000px) { .family { grid-template-columns: 300px minmax(0, 1fr); } .family-head { position: sticky; top: calc(var(--bar) + 16px); } }
 @media (max-width: 620px) {
   .verbs thead { display: none; } .verbs tr { display: grid; grid-template-columns: 48px 1fr 1fr 1fr; align-items: center; border-bottom: 1px solid var(--line); padding: 6px 0; }
   .verbs tr[hidden] { display: none; } .verbs th, .verbs td { border: 0; padding: 2px 6px 2px 0; } .verbs th[scope="row"] { grid-row: 1 / span 2; } .verbs td.pt { grid-column: 2 / -1; }
 }
+
+/* lists */
+.catalog { display: grid; gap: 0 40px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); }
+.catalog a { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-content: start; height: 100%; padding: 18px 10px 20px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); border-radius: 12px 12px 0 0; }
+.catalog a:hover { background: var(--raised); } .catalog strong { font-size: 1.25rem; line-height: 1.25; text-wrap: balance; }
+.catalog .n { grid-area: 1 / 2; color: var(--gold-ink); font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.6; } .catalog .muted { grid-column: 1 / -1; line-height: 1.45; }
+.listing td { vertical-align: top; padding-block: 9px; } .listing th[scope="row"] { vertical-align: top; padding-top: 5px; } .listing td:nth-child(2) { width: 42%; }
+.listed { display: block; font-size: 1.1875rem; line-height: 1.3; font-weight: 700; } .listing .formed { font-size: 1.125rem; line-height: 1.35; } .listing .tag { margin-top: 4px; } .listing .pt { display: block; }
+@media (max-width: 620px) { .verbs.listing tr { grid-template-columns: 48px minmax(0, 1fr); align-items: start; } .verbs.listing td { grid-column: 2; width: auto; } .verbs.listing td:empty { display: none; } }
 
 /* sounds */
 .vowel-bench { display: grid; gap: 28px; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; }

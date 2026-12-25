@@ -48,7 +48,7 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
 };
 
 /** Every kind of page of the guide. */
-const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
+const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
 
 async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
@@ -716,6 +716,38 @@ async function run() {
       await page.waitForFunction(() => document.querySelector('.rail [aria-current]').textContent.startsWith('Vocabulary'));
       const now = await current(page);
       assert.deepEqual([now.id, now.i], ['g002', 1]);
+    },
+    async 'an item of a list is found, shown in its place, filtered, practised and counted'() {
+      const page = await screen();
+      await page.go('guia/listas');
+      await page.locator('.finder input').fill('dentes');
+      await page.locator('.found a').first().click();
+      await page.waitForSelector('#item-tooth-teeth.reached');
+      assert.equal(await page.locator('main h1').innerText(), 'Plurais que fogem da regra');
+      const rows = page.locator('.listing tbody tr:visible'), filter = page.locator('main input[type=search]');
+      await filter.fill('ganso');
+      assert.deepEqual([await rows.count(), await page.locator('.family:visible').count()], [1, 1]);
+      await filter.fill('zzz');
+      assert.equal(await page.getByText('Nada nesta lista com essas letras').isVisible(), true);
+      await filter.fill('');
+      await page.locator('.family').first().getByRole('button', { name: 'Treinar este grupo' }).click();
+      await page.waitForSelector('.detour >> text=Plurais que fogem da regra');
+      const { name, answer } = await page.evaluate(async () => {
+        const list = await (await import('/js/data.js')).loadList('plurais'), words = s => s.replace(/\{.*?\}/, '').replace(/\W+/g, ' ').trim(), shown = words(document.querySelector('.stage .stem').textContent);
+        const x = list.groups[0].items.find(i => words(i.ex ?? i.en) === shown);
+        return { name: x.en.replace(/[{}]/g, ''), answer: /\{(.*?)\}/.exec(x.ex ?? x.en)[1] };
+      });
+      await page.locator('.stage .gap').fill('gooses');
+      await press(page, 'Conferir');
+      assert.equal(await page.locator('.stage .fb.right').count(), 0, 'a wrong plural is not accepted');
+      await page.locator('.stage .gap').fill(answer);
+      await press(page, 'Conferir de novo');
+      await page.waitForSelector('.fb.right');
+      const state = await saved(page);
+      assert.equal(state.main.mem[`list:plurais:${name}`].s >= 0, true);
+      assert.equal(state.guia.steps.grammar.ev.length, 1);
+      await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
+      await page.waitForSelector('.listing');
     },
     async 'a scene chosen in the guide is the one that opens, and the words of a stretch can be practised'() {
       const page = await screen();

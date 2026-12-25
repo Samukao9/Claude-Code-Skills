@@ -1,6 +1,7 @@
-// Reads the lists of the guide: irregular verbs by family, prepositions of place, and what each tense is for.
-import { gapsIn } from '../app/js/core/markup.js';
+// Reads what the guide has besides the units: irregular verbs by family, prepositions of place, what each tense is for, and the lists.
+import { bare, gapsIn } from '../app/js/core/markup.js';
 import { parseDrawing } from './parse.mjs';
+import { textProblem } from './validate.mjs';
 
 const clean = s => s.trim().replace(/\s+/g, ' ');
 /** Every line that is not empty nor a note, with its number. */
@@ -76,4 +77,41 @@ export function parseTenses(text, ids) {
   }
   for (const [k, x] of Object.entries(tenses)) for (const need of ['when', 'why', 'draw']) if (!x[need]) errors.push(`tenses.txt ${k}: missing ${need}`);
   return { tenses, errors };
+}
+
+/**
+ * "# plurais | name | about | units" opens a list, "= group | reason" a group in it, and each line is one item:
+ * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts.
+ */
+export function parseLists(text, file, ids) {
+  const lists = [], errors = [];
+  let list = null, group = null, seen;
+  for (const [line, n] of linesOf(text)) {
+    const fail = m => errors.push(`${file}:${n} ${m}`), parts = line.replace(/^[#=] /, '').split(' | ').map(clean);
+    if (line.startsWith('# ')) {
+      const [key, name, lead, units] = parts;
+      if (!units) { fail('expected "# key | name | about | units"'); continue; }
+      lists.push(list = { key, name, lead, units: units.split(' '), groups: [] });
+      group = null; seen = new Set();
+      for (const u of list.units) if (!ids.includes(u)) fail(`no unit ${u}`);
+      continue;
+    }
+    if (line.startsWith('= ')) {
+      const [name, why] = parts;
+      if (!list || !why) { fail('expected "= group | reason" inside a list'); continue; }
+      list.groups.push(group = { name, why, items: [] });
+      continue;
+    }
+    if (!group) { fail('item outside a group'); continue; }
+    const [en, pt, ex, tr, more] = parts, name = bare(en);
+    if (!pt || more) { fail('expected "item | meaning | sentence | translation"'); continue; }
+    if (ex && !tr) { fail('sentence without translation'); continue; }
+    if (ex && !gapsIn(ex).some(Array.isArray)) fail('no {mark} in the sentence');
+    if (seen.has(name)) fail(`"${name}" is here twice`);
+    seen.add(name);
+    for (const s of [en, ex]) { const problem = textProblem(s); if (problem) fail(problem); }
+    group.items.push(ex ? { en, pt, ex, tr } : { en, pt });
+  }
+  for (const l of lists) for (const g of l.groups) if (!g.items.length) errors.push(`${file} ${l.key}, ${g.name}: empty group`);
+  return { lists, errors };
 }

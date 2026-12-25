@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { search, plain } from '../app/js/core/find.js';
+import { search, plain, slug } from '../app/js/core/find.js';
 
 const rows = [
   { k: 'unit', at: 'g001', t: 'am, is, are', s: 'ser e estar no presente' },
@@ -37,4 +37,21 @@ test('a form of a verb brings the verb before the units that use it', () => {
   const more = [{ k: 'unit', at: 'g011', t: 'worked, got, went' }, { k: 'unit', at: 'b006', t: 'the lights went out' }, { k: 'verb', at: 'go', t: 'go, went, gone', s: 'ir' }];
   assert.deepEqual(search(more, 'went').map(r => r.at), ['go', 'g011', 'b006']);
   assert.deepEqual(search(more, 'wen').map(r => r.k), ['unit', 'unit', 'verb'], 'only the whole form counts');
+});
+
+test('the address of an item of a list has no spaces, accents or signs', () => {
+  assert.equal(slug('foot, feet'), 'foot-feet');
+  assert.equal(slug("I'd rather you stay"), "i'd-rather-you-stay");
+  assert.equal(slug('Did you eat yet?'), 'did-you-eat-yet');
+});
+
+test('an item of a list comes after the unit and the reasons, and before single words', () => {
+  const some = [{ k: 'word', at: 'g1', t: 'afraid' }, { k: 'list', at: 'x', t: 'afraid' }, { k: 'unit', at: 'g2', t: 'afraid' }];
+  assert.deepEqual(search(some, 'afraid').map(r => r.k), ['unit', 'list', 'word']);
+});
+
+test('a plural finds the singular, after what has the plural itself', () => {
+  const some = [{ k: 'list', at: 'x', t: 'tooth, teeth', s: 'dente' }, { k: 'word', at: 'g1', t: 'teeth', s: 'dentes' }, { k: 'word', at: 'g2', t: 'bus', s: 'ônibus' }];
+  assert.deepEqual(search(some, 'dentes').map(r => r.at), ['g1', 'x']);
+  assert.deepEqual(search(some, 'bus').map(r => r.at), ['g2']);
 });

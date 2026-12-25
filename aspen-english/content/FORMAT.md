@@ -7,8 +7,9 @@ Cada arquivo `content/<pista>/NN-nome.txt` é um trecho do mapa, com as unidades
 1. Copie uma unidade de `content/green/01-present.txt` e troque o cabeçalho. O id tem a letra da pista (`g` verde, `b` azul, `k` diamante preto, `d` diamante duplo) e três algarismos.
 2. Escreva as seções com texto original e grafia americana. Toda a unidade usa a mesma cena, e as frases de `~say` alimentam ditado, shadowing, tradução e revisão.
 3. Para cada resposta, cadastre as variações que um falante aceitaria. Contrações, negativas curtas, números, pontuação e maiúsculas o corretor já resolve.
-4. Rode `npm run build` e corrija até sair `N units in M segments`.
-5. Abra a unidade com `npm run serve` e responda como aluno: uma vez certo, uma vez com o erro mais provável.
+4. Feche com `~covers`, que diz qual atividade ensina cada seção do livro, e com `~why`, o porquê das formas.
+5. Rode `npm run build` e corrija até sair `N units in M segments`.
+6. Abra a unidade com `npm run serve` e responda como aluno: uma vez certo, uma vez com o erro mais provável.
 
 ## Cabeçalho
 
@@ -49,8 +50,35 @@ Uma unidade sem livro fica sem `refs`. O build acusa exercício repetido, exerc�
 | `~write` | a tarefa e, com `- `, os critérios | tarefa e 2 critérios |
 | `~think` | um pedido por linha | 2 |
 | `~test` | perguntas e `open:` com a tarefa final | 3 perguntas e `open` |
+| `~covers` | `seção do livro \| o que ela ensina \| onde a unidade ensina isso` | uma linha por seção das `refs` |
+| `~why` | a ideia central, os usos, as dúvidas e a pergunta de bolso | ver abaixo |
 
 Classes de palavra: `noun`, `verb`, `adjective`, `adverb`, `preposition`, `phrase`, `phrasal verb`, `idiom`, `conjunction`, `pronoun`.
+
+## O porquê
+
+`~why` alimenta a raiz da unidade: a primeira ideia da etapa Grammar, o botão "Por que é assim?" de cada correção, o guia, a busca e o treino de porquês.
+
+```
+~why
+A ideia por trás de todas as formas. Uma linha em branco abre outro parágrafo.
+draw: legenda do desenho :: now ; box -5 -3 last week ; bar -2 0 this week
+places: in, on, at
+= am | o sujeito é I | Am existe só para I. | {I'm} ready. | Estou pronto. | {I'm} from Recife.
+? Por que I'm hungry, e não I have hunger? || O inglês descreve o estado da pessoa.
+! Quem é o sujeito: I, um só, ou you e mais de um?
+```
+
+| Linha | O que é |
+|---|---|
+| texto solto | a ideia central, com pelo menos um parágrafo |
+| `draw:` | linha do tempo, opcional. Marcas: `now`, `dot 2`, `dots -4,-3,-2`, `aim 3`, `bar -2 0`, `wave -1 1`, `link -3 0`, `box -5 -3`, cada uma com um nome opcional. As posições vão de -6 a 6 |
+| `places:` | preposições que têm desenho em `app/js/ui/places.js`, opcional |
+| `=` | `forma \| quando \| por quê \| exemplo com {forma} \| tradução \| outro exemplo`. O "quando" completa a frase "Uso quando" e não se repete na unidade. O último exemplo é opcional e entra só no treino |
+| `?` | uma dúvida que termina em ponto de interrogação, `\|\|` e a resposta |
+| `!` | a pergunta que o aluno faz a si mesmo na hora de falar. Uma por unidade |
+
+Em `~covers`, a primeira parte é a seção: `ess 1A`, `bas 1B`, `int 13A` ou `azar 1-2`. A última aponta para uma ou mais atividades: `t1` (ideia 1 de `~teach`), `x1` (erro de `~watch`), `w1` (uso de `~why`), `q1` (dúvida de `~why`), `form`, `usuk`, `words`, `talk`, `read`, `say`, e `pdf` quando a seção só tem exercícios. O build recusa seção sem dono.
 
 ## Perguntas
 
@@ -66,6 +94,30 @@ Toda pergunta começa com `? ` e pode terminar com ` || pista || por quê`.
 | Ortografia | `? [Escreva a forma com -ing] put => putting` Qualquer instrução que comece com `Escreva a forma` exige a grafia exata. |
 
 Outras instruções entre colchetes funcionam como frase inteira: `[Passe para a negativa]`, `[Faça a pergunta]`, `[Reescreva com anything]`.
+
+## O guia
+
+| Arquivo | O que vai em cada linha |
+|---|---|
+| `verbs.txt` | `= família \| por quê` e, abaixo dela, `go went gone \| ir`. Uma barra separa duas formas do mesmo tempo, a americana primeiro |
+| `places.txt` | `in \| dentro de \| The boots are {in} the box. \| As botas estão na caixa.` |
+| `tenses.txt` | `# past-simple \| passado simples \| g011 b005` e as linhas `when:`, `why:`, `draw:` e `ex:` |
+| `topics.txt` | `be \| Be \| ser e estar \| g001-g003 b001`. Toda unidade entra em um assunto, e só em um |
+| `sounds.txt` | os sons, com os pares que os brasileiros confundem |
+| `lists/*.txt` | as listas de consulta |
+
+Uma lista junta itens que obedecem ao mesmo porquê:
+
+```
+# plurais | Plurais que fogem da regra | Uma ou duas frases sobre a lista. | g065 b067 k007
+
+= A vogal de dentro muda | O porquê deste grupo.
+foot, {feet} | pé | My {feet} hurt. | Meus pés doem.
+louse, {lice} | piolho
+oxygen | oxigênio
+```
+
+A parte entre chaves vira a lacuna do treino. Sem frase, a lacuna sai do próprio item, e sem chaves o item fica só para leitura. Dentro das chaves, `|` sem espaços separa respostas válidas: `{to snow|snowing}`.
 
 ## O que costuma quebrar o build
 

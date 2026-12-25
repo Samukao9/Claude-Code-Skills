@@ -46,7 +46,6 @@
 .stem { font: 400 clamp(1.375rem, 3.6vw, 1.75rem)/1.45 var(--en); }
 .stem.pt { font-family: var(--pt); font-size: clamp(1.1875rem, 3vw, 1.4375rem); }
 .stem.wrong { text-decoration: underline wavy var(--patrol) 1.5px; text-underline-offset: 7px; line-height: 1.8; }
-.stem mark, .formed mark { background: linear-gradient(transparent 58%, color-mix(in oklab, var(--gold) 58%, transparent) 58% 94%, transparent 94%); color: inherit; }
 .stem .blank { display: inline-block; min-width: 3.5em; border-bottom: 2.5px solid var(--edge); }
 .gap { display: inline-block; vertical-align: baseline; min-height: 0; height: 1.7em; width: auto; max-width: 100%; margin: 2px 3px; padding: 0 8px; font: inherit; color: var(--ink); background: var(--raised); border: 0; border-bottom: 3px solid var(--edge); border-radius: 6px 6px 0 0; }
 .gap:focus { outline: 3px solid var(--focus); outline-offset: 0; }
@@ -161,7 +160,6 @@
 .why-body .when { font-weight: 700; font-size: 1.125rem; }
 .ex { display: grid; grid-template-columns: auto 1fr; gap: 4px; align-items: center; }
 .ex:not(:has(.btn)) { grid-template-columns: 1fr; }
-.ex .btn { width: 44px; padding: 0; } .ex .btn span:empty { display: none; }
 .formed { font-size: 1.3125rem; line-height: 1.4; }
 .asks { border-top: 1px solid var(--line); }
 .ask { border-bottom: 1px solid var(--line); }

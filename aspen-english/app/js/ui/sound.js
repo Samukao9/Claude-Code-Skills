@@ -92,8 +92,7 @@ export function readaloud(a, env) {
 
 export function transcript(a, env) {
   const { audio } = a.ctx;
-  const items = audio.lines.map(([who, text]) => h('li', {}, hear([[who, text]], { label: '', kind: 'quiet' }), h('div', {}, h('p', { class: 'who' }, who), en(text, 'p'), speechNotes(text))));
-  items.forEach((li, i) => li.querySelector('button').setAttribute('aria-label', `Ouvir a fala ${i + 1}, ${audio.lines[i][0]}`));
+  const items = audio.lines.map(([who, text]) => h('li', {}, hear([[who, text]], { only: true, kind: 'quiet' }), h('div', {}, h('p', { class: 'who' }, who), en(text, 'p'), speechNotes(text))));
   const follow = i => items.forEach((li, k) => li.classList.toggle('now', k === i));
   env.enable('Já entendi a conversa');
   return h('div', { class: 'act' }, audioBar(audio, { onLine: follow }), tapWords(h('ol', { class: 'lines' }, items), env.word), h('p', { class: 'small muted' }, 'Toque em uma palavra para ver a pronúncia.'));
