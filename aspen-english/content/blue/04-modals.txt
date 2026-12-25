@@ -626,7 +626,7 @@ Questions and negatives use do: "Do you have to go?" "She doesn't have to come."
 ~form
 time | necessary | not necessary | forbidden
 now | I {have to} go. | I {don't have to} go. | You {must not} touch it.
-past | I {had to} go. | I {didn't have to} go. |  I {wasn't allowed to}.
+past | I {had to} go. | I {didn't have to} go. | I {wasn't allowed to}.
 future | I{'ll have to} go. | I {won't have to} go. | You {can't} go.
 
 ~watch
@@ -668,7 +668,7 @@ Mrs. Novak: You won't have to. Give me the telephone.
 Dev: What are you going to say?
 Mrs. Novak: That they don't have to pay for soup, and they must not insult it.
 ? What must competitors wear, according to the contract? => The official hat. | An official hat. | The sponsor's hat.
-? What's the difference in "You won't have to"? :: It won't be necessary. | It will be forbidden. | It was a mistake.
+? What does "You won't have to" mean? :: It won't be necessary. | It will be forbidden. | It was a mistake.
 ? Which clause makes Mrs. Novak angry? => Clause nine. | Nine. | The food clause.
 
 ~read The rules of the beach house

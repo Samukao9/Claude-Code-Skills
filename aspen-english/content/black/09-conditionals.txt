@@ -26,7 +26,7 @@ world | if | then
 real, always | if it {rains} | the roof {leaks}
 real, later | if it {rains} | we'll {get} wet
 unreal, now | if it {rained} | we'd {get} wet
-unreal, then | if it {had} rained | we'd {have} got wet
+unreal, then | if it {had} rained | we'd {have} gotten wet
 
 ~watch
 If I will see him, I'll tell him. => If I see him, I'll tell him. :: If + presente, sem will.
@@ -231,7 +231,7 @@ What do you do every day that would have surprised you ten years ago?
 ? If I had taken that plane, I __ here now. :: wouldn't be | wouldn't have been | won't be || Resultado agora. || I wouldn't be here now.
 ? {Should} you see my cat, tell her that I've changed. (if) || Caso você veja. || Should you see my cat.
 ? [Diga em inglês] Sem você, eu estaria perdido. => Without you, I'd be lost. | Without you, I would be lost.
-? [Corrija] Had she not wake me, I would sleep now. => Had she not woken me, I would be sleeping now. | Had she not woken me, I would still be sleeping now. | Had she not woken me, I would be asleep now.
+? [Corrija] Had she not wake me, I would sleep now. => Had she not woken me, I would be sleeping now. | Had she not woken me up, I would be sleeping now. | Had she not woken me up, I would still be sleeping now. | Had she not woken me up, I would be asleep now. | Had she not woken me, I would still be sleeping now. | Had she not woken me, I would be asleep now.
 open: Tell a story in which one envelope, one coin or one missed bus decides everything. Say what would have happened otherwise, and who'd be sitting here instead of you.
 
 ~covers
@@ -288,7 +288,7 @@ you're {leaving} | I wish you {weren't} leaving
 
 ~watch
 I wish I would be taller. => I wish I were taller. | I wish I was taller. :: Sobre si mesmo, agora: were ou was, sem would.
-He acts as if he is the owner, and he's the cook. => He acts as if he were the owner, and he's the cook. | He acts as if he owned the place, and he's the cook. | He acts like he owns the place, and he's the cook. | He acts as though he were the owner, and he's the cook. :: Não é verdade: were.
+He acts as if he would be the owner, and he's the cook. => He acts as if he were the owner, and he's the cook. | He acts as if he was the owner, and he's the cook. | He acts as if he's the owner, and he's the cook. | He acts as if he owned the place, and he's the cook. | He acts like he owns the place, and he's the cook. | He acts as though he were the owner, and he's the cook. :: Não é verdade: were, sem would. Na conversa também se ouve as if he's.
 I wish you have a good trip. => I hope you have a good trip. | I wish you a good trip. | Have a good trip. :: Possível: hope. Ou wish you + substantivo.
 
 ~usuk

@@ -154,7 +154,7 @@ welp, I {suppose} | we'll be off in an {hour}
 ~watch
 No more, thanks. I'm satisfied of food. => No more, thanks. I'm full. | No, thanks. I'm full. | No more, thank you. I'm full. | I'm full, thanks. | No more, thanks. I've had enough. :: Estar satisfeito (à mesa) = be full.
 This dish takes potatoes and cheese. => This dish has potatoes and cheese in it. | There are potatoes and cheese in this dish. | This dish is made with potatoes and cheese. | There's potatoes and cheese in this dish. :: Leva batata = has potatoes in it.
-Serve yourself! => Help yourself! | Help yourselves! :: Sirva-se = help yourself.
+Stay at will! There's plenty of pie. => Make yourself at home! There's plenty of pie. | Make yourselves at home! There's plenty of pie. | Help yourself! There's plenty of pie. | Help yourselves! There's plenty of pie. :: Fique à vontade = make yourself at home. Para a comida, help yourself.
 
 ~usuk
 In Britain a casserole is a stew. In most of America it's anything that's been baked under cheese, and around here, if there are potatoes on top, it's hotdish, and you'll be asked for the recipe.
@@ -229,8 +229,8 @@ What does your family say instead of "I love you"?
 ~test
 ? "How was his singing?" "Oh, it was __." He didn't sing again. :: different | not too bad | wonderful || O "não gostei" local. || Oh, it was different.
 ? We're going down to the lake. Do you want to come {with}? (one word) || Vir junto. || Do you want to come with?
-? [Diga em inglês] Sirva-se, e não seja tímido. => Help yourself, and don't be shy. | Help yourself, and don't be bashful. | Help yourself and don't be shy. | Help yourself and don't be bashful.
-? [Corrija] Serve yourself! This dish takes cheese. => Help yourself! This dish has cheese in it. | Help yourself! There's cheese in this dish. | Help yourself! This dish is made with cheese.
+? [Diga em inglês] Sirva-se, e não seja tímido. => Help yourself, and don't be shy. | Help yourself, and don't be bashful. | Help yourself and don't be shy. | Help yourself and don't be bashful. | Serve yourself, and don't be shy. | Serve yourself and don't be shy.
+? [Corrija] Stay at will! This dish takes cheese. => Help yourself! This dish has cheese in it. | Help yourself! There's cheese in this dish. | Help yourself! This dish is made with cheese. | Make yourself at home! This dish has cheese in it. | Make yourself at home! There's cheese in this dish. | Make yourself at home! This dish is made with cheese.
 open: You're at a potluck in the middle of a storm, and nobody can go home. Tell us who's there, what's on the table, and what isn't being said.
 
 ~why
@@ -318,7 +318,7 @@ Gus: All I'll say is that there was always a note. "Keep your chin to the grinds
 ? "He always {got} up for the doughnuts." (get)
 
 ~read Just after
-My grandfather watched the same terrible show every evening at seven. It was from the fifties: a man, a wife, a ladder. The jokes were the kind that you can see coming from the next county. He never laughed. He leaned forward with one hand behind his ear, and if I talked, up went a finger. "It isn't even funny, Grandpa," I said. I was eleven, and I knew what was funny. "No," he agreed. "It's awful." Then the man would fall off the ladder, and the audience would roar, and my grandfather would sit back, like somebody who's just been handed a cup of tea. It took me years to ask the right question. They'd recorded all that laughter in one week, he told me, in a studio in Burbank, and then they'd used it for everything. He and my grandmother had gone because it was free, and because it was cool in there. He turned up the sound. The man was climbing the ladder. "Not at the punch line," said my grandfather. "Just after. When they've all finished." The man fell. They roared. It died away. And then, half a second behind everybody else, came one more: a small, late, helpless hoot, like an owl that's finally got it. "She never understood it the first time," he said.
+My grandfather watched the same terrible show every evening at seven. It was from the fifties: a man, a wife, a ladder. The jokes were the kind that you can see coming from the next county. He never laughed. He leaned forward with one hand behind his ear, and if I talked, up went a finger. "It isn't even funny, Grandpa," I said. I was eleven, and I knew what was funny. "No," he agreed. "It's awful." Then the man would fall off the ladder, and the audience would roar, and my grandfather would sit back, like somebody who's just been handed a cup of tea. It took me years to ask the right question. They'd recorded all that laughter in one week, he told me, in a studio in Burbank, and then they'd used it for everything. He and my grandmother had gone because it was free, and because it was cool in there. He turned up the sound. The man was climbing the ladder. "Not at the punch line," said my grandfather. "Just after. When they've all finished." The man fell. They roared. It died away. And then, half a second behind everybody else, came one more: a small, late, helpless hoot, like an owl that finally got it. "She never understood it the first time," he said.
 ? Why did the grandfather watch the show? => To hear his wife laugh. | To hear his wife's laugh. | He wanted to hear his wife laugh. | Because his wife's laugh was in it. | His wife's laugh was in it. | To hear his wife. | To hear my grandmother laugh. | To hear her laugh. | To hear the grandmother laugh. | Because he could hear his wife laugh.
 ? How could he tell which laugh was hers? :: It came after all the others. | It was the loudest. | She said his name.
 ? "Not at the punch line. Just {after}." (one word)
@@ -465,7 +465,7 @@ twist: They ask you what the worst part is.
 
 ~write
 Write a letter to yourself on the first day of all.
-- one thing that you'd have got wrong then, and that you get right now
+- one thing that you'd have gotten wrong then, and that you get right now
 - one sentence in the simplest English that you know
 - there's no advice until the very end
 

@@ -14,7 +14,7 @@ They work with a noun or alone: "These boots are wet." "These are wet." || Com s
 Use "this is" to introduce people and on the phone: "This is my friend Lucia." "Hi, this is Dev." || Apresentar alguém: This is... Nunca "she is Lucia" na apresentação.
 ? On the phone: "Hello, __ is Rafael. Is Maya there?" :: this | here | I || Ao telefone, como você se identifica? || This is Rafael.
 "That" points at something that someone just said or did: "That's true." "That was a great game!" || Isso que você acabou de dizer: that.
-? "I passed the exam!" "__ great!" :: That's | This is | Those are || Reação ao que foi dito. || That's great!
+? "I passed the exam!" "__ great!" :: That's | Those are | It has || Reação ao que foi dito. || That's great!
 
 ~form
 place | one | more than one
@@ -24,7 +24,7 @@ there | {that} boot | {those} boots
 ~watch
 This boots are new. => These boots are new. :: Plural: these.
 Look at these mountains over there. => Look at those mountains over there. :: Longe: those.
-"I'm getting married." "This is wonderful!" => "I'm getting married." "That's wonderful!" | That's wonderful! :: Reagindo a uma notícia: That's.
+This is my friends, Maya and Jim. => These are my friends, Maya and Jim. | These are my friends Maya and Jim. :: São dois: these are.
 
 ~usuk
 On the phone Americans ask "Who is this?" The British ask "Who's that?" Both want to know who is calling.
@@ -99,8 +99,8 @@ open: Show a visitor your workplace, school or neighborhood: what's this, what a
 ~covers
 ess 73A, bas 72A | this, these perto; that, those longe | t1 form w1 w2 x1 x2
 ess 73B, bas 72B | com nome ou sem nome | t2
-ess 73C, bas 72C | that para o que aconteceu ou o que alguém disse | t4 w4 x3
-ess 73D, bas 72D | this is ao telefone e nas apresentações | t3 w3 usuk
+ess 73C, bas 72C | that para o que aconteceu ou o que alguém disse | t4 w4 q2
+ess 73D, bas 72D | this is ao telefone e nas apresentações | t3 w3 x3 usuk
 
 ~why
 O inglês mede só duas distâncias: ao alcance da mão ou fora dela. O português tem três no papel (este, esse, aquele), e na conversa também acaba usando duas.
@@ -111,7 +111,7 @@ A distância não precisa ser física. O que você está dizendo ou segurando é
 = this is Dev | apresento alguém ou digo quem fala ao telefone | A pessoa está do meu lado, ou sou eu mesmo. O português diz "aqui é o Dev". | Lucia, {this is} my brother. | Lucia, este é meu irmão. | Hi, {this is} Maya from the front desk.
 = that's great, that was fun | comento o que alguém disse ou o que acabou de acontecer | O fato já passou ou veio da outra pessoa. | "I got the job!" "{That's} wonderful!" | "Consegui o emprego!" "Que maravilha!" | {That was} a good movie.
 ? Por que This boots está errado? || This é singular. O inglês quase não combina palavras em número, e esta é uma das poucas exceções: this boot, these boots.
-? Por que não respondo This is wonderful! quando alguém me dá uma notícia? || This puxaria a notícia para o seu lado, como se ela fosse sua. Funciona quando você mesmo está vivendo a coisa: provou o bolo e diz This is wonderful!
+? Por que That's wonderful! quando alguém me dá uma notícia? || A notícia veio da outra pessoa, e that aponta para o lado dela. This is wonderful! cabe quando a alegria também é sua: você provou o bolo, ou vai ser padrinho do casamento.
 ? Por que se confunde this com these ao ouvir? || A vogal de this é curta e relaxada. A de these é longa e tensa, e o s dela vibra como z.
 ! Está comigo? This, these. Está lá ou veio do outro? That, those.
 
@@ -957,7 +957,7 @@ zero of two | {neither} | {Neither} room is free.
 ~watch
 Both of us doesn't smoke. => Neither of us smokes. | Neither of us smoke. | Both of us don't smoke. :: Zero de dois: neither of us.
 None of my parents speaks English. (two people) => Neither of my parents speaks English. | Neither of my parents speak English. :: Dois: neither, não none.
-The two are good. => Both are good. | Both of them are good. | They're both good. :: Os dois = both.
+The both are good. => Both are good. | Both of them are good. | They're both good. :: Os dois = both, sem the.
 
 ~usuk
 Same in both. "Either way" (in both cases) is very common in speech: "Either way, we lose."

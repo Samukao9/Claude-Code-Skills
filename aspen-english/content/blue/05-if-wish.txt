@@ -390,7 +390,7 @@ possible | I hope you {pass}.
 ~watch
 I wish you pass the exam. => I hope you pass the exam. :: Possível: hope.
 I wish the bus comes soon. => I wish the bus would come. | I hope the bus comes soon. :: Impaciência: would come.
-I wish you didn't shout at me all the time! (stop doing it!) => I wish you wouldn't shout at me all the time! :: Reclamação: wouldn't.
+I wish you won't shout at me all the time! => I wish you wouldn't shout at me all the time! | I wish you didn't shout at me all the time! :: Depois de wish, will vira would: wouldn't.
 
 ~usuk
 Same in both. "Best wishes" ends friendly emails in the US and the UK, but "Good luck!" is what people say, not "I wish you luck", unless it's formal.

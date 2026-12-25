@@ -877,7 +877,7 @@ question | {Had} you | {seen} it?
 ~watch
 When we arrived, the movie has started. => When we arrived, the movie had started. | When we arrived, the movie had already started. :: Antes de um passado: had.
 I didn't recognize him because he had change a lot. => I didn't recognize him because he had changed a lot. :: Had + particípio.
-It was the first time I saw snow in my life. (in a story) => It was the first time I had seen snow in my life. | It was the first time I'd seen snow in my life. :: It was the first time... had seen.
+It was the first time I have seen snow. => It was the first time I had seen snow. | It was the first time I'd seen snow. | It was the first time I saw snow. :: Com it was, had seen. Com it is, have seen.
 
 ~usuk
 In speech Americans often use the simple past when the order is clear: "I already ate when he got there." In writing, "had" keeps the order clean.
