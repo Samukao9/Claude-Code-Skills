@@ -36,6 +36,7 @@
 
 .stage { width: 100%; max-width: 780px; margin: 0 auto; padding: 4px var(--gap) 160px; }
 .detour { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; } .detour:not(:has(.glimpse)) { grid-template-columns: minmax(0, 1fr) auto; }
+.detour .in-short { display: none; }
 .detour p { display: grid; line-height: 1.3; } .detour strong { font-weight: 800; font-size: 1.1875rem; line-height: 1.2; } .detour .small { color: var(--muted); }
 .act { display: grid; gap: 20px; }
 .stage > .act { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px var(--pad) var(--pad); overflow: clip; }
@@ -60,6 +61,7 @@
 .stem { font: 400 clamp(1.375rem, 3.6vw, 1.75rem)/1.45 var(--en); }
 .stem.pt { font-family: var(--pt); font-size: clamp(1.1875rem, 3vw, 1.4375rem); }
 .stem.wrong { text-decoration: underline wavy var(--patrol) 1.5px; text-underline-offset: 7px; line-height: 1.8; }
+.clue { display: inline-block; font: 500 .74em/1.3 var(--pt); color: var(--muted); }
 .stem .blank { display: inline-block; min-width: 3.5em; border-bottom: 2.5px solid var(--edge); }
 .gap { display: inline-block; vertical-align: baseline; min-height: 0; height: 1.7em; width: auto; max-width: 100%; margin: 2px 3px; padding: 0 8px; font: inherit; color: var(--ink); background: var(--raised); border: 0; border-bottom: 3px solid var(--edge); border-radius: 6px 6px 0 0; }
 @media (pointer: coarse) { .gap { height: max(1.7em, 44px); } .chunk { min-height: 44px; } }
@@ -245,7 +247,9 @@
   .lesson-head:not(.arriving *), .word-step:not(.arriving *) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
   .rail { padding-top: 8px; }
   .detour { padding: 10px 6px 0; gap: 6px 12px; } .detour .row a, .detour.going .small { display: none; } .detour .btn { font-size: .9375rem; padding-inline: 12px; }
-  .detour:has(.glimpse) p { display: contents; } .detour strong { font-size: 1.0625rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .detour:has(.glimpse) .small { grid-area: 2 / 1 / 2 / -1; }
+  .detour:has(.glimpse) p { display: contents; } .detour:has(.glimpse) .small { grid-area: 2 / 1 / 2 / -1; }
+  .detour strong { font-size: 1.0625rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; } .detour .name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .detour .subject { font-weight: 400; font-size: .9375rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .detour .colon, .detour .at-length { display: none; } .detour .in-short { display: inline-flex; align-items: center; gap: 6px; }
   .stage > .act:not(.along + .act) { margin-top: 18px; }
 }
 /* a low window starts at the activity, however short it is */

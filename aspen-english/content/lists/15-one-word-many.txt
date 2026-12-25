@@ -1,0 +1,154 @@
+// One noun, adjective or small word in Portuguese, several in English. "word | meaning | sentence with {form} (the words to choose from) | translation"
+
+# uma-palavra-varias | Uma palavra nossa, várias em inglês | Céu, conta, alto, até, ainda: a mesma palavra em português, e nomes diferentes em inglês conforme a coisa ou o momento. | g038 g046 g074 g085 g094 b108 b109 b114 b117 k012 | pt
+
+= Casa, trabalho, viagem | House é a construção, e home é onde a sua vida está. Job se conta, work não. Trip é a ida e a volta juntas, e travel é viajar em geral.
+house | casa, a construção | They're building a {house|home} (casa) by the lake. | Estão construindo uma casa perto do lago.
+home | casa, onde se mora | I'm tired. I want to go {home} (house / home). | Estou cansado. Quero ir para casa.
+job | emprego, serviço que se conta | I have two {jobs} (job / work). | Tenho dois empregos.
+work | trabalho, em geral | I have so much {work} (job / work) today. | Tenho tanto trabalho hoje.
+trip | uma viagem, ida e volta | How was your {trip} (trip / travel)? | Como foi a viagem?
+travel | viajar, viagens em geral | I'd like to {travel} (trip / travel) more. | Eu gostaria de viajar mais.
+flight | viagem de avião, voo | Have a good {flight} (viagem de avião)! | Boa viagem!
+ride | trajeto dentro de um veículo | The {ride} (ride / travel) up the hill is slow and cold. | A subida até o topo é lenta e fria.
+
+= Tempo, hora, vez | Time é o tempo que passa, a hora no relógio e a vez que se repete. Hour é uma duração de sessenta minutos. Weather é o tempo lá fora, e turn é a sua vez na fila.
+time | tempo que passa | I don't have {time} (time / hour / weather) today. | Não tenho tempo hoje.
+what time | que horas | What {time} (time / hour) is it? | Que horas são?
+an hour | uma hora, sessenta minutos | We waited for an {hour} (time / hour). | Esperamos uma hora.
+the weather | o tempo lá fora | The {weather} (time / weather) is awful today. | O tempo está horrível hoje.
+three times | três vezes | I've called her three {times} (time / turn). | Já liguei para ela três vezes.
+this time | desta vez | Let's do it right this {time} (time / turn). | Vamos fazer direito desta vez.
+your turn | a sua vez | I went first, so now it's your {turn} (time / turn). | Eu fui primeiro, então agora é a sua vez.
+once | uma vez | I've been there only {once|one time} (uma vez). | Só estive lá uma vez.
+on time | na hora, sem atraso | The bus is always on {time} (time / hour). | O ônibus sempre chega na hora.
+season | estação do ano, temporada | Winter is my favorite {season} (season / station). | O inverno é minha estação favorita.
+station | estação de trem, posto | Get off at the next {station} (season / station). | Desça na próxima estação.
+
+= Céu, dedo, carne, sombra | O inglês deu dois nomes ao que o português junta: o céu do avião e o da oração, o dedo que segura e o que anda dentro da bota.
+sky | céu que se vê | The {sky} (sky / heaven) is so clear tonight. | O céu está tão limpo hoje à noite.
+heaven | céu, paraíso | This hot tub is {heaven} (sky / heaven). | Esta banheira quente é o paraíso.
+finger | dedo da mão | I lost my gloves, and my {fingers} (finger / toe) are frozen. | Perdi as luvas, e meus dedos estão congelados.
+toe | dedo do pé | These boots are too tight. I can't move my {toes} (finger / toe). | Estas botas apertam. Não consigo mexer os dedos.
+meat | carne, em geral | I don't eat {meat} (meat / steak). | Eu não como carne.
+watch | relógio de pulso | She looked at the {watch} (watch / clock) on her wrist. | Ela olhou o relógio no pulso.
+clock | relógio de parede ou de mesa | There's a big {clock} (watch / clock) over the door. | Tem um relógio grande em cima da porta.
+shade | sombra, lugar sem sol | It's hot. Let's sit in the {shade} (shade / shadow). | Está quente. Vamos sentar na sombra.
+shadow | sombra com o desenho de alguém | The dog is barking at his own {shadow} (shade / shadow). | O cachorro está latindo para a própria sombra.
+floor | chão de dentro; também andar do prédio | There's soup all over the kitchen {floor} (floor / ground). | Tem sopa por todo o chão da cozinha.
+ground | chão de fora, terra | The {ground} (floor / ground) is white with snow. | O chão está branco de neve.
+skin | pele de gente | My {skin} (skin / fur) gets dry in the winter. | Minha pele resseca no inverno.
+fur | pelo de bicho | The dog has thick white {fur} (skin / fur). | O cachorro tem um pelo branco e grosso.
+
+= História, segurança, papel | O português guarda aqui um nome só para a coisa e para a ideia. O inglês separa: story é o que se conta, history é o que aconteceu; safety protege de acidente, security protege de gente.
+story | história que se conta | Tell me a {story} (story / history). | Me conte uma história.
+history | História, o passado | He teaches {history} (story / history) at the high school. | Ele dá aula de história no ensino médio.
+safety | segurança contra acidente | Wear a helmet for your own {safety} (safety / security). | Use capacete para a sua própria segurança.
+security | segurança contra gente mal-intencionada | We went through {security} (safety / security) at the airport. | Passamos pela segurança no aeroporto.
+paper | papel de escrever | Do you have a pen and some {paper} (paper / role)? | Você tem caneta e papel?
+role | papel de ator, função | She plays the {role} (paper / role) of the mother. | Ela faz o papel da mãe.
+way | jeito; também caminho | There must be a better {way} (jeito) to do this. | Deve ter um jeito melhor de fazer isto.
+matter | assunto, problema: What's the matter? | You look sad. What's the {matter} (problema: m...)? | Você parece triste. O que foi?
+
+= Conta, troco, cliente | No dinheiro, cada papel tem o seu nome: check vem no fim da refeição, bill chega pelo correio, e account é onde o dinheiro mora. Cliente também muda conforme o balcão.
+check | conta do restaurante | Could we have the {check|bill} (conta), please? | Pode trazer a conta, por favor?
+bill | conta a pagar; também nota de dinheiro | The electric {bill} (bill / account) is due on Friday. | A conta de luz vence na sexta.
+account | conta no banco, conta de usuário | I'd like to open an {account} (bill / account). | Eu gostaria de abrir uma conta.
+change | troco | Here's your {change} (change / exchange). | Aqui está o seu troco.
+price | preço | What's the {price} (preço) with tax? | Qual é o preço com imposto?
+fee | taxa por um serviço | There's a five-dollar {fee} (tax / fee) for lost cards. | Há uma taxa de cinco dólares por cartão perdido.
+tax | imposto | The price on the tag doesn't include {tax} (tax / fee). | O preço da etiqueta não inclui imposto.
+customer | cliente de loja | The next {customer} (customer / client) is at the counter. | O próximo cliente está no balcão.
+client | cliente de advogado, de consultor | The lawyer is with a {client} (customer / client). | O advogado está com um cliente.
+guest | hóspede, convidado; as estações de esqui chamam assim o visitante | Hotel {guests} (guest / client) park for free. | Os hóspedes do hotel estacionam de graça.
+salary | salário fixo por ano | His {salary} (salary / wage) is fifty thousand dollars a year. | O salário dele é de cinquenta mil dólares por ano.
+wage | salário por hora | The hourly {wage} (salary / wage) went up in January. | O valor da hora subiu em janeiro.
+
+= Alto, pequeno, divertido | O adjetivo muda com o que ele descreve. Tall mede de pé, high mede a distância do chão ou um número, e loud mede som. Fun é a graça que você sente, e funny é a que faz rir.
+tall | alto: pessoa, árvore, prédio | My brother is six feet {tall} (tall / high). | Meu irmão tem um metro e oitenta e três.
+high | alto: preço, nível, estante | The prices here are too {high} (tall / high). | Os preços aqui são altos demais.
+loud | alto, de som | The music is too {loud} (high / loud). | A música está alta demais.
+small | pequeno, de tamanho | This size is too {small} (small / little) for me. | Este tamanho é pequeno demais para mim.
+little | pequenininho, com carinho | What a cute {little|small} (pequeno) dog! | Que cachorrinho fofo!
+funny | engraçado | He told us a {funny} (fun / funny) joke. | Ele contou uma piada engraçada.
+fun | divertido, diversão | The party was a lot of {fun} (fun / funny). | A festa foi muito divertida.
+alone | sozinho, sem ninguém junto | I live {alone} (alone / lonely), and I like it. | Moro sozinho, e gosto.
+lonely | sozinho e triste com isso | He felt {lonely} (alone / lonely) in the new city. | Ele se sentiu sozinho na cidade nova.
+young | novo, de idade | She's too {young} (new / young) to drive. | Ela é nova demais para dirigir.
+new | novo, sem uso | I need a {new} (new / young) helmet. | Preciso de um capacete novo.
+sick | doente | I can't come in today. I'm {sick|ill} (doente). | Não posso ir hoje. Estou doente.
+full | cheio; satisfeito de comer | No, thank you. I'm {full|stuffed} (cheio). | Não, obrigado. Estou satisfeito.
+heavy | pesado; chuva forte é heavy rain | We had {heavy} (heavy / strong) rain all day. | Choveu forte o dia todo.
+strong | forte: gente, café, vento | Be careful with the {strong|high} (forte) wind at the top. | Cuidado com o vento forte lá em cima.
+easy | fácil | Green runs are {easy} (fácil), and black ones are not. | As pistas verdes são fáceis, e as pretas não.
+
+= Cedo, logo, tarde | Early e late comparam com o combinado. Soon conta pouco tempo a partir de agora, e right away é sem esperar nada.
+early | cedo, antes do combinado | I got up {early} (early / soon) today. | Acordei cedo hoje.
+soon | logo, em breve | See you {soon} (early / soon)! | Até logo!
+late | tarde, atrasado | Sorry I'm {late} (atrasado). | Desculpe o atraso.
+lately | ultimamente; late é outra palavra | I haven't slept well {lately} (late / lately). | Não tenho dormido bem ultimamente.
+right away | já, na mesma hora | I'll do it {right away|right now|immediately|at once|now} (já, na hora). | Vou fazer agora mesmo.
+now | agora | We're closed {now|right now|at the moment} (agora), but we open at nine. | Estamos fechados agora, mas abrimos às nove.
+
+= Até | Por trás de um até podem estar quatro coisas. Until acompanha o tempo inteiro, by marca só o limite, even mostra surpresa, e up to diz o máximo.
+until | até, sem parar | We're open {until|till} (by / until) five. | Ficamos abertos até as cinco.
+by | até, no máximo naquela hora | Please bring them back {by} (by / until) five. | Por favor, devolva até as cinco.
+even | até, inclusive | {Even} (even / until) my grandmother skis. | Até a minha avó esquia.
+up to | até, no máximo aquele tanto | The van holds {up to} (até: u... t...) twelve people. | Na van cabem até doze pessoas.
+as far as | até um lugar, sem passar dele | We walked {as far as} (até: a... f... a...) the bridge. | Andamos até a ponte.
+
+= Ainda, já, mais | Still diz que nada mudou. Yet e already olham para uma mudança: yet cobra, já already comemora ou se espanta. Anymore diz que acabou.
+still | ainda, continua | It's {still} (still / yet) snowing. | Ainda está nevando.
+not yet | ainda não | I'm not ready {yet} (still / yet). | Ainda não estou pronto.
+yet | já, em pergunta | Have you eaten {yet|already} (já)? | Você já comeu?
+already | já | It's only eight, and she's {already} (already / yet) gone. | São só oito horas, e ela já foi embora.
+anymore | não mais | He doesn't work here {anymore|any longer} (mais, com negativa). | Ele não trabalha mais aqui.
+one more | mais um | Can we do {one more|another} (mais uma) run? | Podemos fazer mais uma descida?
+else | mais, além disso | Anything {else} (else / more)? | Mais alguma coisa?
+
+= Outro, mesmo, certo | Another é an + other: mais um, qualquer. The other é o que falta de um par conhecido. Same compara duas coisas, e own marca o dono.
+another | outro, mais um qualquer | This glove has a hole. Can I have {another} (another / the other) pair? | Esta luva tem um furo. Pode me dar outro par?
+the other | o outro, o que falta | I found one glove. Where's {the other} (another / the other) one? | Achei uma luva. Onde está a outra?
+others | outros, sem nome depois | Some people ski, and {others} (other / others) just drink coffee. | Algumas pessoas esquiam, e outras só tomam café.
+the same | o mesmo | We have {the same} (o mesmo) jacket! | Temos a mesma jaqueta!
+right | certo, correto | That's the {right|correct} (certo) answer. | Essa é a resposta certa.
+sure | certo, seguro do que diz | Are you {sure|certain} (certo)? | Você tem certeza?
+wrong | errado | I think this is the {wrong} (errado) size. | Acho que este é o tamanho errado.
+
+= Para | To é a seta que chega em alguém ou num lugar. For é o benefício, a finalidade e a duração.
+to | para, destino | I gave the keys {to} (to / for) Dev. | Dei as chaves para o Dev.
+for | para, em benefício de | I made this cake {for} (to / for) you. | Fiz este bolo para você.
+for a purpose | para que serve | This brush is {for} (to / for) cleaning boots. | Esta escova é para limpar botas.
+to do something | para fazer algo | I came here {to} (to / for) learn. | Vim aqui para aprender.
+
+= Como | How pergunta ou conta o jeito. Like compara: parecido, mas é outra coisa. As diz o que a pessoa é de fato. Nome de coisa se pergunta com what.
+how | como, de que jeito | I don't know {how} (how / like) to do this. | Não sei como fazer isto.
+like | como, parecido com | He swims {like} (like / as) a fish. | Ele nada como um peixe.
+as | como, na função de | She works {as} (like / as) a nurse. | Ela trabalha como enfermeira.
+what's this called | como se chama | {What} (how / what) is this called in English? | Como se chama isto em inglês?
+what does it look like | como é, de aparência | {What} (how / what) does your bag look like? | Como é a sua bolsa?
+such as | como, por exemplo | We rent equipment, {such as|like} (como, por exemplo) skis and boots. | Alugamos equipamento, como esquis e botas.
+
+= Muito | Very empurra um adjetivo. Much e many contam, um sem número e outro com. A lot serve para verbo e para nome. Too já é reclamação: passou do ponto.
+very | muito, com adjetivo | It's {very|really|so} (muito) cold today. | Está muito frio hoje.
+a lot | muito, com verbo | I miss her {a lot|very much|so much} (muito). | Sinto muita falta dela.
+a lot of | muito, com nome | There's {a lot of|lots of|so much} (muito: a l... o...) snow this year. | Tem muita neve este ano.
+much | muito, em pergunta e negativa, sem plural | We don't have {much|a lot of|lots of} (muito) time. | Não temos muito tempo.
+many | muitos | Are there {many|a lot of|lots of} (muitos) people in line? | Tem muita gente na fila?
+too | demais | This coffee is {too} (too / very) hot to drink. | Este café está quente demais para beber.
+much better | muito melhor | This one is {much|way|a lot|far|so much} (muito) better. | Este é muito melhor.
+
+= Também | Too e also somam na afirmativa: too no fim, also no meio. Na negativa quem soma é either. Na resposta curta, me too e me neither.
+also | também, no meio da frase | She skis, and she {also} (too / also) teaches. | Ela esquia, e também dá aula.
+too, as well | também, no fim da frase | I love cheese, and I love chocolate {too|as well} (também). | Adoro queijo, e adoro chocolate também.
+either | também não | I don't drink coffee, and I don't drink tea {either} (too / either). | Não tomo café, e também não tomo chá.
+me too | eu também | "I'm hungry." "Me {too} (too / either)." | "Estou com fome." "Eu também."
+me neither | eu também não | "I don't like onions." "Me {neither|either} (também não)." | "Não gosto de cebola." "Eu também não."
+
+= Em, por, com: o jeito inglês | Aqui o português usa uma palavrinha, e o inglês muda conforme a cena. Meio de transporte leva by, causa leva because of, e ferramenta leva with.
+by bus | de ônibus | We came {by} (by / of) bus. | Viemos de ônibus.
+because of | por causa de | The road is closed {because of|due to|on account of} (por causa de) the ice. | A estrada está fechada por causa do gelo.
+with a knife | com uma faca, a ferramenta | He opened it {with} (by / with) a knife. | Ele abriu com uma faca.
+instead of | em vez de | Let's have soup {instead of} (em vez de) pizza. | Vamos tomar sopa em vez de pizza.
+besides | além de | {Besides|In addition to|Apart from|Aside from|As well as|On top of} (além de) English, she speaks Polish. | Além de inglês, ela fala polonês.
+about | sobre; também mais ou menos | It takes {about|around|roughly|approximately|more or less} (mais ou menos) an hour. | Leva mais ou menos uma hora.

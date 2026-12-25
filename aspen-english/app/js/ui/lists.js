@@ -8,7 +8,7 @@ import { place, PLACES } from './places.js';
 import { openChat } from './side.js';
 import { listDrill } from '../core/drills.js';
 import { plain, slug } from '../core/find.js';
-import { bare } from '../core/markup.js';
+import { bare, unclued } from '../core/markup.js';
 import { loadList } from '../data.js';
 
 const LISTS = ['#guia/listas', 'Listas'];
@@ -21,8 +21,8 @@ export function listsPart(app, actions, [key, item]) {
   if (about) return listPage(app, actions, about, item);
   const { mem } = app.store.get(), firm = l => Object.keys(mem).filter(k => k.startsWith(`list:${l.key}:`) && mem[k].s >= 3).length;
   return page({ title: 'Listas', lead: 'O que nenhuma regra resolve sozinha, em grupos com o mesmo porquê.', back: ['#guia', 'Guia'], seed: 101 },
-    finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['afraid', 'dentes', 'although', 'enjoy', 'desistir'] }),
-    h('ul', { class: 'catalog' }, app.index.lists.map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, l.name), h('span', { class: 'muted' }, l.lead), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))));
+    finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['pretender', 'afraid', 'fazer', 'although', 'dentes'] }),
+    [...new Set(app.index.lists.map(l => l.shelf))].map(shelf => part(shelf, h('ul', { class: 'catalog' }, app.index.lists.filter(l => l.shelf === shelf).map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, l.name), h('span', { class: 'muted' }, l.lead), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))))));
 }
 
 function listPage(app, actions, { key, name, lead }, item) {
@@ -30,15 +30,15 @@ function listPage(app, actions, { key, name, lead }, item) {
     const { mem } = app.store.get(), all = list.groups.flatMap(g => g.items), firm = all.filter(x => isFirm(mem, key, bare(x.en))).length;
     const lessons = part('Nas aulas', h('ul', { class: 'units ways' }, list.units.map(id => unitLink(app, id))));
     const drill = (title, groups) => actions.practise(title, round => listDrill(list, groups, app.store.get().mem, round));
-    const row = x => h('tr', { id: `item-${slug(bare(x.en))}`, data: { find: plain([x.en, x.pt, x.ex, x.tr].join(' ')) } }, h('th', { scope: 'row' }, hearRow(bare(x.ex ?? x.en))),
+    const row = x => h('tr', { id: `item-${slug(bare(x.en))}`, data: { find: plain([x.en, x.pt, x.ex, x.tr].join(' ')) } }, h('th', { scope: 'row' }, hearRow(bare(unclued(x.ex ?? x.en)))),
       h('td', {}, h('span', { class: 'en listed', lang: 'en' }, lit(x.en)), h('span', { class: 'pt' }, x.pt), isFirm(mem, key, bare(x.en)) && h('span', { class: 'tag solid small' }, icon('check'), 'firme')),
-      h('td', {}, x.ex && [formed(x.ex), h('p', { class: 'muted small' }, x.tr)]));
-    const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
+      h('td', {}, x.ex && [formed(unclued(x.ex)), h('p', { class: 'muted small' }, x.tr)]));
+    const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), words: g.items.map(x => bare(x.en).split(',')[0]), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
       table: h('table', { class: 'verbs listing' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Item', 'Na frase'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.items.map(row))) }));
     const where = () => ({ unit: app.index.byId[list.units[0]], step: 'Grammar', activity: `Reading the reference list "${name}" in the guide. ${lead} Its groups: ${list.groups.map(g => g.name).join('; ')}.`, open: false, learner: app.learner });
     if (item) requestAnimationFrame(() => reach(document.getElementById(`item-${item}`)));
     return [h('div', { class: 'row' }, button('Treinar a lista', { icon: 'again', kind: 'main', on: () => drill(name, list.groups) }), button('Perguntar', { icon: 'chat', on: () => openChat(where) }),
       h('span', { class: 'muted' }, `${all.length} itens em ${list.groups.length} grupos${firm ? `, ${firm} já firmes` : ''}.`), h('button', { type: 'button', class: 'linkish', on: { click: () => reach(lessons) } }, `Ver as ${list.units.length} unidades que ensinam isto`)),
-      families(groups, { label: `Filtrar: ${name}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.' }), lessons];
+      families(groups, { label: `Filtrar: ${name}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.', at: item && `item-${item}` }), lessons];
   }));
 }

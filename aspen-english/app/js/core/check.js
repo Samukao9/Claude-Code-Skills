@@ -203,16 +203,42 @@ function nearest(answer, accepted) {
 const stem = w => w.replace(/(ing|ed|es|s|d)$/, '');
 const sameVerb = (a, b) => a !== b && (stem(a) === stem(b) || stem(a) === b || a === stem(b));
 
-function typosOnly(diff, isWord) {
-  const typos = [];
-  for (const d of diff) {
-    if (d.op === 'same') continue;
-    if (d.op !== 'changed') return null;
-    const got = d.a.toLowerCase(), want = d.b.toLowerCase();
-    if (want.length < 4 || /\d/.test(got + want) || isWord(got) || sameVerb(got, want) || editDistance(got, want) > (want.length > 7 ? 2 : 1)) return null;
-    typos.push({ got: d.a, want: d.b });
+/** Contractions that become another word without the apostrophe. "its" and "were" are left out: those two people do mix up with "it's" and "we're". */
+const UNMARKED = { im: "i'm", ill: "i'll", id: "i'd", well: "we'll", shell: "she'll", hell: "he'll", shed: "she'd", wed: "we'd", lets: "let's" };
+
+/** The words that differ, stretch by stretch: "a wipe out here" -> [{ got: ['wipe', 'out'], want: ['wipeout'] }] */
+function stretches(diff) {
+  const out = [];
+  let open = null;
+  for (const { op, a, b } of diff) {
+    if (op === 'same') { open = null; continue; }
+    if (!open) out.push(open = { got: [], want: [] });
+    if (a) open.got.push(a);
+    if (b) open.want.push(b);
   }
-  return typos.length && typos.length <= 2 ? typos : null;
+  return out;
+}
+
+const asWritten = (words, text) => new RegExp(words.map(w => w.replace(/[^\p{L}\p{N}]/gu, '\\$&')).join('[ -]+'), 'i').exec(straight(text))?.[0] ?? words.join(' ');
+
+/** When spelling is all that is wrong: a missing apostrophe, a word written apart or together, a letter or two. Otherwise null. */
+function slipsOnly(diff, target, isWord) {
+  const slips = [];
+  let typos = 0;
+  for (const { got, want } of stretches(diff)) {
+    const [a, b] = [got, want].map(list => list.map(w => w.toLowerCase()));
+    if (a.length !== b.length) {
+      if (a.map(w => UNMARKED[w] ?? w).join('') !== b.join('')) return null;
+      slips.push({ got: got.join(' '), want: asWritten(want, target) });
+      continue;
+    }
+    for (const [i, w] of b.entries()) {
+      const unmarked = UNMARKED[a[i]] === w || (w.includes("'") && w.replace("'", '') === a[i] && !isWord(a[i]));
+      if (!unmarked && (w.length < 4 || /\d/.test(a[i] + w) || isWord(a[i]) || sameVerb(a[i], w) || editDistance(a[i], w) > (w.length > 7 ? 2 : 1) || ++typos > 2)) return null;
+      slips.push({ got: got[i], want: want[i] });
+    }
+  }
+  return slips.length ? slips : null;
 }
 
 /**
@@ -230,7 +256,7 @@ export function checkAnswer(answer, accepted, { strictContractions = false, exac
     if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target) };
   }
   const { target, diff } = nearest(answer, targets);
-  const typos = exactSpelling ? null : typosOnly(diff, isWord);
+  const typos = exactSpelling ? null : slipsOnly(diff, target, isWord);
   if (typos) return { verdict: 'typo', target, diff, typos };
   return { verdict: 'wrong', target, diff, close: wrongCount(diff) === 1 && diff.length > 1 };
 }

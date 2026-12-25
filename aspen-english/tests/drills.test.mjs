@@ -84,3 +84,25 @@ test('a list brings first what is weak, from the groups that were asked for', ()
   assert.equal(listDrill(list, list.groups, mem, 1, 1)[0].mem, 'list:plurais:tooth, teeth');
   assert.equal(listDrill(list, [list.groups[1]], {}, 1).length, 0);
 });
+
+test('a sentence of a list is read without its clue', () => {
+  const list = { key: 'x', groups: [{ name: 'a', why: 'b', items: [{ en: 'I, me', pt: 'eu', ex: 'Come with {me} (I).', tr: 'Venha comigo.' }] }] };
+  const [a] = listDrill(list, list.groups, {}, 1);
+  assert.equal(a.say, 'Come with me.');
+  assert.deepEqual(a.q.stem, ['Come with ', ['me'], ' (I).'], 'and shown with it');
+});
+
+test('after the answer a list says what its item means', () => {
+  const acts = listDrill(list, list.groups, {}, 1);
+  assert.deepEqual(acts.find(a => a.mem.endsWith('foot, feet')).ctx.item, { en: 'foot, feet', pt: 'pé' });
+});
+
+test('a list may have its clues in Portuguese, and asks in words for a number shown in digits', () => {
+  const list = { key: 'x', clue: 'pt', groups: [{ name: 'a', why: 'b', items: [
+    { en: 'thirteen', pt: 'treze', ex: 'We need {thirteen} (13) helmets.', tr: 'Precisamos de treze capacetes.' },
+    { en: 'pretend', pt: 'fingir', ex: 'He {pretends} (fingir) to sleep.', tr: 'Ele finge que dorme.' }] }] };
+  const acts = listDrill(list, list.groups, {}, 1), of = en => acts.find(a => a.mem === `list:x:${en}`);
+  assert.equal(of('thirteen').q.inWords, true);
+  assert.equal(of('pretend').q.inWords, undefined);
+  assert.equal(of('pretend').clueLang, 'pt');
+});

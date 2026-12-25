@@ -109,6 +109,35 @@ test('an inflection is grammar even when the word list does not know it', () => 
   assert.equal(checkAnswer('She is runing', ['She is running.'], { isWord: nothing }).verdict, 'typo');
 });
 
+const known = w => isWord(w) || ['ill', 'id', 'lets', 'well', 'shell', 'shed', 'its', 'every', 'day', 'wipe', 'out', 'may', 'maybe', 'some', 'time', 'note', 'book'].includes(w);
+const slips = (answer, target, opts = {}) => { const r = checkAnswer(answer, [target], { isWord: known, ...opts }); return [r.verdict, ...(r.typos ?? []).map(t => `${t.got} > ${t.want}`)]; };
+
+test('a contraction without its apostrophe is a slip, even when the letters left make another word', () => {
+  assert.deepEqual(slips('Im cold', "I'm cold."), ['typo', "Im > I'm"]);
+  assert.deepEqual(slips('Ill go', "I'll go."), ['typo', "Ill > I'll"]);
+  assert.deepEqual(slips('well', "we'll"), ['typo', "well > we'll"]);
+  assert.deepEqual(slips('Lets go', "Let's go."), ['typo', "Lets > Let's"]);
+  assert.deepEqual(slips('Id like boots', "I'd like boots."), ['typo', "Id > I'd"]);
+  assert.deepEqual(slips('Im cold, she isnt here and I dont work', "I'm cold, she isn't here and I don't work."), ['typo', "Im > I'm", "isnt > isn't", "dont > don't"], 'any number of them');
+});
+
+test('its for it\'s, were for we\'re and a possessive without its mark stay mistakes', () => {
+  assert.deepEqual(slips('Its cold', "It's cold."), ['wrong']);
+  assert.deepEqual(slips('Were cold', "We're cold."), ['wrong']);
+  assert.deepEqual(slips('My friends boots', "My friend's boots"), ['wrong']);
+  assert.deepEqual(slips('Lets go', "Let's go.", { exactSpelling: true }), ['wrong']);
+});
+
+test('a word written apart or together is a slip', () => {
+  assert.deepEqual(slips('wipe out', 'wipeout'), ['typo', 'wipe out > wipeout']);
+  assert.deepEqual(slips('He is twentyone', 'He is twenty-one.'), ['typo', 'twentyone > twenty-one']);
+  assert.deepEqual(slips('I work everyday here', 'I work every day here.'), ['typo', 'everyday > every day']);
+  assert.deepEqual(slips('May be he is here', 'Maybe he is here.'), ['typo', 'May be > Maybe']);
+  assert.deepEqual(slips('Im here everyday', "I'm here every day."), ['typo', "Im > I'm", 'everyday > every day'], 'together with a missing apostrophe');
+  assert.deepEqual(slips('wipe out', 'wipeout', { exactSpelling: true }), ['wrong']);
+  assert.deepEqual(slips('He is at work every day', 'He works every day.')[0], 'wrong');
+});
+
 test('a spelling exercise wants exact spelling', () => {
   assert.equal(checkAnswer('runing', ['running'], { isWord: () => false, exactSpelling: true }).verdict, 'wrong');
 });

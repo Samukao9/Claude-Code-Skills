@@ -1,0 +1,257 @@
+// One verb in Portuguese, several in English. "phrase | meaning | sentence with {form} (the verbs to choose from) | translation"
+// The clue names the candidates, so only the choice is asked.
+
+# um-verbo-varios | Um verbo nosso, vários em inglês | Fazer, dizer, ficar, levar: o português resolve com um verbo só, e o inglês obriga a escolher. Cada grupo conta o que decide a escolha. | g049 g054 g055 g056 g057 b016 b046 b054 | pt
+
+= Fazer: make | Make põe no mundo uma coisa que não existia: um café, um erro, um plano, um barulho.
+make breakfast | fazer o café da manhã | Sit down. I'll {make} (do / make) breakfast. | Sente-se. Eu faço o café da manhã.
+make a mistake | cometer um erro | Everybody {makes} (do / make) mistakes. | Todo mundo erra.
+make a decision | tomar uma decisão | We have to {make} (do / make) a decision today. | Temos que tomar uma decisão hoje.
+make a reservation | fazer uma reserva | I'd like to {make} (do / make) a reservation for four. | Eu gostaria de fazer uma reserva para quatro.
+make an appointment | marcar hora | Do I need to {make} (do / make) an appointment? | Preciso marcar hora?
+make a list | fazer uma lista | Let's {make} (do / make) a list before we go. | Vamos fazer uma lista antes de ir.
+make money | ganhar dinheiro | Nobody {makes} (do / make) much money here in May. | Ninguém ganha muito dinheiro aqui em maio.
+make friends | fazer amigos | He {made} (do / make) a lot of friends last winter. | Ele fez muitos amigos no inverno passado.
+make a phone call | fazer uma ligação | Excuse me, I have to {make} (do / make) a phone call. | Com licença, tenho que fazer uma ligação.
+make noise | fazer barulho | Please don't {make} (do / make) any noise. The baby is asleep. | Por favor, não faça barulho. O bebê está dormindo.
+make sense | fazer sentido | This sign doesn't {make} (do / make) sense. | Esta placa não faz sentido.
+make an effort | fazer um esforço | Thank you for {making} (do / make) the effort. | Obrigado por fazer o esforço.
+make a difference | fazer diferença | One extra person {makes} (do / make) a big difference. | Uma pessoa a mais faz muita diferença.
+make a promise | fazer uma promessa | She {made} (do / make) me a promise yesterday. | Ela me fez uma promessa ontem.
+make fun of | tirar sarro de | They always {make} (do / make) fun of my hat. | Eles sempre tiram sarro do meu chapéu.
+make room | abrir espaço | Could you {make} (do / make) room for one more? | Você pode abrir espaço para mais um?
+make the bed | arrumar a cama | I never {make} (do / make) the bed on Sundays. | Nunca arrumo a cama aos domingos.
+make progress | progredir | You're {making} (do / make) progress. | Você está progredindo.
+
+= Fazer: do | Do é gastar energia numa tarefa. No fim não sobra objeto novo: a louça já existia, e a lição só foi cumprida.
+do homework | fazer a lição de casa | The kids are {doing} (do / make) their homework. | As crianças estão fazendo a lição.
+do the dishes | lavar a louça | You cooked, so I'll {do} (do / make) the dishes. | Você cozinhou, então eu lavo a louça.
+do the laundry | lavar a roupa | I {do} (do / make) the laundry on Mondays. | Lavo a roupa às segundas.
+do a favor | fazer um favor | Could you {do} (do / make) me a favor? | Você pode me fazer um favor?
+do your best | fazer o melhor possível | Just {do} (do / make) your best. | Só faça o seu melhor.
+do a good job | fazer um bom trabalho | You {did} (do / make) a great job yesterday. | Você fez um ótimo trabalho ontem.
+do business | fazer negócio | It's a pleasure {doing} (do / make) business with you. | É um prazer fazer negócio com você.
+do research | pesquisar | They're {doing} (do / make) research on snow. | Eles estão pesquisando a neve.
+do damage | causar estrago | The storm {did} (do / make) a lot of damage last night. | A tempestade causou muito estrago ontem à noite.
+do nothing | não fazer nada | On my last day off, I {did} (do / make) absolutely nothing. | Na minha última folga, não fiz absolutamente nada.
+do well | ir bem, sair-se bem | She {did} (do / make) well on the last test. | Ela foi bem na última prova.
+do yoga | fazer ioga | He {does} (do / make) yoga twice a week. | Ele faz ioga duas vezes por semana.
+do the paperwork | cuidar da papelada | I'll {do} (do / make) the paperwork while you get the skis. | Eu cuido da papelada enquanto você pega os esquis.
+
+= Dizer e contar | Say se prende às palavras ditas. Tell se prende a quem ouve, e por isso a pessoa vem logo depois dele, sem to. Com truth, story, joke e lie, tell fica até sem a pessoa, porque contar já supõe alguém ouvindo.
+say something | dizer algo | Did you {say} (say / tell) something? | Você disse alguma coisa?
+say hello | cumprimentar, dar oi | Come in and {say} (say / tell) hello! | Entre e dê um oi!
+say no | dizer não | It's hard to {say} (say / tell) no to her. | É difícil dizer não para ela.
+say that | dizer que | He {said} (say / tell) that the lift was closed. | Ele disse que o teleférico estava fechado.
+say it in Portuguese | dizer em português | How do you {say} (say / tell) "snow" in Portuguese? | Como se diz "snow" em português?
+tell me | me contar, me dizer | Please {tell} (say / tell) me what happened. | Por favor, me conte o que aconteceu.
+tell the truth | dizer a verdade | I'm {telling} (say / tell) the truth. | Estou dizendo a verdade.
+tell a lie | mentir | He {told} (say / tell) a lie, and everybody knew. | Ele contou uma mentira, e todos sabiam.
+tell a story | contar uma história | My grandmother {tells} (say / tell) the best stories. | Minha avó conta as melhores histórias.
+tell a joke | contar uma piada | Do you want me to {tell} (say / tell) a joke? | Quer que eu conte uma piada?
+tell time | ver as horas no relógio | He learned to {tell} (say / tell) time when he was five. | Ele aprendeu a ver as horas aos cinco anos.
+tell the difference | perceber a diferença | They look the same. I can't {tell} (say / tell) the difference. | Parecem iguais. Não consigo ver a diferença.
+
+= Falar | Speak é usar a voz ou uma língua, e serve para um lado só. Talk é conversa, com alguém do outro lado.
+speak a language | falar uma língua | Do you {speak} (speak / talk) Spanish? | Você fala espanhol?
+speak up | falar mais alto | I can't hear you. Could you {speak} (speak / talk) up? | Não estou ouvindo. Você pode falar mais alto?
+speak slowly | falar devagar | Could you {speak|talk} (falar) a little more slowly? | Você poderia falar um pouco mais devagar?
+talk about | falar de, conversar sobre | What are you {talking} (speak / talk) about? | Do que você está falando?
+talk to | conversar com | I need to {talk|speak} (falar) to the manager. | Preciso falar com o gerente.
+talk in your sleep | falar dormindo | My brother {talks} (speak / talk) in his sleep. | Meu irmão fala dormindo.
+
+= Ver, olhar, assistir | See acontece sozinho, com os olhos abertos. Look é uma escolha: você vira os olhos para um lugar, e por isso ele pede at. Watch é acompanhar com os olhos o que se mexe.
+see | ver, enxergar | I can't {see} (see / look / watch) anything in this fog. | Não vejo nada nesta neblina.
+look at | olhar para | {Look} (see / look / watch) at this photo! | Olhe esta foto!
+look tired | parecer cansado | You {look} (see / look / watch) tired. | Você parece cansado.
+watch TV | ver TV | We {watched} (see / look / watch) TV all evening yesterday. | Vimos TV a noite toda ontem.
+watch the kids | olhar as crianças, tomar conta | Could you {watch} (see / look / watch) the kids for a minute? | Você pode olhar as crianças um minuto?
+see a movie | ver um filme no cinema | Let's go {see|watch} (ver) a movie tonight. | Vamos ver um filme hoje à noite.
+see a doctor | ir ao médico | You should {see} (see / look / watch) a doctor. | Você deveria ir ao médico.
+
+= Ouvir e escutar | Hear é o som que chega ao ouvido, você querendo ou não. Listen é prestar atenção nele, e o to mostra em quê.
+hear | ouvir | Sorry, I didn't {hear} (hear / listen) you. | Desculpe, não ouvi você.
+hear about | ficar sabendo de | Did you {hear} (hear / listen) about the storm? | Você ficou sabendo da tempestade?
+listen to | escutar | She's {listening} (hear / listen) to music. | Ela está escutando música.
+listen | escute | {Listen} (hear / listen)! Somebody's coming. | Escute! Vem vindo alguém.
+
+= Trazer, levar, buscar | O inglês olha a direção. Bring vem para onde está quem fala ou quem ouve, e take sai dali. Carry só conta que o peso está com você. Get é ir buscar e voltar com a coisa.
+bring | trazer | Could you {bring} (bring / take) me a towel, please? | Você pode me trazer uma toalha, por favor?
+bring to your party | levar para onde o outro está | "Come to my party." "Great! I'll {bring} (bring / take) dessert." | "Venha à minha festa." "Ótimo! Eu levo a sobremesa."
+take | levar | {Take} (bring / take) an umbrella with you when you leave. | Leve um guarda-chuva quando sair.
+take someone to | levar alguém a | I'll {take} (bring / take) you to the airport tomorrow. | Eu levo você ao aeroporto amanhã.
+take time | levar tempo | It {takes} (bring / take) an hour to get there. | Leva uma hora para chegar lá.
+carry | carregar | She was {carrying} (carry / wear) a baby in her arms. | Ela carregava um bebê nos braços.
+pick up | ir buscar alguém | I'll {pick} (pick / take) you up at eight. | Eu passo para buscar você às oito.
+get | buscar | Wait here. I'll go {get} (buscar: g...) the car. | Espere aqui. Vou buscar o carro.
+deliver | entregar em casa | They {deliver} (entregar: d...) pizza until midnight. | Eles entregam pizza até a meia-noite.
+
+= Pegar | Pegar é agarrar com a mão, embarcar e adoecer. Em inglês, catch alcança o que passa, take escolhe um caminho, e grab é o pegar rápido.
+catch a ball | pegar uma bola | {Catch} (catch / take) the ball! | Pegue a bola!
+catch a bus | conseguir pegar o ônibus | Run, or we won't {catch|make} (catch / take) the bus! | Corra, ou não pegamos o ônibus!
+take the bus | ir de ônibus | I {take|catch|ride|get} (pegar) the bus to work every day. | Pego o ônibus para o trabalho todo dia.
+catch a cold | pegar um resfriado | Wear a hat, or you'll {catch|get} (pegar) a cold. | Use gorro, ou vai pegar um resfriado.
+catch fire | pegar fogo | The barn {caught} (catch / take, no passado) fire in 1974. | O celeiro pegou fogo em 1974.
+grab a coffee | pegar um café, rapidinho | Let's {grab|get} (pegar: g...) a coffee before we start. | Vamos pegar um café antes de começar.
+take a left | pegar a esquerda, virar | {Take|Make|Hang} (pegar) a left at the light. | Vire à esquerda no semáforo.
+
+= Emprestar, alugar, roubar | Emprestar serve para os dois lados em português. O inglês pergunta para onde a coisa vai: lend sai de quem tem, e borrow chega a quem precisa. Steal leva a coisa, e rob ataca a pessoa ou o lugar.
+lend | emprestar a alguém | Could you {lend} (lend / borrow) me ten dollars? | Você pode me emprestar dez dólares?
+borrow | pegar emprestado | Can I {borrow} (lend / borrow) your phone for a second? | Você me empresta o telefone um segundo?
+owe | dever dinheiro | I {owe} (dever) you five dollars. | Eu lhe devo cinco dólares.
+rent | alugar, para os dois lados | We {rent|rent out} (alugar) skis by the hour or by the day. | Alugamos esquis por hora ou por dia.
+steal | roubar uma coisa | Somebody {stole} (steal / rob) my skis last night! | Alguém roubou meus esquis ontem à noite!
+rob | assaltar alguém ou um lugar | Two men {robbed} (steal / rob) the bank last night. | Dois homens assaltaram o banco ontem à noite.
+
+= Perder | Lose é ficar sem. Miss é não estar lá na hora, ou sentir a falta. Waste é gastar à toa.
+lose your keys | perder as chaves | I {lost} (lose / miss / waste) my keys yesterday. | Perdi minhas chaves ontem.
+lose a game | perder um jogo | We {lost} (lose / miss / waste) the game last night. | Perdemos o jogo ontem à noite.
+lose weight | emagrecer | My uncle wants to {lose} (lose / miss / waste) weight. | Meu tio quer emagrecer.
+miss the bus | perder o ônibus | Hurry up, or you'll {miss} (lose / miss / waste) the bus. | Ande logo, ou vai perder o ônibus.
+miss a person | sentir falta de | I {miss} (lose / miss / waste) my family. | Sinto falta da minha família.
+miss a class | faltar à aula | She never {misses} (lose / miss / waste) a class. | Ela nunca falta à aula.
+waste time | perder tempo à toa | Don't {waste} (lose / miss / waste) your time on that. | Não perca seu tempo com isso.
+get lost | perder-se | It's easy to {get} (get / lose) lost in these woods. | É fácil se perder nesta mata.
+
+= Ganhar | Win vem de competir, earn de trabalhar e get de receber. Beat olha para o adversário: você ganha dele. Gain é aumentar o que já tinha.
+win a race | ganhar uma corrida | Who {won} (win / earn / get) the race yesterday? | Quem ganhou a corrida ontem?
+earn | ganhar trabalhando | He {earns} (win / earn) fifteen dollars an hour. | Ele ganha quinze dólares por hora.
+earn trust | conquistar confiança | You have to {earn|win|gain} (ganhar) their trust. | Você precisa ganhar a confiança deles.
+get a present | ganhar um presente | What did you {get} (win / earn / get) for your birthday? | O que você ganhou de aniversário?
+beat | ganhar de alguém | They {beat} (win / beat) us by ten points last night. | Eles ganharam de nós por dez pontos ontem à noite.
+gain weight | engordar | I always {gain} (win / gain) weight in the winter. | Sempre engordo no inverno.
+save money | economizar | We're {saving} (save / win) money for a car. | Estamos juntando dinheiro para um carro.
+
+= Lembrar | Remember acontece dentro da sua cabeça. Remind vem de fora: alguém ou alguma coisa faz você lembrar, e por isso ele pede a pessoa.
+remember | lembrar-se | I can't {remember} (remember / remind) her name. | Não consigo lembrar o nome dela.
+remind | lembrar alguém | Please {remind} (remember / remind) me to call Dev. | Por favor, me lembre de ligar para o Dev.
+remind of | fazer lembrar | This soup {reminds} (remember / remind) me of home. | Esta sopa me lembra a minha casa.
+forget | esquecer; o objeto deixado num lugar é leave | I {left} (forget / leave) my gloves on the lift this morning. | Esqueci minhas luvas no teleférico hoje de manhã.
+
+= Esperar | Wait é ficar ali até acontecer. Hope é querer que aconteça. Expect é contar que vai acontecer, querendo ou não.
+wait for | esperar por | Please {wait} (wait / hope / expect) for me! | Por favor, espere por mim!
+hope | esperar, desejar | I {hope} (wait / hope / expect) you feel better soon. | Espero que você melhore logo.
+expect | esperar, contar com | The radio says to {expect} (wait / hope / expect) two feet of snow. | O rádio diz para esperar sessenta centímetros de neve.
+expect a baby | estar grávida | She's {expecting} (wait / hope / expect) a baby in May. | Ela vai ter bebê em maio.
+look forward to | esperar com vontade | I'm {looking} (look / wait) forward to seeing you. | Estou ansioso para ver você.
+can't wait | não ver a hora | I can't {wait} (wait / hope / expect) to see the mountains! | Não vejo a hora de ver as montanhas!
+
+= Conhecer e saber | Know é já ter na cabeça, uma pessoa ou uma informação. Meet é o primeiro encontro. Find out é o instante em que você passa a saber. Lugar visitado pede be to.
+know | conhecer, saber | I've {known} (know / meet) her for ten years. | Conheço ela há dez anos.
+meet | conhecer pela primeira vez | We {met} (know / meet) at a party in 2019. | Nós nos conhecemos numa festa em 2019.
+been to | conhecer um lugar, já ter ido | Have you ever {been} (know / be) to Chicago? | Você conhece Chicago?
+get to know | ir conhecendo | It takes time to {get} (get / meet) to know a city. | Leva tempo para conhecer uma cidade.
+find out | descobrir, ficar sabendo | When did you {find} (find / know) out about the party? | Quando você ficou sabendo da festa?
+can | saber fazer | {Can} (can / know) you swim? | Você sabe nadar?
+
+= Deixar | Let é não impedir. Leave é sair e a coisa fica. Drop off é parar só para deixar alguém, e quit é largar de vez.
+let | deixar, permitir | {Let} (let / leave) me help you with that. | Deixe-me ajudar você com isso.
+let go of | soltar | Don't {let} (let / leave) go of the rope! | Não solte a corda!
+leave | deixar num lugar | You can {leave} (let / leave) your boots by the door. | Você pode deixar as botas perto da porta.
+leave alone | deixar em paz | Please {leave} (let / leave) me alone! | Por favor, me deixe em paz!
+leave a message | deixar recado | Would you like to {leave} (let / leave) a message? | Quer deixar um recado?
+drop off | deixar alguém num lugar | Could you {drop} (let / drop) me off at the station? | Você pode me deixar na estação?
+quit | deixar de, largar um hábito ou emprego | My uncle {quit} (let / quit) smoking last year. | Meu tio deixou de fumar no ano passado.
+
+= Ficar | Ficar em português é não sair, mudar, estar num lugar e guardar para si. O inglês reparte: stay é não sair dali, get é mudar, be mostra o lugar fixo, e keep é não devolver.
+stay | ficar, não sair | {Stay} (stay / get / keep) here. I'll be right back. | Fique aqui. Eu já volto.
+stay home | ficar em casa | We {stayed} (stay / get / keep) home because of the storm yesterday. | Ficamos em casa por causa da tempestade ontem.
+get dark | escurecer, ficar escuro | It {gets} (stay / get / keep) dark at four thirty in December. | Escurece às quatro e meia em dezembro.
+get angry | ficar bravo | Please don't {get} (stay / get / keep) angry when I tell you this. | Por favor, não fique bravo quando eu contar isto.
+turn red | ficar vermelho | He {turned} (turn / stay) red when she said his name. | Ele ficou vermelho quando ela disse o nome dele.
+be located | ficar, localizar-se | Excuse me, where {is} (be / stay) the restroom? | Com licença, onde fica o banheiro?
+keep the change | ficar com o troco | You can {keep} (stay / get / keep) the change. | Pode ficar com o troco.
+look good on | ficar bem em alguém | That hat {looks} (look / stay) good on you. | Esse chapéu ficou bem em você.
+end up | acabar fazendo | We missed the bus and {ended} (end / stay) up walking. | Perdemos o ônibus e acabamos indo a pé.
+
+= Passar | Passar é tempo, lugar, prova, creme e ferro numa palavra só. Em inglês, cada coisa que passa tem o seu verbo.
+spend time | passar o tempo | We {spent} (pass / spend) two days in Milwaukee last week. | Passamos dois dias em Milwaukee na semana passada.
+go by | passar, o tempo | Last winter {went|passed|flew} (passar, no passado) by so fast. | O inverno passado voou.
+pass a test | passar na prova | Did you {pass} (pass / spend) the driving test? | Você passou na prova de direção?
+pass the salt | passar o sal | Could you {pass} (pass / spend) me the salt, please? | Pode me passar o sal, por favor?
+put on sunscreen | passar protetor solar | {Put} (pass / put) on some sunscreen before you go out. | Passe protetor solar antes de sair.
+iron | passar roupa | I have to {iron|press} (passar a ferro) this shirt before work. | Tenho que passar esta camisa antes do trabalho.
+stop by | passar na casa de alguém | {Stop|Come|Drop|Swing} (stop / pass) by my place after work. | Passe lá em casa depois do trabalho.
+feel sick | passar mal | He {felt} (feel / pass) sick on the chairlift this morning. | Ele passou mal no teleférico hoje de manhã.
+go through | passar por uma fase | She {went} (go / pass) through a hard time last year. | Ela passou por um momento difícil no ano passado.
+
+= Dar | Em português, dar empresta força a outra palavra: dar certo, dar risada, dar uma olhada. Em inglês, give é entregar, e o resto usa o verbo da própria coisa.
+take a look | dar uma olhada | Let me {take|have} (give / take) a look at your boot. | Deixe-me dar uma olhada na sua bota.
+take a walk | dar uma volta | Let's {take} (give / take) a walk after dinner. | Vamos dar uma volta depois do jantar.
+give a hug | dar um abraço | Come here and {give} (give / take) me a hug! | Venha cá e me dê um abraço!
+give a hand | dar uma mão, ajudar | Could you {give} (give / take) me a hand with this box? | Você pode me dar uma mão com esta caixa?
+give a ride | dar carona | Can you {give} (give / take) me a ride home? | Você pode me dar carona até em casa?
+give birth | dar à luz | She {gave} (give / take) birth in the elevator last night. | Ela deu à luz no elevador ontem à noite.
+work out | dar certo | Don't worry. Everything will {work} (give / work) out. | Não se preocupe. Vai dar tudo certo.
+laugh | dar risada | Everybody {laughed} (dar risada, no passado) at the joke. | Todo mundo deu risada da piada.
+have time | dar tempo | Hurry! We don't {have} (give / have) time to change. | Rápido! Não dá tempo de trocar de roupa.
+throw a party | dar uma festa | They're {throwing|having|giving} (dar) a party on Saturday. | Eles vão dar uma festa no sábado.
+teach | dar aula | She {teaches} (give / teach) math in the mornings. | Ela dá aula de matemática de manhã.
+
+= Tomar, tirar, fazer: take e have | Take é pegar para si, e por isso serve para o banho, o remédio, a foto e a pausa. Refeição é have: você vive aquele momento. Prova também se faz com take, porque quem cria a prova é o professor.
+take a shower | tomar banho | I'm going to {take} (take / make) a shower. | Vou tomar banho.
+take medicine | tomar remédio | {Take} (take / drink) this medicine twice a day. | Tome este remédio duas vezes por dia.
+take a nap | tirar um cochilo | I {took} (take / make) a nap after lunch yesterday. | Tirei um cochilo depois do almoço ontem.
+take a picture | tirar uma foto | Could you {take} (take / make) a picture of us? | Você pode tirar uma foto nossa?
+take a break | fazer uma pausa | Let's {take} (take / make) a break. | Vamos fazer uma pausa.
+take a test | fazer uma prova | We {took} (take / make) the test last Friday. | Fizemos a prova na sexta passada.
+take notes | fazer anotações | She always {takes} (take / make) notes in class. | Ela sempre faz anotações na aula.
+take care of | cuidar de | Who's {taking} (take / make) care of the dog? | Quem está cuidando do cachorro?
+have breakfast | tomar café da manhã | We usually {have} (take / have) breakfast at six. | Costumamos tomar café da manhã às seis.
+drink coffee | tomar café | I don't {drink} (take / drink) coffee after noon. | Não tomo café depois do meio-dia.
+
+= Pedir, perguntar, mandar | Ask serve para a pergunta e para o pedido. Order é pedir comida ou mercadoria. Mandar alguém fazer algo é tell, e mandar uma coisa é send.
+ask a question | fazer uma pergunta | Can I {ask} (ask / make) you a question? | Posso fazer uma pergunta?
+ask for | pedir | She {asked} (ask / order) for help, and three people came. | Ela pediu ajuda, e três pessoas vieram.
+ask someone to | pedir que alguém faça | He politely {asked} (ask / say) me to wait, so I waited. | Ele me pediu, com educação, que esperasse, e eu esperei.
+order | pedir no restaurante | Are you ready to {order} (ask / order)? | Já querem pedir?
+tell someone to | mandar alguém fazer | The police officer {told} (say / tell) us to stop, and we stopped. | O policial nos mandou parar, e paramos.
+send | mandar uma coisa | I'll {send} (send / tell) you the address. | Eu mando o endereço para você.
+
+= Acabar, faltar, sobrar | Em inglês, acabar depende do que acabou. A tarefa pede finish, o estoque pede run out of, o filme fica over, e o que acabou de acontecer leva just.
+finish | acabar uma tarefa | I'll call you when I {finish} (finish / run out) work. | Ligo para você quando acabar o trabalho.
+run out of | acabar, ficar sem | We've {run} (run / finish) out of hot chocolate. | Acabou o chocolate quente.
+be over | ter acabado | The movie is {over} (terminado: o...). You can turn on the lights. | O filme acabou. Pode acender a luz.
+just | acabar de | I {just} (acabar de: j...) got here. | Acabei de chegar.
+break up | acabar o namoro | They {broke} (break / finish) up last week. | Eles terminaram o namoro na semana passada.
+be missing | faltar, ter sumido | One of the gloves is {missing} (miss / fail). | Está faltando uma das luvas.
+be left | sobrar | Is there any pizza {left} (leave / stay)? | Sobrou pizza?
+to go | faltar para o fim | Only ten minutes to {go} (go / miss)! | Só faltam dez minutos!
+
+= Achar e conseguir | Achar é opinião com think e encontro com find. Conseguir é can quando você está em condições, manage to quando custou, e get quando o que se consegue é uma coisa.
+think | achar, ter opinião | I {think} (think / find) it's too cold for a picnic. | Acho que está frio demais para um piquenique.
+find | achar, encontrar | I can't {find} (think / find) my other boot. | Não acho minha outra bota.
+can't | não conseguir | I {can't} (can / get, negativa) sleep with this light on. | Não consigo dormir com esta luz acesa.
+manage to | conseguir com esforço | The door was frozen, but we {managed} (manage / can) to open it. | A porta estava congelada, mas conseguimos abrir.
+get a job | conseguir um emprego | She {got} (get / can) a job at the bank last month. | Ela conseguiu um emprego no banco no mês passado.
+make it | conseguir ir, chegar a tempo | Sorry, I can't {make} (make / do) it to the party. | Desculpe, não vou conseguir ir à festa.
+get up | conseguir levantar, levantar-se | He fell and couldn't {get} (get / raise) up. | Ele caiu e não conseguiu se levantar.
+
+= Sair e chegar | Leave é deixar um lugar para trás. Go out é sair para se divertir, get out é sair de dentro. Arrive não leva to, e get leva.
+leave work | sair do trabalho | What time do you {leave} (leave / go out) work? | A que horas você sai do trabalho?
+go out | sair para se divertir | Do you want to {go} (go / leave) out tonight? | Quer sair hoje à noite?
+get out of | sair de dentro | {Get} (get / leave) out of the car slowly. It's icy. | Saia do carro devagar. Está escorregadio.
+come out | sair, aparecer | The sun finally {came} (come / leave) out at noon yesterday. | O sol finalmente saiu ao meio-dia de ontem.
+get to | chegar a | How do I {get} (get / arrive) to the station? | Como chego à estação?
+arrive | chegar | The train {arrives} (get / arrive) at noon. | O trem chega ao meio-dia.
+
+= Cair, vestir, usar | Fall é a coisa que cai sozinha, e drop é a mão que solta. Wear é estar vestido, put on é o gesto de vestir, e use é para ferramenta.
+fall | cair | Slow down, or you'll {fall} (fall / drop)! | Vá devagar, ou você vai cair!
+drop | deixar cair | I {dropped} (fall / drop) my phone in the snow yesterday. | Deixei cair o celular na neve ontem.
+wear | usar roupa, estar vestido | You have to {wear} (wear / use) a helmet here. | Aqui é preciso usar capacete.
+put on | vestir, pôr no corpo | It's cold. {Put} (put / wear) on your jacket. | Está frio. Ponha a jaqueta.
+use | usar uma ferramenta | You can {use} (wear / use) my computer. | Você pode usar meu computador.
+wear glasses | usar óculos | She only {wears} (wear / use) glasses to drive. | Ela só usa óculos para dirigir.
+
+= Na loja: servir, provar, combinar, trocar | Em português, a roupa serve, combina e se experimenta, e a comida também se prova. O inglês dá um verbo para o tamanho, outro para o par, e separa o teste da roupa do teste da boca.
+fit | servir no corpo | These boots don't {fit} (fit / serve). They're too small. | Estas botas não servem. São pequenas demais.
+match | combinar com | Your hat {matches} (match / agree) your jacket. | Seu chapéu combina com a jaqueta.
+try on | experimentar roupa | Would you like to {try} (try / taste) them on? | Quer experimentar?
+taste | provar comida | {Taste|Try} (provar) this cheese. It's amazing. | Prove este queijo. É incrível.
+exchange | trocar uma coisa por outra | I'd like to {exchange|swap|trade} (trocar) these for a bigger size. | Eu gostaria de trocar estas por um número maior.
+change clothes | trocar de roupa | Give me a minute to {change} (change / exchange) clothes. | Me dê um minuto para trocar de roupa.
+serve | atender, servir comida | They {serve} (serve / fit) breakfast until eleven. | Eles servem café da manhã até as onze.
+work | funcionar | The heater in the van doesn't {work|function} (funcionar). | O aquecedor da van não funciona.
+fix | consertar | Can you {fix|repair|mend} (consertar) this strap? | Você consegue consertar esta tira?
+set a date | marcar uma data | Have you {set|picked|chosen} (marcar) a date for the wedding? | Vocês já marcaram a data do casamento?
+agree to | combinar de fazer | We {agreed|arranged} (combinar, no passado) to meet at noon. | Combinamos de nos encontrar ao meio-dia.

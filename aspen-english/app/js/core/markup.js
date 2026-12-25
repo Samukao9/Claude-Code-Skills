@@ -14,3 +14,11 @@ export function gapsIn(s) {
 
 /** -> "It's cold." */
 export const bare = s => s.replace(/\{([^}|]+)(?:\|[^}]*)?\}/g, '$1');
+
+/** Without what is in parentheses, which is a clue for the gap and not a part of the sentence: "Come with {me} (I)." -> "Come with {me}." */
+export const unclued = s => s.replace(/\s*\([^()]*\)/g, '').trim();
+
+/** The clues apart from the sentence: " (wait / not) for me." -> [" ", ["wait / not"], " for me."] */
+export const cluesIn = s => s.split(/\(([^()]*)\)/).map((p, i) => (i % 2 ? [p] : p)).filter(p => p !== '');
+/** The language of a clue: a list can say that its clues are in Portuguese, and a choice between English words stays in English. */
+export const tongueOf = (clue, lang) => (lang === 'pt' && !clue.includes(' / ') ? 'pt-BR' : null);

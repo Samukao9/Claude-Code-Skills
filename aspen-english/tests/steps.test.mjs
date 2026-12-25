@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseUnits } from '../tools/parse.mjs';
 import { STEPS } from '../app/js/core/plan.js';
+import { unclued, cluesIn, tongueOf } from '../app/js/core/markup.js';
 import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
 const { units } = parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8'));
@@ -225,4 +226,16 @@ test('speaking starts by taking the place of someone from the conversation just 
   assert.ok(s[0].role.heard.includes('Lucia: She\'s in the back.'));
   const crowd = { ...u1, talk: { ...u1.talk, lines: [...u1.talk.lines, ['Maya', 'Hi!']] } };
   assert.equal(buildStep(crowd, 'speaking', env).length, 1);
+});
+
+test('the voice reads the finished sentence, without the clue in parentheses', () => {
+  const said = units.flatMap(u => all(u)).flatMap(([, list]) => list).filter(a => a.kind === 'question' && a.say);
+  assert.ok(said.some(a => /\(/.test(a.q.stem.join?.('') ?? a.q.stem)), 'some of these questions have a clue');
+  assert.deepEqual(said.filter(a => /[()]/.test(a.say)).map(a => a.say).slice(0, 5), []);
+  assert.equal(unclued('When {did} you last {see} him? (see)'), 'When {did} you last {see} him?');
+  assert.equal(unclued('Come with {me} (I).'), 'Come with {me}.');
+  assert.equal(unclued('(You decide as you speak.) "Oh, I forgot!"'), '"Oh, I forgot!"');
+  assert.deepEqual(cluesIn(' (wait / not) for me.'), [' ', ['wait / not'], ' for me.']);
+  assert.deepEqual(cluesIn('No clue.'), ['No clue.']);
+  assert.deepEqual([tongueOf('na verdade', 'pt'), tongueOf('do / make', 'pt'), tongueOf('wait / not')], ['pt-BR', null, null], 'a choice between English words is in English in every list');
 });

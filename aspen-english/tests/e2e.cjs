@@ -815,6 +815,7 @@ async function run() {
       await page.locator('main input').fill('trazer');
       assert.equal(await page.locator('.verbs tbody tr:visible').count(), 1);
       await page.locator('main input').fill('');
+      await page.locator('.family-name').first().click();
       await page.locator('.family').first().getByRole('button', { name: 'Treinar esta família' }).click();
       await page.waitForSelector('.detour >> text=Verbos');
       const verb = /particípio de (\w+)/.exec(await page.locator('.act-head h2').innerText())[1];
@@ -921,6 +922,65 @@ async function run() {
       await openUnit(page, unit);
       assert.equal(await page.locator('.stage .helper-links a[href="#guia/auxiliares/do"]').count(), 1, 'the lesson leads there too');
     },
+    async 'the groups of a list open with a tap, show what they hold and stay open on the way back'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.go('guia/listas');
+      assert.ok(await page.locator('.catalog').count() > 3, 'the lists are on shelves');
+      await page.go('guia/listas/falsos-amigos');
+      await page.waitForSelector('.family');
+      const rows = page.locator('.listing tbody tr:visible'), third = page.locator('.family').nth(2), name = third.locator('.family-name');
+      assert.equal(await rows.count(), 0, 'closed at first');
+      assert.ok(await page.evaluate(() => document.documentElement.scrollHeight) < 6000, 'a list fits in a few screens');
+      assert.deepEqual([await name.getAttribute('aria-expanded'), await third.locator('.family-words').isVisible()], ['false', true]);
+      assert.match(await third.locator('.family-words').innerText(), /realize, /);
+      await name.click();
+      assert.equal(await name.getAttribute('aria-expanded'), 'true');
+      const held = await rows.count();
+      assert.equal(`${held}`, /\d+/.exec(await name.locator('.count').innerText())[0], 'the name says how many it holds');
+      assert.equal(await third.locator('.family-words').isVisible(), false);
+      const filter = page.locator('main input[type=search]');
+      await filter.fill('empurrar');
+      assert.equal(await rows.count(), 1, 'the filter opens what has the word');
+      await filter.fill('');
+      assert.equal(await rows.count(), held, 'and closes it again');
+      await third.getByRole('button', { name: 'Treinar este grupo' }).click();
+      await page.waitForSelector('.stage .act');
+      assert.equal(await page.locator('.detour strong').evaluate(el => { const name = el.querySelector('.name') ?? el; return name.scrollHeight <= name.clientHeight + 1; }), true, 'the strip of the practice shows the whole name of the group');
+      assert.equal(await page.locator('.detour').getByRole('button', { name: 'Voltar para a aula' }).isVisible(), true);
+      await page.goBack();
+      await page.waitForSelector('.family');
+      assert.equal(await page.locator('.family').nth(2).locator('.family-name').getAttribute('aria-expanded'), 'true');
+      await page.locator('.family').nth(2).locator('.family-name').click();
+      assert.equal(await rows.count(), 0);
+    },
+    async 'going back lands where the learner was, and going on starts at the top'() {
+      const page = await screen({ width: 390, height: 749, touch: true }), y = () => page.evaluate(() => Math.round(scrollY));
+      await page.go('guia/listas');
+      const link = page.locator('.catalog a').last();
+      await link.scrollIntoViewIfNeeded();
+      const left = await y();
+      assert.ok(left > 1000, `${left}`);
+      await link.click();
+      await page.waitForSelector('.family');
+      assert.equal(await y(), 0, 'a new page starts at the top');
+      await page.evaluate(() => scrollTo(0, 700));
+      await page.locator('.back').click();
+      await page.waitForFunction(() => document.querySelector('main h1').textContent === 'Listas');
+      await page.waitForFunction(v => Math.abs(scrollY - v) < 3, left);
+      await page.goForward().catch(() => {});
+      await page.goBack();
+      await page.go('guia/verbos');
+      assert.equal(await y(), 0);
+      await page.go('guia/listas/plurais');
+      await page.waitForSelector('.family');
+      await page.locator('.family-name').last().click();
+      await page.locator('.family').last().scrollIntoViewIfNeeded();
+      const deep = await y();
+      await page.locator('.family').last().getByRole('button', { name: 'Treinar este grupo' }).click();
+      await page.waitForSelector('.stage .act');
+      await page.goBack();
+      await page.waitForFunction(v => Math.abs(scrollY - v) < 3, deep, { timeout: 3000 });
+    },
     async 'an item of a list is found, shown in its place, filtered, practised and counted'() {
       const page = await screen();
       await page.go('guia/listas');
@@ -934,6 +994,7 @@ async function run() {
       await filter.fill('zzz');
       assert.equal(await page.getByText('Nada nesta lista com essas letras').isVisible(), true);
       await filter.fill('');
+      assert.equal(await rows.count() > 1, true, 'the group of the item that was looked for is open');
       await page.locator('.family').first().getByRole('button', { name: 'Treinar este grupo' }).click();
       await page.waitForSelector('.detour >> text=Plurais que fogem da regra');
       const { name, answer } = await page.evaluate(async () => {

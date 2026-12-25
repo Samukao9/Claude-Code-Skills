@@ -82,7 +82,7 @@ export function verbsPart(app, actions, [verb]) {
     const table = g => h('table', { class: 'verbs' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Base', 'Passado', 'Particípio', 'Em português'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.verbs.map(row)));
     if (verb) requestAnimationFrame(() => reach(document.getElementById(`verbo-${verb}`)));
     return [h('div', { class: 'row' }, button('Treinar todas', { icon: 'again', kind: 'main', on: () => drill('Verbos irregulares', verbs) }), h('span', { class: 'muted' }, `${total} verbos em ${verbs.length} famílias${firm ? `, ${firm} já firmes` : ''}.`)), 
-      families(verbs.map(g => ({ name: g.name, why: g.why, label: 'Treinar esta família', drill: () => drill(`Verbos: ${g.name}`, [g]), table: table(g) })), { label: 'Filtrar verbos', hint: 'Filtrar: bring, trouxe, trazer', none: 'Nenhum verbo irregular com essas letras. Se ele existe em inglês, é regular: passado e particípio em -ed.' })];
+      families(verbs.map(g => ({ name: g.name, why: g.why, words: g.verbs.map(v => v.b), label: 'Treinar esta família', drill: () => drill(`Verbos: ${g.name}`, [g]), table: table(g) })), { label: 'Filtrar verbos', hint: 'Filtrar: bring, trouxe, trazer', none: 'Nenhum verbo irregular com essas letras. Se ele existe em inglês, é regular: passado e particípio em -ed.', at: verb && `verbo-${verb}` })];
   }));
 }
 

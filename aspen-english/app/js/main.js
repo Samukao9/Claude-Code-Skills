@@ -36,9 +36,10 @@ let remote = null, linked = null, at = '';
 /** An address cut in the middle of a letter stays as it came. */
 const decoded = x => { try { return decodeURIComponent(x); } catch { return x; } };
 /** "#guia/tempos" is the page "guia" with the path ["tempos"]. */
-const route = () => { const [r, ...path] = location.hash.slice(1).split('/').map(decoded); return PAGES.some(p => p[0] === r) ? { r, path } : { r: 'mapa', path: [] }; };
+const route = (hash = location.hash) => { const [r, ...path] = hash.slice(1).split('/').map(decoded); return PAGES.some(p => p[0] === r) ? { r, path } : { r: 'mapa', path: [] }; };
+const address = hash => { const { r, path } = route(hash); return [r, ...path].join('/'); };
 /** Draws at once, so that whoever asked can go on from there. */
-const goTo = r => { if (location.hash.slice(1) !== r) location.hash = r; draw(); };
+const goTo = r => { const left = address(); if (location.hash.slice(1) !== r) location.hash = r; draw(left); };
 
 /** Without arguments, resumes. With a unit, moves the point there. With a command, runs it in the lesson. */
 async function study(what, step) {
@@ -80,9 +81,24 @@ async function onCommand(name) {
   await command(name);
 }
 
+/** The pages behind this one and where each was left, so that going back lands on the same spot. */
+const trail = [];
+let landing;
+/** Part of the page may still be loading: it insists until the page is tall enough, or until the learner scrolls. */
+function land(y) {
+  const { signal } = landing = new AbortController(), until = performance.now() + 3000;
+  for (const e of ['wheel', 'touchstart', 'keydown']) addEventListener(e, () => landing.abort(), { signal, passive: true });
+  (function insist() {
+    if (signal.aborted) return;
+    scrollTo({ top: y });
+    if (Math.abs(scrollY - y) < 2 || performance.now() > until) landing.abort(); else requestAnimationFrame(insist);
+  })();
+}
+
 let lessonReady = Promise.resolve();
-function draw() {
-  const { r, path } = route(), main = $('main'), here = [r, ...path].join('/');
+/** `left` is the address the learner comes from. Without it, the page is drawn again in place. */
+function draw(left = at && address()) {
+  const { r, path } = route(), main = $('main'), here = address(), y = scrollY;
   flushDrafts();
   stop();
   closeSide();
@@ -94,7 +110,15 @@ function draw() {
   if (r === 'aula') { const { el, ready } = lessonScreen(app, { onCommand }); lessonReady = ready; main.replaceChildren(el); }
   else main.replaceChildren({ mapa: mapScreen, guia: guideScreen, progresso: progressScreen, caderno: notebookScreen, ajustes: settingsScreen }[r](app, actions, path));
   if (r !== 'aula') document.title = `${main.querySelector('.page h1')?.textContent ?? PAGES.find(p => p[0] === r)[1]} | Aspen: inglês do A1 ao C2`;
-  if (here !== at) { scrollTo({ top: 0 }); if (at) main.focus({ preventScroll: true }); }
+  if (here !== left) {
+    landing?.abort();
+    const back = trail.at(-1)?.page === here && trail.pop();
+    if (!back && left) trail.push({ page: left, y });
+    if (trail.length > 40) trail.shift();
+    // The lesson finds its own spot.
+    if (back && r !== 'aula') land(back.y); else scrollTo({ top: 0 });
+    if (left) main.focus({ preventScroll: true });
+  }
   at = here;
 }
 
@@ -167,7 +191,8 @@ async function start(data) {
   draw();
   drawSync();
   store.subscribe(x => { drawSync(); tune(x); });
-  addEventListener('hashchange', () => { const { r, path } = route(); if ([r, ...path].join('/') !== at) draw(); });
+  try { history.scrollRestoration = 'manual'; } catch { /* the browser keeps its own way */ }
+  addEventListener('hashchange', e => { if (address() !== at) draw(address(new URL(e.oldURL).hash)); });
   $('skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
   addEventListener('pagehide', () => { flushDrafts(); store.flush(); });
   addEventListener('online', () => catchUp(() => store.sync()));

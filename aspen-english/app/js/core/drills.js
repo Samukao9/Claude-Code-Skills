@@ -1,6 +1,6 @@
 // Practice that crosses units: verbs, words, lists, sounds, tenses and reasons. It asks first for what is weak or was never seen.
 import { fromItem, loose, shuffle, causesOf } from './steps.js';
-import { bare, gapsIn } from './markup.js';
+import { bare, gapsIn, unclued } from './markup.js';
 import { conjugate } from './tenses.js';
 
 /** Where the answers of what belongs to no unit are counted. */
@@ -24,8 +24,8 @@ export function verbDrill(groups, mem, round, n = 10) {
 export function listDrill(list, groups, mem, round, n = 10) {
   const all = groups.flatMap(group => group.items.map(x => ({ ...x, group, name: bare(x.en), stem: gapsIn(x.ex ?? x.en) }))).filter(x => x.stem.some(Array.isArray));
   return byNeed(all, x => `list:${list.key}:${x.name}`, mem, round).slice(0, n).map(x => loose(`list${round}:${x.name}`,
-    { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why },
-    { label: 'Complete', unit: GUIDE, step: 'grammar', mem: `list:${list.key}:${x.name}`, say: bare(x.ex ?? x.en) }));
+    { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why, ...(/\([^)]*\d/.test(x.ex) && { inWords: true }) },
+    { label: 'Complete', unit: GUIDE, step: 'grammar', ctx: { item: { en: x.name, pt: x.pt } }, ...(list.clue && { clueLang: list.clue }), mem: `list:${list.key}:${x.name}`, say: bare(unclued(x.ex ?? x.en)) }));
 }
 
 /** The questions of the pages about be, do, have, to and the modals. */

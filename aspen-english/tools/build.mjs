@@ -6,11 +6,11 @@ import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
 import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
-import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists } from './lists.mjs';
+import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
 import { toEntry } from '../app/js/core/phonetics.js';
-import { bare } from '../app/js/core/markup.js';
+import { bare, unclued } from '../app/js/core/markup.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const content = path.join(root, 'content'), out = path.join(root, 'app', 'data');
@@ -63,7 +63,9 @@ const ids = units.map(u => u.id), { groups: verbs, errors: e1 } = parseVerbs(rea
 errors.push(...e1, ...e2, ...e3, ...e4);
 const lists = fs.readdirSync(path.join(content, 'lists')).filter(f => f.endsWith('.txt')).sort().flatMap(f => { const got = parseLists(read(`lists/${f}`), f, ids); errors.push(...got.errors); return got.lists; });
 const itemsOf = l => l.groups.flatMap(g => g.items);
-for (const l of lists) for (const x of itemsOf(l)) for (const w of `${bare(x.en)} ${bare(x.ex ?? '')}`.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, `list ${l.key}, ${bare(x.en)}`);
+const { shelves, errors: e5 } = parseShelves(read('shelves.txt'), lists.map(l => l.key));
+errors.push(...e5);
+for (const l of lists) for (const x of itemsOf(l)) for (const w of `${bare(x.en)} ${bare(unclued(x.ex ?? ''))}`.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, `list ${l.key}, ${bare(x.en)}`);
 for (const v of verbs.flatMap(g => g.verbs)) for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
 for (const t of [...places.map(p => bare(p.ex)), ...Object.values(tenses).flatMap(t => t.ex.map(e => e.en))]) for (const w of t.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, 'the guide');
 
@@ -101,7 +103,7 @@ for (const s of segments) write(`units/${s.key}.json`, rows(units.filter(u => u.
 write('index.json', rows([
   ...segments.map(s => ({ type: 'segment', ...s })),
   ...units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
-  ...lists.map(l => ({ type: 'list', key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length })),
+  ...shelves.flatMap(s => s.lists.map(k => lists.find(l => l.key === k)).map(l => ({ type: 'list', shelf: s.name, key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length }))),
   ...topics.map(t => ({ type: 'topic', ...t })),
   { type: 'door', title: helpers.door.title, about: helpers.door.about },
   ...helpers.words.map(w => ({ type: 'helper', key: w.key, name: w.name, job: w.job, pt: w.pt, forms: [...w.forms, ...w.short], units: w.units })),

@@ -1,5 +1,5 @@
 // Turns one unit into the activities of its 13 steps. Same unit, same ids, same order, every time.
-import { bare, gapsIn as gaps } from './markup.js';
+import { bare, gapsIn as gaps, unclued } from './markup.js';
 import { POS } from './plan.js';
 import { refPages, chapterName } from './books.js';
 
@@ -34,7 +34,8 @@ const info = (id, extra) => ({ id, kind: 'info', origin: 'aspen', ctx: {}, ...ex
 
 const answersOf = s => [s.en, ...(s.alt ?? [])];
 /** The finished sentence, for the learner to hear once the question is closed. */
-const spoken = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('') : q.k === 'pick' && q.stem.includes('__') ? q.stem.replace(/__/, q.options[0]) : q.k === 'full' ? q.answers[0] : undefined);
+const said = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('') : q.k === 'pick' && q.stem.includes('__') ? q.stem.replace(/__/, q.options[0]) : q.k === 'full' ? q.answers[0] : undefined);
+const spoken = q => { const s = said(q); return s && unclued(s); };
 
 const orderQ = (s, seed) => {
   const words = s.en.replace(/[.!?]$/, '').split(' ');

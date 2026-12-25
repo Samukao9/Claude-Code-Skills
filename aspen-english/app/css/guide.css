@@ -75,14 +75,27 @@ tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, 
   .tenses { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); } .row-name { grid-column: 1 / -1; padding-top: 10px; }
 }
 
-/* irregular verbs */
-.family { display: grid; gap: 8px 32px; padding-top: 28px; border-top: 1px solid var(--line); }
-.family-head { display: grid; gap: 8px; align-content: start; } .family-head h2 { font-size: 1.375rem; } .family-head .place { width: 96px; margin-left: -6px; }
+/* groups that open: lists and irregular verbs */
+.family { padding-block: 14px 20px; border-top: 1px solid var(--line); }
+.family h2 { font-size: 1.375rem; } .family-name { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 4px 0; font: inherit; line-height: 1.2; text-align: left; color: inherit; background: none; border: 0; cursor: pointer; }
+.family-name .count { margin-left: auto; font: 600 1rem/1.2 var(--pt); color: var(--gold-ink); white-space: nowrap; } .family-name .icon { transition: transform .2s; } .family.open .family-name .icon { transform: rotate(180deg); }
+@media (hover: hover) { .family-name:hover { color: var(--gold-ink); } }
+.family-words { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1.125rem; line-height: 1.4; }
+.family-why { color: var(--muted); }
+@media (max-width: 999px) {
+  /* The name stays under the bar while its table goes by, so the group can be closed from anywhere in it. */
+  .family-head { display: contents; } .family.open h2 { position: sticky; top: var(--bar); z-index: 2; background: var(--snow); }
+  .family-head > * + *, .family-words { margin-top: 6px; } .family .row { margin-block: 14px 10px; }
+  .family .place { float: right; width: 88px; margin: 2px 0 6px 14px; } .family .row, .family .tablewrap { clear: both; }
+}
 .verbs { width: 100%; } .verbs th, .verbs td { padding: 4px 12px 4px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
 .verbs .btn:focus-visible { outline-offset: -3px; }
 .verbs thead th { font-size: .9375rem; font-weight: 600; color: var(--muted); } .verbs th[scope="row"], .verbs thead th:first-child { width: 48px; padding-right: 4px; }
 .form-of { display: block; line-height: 1.25; padding: 2px 0; } .form-of .en { display: block; font-size: 1.1875rem; } .form-of .ipa { display: block; line-height: 1.2; } .verbs .pt { color: var(--muted); line-height: 1.3; }
-@media (min-width: 1000px) { .family { grid-template-columns: 300px minmax(0, 1fr); } .family-head { position: sticky; top: calc(var(--bar) + 16px); } }
+@media (min-width: 1000px) {
+  .family { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 8px 40px; } .family-head { display: grid; gap: 8px; align-content: start; align-self: start; position: sticky; top: calc(var(--bar) + 16px); }
+  .family-head .place { width: 96px; margin-left: -6px; } .family-words { align-self: start; margin-top: 11px; -webkit-line-clamp: 4; font-size: 1.1875rem; }
+}
 @media (max-width: 620px) {
   .verbs thead { display: none; } .verbs tr { display: grid; grid-template-columns: 48px 1fr 1fr 1fr; align-items: center; border-bottom: 1px solid var(--line); padding: 6px 0; }
   .verbs tr[hidden] { display: none; } .verbs th, .verbs td { border: 0; padding: 2px 6px 2px 0; } .verbs th[scope="row"] { grid-row: 1 / span 2; } .verbs td.pt { grid-column: 2 / -1; }

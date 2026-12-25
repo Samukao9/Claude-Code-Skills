@@ -4,6 +4,7 @@ import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixL
 import { startAttempt, submit, askHint, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
+import { cluesIn, tongueOf } from '../core/markup.js';
 import { judgePrompt, readJudge } from '../core/prompts.js';
 import { aiReady, askFor, explainAi } from '../ai.js';
 import { isWord } from '../data.js';
@@ -46,6 +47,9 @@ function context(a, env) {
   return out;
 }
 
+/** The sentence, with its clues set apart from what is said. */
+const clued = (text, a) => cluesIn(text).map(p => (Array.isArray(p) ? h('span', { class: 'clue', lang: tongueOf(p[0], a.clueLang) }, `(${p[0]})`) : p));
+
 const gapInput = (accepted, i, n) => h('input', {
   class: 'gap', type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', lang: 'en', enterkeyhint: 'done',
   'aria-label': n > 1 ? `lacuna ${i + 1} de ${n}` : 'lacuna', style: `width:${Math.min(28, Math.max(5, ...accepted.map(s => s.length + 2)))}ch`,
@@ -56,7 +60,7 @@ const CONTROL = {
   gap(a) {
     const n = a.q.stem.filter(Array.isArray).length;
     const inputs = [];
-    const put = part => { if (!Array.isArray(part)) return part; const i = gapInput(part, inputs.length, n); inputs.push(i); return i; };
+    const put = part => { if (!Array.isArray(part)) return clued(part, a); const i = gapInput(part, inputs.length, n); inputs.push(i); return i; };
     const { table } = a.ctx;
     const el = table
       ? h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, table.head.map(x => h('th', { scope: 'col', lang: 'en' }, x)))),
@@ -74,8 +78,8 @@ const CONTROL = {
     const { q, ctx } = a;
     const [before, after] = q.stem.split('__');
     const blank = h('span', { class: 'blank', role: 'img', 'aria-label': 'lacuna' });
-    let stem = [q.stem];
-    if (after !== undefined) stem = [before, blank, after];
+    let stem = clued(q.stem, a);
+    if (after !== undefined) stem = [clued(before, a), blank, clued(after, a)];
     else if (ctx.target && q.stem.includes(ctx.target)) { const i = q.stem.indexOf(ctx.target); stem = [q.stem.slice(0, i), h('mark', {}, ctx.target), q.stem.slice(i + ctx.target.length)]; }
     const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, o))]);
     return {
@@ -108,7 +112,7 @@ const CONTROL = {
     mic?.addEventListener('click', () => hold.start(), { capture: true });
     field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!e.repeat) check(field.value); } });
     return {
-      el: h('div', { class: 'act' }, a.q.stem && h('p', { class: `stem ${pt ? 'pt' : ''} ${a.wrongStem ? 'wrong' : ''}`.trim(), lang: pt ? 'pt-BR' : 'en' }, a.q.stem), field),
+      el: h('div', { class: 'act' }, a.q.stem && h('p', { class: `stem ${pt ? 'pt' : ''} ${a.wrongStem ? 'wrong' : ''}`.trim(), lang: pt ? 'pt-BR' : 'en' }, clued(a.q.stem, a)), field),
       mic,
       read: () => field.value,
       focus: () => field.focus(),
@@ -199,6 +203,7 @@ export function question(a, env, { practice = false } = {}) {
       at.status === 'revealed' && q.k !== 'pick' && !a.ctx.table && fixList([['Seu texto', miss && q.k === 'full' ? marked(own, last.target, 'a') : ''], ['Resposta', solution]]),
       a.ctx.table && at.status === 'revealed' && fixList(q.stem.filter(Array.isArray).map((g, i) => [`Lacuna ${i + 1}`, g[0]])),
       other && fixList([['Também se diz', solution]]),
+      a.ctx.item && h('p', {}, en(a.ctx.item.en, 'strong'), `: ${a.ctx.item.pt}${/[.?!]$/.test(a.ctx.item.pt) ? '' : '.'}`),
       whyNode(why),
       a.say && !noVoice() && h('div', { class: 'row' }, hear(a.say, { label: 'Ouvir a frase' })),
       a.say && speechNotes(a.say),
@@ -216,6 +221,7 @@ export function question(a, env, { practice = false } = {}) {
     const hints = at.hints.map(hintLine);
     if (at.status === 'open') {
       if (last?.verdict === 'empty') { feedback.replaceChildren(verdict('', 'Escreva uma resposta antes de conferir.')); return; }
+      if (last?.verdict === 'digits') { feedback.replaceChildren(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
       if (!last) { feedback.replaceChildren(...(hints.length ? [verdict('', 'Pista', ...at.hints.map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)))] : [])); return; }
       top.forEach(t => t.explain?.());
       const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target) >= 0.4;

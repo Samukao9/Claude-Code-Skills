@@ -59,6 +59,22 @@ export function parseTopics(text, ids) {
   return { topics, errors };
 }
 
+/** "Falando com as pessoas | frases perguntas" is a shelf of the guide. `keys` are all the lists: each one has to be on one shelf. */
+export function parseShelves(text, keys) {
+  const shelves = [], errors = [], seen = new Set();
+  for (const [line, n] of linesOf(text)) {
+    const fail = m => errors.push(`shelves.txt:${n} ${m}`);
+    const [name, list] = line.split(' | ').map(clean);
+    if (!list) { fail('expected "shelf | keys of the lists"'); continue; }
+    const lists = list.split(' ');
+    for (const k of lists) { if (!keys.includes(k)) fail(`no list ${k}`); else if (seen.has(k)) fail(`${k} is here twice`); seen.add(k); }
+    shelves.push({ name, lists });
+  }
+  const left = keys.filter(k => !seen.has(k));
+  if (left.length) errors.push(`shelves.txt: lists on no shelf: ${left.join(' ')}`);
+  return { shelves, errors };
+}
+
 /** "# past-simple | passado simples | g011 b005", then "when:", "why:", "draw:" and "ex:" lines. */
 export function parseTenses(text, ids) {
   const tenses = {}, errors = [];
@@ -83,7 +99,7 @@ export function parseTenses(text, ids) {
 }
 
 /**
- * "# plurais | name | about | units" opens a list, "= group | reason" a group in it, and each line is one item:
+ * "# plurais | name | about | units" opens a list (and "| pt" at the end says that its clues are in Portuguese), "= group | reason" a group in it, and each line is one item:
  * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts.
  */
 export function parseLists(text, file, ids) {
@@ -92,9 +108,10 @@ export function parseLists(text, file, ids) {
   for (const [line, n] of linesOf(text)) {
     const fail = m => errors.push(`${file}:${n} ${m}`), parts = line.replace(/^[#=] /, '').split(' | ').map(clean);
     if (line.startsWith('# ')) {
-      const [key, name, lead, units] = parts;
+      const [key, name, lead, units, clue] = parts;
       if (!units) { fail('expected "# key | name | about | units"'); continue; }
-      lists.push(list = { key, name, lead, units: units.split(' '), groups: [] });
+      if (clue && clue !== 'pt') fail(`the clues are in English, or in "pt", and not in "${clue}"`);
+      lists.push(list = { key, name, lead, units: units.split(' '), ...(clue && { clue }), groups: [] });
       group = null; seen = new Set();
       for (const u of list.units) if (!ids.includes(u)) fail(`no unit ${u}`);
       continue;

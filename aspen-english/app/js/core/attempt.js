@@ -29,7 +29,9 @@ const withHint = (a, answer) => {
 const close = a => ({ ...a, status: 'revealed', solution: solutionOf(a.q) });
 
 function judge(a, answer) {
-  const { q } = a, opts = { strictContractions: q.strict, exactSpelling: q.spell, isWord: a.isWord };
+  const { q } = a;
+  if (q.inWords && answer.some(s => /\d/.test(s))) return { last: { verdict: 'digits', diff: [] } };
+  const opts = { strictContractions: q.strict, exactSpelling: q.spell, isWord: a.isWord };
   if (q.k === 'pick') return { last: { verdict: answer ? (answer === q.options[0] ? 'right' : 'wrong') : 'empty', target: q.options[0], diff: [] } };
   if (q.k !== 'gap') return { last: checkAnswer(answer, q.answers, opts) };
   const after = afterGaps(q), results = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i] }));
@@ -45,7 +47,7 @@ export function submit(a, answer) {
   if (a.status !== 'open') return a;
   const judged = { ...a, ...judge(a, answer), answer };
   const { verdict } = judged.last;
-  if (verdict === 'empty') return judged;
+  if (verdict === 'empty' || verdict === 'digits') return judged;
   const tried = { ...judged, tries: a.tries + 1 };
   const ok = verdict === 'right' || verdict === 'typo';
   if (a.mode === 'test') return { ...tried, status: 'answered', ok };

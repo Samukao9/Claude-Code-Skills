@@ -1,0 +1,237 @@
+// Words that look like Portuguese and mean something else. "word | meaning; what the look-alike is in English | sentence with {form} (clue in Portuguese) | translation"
+// The clue is in Portuguese on purpose: the trap opens when the idea arrives in Portuguese. A first letter in the clue leaves only one answer.
+
+# falsos-amigos | Falsos amigos | Palavras com cara de português e outro sentido. Os pares vêm nos dois lados: o que a palavra inglesa quer dizer e como se diz a portuguesa. | g070 g100 b001 b004 b021 b045 b069 b087 b092 b093 d008 | pt
+
+= Quando acontece | Do latim, o inglês guardou em actual, eventual e ultimate a ideia de fato, de desfecho e de fim. O português levou as mesmas palavras para o agora, o de vez em quando e os últimos dias.
+actually | na verdade; atualmente é currently | "You must be tired." "{Actually|In fact|As a matter of fact} (na verdade), I feel great." | "Você deve estar cansado." "Na verdade, estou ótimo."
+currently | atualmente, no momento | We're {currently} (atualmente: c...) closed for the season. | No momento estamos fechados até a próxima temporada.
+eventually | no fim, depois de um tempo; eventualmente é occasionally | The lift was slow, but we {eventually|finally|ultimately} (no fim) got to the top. | O teleférico era lento, mas no fim chegamos ao topo.
+occasionally | eventualmente, de vez em quando | We {occasionally|sometimes} (de vez em quando) open on Christmas Day. | De vez em quando abrimos no dia de Natal.
+ultimately | no fim das contas; ultimamente é lately | It was a hard choice, but {ultimately|in the end|eventually|finally} (no fim das contas) we stayed. | Foi uma escolha difícil, mas no fim das contas ficamos.
+lately | ultimamente | Have you seen Walt {lately|recently} (ultimamente)? | Você tem visto o Walt ultimamente?
+ultimate | o máximo, definitivo; último é last | For her, a night in an ice hotel is the {ultimate} (a melhor de todas: u...) adventure. | Para ela, uma noite num hotel de gelo é a aventura máxima.
+
+= Verbos entre pessoas | Em latim, attend era voltar-se para alguém, assist era ficar ao lado e pretend era estender à frente. O inglês chegou a comparecer, ajudar e fingir. O português, a atender, assistir e pretender.
+pretend | fingir; pretender é intend | The kids {pretended} (fingir, no passado) to be asleep. | As crianças fingiram que dormiam.
+intend | pretender | She {intends|plans|means|is planning} (pretender) to come back next winter. | Ela pretende voltar no próximo inverno.
+attend | comparecer, participar; atender um cliente é help | More than two hundred people {attended|joined} (comparecer a, uma palavra, no passado) the meeting. | Mais de duzentas pessoas compareceram à reunião.
+help | atender um cliente | Are you being {helped|served|waited on|taken care of|attended to} (atender)? | Já estão atendendo você?
+answer | atender o telefone, responder | Can you {answer|get|pick up} (atender) the phone? | Você pode atender o telefone?
+assist | ajudar; assistir é watch | Our staff can {assist} (ajudar: a...) you with your boots. | Nossa equipe pode ajudar você com as botas.
+watch | assistir a | We {watched|saw} (assistir a, no passado) the race from the deck. | Assistimos à corrida do deque.
+support | apoiar; suportar é stand | My family {supported|backed|stood by} (apoiar, no passado) me from the start. | Minha família me apoiou desde o começo.
+stand | suportar, aguentar | I can't {stand|bear|take|tolerate|endure} (suportar) this song! | Eu não suporto esta música!
+introduce | apresentar uma pessoa; introduzir é insert | Let me {introduce} (apresentar) you to my sister. | Deixe-me apresentar você à minha irmã.
+ignore | não dar atenção; ignorar, de não saber, é not know | He saw me and {ignored} (fingir que não viu, no passado) me. | Ele me viu e fez que não viu.
+claim | afirmar, alegar; reclamar é complain | He {claims} (afirmar: c...) he can ski with his eyes closed. | Ele afirma que sabe esquiar de olhos fechados.
+complain | reclamar | Nobody {complained} (reclamar, no passado) about the food. | Ninguém reclamou da comida.
+
+= Verbos de quem trabalha e estuda | Realize é tornar real. Em português o plano vira fato, e em inglês a ideia fica real na cabeça. Record e resume também começaram perto dos nossos e mudaram de tarefa.
+realize | dar-se conta, perceber; realizar é carry out | I {realized} (dar-se conta: r..., no passado) that my pass was in the other jacket. | Percebi que meu passe estava na outra jaqueta.
+carry out | realizar um plano, executar | They {carried out} (realizar: c... o..., no passado) the plan in one night. | Realizaram o plano em uma noite.
+come true | realizar-se, um sonho | It was her dream, and it finally {came true|happened} (realizar-se, no passado). | Era o sonho dela, e finalmente se realizou.
+record | gravar, registrar; recordar é remember | She {recorded|taped} (gravar, no passado) the whole song on her phone. | Ela gravou a música inteira no celular.
+resume | retomar; resumir é summarize | The lift will {resume|restart} (retomar: r...) service at noon. | O teleférico volta a funcionar ao meio-dia.
+summarize | resumir | Can you {summarize|sum up} (resumir) the story in one sentence? | Você consegue resumir a história em uma frase?
+apply | candidatar-se; também aplicar, com creme e com regra | I {applied} (candidatar-se, no passado) for three jobs last week. | Eu me candidatei a três empregos na semana passada.
+enroll | matricular-se; enrolar é roll up | She {enrolled|registered} (matricular-se, no passado) in a math class. | Ela se matriculou num curso de matemática.
+retire | aposentar-se; retirar é remove | My grandfather {retired} (aposentar-se, no passado) at sixty-five. | Meu avô se aposentou aos sessenta e cinco.
+remove | retirar, tirar | Please {remove|take off} (retirar) your skis before you come in. | Por favor, tirem os esquis antes de entrar.
+return | devolver; devolve quase não se usa | You can {return|give back|bring back|take back|drop off|turn in|hand in} (devolver) the boots at the side door. | Você pode devolver as botas na porta do lado.
+succeed | ter êxito, conseguir; suceder é happen | If you try again, you'll {succeed|be successful|make it} (ter êxito). | Se tentar de novo, você vai conseguir.
+procure | obter, em texto formal; procurar é look for | The hospital is trying to {procure} (obter: p...) new equipment. | O hospital está tentando obter equipamentos novos.
+look for | procurar | I'm {looking for|searching for|hunting for|trying to find} (procurar) my other glove. | Estou procurando minha outra luva.
+
+= A porta: push e pull | Push e puxar vêm do mesmo verbo latino, pulsare, e acabaram em lados opostos da porta.
+push | empurrar; puxar é pull | Don't pull the door. {Push} (empurrar) it. | Não puxe a porta. Empurre.
+pull | puxar | {Pull} (puxar) the strap toward you. | Puxe a tira na sua direção.
+
+= Quem é a pessoa | Parent, em latim, é quem gera um filho. O inglês ficou aí, e o português abriu a palavra para a família toda. Com as outras aconteceu o mesmo: o parecido no som se afastou no sentido.
+parents | pai e mãe; parentes são relatives | My {parents|mom and dad|mother and father|folks} (pai e mãe) met at a dance. | Meus pais se conheceram num baile.
+relatives | parentes | We have {relatives|family|family members|relations} (parentes) in Boston. | Temos parentes em Boston.
+stranger | desconhecido; estrangeiro é foreigner | A {stranger} (desconhecido) helped me change the tire. | Um desconhecido me ajudou a trocar o pneu.
+foreigner | estrangeiro; dito de alguém soa frio, e from another country é mais gentil | Is it hard for a {foreigner} (estrangeiro) to find an apartment here? | É difícil para um estrangeiro achar apartamento aqui?
+patron | cliente, frequentador; patrão é boss | The restrooms are for {patrons} (clientes: p...) only. | Os banheiros são só para clientes.
+boss | patrão, chefe | I have to ask my {boss|manager|supervisor|employer} (patrão). | Tenho que perguntar ao meu chefe.
+tenant | inquilino; tenente é lieutenant | The new {tenant|renter} (inquilino) pays the rent on the first. | O novo inquilino paga o aluguel no dia primeiro.
+expert | especialista; esperto é smart | Ask Lucia. She's an {expert} (especialista) on boots. | Pergunte à Lucia. Ela é especialista em botas.
+physician | médico, em texto formal; físico é physicist | Please talk to your {physician} (médico: p...) before you take this. | Fale com o seu médico antes de tomar isto.
+scholar | estudioso, pesquisador; escolar é school | She's a {scholar} (estudiosa: s...) of medieval music. | Ela é uma estudiosa da música medieval.
+mayor | prefeito; maior é bigger | The {mayor} (prefeito) cut the ribbon himself. | O próprio prefeito cortou a fita.
+
+= Como a pessoa ou a coisa é | Sensible ficou com o bom senso, sympathetic com o sentir junto, que é o sentido em grego, e exquisite com o que foi escolhido a dedo. O português foi para o sentir muito, o agradar e o estranho.
+sensible | sensato; sensível é sensitive | Be {sensible|smart|reasonable|wise} (sensato) and wear a helmet. | Seja sensato e use capacete.
+sensitive | sensível | My skin is very {sensitive} (sensível) to the cold. | Minha pele é muito sensível ao frio.
+sympathetic | solidário, que entende a dor do outro; simpático é friendly | When I got sick, my boss was very {sympathetic|supportive} (solidário: s...). | Quando fiquei doente, meu chefe foi muito compreensivo.
+friendly | simpático | Everybody here is so {friendly|nice|kind|pleasant} (simpático). | Todo mundo aqui é tão simpático.
+polite | educado, gentil | She's always {polite|courteous|well-mannered|nice|kind} (educado) to the customers. | Ela é sempre educada com os clientes.
+educated | instruído, que estudou; educado é polite | He's very {educated|well educated} (instruído). He has two degrees. | Ele é muito instruído. Tem dois diplomas.
+brave | corajoso; bravo é angry | It was {brave|courageous|bold} (corajoso) of her to say that. | Foi corajoso da parte dela dizer isso.
+angry | bravo, zangado; mad é o jeito do dia a dia | Please don't be {angry|mad|upset} (bravo) with me. | Por favor, não fique bravo comigo.
+gentle | delicado, suave; gentil é kind | Be {gentle|careful} (delicado) with the baby. | Tenha cuidado com o bebê.
+kind | gentil | Thank you. That's very {kind|nice|sweet|thoughtful|considerate|generous|good} (gentil) of you. | Obrigado. É muita gentileza sua.
+smart | esperto, inteligente | That dog is really {smart|clever|bright|intelligent} (esperto). | Aquele cachorro é muito esperto.
+genial | afável, caloroso; genial, de gênio, é brilliant | Our guide was a {genial} (afável: g...) old man from Vermont. | Nosso guia era um senhor afável de Vermont.
+brilliant | genial | What a {brilliant|great} (genial) idea! | Que ideia genial!
+ingenious | engenhoso; ingênuo é naive | What an {ingenious} (engenhoso) way to dry gloves! | Que jeito engenhoso de secar luvas!
+naive | ingênuo | I was {naive|gullible} (ingênuo) and believed every word. | Fui ingênuo e acreditei em cada palavra.
+candid | franco; cândido é innocent | Let me be {candid} (franco: c...) with you. | Deixe-me ser franco com você.
+strict | severo | Our coach was {strict|tough|stern|severe|demanding|hard} (severo), but fair. | Nosso treinador era severo, mas justo.
+severe | grave, muito forte; severo é strict | The radio gave a {severe} (muito forte: s...) weather warning. | O rádio avisou que vinha um temporal muito forte.
+vicious | feroz, cruel; viciado é addicted | The dog looks {vicious} (feroz: v...), but he's a sweetheart. | O cachorro parece feroz, mas é um amor.
+addicted | viciado | I'm {addicted} (viciado) to this show. | Estou viciado nesta série.
+miserable | muito infeliz, péssimo; miserável, de pobreza, é extremely poor | We were cold, wet and {miserable} (muito infelizes: m...). | Estávamos com frio, molhados e muito infelizes.
+notorious | famoso por coisa ruim; notório é well known | That road is {notorious} (famosa por coisa ruim: n...) for its ice. | Aquela estrada tem má fama por causa do gelo.
+exquisite | refinado, belíssimo; esquisito é weird | The details on this old watch are {exquisite} (belíssimos: e...). | Os detalhes deste relógio antigo são belíssimos.
+weird | esquisito | There's a {weird|strange|funny|peculiar} (esquisito) noise in the engine. | Tem um barulho esquisito no motor.
+terrific | ótimo; terrível é terrible | You did a {terrific|tremendous} (ótimo: t...) job! | Você fez um ótimo trabalho!
+ordinary | comum; ordinário, de grosseiro, é rude | It was an {ordinary|average|everyday} (comum) day until the lights went out. | Era um dia comum até a luz acabar.
+particular | específico; aula particular é private lesson | Are you looking for a {particular|specific|certain} (específico) brand? | Você procura uma marca específica?
+private | particular | She gives {private} (particular) lessons on weekends. | Ela dá aulas particulares nos fins de semana.
+proper | adequado; próprio é own | You need the {proper|right|appropriate|correct} (adequado) clothes for this cold. | Você precisa das roupas certas para este frio.
+own | próprio | Do you have your {own} (próprio) skis? | Você tem seus próprios esquis?
+large | grande; largo é wide | Do you have this in a {large} (tamanho grande)? | Você tem isto no tamanho grande?
+wide | largo | This trail is {wide|broad} (largo) and easy. | Esta pista é larga e fácil.
+
+= Na escola | Cada país montou a escola do seu jeito e batizou as partes conforme o uso. Lecture era ler em voz alta para a turma, no tempo em que livro era raro, e virou o nome da própria aula.
+college | faculdade; colégio é school | She's studying art in {college|university} (faculdade). | Ela estuda arte na faculdade.
+high school | ensino médio | They met in {high school} (ensino médio). | Eles se conheceram no ensino médio.
+major | curso principal na faculdade; maior é bigger | "What's your {major} (curso na faculdade)?" "Economics." | "Que curso você faz?" "Economia."
+professor | professor de faculdade; de escola é teacher | My history {professor|instructor} (professor na faculdade) wrote two books. | Meu professor de história na faculdade escreveu dois livros.
+principal | diretor de escola | The {principal} (diretor da escola) closed the school because of the snow. | O diretor fechou a escola por causa da neve.
+lecture | aula expositiva, palestra; leitura é reading | The {lecture|talk} (palestra) was in a huge room. | A palestra foi numa sala enorme.
+scholarship | bolsa de estudos | He got a {scholarship} (bolsa de estudos) to study music. | Ele ganhou uma bolsa para estudar música.
+sentence | frase; phrase é só um pedaço dela | Write a complete {sentence} (frase). | Escreva uma frase completa.
+phrase | expressão, pedaço de frase | "On the other hand" is a useful {phrase|expression} (expressão). | "Por outro lado" é uma expressão útil.
+idiom | expressão idiomática; idioma é language | "Break a leg" is an {idiom|expression} (expressão idiomática). | "Break a leg" é uma expressão idiomática.
+
+= No trabalho e no balcão | As palavras do escritório passaram pelo francês e pelo latim de documentos, e cada língua guardou uma parte. Receipt é o que se recebe: no inglês, o papel da compra; no português, a instrução do médico e da cozinha.
+a resume | currículo; também escrito résumé | Please send us your {resume|résumé|CV} (currículo) by e-mail. | Por favor, mande seu currículo por e-mail.
+application | inscrição, candidatura; aplicação de dinheiro é investment | I filled out the {application|application form|form} (ficha de inscrição) online. | Preenchi a ficha de inscrição pela internet.
+appointment | hora marcada; apontamento é note | I have a dentist's {appointment} (hora marcada) at nine. | Tenho hora marcada no dentista às nove.
+requirement | exigência, requisito; requerimento é request | Experience is not a {requirement|prerequisite} (requisito) for this job. | Experiência não é requisito para esta vaga.
+meeting | reunião | The {meeting} (reunião) starts at ten. | A reunião começa às dez.
+reunion | reencontro; reunião é meeting | We have a family {reunion|gathering|get-together} (reencontro) every summer. | Temos um reencontro de família todo verão.
+policy | política de uma empresa, regra; polícia é police | What's your return {policy} (política)? | Qual é a política de devolução de vocês?
+politics | política de governo | Let's not talk about {politics} (política) at dinner. | Não vamos falar de política no jantar.
+shift | turno; turn é vez | Who has the night {shift} (turno)? | Quem está no turno da noite?
+turn | vez; turno é shift | Please wait for your {turn} (vez). | Por favor, espere a sua vez.
+location | local, ponto; locação é rental | The shop has a great {location|spot} (local), right by the lift. | A loja tem um ótimo ponto, bem ao lado do teleférico.
+rental | locação, aluguel | We drove there in a {rental|rented} (de locação) car. | Fomos até lá num carro alugado.
+receipt | recibo, nota; receita é recipe ou prescription | Would you like your {receipt} (recibo) in the bag? | Quer o recibo na sacola?
+recipe | receita de comida | This is my grandmother's {recipe} (receita) for cheese soup. | Esta é a receita da minha avó de sopa de queijo.
+prescription | receita médica | You need a {prescription} (receita médica) for this. | Você precisa de receita médica para isto.
+recipient | quem recebe; recipiente é container | Write the {recipient's} (de quem recebe) address here. | Escreva aqui o endereço de quem vai receber.
+container | recipiente, pote | Put the rest of the soup in a {container} (recipiente). | Ponha o resto da sopa num pote.
+file | arquivo; fila é line | Save the {file|document} (arquivo) before you close it. | Salve o arquivo antes de fechar.
+line | fila | There was a long {line} (fila) for the lift. | Tinha uma fila comprida para o teleférico.
+data | dados; data é date | All the {data} (dados) from the survey is in this file. | Todos os dados da pesquisa estão neste arquivo.
+date | data | What's today's {date} (data)? | Qual é a data de hoje?
+trade | ofício; office é escritório | He learned the {trade|craft} (ofício) from his father. | Ele aprendeu o ofício com o pai.
+real estate | imóveis; estado é state | My aunt works in {real estate} (imóveis). | Minha tia trabalha com imóveis.
+
+= Ler, ver e contar | A palavra latina de library falava só de livro. O inglês a deu para a casa que empresta, e o português para a loja que vende. Novel era história nova: virou livro de um lado e capítulo na TV do outro.
+library | biblioteca; livraria é bookstore | You can borrow books from the {library} (biblioteca) for free. | Dá para pegar livros emprestados de graça na biblioteca.
+bookstore | livraria | I bought this at the {bookstore|bookshop} (livraria) downtown. | Comprei isto na livraria do centro.
+novel | romance, o livro; novela é soap opera | Her first {novel} (romance) sold a million copies. | O primeiro romance dela vendeu um milhão de exemplares.
+soap opera | novela | My aunt never misses her {soap opera|soap|telenovela} (novela). | Minha tia não perde a novela dela.
+journal | diário, revista científica; jornal é newspaper | She writes in her {journal|diary} (diário) every night. | Ela escreve no diário toda noite.
+newspaper | jornal | My grandfather still reads the {newspaper|paper} (jornal). | Meu avô ainda lê jornal.
+magazine | revista | There are old {magazines} (revistas) in the waiting room. | Tem revistas velhas na sala de espera.
+a notice | aviso; notícia é news | There's a {notice|sign|note} (aviso) on the door. | Tem um aviso na porta.
+news | notícia; não tem singular com a | I have good {news} (notícia) for you! | Tenho uma boa notícia para você!
+ad | propaganda de produto; em inglês, propaganda é só a política | Did you see the {ad|commercial|advertisement} (propaganda) for the new skis? | Você viu a propaganda dos esquis novos?
+legend | lenda; legenda é subtitles | There's a {legend|story|tale|myth} (lenda) about a lake monster. | Tem uma lenda sobre um monstro do lago.
+subtitles | legendas de filme | Let's turn on the {subtitles|captions|closed captions} (legendas). | Vamos ligar as legendas.
+
+= Conversas e sentimentos | Argument em inglês pode ser de gritos, e discussion é só conversa. O português faz o contrário: a discussão esquenta e o argumento fica na lógica.
+argument | discussão, briga; também argumento | They had a big {argument|fight|quarrel|disagreement} (briga) and didn't talk for a week. | Eles tiveram uma discussão feia e ficaram uma semana sem se falar.
+discussion | conversa séria, debate, sem briga | Thank you for a very interesting {discussion|debate} (conversa séria: d...). | Obrigado pela conversa muito interessante.
+compromise | meio-termo; compromisso é commitment ou appointment | We wanted different things, so we found a {compromise|middle ground} (meio-termo). | Queríamos coisas diferentes, então achamos um meio-termo.
+commitment | compromisso assumido | Buying a house is a big {commitment} (compromisso). | Comprar uma casa é um compromisso grande.
+deception | engano de propósito; decepção é disappointment | It wasn't a mistake. It was {deception|deceit} (enganação: d...). | Não foi um erro. Foi enganação.
+disappointment | decepção | The movie was a big {disappointment|letdown} (decepção). | O filme foi uma grande decepção.
+prejudice | preconceito; prejuízo é loss | They lost good workers because of {prejudice|bias} (preconceito). | Perderam bons funcionários por causa de preconceito.
+loss | prejuízo, perda | The store closed after a big {loss} (prejuízo). | A loja fechou depois de um grande prejuízo.
+fate | destino; fato é fact | Maybe it was {fate|destiny} (destino). | Talvez fosse o destino.
+exit | saída; êxito é success | The {exit|way out} (saída) is on your left. | A saída fica à sua esquerda.
+success | êxito, sucesso | The party was a big {success|hit} (sucesso). | A festa foi um grande sucesso.
+
+= Casa, comida e roupa | O nome viaja com a coisa e muda no caminho. O lunch inglês virou o nosso lanche, e beef virou bife.
+lunch | almoço; lanche é snack | Let's have {lunch} (almoço) at noon. | Vamos almoçar ao meio-dia.
+snack | lanche | I always bring a {snack} (lanche) for the afternoon. | Sempre trago um lanche para a tarde.
+beef | carne de vaca; bife é steak | This soup has {beef} (carne de vaca) and onions. | Esta sopa tem carne de vaca e cebola.
+steak | bife | I'd like my {steak} (bife) medium, please. | Quero meu bife ao ponto, por favor.
+cup | xícara; copo é glass | A {cup} (xícara) of coffee, please. | Uma xícara de café, por favor.
+glass | copo | Could I have a {glass} (copo) of water? | Pode me dar um copo de água?
+pasta | massa, macarrão; pasta de papéis é folder | We had {pasta|noodles|spaghetti} (macarrão) with tomato sauce. | Comemos macarrão com molho de tomate.
+folder | pasta de papéis | The forms are in the blue {folder} (pasta). | Os formulários estão na pasta azul.
+jar | pote de vidro; jarra é pitcher | There's a {jar} (pote de vidro) of cookies on the shelf. | Tem um pote de biscoitos na prateleira.
+pitcher | jarra | Could we get a {pitcher|jug} (jarra) of water for the table? | Pode trazer uma jarra de água para a mesa?
+soap | sabão; sopa é soup | Wash your hands with {soap} (sabão). | Lave as mãos com sabão.
+soup | sopa | The {soup} (sopa) of the day is tomato. | A sopa do dia é de tomate.
+vegetables | verduras e legumes; em inglês, legumes são só feijão, lentilha e grão-de-bico | Eat your {vegetables|veggies|greens} (verduras)! | Coma as verduras!
+soda | refrigerante; em algumas regiões, pop | Two hot dogs and a {soda|pop|soft drink|Coke} (refrigerante), please. | Dois cachorros-quentes e um refrigerante, por favor.
+liquor | bebida destilada; licor é liqueur | They sell beer, but no {liquor|hard liquor|spirits} (bebida destilada). | Vendem cerveja, mas não bebida destilada.
+gratuity | gorjeta, na conta; gratuito é free | A {gratuity} (gorjeta: g...) is included for groups of eight. | A gorjeta está incluída para grupos de oito.
+free | gratuito | Coffee is {free|complimentary} (gratuito) before nine. | O café é gratuito antes das nove.
+preservative | conservante; preservativo é condom | This bread has no {preservatives} (conservantes). | Este pão não tem conservantes.
+cigar | charuto; cigarro é cigarette | He smokes one {cigar} (charuto) a year. | Ele fuma um charuto por ano.
+fabric | tecido; fábrica é factory | This {fabric|material|cloth} (tecido) keeps the wind out. | Este tecido não deixa o vento entrar.
+factory | fábrica | The cheese comes from a small {factory|plant} (fábrica) by the lake. | O queijo vem de uma fábrica pequena perto do lago.
+clothes | roupa; rope é corda | I need warm {clothes|clothing} (roupas). | Preciso de roupas quentes.
+rope | corda; roupa é clothes | Hold the {rope} (corda) with both hands. | Segure a corda com as duas mãos.
+collar | gola, coleira; colar é necklace | The dog lost his {collar} (coleira) in the snow. | O cachorro perdeu a coleira na neve.
+necklace | colar | She got a silver {necklace} (colar) for her birthday. | Ela ganhou um colar de prata de aniversário.
+costume | fantasia; costume é habit | What {costume} (fantasia) are you wearing for Halloween? | Que fantasia você vai usar no Halloween?
+habit | costume de uma pessoa | I have the {habit} (costume) of checking everything twice. | Tenho o costume de conferir tudo duas vezes.
+customs | alfândega; eram as taxas de costume, que todo comerciante pagava | It took an hour to go through {customs} (alfândega) at the airport. | Levou uma hora para passar pela alfândega no aeroporto.
+mascara | rímel; máscara é mask | Her {mascara} (rímel) ran in the rain. | O rímel dela escorreu na chuva.
+mask | máscara | Put on your {mask|face mask} (máscara) when the wind picks up. | Ponha a máscara quando o vento aumentar.
+balcony | varanda, sacada; balcão é counter | Our room has a {balcony|deck|porch|terrace} (varanda) over the lake. | Nosso quarto tem uma varanda para o lago.
+counter | balcão | Please pay at the {counter|register} (balcão). | Por favor, pague no balcão.
+guitar | violão; guitarra é electric guitar | He plays the {guitar|acoustic guitar} (violão) by the fire. | Ele toca violão perto da lareira.
+tent | barraca; tentar é try | We slept in a {tent} (barraca) by the river. | Dormimos numa barraca perto do rio.
+suburb | bairro residencial fora do centro, em geral confortável | They live in a quiet {suburb} (bairro residencial) of Milwaukee. | Eles moram num bairro residencial tranquilo de Milwaukee.
+motel | hotel de estrada, para famílias e viajantes | We stopped at a {motel} (hotel de estrada) near the highway. | Paramos num hotel de estrada perto da rodovia.
+
+= Corpo e perigo | Aqui o engano custa mais caro. Do latim, injury guardou o dano ao corpo, e a nossa injúria guardou o dano da palavra.
+injury | lesão, ferimento; injúria é insult | She came back after a knee {injury} (lesão). | Ela voltou depois de uma lesão no joelho.
+hazard | perigo; azar é bad luck | Ice on the stairs is a {hazard} (perigo: h...). | Gelo na escada é um perigo.
+bad luck | azar | It was just {bad luck} (azar). | Foi só azar.
+flu | gripe; grip é aderência | I can't work today. I have the {flu} (gripe). | Não posso trabalhar hoje. Estou com gripe.
+grip | aderência, pegada | These boots have a good {grip} (aderência) on ice. | Estas botas têm boa aderência no gelo.
+intoxicated | embriagado; intoxicação alimentar é food poisoning | The driver was {intoxicated|inebriated|impaired} (embriagado: i...). | O motorista estava embriagado.
+food poisoning | intoxicação alimentar | Half the team got {food poisoning} (intoxicação alimentar). | Metade do time teve intoxicação alimentar.
+casualty | vítima; casualidade é coincidence | There were no {casualties} (vítimas: c...) in the accident. | Não houve vítimas no acidente.
+dent | amassado; dente é tooth | There's a {dent} (amassado) in the car door. | Tem um amassado na porta do carro.
+tooth | dente | I broke a {tooth} (dente) on a frozen candy bar. | Quebrei um dente num chocolate congelado.
+
+= O in- que não nega | Nem todo in- quer dizer não. Inhabitable vem de inhabit, habitar, e por isso é habitável. Invaluable tem tanto valor que ninguém consegue avaliar.
+inhabitable | habitável; inabitável é uninhabitable | After the repairs, the house was {inhabitable} (habitável: i...) again. | Depois dos consertos, a casa ficou habitável de novo.
+uninhabitable | inabitável | The fire left the building {uninhabitable|unlivable} (inabitável). | O incêndio deixou o prédio inabitável.
+invaluable | de valor inestimável | Your help was {invaluable|inestimable} (de valor inestimável: i...). | Sua ajuda foi inestimável.
+worthless | sem valor | The ring was a fake, completely {worthless|valueless} (sem valor). | O anel era falso, totalmente sem valor.
+flammable | inflamável; inflammable é a mesma coisa, e os avisos preferem flammable para ninguém ler o in- como não | Keep it away from the stove. It's {flammable|inflammable} (inflamável). | Deixe longe do fogão. É inflamável.
+infamous | de má fama; sem fama é unknown | This is the {infamous} (de má fama: i...) turn where everybody falls. | Esta é a famosa curva onde todo mundo cai.
+
+= O inglês que só existe no Brasil | O português pegou a palavra inglesa, cortou um pedaço ou mudou o uso. Smoking vem de smoking jacket e outdoor de outdoor advertising, e quem ouve só a metade não adivinha a outra.
+mall | shopping; shopping em inglês são as compras | Let's go to the {mall|shopping mall|shopping center} (shopping) after work. | Vamos ao shopping depois do trabalho.
+billboard | outdoor | There's a huge {billboard} (outdoor) before the bridge. | Tem um outdoor enorme antes da ponte.
+outdoor | ao ar livre | They have an {outdoor|open-air} (ao ar livre) hot tub. | Eles têm uma banheira quente ao ar livre.
+tuxedo | smoking | Jim rented a {tuxedo|tux} (smoking) for the wedding. | O Jim alugou um smoking para o casamento.
+laptop | notebook, o computador | She left her {laptop} (notebook) on the bus. | Ela esqueceu o notebook no ônibus.
+notebook | caderno | Write the new words in your {notebook} (caderno). | Escreva as palavras novas no caderno.
+flash drive | pen drive | The photos are on this {flash drive|USB drive|thumb drive|USB stick|memory stick|jump drive} (pen drive). | As fotos estão neste pen drive.
+work from home | fazer home office; a home office é o cômodo | I {work from home|work at home|work remotely} (fazer home office) on Fridays. | Faço home office às sextas.
+happy ending | final feliz, "happy end" | I love a story with a {happy ending} (final feliz). | Adoro uma história com final feliz.
+trainer | personal; personal sozinho só quer dizer pessoal | She works as a {trainer|personal trainer} (personal) at the gym. | Ela trabalha como personal na academia.
+concert | show de música | We went to a {concert|show|gig} (show) last night. | Fomos a um show ontem à noite.
+music video | clipe | Have you seen their new {music video|video} (clipe)? | Você viu o clipe novo deles?
+smoothie | vitamina de fruta; vitamin é o nutriente | I'll have a banana {smoothie|shake|milkshake} (vitamina). | Vou querer uma vitamina de banana.
+sneakers | tênis de calçar; tennis é o esporte | You can't ski in {sneakers|tennis shoes|running shoes|gym shoes} (tênis). | Não dá para esquiar de tênis.
+lobby | hall de entrada; hall é corredor | I'll wait for you in the {lobby|foyer|entrance hall|entryway} (hall de entrada). | Eu espero você no hall.
+hallway | corredor | Leave your boots in the {hallway|hall|corridor} (corredor). | Deixe as botas no corredor.
+projector | data show | The {projector} (data show) isn't working. | O data show não está funcionando.
+stylish | fashion, com estilo | That's a very {stylish|fashionable|trendy} (fashion) hat. | Esse chapéu é muito fashion.

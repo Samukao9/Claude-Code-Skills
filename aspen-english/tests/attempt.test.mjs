@@ -93,3 +93,14 @@ test('in test mode there is one try, no hint and no solution yet', () => {
   assert.equal(evidence(a), '0');
   assert.throws(() => askHint(startAttempt(full, { mode: 'test' })), /pista/);
 });
+
+test('a number asked for in words and typed in digits is not a try: it is only sent back', () => {
+  const q = { k: 'gap', stem: ['We need ', ['thirteen'], ' (13) helmets.'], inWords: true };
+  let a = submit(startAttempt(q), ['13']);
+  assert.equal(a.last.verdict, 'digits');
+  assert.equal(a.tries, 0);
+  assert.equal(a.status, 'open');
+  a = submit(a, ['thirteen']);
+  assert.equal(evidence(a), '1');
+  assert.equal(submit(startAttempt({ ...q, inWords: undefined }), ['13']).status, 'right', 'anywhere else digits are fine');
+});

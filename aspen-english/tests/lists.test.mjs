@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseVerbs, parsePlaces, parseTopics, parseTenses, parseLists } from '../tools/lists.mjs';
+import { parseVerbs, parsePlaces, parseTopics, parseTenses, parseLists, parseShelves } from '../tools/lists.mjs';
 
 test('verbs come in families, each with its reason', () => {
   const { groups, errors } = parseVerbs('// note\n= Nada muda | O verbo já terminava em t.\nput put put | pôr\nget got gotten/got | conseguir, ficar\n');
@@ -60,4 +60,23 @@ test('a list refuses what the learner could not use', () => {
   assert.match(wrong('My {feet} hurt.', 'My favourite {feet} hurt.'), /favourite/);
   assert.match(wrong('deer | veado\n', ''), /Iguais nos dois.*empty/);
   assert.match(parseLists('deer | veado\n', 'plurals.txt', []).errors.join(), /outside/);
+});
+
+test('a list says when its clues are in Portuguese', () => {
+  const head = LIST.split('\n')[0];
+  const { lists, errors } = parseLists(LIST.replace(head, `${head} | pt`), 'plurals.txt', ['g065']);
+  assert.deepEqual(errors, []);
+  assert.equal(lists[0].clue, 'pt');
+  assert.match(parseLists(LIST.replace(head, `${head} | x`), 'plurals.txt', ['g065']).errors.join(), /plurals\.txt:1 .*pt/);
+});
+
+test('shelves say the order of the lists, and every list is on exactly one', () => {
+  const keys = ['plurais', 'phrasal', 'frases'];
+  const { shelves, errors } = parseShelves('// note\nFalando com as pessoas | frases\nO que anda junto | phrasal plurais\n', keys);
+  assert.deepEqual(errors, []);
+  assert.deepEqual(shelves, [{ name: 'Falando com as pessoas', lists: ['frases'] }, { name: 'O que anda junto', lists: ['phrasal', 'plurais'] }]);
+  assert.match(parseShelves('A | frases phrasal', keys).errors.join(), /plurais/);
+  assert.match(parseShelves('A | frases phrasal plurais\nB | frases', keys).errors.join(), /shelves\.txt:2 .*frases.*twice/);
+  assert.match(parseShelves('A | frases phrasal plurais outra', keys).errors.join(), /shelves\.txt:1 .*outra/);
+  assert.match(parseShelves('frases phrasal plurais', keys).errors.join(), /expected/);
 });

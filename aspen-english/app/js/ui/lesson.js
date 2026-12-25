@@ -267,7 +267,10 @@ function bookChoice() {
   return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Livro desta etapa' }, keys.map(k => h('button', { type: 'button', 'aria-pressed': String(k === now), on: { click: () => { update(s => ({ ...s, prefs: { ...s.prefs, book: k } })); openStep(run.unit.id, 'book', { detour: run.detour }); } } }, app.books[k].short)));
 }
 
-const detourStrip = () => h('div', { class: `detour ${run.i ? 'going' : ''}`.trim() }, run.kind === 'extra' && thumb(), h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), h('span', { class: 'small' }, 'Desvio da aula. O ponto de retomada está guardado.')), h('div', { class: 'row' }, wayBack(), button('Voltar para a aula', { on: resume })));
+/** "Falsos amigos: Verbos entre pessoas" is a subject and a name. A phone has no room for both in one line. */
+const titled = name => { const [subject, ...rest] = name.split(': '); return rest.length ? [h('span', { class: 'subject' }, subject, h('span', { class: 'colon' }, ': ')), h('span', { class: 'name' }, rest.join(': '))] : h('span', { class: 'name' }, name); };
+const detourStrip = () => h('div', { class: `detour ${run.i ? 'going' : ''}`.trim() }, run.kind === 'extra' && thumb(), h('p', {}, h('strong', {}, titled(run.kind === 'extra' ? run.name : stepOf(run.step).en)), h('span', { class: 'small' }, 'Desvio da aula. O ponto de retomada está guardado.')),
+  h('div', { class: 'row' }, wayBack(), h('button', { type: 'button', class: 'btn', 'aria-label': 'Voltar para a aula', on: { click: resume } }, h('span', { class: 'at-length' }, 'Voltar para a aula'), h('span', { class: 'in-short' }, icon('back'), 'Aula'))));
 
 function go(by) {
   // The answers so far can leave an activity with nothing to add.
