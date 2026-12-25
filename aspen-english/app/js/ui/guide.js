@@ -34,7 +34,7 @@ const PARTS = {
 const HOME = ['#guia', 'Guia'];
 
 export function guideScreen(app, actions, [name, ...rest]) {
-  return PARTS[name] ? PARTS[name][3](app, actions, rest) : index();
+  return Object.hasOwn(PARTS, name ?? '') ? PARTS[name][3](app, actions, rest) : index();
 }
 
 /** A signpost where the ways part. */
@@ -46,7 +46,7 @@ function index() {
 /* Grammar */
 
 function grammarPart(app, actions, [id, spot]) {
-  if (app.index.byId[id]) return rootPage(app, actions, id, spot);
+  if (Object.hasOwn(app.index.byId, id ?? '')) return rootPage(app, actions, id, spot);
   return page({ title: 'Gramática com o porquê', lead: 'Cada assunto junta as unidades do A1 ao C2, da ideia mais simples ao detalhe mais fino.', back: HOME, seed: 21 },
     finder({ kinds: ['unit', 'ask', 'use'], label: 'Buscar uma dúvida de gramática', hint: 'Por exemplo: por que are', tries: ['por que', 'desde', 'would', 'ainda', 'the'] }),
     h('div', { class: 'groves' }, app.index.topics.map(t => fold([t.pt, h('small', { class: 'muted' }, t.about)], String(t.units.length), () => [h('ul', { class: 'units ways' }, t.units.map(u => unitLink(app, u))), h('div', { class: 'row' }, button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, t.pt, t.units) }), h('a', { class: 'btn', href: `#guia/sondagem/${t.key}` }, icon('probe'), 'Sondar este assunto'))]))));
@@ -127,7 +127,7 @@ function wordsPart(app, actions) {
 
 let shelfBook = 'ess';
 function booksPart(app, actions, [key]) {
-  if (app.books[key]) shelfBook = key;
+  if (Object.hasOwn(app.books, key ?? '')) shelfBook = key;
   const box = h('div', { class: 'part' });
   const draw = shelf => {
     const k = shelfBook, b = app.books[k], topics = Object.fromEntries(shelf.filter(x => x.at.startsWith(`${k} `)).map(x => [x.at.slice(k.length + 1), x]));

@@ -180,6 +180,11 @@ function envOf(a, foot) {
 const low = matchMedia('(max-height: 820px)');
 const narrow = () => innerWidth < 1000;
 
+/** Where the page was left for what is on the stage. What arrives late above it, like a font, brings it back there, unless the learner moved the page since. */
+let spot = null;
+const holdSpot = () => { if (spot && frame.isConnected && Math.abs(scrollY - spot.y) < 2) toSpot(); };
+function toSpot() { spot.find(); spot.y = scrollY; }
+
 /** Finds the place of what was just put on the stage. `opening` is the first look at a unit, with its landscape and its name. */
 function settle(opening) {
   arrived = performance.now();
@@ -189,9 +194,9 @@ function settle(opening) {
   drawHead();
   drawRail();
   if (!frame.isConnected) return;
-  if (opening || !low.matches) scrollTo({ top: 0 });
   // A detour says its name before the first activity. On a phone, the name of the step stays in sight.
-  else ((run.i === 0 && stage.querySelector('.detour')) || (narrow() && !run.detour && rail) || stage.querySelector('.act')).scrollIntoView({ block: 'start' });
+  spot = { find: () => (opening || !low.matches ? scrollTo({ top: 0 }) : ((run.i === 0 && stage.querySelector('.detour')) || (narrow() && !run.detour && rail) || stage.querySelector('.act')).scrollIntoView({ block: 'start' })) };
+  toSpot();
 }
 /** The second click of a double click belongs to what was on the stage before. */
 const stray = e => e.detail > 1 && e.timeStamp - arrived < 500;
@@ -382,6 +387,8 @@ export function lessonScreen(theApp, { onCommand }) {
     stage = h('div', { class: 'stage' });
     stage.addEventListener('click', e => { if (stray(e)) { e.preventDefault(); e.stopPropagation(); } }, { capture: true });
     frame = h('div', {}, h('div', { class: 'lesson' }, strip, head, rail, stage, pocket), commandBar(onCommand));
+    const above = new ResizeObserver(holdSpot);
+    [strip, head].forEach(x => above.observe(x));
   }
   return { el: frame, ready: run ? Promise.resolve().then(() => { drawHead(); drawRail(); }) : resume() };
 }

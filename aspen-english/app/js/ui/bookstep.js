@@ -6,22 +6,31 @@ import { aiReady, askFor, imageLimit, explainAi } from '../ai.js';
 import { bookPrompt, readBook } from '../core/prompts.js';
 import { printed, span, imagesOf } from '../core/books.js';
 
-/** Where to drop the PDF. The file stays on the device. */
-export function dropzone(books, { title = 'Abra o PDF do livro', only, onOpen } = {}) {
+/** What happens to the learner's file, said wherever one can be chosen. */
+export const PRIVATE = 'O arquivo fica no seu aparelho e abre sozinho nas próximas vezes. Com o Claude ligado, só o recorte do exercício que você mandar conferir vai para ele.';
+
+/** The ways of choosing a PDF: a button, and `take` for a file that was dropped. `say` is where the answer goes, beside the button. `only` is the book that is needed here. */
+export function chooser(books, { only, onOpen, label = 'Escolher o PDF', kind = 'main' } = {}) {
   const say = h('p', { role: 'status', class: 'small' });
   const take = async file => {
     if (!file) return;
     say.textContent = 'Abrindo o livro.';
     try {
-      const { key, name } = await openFile(file), other = only && key !== only;
+      const { key, name, kept } = await openFile(file), other = only && key !== only;
       say.textContent = other ? `Este é o ${name}, que ficou guardado para as atividades dele. Aqui é o ${books[only].name}.` : '';
       if (!other) { toast(`${name} aberto.`); onOpen?.(); }
+      if (!await kept) toast(`${name} está aberto, mas este navegador não guarda arquivos desta página. Na próxima visita, abra o PDF de novo.`);
     } catch (e) { say.textContent = explainBook(e, books); }
   };
   const input = h('input', { type: 'file', accept: 'application/pdf,.pdf', class: 'visually-hidden', tabIndex: -1, 'aria-hidden': 'true', on: { change: e => take(e.target.files[0]) } });
-  const box = h('div', { class: 'drop' }, h('h3', {}, title),
-    h('p', { class: 'muted' }, only ? `Esta unidade usa o ${books[only].name} (${books[only].pages} páginas). ` : '', 'O arquivo fica no seu aparelho e abre sozinho nas próximas vezes. Com o Claude ligado, só o recorte do exercício que você mandar conferir vai para ele.'),
-    input, h('div', { class: 'row' }, button('Escolher o PDF', { icon: 'open', kind: 'main', on: () => input.click() })), say);
+  return { input, take, say, open: button(label, { icon: 'open', kind, on: () => input.click() }) };
+}
+
+/** Where to drop the PDF. The file stays on the device. */
+export function dropzone(books, { only, onOpen }) {
+  const { input, take, say, open } = chooser(books, { only, onOpen });
+  const box = h('div', { class: 'drop' }, h('h3', {}, 'Abra o PDF do livro'),
+    h('p', { class: 'muted' }, `Esta unidade usa o ${books[only].name} (${books[only].pages} páginas). ${PRIVATE}`), input, h('div', { class: 'row' }, open), say);
   box.addEventListener('dragover', e => { e.preventDefault(); box.classList.add('over'); });
   box.addEventListener('dragleave', () => box.classList.remove('over'));
   box.addEventListener('drop', e => { e.preventDefault(); box.classList.remove('over'); take(e.dataTransfer.files[0]); });

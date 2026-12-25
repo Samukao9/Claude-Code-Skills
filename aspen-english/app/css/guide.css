@@ -156,8 +156,11 @@ tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, 
 
 /* settings */
 div.lab { display: grid; gap: 8px; font-weight: 600; }
-.books { display: grid; }
-.books li { display: grid; gap: 6px 16px; grid-template-columns: 1fr auto; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.books { display: grid; gap: 0 40px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); }
+.books li { display: grid; gap: 16px; grid-template-columns: 60px minmax(0, 1fr); align-items: start; padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
+.books li > div { display: grid; gap: 4px; } .books strong { font-size: 1.1875rem; line-height: 1.25; } .books .row { margin-top: 8px; } .books [role=status]:empty { display: none; }
+.cover { width: 60px; height: 75px; overflow: visible; --board: var(--surface); --rim: var(--edge); } .ready > .cover { --board: var(--run); --rim: transparent; }
+.cover .board { fill: var(--board); stroke: var(--rim); stroke-width: 1.4; } .cover .spine { fill: rgb(0 0 0 / .14); } .cover .pages { fill: light-dark(#fff, #d5e0ea); stroke: var(--edge); stroke-width: 1; } .cover .leaf-line { stroke: var(--edge); stroke-width: .6; opacity: .7; } .cover .plate { fill: #fff; }
 .drop { display: grid; gap: 12px; justify-items: start; padding: 22px; border: 2px dashed var(--edge); border-radius: 16px; }
 .drop.over { background: var(--gold-soft); border-color: var(--gold-deep); }
 

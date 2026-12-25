@@ -26,7 +26,7 @@ const sentence = pieces => h('span', { class: 'said en', lang: 'en' }, pieces.ma
 const spokenOf = pieces => pieces.map(p => p.text).join(' ').replace(/ \?$/, '?');
 
 export function tensesPart(app, actions, [key]) {
-  if (TENSES[key]) bench.tense = key;
+  if (Object.hasOwn(TENSES, key ?? '')) bench.tense = key;
   return page({ title: 'Tempos verbais', lead: 'Troque a pessoa, o verbo e a forma. As peças de cada tempo mudam na sua frente.', back: HOME, seed: 71 }, later(loadGuide, guide => bench3(app, actions, guide)));
 }
 

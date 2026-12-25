@@ -4,17 +4,17 @@ import { en, hear, fixList, wordCard, noVoice } from './parts.js';
 import { page, part, choice } from './page.js';
 import { shortcuts } from './keys.js';
 import { LOOKS, SIZES } from './look.js';
-import { s, tree } from './art.js';
+import { s, tree, bookCover } from './art.js';
 import { STATUS, statusTag } from './report.js';
 import { probeSum } from './probe.js';
-import { dropzone } from './bookstep.js';
+import { chooser, PRIVATE } from './bookstep.js';
 import { openBook } from './side.js';
 import { whereIn } from '../core/books.js';
 import { stepOf, stepIndex, RUNS, nameOf } from '../core/plan.js';
 import { unitReport, skillReport, passOf, registerText, pending, dropPending, write } from '../core/progress.js';
 import { wordDrill } from '../core/drills.js';
 import { place } from '../core/session.js';
-import { isOpen, closeBook, onBooks } from '../book.js';
+import { isOpen, isKept, closeBook, onBooks } from '../book.js';
 import { aiStatus, onAi } from '../ai.js';
 import { voiceSource, explainSilence, prefs, onPlaying } from '../voice.js';
 import { saveFile } from '../platform.js';
@@ -143,12 +143,19 @@ export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
   const fields = [input('name', 'Seu nome'), input('level', 'Nível aproximado', 'Por exemplo: perto do B1.'), input('about', 'Sobre você', 'Trabalho, estudos, interesses e situações em que usa inglês. A Aspen usa isto para escolher exemplos e simulações.', true)];
   ['name', 'level', 'about'].forEach((k, i) => { fields[i].querySelector('.field').value = p[k] ?? ''; });
   const rate = h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Velocidade da voz' }, [['Mais lenta', 0.85], ['Natural', 1], ['Mais rápida', 1.15]].map(([t, r]) => h('button', { type: 'button', 'aria-pressed': String(prefs.rate === r), on: { click: e => { prefs.rate = r; app.store.update(s => ({ ...s, prefs: { ...s.prefs, rate: r } })); [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); } } }, t)));
-  const shelf = () => [h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => h('li', {}, h('div', {}, h('strong', {}, b.name), h('br'), h('span', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`)), isOpen(k) ? h('div', { class: 'row' }, button('Abrir', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar deste aparelho', { kind: 'quiet', on: () => closeBook(k) })) : h('span', { class: 'muted small' }, 'Ainda não aberto aqui')))), dropzone(app.books, { title: 'Abrir um livro' })];
+  /** The run where most units of a book are gives its color. */
+  const runOf = k => Object.keys(RUNS).map(run => [app.index.units.filter(u => u.run === run && u.refs.some(r => r.book === k)).length, run]).sort((a, b) => b[0] - a[0])[0][1];
+  const shelf = () => h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => {
+    const open = isOpen(k), { input, say, open: pick } = chooser(app.books, { label: 'Abrir o PDF', kind: '' });
+    return h('li', { class: open ? 'ready' : null, data: { run: runOf(k) } }, bookCover(runOf(k)),
+      h('div', {}, h('strong', {}, b.name), h('p', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`), h('p', { class: `tag ${open ? 'solid' : 'none'}` }, open && icon('check'), !open ? 'Ainda não aberto aqui' : isKept(k) ? 'Aberto neste aparelho' : 'Aberto só nesta visita'),
+        h('div', { class: 'row' }, open ? [button('Ver o livro', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar daqui', { kind: 'quiet', on: () => closeBook(k) })] : [input, pick]), say));
+  }));
   const now = app.store.get().prefs ?? {};
   return page({ title: 'Ajustes', lead: 'Só você vê o que escreve aqui.', seed: 121 },
     part('Aparência', h('div', { class: 'lab' }, h('span', {}, 'Modo'), choice('Modo claro ou escuro', LOOKS, now.look ?? 'auto', look => setPrefs({ look }))), h('div', { class: 'lab' }, h('span', {}, 'Tamanho das letras'), choice('Tamanho das letras', SIZES, now.size ?? '', size => setPrefs({ size })))),
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Aspen passa a usar isto nas próximas atividades.'); } }))),
-    part('Seus livros', h('p', {}, 'Abra cada PDF uma vez. O app reconhece o livro e mostra a página e o exercício certos na etapa PDF Exercises.'), watch(onBooks, shelf)),
+    part('Seus livros', h('p', {}, `Abra cada PDF uma vez: a página e o exercício certos passam a aparecer na etapa PDF Exercises. ${PRIVATE}`), watch(onBooks, shelf)),
     part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
     part('Atalhos do teclado', shortcuts()),
     part('Cópia de segurança', h('p', {}, keptIn(app.store)),

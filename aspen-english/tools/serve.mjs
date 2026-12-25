@@ -10,7 +10,8 @@ const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' blob: https:/
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml' };
 
 http.createServer((req, res) => {
-  const name = decodeURIComponent(req.url.split('?')[0]);
+  let name = '';
+  try { name = decodeURIComponent(req.url.split('?')[0]); } catch { /* an address cut in half: there is nothing there */ }
   const file = path.join(root, path.normalize(name.endsWith('/') ? `${name}index.html` : name));
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('not found'); return; }
   res.writeHead(200, { 'content-type': `${TYPES[path.extname(file)] ?? 'application/octet-stream'}; charset=utf-8`, 'content-security-policy': CSP, 'cache-control': 'no-store' });

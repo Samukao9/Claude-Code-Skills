@@ -1,14 +1,18 @@
 // The learner's own PDF, opened in the browser. Nothing here is uploaded.
 import { loadBooks } from './data.js';
+import { keepFile, keptFile, keptKeys, dropFile } from './shelf.js';
 
 const CDN = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
 const CHUNK = 262144;
 const docs = new Map(), listeners = new Set();
+/** Open books that this browser could not keep: they last for this visit. */
+const brief = new Set();
 let library = null;
 
 export const onBooks = fn => { listeners.add(fn); return () => listeners.delete(fn); };
 const tell = () => listeners.forEach(fn => fn());
 export const isOpen = key => docs.has(key);
+export const isKept = key => docs.has(key) && !brief.has(key);
 
 const script = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no({ code: 'no_reader' }); document.head.append(s); });
 
@@ -34,7 +38,7 @@ async function read(file) {
   return lib.getDocument({ range: transport, length: file.size, rangeChunkSize: CHUNK, disableAutoFetch: true, disableStream: true, isEvalSupported: false }).promise;
 }
 
-/** Opens a PDF and finds out which book it is by its number of pages. */
+/** Opens a PDF and finds out which book it is by its number of pages. `kept` tells, a moment later, whether it will open by itself next time. */
 export async function openFile(file, { keep = true } = {}) {
   let doc;
   try { doc = await read(file); } catch (e) { throw e?.code ? e : { code: 'not_pdf' }; }
@@ -43,9 +47,10 @@ export async function openFile(file, { keep = true } = {}) {
   if (!key) { const pages = doc.numPages; doc.destroy(); throw { code: 'unknown', pages }; }
   docs.get(key)?.destroy();
   docs.set(key, doc);
-  if (keep) shelf('readwrite', s => s.put(file, key)).catch(() => {});
+  brief.delete(key);
+  const kept = keep ? keepFile(key, file).then(ok => { if (!ok && docs.get(key) === doc) { brief.add(key); tell(); } return ok; }) : Promise.resolve(true);
   tell();
-  return { key, name: books[key].name };
+  return { key, name: books[key].name, kept };
 }
 
 export function explainBook(e, books) {
@@ -54,32 +59,19 @@ export function explainBook(e, books) {
   return 'O leitor de PDF não carregou. Verifique a conexão e tente de novo.';
 }
 
-// Keeps the file on this device so it opens by itself next time.
-const shelf = (mode, run) => new Promise((ok, no) => {
-  const open = indexedDB.open('teresa-books', 1);
-  open.onupgradeneeded = () => open.result.createObjectStore('files');
-  open.onerror = () => no(open.error);
-  open.onsuccess = () => {
-    const tx = open.result.transaction('files', mode), req = run(tx.objectStore('files'));
-    tx.oncomplete = () => { open.result.close(); ok(req.result); };
-    tx.onerror = tx.onabort = () => { open.result.close(); no(tx.error); };
-  };
-});
-
+/** Opens what earlier visits left on this device. */
 export async function restoreBooks() {
-  try {
-    for (const key of await shelf('readonly', s => s.getAllKeys())) {
-      if (docs.has(key)) continue;
-      const file = await shelf('readonly', s => s.get(key));
-      if (file) await openFile(file, { keep: false }).catch(() => {});
-    }
-  } catch { /* no storage here: the learner opens the file again */ }
+  for (const key of await keptKeys()) {
+    const file = !docs.has(key) && await keptFile(key);
+    if (file) await openFile(file, { keep: false }).catch(() => {});
+  }
 }
 export async function closeBook(key) {
   docs.get(key)?.destroy();
   docs.delete(key);
-  await shelf('readwrite', s => s.delete(key)).catch(() => {});
+  brief.delete(key);
   tell();
+  await dropFile(key);
 }
 
 /**

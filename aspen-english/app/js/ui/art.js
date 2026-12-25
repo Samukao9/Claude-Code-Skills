@@ -156,3 +156,12 @@ export function leaffall(host, seed = 5) {
   host.append(el);
   setTimeout(() => el.remove(), 3200);
 }
+
+/** A book seen a little from the side, with the sign of its run. The page gives it the color of the run, or leaves it blank while it is not open here. */
+export function bookCover(run) {
+  const mark = { green: s('circle', { cx: 23, cy: 27, r: 6 }), blue: s('rect', { x: 17.5, y: 21.5, width: 11, height: 11 }), black: s('path', { d: 'M23 19.5 30.500 27 23 34.500 15.500 27Z' }), double: s('path', { d: 'M18 20 24 27 18 34 12 27ZM28 20 34 27 28 34 22 27Z' }) }[run];
+  return s('svg', { class: 'cover', viewBox: '0 0 48 60', 'aria-hidden': 'true' },
+    s('path', { class: 'pages', d: 'M7 53.500Q7 57.500 11 57.500H43.500V50.500H11Q7 50.500 7 53.500Z' }), s('path', { class: 'leaf-line', d: 'M12 52.600H43M12 54.200H43M12 55.800H43' }),
+    s('path', { class: 'board', d: 'M11 2.500H41Q43.500 2.500 43.500 5V50.500H11Q7 50.500 7 54V6.500Q7 2.500 11 2.500Z' }), s('path', { class: 'spine', d: 'M11 2.500Q7 2.500 7 6.500V54Q7 50.500 11 50.500H12.500V2.500Z' }),
+    s('rect', { class: 'plate', x: 13.5, y: 17.5, width: 19, height: 19, rx: 2.5 }), s('g', { class: `sign-${run}` }, mark));
+}

@@ -107,8 +107,10 @@ export function textbox({ rows = 1, onInput, ...props } = {}) {
 }
 
 let toastTimer;
+/** A short note. Whatever is outside an open dialog is out of reach for the eyes and for a screen reader, so the note goes in it. */
 export function toast(text) {
-  const box = document.getElementById('toast');
+  const box = document.getElementById('toast'), over = [...document.querySelectorAll('dialog[open]')].at(-1) ?? document.body;
+  if (box.parentNode !== over) over.append(box);
   box.textContent = text;
   box.dataset.on = '1';
   clearTimeout(toastTimer);
@@ -131,7 +133,7 @@ export function dialog(title, ...body) {
   const d = h('dialog', { class: 'dialog', 'aria-label': title });
   const close = () => d.close();
   d.append(h('div', { class: 'dialog-head' }, h('h2', {}, title), button('Fechar', { icon: 'cross', kind: 'quiet', on: close })), ...body.flat().filter(Boolean));
-  d.addEventListener('close', () => d.remove());
+  d.addEventListener('close', () => { const note = document.getElementById('toast'); if (d.contains(note)) document.body.append(note); d.remove(); });
   d.addEventListener('click', e => { if (e.target === d) close(); });
   document.body.append(d);
   d.showModal();

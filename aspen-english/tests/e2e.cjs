@@ -992,6 +992,64 @@ async function run() {
     await press(tall, 'Entendi a lógica');
     assert.equal((await at(tall)).scrolled, 0);
   };
+  if (PDFJS) cases['a browser that refuses files keeps the bytes of the book, and one that keeps nothing says so'] = async () => {
+    const paper = await (await browser.newContext()).newPage();
+    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(319)}`);
+    const file = { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() };
+    /** Safari, in a private window, takes bytes and not files. */
+    const refuse = all => { const { put } = IDBObjectStore.prototype; IDBObjectStore.prototype.put = function (v, k) { if (all || v instanceof Blob) throw new DOMException('no', 'DataCloneError'); return put.call(this, v, k); }; };
+    const row = page => page.locator('.books li', { hasText: '319 páginas' });
+    const page = await screen({ width: 390, height: 749, touch: true });
+    await page.context().addInitScript(refuse, false);
+    await page.go('ajustes');
+    await page.locator('input[type=file]').first().setInputFiles(file);
+    await row(page).getByText('Aberto neste aparelho').waitFor();
+    await page.reload();
+    await row(page).getByText('Aberto neste aparelho').waitFor();
+    const lost = await screen({ width: 390, height: 749, touch: true });
+    await lost.context().addInitScript(refuse, true);
+    await lost.go('ajustes');
+    await lost.locator('input[type=file]').first().setInputFiles(file);
+    await lost.locator('#toast', { hasText: 'Na próxima visita, abra o PDF de novo' }).waitFor();
+    await row(lost).getByText('Aberto só nesta visita').waitFor();
+  };
+  cases['what arrives late above the activity does not push it behind the bar'] = async () => {
+    const page = await screen({ width: 390, height: 749, touch: true });
+    await page.go('aula');
+    await page.addStyleTag({ content: '* { overflow-anchor: none !important }' }); // Safari does not hold the place by itself
+    await press(page, 'Entendi a lógica');
+    const grow = size => page.evaluate(async size => { document.querySelector('.lesson-head h1').style.fontSize = size; await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(ok, 50)))); return { rail: document.querySelector('.rail').getBoundingClientRect().top, under: document.querySelector('.top').getBoundingClientRect().bottom, y: scrollY }; }, size);
+    for (const size of ['70px', '20px']) { const { rail, under } = await grow(size); assert.ok(rail >= under && rail <= under + 24, `the step is at ${Math.round(rail)}, and the bar ends at ${under}`); }
+    const mine = await page.evaluate(() => { scrollBy(0, 60); return scrollY; });
+    assert.equal((await grow('70px')).y, mine, 'who has moved the page since then stays where they are');
+  };
+  cases['an address with a name that every object has opens the page it is under'] = async () => {
+    const page = await screen();
+    for (const [hash, title] of [['guia/constructor', 'Guia'], ['guia/gramatica/constructor', 'Gramática com o porquê'], ['guia/tempos/toString', 'Tempos verbais'], ['guia/livros/valueOf', 'Os quatro livros']]) {
+      await page.go(hash);
+      await page.waitForFunction(title => document.querySelector('main h1')?.textContent === title && !document.querySelector('main [aria-busy]'), title);
+      assert.ok(await page.locator('main').evaluate(m => m.innerText.length > 300 && !/undefined|não carregou/.test(m.innerText)), hash);
+    }
+  };
+  cases['a note never covers what is being answered on a phone, and over a dialog it can still be read'] = async () => {
+    const page = await screen({ width: 390, height: 749, touch: true });
+    await page.go('aula');
+    await press(page, 'Entendi a lógica');
+    await press(page, 'Pular por enquanto');
+    await page.locator('#toast[data-on]', { hasText: 'Guardada nas pendências.' }).waitFor();
+    await page.waitForTimeout(300);
+    assert.deepEqual(await page.evaluate(() => {
+      const box = document.getElementById('toast').getBoundingClientRect(), on = r => r.width && r.left < box.right && r.right > box.left && r.top < box.bottom && r.bottom > box.top;
+      return [...document.querySelectorAll('.stage :is(button, input, textarea, .stem), .cmd *')].filter(x => on(x.getBoundingClientRect())).map(x => x.outerHTML.slice(0, 80));
+    }), []);
+    await page.locator('.cmd textarea').fill('FINALIZAR');
+    await page.locator('.cmd textarea').press('Enter');
+    await page.locator('dialog[open]').getByRole('button', { name: 'Copiar' }).click();
+    await page.locator('dialog[open] #toast[data-on]').waitFor();
+    await page.locator('dialog[open]').getByRole('button', { name: 'Fechar' }).click();
+    await press(page, 'Pular por enquanto');
+    await page.locator('body > #toast[data-on]', { hasText: 'Guardada nas pendências.' }).waitFor();
+  };
   if (PDFJS) cases['on the narrowest phone the pane fits: the reasons, a question, and a book whatever its name'] = async () => {
     const page = await screen({ width: 360, height: 740, touch: true, claude: { reply: { text: 'Because the subject is I.' } } }), paper = await (await browser.newContext()).newPage();
     const out = () => page.evaluate(() => { const pane = document.querySelector('.side'); return [...pane.querySelectorAll('*')].filter(x => !x.closest('svg, .visually-hidden')).filter(x => { const { left, right, width } = x.getBoundingClientRect(); return width > 1 && (left < 0 || right > innerWidth); }).map(x => `${x.tagName} ${x.className} ${Math.round(x.getBoundingClientRect().right)}`); });
@@ -1005,9 +1063,9 @@ async function run() {
     await page.go('ajustes');
     for (const pages of [387, 567]) {
       await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`);
-      await page.locator('input[type=file]').setInputFiles({ name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() });
       const row = page.locator('.books li', { hasText: `${pages} páginas` });
-      await row.getByRole('button', { name: 'Abrir' }).click();
+      await row.locator('input[type=file]').setInputFiles({ name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() });
+      await row.getByRole('button', { name: 'Ver o livro' }).click();
       await page.waitForSelector('.side .sheet:not([aria-busy]) canvas');
       assert.deepEqual(await out(), [], `${pages} pages`);
       await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();

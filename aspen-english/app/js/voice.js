@@ -62,24 +62,27 @@ export function breaths(text) {
   return out;
 }
 
-function speakInBrowser(lines, rate, mine, onLine) {
+/** What the browser is saying. Without a hold on it, some browsers throw it away halfway and never tell that it ended. */
+let saying = null;
+/** The first piece is said before this returns: on a phone the voice has to come straight from the tap. */
+async function speakInBrowser(lines, rate, mine, onLine) {
   const voices = pickBrowserVoices(synth.getVoices());
   const people = [...new Set(lines.map(l => l.who))];
-  const pieces = lines.flatMap((l, i) => breaths(l.text).map(text => ({ i, who: l.who, text })));
-  return pieces.reduce((before, l) => before.then(() => new Promise((ok, no) => {
-    if (mine !== run) return ok();
+  const good = voices.filter(v => !NOVELTY.test(v.name)), cast = good.length ? good : voices;
+  for (const l of lines.flatMap((x, i) => breaths(x.text).map(text => ({ i, who: x.who, text })))) {
+    if (mine !== run) return;
     onLine?.(l.i);
-    const u = new SpeechSynthesisUtterance(l.text), k = people.indexOf(l.who);
+    const u = saying = new SpeechSynthesisUtterance(l.text), k = people.indexOf(l.who);
     u.lang = 'en-US';
     u.rate = Math.max(0.5, Math.min(1.5, rate * 0.95));
-    const good = voices.filter(v => !NOVELTY.test(v.name));
-    const voice = (good.length ? good : voices)[k % Math.max(1, (good.length || voices.length))];
-    if (voice) u.voice = voice;
-    if (k > 0 && (good.length || voices.length) < 2) u.pitch = k % 2 ? 0.75 : 1.25;
-    u.onend = () => ok();
-    u.onerror = e => (e.error === 'interrupted' || e.error === 'canceled' ? ok() : no({ code: e.error }));
-    synth.speak(u);
-  })), Promise.resolve());
+    if (cast.length) u.voice = cast[k % cast.length];
+    if (k > 0 && cast.length < 2) u.pitch = k % 2 ? 0.75 : 1.25;
+    await new Promise((ok, no) => {
+      u.onend = () => ok();
+      u.onerror = e => (e.error === 'interrupted' || e.error === 'canceled' ? ok() : no({ code: e.error }));
+      synth.speak(u);
+    });
+  }
 }
 
 /**
@@ -121,21 +124,23 @@ export function stop() {
   halt = null;
   const closing = end?.();
   Promise.resolve(tts?.stop()).catch(() => { /* nothing was playing */ });
-  synth?.cancel?.();
+  // Safari can lose what is said right after a cancel, so a browser that is quiet is left alone.
+  if (synth?.speaking || synth?.pending) synth.cancel();
   setPlaying(false);
   return closing;
 }
 
 const OFF = 'A voz está desligada nesta página. Ligue-a nas permissões do artifact e recarregue.';
-const NONE = 'Este navegador não tem voz em inglês. No Chrome e no Edge, em computador, ela funciona.';
+/** Phones and computers get a voice in English in different ways. */
+const none = () => (globalThis.matchMedia?.('(pointer: coarse)').matches ? 'Não encontrei uma voz em inglês neste celular. Baixe uma nos ajustes de acessibilidade do aparelho, na parte de fala.' : 'Este navegador não tem voz em inglês. No Chrome e no Edge, em computador, ela funciona.');
 const VOICE_TROUBLE = {
   not_granted: OFF,
   rate_limited: 'O limite da voz foi atingido. Tente de novo mais tarde.',
   no_gesture: 'A voz está em silêncio agora. Espere alguns segundos e toque de novo para ouvir.',
 };
-export const explainVoice = e => VOICE_TROUBLE[e?.code] ?? NONE;
+export const explainVoice = e => VOICE_TROUBLE[e?.code] ?? (e?.code === 'no_voice' || !synth ? none() : 'A voz do navegador falhou agora. Confira o volume e toque de novo.');
 /** Why there are no sound buttons. */
-export const explainSilence = () => (denied ? OFF : NONE);
+export const explainSilence = () => (denied ? OFF : none());
 
 const Recognition = globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition ?? null;
 let refused = false;
@@ -155,7 +160,7 @@ export function listen({ onText, onEnd }) {
     closed = true;
     if (halt === session) halt = null;
     off.forEach(f => f());
-    if (code === 'not_granted') refused = true;
+    if (['not_granted', 'no_service'].includes(code)) refused = true;
     if (code === 'unavailable') dictation = null;
     onEnd?.(ENDED.includes(code) ? undefined : code);
   };
@@ -177,7 +182,7 @@ export function listen({ onText, onEnd }) {
       settled = all.filter(x => x.isFinal).map(x => x[0].transcript).join(' ').trim();
       onText(join(all.filter(x => !x.isFinal).map(x => x[0].transcript).join(' ')));
     };
-    r.onerror = e => end({ 'not-allowed': 'not_granted', 'service-not-allowed': 'not_granted', 'audio-capture': 'no_mic', 'no-speech': 'silent' }[e.error] ?? 'failed');
+    r.onerror = e => end({ 'not-allowed': 'not_granted', 'service-not-allowed': 'no_service', 'audio-capture': 'no_mic', 'no-speech': 'silent' }[e.error] ?? 'failed');
     r.onend = () => end();
     try { r.start(); } catch { end('failed'); }
     session = () => r.stop();
@@ -190,6 +195,7 @@ const MIC_TROUBLE = {
   not_granted: 'O microfone não está liberado nesta página. Para usar, libere-o nas permissões e recarregue.',
   dismissed: 'O microfone ainda não foi liberado. Toque de novo e permita.',
   no_mic: 'Não encontrei um microfone neste aparelho.',
+  no_service: 'Este aplicativo não deixa a página ouvir você. Toque no campo e use o microfone do teclado do aparelho, com o teclado em inglês: o que você disser entra como texto.',
   silent: 'Não ouvi nada. Tente de novo, mais perto do microfone.',
   rate_limited: 'O ditado está ocupado agora, talvez em outra aba. Tente de novo em instantes.',
 };
