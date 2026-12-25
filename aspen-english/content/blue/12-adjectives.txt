@@ -477,7 +477,7 @@ int 99C | hardly: quase não | t3 form w4 x2 x3
 int 99D | hardly any, hardly ever; hardly also para can hardly | t4 w4 w5
 
 ~why
-Algumas palavras muito antigas e muito usadas nunca aceitaram o -ly. Fast, hard, late e early servem para a coisa e para a ação, do mesmo jeito. Good foi mais longe: trocou de palavra e virou well.
+Algumas palavras muito antigas e muito usadas viram advérbio sem o -ly. Fast, hard, late e early servem para a coisa e para a ação, do mesmo jeito. Good foi mais longe: trocou de palavra e virou well.
 
 Hardly é uma armadilha com história. Queria dizer "com dureza, com esforço". O que se faz com muito esforço quase não se faz, e o sentido escorregou para "quase não". Hoje he hardly works é um insulto, e he works hard, um elogio.
 = a good cook, she cooks well | separo a qualidade da pessoa e a da ação | Well também quer dizer "com saúde". | Your English is {good}. You speak {well}. | Seu inglês é bom. Você fala bem. | a {well-known} singer
@@ -606,7 +606,7 @@ O português usa "tão" para os dois: "tão quente", "um dia tão quente". Daí 
 = such a hot day, such nice people | aumento um nome com a sua qualidade | Such a no singular. Sem a no plural e no incontável. | It was {such a} good trip. | Foi uma viagem tão boa. | We had {such} luck!
 = so tired that I fell asleep | digo a consequência | O that pode cair. | It was {so} cold {that} the lake froze. | Fez tanto frio que o lago congelou. | It was {such a} mess we left.
 = I don't usually get up so early, such a thing | aponto para o que está à vista: assim, desse jeito | Aqui não há exagero, há comparação com o momento. | I didn't know it was {so far}. | Eu não sabia que era tão longe. | How can you say {such a thing}?
-= so much noise, so many people, such a long time | aumento uma quantidade, um tempo ou uma distância | Much para a massa, many para o que se conta. | I haven't seen you for {so long}! | Faz tanto tempo que não vejo você! | It's {such a long way}.
+= so much noise, so many people, such a long time | aumento uma quantidade, um tempo ou uma distância | Much, da massa, e many, do que se conta, puxam o so mesmo com um nome depois. | I haven't seen you for {so long}! | Faz tanto tempo que não vejo você! | It's {such a long way}.
 ? Por que so nice people está errado? || A expressão termina em people, um nome. Nome chama such: such nice people. Sem o nome, volta o so: they're so nice.
 ? Por que so noise não funciona? || Falta a quantidade no meio. Ou se conta a massa, so much noise, ou se usa o adjetivo, so noisy.
 ? O que é there's no such thing? || "Isso não existe." Such ali é "uma coisa assim": There's no such word.
@@ -728,7 +728,7 @@ A posição de enough segue um raciocínio. Com um nome ele se comporta como qua
 = too sweet, too much sugar, too many people | digo que passou do ponto | Too com adjetivo, too much com massa, too many com o que se conta. | You talk {too much}. | Você fala demais. | There are {too many cars}.
 = too small for me, old enough to vote | digo para quem ou para que serve a medida | For com pessoa ou coisa, to com verbo. | It's {too far to} walk. | É longe demais para ir a pé. | Is it warm enough {for you}?
 = the soup is too hot to drink | a coisa medida é a mesma da ação | O verbo termina sem objeto. | This box is {too heavy to lift}. | Esta caixa é pesada demais para levantar. | The ice isn't {thick enough to walk on}.
-? Por que I'm too much tired está errado? || Too já empurra o adjetivo sozinho. Much só entra quando há um nome depois: too much work.
+? Por que I'm too much tired está errado? || Too já empurra o adjetivo sozinho. Much só entra com um nome ou com um verbo: too much work, you talk too much.
 ? Por que too hot to drink it está errado? || A sopa já é o assunto da frase. O it a serviria pela segunda vez.
 ? It's too nice é um elogio? || É desconfiança: bonito demais, passou do ponto. Para elogiar, it's very nice ou it's so nice.
 ! Passou da linha: too. Chegou na linha: enough, depois do adjetivo.
@@ -841,7 +841,7 @@ int 102B | -er e more; advérbios | t1 t2 t4 form w1 w2 w4 x1
 int 102C | better, worse, farther | t3 form w3 x2
 
 ~why
-O inglês tem dois jeitos de dizer "mais" porque tem duas famílias de palavras. As curtas são as antigas, germânicas: big, old, cheap. Elas levam -er, um sufixo da mesma idade. As longas chegaram com o francês: expensive, reliable. Para elas veio more, igual ao nosso "mais" e ao "plus" dos franceses.
+O inglês tem dois jeitos de dizer "mais" porque tem duas famílias de palavras. As curtas são as antigas, germânicas: big, old, cheap. Elas levam -er, um sufixo da mesma idade. As longas chegaram, em grande parte, com o francês: expensive, reliable. Para elas veio more, igual ao nosso "mais" e ao "plus" dos franceses.
 
 A escolha é do ouvido. Um -er no fim de uma palavra longa a deixaria impronunciável.
 = cheaper, bigger, easier than | comparo com uma palavra curta | Uma sílaba, ou duas terminadas em -y. | It's {colder than} yesterday. | Está mais frio que ontem. | She's {happier} now.

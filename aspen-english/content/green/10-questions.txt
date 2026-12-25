@@ -218,7 +218,7 @@ ess 44B, bas 43B | who e what como sujeito ou como objeto | t1 t2 t4 w1 w2 x1 x2
 ess 44C, bas 43C | who para pessoas, what para coisas | w3
 
 ~why
-Toda ação tem dois lados: quem faz e quem recebe. Em Tyler called Maya, Tyler faz e Maya recebe. O inglês sabe quem é quem só pela posição, porque o verbo não ajuda e não existe o "a" de "o Tyler ligou para a Maya".
+Toda ação tem dois lados: quem faz e quem recebe. Em Tyler called Maya, Tyler faz e Maya recebe. O inglês sabe quem é quem só pela posição, porque nada separa o verbo de quem recebe, como faz o "para" de "o Tyler ligou para a Maya".
 
 A pergunta respeita isso. Se falta quem faz, who entra direto na primeira cadeira e a frase continua igual. Se falta quem recebe, a primeira cadeira já tem dono, e aí o did precisa entrar para abrir a pergunta.
 = who called you? | quero saber quem fez a ação | Who é o sujeito. Não há troca de lugar, então não há did. | {Who took} my pen? | Quem pegou minha caneta? | {Who lives} upstairs?
@@ -692,6 +692,6 @@ Por isso ele volta à ordem de afirmação. O português não sente a diferença
 = do you know if he's here? | a pergunta de dentro é de sim ou não | Falta uma palavra para fazer a ligação, e o if ocupa o lugar. É o "se" do português. | Can you check {if it's open}? | Você pode ver se está aberto? | I wonder {if she got} my message.
 = can you tell me...?, I wonder... | quero perguntar com delicadeza | A frase de fora amortece: em vez de cobrar a resposta, você pergunta se a pessoa sabe. | {Can you tell me} where the restroom is? | Você pode me dizer onde fica o banheiro? | {I wonder} what time they close.
 ? Por que Do you know what time is it? está errado, se What time is it? está certo? || Sozinha, a pergunta precisa da troca. Dentro de outra, a troca já foi feita em Do you know. Duas trocas parecem duas perguntas coladas.
-? Por que I don't know if is open perde a palavra it? || O português aceita "não sei se está aberto". Em inglês o pedaço de dentro também precisa de sujeito: if it's open.
+? Por que falta um it em I don't know if is open? || O português aceita "não sei se está aberto". Em inglês o pedaço de dentro também precisa de sujeito: if it's open.
 ? If ou whether? || Na conversa, if. Whether aparece com or not e em textos mais cuidados: I don't know whether to go or not.
 ! A pergunta está dentro de outra frase? Então pessoa antes do verbo.
