@@ -28,6 +28,12 @@ export function listDrill(list, groups, mem, round, n = 10) {
     { label: 'Complete', unit: GUIDE, step: 'grammar', mem: `list:${list.key}:${x.name}`, say: bare(x.ex ?? x.en) }));
 }
 
+/** The questions of the pages about be, do, have, to and the modals. */
+export function helperDrill(words, mem, round, n = 10) {
+  const all = words.flatMap(w => w.quiz.map((q, i) => ({ q, id: `${w.key}:${i}` })));
+  return byNeed(all, x => `aux:${x.id}`, mem, round).slice(0, n).map(({ q, id }) => loose(`aux${round}:${id}`, q, { unit: GUIDE, step: 'grammar', mem: `aux:${id}` }));
+}
+
 export function wordDrill(units, mem, round, n = 10) {
   const all = units.flatMap(u => u.words.map(w => ({ u, item: `w:${w.w}` })));
   return byNeed(all, x => `${x.u.id}:${x.item}`, mem, round).slice(0, n).map((x, i) => ({ ...fromItem(x.u, x.item, round + i), unit: x.u.id, step: 'vocab' })).map((a, i) => ({ ...a, id: `word${round}.${i}:${a.id}` }));

@@ -1,0 +1,682 @@
+// The pages about be, do, have, to and the modals. Format in FORMAT.md.
+
+@ Verbos auxiliares | Be, do, have, will, can e companhia: as palavras que vão na frente do verbo e fazem a frase funcionar. O to entra junto, porque trabalha ao lado delas.
+
+~why
+Trabalharíamos. Em português uma palavra só diz qual é a ação, quem faz e que tudo é hipótese. Quem carrega isso é a terminação.
+
+O inglês já teve terminações assim e perdeu quase todas. De work sobraram works, worked e working, e nenhuma delas dá conta de "trabalharíamos". A saída foi pôr uma palavra na frente: we would work. Essa palavra é o verbo auxiliar, o ajudante da frase.
+
+O ajudante fica com o serviço pesado. Ele marca o tempo, segura o not, passa para a frente na pergunta e responde sozinho. O verbo principal só diz qual é a ação, e por isso quase sempre aparece puro.
+= segura o not | a frase nega | O not não se encosta em um verbo comum. Ele precisa de um ajudante ao lado, e quando não há nenhum entra o do. | She {doesn't} work here. | Ela não trabalha aqui. | I {can't} see the screen.
+= passa para a frente | a frase pergunta | Em português basta a voz subir no fim. Em inglês a ordem muda, e só um ajudante pode trocar de lugar com o sujeito. | {Is} he coming? | Ele vem? | Where {do} you live?
+= responde sozinho | alguém fez uma pergunta de sim ou não | Ele já traz o tempo e a pessoa, então o resto da frase não precisa voltar. | "Have you eaten?" "Yes, I {have}." | "Você já comeu?" "Já."
+= recebe a força da voz | alguém duvidou, e você insiste | A voz sobe no ajudante. Se a frase não tem nenhum, o do entra só para isso. | I {did} call you. | Eu liguei para você, sim. | She {is} here!
+= marca o tempo | a ação está aberta, já aconteceu ou ainda vem | O verbo é o mesmo em is working, has worked e will work. Quem muda o tempo é a palavra da frente. | She {has} worked there. | Ela já trabalhou lá. | She {will} work there.
+= dá a opinião de quem fala | aquilo é possível, certo, recomendado ou duvidoso | Can, must, should e might não contam o que aconteceu. Contam o que você acha daquilo. O português usa pode, deve, deveria e talvez. | He {might} be lost. | Talvez ele esteja perdido. | You {should} rest.
+? O português também tem ajudantes? || Tem: vou trabalhar, estou trabalhando, tinha trabalhado. Nossos ajudantes são ir, estar e ter, e só aparecem em alguns tempos. O inglês precisa de um em quase toda frase que nega ou pergunta.
+? Por que o verbo depois do ajudante fica sem -s e sem passado? || Porque a frase marca isso uma vez só. Em She does work, o -s já está em does. Em They did go, o passado já está em did. Repetir em works ou went seria marcar duas vezes.
+? To é um verbo auxiliar? || Não. É uma palavrinha que fica ao lado deles e tem regras próprias: I want to go, I went to the bank. Ela mora aqui porque quase toda dúvida sobre ajudantes acaba em outra: vai to ou não vai?
+? Dá para usar dois ajudantes juntos? || Dá: She has been waiting, It must have rained. Só não dá para juntar dois modais, como will e can. Aí o segundo ganha um substituto: I will be able to go, he might have to stay.
+! Já existe um ajudante na frase? Se existe, é ele que nega, pergunta e responde. Se não existe, chame o do.
+
+~pairs
+will | would | I {will} help you. | I {would} help you. | A primeira é intenção de verdade. Na segunda a mesma intenção está longe: eu ajudaria, se algo fosse diferente.
+can | could | {Can} you open the window? | {Could} you open the window? | O pedido é igual. Com could você recua um passo, e quem ouve tem mais espaço para dizer não.
+may | might | It {may} snow tonight. | It {might} snow tonight. | As duas são talvez. Might deixa a chance um pouco mais longe, e na conversa americana é o que mais se ouve.
+shall | should | {Shall} we go? | We {should} go. | Shall quase sumiu nos Estados Unidos e ficou em convites. Should virou conselho: seria o certo.
+
+~bridge
+trabalh{aria} | {would} work | would
+trabalh{ava} | {used to} work | used-to
+trabalh{ou} | work{ed} | past
+{está} trabalhando | {is} working | now
+{tinha} trabalhado | {had} worked | had
+{vai} trabalhar | {will} work | will
+{pode} trabalhar | {can} work | can
+{tem que} trabalhar | {has to} work | have-to
+{deveria} trabalhar | {should} work | should
+{talvez} trabalhe | {might} work | might
+
+# be | be | am, is, are, was, were, be, been, being | I'm, she's, they're, isn't, aren't, wasn't, weren't | ser, estar, e às vezes ter, fazer ou haver | g001 g002 g003 g004 g010 g013 g014 g021 g022 g023 g026 g036 g037 g038 b001 b006 b040 b041 k002 k007 k017
+job: Liga os dois lados da frase, como um sinal de igual, e faz tudo sozinho: nega, pergunta e responde.
+~why
+Be é o sinal de igual do inglês. He is my brother, the coffee is cold, I am in the kitchen: de um lado está alguém ou alguma coisa, e do outro está quem é, como está ou onde fica. O português separa ser de estar. O inglês usa um verbo só e deixa essa conta para a situação.
+
+Como ajudante, ele monta duas frases. Com -ing, mostra uma ação aberta: I'm working. Com particípio, põe na frente quem recebeu a ação: the car was sold.
+
+Be tem força para carregar o not e para trocar de lugar com o sujeito. Por isso não chama o do: she isn't here, are you ready?
+= am, is, are | você diz quem é, como está ou onde fica | O be iguala os dois lados: she e my boss são a mesma pessoa, the key e on the table são a mesma situação. | The key {is} on the table. | A chave está na mesa. | She {is} my boss.
+= be + adjetivo | idade, fome, frio, medo, pressa, razão | Em português a pessoa tem fome. Em inglês ela está faminta: hungry é adjetivo, e adjetivo pede be. | I {am} hungry, and he {is} twenty-three. | Estou com fome, e ele tem vinte e três anos. | You {are} right.
+= it is | clima, hora e distância | O português diz "faz frio" e deixa a cadeira do sujeito vazia. O inglês não deixa, e o it se senta nela. | It {is} cold, and it {is} only six o'clock. | Está frio, e ainda são seis horas. | It {is} two miles from here.
+= there is, there are | você mostra que algo existe | There guarda o lugar do sujeito, e o be concorda com o que vem depois. É o nosso "tem" de "tem gente aqui". | There {are} two beds in the room. | Tem duas camas no quarto. | There {is} a problem.
+= be + -ing | a ação está acontecendo, ou já está marcada | O -ing mostra a cena sem dizer quando. Quem põe a data é o be. | He {is} sleeping. | Ele está dormindo. | We {are} leaving tomorrow.
+= was, were | era, estava, foi, ficou | O be é o único verbo que ainda guarda duas formas no passado. Antigamente os outros também mudavam com a pessoa. | They {were} tired, but it {was} a good day. | Eles estavam cansados, mas foi um dia bom.
+= be + particípio | o que aconteceu interessa mais do que quem fez | O particípio funciona como um adjetivo: sold, closed, broken. O be liga esse estado ao assunto da conversa. | The house {was} sold in May. | A casa foi vendida em maio. | My phone {is} broken.
+= be, na forma pura | já existe outro ajudante antes dele, ou é uma ordem | Will, can, must e to ficam com o tempo, e o be volta à forma do dicionário. | It will {be} fine. | Vai ficar tudo bem. | {Be} careful!
+= been | com have, para o que vem até hoje | Been é a forma do be que acompanha o have. Com lugares, have been to quer dizer que a pessoa foi e já voltou. | I have {been} here since nine. | Estou aqui desde as nove. | She has {been} to Canada twice.
+= being | a pessoa está agindo assim agora | He is rude descreve a pessoa. He is being rude descreve a atitude de hoje, que pode passar. | You are {being} very patient. | Você está sendo muito paciente.
+= be to | uma ordem oficial ou algo já decidido | É linguagem de notícia, contrato e regulamento. O to aponta para a frente, e o be dá aquilo por certo. | The two leaders {are} to meet on Friday. | Os dois líderes vão se reunir na sexta. | No one {is} to leave the building.
+? Por que am, is, are, was e be são tão diferentes entre si? || Porque vieram de verbos diferentes, muito antigos, que se juntaram em um só. O português passou pelo mesmo: ser, era e foi também não se parecem, e foi ainda serve de passado para ir.
+? Por que digo you are, mesmo falando com uma pessoa só? || Porque you era plural. O singular era thou, que saiu de uso, e o you ficou com os dois serviços e com a gramática do plural.
+? Por que não existe I amn't? || O inglês comum encolhe do outro lado: I'm not. Na perguntinha do fim ele pega emprestado o aren't: I'm late, aren't I?
+? Quando o be não pode encolher? || Quando a voz cai nele. Isso acontece no fim da frase: Yes, she is. I don't know where he is. Também acontece quando você insiste: She is here!
+? Se o be não aceita do, por que se diz Don't be late? || Uma ordem não tem sujeito nem tempo, então o be está puro, como qualquer verbo. Quem faz a ordem negativa é sempre o don't: don't worry, don't be late.
+? Como o inglês separa ser de estar? || Pela situação. She is nervous pode ser "ela é nervosa" ou "ela está nervosa". Quando a dúvida atrapalha, entra outra palavra: she's a nervous person, she's nervous today.
+! Dá para pôr um sinal de igual entre os dois lados? Então é be.
+~form
+Pessoa | Presente | Passado | Nega | Pergunta
+I | {I'm} here | I {was} here | {I'm not}, I {wasn't} | {Am} I?, {Was} I?
+he, she, it | she{'s} here | she {was} here | she {isn't}, she {wasn't} | {Is} she?, {Was} she?
+you, we, they | they{'re} here | they {were} here | they {aren't}, they {weren't} | {Are} they?, {Were} they?
+com outro ajudante | will {be}, can {be} | has {been}, had {been} | won't {be}, hasn't {been} | Will it {be}?, Has it {been}?
+~weak
+I'm | aɪm | {I'm} on my way. | uma sílaba só
+are | ɚ | Where {are} you? | no meio da frase vira só um "er" curto
+was | wəz | She {was} at work. | a vogal encolhe, e a força vai para work
+were | wɚ | They {were} closed. | mais curto do que where, que tem a vogal de bed
+been | bɪn | I've {been} busy. | nos Estados Unidos rima com win
+isn't | ˈɪzənt | It {isn't} far. | o t do fim quase não se ouve
+is | ɪz | Yes, it {is}. | no fim da frase a voz cai nele, e ele fica inteiro
+~watch
+I have 23 years. => I'm 23. | I'm 23 years old. :: Idade usa be. Em inglês a pessoa é o número.
+Is raining. => It's raining. :: Falta alguém na cadeira do sujeito. Para o tempo, entra o it.
+Do you are tired? => Are you tired? :: Be pergunta sozinho: basta trocar de lugar com o sujeito.
+She working today. => She's working today. :: O -ing não tem tempo próprio. Falta o is.
+Have two beds in the room. => There are two beds in the room. :: Para dizer que algo existe, o inglês usa there + be.
+I don't know where is he. => I don't know where he is. :: Dentro de outra frase a pergunta perde a troca de lugar, e o is vai para o fim, inteiro.
+I am agree with you. => I agree with you. :: Agree já é o verbo concordar. O be sobra.
+~usuk
+Com nomes de grupo, o americano usa o singular: the team is winning. Um britânico também diz the team are winning. Ain't aparece em músicas e na fala no lugar de isn't, aren't e am not: reconheça quando ouvir, e deixe fora do trabalho.
+~quiz
+? My hands {are} freezing. (be) || Hands é uma coisa ou são várias? || Hands é plural, e o plural pede are.
+? ___ there any clean towels? :: Are | Is | Do | Have || Quem manda no verbo é o que vem depois de there. || Towels é plural: there are. Na pergunta, o are vai para a frente.
+? [Diga em inglês] Estou com frio e com fome. => I'm cold and hungry. | I'm cold and I'm hungry. | I'm hungry and cold. || Em inglês a pessoa não tem frio. Que verbo vai com adjetivo? || Cold e hungry são adjetivos, e adjetivo pede be.
+? [Faça a pergunta] The keys are in the car. => Are the keys in the car? || Já existe um ajudante na frase? || O be troca de lugar com the keys. Nada de do.
+? It {was} dark, and we {were} lost. (be) || Foi ontem. Um it e um we pedem a mesma forma? || No passado, was vai com I, he, she e it, e were vai com o resto.
+? [Corrija] Is very late. => It's very late. || Quem está na cadeira do sujeito? || Para a hora, o sujeito é it.
+? Everything will {be} all right. (be) || Will já ficou com o tempo. Em que forma vem o próximo verbo? || Depois de will, o verbo vai puro: be.
+? Do you know where ___? :: the bathroom is | is the bathroom | does the bathroom be || É uma pergunta dentro de outra. A troca de lugar já aconteceu lá na frente. || Do you know já pergunta. Depois dele a ordem é a normal: the bathroom is.
+? [Diga em inglês] Tem um problema. => There's a problem. | There's one problem. | We have a problem. || Alguma coisa existe. Que par de palavras mostra isso? || There is mostra que algo existe. We have a problem também serve, porque o problema é nosso.
+? He's usually quiet, but today he's ___ very loud. :: being | been | be | is || É o jeito dele ou a atitude de hoje? || Being mostra um comportamento passageiro.
+
+# do | do | do, does, did, doing, done | don't, doesn't, didn't | fazer; como ajudante, não se traduz | g005 g006 g007 g012 g023 g039 g040 g041 g042 g043 g044 g056 g116 b002 b005 b047 b049 b050
+job: Entra quando a frase nega, pergunta ou insiste e não tem nenhum outro ajudante.
+~why
+Do são dois verbos com a mesma cara. Um significa fazer: I do the dishes. O outro não significa nada e entra só para trabalhar: Do you ski? É esse segundo que confunde, porque o português nunca precisou de um assim.
+
+O not e a troca de lugar da pergunta só funcionam com um ajudante. Se a frase já tem be, have, can ou will, eles resolvem. Se não tem ninguém, o do se apresenta.
+
+Quando entra, ele leva a marca da pessoa e do tempo: she works vira does she work?, they went vira did they go? O verbo volta à forma pura, porque a frase marca isso uma vez só.
+
+Nem sempre foi assim. Há uns quatrocentos anos ainda se dizia Know you the way? e I know not. O do foi entrando aos poucos e ficou. Be, can e os outros continuaram do jeito velho, porque já se viravam sem ele.
+= don't, doesn't | a frase nega no presente | O not precisa de um ajudante ao lado, e eat ou drink não servem. Com he, she e it, o -s passa para does. | I {don't} eat meat, and she {doesn't} drink coffee. | Eu não como carne, e ela não bebe café.
+= do, does | a frase pergunta no presente | Alguém tem que ir para a frente do sujeito, e só um ajudante pode. | {Do} you live near here? | Você mora aqui perto? | Where {does} he work?
+= did, didn't | a pergunta ou a negativa é sobre o passado | Did serve para todas as pessoas e já traz o passado dentro. Por isso went volta a ser go. | {Did} you go to the party? | Você foi à festa? | We {didn't} see anyone.
+= do, com força | alguém duvidou, ou você quer contrariar | A voz precisa de um ajudante para subir. É a única hora em que o do aparece numa afirmação. | I {do} want to go! | Eu quero ir, sim! | He {did} lock the door.
+= do, na resposta curta | alguém perguntou com do | Quem perguntou responde. O português repete o verbo, e o inglês repete o ajudante. | "Do you ski?" "Yes, I {do}." | "Você esquia?" "Esquio."
+= so do I, neither do I | você concorda com uma frase que não tinha ajudante | O do vale pelo verbo inteiro, e a pessoa vai para o fim porque é a novidade. | "I love this song." "So {do} I." | "Adoro esta música." "Eu também." | "I don't smoke." "Neither {do} I."
+= do, no lugar do verbo | você não quer repetir o que acabou de dizer | Ele representa a ação inteira. | She works more than I {do}. | Ela trabalha mais do que eu.
+= don't, numa ordem | você pede que alguém não faça | A ordem não tem sujeito, então ninguém troca de lugar. O don't abre a frase e serve até para o be. | {Don't} worry. | Não se preocupe. | {Don't} be late.
+= do, num convite | você insiste com gentileza | É a mesma força da insistência, agora a favor do outro. Soa um pouco formal. | {Do} sit down. | Sente-se, por favor.
+= do, o verbo fazer | tarefas, trabalho, exercícios, favores | Do é a atividade, e make é o que fica pronto no fim. Como é um verbo comum, ele também chama o ajudante do. | What do you {do} on Sundays? | O que você faz aos domingos? | I {did} the laundry.
+? Por que o do não tem tradução? || Porque o português nega e pergunta sem ajuda: em "você mora aqui?" só a voz sobe. O do de uma pergunta é peça de montagem, e a tradução passa direto por ele.
+? Por que doesn't has está errado? || Porque o -s aparece uma vez por frase. Does já levou, e has volta a ser have: she doesn't have time.
+? Quando a pergunta com who não usa do? || Quando who é quem fez a ação. Em Who called you? ele já está no lugar do sujeito, e ninguém precisa se mexer. Em Who did you call? o sujeito é you, e aí entra o did.
+? Como sei se do é ajudante ou "fazer"? || Veja se há outro verbo depois. Em Do you work? existe work, e do é ajudante. Em I do the dishes não existe outro, e do é fazer. What do you do? tem um de cada.
+? Por que o did é igual para todo mundo? || Porque o passado em inglês não muda com a pessoa: I worked, she worked, they worked. Só o be guardou duas formas, was e were.
+? Existe pergunta sem do e sem ajudante? || Na fala, sim: You like it? A voz sobe no fim, como em português. É informal e costuma pedir confirmação. Para perguntar de verdade, e sempre na escrita, use Do you like it?
+! Tem be, have de ajudar ou um modal na frase? Se não tem, quem nega e pergunta é o do.
+~form
+Pessoa | Nega | Pergunta | Responde | Insiste
+I, you, we, they | I {don't} work | {Do} you work? | Yes, I {do}. | I {do} work!
+he, she, it | she {doesn't} work | {Does} she work? | Yes, she {does}. | She {does} work!
+todas, no passado | they {didn't} work | {Did} they work? | Yes, they {did}. | They {did} work!
+~weak
+do you | djə | {Do you} know her? | as duas palavras viram uma
+did you | ˈdɪdʒə | {Did you} eat? | o d e o y se juntam num "dj"
+what do you | ˈwʌdəjə | {What do you} want? | é o "whaddaya" da fala rápida
+don't | doʊn | I {don't} know. | o t some antes de outra consoante. Mais rápido ainda, vira "I dunno"
+does he | ˈdʌzi | {Does he} drive? | o h de he desaparece
+do | du | Yes, we {do}. | no fim da frase, inteiro
+~watch
+She don't like snow. => She doesn't like snow. :: Com she, o ajudante leva o -s: doesn't.
+Does she likes snow? => Does she like snow? :: O -s já está em does. O verbo fica puro.
+I didn't went. => I didn't go. :: O passado já está em did. Went volta a ser go.
+Where you live? => Where do you live? :: Falta o ajudante entre where e you.
+Who did call you? => Who called you? :: Who é quem ligou. Ele já está no lugar do sujeito, e o did sobra.
+Why you didn't call me? => Why didn't you call me? :: Quem vai para a frente do sujeito é o ajudante, e o n't vai grudado nele.
+I no understand. => I don't understand. :: No não nega um verbo. Quem segura a negação é o don't.
+~usuk
+Um britânico ainda pode dizer Have you a pen? O americano chama o do: Do you have a pen? E quando respondem com might, o britânico às vezes acrescenta um do, I might do, e o americano para antes: I might.
+~quiz
+? My sister {doesn't|does not} eat meat. (not) || Quem leva o -s quando a frase nega? || O -s passa para does, e eat fica puro.
+? What time ___ the bank open? :: does | do | is | has || The bank é um só. Falta o ajudante que pergunta. || Open é um verbo comum. Com um sujeito só, quem pergunta é does.
+? [Faça a pergunta] He went home early. => Did he go home early? || Para onde vai o passado quando entra um ajudante? || Did fica com o passado, e went volta a ser go.
+? [Passe para a negativa] They sell stamps here. => They don't sell stamps here. || Sell não segura o not sozinho. || Sem ajudante na frase, entra o do: they don't sell.
+? [Corrija] He doesn't has a car. => He doesn't have a car. | He hasn't got a car. || O -s aparece quantas vezes? || Does já levou o -s. Has volta a ser have.
+? Who ___ this window? :: broke | did break | did broke | does broke || Who é quem quebrou ou quem foi quebrado? || Who é o sujeito, e nada muda de lugar: who broke.
+? "I don't like this music." "Neither {do} I." || Repita o ajudante da primeira frase, sem o not. || Neither já nega. O ajudante repete o da frase anterior: do.
+? That's not true! I {do} listen to you. || Alguém duvidou. Que palavrinha entra só para receber a força da voz? || Numa afirmação, o do aparece quando você insiste.
+? [Diga em inglês] Com o que você trabalha? => What do you do? | What do you do for a living? | What do you do for work? | What kind of work do you do? | What's your job? || O jeito mais comum tem dois do na mesma frase. || O primeiro do pergunta, e o segundo é fazer: What do you do?
+? [Corrija] Why you didn't wait for me? => Why didn't you wait for me? | Why did you not wait for me? || Quem tem que trocar de lugar com you? || O ajudante passa para a frente do sujeito e leva o n't junto.
+
+# have | have | have, has, had, having | I've, she's, I'd, haven't, hasn't, hadn't | ter; como ajudante, muitas vezes é o nosso "já" | g009 g015 g016 g017 g018 g019 g020 g022 g023 g034 g057 b007 b008 b009 b010 b011 b013 b014 b015 b016 b044 k004
+job: Traz para hoje o que já aconteceu. Como verbo comum, é ter.
+~why
+Have começou como segurar e possuir. O ajudante nasceu daí: quem dizia I have the letter written tinha a carta, já escrita, nas mãos. Com o tempo a ordem mudou para I have written the letter, e o have passou a dizer que o resultado está comigo agora.
+
+Por isso ele liga dois tempos. I have lost my key conta uma perda de antes e um problema de hoje. I lost my key só conta o que aconteceu.
+
+São dois verbos com a mesma cara. O have que ajuda vem antes de um particípio, encolhe e nega sozinho: I haven't eaten. O have que significa ter é um verbo comum, e quem nega e pergunta por ele é o do: I don't have a car.
+= have, has + particípio | o que aconteceu antes pesa agora | O have prende o passado ao presente. Por isso ele não combina com yesterday nem com uma data fechada. | I {have} lost my key. | Perdi a minha chave. | She {has} gone home.
+= have you ever, I have never | você fala de experiências de vida | A conta vai do nascimento até hoje, e hoje ainda não acabou. | {Have} you ever seen a bear? | Você já viu um urso? | I {have} never flown.
+= have, com for ou since | algo começou antes e continua | O português usa o presente: moro aqui há dois anos. O inglês quer mostrar as duas pontas, e o have é a ponte. | I {have} lived here for two years. | Moro aqui há dois anos. | We {have} been friends since school.
+= have been + -ing | a atividade vem de antes e ainda dura, ou deixou marca | Have faz a ponte até agora, e been com -ing deixa a ação aberta. | It {has} been snowing all day. | Está nevando o dia todo. | You're wet! {Have} you been swimming?
+= had + particípio | uma coisa aconteceu antes de outra, e as duas já passaram | É o mesmo have com um passo para trás: o passado do passado. | The train {had} left when we arrived. | O trem já tinha saído quando chegamos.
+= have, possuir | você tem um objeto, um parente, uma doença, uma ideia | É um verbo comum: ganha has com he e she, e chama o do. | She {has} two brothers, but she doesn't {have} a sister. | Ela tem dois irmãos, mas não tem irmã. | Do you {have} a minute?
+= have, viver uma experiência | refeições, festas, conversas, viagens | Aqui have é passar por aquilo. Nesse sentido ele aceita -ing, porque é uma ação. | We're {having} dinner. | Estamos jantando. | {Have} a good trip!
+= have to | uma obrigação | Quem tem um formulário para assinar está obrigado a assinar. O português fez o mesmo caminho com "tenho que". | I {have} to go. | Tenho que ir. | She doesn't {have} to pay.
+= have something done | outra pessoa faz o serviço para você | Have é providenciar. A coisa vem antes, e o particípio mostra como ela fica: pronta. | I {had} my car fixed. | Mandei consertar o meu carro. | Where do you {have} your hair cut?
+= modal + have | você fala do que podia, devia ou deve ter acontecido | Would, could, should e must não têm passado para isso. Quem leva a frase para trás é o have. | You should {have} called me. | Você deveria ter me ligado. | It must {have} rained.
+? Por que "tenho trabalhado" não é I have worked? || "Tenho trabalhado muito" fala de algo que se repete e continua, e isso é I've been working a lot. I have worked here fala de uma experiência e não diz se ela ainda dura. As peças são as mesmas, e o sentido é outro.
+? Por que não posso dizer I have seen him yesterday? || Yesterday fecha a porta do passado, e have quer essa porta aberta até hoje. Com data, use o passado simples: I saw him yesterday.
+? O 's de she's é is ou has? || Olhe o que vem depois. Particípio pede has: she's eaten, he's been here. Adjetivo, lugar e -ing pedem is: she's tired, he's working. She's gone aceita os dois e quase não muda de sentido.
+? I have got é igual a I have? || É. O got entrou para dar corpo ao have, que encolhido em I've quase não se ouvia. Os americanos usam os dois na fala, e I have serve em qualquer lugar.
+? Por que o verbo depois de have vira gone, eaten, written? || O particípio é a forma da ação terminada. Have guarda o resultado, então precisa dela pronta.
+? Had had está certo? || Está. O primeiro ajuda, e o segundo significa ter: I had had a long day, eu tinha tido um dia longo. Na fala o primeiro encolhe: I'd had a long day.
+! O que aconteceu ainda pesa hoje? Então have. Tem data fechada? Então o passado simples.
+~form
+Trabalho | Afirma | Nega | Pergunta
+ajuda, até hoje | I{'ve} eaten, she{'s} eaten | I {haven't} eaten, she {hasn't} eaten | {Have} you eaten?, {Has} she eaten?
+ajuda, antes de outro passado | they{'d} eaten | they {hadn't} eaten | {Had} they eaten?
+significa ter | I {have} a car, she {has} a car | I {don't have} a car, she {doesn't have} a car | {Do} you {have} a car?
+ter que | I {have to} go, she {has to} go | I {don't have to} go | {Do} you {have to} go?
+~weak
+have | əv | My friends {have} arrived. | o h some
+has | əz | The bus {has} left. | gruda no nome que veio antes
+had | əd | The movie {had} started. | sobra um d rápido
+have to | ˈhæftə | I {have to} go. | o v vira f: hafta
+has to | ˈhæstə | She {has to} work. | o s sai sem voz
+should have | ˈʃʊdə | You {should have} asked. | shoulda. Na escrita é sempre should have
+have | hæv | Do you {have} a pen? | quando significa ter, é inteiro
+~watch
+I have seen him yesterday. => I saw him yesterday. :: Yesterday fecha o passado. O have só vai com o que chega até hoje.
+She have two kids. => She has two kids. :: Com she, have vira has.
+I live here since 2020. => I've lived here since 2020. | I've been living here since 2020. :: Since liga aquele ano a hoje, e quem faz essa ponte é o have.
+You should of told me. => You should have told me. | You should've told me. :: Should've soa como should of, mas a palavra é have.
+He has went home. => He has gone home. | He's gone home. | He went home. :: Depois do have ajudante vem o particípio: gone.
+Are you having a car? => Do you have a car? :: Possuir é um estado, e estado não leva -ing.
+I haven't money. => I don't have money. | I don't have any money. | I have no money. :: Este have significa ter. Quem nega por ele é o do.
+~usuk
+Para uma novidade, o britânico prefere o have: I've just eaten. O americano também aceita o passado simples: I just ate. E o particípio de get muda nos Estados Unidos quando significa conseguir ou ficar: you've gotten better at this.
+~quiz
+? My sister {has} never seen snow. (have) || É uma experiência de vida, e o sujeito é uma pessoa só. || Never com a vida até hoje pede o perfeito: has seen.
+? ___ you have a minute? :: Do | Have | Are | Does || Este have ajuda ou significa ter? || Significa ter, então é um verbo comum e chama o do.
+? [Diga em inglês] Moro aqui há três anos. => I've lived here for three years. | I've been living here for three years. || Começou antes e continua. O presente simples não mostra as duas pontas. || O have liga o começo a hoje, e for mede o período.
+? I ___ him yesterday. :: saw | have seen | have saw | had saw || Yesterday deixa a porta aberta até hoje? || Com data fechada, passado simples: saw.
+? When we got there, the store {had} already closed. (have) || As duas coisas já passaram. Qual veio antes? || A loja fechou antes de chegarmos. O passado do passado leva had.
+? [Corrija] You should of called me. => You should have called me. | You should've called me. || Que verbo soa parecido com of quando encolhe? || Should've é should have.
+? [Faça a pergunta] She has finished. => Has she finished? || Já existe um ajudante na frase? || Has ajuda finished, então é ele que troca de lugar.
+? [Passe para a negativa] I have a car. => I don't have a car. | I haven't got a car. | I have no car. || Aqui have é um verbo comum. Quem segura o not? || Have de possuir chama o do: I don't have.
+? [Diga em inglês] Você já esteve no Canadá? => Have you ever been to Canada? | Have you been to Canada? | Have you been to Canada before? | Have you ever been in Canada? || O período vai do nascimento até hoje. || Experiência de vida: have you ever been.
+? [Diga em inglês] Tenho trabalhado muito. => I've been working a lot. | I've been working hard. | I've been working too much. || A atividade se repete e continua. || Have liga ao passado recente, e been working mostra que ainda não acabou.
+
+# to | to | to, going to, used to | wanna, gonna, gotta | a, para, até; antes de um verbo, quase nunca se traduz | g025 g027 g050 g051 g052 g053 g054 g101 b017 b019 b046 b052 b053 b054 b055 b056 b059 b062 b063 b064 b129 k025 k026
+job: Aponta para a frente: para um lugar, uma pessoa ou uma ação.
+~why
+To nasceu como direção. I walked to the door vai até a porta, e I gave it to Ana vai até a Ana.
+
+A mesma seta passou para os verbos. Em I want to eat, a vontade aponta para comer, que ainda não aconteceu. Por isso ele aparece depois de querer, precisar, decidir, prometer e esperar: todos olham para a frente.
+
+Depois de do, can, will, must e dos outros ajudantes, o to não entra. Eles se colam direto no verbo, desde antes de o to começar a acompanhar os outros: I can swim, she will go.
+
+Existe ainda outro to com a mesma cara, que é preposição. Depois dele vem um nome, ou um verbo com -ing: I look forward to Friday, I look forward to seeing you.
+= to + lugar | você diz o destino | É a seta com o ponto de chegada. Home, here e there já trazem a seta dentro e dispensam o to. | I'm going {to} the bank. | Vou ao banco. | We drove {to} Chicago.
+= to + pessoa | alguma coisa vai de alguém para alguém | To marca quem recebe. Quando a pessoa vem logo depois do verbo, ele sai: give me the key. | Give the key {to} Ana. | Dê a chave para a Ana. | Can I talk {to} you?
+= verbo + to + verbo | want, need, decide, hope, plan, promise, try | O primeiro verbo aponta para uma ação que ainda está na frente. | I need {to} sleep. | Preciso dormir. | We decided {to} stay.
+= to, com o sentido de "para" | você explica a intenção | Basta o to. O for só entra antes de um nome: for bread, to buy bread. | I came {to} help. | Vim para ajudar. | She stopped {to} buy water.
+= adjetivo + to | easy, hard, nice, ready, happy, afraid | O adjetivo dá a opinião, e o to mostra sobre qual ação ela é. | It's easy {to} learn. | É fácil de aprender. | Nice {to} meet you.
+= pessoa + to + verbo | want, ask, tell, would like, e você fala da ação de outro | O português abre uma frase nova: quero que você venha. O inglês põe a pessoa e a seta. | I want you {to} come. | Quero que você venha. | She asked me {to} wait.
+= be going to | um plano, ou algo que já se vê chegando | Ao pé da letra é estar indo na direção de fazer. O português fez igual: vou ligar. | I'm going {to} call her. | Vou ligar para ela. | Look at those clouds. It's going {to} rain.
+= used to | era assim, e acabou | Só existe no passado. Para um costume de hoje, use usually. | I used {to} smoke. | Eu fumava. | There used {to} be a school here.
+= to + -ing | look forward to, be used to, get used to, object to | Este to é preposição. Depois de preposição o verbo vira coisa, e a marca disso é o -ing. | I'm used {to} getting up early. | Estou acostumado a acordar cedo. | I look forward {to} hearing from you.
+= from, to | um limite, no tempo ou no espaço | De um ponto até o outro. | We're open from nine {to} five. | Abrimos das nove às cinco.
+= to, no fim da frase | você não quer repetir o verbo | O to segura o lugar da ação que todo mundo já sabe qual é. | "Do you want to come?" "I'd love {to}." | "Quer vir?" "Eu adoraria."
+= not to | a ação é não fazer | O not vem antes do to, porque é a ação que ele nega. | Try not {to} laugh. | Tente não rir. | She told me not {to} worry.
+? Quando o verbo vai com to e quando vai sem? || Sem to depois de do, will, would, can, could, may, might, must e should, e também depois de let, make, had better e would rather. Depois dos outros verbos, vai com to ou com -ing: want to go, enjoy going.
+? Por que é want to go, mas enjoy going? || O to olha para a frente, para o que ainda não foi feito. O -ing olha para a atividade em si, já vivida ou em andamento. Want aponta para depois, e enjoy precisa de algo que está acontecendo.
+? Por que não se diz go to home? || Nessa frase home já quer dizer "para casa". A seta está dentro da palavra, como em here e there: go home, come here, go there.
+? Por que explain me está errado? || Explain, say, describe e suggest pedem primeiro a coisa, e a pessoa só entra com to: explain it to me. Tell, give e show aceitam a pessoa direto: tell me.
+? To ou for, se os dois são "para"? || To marca aonde a coisa chega: I sent it to her. For marca quem ganha com aquilo, ou o motivo: I bought it for her.
+? Wanna, gonna e gotta são errados? || São a grafia da fala rápida de want to, going to e got to. Falando, são normais em qualquer lugar. Escrevendo, ficam para mensagens entre amigos.
+! A frase aponta para um lugar, uma pessoa ou uma ação que ainda vem? Então to. Já existe um ajudante colado no verbo? Então sem to.
+~form
+Depois de | O segundo verbo vai | Exemplo
+want, need, decide, hope, promise | com {to} | I want {to go}.
+do, can, will, should, must, might | puro, sem to | I can {go}.
+let, make, had better, would rather | puro, sem to | Let me {go}.
+enjoy, finish, avoid, mind | com -ing | I enjoy {going}.
+be used to, look forward to | com {to} e -ing | I'm used {to going}.
+~weak
+to | tə | I need {to} eat. | a vogal quase some, e a força vai para eat
+want to | ˈwɑnə | I {want to} go. | wanna
+going to | ˈɡɑnə | I'm {going to} call her. | gonna, só antes de verbo. Em going to the bank ele fica inteiro
+got to | ˈɡɑtə | I've {got to} go. | gotta, com o t rápido que soa como o r de cara
+used to | ˈjustə | I {used to} live here. | o d e o t viram um som só
+supposed to | səˈpoʊstə | You're {supposed to} knock. | o d some
+to | tu | Yes, I'd love {to}. | no fim da frase a vogal volta
+~watch
+I can to help you. => I can help you. :: Can se cola direto no verbo. O to não entra.
+I want that you come. => I want you to come. :: Depois de want vem a pessoa, e depois a seta para a ação.
+I came for help you. => I came to help you. :: Intenção com verbo é to. O for só vai antes de um nome.
+I went to home. => I went home. :: Home já quer dizer "para casa".
+Explain me this. => Explain this to me. :: Explain pede primeiro a coisa. A pessoa entra com to.
+I'm used to wake up early. => I'm used to waking up early. :: Este to é preposição, e depois de preposição o verbo leva -ing.
+She let me to go. => She let me go. :: Let pede o verbo puro.
+~usuk
+Para um período, o americano diz Monday through Friday e deixa claro que a sexta entra. O britânico diz Monday to Friday. E nos Estados Unidos dá para dizer write me, sem to. Na Inglaterra é write to me.
+~quiz
+? I need ___ some milk. :: to buy | buy | buying | for buy || Need aponta para uma ação que ainda vem. || Need pede to e o verbo puro: to buy.
+? He can ___ three languages. :: speak | to speak | speaks | speaking || Can é um ajudante. O que vem colado nele? || Depois de can o verbo vai puro, sem to e sem -s.
+? [Diga em inglês] Quero que você me ajude. => I want you to help me. | I'd like you to help me. || Esqueça o "que". Depois de want vem a pessoa. || Want, a pessoa, to e o verbo: I want you to help me.
+? [Corrija] I went to the store for buy bread. => I went to the store to buy bread. | I went to the store for bread. || Buy é verbo ou nome? || Intenção com verbo é to. Com um nome só, for bread também serve.
+? We look forward to ___ from you. :: hearing | hear | heard | to hear || Este to é a seta do verbo ou a preposição? || Look forward to termina em preposição, e depois dela vem o -ing.
+? [Diga em inglês] Vou para casa. => I'm going home. | I'm going to go home. | I'll go home. | I'm heading home. || A palavra casa, em inglês, já traz a seta. || Go home, sem to.
+? Could you explain it {to} me? || Falta a palavrinha que marca quem recebe a explicação. || Explain põe a coisa primeiro e marca a pessoa com to.
+? "Do you want to dance?" "I'd love {to}." || A resposta não repete dance. Que palavra segura o lugar dele? || O to sozinho vale por to dance.
+? [Ponha em ordem] told / me / not / she / to / worry => She told me not to worry. || O not nega worry. De que lado do to ele fica? || Not to, e depois o verbo puro.
+? There ___ a movie theater here, but it closed. :: used to be | use to be | is used to be | was used to be || Era assim, e acabou. || Used to, com d, e o verbo puro.
+
+# will | will | will, shall | I'll, she'll, won't | vou, vai, vamos + verbo | g028 g029 g037 b020 b021 b022 b023 b024 b034 b036 k005 k035
+job: Fala do que vem: uma decisão tomada na hora, uma promessa, uma previsão.
+~why
+Will já foi um verbo comum e significava querer. Esse sentido ainda está em free will, o livre-arbítrio, e em good will, a boa vontade. Quem quer, vai fazer, e daí saiu o futuro.
+
+A vontade nunca foi embora. I'll help you é uma oferta, I'll call you é uma promessa, e the car won't start é um carro teimoso.
+
+O inglês não tem uma terminação de futuro como a nossa em trabalharei. Ele escolhe entre montagens, e cada uma mostra de onde esse futuro vem. Will decide agora ou dá um palpite. Going to já tinha o plano. We're leaving at six já está combinado.
+= will | você decide na hora em que fala | A vontade nasce ali, na conversa. O português usa o presente: eu atendo. | The phone is ringing. I{'ll} get it. | O telefone está tocando. Eu atendo. | I {will} have the soup, please.
+= will | você oferece ajuda ou promete | Dizer que quer fazer já é um compromisso. | I {will} carry that for you. | Eu levo isso para você. | I {won't} tell anyone.
+= will | você acha que vai acontecer | É crença ou palpite, sem sinal à vista. Por isso anda com I think, probably e I'm sure. | I think she {will} like it. | Acho que ela vai gostar. | It {will} be fine.
+= will | um fato sobre o futuro | Ninguém decide nem planeja. Vai ser assim. | The days {will} get longer in March. | Os dias vão ficar mais longos em março. | You {will} be thirty in May.
+= Will you...? | você pede algo a alguém | A pergunta é sobre a vontade do outro. Would you deixa o mesmo pedido mais macio. | {Will} you help me with this box? | Você me ajuda com esta caixa?
+= won't | alguém ou alguma coisa se recusa | É a vontade ao contrário, e vale até para objetos. | The door {won't} open. | A porta não quer abrir. | He {won't} listen to me.
+= will, depois de uma condição | uma coisa depende da outra | A condição fica no presente, e o will marca só o resultado. | If it rains, we {will} stay home. | Se chover, ficamos em casa.
+= will be + -ing | você se imagina no meio de uma ação futura | Will leva a cena para a frente, e o -ing a deixa em andamento. | This time tomorrow I {will} be flying. | Amanhã a esta hora vou estar voando.
+= will have + particípio | algo já vai estar pronto até lá | Você se coloca no futuro e olha para trás. | By June I {will} have finished the course. | Até junho eu já vou ter terminado o curso.
+= will | um costume tão certo que dá para prever | Quem conhece a pessoa sabe o que ela vai fazer. | She {will} sit there for hours without a word. | Ela fica horas ali sem dizer uma palavra.
+= shall | um convite, com I ou we | Shall era o verbo do dever. Nos Estados Unidos sobrou em Shall we? e nos contratos. | {Shall} we dance? | Vamos dançar?
+? Will ou going to? || Pergunte de onde vem o futuro. Se nasceu agora, na conversa, é I'll do it. Se já estava decidido, ou já dá para ver chegando, é I'm going to do it. Num palpite simples, como it'll be cold tomorrow, os dois servem.
+? Por que "eu pago" não é I pay? || O presente simples fala de rotina: I pay soa como quem paga sempre. Oferta e decisão pedem a palavra da vontade: I'll pay.
+? Por que não se diz when I will arrive? || When, if, after, before e until já avisam que é futuro. A marca fica só na outra metade: When I arrive, I'll call you.
+? De onde vem o o de won't? || De um jeito antigo de dizer will, que era wol. Wol not virou won't. O wol sumiu e deixou a vogal.
+? Will também fala do presente? || Fala, como palpite quase certo. A campainha toca, e você diz That'll be Ana: deve ser a Ana.
+! Decidi agora ou já estava decidido? Agora é will. Antes é going to.
+~form
+Montagem | Afirma | Nega | Pergunta
+simples | she{'ll} call | she {won't} call | {Will} she call?
+no meio da ação | she{'ll be} working | she {won't be} working | {Will} she {be} working?
+pronta até lá | she{'ll have} left | she {won't have} left | {Will} she {have} left?
+~weak
+I'll | aɪl | {I'll} call you. | uma sílaba só
+it'll | ˈɪtəl | {It'll} be fine. | o t sai rápido, como o r de cara
+what will | ˈwʌtəl | {What will} you do? | gruda na palavra da pergunta
+won't | woʊnt | She {won't} come. | a vogal é a de go. A de want é a de father
+will | wɪl | Yes, I {will}. | no fim da frase, inteiro
+~watch
+When I will arrive, I'll call you. => When I arrive, I'll call you. | When I get there, I'll call you. :: When já avisa que é futuro. O will fica só na outra metade.
+I will to call you. => I'll call you. :: Will se cola direto no verbo, sem to.
+She will comes tomorrow. => She'll come tomorrow. | She's coming tomorrow. :: Depois de will o verbo vai puro, com qualquer pessoa.
+I don't will go. => I won't go. | I'm not going. :: Will é um ajudante e segura o not sozinho.
+Do you will help me? => Will you help me? | Would you help me? | Can you help me? :: Will pergunta sozinho. Ele troca de lugar com o sujeito.
+Your hands are full. I open the door. => Your hands are full. I'll open the door. :: Uma oferta feita na hora pede a palavra da vontade.
+~usuk
+Shall I open the window? é comum na Inglaterra. O americano diz Should I open the window? ou Do you want me to open the window? A frase I shall quase não se ouve nos Estados Unidos.
+~quiz
+? "The doorbell!" "I{'ll| will} get it." (get) || A decisão nasce agora, na conversa. || Decisão na hora é will: I'll get it.
+? When she ___, I'll tell her. :: arrives | will arrive | will arrives | is arrive || A outra metade já tem o will. || Depois de when, o futuro fica no presente: when she arrives.
+? [Passe para a negativa] She'll be late. => She won't be late. || Will segura o not sozinho e muda de vogal. || Will not vira won't.
+? [Diga em inglês] Eu pago o almoço! (oferta) => I'll pay for lunch! | I'll pay for lunch. | I'll get lunch. | Lunch is on me. | I'll buy lunch. | Let me get lunch. | Let me pay for lunch. || I pay fala de rotina. Aqui você está oferecendo. || Uma oferta na hora é I'll.
+? The car ___ start. It hates the cold. :: won't | don't | doesn't will | isn't || O carro parece ter vontade própria. || Won't conta uma recusa, até de objetos.
+? Look at those clouds! It ___ rain. :: 's going to | will to | goes to | shall || O sinal já está no céu. || Quando dá para ver chegando, o natural é be going to.
+? [Corrija] If it will snow, we'll stay home. => If it snows, we'll stay home. || Quantas vezes o futuro precisa aparecer? || Depois de if, o presente. O will marca só o resultado.
+? [Faça a pergunta] They'll be here at six. => Will they be here at six? || Qual é o ajudante escondido em they'll? || Will passa para a frente, e be continua puro.
+? By Friday we will {have} finished. || Até sexta já vai estar pronto. Que ajudante olha para trás? || Will leva para o futuro, e have mostra que lá a ação já acabou.
+
+# would | would | would | I'd, she'd, wouldn't | a terminação -ria: trabalharia, compraria, gostaria | g035 g115 b034 b035 b036 b037 b038 b039 b045 b056 b057 k016 k035 k036
+job: Faz o serviço da nossa terminação -ria e deixa os pedidos mais macios.
+~why
+Would é o passado de will. Carrega a mesma vontade, só que vista de longe.
+
+Essa distância aparece no tempo, em ela disse que ligaria. Aparece na realidade, em eu compraria se tivesse dinheiro. E aparece na conversa: would you help me? pede com um passo atrás, e o outro se sente mais livre para dizer não.
+
+Em português a distância cabe na terminação: ligaria, compraria, ajudaria. Em inglês uma palavra faz isso para todos os verbos e todas as pessoas.
+= would | você imagina algo que não é real | A frase tem um "se" escondido: se eu pudesse, se dependesse de mim. | I {would} buy it, but I don't have the money. | Eu compraria, mas não tenho dinheiro. | That {would} be great.
+= would, com if | o resultado de uma condição imaginária | O passado depois de if já sai da realidade, e o would mostra o que viria. | If I had a car, I {would} drive to work. | Se eu tivesse carro, iria trabalhar dirigindo.
+= would like | você pede ou oferece com educação | I want coloca o desejo na mesa. I'd like só imagina o desejo, e por isso soa gentil. | I {would} like a coffee, please. | Eu queria um café, por favor. | {Would} you like some help?
+= Would you...? | você pede um favor | Você pergunta se a pessoa faria, sem cobrar que faça. | {Would} you close the door, please? | Você pode fechar a porta, por favor? | {Would} you mind waiting?
+= would, depois de said | o futuro visto do passado | A frase foi I will call. Quando alguém conta isso depois, o will dá um passo para trás junto com said. | She said she {would} call. | Ela disse que ligaria.
+= would | um costume antigo que você lembra | É a vontade repetida de outra época, e pede um cenário montado antes. | When we were kids, Grandpa {would} tell us stories. | Quando a gente era criança, o vovô contava histórias.
+= wouldn't | alguém ou alguma coisa se recusou | É o won't de ontem. | The car {wouldn't} start this morning. | O carro não quis pegar hoje de manhã.
+= would rather | você prefere uma coisa a outra | Rather queria dizer "mais depressa": eu faria isto antes daquilo. O verbo vai puro, e a comparação pede than. | I{'d} rather walk than drive. | Prefiro andar a dirigir.
+= would have + particípio | algo que não aconteceu, no passado | Would sai da realidade, e o have leva para trás. | I {would} have helped you. | Eu teria ajudado você.
+= wish + would | algo incomoda, e você queria que mudasse | Você não manda naquilo, então só deseja. | I wish it {would} stop raining. | Queria que parasse de chover.
+? I'd é I would ou I had? || Olhe o que vem depois. Verbo puro, like e rather pedem would: I'd go, I'd like. Particípio e better pedem had: I'd gone, I'd better.
+? Por que I want pode soar grosseiro? || Porque é direto demais para um pedido. I want a coffee soa como exigência. I'd like a coffee, Can I get a coffee? e Could I have a coffee? pedem a mesma coisa com jeito.
+? Por que não se diz if I would have money? || O if já leva o verbo para o passado, e isso basta para sair da realidade. O would fica na outra metade: If I had money, I would travel.
+? Would e used to são iguais? || Para ações repetidas, quase: we would swim here, we used to swim here. Para um estado, só used to: I used to have a dog.
+? Como digo "eu queria falar com você"? || I'd like to talk to you, ou I wanted to talk to you. Os dois recuam um passo, como o nosso "queria".
+? Por que o l de would não se ouve? || Ele já teve som, porque vem de will. A fala apagou, e a escrita guardou. Would soa igual a wood.
+! Em português o verbo termina em -ria? Então é would. Só "poderia" e "deveria" têm palavra própria: could e should.
+~form
+Montagem | Afirma | Nega | Pergunta
+agora ou depois | I{'d} go | I {wouldn't} go | {Would} you go?
+no passado | I{'d have} gone | I {wouldn't have} gone | {Would} you {have} gone?
+preferência | I{'d rather} stay | I{'d rather not} stay | {Would} you {rather} stay?
+~weak
+I'd | aɪd | {I'd} love that. | só um d no fim
+would you | ˈwʊdʒə | {Would you} help me? | o d e o y se juntam num "dj"
+it would | ˈɪtəd | {It would} be nice. | it'd, em duas sílabas curtas
+would have | ˈwʊdə | I {would have} gone. | woulda. Na escrita é sempre would have
+would | wʊd | Yes, I {would}. | igual a wood
+~watch
+If I would have time, I would go. => If I had time, I would go. :: Depois de if vai o passado. O would fica só na outra metade.
+I would like go. => I would like to go. :: Would dispensa o to, mas quem pede o to aqui é like.
+He said he will come, but he didn't. => He said he would come, but he didn't. :: Said leva o will um passo para trás.
+I would to help you. => I would help you. | I would like to help you. :: Would se cola direto no verbo.
+Do you would like some tea? => Would you like some tea? :: Would é um ajudante e pergunta sozinho.
+I'd rather to stay. => I'd rather stay. :: Rather vem com o verbo puro, porque o ajudante é would.
+When I was a kid, I would have a dog. => When I was a kid, I had a dog. | When I was a kid, I used to have a dog. :: Ter um cachorro é um estado. O would de lembrança só serve para ações repetidas.
+~usuk
+Em livros britânicos mais antigos aparece I should like. Hoje os dois países dizem I would like. E would of, comum em comentários na internet, é erro de ouvido: a forma escrita é would have.
+~quiz
+? If I won the lottery, I {would|'d} travel the world. (travel) || O if já está no passado. O que vai na outra metade? || Resultado imaginário pede would.
+? [Diga em inglês] Eu queria um café, por favor. => I'd like a coffee, please. | I'd like some coffee, please. | Can I get a coffee, please? | Could I have a coffee, please? | Can I have a coffee, please? | Could I get a coffee, please? || I want é direto demais. Que palavra só imagina o desejo? || I'd like é o "queria" dos pedidos.
+? If I ___ time, I would help you. :: had | would have | have | will have || Depois de if, o would não entra. || O passado já sai da realidade: if I had.
+? She said she {would} call, but she didn't. (will) || Alguém está contando depois. O will dá um passo para trás. || Depois de said, will vira would.
+? I'd rather ___ home tonight. :: stay | to stay | staying | stayed || Quem é o ajudante escondido em I'd? || Would rather vem com o verbo puro.
+? [Corrija] Do you would like some water? => Would you like some water? || Would precisa de outro ajudante para perguntar? || Would troca de lugar com o sujeito sozinho.
+? The old printer {wouldn't|would not} work this morning, so I called for help. (not) || É o won't de ontem. || Recusa no passado: wouldn't.
+? In "I'd already eaten", the 'd is ___. :: had | would || Que forma do verbo vem depois do 'd? || Eaten é particípio, e particípio pede had.
+? [Diga em inglês] Eu teria ajudado você. => I would have helped you. || São três peças: uma sai da realidade, outra leva para o passado. || Would have e o particípio: I would have helped.
+
+# can | can | can, cannot, be able to | can't | poder, conseguir, saber fazer | g031 b025 b027 b035 b061 k013 k015
+job: Diz que dá: porque a pessoa sabe, consegue ou tem licença.
+~why
+Can já significou saber, e é parente de know. Quem sabe nadar consegue nadar, então a palavra passou de saber para conseguir, e de conseguir para poder.
+
+É um verbo incompleto. Só tem can e could: não existe to can, nem canning, nem canned com esse sentido. Quando a frase precisa de outra forma, quem entra é be able to.
+
+E can nunca ganha -s: she can, como she must e she may. Esses três nasceram de formas de passado, e em inglês o passado é igual para todas as pessoas.
+= can | alguém sabe ou consegue fazer | É o sentido de origem. O português separa "sei nadar" de "consigo levantar", e can cobre os dois. | She {can} speak three languages. | Ela fala três línguas. | {Can} you lift this?
+= can | é permitido | Nada impede. May diz o mesmo com mais cerimônia. | You {can} park here. | Você pode estacionar aqui. | {Can} I sit here?
+= Can you...? | você pede um favor | Você pergunta se dá, e o outro entende o pedido. Entre conhecidos é o normal, e could soa mais gentil. | {Can} you pass me the salt? | Você me passa o sal?
+= I can | você se oferece | Você põe a sua ajuda à disposição, sem prometer como em I'll. | I {can} drive you home. | Posso levar você para casa.
+= can | é possível em geral, acontece de vez em quando | Fala de como as coisas são. Para a chance de hoje, use might ou could. | It {can} snow here in May. | Aqui pode nevar em maio. | Winters {can} be long.
+= can't | você conclui que é impossível | É o oposto de must. Must diz que só pode ser, e can't diz que não tem como ser. | That {can't} be right. | Não pode estar certo.
+= can + see, hear, smell, feel | o que os sentidos captam agora | O português usa o presente ou o gerúndio. O inglês diz que o sentido consegue: I'm hearing soa estranho. | I {can} hear music. | Estou ouvindo música. | I {can't} see a thing.
+= be able to | a frase pede uma forma que can não tem | Depois de will, have, to e de outro modal. | I'll {be able to} help tomorrow. | Amanhã vou poder ajudar. | I haven't {been able to} sleep.
+= can't help + -ing | não dá para evitar | Aqui help guarda um sentido antigo, o de evitar. | I {can't} help laughing. | Não consigo segurar o riso.
+? Can ou know how to, para "saber fazer"? || Para uma habilidade, can é o normal: I can ski. Know how to existe e destaca a técnica: I know how to fix it.
+? Por que cannot se escreve junto? || Por costume. Separado, can not só aparece quando o not pertence ao que vem depois: you can not only watch but also play. Na conversa é can't.
+? Como ouço a diferença entre can e can't? || Pela força, porque o t quase some. Can é fraco e curto, com vogal de "a" mudo. Can't vem forte, com a vogal de cat.
+? Posso dizer I'll can? || Não. Will pede um verbo puro, e can não tem forma pura. Diga I'll be able to.
+? Can I ou May I, para pedir licença? || Can I é o que se ouve o dia inteiro. May I soa mais formal, bom para um desconhecido ou para um cliente.
+! Dá para fazer, porque a pessoa sabe, consegue ou tem licença? Então can.
+~form
+Tempo | Forma | Exemplo
+hoje | {can}, {can't} | She {can} ski.
+antes, em geral | {could}, {couldn't} | She {could} ski at six.
+antes, uma vez só | {was able to}, {managed to} | He {managed to} open it.
+depois | {will be able to} | We'll {be able to} see the lake.
+até hoje | {have been able to} | I haven't {been able to} rest.
+depois de outro verbo | {to be able to} | I want {to be able to} read it.
+~weak
+can | kən | I {can} help you. | quase some, e a força vai para help
+can't | kænt | I {can't} help you. | forte e mais longo. O t mal se ouve
+can you | ˈkənjə | {Can you} hear me? | as duas palavras viram uma
+can | kæn | Yes, I {can}. | no fim da frase, inteiro
+~watch
+She cans swim. => She can swim. :: Can é igual para todas as pessoas.
+I can to drive. => I can drive. :: Depois de can o verbo vai puro, sem to.
+I will can go tomorrow. => I'll be able to go tomorrow. | I can go tomorrow. :: Dois modais não ficam juntos. O futuro de can é will be able to.
+Do you can help me? => Can you help me? | Could you help me? :: Can pergunta sozinho.
+I don't can hear you. => I can't hear you. :: Can segura o not sem ajuda.
+It can rain tonight. => It might rain tonight. | It may rain tonight. | It could rain tonight. :: Can é o que acontece em geral. Para a chance de hoje, might, may ou could.
+~usuk
+O can't britânico tem a vogal de father, kɑːnt. O americano tem a vogal de cat, kænt. Para pedir num balcão, o americano diz muito Can I get a coffee?, e na Inglaterra o mais tradicional é Can I have a coffee?
+~quiz
+? [Diga em inglês] Ela sabe dirigir. => She can drive. | She knows how to drive. || Para uma habilidade, o inglês usa o mesmo verbo de "poder". || She can drive, sem -s e sem to.
+? I'm sorry, I {can't|cannot} hear you. The music is too loud. (not) || Can segura o not sozinho. || Can't hear: os sentidos vêm com can.
+? I hope I'll ___ come on Saturday. :: be able to | can | to can | able to || Will pede um verbo puro, e can não tem. || Will be able to é o futuro de can.
+? [Corrija] He cans speak Italian. => He can speak Italian. || Can muda com a pessoa? || Can é igual para todo mundo.
+? That ___ be Tom. He's in Japan. :: can't | must | mustn't | doesn't || É impossível que seja ele. || A conclusão de que não tem como é can't be.
+? [Faça a pergunta] She can stay with us. => Can she stay with us? || Existe um ajudante na frase? || Can troca de lugar com she. Nada de do.
+? ___ I borrow your pen? :: Can | Do | Am | Have || É um pedido de licença. || Can I pede licença no dia a dia.
+? [Passe para a negativa] You can park here. => You can't park here. || O not se encosta em can. || Can't, ou cannot quando você escreve com mais cuidado.
+? Take an umbrella. It ___ rain this afternoon. :: might | can | must to | can to || É a chance de hoje ou o jeito que as coisas são em geral? || Uma chance neste caso é might. Can diria só que às vezes chove.
+
+# could | could | could | couldn't | podia, conseguia, poderia | g031 b025 b026 b035 b036 b037 b045 k015
+job: É o can visto de longe: o de antes, o de uma hipótese e o de um pedido com jeito.
+~why
+Could é o passado de can: I can swim now, I could swim when I was five.
+
+Como todo passado em inglês, ele também serve para sair da realidade e para recuar um passo. We could go to the movies é uma ideia solta no ar. Could you help me? deixa o outro à vontade para dizer não. O português faz isso com podia e poderia.
+
+O l de could não se ouve, e nunca foi dele. A palavra se escrevia coude. Alguém pôs um l ali para combinar com would e should, que tinham um de verdade.
+= could | uma capacidade de antigamente | A pessoa sabia ou conseguia fazer aquilo sempre que quisesse. | I {could} read when I was four. | Eu já lia aos quatro anos. | My grandma {could} fix anything.
+= couldn't | não deu | Na negativa, could serve para tudo, inclusive para uma vez só. | I {couldn't} find my keys. | Não consegui achar as minhas chaves.
+= was able to, managed to | deu, naquela vez | Could diz que a pessoa tinha condição. Para dizer que ela fez, numa ocasião só, entra outra forma. Managed to conta que foi difícil. | We {were able to} fix it. | Conseguimos consertar. | He {managed to} open the window.
+= could | é uma das coisas possíveis agora ou depois | Você abre as opções sem apostar em nenhuma. | It {could} be the battery. | Pode ser a bateria. | It {could} snow tonight.
+= could | você dá uma ideia | A sugestão fica no ar, e ninguém precisa aceitar. | We {could} order a pizza. | A gente podia pedir uma pizza.
+= Could you...? Could I...? | você pede com educação | Can pergunta se dá. Could pergunta se daria, e deixa uma saída. | {Could} you say that again? | Você poderia repetir? | {Could} I use your phone?
+= could have + particípio | era possível, e não aconteceu | O have leva a possibilidade para trás. Dependendo da voz, vira bronca. | You {could} have told me! | Você podia ter me contado! | We {could} have missed the train.
+= couldn't have + particípio | você conclui que foi impossível | É o can't be do passado. | She {couldn't} have seen us. | Ela não pode ter visto a gente.
+= could, com if | uma condição imaginária | O passado sai da realidade: na verdade eu não posso. | If I {could}, I would stay. | Se eu pudesse, eu ficaria.
+= couldn't + comparativo | você já chegou ao limite | Não dava para concordar mais do que isso. | I {couldn't} agree more. | Concordo plenamente.
+? Por que I could pass the test não quer dizer "consegui passar"? || Porque could conta que havia capacidade, e não conta se aconteceu. Para uma vez que deu certo, diga I was able to pass, I managed to pass, ou só I passed.
+? Could é passado ou futuro? || O resto da frase decide. When I was a kid leva para trás, e tomorrow leva para a frente. O que could traz sempre é distância.
+? Can you ou could you? || Os dois pedem. Can you é o do dia a dia. Could you recua um passo e cai bem com desconhecidos, clientes e chefes.
+? Could ou might, para uma chance? || Quase iguais: it could rain, it might rain. A diferença aparece na negativa. It might not work é talvez não funcione, e it couldn't work é não tem como funcionar.
+? Como digo "eu consegui o emprego"? || Conseguir uma coisa é get: I got the job. Conseguir fazer é be able to ou manage to.
+! É o can de antigamente, de uma hipótese ou de um pedido com jeito? Então could.
+~form
+Sentido | Forma | Exemplo
+capacidade de antes | {could}, {couldn't} | I {could} swim at five.
+uma vez que deu certo | {was able to}, {managed to} | I {was able to} call her.
+uma vez que não deu | {couldn't} | I {couldn't} call her.
+hipótese | {could} | It {could} be true.
+não aconteceu | {could have} + particípio | You {could have} asked.
+~weak
+could you | ˈkʊdʒə | {Could you} help me? | o d e o y se juntam num "dj"
+could have | ˈkʊdə | I {could have} died. | coulda. Na escrita é sempre could have
+couldn't | ˈkʊdənt | I {couldn't} sleep. | o t do fim quase some
+could | kʊd | Yes, you {could}. | rima com good. O l não se ouve
+~watch
+I could to see it. => I could see it. :: Could se cola direto no verbo.
+Yesterday I could finish the report. => I was able to finish the report yesterday. | I managed to finish the report yesterday. | I finished the report yesterday. :: Deu certo uma vez só. Could diria apenas que havia condição.
+You could told me. => You could have told me. :: Para o que não aconteceu, falta o have.
+Do you could repeat that? => Could you repeat that? :: Could pergunta sozinho.
+She could spoke French. => She could speak French. :: O passado já está em could. O verbo vai puro.
+~usuk
+Nos Estados Unidos se ouve muito I could care less com o sentido de I couldn't care less: não ligo a mínima. A lógica pede couldn't, e é essa a forma para escrever.
+~quiz
+? When I was a kid, I {could} climb any tree. (can) || Era uma capacidade de sempre, no passado. || Capacidade antiga em geral: could.
+? The test was hard, but I ___ pass. :: managed to | could | can | was able || Aconteceu, uma vez só, e foi difícil. || Managed to conta que deu certo. Was able precisaria de to.
+? [Diga em inglês] Não consegui dormir ontem à noite. => I couldn't sleep last night. | I wasn't able to sleep last night. | I didn't manage to sleep last night. || Na negativa, a forma simples serve até para uma vez só. || Couldn't sleep.
+? [Corrija] You could told me yesterday! => You could have told me yesterday! | You could have told me yesterday. || Falta uma peça que leva a frase para trás. || Could have e o particípio.
+? "I'm bored." "We ___ go for a walk." :: could | managed to | can't | were able to || É uma ideia solta no ar. || Could dá uma sugestão sem cobrar.
+? {Could} you speak a little more slowly, please? (can) || Peça com mais distância e gentileza. || Could you é o can you que recua um passo.
+? [Diga em inglês] Consegui o emprego! => I got the job! | I got the job. || Aqui conseguir vem com uma coisa, e não com outro verbo. || Conseguir algo é get: I got the job.
+? She ___ have sent that email. She was asleep. :: couldn't | must | should | might || Dormindo, não tem como. || Couldn't have conclui que foi impossível.
+? If I {could} fly, I'd visit you every week. (can) || Depois de if, o verbo dá um passo para trás. || Condição imaginária: if I could.
+
+# may | may, might | may, might | - | talvez, pode ser que; may também pede licença | g030 b028 b029 k015
+job: Põe o "talvez" dentro do verbo.
+~why
+O português guarda a dúvida numa palavra solta, na frente da frase: talvez ela venha. O inglês guarda a dúvida no verbo: she might come.
+
+May começou com o sentido de ter força. A palavra might ainda existe como nome, com esse sentido: with all my might, com toda a minha força. De ter força passou a ter licença, e daí a ter chance.
+
+Might é o passado de may, mas hoje os dois falam do presente e do futuro. Na conversa americana quem aparece é might. May ficou para a escrita, para a previsão do tempo e para pedir licença.
+= might | talvez aconteça, talvez não | A chance está em aberto, e você não aposta. | We {might} go skiing tomorrow. | Talvez a gente vá esquiar amanhã. | I {might} not come.
+= may | talvez, num tom mais escrito ou mais cuidadoso | É comum em avisos, notícias e instruções. | This {may} take a few days. | Isto pode levar alguns dias.
+= might be, may be | você dá um palpite sobre agora | O be continua na frase, na forma pura, porque o ajudante é might. | She {might} be at home. | Ela pode estar em casa.
+= May I...? | você pede licença com cerimônia | É o pedido de quem está na porta. Entre amigos, Can I basta. | {May} I come in? | Posso entrar?
+= you may | alguém com autoridade permite | Você ouve no avião, na escola, no tribunal. | You {may} begin. | Vocês podem começar.
+= might have + particípio | talvez tenha acontecido | O have leva a dúvida para o passado. May have diz o mesmo. | I {might} have left it in the car. | Talvez eu tenha deixado no carro.
+= might as well | já que é assim, por que não? | Nenhuma opção melhor apareceu. | We {might} as well wait inside. | Já que é assim, vamos esperar lá dentro.
+= might, com if | o resultado é só uma chance | Would daria o resultado como certo. Might deixa em aberto. | If you asked her, she {might} say yes. | Se você pedisse, talvez ela dissesse sim.
+= may, com but | você aceita um ponto e responde com outro | É um "pode até ser" educado. | It {may} be old, but it works. | Pode até ser velho, mas funciona.
+= may, no começo da frase | você deseja algo a alguém | É fórmula de brinde, discurso e oração. | {May} you be very happy. | Que vocês sejam muito felizes.
+? Maybe e may be são a mesma coisa? || Escrito junto, maybe é "talvez" e abre a frase: Maybe she's at home. Separado, may be é o verbo: She may be at home.
+? May ou might, qual é mais provável? || Muitos livros dão uma vantagem pequena ao may. Na conversa quase ninguém sente a diferença, e might é o mais usado nos Estados Unidos.
+? Como faço uma pergunta com might? || Quase ninguém faz. A pergunta natural é Do you think she'll come? ou Do you think it might rain?
+? May not é "não pode" ou "talvez não"? || Pode ser os dois. You may not smoke here proíbe. She may not come é talvez ela não venha. Might not quase sempre é só talvez.
+? Por que "pode ser que chova" não é it can rain? || Can fala de como as coisas são em geral. Para a chance deste dia, o inglês escolhe might, may ou could.
+! Dá para trocar por "talvez"? Então might.
+~form
+Tempo | Afirma | Nega
+hoje ou depois | she {might} come | she {might not} come
+um palpite sobre agora | she {might be} home | she {might not be} home
+no passado | she {might have} left | she {might not have} left
+licença | you {may} come in | you {may not} come in
+~weak
+might | maɪt | It {might} rain. | o t some antes de outra consoante
+might have | ˈmaɪtə | I {might have} lost it. | mighta. Na escrita é might have
+might not | maɪt ˈnɑt | She {might not} come. | não encolhe, e a força vai para o not
+may I | ˈmeɪ aɪ | {May I} help you? | as duas vogais se ligam, sem pausa
+~watch
+Maybe it rains tomorrow. => It might rain tomorrow. | It may rain tomorrow. | Maybe it will rain tomorrow. :: O amanhã precisa de uma marca. Might já traz a dúvida e o futuro juntos.
+She maybe at home. => She may be at home. | She might be at home. | Maybe she's at home. :: Maybe é "talvez" e não é verbo. Separado, may be é.
+I might to go. => I might go. :: Might se cola direto no verbo.
+He might is late. => He might be late. | He may be late. :: Depois de might o be vai puro.
+I might forgot my keys. => I might have forgotten my keys. | I may have forgotten my keys. :: Para o passado falta o have, e depois dele o particípio.
+Might you help me? => Could you help me? | Can you help me? | Would you help me? :: Might não faz pedidos. Quem pede é could, can ou would.
+~usuk
+Alguns britânicos dizem mightn't e mayn't. Nos Estados Unidos é might not e may not, sem encolher.
+~quiz
+? I'm not sure yet. I {might|may} go, or I might stay home. (maybe) || A pessoa ainda não decidiu. || Might põe o talvez dentro do verbo.
+? [Diga em inglês] Talvez ela esteja doente. => She might be sick. | She may be sick. | Maybe she's sick. | She could be sick. | Perhaps she's sick. || O be vai puro depois do ajudante. || She might be sick, ou Maybe she's sick.
+? ___ she's stuck in traffic. :: Maybe | May be | Might | May || É a palavra que abre a frase, e o verbo já está em she's. || Maybe, escrito junto, é o nosso talvez.
+? I can't find my wallet. I might ___ it at the store. :: have left | left | leave | to leave || Já aconteceu, talvez. || Might have e o particípio levam a dúvida para o passado.
+? There's nothing on TV. We might as ___ go to bed. :: well | good | better | much || Falta uma peça da expressão "já que é assim". || Might as well.
+? [Corrija] He might is at work. => He might be at work. | He may be at work. || Depois do ajudante, como vem o be? || Puro: might be.
+? Excuse me, ___ I ask you a question? :: may | might to | do | am || É um pedido de licença, com cerimônia. || May I pede licença.
+? [Passe para a negativa] It might work. => It might not work. || Might encolhe com o not? || Nos Estados Unidos fica inteiro: might not.
+? "Do you think it'll snow?" "It {might|may}." || A resposta curta repete só o ajudante. || Quem responde é o ajudante, sozinho.
+
+# must | must, have to | must, have to, has to, had to, have got to, need to | mustn't, gotta, hafta | dever, ter que, precisar | g032 g034 b027 b030 k013 k015
+job: Aperta a frase até sobrar uma saída só: uma obrigação ou uma conclusão.
+~why
+Must diz que só existe uma possibilidade. Se o assunto é uma regra, vira obrigação: all visitors must sign in. Se o assunto é um fato, vira conclusão: you must be tired. O nosso "deve" também faz os dois serviços.
+
+Na conversa americana os dois se separaram. Para obrigação, quase todo mundo diz have to. Must ficou para a conclusão, para as placas e para as regras escritas.
+
+Must já era o passado de um verbo que desapareceu, por isso não tem passado próprio nem ganha -s. Quando a obrigação foi ontem, quem entra é had to.
+= must | você conclui a partir de um sinal | Você junta as pistas e só sobra uma explicação. | You {must} be tired. | Você deve estar cansado. | This {must} be the place.
+= must have + particípio | você conclui sobre o que já passou | Must não tem passado, então o have leva a conclusão para trás. | I {must} have left my phone at home. | Devo ter deixado o telefone em casa.
+= must | uma regra escrita ou uma ordem forte | A autoridade fala, e não há escolha. | All visitors {must} sign in. | Todos os visitantes devem assinar a entrada.
+= must not | é proibido | O not fica com a ação: a obrigação é não fazer. | You {must} not touch this. | Você não pode tocar nisto.
+= have to | a obrigação do dia a dia | Vem de ter algo para fazer. É um verbo comum, então ganha -s, tem passado e chama o do. | I {have to} work tomorrow. | Tenho que trabalhar amanhã. | She {has to} leave early.
+= don't have to | não é preciso | O do nega a obrigação inteira, e o que sobra é liberdade. | You {don't have to} pay. | Você não precisa pagar.
+= had to | a obrigação foi no passado | Serve para must e para have to. | We {had to} walk home. | Tivemos que voltar a pé.
+= have got to | você tem pressa ou insiste | O got reforça. Na fala vira gotta. | I{'ve got to} go. | Tenho que ir.
+= need to | é preciso, por um motivo prático | Have to lembra uma regra ou outra pessoa. Need to lembra uma falta: acabou o pão. | I {need to} buy bread. | Preciso comprar pão.
+= you must | você insiste num convite ou numa dica | A ordem é de carinho. You have to serve igual. | You {must} try this cake. | Você tem que provar este bolo.
+? Must not e don't have to são iguais? || São opostos. You must not open it proíbe. You don't have to open it libera: abra se quiser.
+? "Deve" é must ou should? || Se você viu um sinal e concluiu, must: the light is on, she must be home. Se você só espera que seja assim, should: it's six, she should be home.
+? Como nego uma conclusão? || Com must not, quando faltam sinais: the lights are off, she must not be home. Com can't, quando é impossível: she can't be home, I just saw her at work.
+? Qual é o futuro de must? || Will have to: I'll have to call you back. Dois modais não ficam juntos, e have to serve de substituto.
+? Por que have to usa do, se o have ajudante não usa? || Porque este have significa ter e é um verbo comum: Do you have to go? O have que ajuda é o de I have gone.
+! É obrigação? Na conversa, have to. É conclusão? Must.
+~form
+Sentido | Afirma | Nega
+conclusão | she {must} be home | she {must not} be home, she {can't} be home
+obrigação, hoje | I {have to} go | I {don't have to} go
+obrigação, ontem | I {had to} go | I {didn't have to} go
+obrigação, amanhã | I{'ll have to} go | I {won't have to} go
+proibição | - | you {must not} go, you {can't} go
+~weak
+must | məs | You {must} be hungry. | o t some antes de outra consoante
+must have | ˈmʌstə | I {must have} forgotten. | musta. Na escrita é must have
+have to | ˈhæftə | We {have to} go. | hafta
+has to | ˈhæstə | He {has to} study. | hasta
+got to | ˈɡɑtə | I've {got to} run. | gotta
+~watch
+I must to go. => I must go. | I have to go. :: Must se cola direto no verbo. O to só vem com have.
+She have to work today. => She has to work today. :: Este have é um verbo comum: com she, has.
+Yesterday I must work late. => Yesterday I had to work late. :: Must não tem passado. Quem entra é had to.
+It's free. You mustn't pay. => It's free. You don't have to pay. | It's free. You don't need to pay. :: Mustn't proíbe. Sem obrigação é don't have to.
+You don't must smoke here. => You must not smoke here. | You can't smoke here. | You're not allowed to smoke here. :: Must segura o not sozinho.
+He must is tired. => He must be tired. :: Depois de must o be vai puro.
+~usuk
+Na Inglaterra must ainda obriga na conversa: I must go. O americano diz I have to go. Mustn't e needn't são britânicos. Nos Estados Unidos é can't para proibir e don't have to para liberar.
+~quiz
+? You worked all night. You ___ be exhausted. :: must | can | have | shall || Você junta as pistas e conclui. || Conclusão a partir de um sinal: must.
+? My brother {has to} work on Christmas Day. (have to) || Este have é um verbo comum. O sujeito é ele. || Com he, she e it, have to vira has to.
+? [Diga em inglês] Tive que voltar a pé para casa. => I had to walk home. | I had to walk back home. || Must não tem passado. || A obrigação de ontem é had to.
+? Tomorrow is a holiday. We ___ get up early. :: don't have to | must not | haven't to | don't must || Acordar cedo está proibido ou só não é preciso? || Don't have to libera. Must not proibiria.
+? [Corrija] You must to wear a helmet. => You must wear a helmet. | You have to wear a helmet. || Must é ajudante. O que vem colado nele? || O verbo puro. O to só vem com have.
+? [Faça a pergunta] She has to pay today. => Does she have to pay today? || Este has ajuda ou é um verbo comum? || Have to chama o do, e o -s passa para does.
+? The lights are off. They ___ be home. :: must not | don't have to | must to | haven't to || Você conclui que não estão. || Must not também conclui, quando faltam sinais.
+? I can't find my keys. I must ___ them at work. :: have left | left | leave | had left || A conclusão é sobre o que já passou. || Must have e o particípio.
+? [Diga em inglês] Você não precisa esperar. => You don't have to wait. | You don't need to wait. || Falta de obrigação, e não proibição. || Don't have to.
+
+# should | should | should, ought to, had better, be supposed to | shouldn't, you'd better | deveria, era para | g033 b031 b032 b033 b043 k013 k014 k015 k036 d016
+job: Compara o que é com o que seria certo ou esperado.
+~why
+Should põe lado a lado duas coisas: como o mundo está e como deveria estar. Quem diz you should sleep more está dizendo também que você dorme pouco.
+
+É o passado de shall, que significava dever, como quem deve dinheiro. Com a distância, a dívida ficou leve: shall mandava, should aconselha.
+
+Perto dele moram três expressões. Ought to é quase igual, só que mais rara. Had better avisa que vai dar problema. Be supposed to conta o que ficou combinado, mesmo que ninguém cumpra.
+= should | você dá um conselho ou uma opinião | É o que você acha certo. A pessoa decide. | You {should} see a doctor. | Você deveria ir ao médico. | They {should} fix this road.
+= shouldn't | não é certo, ou não é prudente | O not entra direto em should. | You {shouldn't} drive so fast. | Você não deveria dirigir tão rápido.
+= Should I...? | você pede opinião | Você pergunta qual é a coisa certa a fazer. | {Should} I call her? | Será que eu ligo para ela?
+= should | você espera que aconteça, pela lógica | Se tudo correr como deve, é assim que vai ser. | The bus {should} be here soon. | O ônibus deve chegar logo.
+= should have + particípio | o certo não aconteceu | É a frase do arrependimento e da bronca. | I {should} have listened to you. | Eu deveria ter escutado você.
+= shouldn't have + particípio | aconteceu o que não devia | Também agradece um presente: ah, não precisava! | You {shouldn't} have said that. | Você não deveria ter dito isso.
+= ought to | o mesmo que should, com um tom mais sério | Ought é o passado antigo de owe, dever dinheiro. É o único do grupo que leva o to. | We {ought to} leave early. | A gente devia sair cedo.
+= had better | um aviso: se não fizer, vai dar problema | Apesar do had, a frase é sobre agora. O verbo vai puro. | You{'d better} hurry, or you'll miss the bus. | É melhor correr, senão você perde o ônibus.
+= be supposed to | a regra, o combinado ou o que dizem por aí | Suppose é supor: todos supõem que seja assim. | You're {supposed to} take off your shoes here. | Aqui é para tirar os sapatos. | It was {supposed to} snow.
+= should, no lugar de if | um "caso" formal | A troca de lugar faz o serviço do if. Você vê em cartas e avisos. | {Should} you need help, call this number. | Caso precise de ajuda, ligue para este número.
+? Should obriga? || Aconselha. O peso depende de quem fala: de um amigo é palpite, e de um chefe é quase uma ordem educada.
+? "Deve chegar logo" é must ou should? || Should, porque é uma expectativa: it should be here soon. Must é para conclusão com sinal: it must be the bus, I can hear it.
+? Should ou supposed to? || Should é a sua opinião: you should call her. Supposed to é o combinado, ou a regra dos outros: you're supposed to call her at six.
+? Por que had better leva had, se é sobre agora? || Aqui o passado marca distância, como em if I had. A expressão inteira quer dizer que assim seria melhor.
+? O l de should já teve som? || Já. Ele vem de shall, e a fala foi apagando. Em would aconteceu a mesma coisa, por causa de will.
+! Estou comparando o que é com o que seria certo? Então should.
+~form
+Força | Forma | Exemplo
+conselho | {should}, {shouldn't} | You {should} rest.
+conselho, mais raro | {ought to} | You {ought to} rest.
+combinado ou regra | {be supposed to} | You're {supposed to} rest.
+aviso com consequência | {had better}, {had better not} | You{'d better} rest.
+obrigação | {have to} | You {have to} rest.
+~weak
+should | ʃəd | You {should} go. | a vogal encolhe, e a força vai para go
+should have | ˈʃʊdə | I {should have} known. | shoulda. Na escrita é should have
+you'd better | jəd ˈbɛtɚ | {You'd better} go. | o d quase some, e muita gente só ouve you better
+supposed to | səˈpoʊstə | I'm {supposed to} work today. | o d some, mas se escreve
+ought to | ˈɔtə | We {ought to} go. | oughta
+~watch
+You should to rest. => You should rest. :: Should se cola direto no verbo. No grupo, só ought leva o to.
+You should went to the doctor. => You should have gone to the doctor. :: Para o que não aconteceu, falta o have e depois o particípio.
+He should helps us. => He should help us. :: Depois de should o verbo vai puro, com qualquer pessoa.
+Do I should call him? => Should I call him? :: Should pergunta sozinho.
+You better to go now. => You'd better go now. | You had better go now. :: Falta o had escondido em you'd, e o verbo vai puro.
+I'm suppose to work today. => I'm supposed to work today. :: O d não se ouve, mas a palavra é supposed.
+~usuk
+Depois de suggest e insist, o britânico gosta de should: I suggest that he should go. O americano usa o verbo puro: I suggest that he go.
+~quiz
+? You look tired. You {should} get some rest. (advice) || O que seria certo fazer? || Conselho é should com o verbo puro.
+? I'm sorry. I should ___ you yesterday. :: have called | called | call | had called || Não aconteceu, e a pessoa se arrepende. || Should have e o particípio.
+? You ___ better slow down. There are police everywhere. :: 'd | should | must | are || O 'd aqui é de que palavra? || Had better, um aviso com consequência.
+? What time are we ___ to be there? :: supposed | suppose | should | ought || É o que ficou combinado. || Be supposed to, com d.
+? [Diga em inglês] Eu não deveria ter comido tanto. => I shouldn't have eaten so much. | I shouldn't have eaten that much. || Aconteceu o que não devia. || Shouldn't have e o particípio.
+? [Corrija] You should to try this soup. => You should try this soup. | You ought to try this soup. || Should precisa de to? || Should dispensa o to. Quem leva é ought.
+? The package ___ arrive tomorrow. That's the usual time. :: should | must to | ought | had better || É o esperado, pela lógica. || Expectativa é should. Ought precisaria de to.
+? [Faça a pergunta] We should wait for them. => Should we wait for them? || Quem é o ajudante? || Should troca de lugar com we.
+? You {shouldn't|should not} believe everything you read. (not) || O not se encosta em quem? || Shouldn't, e believe fica puro.

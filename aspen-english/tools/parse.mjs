@@ -54,7 +54,8 @@ export function parseDrawing(s) {
 const KEYED = { sound: ['use', 'words', 'line'], role: ['you', 'they', 'goal', 'twist'] };
 const HEADER = new Set(['refs', 'pt', 'goal', 'scene']);
 
-const SECTIONS = {
+/** How each kind of section reads one line into what is being built. */
+export const SECTIONS = {
   teach(u, line, fail) {
     if (line.startsWith('? ')) {
       const block = u.teach.at(-1), q = parseQuestion(line.slice(2));
@@ -129,7 +130,7 @@ const SECTIONS = {
   },
 };
 
-const EMPTY = {
+export const EMPTY = {
   covers: () => [], why: () => ({ core: [], uses: [], asks: [] }),
   teach: () => [], form: () => [], watch: () => [], usuk: () => '', say: () => [], words: () => [], think: () => [],
   talk: title => ({ title, lines: [], qs: [] }), read: title => ({ title, text: [], qs: [] }),

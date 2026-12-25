@@ -7,6 +7,8 @@ import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
 import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists } from './lists.mjs';
+import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
+import { HELPERS } from '../app/js/core/helpers.js';
 import { toEntry } from '../app/js/core/phonetics.js';
 import { bare } from '../app/js/core/markup.js';
 
@@ -65,6 +67,12 @@ for (const l of lists) for (const x of itemsOf(l)) for (const w of `${bare(x.en)
 for (const v of verbs.flatMap(g => g.verbs)) for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
 for (const t of [...places.map(p => bare(p.ex)), ...Object.values(tenses).flatMap(t => t.ex.map(e => e.en))]) for (const w of t.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, 'the guide');
 
+// The pages about be, do, have, to and the modals.
+const helpers = parseHelpers(read('helpers.txt'), 'helpers.txt');
+errors.push(...helpers.errors, ...validateHelpers(helpers, ids, HELPERS.map(x => x.key)));
+for (const w of helperWords(helpers)) say(w, 'helpers.txt');
+for (const { key, page } of HELPERS) if (!helpers.words.some(w => w.key === page)) errors.push(`helpers.txt: the bench sends "${key}" to a page that is not there: ${page}`);
+
 // In the order the learner meets them.
 const books = Object.fromEntries([...new Set(units.flatMap(u => u.refs.map(r => r.book)))].filter(k => fs.existsSync(path.join(content, 'books', `${k}.json`))).map(k => [k, JSON.parse(read(`books/${k}.json`))]));
 const { errors: wrong, loose } = checkBooks(units, books);
@@ -101,10 +109,12 @@ write('sounds.json', rows(Object.values(sounds)));
 fs.mkdirSync(path.join(out, 'lists'));
 for (const l of lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
 write('guide.json', `${JSON.stringify({ verbs, places, tenses })}\n`);
+write('helpers.json', `${JSON.stringify({ door: helpers.door, words: helpers.words })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
 write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
 write('find.json', rows([
   ...units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
+  ...helperRows(helpers),
   ...units.flatMap(u => (u.why?.asks ?? []).map((a, i) => ({ k: 'ask', at: u.id, i, t: a.q }))),
   ...units.flatMap(u => (u.why?.uses ?? []).map((x, i) => ({ k: 'use', at: u.id, i, t: x.form, s: x.when }))),
   ...units.flatMap(u => u.words.map(w => ({ k: 'word', at: u.id, t: w.w, s: w.pt }))),
@@ -116,4 +126,4 @@ write('find.json', rows([
 ]));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB, search ${kb('find.json')} KB, guide ${kb('guide.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}`);
+console.log(`${units.length} units in ${segments.length} segments, ${Object.keys(pron).length} words, ${warnings.length} repeated words; pron ${kb('pron.json')} KB, books ${kb('books.json')} KB, search ${kb('find.json')} KB, guide ${kb('guide.json')} KB, helpers ${kb('helpers.json')} KB${loose.length ? `; ${loose.length} parts of the books still in no unit` : ''}`);

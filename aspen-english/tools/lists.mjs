@@ -37,6 +37,12 @@ export function parsePlaces(text) {
   return { places, errors };
 }
 
+/** "g001-g003 b001" is four units. */
+export const unitsIn = list => list.split(' ').flatMap(r => {
+  const [a, z = a] = r.split('-');
+  return Array.from({ length: Math.max(1, z.slice(1) - a.slice(1) + 1) }, (_, i) => a[0] + String(+a.slice(1) + i).padStart(3, '0'));
+});
+
 /** "be | Be | ser e estar | g001-g003 b001". `ids` are all the units: each one has to be here once. */
 export function parseTopics(text, ids) {
   const topics = [], errors = [], seen = new Set();
@@ -44,10 +50,7 @@ export function parseTopics(text, ids) {
     const fail = m => errors.push(`topics.txt:${n} ${m}`);
     const [key, pt, about, list] = line.split(' | ').map(clean);
     if (!list) { fail('expected "key | name | about | units"'); continue; }
-    const units = list.split(' ').flatMap(r => {
-      const [a, z = a] = r.split('-');
-      return Array.from({ length: Math.max(1, z.slice(1) - a.slice(1) + 1) }, (_, i) => a[0] + String(+a.slice(1) + i).padStart(3, '0'));
-    });
+    const units = unitsIn(list);
     for (const u of units) { if (!ids.includes(u)) fail(`no unit ${u}`); else if (seen.has(u)) fail(`${u} is here twice`); seen.add(u); }
     topics.push({ key, pt, about, units });
   }

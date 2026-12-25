@@ -39,7 +39,7 @@ function* english(u) {
   if (u.test?.open) yield ['test', u.test.open];
 }
 
-function* questionText(where, q) {
+export function* questionText(where, q) {
   if (q.k === 'gap') yield [where, q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('')];
   else if (q.k === 'pick') { yield [where, q.stem]; for (const o of q.options) yield [where, o]; } else {
     if (q.stem && q.lang !== 'pt') yield [where, q.stem];
@@ -62,10 +62,12 @@ export function collectWords(u) {
   return out;
 }
 
-/** What is wrong with an English text the learner will read, or ''. The course is in American English, with the punctuation of a keyboard. */
+/** The punctuation of a keyboard, in the two languages. */
+export const markProblem = (s = '') => (FANCY.test(s) ? `use plain quotes and no dashes: "${s.slice(0, 50)}"` : '');
+/** What is wrong with an English text the learner will read, or ''. The course is in American English. */
 export function textProblem(s = '') {
   const british = BRITISH.exec(s)?.[0];
-  return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : FANCY.test(s) ? `use plain quotes and no dashes: "${s.slice(0, 50)}"` : '';
+  return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : markProblem(s);
 }
 
 /** Words that an answer shares with the text right beside its gap: "have to be" before " be to drive". */
@@ -75,6 +77,27 @@ function echoes(answer, before, after) {
   const right = typeof after === 'string' && /^ ([\w']+)/.exec(after)?.[1].toLowerCase();
   return [first === left && left, last === right && right].filter(w => w && w !== 'had' && w !== 'that');
 }
+
+/** What is wrong with a question: two options alike, an answer that is already on the screen, a gap that repeats the word beside it. */
+export function questionProblems(q) {
+  const out = [];
+  if (q.k === 'pick') {
+    if (q.options.length < 2) out.push('a choice needs two options');
+    if (new Set(q.options.map(o => o.toLowerCase())).size < q.options.length) out.push(`repeated option in "${q.stem}"`);
+  } else if (q.k === 'full' && q.lang !== 'pt' && checkAnswer(q.stem, q.answers).verdict === 'right') out.push(`answer is the same as the prompt: "${q.stem}"`);
+  else if (q.k === 'order') {
+    const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
+    if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) out.push(`pieces do not build "${q.answers[0]}"`);
+  } else if (q.k === 'gap') {
+    if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) out.push('empty gap');
+    if (q.stem.some(p => p.includes('__'))) out.push('stray blank: use {answer} or __, not both');
+    q.stem.forEach((p, i) => { if (Array.isArray(p)) for (const a of p) for (const w of echoes(a, q.stem[i - 1], q.stem[i + 1])) out.push(`the answer "${a}" repeats "${w}", which is already beside the gap`); });
+  }
+  return out;
+}
+
+/** A mistake has to be one, and the checker has to see it. */
+export const watchProblem = x => (x.wrong.includes('|') ? `one mistake at a time: "${x.wrong}"` : checkAnswer(x.wrong, x.right).verdict === 'right' ? `the checker accepts "${x.wrong}"` : '');
 
 export function validateUnit(u, { sounds }) {
   const out = [];
@@ -94,30 +117,14 @@ export function validateUnit(u, { sounds }) {
   if (u.why) checkWhy(u, bad);
   for (const c of u.covers ?? []) for (const p of c.in) if (!has(u, p)) bad(`covers "${c.pt}"`, `there is no ${p}`);
 
-  const checkQuestion = (where, q) => {
-    if (q.k === 'pick') {
-      if (q.options.length < 2) bad(where, 'a choice needs two options');
-      if (new Set(q.options.map(o => o.toLowerCase())).size < q.options.length) bad(where, `repeated option in "${q.stem}"`);
-    } else if (q.k === 'full' && q.lang !== 'pt' && checkAnswer(q.stem, q.answers).verdict === 'right') bad(where, `answer is the same as the prompt: "${q.stem}"`);
-    else if (q.k === 'order') {
-      const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
-      if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) bad(where, `pieces do not build "${q.answers[0]}"`);
-    } else if (q.k === 'gap') {
-      if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) bad(where, 'empty gap');
-      if (q.stem.some(p => p.includes('__'))) bad(where, 'stray blank: use {answer} or __, not both');
-      q.stem.forEach((p, i) => { if (Array.isArray(p)) for (const a of p) for (const w of echoes(a, q.stem[i - 1], q.stem[i + 1])) bad(where, `the answer "${a}" repeats "${w}", which is already beside the gap`); });
-    }
-  };
+  const checkQuestion = (where, q) => questionProblems(q).forEach(p => bad(where, p));
   u.teach.forEach((t, i) => t.qs.forEach(q => checkQuestion(`teach ${i + 1}`, q)));
   if (!u.teach.every(t => t.qs.length)) bad('teach', 'every idea needs a question');
   u.teach.forEach((t, i) => { const j = u.teach.findIndex(x => x.en === t.en); if (j < i) bad(`teach ${j + 1} and ${i + 1}`, 'same idea'); });
   const asked = new Set();
   u.teach.forEach((t, i) => t.qs.forEach(q => { const k = JSON.stringify(q); if (asked.has(k)) bad(`teach ${i + 1}`, 'the unit already asks one of these questions'); asked.add(k); }));
   for (const [name, qs] of [['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]]) (qs ?? []).forEach(q => checkQuestion(name, q));
-  u.watch.forEach((x, i) => {
-    if (x.wrong.includes('|')) bad(`watch ${i + 1}`, `one mistake at a time: "${x.wrong}"`);
-    else if (checkAnswer(x.wrong, x.right).verdict === 'right') bad(`watch ${i + 1}`, `the checker accepts "${x.wrong}"`);
-  });
+  u.watch.forEach((x, i) => { const problem = watchProblem(x); if (problem) bad(`watch ${i + 1}`, problem); });
   u.say.forEach((s, i) => { if (!s.target.includes('{')) bad(`say ${i + 1}`, 'no {target}'); });
   for (const w of u.words) {
     if (!POS.has(w.pos)) bad(`words ${w.w}`, `unknown class "${w.pos}"`);
@@ -133,7 +140,7 @@ export function validateUnit(u, { sounds }) {
 }
 
 /** The reasons: the idea, the uses, the "why" questions and what to ask yourself. */
-function checkWhy(u, bad) {
+export function checkWhy(u, bad) {
   const w = u.why, texts = [...w.core, w.tip, ...w.uses.flatMap(x => [x.form, x.when, x.why, x.pt]), ...w.asks.flatMap(x => [x.q, x.a])];
   if (!w.core.length) bad('why', 'needs the idea behind the unit');
   if (w.uses.length < 2) bad('why', 'needs at least 2 uses');
@@ -144,7 +151,7 @@ function checkWhy(u, bad) {
     for (const s of [x.ex, x.more]) if (s && !/\{[^}]+\}/.test(s)) bad(`why use ${i + 1}`, 'mark the form with {}');
   });
   w.asks.forEach((x, i) => { if (!x.q.endsWith('?')) bad(`why question ${i + 1}`, 'must be a question'); });
-  for (const s of texts) if (FANCY.test(s ?? '')) bad('why', `use plain quotes and no dashes: "${s.slice(0, 50)}"`);
+  for (const s of texts) { const problem = markProblem(s); if (problem) bad('why', problem); }
 }
 
 /** Places of a unit that `~covers` can point at. */

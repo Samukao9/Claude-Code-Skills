@@ -5,7 +5,9 @@ export const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 export const slug = s => plain(s).replaceAll(' ', '-');
 
 /** Units first, then what is inside them, when two rows match equally well. */
-const ORDER = ['unit', 'tense', 'ask', 'use', 'verb', 'list', 'word', 'sound', 'place'];
+const ORDER = ['unit', 'aux', 'tense', 'ask', 'auxq', 'use', 'verb', 'list', 'word', 'sound', 'place'];
+/** Who types "went" is after the verb, and who types "do" or "have to" is after the page of that helper, wherever else the words appear. */
+const WHOLE = { aux: 8, verb: 2 };
 
 const ready = new WeakMap();
 const textOf = row => {
@@ -36,8 +38,8 @@ export function search(rows, query, limit = 40) {
       if (!s) { score = 0; break; }
       score += s;
     }
-    // Who types "went" is after the verb, wherever else the word appears.
-    if (score && row.k === 'verb' && title.split(' ').includes(asked)) score += 2;
+    // The door of the helpers has no form of its own: it answers for all its names.
+    if (score && WHOLE[row.k] && ` ${row.at ? title : `${title} ${more}`} `.includes(` ${asked} `)) score += WHOLE[row.k];
     if (score) out.push([score, row]);
   }
   return out.sort((a, b) => b[0] - a[0] || ORDER.indexOf(a[1].k) - ORDER.indexOf(b[1].k)).slice(0, limit).map(x => x[1]);
