@@ -64,6 +64,8 @@ button { font: inherit; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
 .en { font-family: var(--en); line-height: 1.5; }
+/* The serif has a lower x than the sans around it, 0.465 against 0.525. A little larger, it reads at the same size and leaves the lines where they are. */
+.amid { font-family: var(--en); font-size: 1.1em; line-height: 1; }
 .ipa { font-family: var(--en); color: var(--muted); white-space: nowrap; }
 .muted { color: var(--muted); }
 .small { font-size: .9375rem; }

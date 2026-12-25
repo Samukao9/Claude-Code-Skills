@@ -11,8 +11,12 @@ import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
 
-/** An explanation in Portuguese with its English set apart: the letter of the English, and its language for who listens to the page. */
-export const mixed = text => (text ? tonguesIn(text).map(p => (Array.isArray(p) ? en(p[0]) : p)) : text);
+/** An explanation in Portuguese with its English set apart: the letter of the English, and its language for who listens to the page.
+ *  It is always one piece, so that a row or a grid around it does not take the sentence apart, and its class is not the one of a line in English. */
+export function mixed(text) {
+  const parts = text ? tonguesIn(text).map(p => (Array.isArray(p) ? h('span', { class: 'amid', lang: 'en' }, p[0]) : p)) : [];
+  return parts.length > 1 ? h('span', {}, parts) : parts[0] ?? text;
+}
 
 /** Text with **no** markup inside, as lines for the voice. */
 const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]) => ({ who, text })));

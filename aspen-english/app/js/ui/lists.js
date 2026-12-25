@@ -31,7 +31,7 @@ function listPage(app, actions, { key, name, lead }, item) {
     const lessons = part('Nas aulas', h('ul', { class: 'units ways' }, list.units.map(id => unitLink(app, id))));
     const drill = (title, groups) => actions.practise(title, round => listDrill(list, groups, app.store.get().mem, round));
     const row = x => h('tr', { id: `item-${slug(bare(x.en))}`, data: { find: plain([x.en, x.pt, x.ex, x.tr].join(' ')) } }, h('th', { scope: 'row' }, hearRow(bare(unclued(x.ex ?? x.en)))),
-      h('td', {}, h('span', { class: 'en listed', lang: 'en' }, lit(x.en)), h('span', { class: 'pt' }, x.pt), isFirm(mem, key, bare(x.en)) && h('span', { class: 'tag solid small' }, icon('check'), 'firme')),
+      h('td', {}, h('span', { class: 'en listed', lang: 'en' }, lit(x.en)), h('span', { class: 'pt' }, mixed(x.pt)), isFirm(mem, key, bare(x.en)) && h('span', { class: 'tag solid small' }, icon('check'), 'firme')),
       h('td', {}, x.ex && [formed(unclued(x.ex)), h('p', { class: 'muted small' }, x.tr)]));
     const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), words: g.items.map(x => bare(x.en).split(',')[0]), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
       table: h('table', { class: 'verbs listing' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Item', 'Na frase'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.items.map(row))) }));

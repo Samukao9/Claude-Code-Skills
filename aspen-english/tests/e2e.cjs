@@ -47,6 +47,20 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
   window.claude = { use: async name => kinds[name] ?? null };
 };
 
+/** An asterisk on the screen is a mark that some page forgot to draw. Every page of every case is watched, and one is an error of the run. */
+const STRAY = () => {
+  const said = new Set();
+  const see = (text, where) => { if (/\*/.test(text ?? '') && !said.has(text)) { said.add(text); console.error(`an asterisk in ${where}: ${text.slice(0, 140)}`); } };
+  const look = node => {
+    if (node.nodeType === 3 && !node.parentElement?.closest('textarea, script, style')) see(node.data, node.parentElement?.className || node.parentElement?.tagName);
+    if (node.nodeType !== 1) return;
+    for (const a of ['aria-label', 'title', 'placeholder', 'alt']) see(node.getAttribute(a), a);
+    node.childNodes.forEach(look);
+  };
+  new MutationObserver(all => { for (const m of all) (m.type === 'childList' ? [...m.addedNodes] : [m.target]).forEach(look); })
+    .observe(document, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'title', 'placeholder', 'alt'] });
+};
+
 /** Every kind of page of the guide. */
 const GUIDE = ['guia', 'guia/auxiliares', 'guia/auxiliares/do', 'guia/auxiliares/to', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/livre', 'guia/palavras', 'guia/livros'];
 
@@ -58,6 +72,7 @@ async function run() {
     const context = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: 'reduce', hasTouch: touch });
     if (PDFJS) await context.route('https://cdnjs.cloudflare.com/**', r => r.fulfill({ path: path.join(PDFJS, r.request().url().split('/').pop()), contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' } }));
     await context.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+    await context.addInitScript(STRAY);
     if (claude) await context.addInitScript(FAKE, { docs: {}, reply: {}, ...claude });
     if (storage) await context.addInitScript(s => { for (const [k, v] of Object.entries(s)) if (!localStorage.getItem(k)) localStorage.setItem(k, v); }, storage);
     const page = await context.newPage();
@@ -1361,6 +1376,45 @@ async function run() {
         if (k !== 'azar') assert.deepEqual(seen[1], [], name);
       }
     },
+    async 'the English inside an explanation has the letter of the English, and says its language'() {
+      const page = await screen(), wrong = [];
+      /** The pieces in English of the smallest box that holds this text. */
+      const pieces = async (where, text, expected) => {
+        await page.waitForFunction(t => document.body.innerText.includes(t), text).catch(() => {});
+        const got = await page.evaluate(t => {
+          let box = document.querySelector('.dialog[open]') ?? document.body;
+          if (!box.textContent.includes(t)) return 'not on the page';
+          for (let next; (next = [...box.children].find(x => x.textContent.includes(t)));) box = next;
+          return [...box.querySelectorAll('.amid')].map(x => `${x.textContent}${x.lang === 'en' && /^"?Gentium/.test(getComputedStyle(x).fontFamily) ? '' : ' (not set apart)'}`);
+        }, text);
+        if (JSON.stringify(got) !== JSON.stringify(expected)) wrong.push([where, got]);
+      };
+      const open = label => page.locator('details:not([open]) > summary', { hasText: label }).first().click();
+      await page.go('aula');
+      await pieces('reasons', 'Funciona como um sinal de igual', ['Be', 'Rafael = cold, I = from Recife']);
+      await pieces('a doubt', 'e não I have hunger?', ["I'm hungry", 'I have hunger']);
+      await pastRoot(page);
+      await open('Em português');
+      await pieces('a note', 'usam o mesmo verbo', ["I'm Brazilian", "I'm tired"]);
+      await page.go('guia/gramatica/g001');
+      await pieces('a unit of the guide', 'Funciona como um sinal de igual', ['Be', 'Rafael = cold, I = from Recife']);
+      await page.go('guia/auxiliares/do');
+      await pieces('an auxiliary', 'não tem tradução?', ['do']);
+      await page.go('guia/verbos');
+      await pieces('a family of verbs', 'O verbo já terminava em', ['t', 'd', 't', 'd', 'I put it here yesterday']);
+      await page.go('guia/tempos/present-perfect');
+      await pieces('a tense', 'quer dizer "ter"', ['Have', 'I have finished', 'have']);
+      await page.go('guia/sons/th-voiced');
+      await pieces('a sound', 'com voz (', ['TH', 'this, brother']);
+      await page.go('guia/listas/britanico');
+      await pieces('a group of a list', 'guarda formas antigas', ['gotten']);
+      await page.locator('.family-name', { hasText: 'Gramática' }).click();
+      await pieces('a translation of a list', 'novidade recente', ['Have you eaten yet?']);
+      await page.keyboard.press('/');
+      await page.locator('.dialog input').fill('hunger');
+      await pieces('the search', 'e não I have hunger?', ["I'm hungry", 'I have hunger']);
+      assert.deepEqual(wrong, []);
+    },
     async 'every screen fits from 360 to 1440 wide, in both themes, and every control has a name'() {
       const seen = [];
       await Promise.all([[360, 740], [768, 1024], [1440, 900]].map(async ([width, height], i) => {
@@ -1371,6 +1425,8 @@ async function run() {
           const bad = await page.evaluate(() => {
             const out = [];
             if (document.documentElement.scrollWidth > innerWidth) out.push(`overflow ${document.documentElement.scrollWidth}`);
+            // Beside loose text, a word set apart would be a column or a row of its own.
+            for (const x of document.querySelectorAll('.amid')) if (getComputedStyle(x).display !== 'inline' && x.parentElement.textContent !== x.textContent) out.push(`split: ${x.parentElement.textContent.slice(0, 60)}`);
             for (const el of document.querySelectorAll('a[href], button, input, textarea, select, summary')) {
               const box = el.getBoundingClientRect();
               if (!box.width || el.closest('[aria-hidden=true]') || el.getAttribute('aria-hidden') === 'true') continue;

@@ -42,6 +42,7 @@
 .runblock .count { color: var(--muted); font-variant-numeric: tabular-nums; }
 .runblock .about { flex: 1 1 100%; max-width: 72ch; }
 .groves { display: grid; gap: 32px 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.groves:has(> .seg) { row-gap: 0; } /* folds alone are rows of one list */
 .grove { display: grid; position: relative; } .grove > .trail, .grove > .dot, .saplings { display: none; }
 .grove .band { position: relative; border-radius: 16px 16px 0 0; overflow: hidden; background: linear-gradient(var(--sky-a), var(--sky-b) 78%); }
 .grove svg.wood-line { display: block; width: 100%; height: auto; }

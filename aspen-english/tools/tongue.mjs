@@ -5,14 +5,16 @@
 const list = s => new Set(s.trim().split(/\s+/));
 const LISTS = { pt: 'pt', en: 'en', encostada: 'beside', cercada: 'inside', listada: 'listed' };
 
-/** @returns {{pt: Set, en: Set, beside: Set, inside: Set, listed: Set, errors: string[]}} */
+/** @returns {{pt: Set, en: Set, beside: Set, inside: Set, listed: Set, stretches: string[], errors: string[]}} */
 export function parseTongues(text) {
-  const out = { pt: new Set(), en: new Set(), beside: new Set(), inside: new Set(), listed: new Set(), errors: [] }, seen = new Set();
+  const out = { pt: new Set(), en: new Set(), beside: new Set(), inside: new Set(), listed: new Set(), stretches: [], errors: [] }, seen = new Set();
   text.split('\n').forEach((line, n) => {
     if (!line.trim() || line.startsWith('#')) return;
     const [, name, words] = line.match(/^(\S+?):\s*(.*)$/) ?? [, line.trim(), ''];
-    if (!LISTS[name]) { out.errors.push(`tongues.txt:${n + 1}: unknown list "${name}"`); return; }
-    for (const w of list(words)) { if (seen.has(w)) out.errors.push(`tongues.txt:${n + 1}: "${w}" is already in the list`); seen.add(w); out[LISTS[name]].add(w); }
+    if (name !== 'trecho' && !LISTS[name]) { out.errors.push(`tongues.txt:${n + 1}: unknown list "${name}"`); return; }
+    const found = name === 'trecho' ? words.split('|').map(x => x.trim()) : [...list(words)], known = name === 'trecho' ? new Set(out.stretches) : seen;
+    for (const w of found) { if (known.has(w)) out.errors.push(`tongues.txt:${n + 1}: "${w}" is already in the list`); known.add(w); }
+    if (name === 'trecho') out.stretches.push(...found); else for (const w of found) out[LISTS[name]].add(w);
   });
   return out;
 }
@@ -102,9 +104,13 @@ const key = w => w.toLowerCase().replace(/’/g, "'").replace(/[^\p{L}\d'-]/gu, 
 const TOGETHER = /^(?: |, |; | ?\/ ?| ?\.\.\. ?|‿)$/;
 
 /** @param {{isEnglish: (word: string) => boolean}} dictionary whether a word, in lower case, is English; the rest comes from parseTongues */
-export function marker({ isEnglish, pt, en, beside, inside, listed }) {
+export function marker({ isEnglish, pt, en, beside, inside, listed, stretches = [] }) {
+  // One word alone is a stretch only when it is the whole text. Anywhere else it would be a word of the lists.
+  const whole = new Set(stretches), longer = new Set(stretches.filter(s => /[^\p{L}]/u.test(s))), escaped = s => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+  const token = longer.size ? new RegExp(`(?<![\\p{L}\\d*])(?:${[...longer].map(escaped).join('|')})(?![\\p{L}\\d])|${TOKEN.source}`, 'gu') : TOKEN;
   const kindOf = w => {
     const k = key(w);
+    if (longer.has(w)) return 'pt';
     if (w[0] === '*' || w[0] === '/' || w.at(-1) === '-' || w.at(-1) === '.') return 'en';
     if (/^\d/.test(w)) return /\p{L}/u.test(w) && !FIGURE.test(w) ? 'en' : 'number';
     if (w[0] === '-') return ENDINGS.has(w.toLowerCase()) ? 'pt' : 'en';
@@ -145,10 +151,10 @@ export function marker({ isEnglish, pt, en, beside, inside, listed }) {
   };
 
   return text => {
-    if (!text) return text;
+    if (!text || whole.has(text)) return text;
     const words = [];
     let at = 0;
-    for (const m of text.matchAll(TOKEN)) { const w = m[0]; words.push({ w, k: key(w), kind: kindOf(w), gap: text.slice(at, m.index), at: m.index, end: m.index + w.length, tail: '' }); at = m.index + w.length; }
+    for (const m of text.matchAll(token)) { const w = m[0]; words.push({ w, k: key(w), kind: kindOf(w), gap: text.slice(at, m.index), at: m.index, end: m.index + w.length, tail: '' }); at = m.index + w.length; }
     if (!words.length) return text;
     words.at(-1).tail = text.slice(at);
     for (const x of words) x.en = x.kind === 'en';
@@ -196,7 +202,7 @@ export function setApart(mark) {
     }),
     tense: t => ({ ...only(t, ['pt', 'when', 'why']), draw: drawn(t.draw) }),
     family: g => only(g, ['name', 'why']),
-    list: l => ({ ...only(l, ['name', 'lead']), groups: l.groups.map(g => only(g, ['name', 'why'])) }),
+    list: l => ({ ...only(l, ['name', 'lead']), groups: l.groups.map(g => ({ ...only(g, ['name', 'why']), items: some(g.items, x => only(x, ['pt'])) })) }),
     sound: s => only(s, ['name', 'mouth', 'trap']),
     topic: t => only(t, ['pt', 'about']),
     segment: x => only(x, ['pt']),

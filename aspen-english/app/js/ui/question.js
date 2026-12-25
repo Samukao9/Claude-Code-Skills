@@ -230,7 +230,7 @@ export function question(a, env, { practice = false } = {}) {
       at.status === 'revealed' && q.k !== 'pick' && !a.ctx.table && fixList([['Seu texto', miss && q.k === 'full' ? marked(own, last.target, 'a') : ''], ['Resposta', solution]]),
       a.ctx.table && at.status === 'revealed' && h('p', {}, 'A resposta de cada lacuna está embaixo dela.'),
       other && fixList([['Também se diz', solution]]),
-      a.ctx.item && h('p', {}, en(a.ctx.item.en, 'strong'), `: ${a.ctx.item.pt}${/[.?!]$/.test(a.ctx.item.pt) ? '' : '.'}`),
+      a.ctx.item && h('p', {}, en(a.ctx.item.en, 'strong'), mixed(`: ${a.ctx.item.pt}${/[.?!]\*?$/.test(a.ctx.item.pt) ? '' : '.'}`)),
       whyNode(why),
       a.say && !noVoice() && h('div', { class: 'row' }, hear(a.say, { label: 'Ouvir a frase' })),
       a.say && speechNotes(a.say),

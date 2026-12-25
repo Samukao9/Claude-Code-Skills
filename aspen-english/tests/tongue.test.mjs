@@ -93,7 +93,7 @@ test('a word written the way it sounds, and one that no dictionary has, are Engl
 
 test('the file of shared words refuses a line it does not know', () => {
   assert.deepEqual(errors, []);
-  assert.deepEqual(parseTongues('pt: e com\noutra: x\npt: com').errors, ['tongues.txt:2: unknown list "outra"', 'tongues.txt:3: "com" is already in the list']);
+  assert.deepEqual(parseTongues('pt: e com\noutra: x\npt: com\ntrecho: a com | b\ntrecho: b').errors, ['tongues.txt:2: unknown list "outra"', 'tongues.txt:3: "com" is already in the list', 'tongues.txt:5: "b" is already in the list']);
 });
 
 test('Portuguese stays Portuguese, quoted or not', () => {
@@ -103,6 +103,14 @@ test('Portuguese stays Portuguese, quoted or not', () => {
     'Se a resposta for outra, me diga.',
     'Um dado normal no singular.',
   );
+});
+
+test('a stretch that the file names stays Portuguese, and one word alone counts only when it is the whole text', () => {
+  const { errors, stretches } = parseTongues('trecho: home; | fazer home call | eu, me, mim | um time | timer\n');
+  assert.deepEqual(errors, []);
+  const mark = marker({ isEnglish: w => EN.has(w) || ['home', 'timer'].includes(w), ...words, stretches });
+  const same = (...lines) => { for (const s of lines) assert.equal(mark(s.replace(/\*/g, '')), s); };
+  same('home; *home* é a casa', 'fazer home call; *a home call* é outra coisa', 'eu, me, mim', '*call me* e *me*', 'em um time bom', 'um *timer*', 'timer');
 });
 
 test('what the writer marked stays as it is, and the rest is still found', () => {
@@ -122,7 +130,7 @@ test('the build marks what a page explains, and leaves alone what is said, typed
   assert.deepEqual(at.unit(unit), { ...unit, pt: 'o *be*', why: told, teach: [{ en: 'Use be.', pt: 'Use *be*.', qs: [{ ...q, ...marks }] }], talk: { ...unit.talk, qs: [{ ...q, ...marks }] }, read: { ...unit.read, qs: [{ ...q, ...marks }] }, test: { qs: [{ ...q, ...marks }], open: 'Use be.' },
     watch: [{ wrong: 'I is.', right: ['I am.'], why: 'Com *I* vai *am*.' }], words: [{ w: 'be', pt: 'ser do be', more: 'vem de *being*' }], covers: [{ pt: 'o *be*', at: ['x 1A'], in: ['t1'] }] });
   assert.deepEqual(at.unit({ ...unit, why: undefined, covers: undefined }).covers, undefined, 'a unit without the two parts stays without them');
-  assert.deepEqual(at.list({ key: 'k', name: 'Com be', lead: 'O be.', groups: [{ name: 'Só be', why: 'O be.', items: [{ en: 'be', pt: 'ser', ex: 'I {am}.', tr: 'Eu sou.' }] }] }), { key: 'k', name: 'Com *be*', lead: 'O *be*.', groups: [{ name: 'Só *be*', why: 'O *be*.', items: [{ en: 'be', pt: 'ser', ex: 'I {am}.', tr: 'Eu sou.' }] }] });
+  assert.deepEqual(at.list({ key: 'k', name: 'Com be', lead: 'O be.', groups: [{ name: 'Só be', why: 'O be.', items: [{ en: 'be', pt: 'ser; o be', ex: 'I {am}.', tr: 'Eu sou do be.' }] }] }), { key: 'k', name: 'Com *be*', lead: 'O *be*.', groups: [{ name: 'Só *be*', why: 'O *be*.', items: [{ en: 'be', pt: 'ser; o *be*', ex: 'I {am}.', tr: 'Eu sou do be.' }] }] });
 });
 
 test('the page takes the marks apart, and what is copied goes without them', () => {

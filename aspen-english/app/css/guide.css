@@ -51,7 +51,8 @@ tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, 
 .shelf-rows { display: grid; }
 .shelf-rows li { display: grid; grid-template-columns: max-content 1fr; gap: 0 16px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--line); }
 .shelf-rows li > .linkish { padding: 9px 0; min-width: 3.25rem; text-align: left; } .shelf-rows a { text-underline-offset: 4px; text-decoration-color: var(--edge); }
-.shelf-rows li > span:first-child { grid-column: 1; } .shelf-rows li:has(> .row) { grid-template-columns: 1fr auto; } .shelf-rows .row { gap: 0 16px; justify-content: flex-end; }
+.shelf-rows li > span:first-child { grid-column: 1; } .shelf-rows li:has(> .row) { grid-template-columns: 1fr auto; padding-block: 6px; } .shelf-rows .row { gap: 0 16px; justify-content: flex-end; }
+@media (max-width: 560px) { .shelf-rows li:has(> .row) { grid-template-columns: 1fr; padding-block: 11px 1px; line-height: 1.4; } .shelf-rows .row { justify-content: flex-start; } }
 
 /* tenses */
 .bench { display: grid; grid-template-columns: auto auto 1fr; gap: 14px 20px; align-items: end; }

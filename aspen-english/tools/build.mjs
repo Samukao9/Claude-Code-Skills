@@ -99,7 +99,7 @@ if (noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(
 // and no translation of the course uses it.
 const { errors: e6, ...tongues } = parseTongues(read('tongues.txt'));
 errors.push(...e6);
-const portuguese = new Set(units.flatMap(u => [...u.say.map(s => s.pt), ...(u.why?.uses ?? []).map(x => x.pt), ...u.words.map(w => w.pt)]).flatMap(s => s?.toLowerCase().match(/\p{L}+(?:-\p{L}+)*/gu) ?? []));
+const portuguese = new Set([...units.flatMap(u => [...u.say.map(s => s.pt), ...(u.why?.uses ?? []).map(x => x.pt), ...u.words.map(w => w.pt)]), ...lists.flatMap(l => itemsOf(l).map(x => x.tr))].flatMap(s => s?.toLowerCase().match(/\p{L}+(?:-\p{L}+)*/gu) ?? []));
 const isEnglish = w => !!pron[w] || (w in dictionary && !portuguese.has(w));
 const told = setApart(marker({ isEnglish, ...tongues }));
 // A mark written by hand is only for a text that the pages draw with it.
@@ -148,7 +148,7 @@ write('find.json', rows([
   ...Object.entries(set.tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
   ...Object.values(set.sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
   ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
-  ...lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
+  ...set.lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
   ...free.scenes.map(x => ({ k: 'free', at: x.key, t: x.name, s: x.about })),
 ]));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
