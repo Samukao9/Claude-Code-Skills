@@ -70,7 +70,9 @@ Pronto quando um teste no navegador percorre as 13 etapas dessa unidade, fecha a
 
 Defina o sistema visual com `ui-ux-pro-max` e dê identidade a ele com `frontend-design`. A tela inicial mostra onde estou no curso e tem um botão principal, Continuar. Um botão sempre à vista troca o modo claro pelo escuro.
 
-Pronto quando toda tela funciona de 360 a 1440 px, no claro e no escuro, só com o teclado, o axe não aponta nenhuma violação e, numa janela de 610 px de altura, cada atividade nova começa logo abaixo da barra do topo.
+Eu uso o app no iPhone, dentro do aplicativo do Claude. Ali a página tem 390 por 749 px e vai até a borda de baixo. Olhe cada tela nesse tamanho num motor da família do Safari, como o WebKitGTK, e não só no Chromium.
+
+Pronto quando toda tela funciona de 360 a 1440 px, no claro e no escuro, só com o teclado, o axe não aponta nenhuma violação, você olhou uma imagem de cada tela no motor do Safari e, numa janela de 610 px de altura, cada atividade nova começa logo abaixo da barra do topo.
 
 ### 6. Conteúdo
 
@@ -82,9 +84,20 @@ Pronto quando todas essas unidades existem e passam no validador, cada seção d
 
 ### 7. Guia e sondagem
 
-Reúna num guia o que serve para consultar fora da ordem da aula: as raízes por assunto, os tempos verbais com a frase que se monta na tela, os verbos irregulares em famílias, as listas de referência dos livros em grupos com a mesma razão, os sons, as preposições desenhadas, as conversas e o vocabulário. Cada parte tem treino. A sondagem pergunta por assunto, sem pista, mostra o que já uso e aponta a primeira unidade que vale estudar.
+Reúna num guia o que serve para consultar fora da ordem da aula. Cada parte tem treino:
 
-Pronto quando a busca acha uma dúvida em português ("por que are"), uma palavra, um verbo e um item de lista, e quando treinar ou sondar não muda o ponto da aula nem as unidades encerradas.
+- as raízes por assunto
+- be, do, have, to, will, would, can, could, may, must e should, com uma página para cada palavra e uma bancada em que eu escolho a pessoa, o verbo, o ajudante e a forma, e vejo as peças trocarem de lugar com a frase em português embaixo
+- os tempos verbais, com a frase que se monta na tela
+- os verbos irregulares em famílias
+- as listas de referência dos livros e as do brasileiro: falsos amigos, uma palavra em português que são várias em inglês, números, datas e medidas. Cada grupo de itens tem a mesma razão
+- os sons, as preposições desenhadas, as conversas e o vocabulário
+
+A prática livre fica no guia: converso sobre qualquer assunto, trago um texto meu para corrigir e tento em inglês uma ideia que tenho em português.
+
+A sondagem pergunta por assunto, sem pista, mostra o que já uso e aponta a primeira unidade que vale estudar.
+
+Pronto quando a busca acha uma dúvida em português ("por que are"), uma palavra, um verbo, um ajudante e um item de lista, a bancada monta a frase certa em todas as combinações, e treinar, conversar ou sondar não muda o ponto da aula nem as unidades encerradas.
 
 ### 8. Verificar
 
@@ -209,7 +222,7 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - A revisão volta por necessidade, contada em atividades feitas. Nenhuma data entra na conta.
 - IPA e sílaba tônica saem do CMUdict no build.
 - O app e a professora se chamam Aspen: é cidade de esqui, nome de gente nos Estados Unidos e a árvore dourada das montanhas, em que um bosque inteiro nasce de uma raiz só.
-- O visual é uma estação de esqui no começo da neve. O curso é um mapa de pistas, verde para A1 e A2, azul para B1 e B2, diamante preto para C1 e diamante duplo para C2, e cada unidade é um aspen que fica dourado quando é encerrada.
+- O visual é uma estação de esqui no começo da neve. O curso é um mapa de pistas, verde para A1 e A2, azul para B1 e B2, diamante preto para C1 e diamante duplo para C2, e cada unidade é um aspen que fica dourado quando é encerrada. Cada etapa da aula e cada página do guia tem um lugar próprio nessa montanha.
 - As chaves de armazenamento começam com `teresa:`, o nome da primeira versão, para o progresso salvo continuar abrindo.
 
 ## Armadilhas conhecidas
@@ -222,6 +235,18 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - Os recursos da página do artifact (`claude.use`) podem demorar ou não existir. Toda espera tem limite, e o app segue sem o recurso.
 - No celular, a voz pode ficar parada até eu tocar num botão de som que a plataforma desenha no canto da tela. Me avise quando isso acontecer.
 - O Claude só fala com o microfone fechado, e a voz que eu paro só volta com um toque meu. A voz do navegador entra quando a do Claude falha, nunca por cima da minha pausa.
+- Conferir com uma lacuna vazia não é tentativa: diga qual falta e deixe a pista onde estava. No TESTE, nenhuma cor, letra ou pista aparece antes do fim.
+- Esquecer o apóstrofo de uma contração ou juntar duas palavras é descuido de escrita: aceite e mostre a forma certa. Its e it's, were e we're são palavras diferentes, e a troca é erro.
+- O inglês citado no meio da explicação em português se perde: "a" e "do" existem nas duas línguas. Dê a ele outra letra e o idioma declarado.
+- A dica em português de um item de lista fica fora da frase em inglês, ou a voz inglesa lê as duas.
+- O Claude responde com marcas de Markdown. Desenhe as marcas em vez de mostrar os asteriscos.
+- Numa conversa pelo celular, a resposta nova aparece pelo começo dela, com o campo de resposta ainda à vista.
+- Uma tabela de formas é mais larga que o celular. Vire cada linha um bloco, com o nome da coluna ao lado da forma.
+- O livro guardado no aparelho demora a abrir. Diga que ele está abrindo, em vez de pedir o arquivo outra vez.
+- O navegador pode recusar o leitor de PDF em segundo plano só depois de ele começar. Espere o primeiro sinal dele e, sem sinal, rode o leitor na própria página.
+- O Safari em janela privada recusa guardar arquivos. Guarde os bytes em partes, e avise quando nada puder ser guardado.
+- `viewport-fit=cover` põe a página por baixo da barra do aplicativo do Claude. Deixe de fora.
+- Voltar cai no mesmo ponto da página de onde eu saí, com os grupos que eu tinha aberto.
 - Recusar uma permissão ou um arquivo é uma resposta minha. O app aceita, diz o que muda e segue.
 - No aparelho novo, espere o banco antes de abrir a primeira aula, ou ela começa do zero por cima do progresso.
 - A resposta do Claude que chega depois da troca de atividade é descartada, e só um pedido fica aberto por vez.

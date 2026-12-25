@@ -64,7 +64,7 @@ const BOX = '-16 -46 32 48';
 export function symbols() {
   const sym = (id, kids) => s('symbol', { id, viewBox: BOX, overflow: 'visible' }, kids);
   return s('svg', { class: 'symbols', width: 0, height: 0, 'aria-hidden': 'true' },
-    s('defs', {}, s('radialGradient', { id: 'sun-glow' }, s('stop', { offset: '0.1', class: 'sun-in' }), s('stop', { offset: '0.4', class: 'sun-mid' }), s('stop', { offset: '1', class: 'sun-out' })), s('marker', { id: 'tip', viewBox: '0 0 8 8', refX: 5, refY: 4, markerWidth: 5, markerHeight: 5, orient: 'auto' }, s('path', { class: 'tip-head', d: 'M0 0 8 4 0 8z' }))),
+    s('defs', {}, s('radialGradient', { id: 'sun-glow' }, s('stop', { offset: '0.1', class: 'sun-in' }), s('stop', { offset: '0.4', class: 'sun-mid' }), s('stop', { offset: '1', class: 'sun-out' })), ['snow', 'shade', 'stone', 'stone-dark'].map(k => s('linearGradient', { id: `hill-${k}`, x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0.62, class: `hill-${k}` }), s('stop', { offset: 0.97, class: 'hill-foot' }))), s('marker', { id: 'tip', viewBox: '0 0 8 8', refX: 5, refY: 4, markerWidth: 5, markerHeight: 5, orient: 'auto' }, s('path', { class: 'tip-head', d: 'M0 0 8 4 0 8z' }))),
     ['gold', 'part', 'bare'].flatMap(k => [0, 1, 2].map(v => sym(`t-${k}-${v}`, aspen(k, v)))),
     [0, 1, 2].map(v => sym(`t-pine-${v}`, pine(v))),
     Object.entries(SMALL).map(([k, make]) => sym(`t-${k}-s`, make())));

@@ -7,23 +7,31 @@ const CHUNK = 262144;
 const docs = new Map(), listeners = new Set();
 /** Open books that this browser could not keep: they last for this visit. */
 const brief = new Set();
+/** Books kept on this device that are not open yet: `coming` while they open, `stuck` when the reader did not load. */
+const away = new Map();
 let library = null;
 
 export const onBooks = fn => { listeners.add(fn); return () => listeners.delete(fn); };
 const tell = () => listeners.forEach(fn => fn());
 export const isOpen = key => docs.has(key);
 export const isKept = key => docs.has(key) && !brief.has(key);
+/** @returns {'none' | 'coming' | 'stuck' | 'open'} */
+export const stateOf = key => (docs.has(key) ? 'open' : away.get(key) ?? 'none');
 
 const script = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no({ code: 'no_reader' }); document.head.append(s); });
+
+/** A worker that has said it is ready. One that a page refuses may fail at once or only tell it later. */
+const background = () => new Promise((ok, no) => {
+  const worker = new Worker(URL.createObjectURL(new Blob([`importScripts(${JSON.stringify(`${CDN}pdf.worker.min.js`)});`], { type: 'text/javascript' })));
+  worker.addEventListener('message', () => ok(worker), { once: true });
+  worker.addEventListener('error', no, { once: true });
+});
 
 function loadLibrary() {
   library ??= (async () => {
     await script(`${CDN}pdf.min.js`);
     const lib = globalThis.pdfjsLib;
-    try {
-      const url = URL.createObjectURL(new Blob([`importScripts(${JSON.stringify(`${CDN}pdf.worker.min.js`)});`], { type: 'text/javascript' }));
-      lib.GlobalWorkerOptions.workerPort = new Worker(url);
-    } catch { await script(`${CDN}pdf.worker.min.js`); }
+    try { lib.GlobalWorkerOptions.workerPort = await background(); } catch { await script(`${CDN}pdf.worker.min.js`); }
     return lib;
   })();
   library.catch(() => { library = null; });
@@ -38,15 +46,17 @@ async function read(file) {
   return lib.getDocument({ range: transport, length: file.size, rangeChunkSize: CHUNK, disableAutoFetch: true, disableStream: true, isEvalSupported: false }).promise;
 }
 
-/** Opens a PDF and finds out which book it is by its number of pages. `kept` tells, a moment later, whether it will open by itself next time. */
+/** Opens a PDF and finds out which book it is by its number of pages. `kept` tells, a moment later, whether it will open by itself next time. `keep` is false for one that comes from this device. */
 export async function openFile(file, { keep = true } = {}) {
   let doc;
   try { doc = await read(file); } catch (e) { throw e?.code ? e : { code: 'not_pdf' }; }
   const books = await loadBooks();
   const key = Object.keys(books).find(k => books[k].pages === doc.numPages);
   if (!key) { const pages = doc.numPages; doc.destroy(); throw { code: 'unknown', pages }; }
+  if (!keep && !away.has(key)) { doc.destroy(); return null; } // taken away, or opened by hand, on the way here
   docs.get(key)?.destroy();
   docs.set(key, doc);
+  away.delete(key);
   brief.delete(key);
   const kept = keep ? keepFile(key, file).then(ok => { if (!ok && docs.get(key) === doc) { brief.add(key); tell(); } return ok; }) : Promise.resolve(true);
   tell();
@@ -59,16 +69,23 @@ export function explainBook(e, books) {
   return 'O leitor de PDF não carregou. Verifique a conexão e tente de novo.';
 }
 
-/** Opens what earlier visits left on this device. */
+/** Opens what earlier visits left on this device, all at once: the book on screen does not wait for the others. */
 export async function restoreBooks() {
-  for (const key of await keptKeys()) {
-    const file = !docs.has(key) && await keptFile(key);
-    if (file) await openFile(file, { keep: false }).catch(() => {});
-  }
+  const keys = (await keptKeys()).filter(key => !docs.has(key));
+  for (const key of keys) away.set(key, 'coming');
+  if (keys.length) tell();
+  await Promise.all(keys.map(async key => {
+    try { await openFile(await keptFile(key), { keep: false }); } catch (e) {
+      if (!away.has(key)) return;
+      if (e?.code === 'no_reader') away.set(key, 'stuck'); else away.delete(key);
+      tell();
+    }
+  }));
 }
 export async function closeBook(key) {
   docs.get(key)?.destroy();
   docs.delete(key);
+  away.delete(key);
   brief.delete(key);
   tell();
   await dropFile(key);

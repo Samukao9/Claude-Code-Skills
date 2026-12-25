@@ -84,6 +84,15 @@ async function run() {
     return page;
   };
 
+  /** A PDF with that many pages, which is how the app knows which book it is. */
+  const pdfOf = async pages => {
+    const context = await browser.newContext(), paper = await context.newPage();
+    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`);
+    const buffer = await paper.pdf();
+    await context.close();
+    return { name: 'book.pdf', mimeType: 'application/pdf', buffer };
+  };
+
   /** The activity on screen, with its answer, built by the app's own code. */
   const current = page => page.evaluate(async () => {
     const [{ buildStep, optionsOf }, { solutionOf }, { STEPS }, data] = await Promise.all(['core/steps', 'core/attempt', 'core/plan', 'data'].map(m => import(`/js/${m}.js`)));
@@ -1474,18 +1483,17 @@ async function run() {
     assert.equal(await page.locator('.act-head h2').textContent(), label);
   }
   if (PDFJS) cases['a file that is not the book of the unit is explained where it was chosen, and the right one opens after it'] = async () => {
-    const page = await screen(), paper = await (await browser.newContext()).newPage();
-    const pdf = async pages => { await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`); return { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() }; };
+    const page = await screen();
     await page.go('aula');
     await toStep(page, 'PDF Exercises');
     const choose = file => page.locator('input[type=file]').setInputFiles(file), told = text => page.locator('.drop [role=status]', { hasText: text }).waitFor();
-    await choose(await pdf(1));
+    await choose(await pdfOf(1));
     await told('Este PDF tem 1 página e não corresponde a nenhum dos livros da pista');
     await choose({ name: 'photo.pdf', mimeType: 'application/pdf', buffer: Buffer.from('not a book') });
     await told('Não consegui ler este arquivo.');
-    await choose(await pdf(319));
+    await choose(await pdfOf(319));
     await told('Este é o Basic Grammar in Use, que ficou guardado para as atividades dele. Aqui é o Essential Grammar in Use.');
-    await choose(await pdf(299));
+    await choose(await pdfOf(299));
     await drawn(page);
     assert.equal(await page.locator('.drop').count(), 0);
   };
@@ -1537,9 +1545,7 @@ async function run() {
     assert.equal((await at(tall)).scrolled, 0);
   };
   if (PDFJS) cases['a browser that refuses files keeps the bytes of the book, and one that keeps nothing says so'] = async () => {
-    const paper = await (await browser.newContext()).newPage();
-    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(319)}`);
-    const file = { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() };
+    const file = await pdfOf(319);
     /** Safari, in a private window, takes bytes and not files. */
     const refuse = all => { const { put } = IDBObjectStore.prototype; IDBObjectStore.prototype.put = function (v, k) { if (all || v instanceof Blob) throw new DOMException('no', 'DataCloneError'); return put.call(this, v, k); }; };
     const row = page => page.locator('.books li', { hasText: '319 páginas' });
@@ -1556,6 +1562,66 @@ async function run() {
     await lost.locator('input[type=file]').first().setInputFiles(file);
     await lost.locator('#toast', { hasText: 'Na próxima visita, abra o PDF de novo' }).waitFor();
     await row(lost).getByText('Aberto só nesta visita').waitFor();
+  };
+  if (PDFJS) cases['a book taken away, or a PDF that is none of them, leaves the other books working'] = async () => {
+    const page = await screen({ width: 390, height: 749, touch: true }), row = pages => page.locator('.books li', { hasText: `${pages} páginas` });
+    const choose = async (at, pages) => row(at).locator('input[type=file]').setInputFiles(await pdfOf(pages));
+    /** A page of the book that nobody has seen yet. */
+    const turnTo = async (n, when) => {
+      await row(319).getByRole('button', { name: 'Ver o livro' }).click();
+      await page.getByLabel('Página do livro').fill(String(n));
+      await page.getByLabel('Página do livro').press('Enter');
+      await page.waitForFunction(n => document.querySelector('.side .sheet:not([aria-busy]) canvas')?.getAttribute('aria-label').startsWith(`Página ${n} `), n).catch(() => assert.fail(`${when}, page ${n} is not drawn`));
+      await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+    };
+    await page.go('ajustes');
+    for (const pages of [319, 299]) { await choose(pages, pages); await row(pages).getByText('Aberto neste aparelho').waitFor(); }
+    await turnTo(20, 'with two books open');
+    await choose(567, 2);
+    await row(567).getByText('não corresponde a nenhum').waitFor();
+    await turnTo(50, 'after a PDF that is none of the books');
+    await row(299).getByRole('button', { name: 'Tirar daqui' }).click();
+    await turnTo(80, 'after the other book was taken away');
+  };
+  if (PDFJS) cases['where the reader cannot run in the background it runs in the page, and the book opens all the same'] = async () => {
+    const page = await screen();
+    await page.context().addInitScript(() => { window.Worker = class extends EventTarget { constructor() { super(); setTimeout(() => this.dispatchEvent(new Event('error'))); } postMessage() {} terminate() {} }; });
+    await page.go('aula');
+    await toStep(page, 'PDF Exercises');
+    await page.locator('input[type=file]').setInputFiles(await pdfOf(299));
+    await drawn(page);
+  };
+  if (PDFJS) cases['a book kept on this device says that it is opening, and one that did not open can be tried again'] = async () => {
+    const page = await screen({ width: 390, height: 749, touch: true }), row = page.locator('.books li', { hasText: '299 páginas' }), stage = page.locator('.stage');
+    let net = 'on', release;
+    await page.context().route('https://cdnjs.cloudflare.com/**', async r => { if (net === 'off') return r.abort(); if (net === 'slow') await new Promise(ok => { release = ok; }); return r.fallback(); });
+    await page.go('aula');
+    await page.locator('.rail > summary').click();
+    await toStep(page, 'PDF Exercises');
+    await stage.locator('input[type=file]').setInputFiles(await pdfOf(299));
+    await drawn(page);
+    await page.waitForFunction(async () => (await (await import('/js/shelf.js')).keptKeys()).length);
+    net = 'slow';
+    await page.reload({ waitUntil: 'commit' }); // the reader may be asked for before the page has finished loading
+    await stage.getByText('Abrindo o Essential Grammar in Use').waitFor();
+    assert.equal(await stage.locator('input[type=file]').count(), 0, 'nobody is asked for a file that is here');
+    await page.locator('.top').getByRole('button', { name: 'O livro' }).click();
+    await page.locator('.side').getByText('Abrindo o Essential Grammar in Use').waitFor();
+    net = 'on';
+    release();
+    await page.waitForSelector('.side .sheet:not([aria-busy]) canvas');
+    await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+    await drawn(page);
+    net = 'off';
+    await page.reload();
+    await stage.getByText('O livro está guardado aqui, mas não abriu').waitFor();
+    await page.go('ajustes');
+    await row.getByText('Guardado aqui, mas não abriu').waitFor();
+    net = 'on';
+    await row.getByRole('button', { name: 'Tentar de novo' }).click();
+    await row.getByText('Aberto neste aparelho').waitFor();
+    await page.go('aula');
+    await drawn(page);
   };
   cases['what arrives late above the activity does not push it behind the bar'] = async () => {
     const page = await screen({ width: 1280, height: 700 });
@@ -1634,7 +1700,7 @@ async function run() {
     await page.locator('body > #toast[data-on]', { hasText: 'Guardada nas pendências.' }).waitFor();
   };
   if (PDFJS) cases['on the narrowest phone the pane fits: the reasons, a question, and a book whatever its name'] = async () => {
-    const page = await screen({ width: 360, height: 740, touch: true, claude: { reply: { text: 'Because the subject is I.' } } }), paper = await (await browser.newContext()).newPage();
+    const page = await screen({ width: 360, height: 740, touch: true, claude: { reply: { text: 'Because the subject is I.' } } });
     const out = () => page.evaluate(() => { const pane = document.querySelector('.side'); return [...pane.querySelectorAll('*')].filter(x => !x.closest('svg, .visually-hidden')).filter(x => { const { left, right, width } = x.getBoundingClientRect(); return width > 1 && (left < 0 || right > innerWidth); }).map(x => `${x.tagName} ${x.className} ${Math.round(x.getBoundingClientRect().right)}`); });
     await page.go('aula');
     await page.locator('.top').getByRole('button', { name: 'A raiz' }).click();
@@ -1646,9 +1712,8 @@ async function run() {
     await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
     await page.go('ajustes');
     for (const pages of [387, 567]) {
-      await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`);
       const row = page.locator('.books li', { hasText: `${pages} páginas` });
-      await row.locator('input[type=file]').setInputFiles({ name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() });
+      await row.locator('input[type=file]').setInputFiles(await pdfOf(pages));
       await row.getByRole('button', { name: 'Ver o livro' }).click();
       await page.waitForSelector('.side .sheet:not([aria-busy]) canvas');
       assert.deepEqual(await out(), [], `${pages} pages`);
@@ -1656,9 +1721,7 @@ async function run() {
     }
   };
   if (PDFJS) cases['where the print of the book comes out too small it can be enlarged and moved, and the page around it stays put'] = async () => {
-    const paper = await (await browser.newContext()).newPage();
-    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(299)}`);
-    const file = { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() }, wide = c => c.clientWidth;
+    const file = await pdfOf(299), wide = c => c.clientWidth;
     const atBook = async page => { await page.go('aula'); if (!await page.locator('.rail').evaluate(d => d.open)) await page.locator('.rail > summary').click(); await toStep(page, 'PDF Exercises'); await page.locator('input[type=file]').setInputFiles(file); await drawn(page); };
     const phone = await screen({ width: 390, height: 844, touch: true });
     await atBook(phone);

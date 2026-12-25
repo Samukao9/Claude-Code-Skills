@@ -8,6 +8,9 @@
 .m-wood { fill: var(--wood); } .m-wood-dark { fill: var(--wood-dark); } .m-wood-light { fill: var(--wood-light); } .m-earth { fill: var(--earth); } .m-earth-dark { fill: var(--earth-dark); }
 .m-red { fill: var(--red); } .m-red-dark { fill: var(--red-dark); } .m-blue { fill: var(--bluish); } .m-blue-dark { fill: var(--bluish-dark); } .m-green { fill: var(--greenish); } .m-gold { fill: var(--yellow); } .m-gold-dark { fill: var(--yellow-dark); } .m-orange { fill: var(--orange); } .m-orange-dark { fill: var(--orange-dark); }
 .m-skin { fill: var(--skin); } .m-hair { fill: var(--hair); } .m-ink { fill: var(--inky); } .m-sock { fill: light-dark(#2b2f3a, #7d4a2c); } .m-black { fill: #14171d; } .m-steel { fill: var(--steel); } .m-cream { fill: var(--cream); } .m-plate { fill: #fff; } .m-stone { fill: var(--stone); } .m-stone-dark { fill: var(--stone-dark); } .m-glow { fill: var(--warm); } .m-twig { fill: light-dark(#6d5039, #8d7763); }
+/* A hill melts into the snow of the page: its foot has no edge. */
+.h-snow { fill: url(#hill-snow); } .h-shade { fill: url(#hill-shade); } .h-stone { fill: url(#hill-stone); } .h-stone-dark { fill: url(#hill-stone-dark); }
+.hill-snow { stop-color: var(--mass); } .hill-shade { stop-color: var(--mass-shade); } .hill-stone { stop-color: var(--stone); } .hill-stone-dark { stop-color: var(--stone-dark); } .hill-foot { stop-color: var(--snow); }
 .m-snow { fill: var(--mass); } .m-snow-shade { fill: var(--mass-shade); } .m-print { fill: light-dark(#a9c4d9, #3d5c80); }
 .v-smoke { fill: light-dark(#fff, #7d93aa); opacity: .7; } .v-breath { fill: light-dark(#fff, #a9bfd4); opacity: .82; } .v-fireglow { fill: light-dark(rgb(242 170 40 / .3), rgb(255 190 80 / .2)); } .v-ice { fill: light-dark(#b9dcef, #2f5a86); } .v-cloud-far { fill: light-dark(#d5e6f2, #1d3553); } .v-cloud { fill: light-dark(#ffffff, #27415f); }
 .l { fill: none; stroke-linecap: round; stroke-linejoin: round; }

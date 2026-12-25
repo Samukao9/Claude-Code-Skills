@@ -1,7 +1,7 @@
 // The learner's own book: opening it, its original exercises, and checking against its key.
 import { h, icon, button, textbox, toast } from './dom.js';
 import { mixed, verdict, waiting, copyForClaude } from './parts.js';
-import { isOpen, openFile, onBooks, draw, toImage, explainBook } from '../book.js';
+import { isOpen, stateOf, openFile, onBooks, restoreBooks, draw, toImage, explainBook } from '../book.js';
 import { aiReady, askFor, imageLimit, explainAi } from '../ai.js';
 import { bookPrompt, readBook } from '../core/prompts.js';
 import { printed, span, imagesOf } from '../core/books.js';
@@ -10,7 +10,7 @@ import { printed, span, imagesOf } from '../core/books.js';
 export const PRIVATE = 'O arquivo fica no seu aparelho e abre sozinho nas próximas vezes. Com o Claude ligado, só o recorte do exercício que você mandar conferir vai para ele.';
 
 /** The ways of choosing a PDF: a button, and `take` for a file that was dropped. `say` is where the answer goes, beside the button. `only` is the book that is needed here. */
-export function chooser(books, { only, onOpen, label = 'Escolher o PDF', kind = 'main' } = {}) {
+export function chooser(books, { only, label = 'Escolher o PDF', kind = 'main' } = {}) {
   const say = h('p', { role: 'status', class: 'small' });
   const take = async file => {
     if (!file) return;
@@ -18,7 +18,7 @@ export function chooser(books, { only, onOpen, label = 'Escolher o PDF', kind = 
     try {
       const { key, name, kept } = await openFile(file), other = only && key !== only;
       say.textContent = other ? `Este é o ${name}, que ficou guardado para as atividades dele. Aqui é o ${books[only].name}.` : '';
-      if (!other) { toast(`${name} aberto.`); onOpen?.(); }
+      if (!other) toast(`${name} aberto.`);
       if (!await kept) toast(`${name} está aberto, mas este navegador não guarda arquivos desta página. Na próxima visita, abra o PDF de novo.`);
     } catch (e) { say.textContent = explainBook(e, books); }
   };
@@ -26,9 +26,11 @@ export function chooser(books, { only, onOpen, label = 'Escolher o PDF', kind = 
   return { input, take, say, open: button(label, { icon: 'open', kind, on: () => input.click() }) };
 }
 
-/** Where to drop the PDF. The file stays on the device. */
-export function dropzone(books, { only, onOpen }) {
-  const { input, take, say, open } = chooser(books, { only, onOpen });
+/** What stands in the place of a page while its book is not open: where to choose the PDF, or what became of the one kept on this device. */
+export function dropzone(books, only) {
+  if (stateOf(only) === 'coming') return h('div', { class: 'drop', role: 'status' }, h('h3', {}, `Abrindo o ${books[only].name}`), h('p', { class: 'muted' }, 'Ele está guardado neste aparelho.'));
+  if (stateOf(only) === 'stuck') return h('div', { class: 'drop' }, h('h3', {}, 'O livro está guardado aqui, mas não abriu'), h('p', { class: 'muted' }, 'O leitor de PDF não carregou. Confira a conexão e tente de novo.'), h('div', { class: 'row' }, button('Tentar de novo', { icon: 'again', kind: 'main', on: restoreBooks })));
+  const { input, take, say, open } = chooser(books, { only });
   const box = h('div', { class: 'drop' }, h('h3', {}, 'Abra o PDF do livro'),
     h('p', { class: 'muted' }, `Esta unidade usa o ${books[only].name} (${books[only].pages} páginas). ${PRIVATE}`), input, h('div', { class: 'row' }, open), say);
   box.addEventListener('dragover', e => { e.preventDefault(); box.classList.add('over'); });
@@ -85,13 +87,12 @@ export function book(a, env) {
   const { ctx } = a, b = env.books[ctx.book];
   const body = h('div', { class: 'act' });
   const spanOf = (from, to) => span(from, to, p => printed(b, p));
-  const paint = () => body.replaceChildren(...(ctx.pieces ? exercise() : pages()).flat().filter(Boolean));
-  const ready = () => isOpen(ctx.book) || onPaper.has(ctx.book);
+  const state = () => (!isOpen(ctx.book) && onPaper.has(ctx.book) ? 'paper' : stateOf(ctx.book)), ready = () => ['open', 'paper'].includes(here);
+  let here;
+  const paint = () => { here = state(); body.replaceChildren(...(ctx.pieces ? exercise() : pages()).flat().filter(Boolean)); };
   // Only this book matters here: another one that opens must not touch what is being written.
-  let here = isOpen(ctx.book);
   env.onLeave(onBooks(() => {
-    if (isOpen(ctx.book) === here) return;
-    here = !here;
+    if (state() === here) return;
     env.flush();
     const at = [...body.querySelectorAll('textarea')].indexOf(document.activeElement);
     paint();
@@ -99,8 +100,8 @@ export function book(a, env) {
   }));
 
   const notOpen = () => [
-    dropzone(env.books, { only: ctx.book }),
-    h('div', { class: 'row' }, button('Estou com o livro em papel', { icon: 'book', on: () => { onPaper.add(ctx.book); paint(); } })),
+    dropzone(env.books, ctx.book),
+    here !== 'coming' && h('div', { class: 'row' }, button('Estou com o livro em papel', { icon: 'book', on: () => { onPaper.add(ctx.book); paint(); } })),
   ];
 
   /** Pages to read, or a chapter to work through with the book in hand. */

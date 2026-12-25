@@ -22,6 +22,7 @@ test('coming back resumes the saved point; an unknown unit falls back to the fir
   assert.deepEqual(place(s, units), { unit: 'g002', step: 'listening', i: 3 });
   const lost = { ...newState(), pos: { unit: 'z999', step: 'final', i: 1 }, closed: ['g001'] };
   assert.deepEqual(place(lost, units), { unit: 'g002', step: 'grammar', i: 0, fresh: false });
+  assert.deepEqual(place({ ...s, pos: { unit: 'g002', step: 'dictation', i: 3 } }, units), { unit: 'g002', step: 'grammar', i: 0 }, 'a step that does not exist opens the unit at its beginning');
 });
 
 test('the lesson opens on the first activity not done yet', () => {

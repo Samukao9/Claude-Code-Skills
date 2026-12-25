@@ -12,7 +12,7 @@ export function commandOf(text) {
 
 /** The resume point. `fresh` is there only when it had to be made up; true means there is no history at all. */
 export function place(state, units) {
-  if (state.pos && units.some(u => u.id === state.pos.unit)) return { ...state.pos };
+  if (state.pos && units.some(u => u.id === state.pos.unit)) return stepIndex(state.pos.step) < 0 ? { unit: state.pos.unit, step: 'grammar', i: 0 } : { ...state.pos };
   const first = units.find(u => !state.closed.includes(u.id)) ?? units[0];
   return { unit: first.id, step: 'grammar', i: 0, fresh: !state.pos && !state.closed.length };
 }

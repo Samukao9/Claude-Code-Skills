@@ -13,7 +13,7 @@ import { probePart } from './probe.js';
 import { freePart } from './free.js';
 import { s, tree } from './art.js';
 import { glimpse, placeAt } from './vignettes.js';
-import { isOpen } from '../book.js';
+import { stateOf } from '../book.js';
 import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
 import { sectionAt, printed, chapterName } from '../core/books.js';
 import { causeDrill, wordDrill } from '../core/drills.js';
@@ -147,7 +147,7 @@ function booksPart(app, actions, [key]) {
         return u.s.map((y, i) => { const id = `${n}${String.fromCharCode(65 + i)}`, t = topics[id]; return h('li', {}, link(id, u.p[0], y, id), h('a', { href: `#guia/gramatica/${t?.u ?? owner?.id}` }, t ? mixed(t.t) : en(owner?.title ?? ''))); });
       }))));
     const extras = [...(b.appendix ?? []).map(a => [a.name, a.pages[0], a.after[0]]), ...(b.extra ?? []).map(e => [`Exercício adicional ${e.n}`, e.crop[0][0], e.after])];
-    box.replaceChildren(h('p', {}, h('strong', {}, b.name), `, de ${b.by}. ${facts.join(', ')}. `, h('span', { class: 'muted' }, isOpen(k) ? 'Aberto neste aparelho: toque em uma seção para ver a página.' : 'Toque em uma seção e abra o seu PDF para ver a página.')),
+    box.replaceChildren(h('p', {}, h('strong', {}, b.name), `, de ${b.by}. ${facts.join(', ')}. `, h('span', { class: 'muted' }, stateOf(k) === 'none' ? 'Toque em uma seção e abra o seu PDF para ver a página.' : 'Toque em uma seção para ver a página.')),
       h('div', { class: 'groves' }, rows, b.study && fold('Guia de estudo', `${b.study.length} assuntos`, () => h('ul', { class: 'shelf-rows' }, b.study.map(x => h('li', {}, link('', x.page, x.y, x.name), h('span', {}, x.of.map((key, i) => [i > 0 && ', ', h('a', { href: `#guia/sondagem/${key}` }, mixed(`Sondagem: ${app.index.topics.find(t => t.key === key).pt}`))])))))), extras.length > 0 && fold('Apêndices e exercícios adicionais', String(extras.length), () => h('ul', { class: 'shelf-rows' }, extras.map(([name, p, after]) => h('li', {}, link('', p, 0, name), h('span', { class: 'muted small' }, `página ${printed(b, p)}, depois da unidade ${after}`)))))));
   };
   return page({ title: 'Os quatro livros', lead: 'O que cada seção ensina e em qual unidade do curso ela entra.', back: HOME, seed: 61 },

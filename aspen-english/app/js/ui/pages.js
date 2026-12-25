@@ -15,7 +15,7 @@ import { unitReport, skillReport, passOf, registerText, pending, dropPending, wr
 import { wordDrill } from '../core/drills.js';
 import { place } from '../core/session.js';
 import { unmarked } from '../core/markup.js';
-import { isOpen, isKept, closeBook, onBooks } from '../book.js';
+import { stateOf, isKept, closeBook, onBooks, restoreBooks } from '../book.js';
 import { aiStatus, onAi } from '../ai.js';
 import { voiceSource, explainSilence, prefs, onPlaying } from '../voice.js';
 import { saveFile } from '../platform.js';
@@ -131,6 +131,7 @@ export function notebookScreen(app, { study, practise }) {
     texts.length > 0 && part('Seus textos', h('ul', { class: 'errs' }, texts.slice(-30).reverse().map(([k, v]) => h('li', {}, h('p', { class: 'small muted' }, origin(k)), h('p', { class: 'en', lang: 'en', style: 'white-space:pre-wrap' }, v))))));
 }
 
+const BOOK = { none: 'Ainda não aberto aqui', coming: 'Abrindo', stuck: 'Guardado aqui, mas não abriu', open: 'Aberto neste aparelho' };
 const AI = { on: 'Ligado: correção de textos, simulações e conversa com a Aspen.', off: 'Não disponível nesta página. A aula funciona com pistas, gabarito, listas de conferência e textos prontos para copiar.', checking: 'Procurando o Claude nesta página.' };
 /** A phone in silent mode also silences the voice of its browser. */
 const VOICE = () => ({ claude: 'Voz do Claude.', ...(coarse() ? { browser: 'Voz do aparelho, em inglês. Se não ouvir nada, confira o volume e o modo silencioso.', maybe: 'Voz do aparelho. Se não ouvir nada, confira o volume e o modo silencioso.' } : { browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.' }) });
@@ -152,10 +153,10 @@ export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
   /** The run where most units of a book are gives its color. */
   const runOf = k => Object.keys(RUNS).map(run => [app.index.units.filter(u => u.run === run && u.refs.some(r => r.book === k)).length, run]).sort((a, b) => b[0] - a[0])[0][1];
   const shelf = () => h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => {
-    const open = isOpen(k), { input, say, open: pick } = chooser(app.books, { label: 'Abrir o PDF', kind: '' });
+    const state = stateOf(k), open = state === 'open', { input, say, open: pick } = chooser(app.books, { label: 'Abrir o PDF', kind: '' });
     return h('li', { class: open ? 'ready' : null, data: { run: runOf(k) } }, bookCover(runOf(k)),
-      h('div', {}, h('strong', {}, b.name), h('p', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`), h('p', { class: `tag ${open ? 'solid' : 'none'}` }, open && icon('check'), !open ? 'Ainda não aberto aqui' : isKept(k) ? 'Aberto neste aparelho' : 'Aberto só nesta visita'),
-        h('div', { class: 'row' }, open ? [button('Ver o livro', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar daqui', { kind: 'quiet', on: () => closeBook(k) })] : [input, pick]), say));
+      h('div', {}, h('strong', {}, b.name), h('p', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`), h('p', { class: `tag ${open ? 'solid' : 'none'}` }, open && icon('check'), open && !isKept(k) ? 'Aberto só nesta visita' : BOOK[state]),
+        h('div', { class: 'row' }, state === 'none' ? [input, pick] : [state === 'stuck' ? button('Tentar de novo', { icon: 'again', on: restoreBooks }) : button('Ver o livro', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar daqui', { kind: 'quiet', on: () => closeBook(k) })]), say));
   }));
   const now = app.store.get().prefs ?? {};
   return page({ title: 'Ajustes', lead: 'Só você vê o que escreve aqui.', seed: 121 },

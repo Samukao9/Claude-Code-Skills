@@ -3,7 +3,7 @@ import { h, icon, button, textbox, coarse, toast } from './dom.js';
 import { en, copyForClaude, message as drawn, noVoice } from './parts.js';
 import { rootView } from './root.js';
 import { dropzone, sheet } from './bookstep.js';
-import { isOpen } from '../book.js';
+import { isOpen, stateOf, onBooks } from '../book.js';
 import { printed, pageOf } from '../core/books.js';
 import { chatPrompt } from '../core/prompts.js';
 import { aiReady, aiStatus, ask, explainAi } from '../ai.js';
@@ -43,8 +43,19 @@ export const openRoot = unit => openPane('A raiz', null, h('div', { class: 'side
 /** Any page of an open book. `y` is how far down the page to begin, from 0 to 1. */
 export function openBook(books, key, page, y) {
   const b = books[key];
-  if (!isOpen(key)) { openPane(b.name, null, h('div', { class: 'side-body' }, dropzone(books, { only: key, onOpen: () => openBook(books, key, page, y) }))); return; }
   const view = h('div', { class: 'side-body' });
+  // The pane follows its book: the page comes when it opens, and the pane goes with it when it is taken away.
+  let here = stateOf(key);
+  const off = onBooks(() => {
+    const before = here, gone = !view.isConnected;
+    here = stateOf(key);
+    if (gone || (here !== before && [here, before].includes('open'))) off();
+    if (gone || here === before) return;
+    if (here === 'open') openBook(books, key, page, y);
+    else if (before === 'open') closeSide();
+    else view.replaceChildren(dropzone(books, key));
+  });
+  if (!isOpen(key)) { view.append(dropzone(books, key)); openPane(b.name, null, view); return; }
   const input = h('input', { class: 'field pageno', type: 'text', inputmode: b.shift?.some(s => s.prefix) ? 'text' : 'numeric', placeholder: 'sem nº', 'aria-label': 'Página do livro', on: { change: () => {
     const typed = input.value.trim(), p = pageOf(b, typed);
     if (typed && !p) toast(`Este PDF não tem a página ${typed}.`);
