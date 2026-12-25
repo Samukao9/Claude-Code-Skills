@@ -2,6 +2,7 @@
 import { h, icon, dialog, coarse } from './dom.js';
 import { en, mixed, wordCard } from './parts.js';
 import { openChat } from './side.js';
+import { later } from './page.js';
 import { answers, slug } from '../core/find.js';
 import { loadFind, loadUnit } from '../data.js';
 
@@ -19,9 +20,9 @@ const about = r => (r.k === 'lists' && r.a) || (r.k === 'aux' ? [r.a, r.s] : [r.
 const inEnglish = r => !['ask', 'auxq', 'sound', 'free', 'topic', 'page', 'lists', 'group'].includes(r.k) && !(r.k === 'aux' && !r.at);
 
 /** The card of a word of the course, with the unit that teaches it. */
-async function openWord({ at, t }) {
-  const u = await loadUnit(at), w = u.words.find(x => x.w === t);
-  const d = dialog('Palavra do curso', wordCard(w), h('p', {}, 'Ela é ensinada em ', h('a', { href: `#guia/gramatica/${at}`, on: { click: () => d.close() } }, en(u.title)), '.'));
+function openWord({ at, t }) {
+  const d = dialog('Palavra do curso', later(() => loadUnit(at), u => [wordCard(u.words.find(x => x.w === t)),
+    h('p', {}, 'Ela é ensinada em ', h('a', { href: `#guia/gramatica/${at}`, on: { click: () => d.close() } }, en(u.title)), '.')]));
 }
 
 const TRY = ['por que', 'desde', 'would', 'ship', 'get', 'medo'];
@@ -40,7 +41,8 @@ export function finder({ onGo, kinds, label = 'Buscar no curso', hint = matchMed
     const mine = ++asked, q = field.value;
     ideas.hidden = !!q.trim();
     if (!q.trim()) { list.replaceChildren(); say.textContent = ''; return; }
-    try { rows ??= (await loadFind()).filter(r => !kinds || kinds.includes(r.k)); } catch { say.textContent = 'A busca não carregou. Verifique a conexão e tente de novo.'; return; }
+    const slow = setTimeout(() => { if (mine === asked) say.textContent = 'Abrindo a busca.'; }, 300);
+    try { rows ??= (await loadFind()).filter(r => !kinds || kinds.includes(r.k)); } catch { if (mine === asked) say.textContent = 'A busca não carregou. Verifique a conexão e tente de novo.'; return; } finally { clearTimeout(slow); }
     if (mine !== asked) return;
     const { rows: found, near } = answers(rows, q);
     say.textContent = !found.length ? 'Nada com essas palavras. Tente uma só, ou escreva em português.' : near ? 'O mais próximo do que você escreveu:' : `${found.length === 40 ? 'Os 40 mais próximos' : found.length === 1 ? 'Um resultado' : `${found.length} resultados`}.`;
@@ -51,6 +53,8 @@ export function finder({ onGo, kinds, label = 'Buscar no curso', hint = matchMed
     }), ...(ask ? [ask] : []));
   }
   field.addEventListener('input', look);
+  // What the search needs is a big file: it starts to come while the learner is still typing.
+  field.addEventListener('focus', () => loadFind().catch(() => {}), { once: true });
   const box = h('div', { class: 'finder' }, h('div', { class: 'ask-field' }, icon('search'), field), ideas, say, list);
   box.addEventListener('keydown', e => {
     // The search key of a phone puts the keyboard away. On a computer it goes on to the first answer.

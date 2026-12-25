@@ -158,7 +158,7 @@ thirteen | treze | We need {thirteen} (13) helmets. | Precisamos de treze capace
 
 Um algarismo na pista pede a resposta por extenso. Quem escreve "13" recebe um aviso e tenta de novo sem perder a tentativa.
 
-A linha `~also`, logo abaixo do cabeçalho, dá os outros nomes da lista, separados por vírgula: `~also falsos cognatos, heterossemânticos`. A busca responde por eles.
+A linha `~also`, logo abaixo do cabeçalho, dá os outros nomes da lista, separados por vírgula: `~also falsos cognatos, false friends, *false cognates*`. A busca responde por eles.
 
 O corretor ignora maiúscula e pontuação, para não recusar uma resposta certa por causa delas. Por isso um item que ensina a escrever leva, num quinto campo, os jeitos errados separados por ` / `, e o treino vira uma escolha entre as frases:
 

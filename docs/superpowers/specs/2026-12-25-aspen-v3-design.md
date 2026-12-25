@@ -90,6 +90,7 @@ A busca achava itens, e não os lugares: "pontuação", "gerúndio" e "tempos ve
 | O PDF não ficava guardado no Safari em janela privada | guardar os bytes em partes de 4 MB quando o navegador recusa arquivos; dizer quando nada pode ser guardado |
 | O livro guardado era pedido de novo enquanto abria | "Abrindo", e "Tentar de novo" quando o leitor não carrega |
 | Onde o navegador recusa o leitor em segundo plano, o livro nunca abria | o leitor roda na própria página |
+| Com a conexão lenta, a busca ficava em branco enquanto carregava; sem rede, tocar numa palavra dos resultados não fazia nada | "Abrindo a busca", e o arquivo começa a vir quando o campo recebe o foco; a palavra abre sua janela na hora, com "Tentar de novo" se não carregar |
 | A barra da etapa ficava escondida atrás do topo | reposicionar quando algo acima muda de altura, enquanto a pessoa não rolar |
 | Aviso por cima da resposta, e invisível com uma janela aberta | no celular ele fica sob o topo; com uma janela aberta, dentro dela |
 | Mensagens de voz que não serviam para celular | dizer o que o celular pode fazer; falar direto do toque |

@@ -1,6 +1,7 @@
 // Drives the built app like a learner would. Usage: npm run build && npm run e2e
 // ASPEN_BOOKS=<folder with essential.pdf and azar.pdf> also checks the book step with the real files.
 // AXE_DIR=<folder with axe.min.js> also runs the accessibility checker on every screen.
+// DELAY=<milliseconds> makes every file of data arrive late, as on a slow connection.
 const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
 const { AsyncLocalStorage } = require('node:async_hooks');
@@ -75,6 +76,7 @@ async function run() {
     const context = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: 'reduce', hasTouch: touch });
     if (PDFJS) await context.route('https://cdnjs.cloudflare.com/**', r => r.fulfill({ path: path.join(PDFJS, r.request().url().split('/').pop()), contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' } }));
     await context.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+    if (process.env.DELAY) await context.route('**/data/**', async r => { await new Promise(ok => setTimeout(ok, +process.env.DELAY)); await r.fallback().catch(() => {}); });
     await context.addInitScript(STRAY);
     if (claude) await context.addInitScript(FAKE, { docs: {}, reply: {}, ...claude });
     if (storage) await context.addInitScript(s => { for (const [k, v] of Object.entries(s)) if (!localStorage.getItem(k)) localStorage.setItem(k, v); }, storage);
@@ -866,6 +868,30 @@ async function run() {
       assert.equal(await group.locator('.family-name span').first().innerText(), 'A vírgula mostra o que está fora da frase');
       await page.waitForFunction(() => { const r = document.querySelector('.family h2.reached').getBoundingClientRect(); return r.top >= 0 && r.bottom < innerHeight / 2; }, null, { timeout: 2000 });
     },
+    async 'on a slow connection the search says that it is opening, and a word that does not come can be asked for again'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      let go, cut = true;
+      const late = new Promise(ok => { go = ok; });
+      await page.route('**/data/find.json', async r => { await late; await r.fallback(); });
+      await page.route('**/data/units/**', r => (cut ? r.abort() : r.fallback()));
+      await page.go('mapa');
+      const wanted = page.waitForRequest('**/data/find.json');
+      await page.getByRole('button', { name: 'Buscar no curso' }).click();
+      await wanted;
+      const said = page.locator('.dialog').getByRole('status');
+      await page.locator('.dialog input').fill('schedule');
+      await page.waitForFunction(() => document.querySelector('.dialog [role=status]').textContent === 'Abrindo a busca.');
+      go();
+      await page.locator('.dialog .found button', { hasText: 'Palavra' }).first().waitFor();
+      assert.match(await said.innerText(), /resultado/);
+      await page.locator('.dialog .found button', { hasText: 'Palavra' }).first().click();
+      const card = page.locator('.dialog', { hasText: 'Palavra do curso' });
+      await card.getByText('Esta parte não carregou. Verifique a conexão.').waitFor();
+      cut = false;
+      await card.getByRole('button', { name: 'Tentar de novo' }).click();
+      await card.getByText('Ela é ensinada em').waitFor();
+      assert.equal(await page.locator('.dialog').count(), 1);
+    },
     async 'a whole question finds the nearest rows, and goes to Aspen from where the learner is'() {
       const page = await screen({ claude: { reply: { text: 'Think of *make* as creating something.' } } });
       await page.go('guia/verbos');
@@ -901,7 +927,7 @@ async function run() {
       await phone.locator('.dialog input').fill('since');
       await phone.locator('.dialog input').press('Enter');
       assert.equal(await phone.evaluate(() => document.activeElement.matches('input')), false, 'on a phone the keyboard goes away and the answers stay');
-      assert.ok(await phone.locator('.dialog .found a').count() > 3);
+      await phone.locator('.dialog .found a').nth(3).waitFor();
     },
     async 'the guide practises any tense, verb or reason, counts it where it belongs and gives the lesson back as it was'() {
       const page = await screen({ storage: await here({ clock: 3, pos: { unit: 'g002', step: 'vocab', i: 1 } }) });
@@ -1028,6 +1054,7 @@ async function run() {
       const page = await screen({ width: 390, height: 749, touch: true });
       await page.go('guia/listas/pontuacao');
       const group = page.locator('.family').first();
+      await group.waitFor();
       assert.deepEqual(await page.locator('.family').nth(3).locator('.family-words span').allInnerTexts(), ['late, so', 'knocked, but', 'late. We', 'old. However,'], 'a closed group keeps the marks of its items');
       await group.locator('.family-name').click();
       assert.equal(await group.locator('#item-monday strong, #item-monday .formed').first().innerText(), 'The English class is on Monday.');
@@ -1862,7 +1889,7 @@ async function run() {
     await page.locator('.items textarea').nth(2).fill('Kate is a doctor.');
     await page.locator('.items textarea').nth(3).fill('The children is asleep.');
     await press(page, 'Conferir');
-    await page.waitForSelector('text=Olhe o sujeito: é plural.', { timeout: 20000 });
+    await page.waitForSelector('text=Olhe o sujeito: é plural.');
     assert.equal(await page.evaluate(() => window.__images.length), 2);
     assert.match(await page.evaluate(() => JSON.stringify(window.__asked.at(-1))), /exercise 1 of the student's own grammar book/);
     await page.evaluate(() => { document.getElementById('toast').hidden = true; });
@@ -1920,7 +1947,7 @@ async function run() {
     await drawn(page);
     assert.equal(await page.locator('.items textarea').nth(1).inputValue(), "they're");
   };
-  if (process.env.AXE_DIR) for (const [name, view] of [['light, on a desk', { width: 1280 }], ['dark, on a phone', { width: 390, height: 844, touch: true, dark: true }]]) cases[`axe finds nothing on any screen, dialog or kind of activity: ${name}`] = async () => {
+  if (process.env.AXE_DIR) for (const [name, view] of [['light, on a desk', { width: 1280 }], ['dark, on a desk', { width: 1280, dark: true }], ['light, on a phone', { width: 390, height: 844, touch: true }], ['dark, on a phone', { width: 390, height: 844, touch: true, dark: true }]]) cases[`axe finds nothing on any screen, dialog or kind of activity: ${name}`] = async () => {
     const found = new Set();
     const reply = { text: JSON.stringify({ praise: 'Clear.', corrected: "I'm 22.", natural: "I'm 22 years old.", fixes: [{ mine: 'I have 22 years.', fix: "I'm 22.", why: 'Idade usa be.', tag: 'idade', kind: 'error' }, { mine: 'nice', fix: 'great', why: 'Mais natural.', tag: 'estilo', kind: 'style' }], retry: '' }) };
     {
@@ -1934,7 +1961,7 @@ async function run() {
       const step = async name => { const list = page.locator('.rail'); if (!await list.evaluate(d => d.open) && view.touch) await list.locator('> summary').click(); await list.locator('button', { hasText: name }).click(); await page.waitForTimeout(40); };
       await page.go('aula');
       const met = new Set();
-      for (const s of ['Grammar', 'Vocabulary', 'PDF Exercises', 'Listening', 'Speaking', 'Pronunciation', 'Shadowing', 'Reading', 'Writing', 'Translation', 'Review', 'Final Assessment']) {
+      for (const s of ['Grammar', 'Vocabulary', 'PDF Exercises', 'Listening', 'Speaking', 'Pronunciation', 'Shadowing', 'Reading', 'Writing', 'Translation', 'Thinking', 'Review', 'Final Assessment']) {
         await step(s);
         for (let k = 0; k < 14; k++) {
           const a = await current(page), kind = `${a.kind ?? a.step} ${a.q?.k ?? ''}`.trim();
