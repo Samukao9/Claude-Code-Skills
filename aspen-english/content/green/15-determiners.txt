@@ -242,7 +242,7 @@ Positive sentence: "some". "We have some eggs." || Alguns, um pouco de: some.
 Negative sentence: "any". "We don't have any eggs." || Nenhum, nada de: not any.
 ? I didn't buy __ milk. :: any | some | no || A frase é negativa. || didn't... any.
 Questions: usually "any". But for offers and requests, "some": "Would you like some tea?" "Can I have some water?" || Pergunta real: any. Oferecer ou pedir: some.
-? Would you like __ soup? :: some | any | a || É uma oferta. || Would you like some...?
+? Would you like __ soup? :: some | many | an || É uma oferta. || Would you like some...?
 "Any" in a positive sentence means "it doesn't matter which": "Come any day." || Any afirmativo = qualquer.
 ? [Diga em inglês] Você pode pegar qualquer ônibus. => You can take any bus. || Qualquer, tanto faz. || any bus.
 
@@ -325,7 +325,7 @@ You have some money, some time and no plan. What do you do?
 What don't you have any patience for?
 
 ~test
-? Do you have __ brothers or sisters? :: any | some | no
+? Do you have __ brothers or sisters? :: any | some | none
 ? [Diga em inglês] Você gostaria de um pouco de água? => Would you like some water?
 ? [Corrija] I have any friends in Chicago, but I don't have some in Milwaukee. => I have some friends in Chicago, but I don't have any in Milwaukee.
 ? It's easy. {Any} child can do it. (some / any)
@@ -792,7 +792,7 @@ What does everybody in your family do in the same way?
 What did you do all day last Sunday? What do you do every Sunday?
 
 ~test
-? There's food for __. :: everybody | all | every
+? There's food for __. :: everybody | every people | every
 ? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I spent all morning on the phone. | I spent the whole morning on the phone.
 ? [Corrija] Every students have a card, and all have your name. => Every student has a card, and every card has your name. | Every student has a card. | All students have a card.
 ? Every seat {was} taken. (be, past)
@@ -955,7 +955,7 @@ one of two | {either} | You can have {either} room.
 zero of two | {neither} | {Neither} room is free.
 
 ~watch
-Both of us doesn't smoke. => Neither of us smokes. | Both of us don't smoke. :: Zero de dois: neither of us.
+Both of us doesn't smoke. => Neither of us smokes. | Neither of us smoke. | Both of us don't smoke. :: Zero de dois: neither of us.
 None of my parents speaks English. (two people) => Neither of my parents speaks English. | Neither of my parents speak English. :: Dois: neither, não none.
 The two are good. => Both are good. | Both of them are good. | They're both good. :: Os dois = both.
 
