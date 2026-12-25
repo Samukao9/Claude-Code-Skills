@@ -434,6 +434,8 @@ export function forget() {
   run = null;
   stage?.replaceChildren();
 }
+/** What Aspen is told when the question comes from a part of the page outside the lesson. */
+export const lessonNow = () => (run ? where() : null);
 export const nowDoing = () => (run?.acts[run.i] ? `${stepOf(run.step).en}, ${unmarked(run.acts[run.i].label)}` : '');
 /** Something is written on the stage and not answered yet. */
 export const writing = () => !!stage && [...stage.querySelectorAll('input, textarea')].some(x => !x.readOnly && x.type !== 'checkbox' && x.value.trim());

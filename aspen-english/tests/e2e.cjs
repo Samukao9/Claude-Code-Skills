@@ -829,6 +829,71 @@ async function run() {
       await page.keyboard.press('Escape');
       assert.equal(await page.locator('.dialog').count(), 0);
     },
+    async 'the search knows the pages, the subjects, the lists and their groups by the names a learner would type'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.go('mapa');
+      const first = await page.evaluate(async asked => {
+        const [{ search }, { loadFind }] = await Promise.all([import('/js/core/find.js'), import('/js/data.js')]), rows = await loadFind();
+        return Object.fromEntries(asked.map(q => { const [r] = search(rows, q); return [q, r && `${r.k}:${r.at}`]; }));
+      }, ['pontuação', 'falsos amigos', 'números', 'conectivos', 'condicional', 'voz passiva', 'gerúndio', 'reported speech', 'orações relativas', 'artigos', 'tempos verbais', 'verbos irregulares', 'verbos auxiliares', 'vocabulário', 'sondagem', 'conversas', 'phrasal verbs', 'modo escuro', 'gírias', 'falsos cognatos', 'contrações', 'inglês britânico', 'incontáveis']);
+      assert.deepEqual(first, {
+        'pontuação': 'lists:pontuacao', 'falsos amigos': 'lists:falsos-amigos', 'números': 'lists:numeros', conectivos: 'topic:conectivos', condicional: 'topic:condicoes', 'voz passiva': 'topic:passiva', 'gerúndio': 'topic:formas',
+        'reported speech': 'topic:relato', 'orações relativas': 'topic:relativas', artigos: 'topic:artigos', 'tempos verbais': 'page:guia/tempos', 'verbos irregulares': 'page:guia/verbos', 'verbos auxiliares': 'aux:', 'vocabulário': 'page:guia/palavras',
+        sondagem: 'page:guia/sondagem', conversas: 'page:guia/conversas', 'falsos cognatos': 'lists:falsos-amigos', 'contrações': 'lists:formas-curtas', 'inglês britânico': 'lists:britanico', 'incontáveis': 'lists:incontaveis', 'phrasal verbs': 'topic:phrasal', 'modo escuro': 'page:ajustes', 'gírias': 'lists:frases',
+      });
+      await page.getByRole('button', { name: 'Buscar no curso' }).click();
+      await page.locator('.dialog input').fill('pontuação');
+      assert.ok(await page.locator('.dialog .found a').first().evaluate(a => a.getBoundingClientRect().height) < 100, 'a result is short enough to compare with the next one');
+      await page.keyboard.press('Escape');
+      const go = async q => { await page.getByRole('button', { name: 'Buscar no curso' }).click(); await page.locator('.dialog input').fill(q); await page.locator('.dialog .found a').first().click(); };
+      await go('gerúndio');
+      await page.waitForSelector('#assunto-formas[open] summary.reached');
+      assert.equal(await page.locator('#assunto-formas .ways a').count(), 24);
+      assert.match(await page.locator('#assunto-formas').innerText(), /gerúndio/, 'the subject says the names it has in other books');
+      await go('vírgula mostra');
+      const group = page.locator('.family', { has: page.locator('h2.reached') });
+      await group.waitFor();
+      assert.equal(await group.locator('.family-name').getAttribute('aria-expanded'), 'true');
+      assert.equal(await group.locator('.family-name span').first().innerText(), 'A vírgula mostra o que está fora da frase');
+      await page.waitForFunction(() => { const r = document.querySelector('.family h2.reached').getBoundingClientRect(); return r.top >= 0 && r.bottom < innerHeight / 2; }, null, { timeout: 2000 });
+    },
+    async 'a whole question finds the nearest rows, and goes to Aspen from where the learner is'() {
+      const page = await screen({ claude: { reply: { text: 'Think of *make* as creating something.' } } });
+      await page.go('guia/verbos');
+      const box = page.locator('.dialog .finder');
+      await page.keyboard.press('/');
+      await box.locator('input').fill('maisculas');
+      await page.waitForSelector('.dialog .found a >> text=Maiúsculas e pontuação');
+      assert.equal(await box.getByRole('status').innerText(), 'O mais próximo do que você escreveu:');
+      await box.locator('input').fill('qual a diferença entre do e make?');
+      await page.waitForSelector('.dialog .found a >> text=do and make');
+      assert.match(await box.getByRole('status').innerText(), /resultados/);
+      await box.locator('input').press('Enter');
+      assert.equal(await page.evaluate(() => document.activeElement === document.querySelector('.dialog .found a')), true, 'Enter leaves the field for the first answer');
+      await box.getByRole('button', { name: /Perguntar à Aspen/ }).click();
+      await page.waitForSelector('.side .bubble:not(.me) >> text=creating something');
+      assert.equal(await page.locator('.dialog').count(), 0);
+      let asked = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.match(asked, /qual a diferença entre do e make\?/);
+      assert.match(asked, /Verbos irregulares/, 'she knows the page');
+      assert.doesNotMatch(asked, /still open/);
+      await openUnit(page, 'g001');
+      await pastRoot(page);
+      await page.keyboard.press('/');
+      await box.locator('input').fill('why is it are');
+      await box.getByRole('button', { name: /Perguntar à Aspen/ }).click();
+      await page.waitForFunction(() => window.__asked.length === 2);
+      asked = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.match(asked, /That activity is still open: do not give the answer/, 'a question from the search does not open a way around the activity');
+
+      const phone = await screen({ width: 390, height: 749, touch: true });
+      await phone.go('mapa');
+      await phone.getByRole('button', { name: 'Buscar no curso' }).click();
+      await phone.locator('.dialog input').fill('since');
+      await phone.locator('.dialog input').press('Enter');
+      assert.equal(await phone.evaluate(() => document.activeElement.matches('input')), false, 'on a phone the keyboard goes away and the answers stay');
+      assert.ok(await phone.locator('.dialog .found a').count() > 3);
+    },
     async 'the guide practises any tense, verb or reason, counts it where it belongs and gives the lesson back as it was'() {
       const page = await screen({ storage: await here({ clock: 3, pos: { unit: 'g002', step: 'vocab', i: 1 } }) });
       await page.go('guia/tempos');

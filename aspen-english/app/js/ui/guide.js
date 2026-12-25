@@ -20,41 +20,30 @@ import { causeDrill, wordDrill } from '../core/drills.js';
 import { fromItem, buildStep } from '../core/steps.js';
 import { bare, capital } from '../core/markup.js';
 import { stepStatus } from '../core/session.js';
+import { GUIDE } from '../core/pages.js';
 import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
-const PARTS = {
-  gramatica: ['Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
-  auxiliares: ['Verbos auxiliares', '*Be, do, have, will, can* e o *to*: o trabalho de cada um', helpersPart],
-  tempos: ['Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
-  verbos: ['Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
-  listas: ['Listas', 'Falsos amigos, frases prontas, preposições, números e outras', listsPart],
-  sons: ['Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
-  lugares: ['Lugares e caminhos', '*In, on, at* e os outros, desenhados', placesPart],
-  conversas: ['Conversas', 'Todas as simulações do curso', talksPart],
-  livre: ['Prática livre', 'Converse sobre o que quiser e corrija textos seus', freePart],
-  palavras: ['Palavras', 'O vocabulário inteiro, para treinar', wordsPart],
-  sondagem: ['Sondagem', 'O que você já usa, e por onde começar', probePart],
-  livros: ['Os quatro livros', 'Onde cada seção entra na aula', booksPart],
-};
+const DRAW = { gramatica: grammarPart, auxiliares: helpersPart, tempos: tensesPart, verbos: verbsPart, listas: listsPart, sons: soundsPart, lugares: placesPart, conversas: talksPart, livre: freePart, palavras: wordsPart, sondagem: probePart, livros: booksPart };
 const HOME = ['#guia', 'Guia'];
 
 export function guideScreen(app, actions, [name, ...rest]) {
-  return Object.hasOwn(PARTS, name ?? '') ? PARTS[name][2](app, actions, rest) : index();
+  return Object.hasOwn(DRAW, name ?? '') ? DRAW[name](app, actions, rest) : index();
 }
 
 /** A signpost where the ways part. */
 function index() {
   return page({ title: 'Guia', lead: 'Para consultar quando a dúvida aparece, fora da ordem da aula.', seed: 12 }, finder(),
-    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(PARTS).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, mixed(about))))))))));
+    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(GUIDE).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, mixed(about))))))))));
 }
 
 /* Grammar */
 
 function grammarPart(app, actions, [id, spot]) {
   if (Object.hasOwn(app.index.byId, id ?? '')) return rootPage(app, actions, id, spot);
+  if (id) requestAnimationFrame(() => reach(document.querySelector(`#assunto-${CSS.escape(id)} > summary`), 'start'));
   return page({ title: 'Gramática com o porquê', lead: 'Cada assunto junta as unidades do A1 ao C2, da ideia mais simples ao detalhe mais fino.', back: HOME, seed: 21 },
-    finder({ kinds: ['unit', 'ask', 'use'], label: 'Buscar uma dúvida de gramática', hint: 'Por exemplo: por que are', tries: ['por que', 'desde', 'would', 'ainda', 'the'] }),
-    h('div', { class: 'groves' }, app.index.topics.map(t => fold([t.pt, h('small', { class: 'muted' }, mixed(t.about))], String(t.units.length), () => [h('ul', { class: 'units ways' }, t.units.map(u => unitLink(app, u))), h('div', { class: 'row' }, button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, t.pt, t.units) }), h('a', { class: 'btn', href: `#guia/sondagem/${t.key}` }, icon('probe'), 'Sondar este assunto'))]))));
+    finder({ kinds: ['topic', 'unit', 'ask', 'use'], label: 'Buscar uma dúvida de gramática', hint: 'Por exemplo: por que are', tries: ['por que', 'desde', 'would', 'ainda', 'the'] }),
+    h('div', { class: 'groves' }, app.index.topics.map(t => fold([t.pt, h('small', { class: 'muted' }, mixed(t.about))], String(t.units.length), () => [t.also && h('p', { class: 'muted small' }, 'Outros nomes: ', mixed(t.also), '.'), h('ul', { class: 'units ways' }, t.units.map(u => unitLink(app, u))), h('div', { class: 'row' }, button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, t.pt, t.units) }), h('a', { class: 'btn', href: `#guia/sondagem/${t.key}` }, icon('probe'), 'Sondar este assunto'))], { open: t.key === id, id: `assunto-${t.key}` }))));
 }
 
 const drillCauses = (app, actions, name, ids) => actions.practise(`Porquês: ${name}`, async round => causeDrill(await Promise.all(ids.map(loadUnit)), app.store.get().mem, round));

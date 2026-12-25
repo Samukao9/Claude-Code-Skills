@@ -1,6 +1,7 @@
 // Spelling rules. "word | what happens to it | sentence with {the new form} (word) | translation"
 
 # escrita | Quando a palavra muda ao ganhar um final | As regras protegem o som. Cada letra dobrada, trocada ou perdida evita que a leitura saia errada. | g005 g011 g065 g085 g086
+~also ortografia, spelling rules
 
 = -es depois de chiado | Bus e watch já terminam chiando. Um -s colado ali não se ouviria, então entra uma vogal, e a palavra ganha uma sílaba.
 box | boxes | There are six {boxes} (box) outside. | Há seis caixas lá fora.

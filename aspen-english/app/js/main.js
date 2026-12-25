@@ -1,10 +1,10 @@
 // Boot, navigation and what every screen shares.
 import { h, icon, button, dialog, toast } from './ui/dom.js';
 import { mapScreen } from './ui/map.js';
-import { lessonScreen, command, forget, redoPending, practise, flushDrafts, nowDoing, writing } from './ui/lesson.js';
+import { lessonScreen, command, forget, redoPending, practise, flushDrafts, nowDoing, lessonNow, writing } from './ui/lesson.js';
 import { progressScreen, notebookScreen, settingsScreen, finishDialog, pasteDialog } from './ui/pages.js';
 import { guideScreen } from './ui/guide.js';
-import { openFinder } from './ui/finder.js';
+import { openFinder, asksFrom } from './ui/finder.js';
 import { listenKeys } from './ui/keys.js';
 import { closeSide } from './ui/side.js';
 import { s, symbols, tree, SKY } from './ui/art.js';
@@ -188,6 +188,7 @@ async function start(data) {
     return;
   }
   if (isNew && onClaude()) await Promise.race([linked.catch(() => {}), new Promise(ok => setTimeout(ok, PATIENCE))]);
+  asksFrom(() => (route().r === 'aula' && lessonNow()) || { unit: app.index.byId[place(store.get(), app.index.units).unit], step: 'Grammar', activity: `Looking something up in the course, on the page "${document.querySelector('main h1')?.textContent}". The question may be about any other subject.`, open: false, learner: app.learner });
   draw();
   drawSync();
   store.subscribe(x => { drawSync(); tune(x); });

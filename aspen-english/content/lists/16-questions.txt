@@ -1,6 +1,7 @@
 // Question words and the pieces that go with them. "question word | meaning | question with {form} (what the answer would say) | translation"
 
 # perguntas | Palavras de pergunta | A palavra da pergunta segura o lugar da resposta que falta. Depois dela vem o ajudante, a pessoa e o verbo. | g044 g045 g046 g047 g048 b047 b048 b062 k020 | pt
+~also pronomes interrogativos, question words
 
 = Quem e o quê | Who é gente, what é coisa ou ação, e whose é dono. Which aparece quando as opções já estão na mesa.
 who | quem | "{Who} (who / what) is that?" "That's my boss." | "Quem é aquele?" "É o meu chefe."

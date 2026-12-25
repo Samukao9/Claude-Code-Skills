@@ -1,28 +1,28 @@
-// Every unit under one subject, from the first contact to the finest point. "key | name | what it covers | units"
-be | Be, there e it | ser, estar, haver, clima, horas | g001 g002 g010 g036 g037 g038 b082
-presente | Presente | rotina, fatos e o que está acontecendo | g003-g008 b001-b004 k001 k002 d001
-passado | Passado | o que acabou, o que estava acontecendo, o que era costume | g011-g014 g024 g025 b005 b006 b017 k003
-perfect | Present perfect e past perfect | o passado que encosta em outro momento | g015-g020 b007-b015 k004
-futuro | Futuro | planos, decisões, promessas e previsões | g026-g029 b018-b024 k005
-modais | Modais e pedidos | poder, dever, precisar, sugerir e pedir com jeito | g030-g035 g115 g116 b025-b031 b033-b035 k013-k016 d016
-condicoes | If, wish e subjuntivo | o que pode acontecer e o que só existe na imaginação | g111 g112 b032 b036-b039 k021 k030 k035-k037 d020
-passiva | Passiva | quando importa o que foi feito, e não quem fez | g021 g022 b040-b044 k017 k018
-perguntas | Perguntas, respostas e ajudantes | perguntar, confirmar, reagir e responder curto | g023 g039-g048 b047-b050 k019 d004
-relato | Contar o que alguém disse | say, tell e a mudança de tempo | g049 b045 b046 k020
-formas | Verbo + -ing ou to | a forma do segundo verbo | g050-g053 b051-b066 k025-k027 d018
-coringas | Go, get, do, make, have | os verbos que servem para tudo | g009 g054-g057 b016
-pronomes | Pronomes e posse | quem é quem e de quem é | g058-g063 b079-b081 k011
-nomes | Substantivos | plural, contável e incontável, um nome ao lado do outro | g064-g067 b067 b068 b077 b078 k007 k008 d005 d017
-artigos | A, the ou nada | apresentar, retomar e falar em geral | g068-g072 b069-b076 k009
-quantidade | Quantidade e escolha | this, some, any, much, all, both, other | g073-g083 b083-b089 k010 k012
-adjetivos | Adjetivos e advérbios | qualidade, modo e intensidade | g084 g085 g090 g091 b096-b101
-comparar | Comparações | mais, menos, tanto quanto, o melhor | g086-g089 b102-b105
-ordem | Ordem da frase e ênfase | onde cada palavra senta, e o que muda quando ela troca de lugar | g092-g095 b106-b109 k038 d002 d003
-conectivos | Ligar ideias | motivo, contraste, tempo, condição e exemplo | g109 g110 b110-b115 k006 k028 k029 k031-k034 k040 d019 d021
-relativas | Orações relativas | who, that, which, whose, where | g113 g114 b090-b095 k022-k024
-tempo | Preposições de tempo | at, on, in, for, during, by, until | g096-g098 b116-b119
-lugar | Preposições de lugar | in, at, on, to e os caminhos | g099-g103 b120-b123
-ligadas | Preposições que vêm com a palavra | afraid of, good at, listen to | g104-g106 b124-b133 k039
-phrasal | Phrasal verbs | o que a partícula faz com o verbo | g107 g108 b134-b142 d013
-tom | Tom, estilo e conversa | registro, ironia, expressões, humor e fala rápida | d006-d012 d014 d015 d029-d032
-trabalho | Inglês de trabalho e de estudo | negociar, debater, resumir, entrevistar | d022-d028
+// Every unit under one subject, from the first contact to the finest point. "key | name | what it covers | units | the names other books give it"
+be | Be, there e it | ser, estar, haver, clima, horas | g001 g002 g010 g036 g037 g038 b082 | verbo *to be*, there is e there are
+presente | Presente | rotina, fatos e o que está acontecendo | g003-g008 b001-b004 k001 k002 d001 | simple present, present continuous, presente simples, presente contínuo
+passado | Passado | o que acabou, o que estava acontecendo, o que era costume | g011-g014 g024 g025 b005 b006 b017 k003 | simple past, past continuous, used to, passado simples
+perfect | Present perfect e past perfect | o passado que encosta em outro momento | g015-g020 b007-b015 k004 | presente perfeito, passado perfeito
+futuro | Futuro | planos, decisões, promessas e previsões | g026-g029 b018-b024 k005 | futuro simples, future continuous, future perfect
+modais | Modais e pedidos | poder, dever, precisar, sugerir e pedir com jeito | g030-g035 g115 g116 b025-b031 b033-b035 k013-k016 d016 | verbos modais, permissão, conselho, obrigação
+condicoes | If, wish e subjuntivo | o que pode acontecer e o que só existe na imaginação | g111 g112 b032 b036-b039 k021 k030 k035-k037 d020 | condicional, condicionais, *conditionals, subjunctive*
+passiva | Passiva | quando importa o que foi feito, e não quem fez | g021 g022 b040-b044 k017 k018 | voz passiva, passive voice, causative
+perguntas | Perguntas, respostas e ajudantes | perguntar, confirmar, reagir e responder curto | g023 g039-g048 b047-b050 k019 d004 | *question tags*, respostas curtas, short answers
+relato | Contar o que alguém disse | say, tell e a mudança de tempo | g049 b045 b046 k020 | discurso indireto, reported speech, indirect speech
+formas | Verbo + -ing ou to | a forma do segundo verbo | g050-g053 b051-b066 k025-k027 d018 | gerúndio, infinitivo, gerund, infinitive
+coringas | Go, get, do, make, have | os verbos que servem para tudo | g009 g054-g057 b016 | verbos coringa, do ou make
+pronomes | Pronomes e posse | quem é quem e de quem é | g058-g063 b079-b081 k011 | pronomes pessoais, possessivos, reflexivos
+nomes | Substantivos | plural, contável e incontável, um nome ao lado do outro | g064-g067 b067 b068 b077 b078 k007 k008 d005 d017 | nouns, countable, uncountable, plurais
+artigos | A, the ou nada | apresentar, retomar e falar em geral | g068-g072 b069-b076 k009 | artigos, artigo definido, artigo indefinido, articles
+quantidade | Quantidade e escolha | this, some, any, much, all, both, other | g073-g083 b083-b089 k010 k012 | quantificadores, *quantifiers, determiners*
+adjetivos | Adjetivos e advérbios | qualidade, modo e intensidade | g084 g085 g090 g091 b096-b101 | adjectives, adverbs
+comparar | Comparações | mais, menos, tanto quanto, o melhor | g086-g089 b102-b105 | comparativo, superlativo, *comparatives, superlatives*
+ordem | Ordem da frase e ênfase | onde cada palavra senta, e o que muda quando ela troca de lugar | g092-g095 b106-b109 k038 d002 d003 | word order, inversão, inversion
+conectivos | Ligar ideias | motivo, contraste, tempo, condição e exemplo | g109 g110 b110-b115 k006 k028 k029 k031-k034 k040 d019 d021 | conectivos, conjunções, conjunctions, linking words
+relativas | Orações relativas | who, that, which, whose, where | g113 g114 b090-b095 k022-k024 | relative clauses, pronomes relativos
+tempo | Preposições de tempo | at, on, in, for, during, by, until | g096-g098 b116-b119 | prepositions of time
+lugar | Preposições de lugar | in, at, on, to e os caminhos | g099-g103 b120-b123 | prepositions of place, preposições de movimento
+ligadas | Preposições que vêm com a palavra | afraid of, good at, listen to | g104-g106 b124-b133 k039 | regência, *dependent prepositions, collocations*
+phrasal | Phrasal verbs | o que a partícula faz com o verbo | g107 g108 b134-b142 d013 | verbos frasais, partículas
+tom | Tom, estilo e conversa | registro, ironia, expressões, humor e fala rápida | d006-d012 d014 d015 d029-d032 | gírias, slang, idioms, formal e informal
+trabalho | Inglês de trabalho e de estudo | negociar, debater, resumir, entrevistar | d022-d028 | business English, academic English, entrevista de emprego

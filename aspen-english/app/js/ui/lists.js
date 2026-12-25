@@ -24,7 +24,7 @@ export function listsPart(app, actions, [key, item]) {
   if (about) return listPage(app, actions, about, item);
   const { mem } = app.store.get(), firm = l => Object.keys(mem).filter(k => k.startsWith(`list:${l.key}:`) && mem[k].s >= 3).length;
   return page({ title: 'Listas', lead: 'O que nenhuma regra resolve sozinha, em grupos com o mesmo porquê.', back: ['#guia', 'Guia'], seed: 101 },
-    finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['pretender', 'afraid', 'fazer', 'although', 'dentes'] }),
+    finder({ kinds: ['lists', 'group', 'list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['pretender', 'afraid', 'fazer', 'although', 'dentes'] }),
     [...new Set(app.index.lists.map(l => l.shelf))].map(shelf => part(shelf, h('ul', { class: 'catalog' }, app.index.lists.filter(l => l.shelf === shelf).map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, mixed(l.name)), h('span', { class: 'muted' }, mixed(l.lead)), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))))));
 }
 
@@ -39,9 +39,11 @@ function listPage(app, actions, { key, name, lead }, item) {
     const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), words: g.items.map(x => (x.not ? bare(x.en) : bare(x.en).split(',')[0])), apart: g.items.some(x => x.not), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
       table: h('table', { class: 'verbs listing' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Item', 'Na frase'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.items.map(row))) }));
     const where = () => ({ unit: app.index.byId[list.units[0]], step: 'Grammar', activity: `Reading the reference list "${name}" in the guide. ${lead} Its groups: ${list.groups.map(g => g.name).join('; ')}.`, open: false, learner: app.learner });
-    if (item) requestAnimationFrame(() => reach(document.getElementById(`item-${item}`)));
+    // An address names an item or a whole group.
+    const at = item && `${all.some(x => slug(bare(x.en)) === item) ? 'item' : 'group'}-${item}`;
+    if (at) requestAnimationFrame(() => (at.startsWith('group') ? reach(document.querySelector(`#${CSS.escape(at)} h2`), 'start') : reach(document.getElementById(at))));
     return [h('div', { class: 'row' }, button('Treinar a lista', { icon: 'again', kind: 'main', on: () => drill(name, list.groups) }), button('Perguntar', { icon: 'chat', on: () => openChat(where) }),
       h('span', { class: 'muted' }, `${all.length} itens em ${list.groups.length} grupos${firm ? `, ${firm} já firmes` : ''}.`), h('button', { type: 'button', class: 'linkish', on: { click: () => reach(lessons) } }, `Ver as ${list.units.length} unidades que ensinam isto`)),
-      families(groups, { label: `Filtrar: ${unmarked(name)}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.', at: item && `item-${item}` }), lessons];
+      families(groups, { label: `Filtrar: ${unmarked(name)}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.', at }), lessons];
   }));
 }

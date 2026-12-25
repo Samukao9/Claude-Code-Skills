@@ -26,6 +26,7 @@ test('subjects open their ranges, and every unit is in exactly one', () => {
   const { topics, errors } = parseTopics('be | Be | ser e estar | g001-g003 b001', ids);
   assert.deepEqual(errors, []);
   assert.deepEqual(topics, [{ key: 'be', pt: 'Be', about: 'ser e estar', units: ids }]);
+  assert.equal(parseTopics('be | Be | ser e estar | g001-g003 b001 | verbo to be, there is', ids).topics[0].also, 'verbo to be, there is', 'the names that other books give it');
   assert.match(parseTopics('be | Be | x | g001 g002 b001', ids).errors.join(), /g003/);
   assert.match(parseTopics('be | Be | x | g001-g003 b001 g002', ids).errors.join(), /g002.*twice/);
   assert.match(parseTopics('be | Be | x | g001-g003 b001 b009', ids).errors.join(), /b009/);
@@ -90,4 +91,10 @@ test('shelves say the order of the lists, and every list is on exactly one', () 
   assert.match(parseShelves('A | frases phrasal plurais\nB | frases', keys).errors.join(), /shelves\.txt:2 .*frases.*twice/);
   assert.match(parseShelves('A | frases phrasal plurais outra', keys).errors.join(), /shelves\.txt:1 .*outra/);
   assert.match(parseShelves('frases phrasal plurais', keys).errors.join(), /expected/);
+});
+
+test('a list says the other names that it has in books and classes', () => {
+  const { lists, errors } = parseLists('# falsos | Falsos amigos | Cara de português. | g001\n~also falsos cognatos, false friends\n\n= Um | Porque sim.\npretend | fingir | I {pretend}. | Eu finjo.', 'x.txt', ['g001']);
+  assert.deepEqual([errors, lists[0].also, lists[0].groups.length], [[], 'falsos cognatos, false friends', 1]);
+  assert.match(parseLists('~also x', 'x.txt', []).errors.join(), /x\.txt:1 .*list/);
 });

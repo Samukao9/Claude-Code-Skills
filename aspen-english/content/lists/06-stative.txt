@@ -1,6 +1,7 @@
 // Verbs that describe a state. "verb | meaning | sentence | translation"
 
 # estado | Verbos de estado | Know, want e belong contam como as coisas são. Nada se mexe, então o -ing não tem o que mostrar. | b003 b004 k001
+~also verbos sem -ing, *stative verbs*, state verbs
 
 = Na cabeça | Saber não começa e não termina enquanto você olha. É como uma foto. Com think e feel existe a versão em movimento: I'm thinking about it é a cabeça trabalhando agora.
 believe | acreditar | I {believe} (believe) you. | Eu acredito em você.
@@ -68,6 +69,7 @@ sound | soar, parecer (de ouvir) | That {sounds} (sound) good. | Parece uma boa 
 weigh | pesar | My bag {weighs} (weigh) fifty pounds. | A minha mala pesa cinquenta libras.
 
 # get | Get e a mudança de estado | Be mostra o estado pronto. Get mostra a chegada até ele: it's dark, it's getting dark. | g055 b044 k018
+~also get como "ficar"
 
 = Get + adjetivo | O português diz isso com "ficar" ou com um verbo em -ecer: ficar com fome, escurecer. O inglês usa uma peça só, e ela serve para qualquer adjetivo que possa mudar.
 get angry | ficar com raiva | Don't get {angry}. | Não fique com raiva.

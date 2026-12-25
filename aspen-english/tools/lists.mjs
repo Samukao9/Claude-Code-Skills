@@ -43,16 +43,16 @@ export const unitsIn = list => list.split(' ').flatMap(r => {
   return Array.from({ length: Math.max(1, z.slice(1) - a.slice(1) + 1) }, (_, i) => a[0] + String(+a.slice(1) + i).padStart(3, '0'));
 });
 
-/** "be | Be | ser e estar | g001-g003 b001". `ids` are all the units: each one has to be here once. */
+/** "be | Be | ser e estar | g001-g003 b001 | verbo to be". The last part is optional: the names that other books give the subject. `ids` are all the units: each one has to be here once. */
 export function parseTopics(text, ids) {
   const topics = [], errors = [], seen = new Set();
   for (const [line, n] of linesOf(text)) {
     const fail = m => errors.push(`topics.txt:${n} ${m}`);
-    const [key, pt, about, list] = line.split(' | ').map(clean);
-    if (!list) { fail('expected "key | name | about | units"'); continue; }
+    const [key, pt, about, list, also] = line.split(' | ').map(clean);
+    if (!list) { fail('expected "key | name | about | units | other names"'); continue; }
     const units = unitsIn(list);
     for (const u of units) { if (!ids.includes(u)) fail(`no unit ${u}`); else if (seen.has(u)) fail(`${u} is here twice`); seen.add(u); }
-    topics.push({ key, pt, about, units });
+    topics.push({ key, pt, about, units, ...(also && { also }) });
   }
   const left = ids.filter(id => !seen.has(id));
   if (left.length) errors.push(`topics.txt: units in no subject: ${left.join(' ')}`);
@@ -101,6 +101,7 @@ export function parseTenses(text, ids) {
 /**
  * "# plurais | name | about | units" opens a list (and "| pt" at the end says that its clues are in Portuguese), "= group | reason" a group in it, and each line is one item:
  * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts. A fifth part has the wrong ways to write the sentence, with " / " between them.
+ * "~also", under the name of the list, has the names that books and classes give it.
  */
 export function parseLists(text, file, ids) {
   const lists = [], errors = [];
@@ -116,6 +117,7 @@ export function parseLists(text, file, ids) {
       for (const u of list.units) if (!ids.includes(u)) fail(`no unit ${u}`);
       continue;
     }
+    if (line.startsWith('~also ')) { if (list) list.also = line.slice(6); else fail('the other names go under the name of a list'); continue; }
     if (line.startsWith('= ')) {
       const [name, why] = parts;
       if (!list || !why) { fail('expected "= group | reason" inside a list'); continue; }

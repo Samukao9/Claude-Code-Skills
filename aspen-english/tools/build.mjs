@@ -8,6 +8,7 @@ import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.
 import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
+import { pageRows, topicRows, listRows } from '../app/js/core/pages.js';
 import { parseFree, freeWords } from './free.mjs';
 import { parseTongues, marker, setApart } from './tongue.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
@@ -141,6 +142,7 @@ write('shelf.json', rows(set.units.flatMap(u => (u.covers ?? []).flatMap(c => c.
 write('find.json', rows([
   ...set.units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
   ...helperRows({ door: set.door, words: set.helpers }),
+  ...topicRows(set.topics), ...listRows(set.lists), ...pageRows(),
   ...set.units.flatMap(u => (u.why?.asks ?? []).map((a, i) => ({ k: 'ask', at: u.id, i, t: a.q }))),
   ...set.units.flatMap(u => (u.why?.uses ?? []).map((x, i) => ({ k: 'use', at: u.id, i, t: x.form, s: x.when }))),
   ...units.flatMap(u => u.words.map(w => ({ k: 'word', at: u.id, t: w.w, s: w.pt }))),

@@ -57,17 +57,17 @@ const leftOpen = new Set();
  * Groups that share a reason. Closed, each one shows its reason and the words it holds; a tap on the name opens the table. A field leaves only the
  * rows with what was typed, and opens them. Each row keeps its words in data-find.
  * @param {{name: string, why: string, mark?: Element, words: string[], apart?: boolean, label: string, drill?: () => void, table: HTMLElement}[]} groups
- * @param {{label: string, hint: string, none: string, at?: string}} texts `at` is the id of a row whose group starts open
+ * @param {{label: string, hint: string, none: string, at?: string}} texts `at` is the id of a row, or of a group, that starts open
  */
 export function families(groups, { label, hint, none, at }) {
   const all = groups.map((g, i) => {
-    const key = `${label} ${g.name}`, id = `${slug(label)}-${i}`, rows = [...g.table.querySelectorAll('tbody tr')];
-    if (at && rows.some(r => r.id === at)) leftOpen.add(key);
+    const key = `${label} ${g.name}`, id = `${slug(label)}-${i}`, own = `group-${slug(g.name)}`, rows = [...g.table.querySelectorAll('tbody tr')];
+    if (at && (at === own || rows.some(r => r.id === at))) leftOpen.add(key);
     const name = h('button', { type: 'button', class: 'family-name', 'aria-controls': id, on: { click: () => { const open = !el.classList.contains('open'); show(open); leftOpen[open ? 'add' : 'delete'](key); if (!open && el.getBoundingClientRect().top < 0) el.scrollIntoView(); } } },
       h('span', {}, mixed(g.name)), h('span', { class: 'count' }, `${rows.length} ${rows.length === 1 ? 'item' : 'itens'}`), icon('down'));
     const words = h('p', { class: 'family-words en', lang: 'en', 'aria-hidden': 'true' }, g.apart ? g.words.flatMap(w => [h('span', {}, w), ' ']) : g.words.join(', ')), table = h('div', { class: 'tablewrap', id }, g.table);
     const drill = g.drill && h('div', { class: 'row' }, button(g.label, { icon: 'again', on: g.drill }));
-    const el = h('section', { class: 'family' }, h('div', { class: 'family-head' }, h('h2', {}, name), g.mark, h('p', { class: 'family-why' }, mixed(g.why)), drill), words, table);
+    const el = h('section', { class: 'family', id: own }, h('div', { class: 'family-head' }, h('h2', {}, name), g.mark, h('p', { class: 'family-why' }, mixed(g.why)), drill), words, table);
     function show(open) {
       el.classList.toggle('open', open);
       name.setAttribute('aria-expanded', String(open));
@@ -86,9 +86,9 @@ export function families(groups, { label, hint, none, at }) {
   return [h('div', { class: 'ask-field' }, icon('search'), field), nothing, all.map(f => f.el)];
 }
 
-/** Brings to view what the address names, and says which one it is. */
-export function reach(el) {
+/** Brings to view what the address names, and says which one it is. What may be taller than the window comes by its `start`. */
+export function reach(el, block = 'center') {
   if (!el) return;
   el.classList.add('reached');
-  requestAnimationFrame(() => { el.scrollIntoView({ block: 'center' }); el.querySelector('a, button, summary')?.focus({ preventScroll: true }); });
+  requestAnimationFrame(() => { el.scrollIntoView({ block }); (el.matches('summary') ? el : el.querySelector('a, button, summary'))?.focus({ preventScroll: true }); });
 }

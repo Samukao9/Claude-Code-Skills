@@ -98,7 +98,7 @@ export function validateHelpers({ door, words }, ids, bench) {
 export function helperRows({ door, words }) {
   const doubts = (x, at) => (x.why?.asks ?? []).map((a, i) => ({ k: 'auxq', at, i, t: a.q }));
   return [
-    { k: 'aux', at: '', t: door.title, s: 'auxiliar, ajudante, ajudantes, modal, modais, modal verbs, helping verbs' },
+    { k: 'aux', at: '', t: door.title, a: 'auxiliar, ajudante, ajudantes, modal, modais, modal verbs, helping verbs' },
     ...words.map(w => ({ k: 'aux', at: w.key, t: [...new Set([w.key, ...w.forms, ...w.short])].join(', '), s: w.pt })),
     ...doubts(door, ''), ...words.flatMap(w => doubts(w, w.key)),
   ];
