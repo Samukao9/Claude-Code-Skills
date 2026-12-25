@@ -95,7 +95,28 @@ test('a whole question finds what has the words that matter', () => {
   assert.deepEqual(found('apresentação da virgulas'), [true, 'b1'], 'a word that nobody has is left out');
   assert.deepEqual([found('zzzz'), found('como se diz'), found(' ')], [[true], [true], [true]]);
   const by = [{ k: 'lists', at: 'l', t: '*Phrasal verbs*, o que são', s: 'é isto' }, { k: 'topic', at: 'p', t: '*Phrasal verbs*' }];
-  assert.deepEqual(answers(by, 'o que é phrasal verbs').rows.map(r => r.at), ['l', 'p'], 'one row that has the little words too does not hide the others');
+  assert.deepEqual(answers(by, 'o que é phrasal verbs').rows.map(r => r.at), ['p', 'l'], 'the little words of the question change nothing');
+  const small = [{ k: 'unit', at: 'few', t: 'few people' }, { k: 'use', at: 'a-few', t: 'I have a few friends' }, { k: 'use', at: 'much', t: 'a lot' }];
+  assert.deepEqual(answers(small, 'a few').rows.map(r => r.at), ['a-few', 'few'], 'but they count when the row has the phrase as it was written');
+  const why = [{ k: 'aux', at: 'be', t: 'be, am, is, are' }, { k: 'ask', at: 'b2', t: 'Por que *he works*?' }, { k: 'ask', at: 'g1', t: 'Por que *you* leva *are* até para uma pessoa?' }];
+  assert.deepEqual(['por que are', 'porque are?', 'are'].map(q => answers(why, q).rows.map(r => r.at)), [['g1', 'be'], ['g1', 'be'], ['be', 'g1']], 'who asks why is after a reason');
+  const named = [{ k: 'topic', at: 'work', t: 'Inglês de trabalho', a: 'entrevista de emprego' }, { k: 'free', at: 'talk', t: 'Entrevista de emprego' }];
+  assert.deepEqual(answers(named, 'entrevista de emprego').rows.map(r => r.at), ['talk', 'work'], 'the name itself comes before another name');
+});
+
+test('a sound answers to what people call it', () => {
+  const some = [{ k: 'use', at: 'g080', t: 'most of my friends, some of the rooms', s: 'uma parte do grupo' }, { k: 'sound', at: 'th', t: '*TH* com voz (*this, brother*)' }, { k: 'sound', at: 'r', t: '*R* depois de vogal', a: 'r caipira' }, { k: 'list', at: 'x', t: 'the car', s: 'o carro' }];
+  const first = q => answers(some, q).rows[0]?.at;
+  assert.deepEqual(['som do th', 'pronúncia do TH', 'como se pronuncia o th?', 'r caipira', 'sons'].map(first), ['th', 'th', 'th', 'r', 'th']);
+});
+
+test('"do" is a verb between two verbs, and a little word between two others', () => {
+  const some = [
+    { k: 'use', at: 'got', t: 'do the dishes and go', s: 'passado' }, { k: 'verb', at: 'go', t: 'go, went, gone', s: 'ir' }, { k: 'verb', at: 'do', t: 'do, did, done', s: 'fazer' }, { k: 'verb', at: 'write', t: 'write, wrote, written', s: 'escrever' },
+    { k: 'aux', at: 'do', t: 'do', s: 'does, did' }, { k: 'unit', at: 'g056', t: 'do and make' }, { k: 'unit', at: 'make', t: 'make it' },
+  ], first = q => { const [r] = answers(some, q).rows; return `${r?.k}:${r?.at}`; };
+  assert.deepEqual(['passado do go', 'passado do verbo go', 'particípio de write', 'passado do do'].map(first), ['verb:go', 'verb:go', 'verb:write', 'verb:do']);
+  assert.deepEqual(['do ou make', 'diferença entre do e make', 'do', 'quando usar do'].map(first), ['unit:g056', 'unit:g056', 'aux:do', 'aux:do']);
 });
 
 test('a slip of one letter, or a wrong end, still finds the word', () => {

@@ -106,7 +106,8 @@ test('who looks for a helper word lands on its page before anywhere else', () =>
 # must | must, have to | must, have to, had to | mustn't | dever, ter que | g001
 # to | to | to, going to | wanna, gonna | a, para | g001`, 'helpers.txt');
   const rows = [...others, ...helperRows(more)], first = q => { const r = search(rows, q)[0]; return `${r.k}:${r.at}`; };
-  for (const [q, at] of [['do', 'aux:do'], ['does', 'aux:do'], ["don't", 'aux:do'], ['to', 'aux:to'], ['gonna', 'aux:to'], ['must', 'aux:must'], ['have to', 'aux:must'], ['auxiliares', 'aux:'], ['verbos auxiliares', 'aux:'], ['auxiliar', 'aux:'], ['ajudante', 'aux:'], ['modal', 'aux:']]) assert.equal(first(q), at, q);
+  for (const [q, at] of [['do', 'aux:do'], ['does', 'aux:do'], ["don't", 'aux:do'], ['to', 'aux:to'], ['gonna', 'aux:to'], ['must', 'aux:must'], ['have to', 'aux:must'], ['auxiliares', 'aux:'], ['verbos auxiliares', 'aux:'], ['auxiliar', 'aux:'], ['ajudante', 'aux:'], ['modal', 'aux:'],
+    ['verbo to do', 'aux:do'], ['to do', 'aux:do'], ['verbo do', 'aux:do'], ['auxiliar do', 'aux:do'], ['modal must', 'aux:must'], ['verbo must', 'aux:must'], ['verbo dever', 'aux:must'], ['infinitivo', 'aux:to'], ['verbo to', 'aux:to']]) assert.equal(first(q), at, q);
   assert.deepEqual(search(rows, 'não tem tradução').map(r => [r.k, r.at, r.i]), [['auxq', '', 0]], 'a doubt of a page is found by its words');
   assert.equal(first('fazer'), 'unit:g005', 'a meaning in Portuguese follows the usual order');
 });

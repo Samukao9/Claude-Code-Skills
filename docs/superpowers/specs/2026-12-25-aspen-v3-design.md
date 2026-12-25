@@ -26,8 +26,10 @@ O conteúdo fica em `content/helpers.txt`, com as mesmas travas das unidades: ex
 
 ## O que faltava no conteúdo
 
-- Seis listas novas, 910 itens: falsos amigos nos dois sentidos, um verbo em português que são vários em inglês, uma palavra que são várias, palavras de pergunta, números com datas, horas e medidas americanas, e frases prontas. São 20 listas agora, em seis prateleiras. Cada lista abre por grupos, porque inteira ela fica comprida demais para um celular.
+- Sete listas novas, 967 itens: falsos amigos nos dois sentidos, um verbo em português que são vários em inglês, uma palavra que são várias, palavras de pergunta, números com datas, horas e medidas americanas, frases prontas, e maiúsculas e pontuação. São 21 listas agora, em seis prateleiras. Cada lista abre por grupos, porque inteira ela fica comprida demais para um celular.
 - Prática livre: 14 conversas prontas, um assunto escolhido pela pessoa com um amigo, alguém do contra ou um entrevistador, um texto próprio corrigido para amigos, trabalho ou situação formal, e uma ideia em português que a pessoa tenta em inglês antes de ver como um americano diria. Sem o Claude, a conversa segue falas fixas e a correção vira lista de conferência.
+
+O corretor ignora maiúscula e pontuação de propósito, então nada no curso ensinava onde elas entram. A lista nova treina isso pela escolha da frase bem escrita, e uma resposta digitada sem a maiúscula continua certa, com um aviso de quais palavras a levam.
 
 A pista de um item de lista é em português, fica separada da frase em inglês e nunca é lida em voz alta.
 
@@ -62,6 +64,16 @@ Uma ideia organiza a rodada: cada etapa da aula tem um lugar na montanha.
 ## O inglês dentro do português
 
 As explicações são em português e citam inglês o tempo todo: "por que am com I". Sem marca, o "a" e o "do" das duas línguas se confundem, e o leitor de tela lê tudo com sotaque de português. O build marca cada palavra, frase ou terminação em inglês, e a página a desenha com a letra do inglês e o idioma declarado. Um exemplo em português vai entre aspas. As palavras das listas são inglês em qualquer lugar; as poucas que existem nas duas línguas têm uma regra cada, com frases de teste. As frases fixas da tela levam a marca à mão, e a suíte acusa um asterisco que apareça na página.
+
+## Busca
+
+A busca achava itens, e não os lugares: "pontuação", "gerúndio" e "tempos verbais" não davam em nada, e uma dúvida escrita inteira também não.
+
+- As páginas, os 27 assuntos, as 21 listas, os grupos de cada lista e os sons respondem pelo nome e pelos nomes que os livros e as aulas dão a eles. "Verbo to be" abre a página de be, e "som do th", a do TH.
+- As palavrinhas de uma pergunta não contam. "Do" é verbo em "do e make" e palavrinha em "passado do go".
+- Quem pergunta "por que" recebe primeiro as dúvidas respondidas.
+- Sem nenhum resultado com todas as palavras, vêm os que têm as mais raras. Uma palavra de seis letras ou mais com uma letra trocada ainda é encontrada.
+- A última linha manda a pergunta à Aspen, com a página ou a atividade em que a pessoa está. Numa atividade aberta, ela responde com pista.
 
 ## Funcionamento
 

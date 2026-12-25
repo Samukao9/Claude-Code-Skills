@@ -90,14 +90,16 @@ Reúna num guia o que serve para consultar fora da ordem da aula. Cada parte tem
 - be, do, have, to, will, would, can, could, may, must e should, com uma página para cada palavra e uma bancada em que eu escolho a pessoa, o verbo, o ajudante e a forma, e vejo as peças trocarem de lugar com a frase em português embaixo
 - os tempos verbais, com a frase que se monta na tela
 - os verbos irregulares em famílias
-- as listas de referência dos livros e as do brasileiro: falsos amigos, uma palavra em português que são várias em inglês, números, datas e medidas. Cada grupo de itens tem a mesma razão
+- as listas de referência dos livros e as do brasileiro: falsos amigos, uma palavra em português que são várias em inglês, números, datas e medidas, maiúsculas e pontuação. Cada grupo de itens tem a mesma razão
 - os sons, as preposições desenhadas, as conversas e o vocabulário
 
 A prática livre fica no guia: converso sobre qualquer assunto, trago um texto meu para corrigir e tento em inglês uma ideia que tenho em português.
 
 A sondagem pergunta por assunto, sem pista, mostra o que já uso e aponta a primeira unidade que vale estudar.
 
-Pronto quando a busca acha uma dúvida em português ("por que are"), uma palavra, um verbo, um ajudante e um item de lista, a bancada monta a frase certa em todas as combinações, e treinar, conversar ou sondar não muda o ponto da aula nem as unidades encerradas.
+A busca atende por todos os nomes: o do livro, o da aula de português e o do dia a dia. Uma pergunta inteira traz as páginas mais próximas e pode ir à Aspen junto com a atividade em que estou.
+
+Pronto quando a busca leva ao lugar certo "verbo to be", "gerúndio", "passado do go", "som do th", "por que are", "qual a diferença entre do e make?" e uma palavra com um erro de digitação, a bancada monta a frase certa em todas as combinações, e treinar, conversar ou sondar não muda o ponto da aula nem as unidades encerradas.
 
 ### 8. Verificar
 
@@ -237,6 +239,7 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - O Claude só fala com o microfone fechado, e a voz que eu paro só volta com um toque meu. A voz do navegador entra quando a do Claude falha, nunca por cima da minha pausa.
 - Conferir com uma lacuna vazia não é tentativa: diga qual falta e deixe a pista onde estava. No TESTE, nenhuma cor, letra ou pista aparece antes do fim.
 - Esquecer o apóstrofo de uma contração ou juntar duas palavras é descuido de escrita: aceite e mostre a forma certa. Its e it's, were e we're são palavras diferentes, e a troca é erro.
+- O corretor ignora maiúscula e pontuação para não recusar uma resposta certa. Diga qual palavra ficou sem maiúscula, e treine a pontuação pela escolha da frase bem escrita.
 - O inglês citado no meio da explicação em português se perde: "a" e "do" existem nas duas línguas. Dê a ele outra letra e o idioma declarado.
 - A dica em português de um item de lista fica fora da frase em inglês, ou a voz inglesa lê as duas.
 - O Claude responde com marcas de Markdown. Desenhe as marcas em vez de mostrar os asteriscos.

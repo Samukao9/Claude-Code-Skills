@@ -18,6 +18,7 @@ words: red, rental, right, road, around, arrive
 pairs: red/head, right/height, road/hoed, rat/hat, rose/hose
 line: Ray returned the red racing skis to the rental room.
 # r-final | ɚ | R depois de vogal (car, winter)
+also: r caipira, r retroflexo
 mouth: Chegue na vogal e puxe a língua para trás no fim. O R americano é sempre pronunciado.
 trap: Engolir o R ou usar o R do interior curto demais.
 words: car, winter, order, four, weather, counter
@@ -30,6 +31,7 @@ words: house, help, here, behind, helmet, happy
 pairs: hear/ear, hat/at, hold/old, heat/eat, hair/air
 line: He helped her find her helmet behind the house.
 # flap-t | ɾ | T americano entre vogais (water, city)
+also: t com som de r, *flap T*
 mouth: Um toque rápido da língua no céu da boca, igual ao R de "caro".
 trap: Pronunciar um T forte e pausado, como se lesse letra por letra.
 words: water, city, better, little, party, waiting
@@ -40,18 +42,21 @@ trap: Dar o mesmo peso a todas as sílabas, como em português.
 words: about, ago, problem, Canada, banana, support
 line: A banana and a sandwich are a problem for Amanda.
 # final-consonants | t̚ | Consoante no fim, sem vogal extra (big, book)
+also: consoante final
 mouth: Feche a consoante e pare. Nada de "i" depois.
 trap: Acrescentar vogal: "bigui", "booki", "Facebooki".
 words: big, book, help, stop, club, laptop
 pairs: big/biggie, dog/doggy, luck/lucky, rock/rocky, sleep/sleepy
 line: Stop at the club and pick up a big black bag.
 # s-cluster | sk sp st | S no começo sem "es" (ski, stop)
+also: encontro de consoantes
 mouth: Comece direto no chiado do S, comprido, e emende a consoante.
 trap: Colocar um "i" antes: "iski", "istop", "ispeak".
 words: ski, stop, speak, slope, snow, student
 pairs: state/estate, steam/esteem, sleep/asleep, spire/aspire, scent/ascent
 line: Strong students still speak slowly at the start of a ski season.
 # ship-sheep | ɪ i | I curto e I longo (ship, sheep)
+also: vogal curta e vogal longa
 mouth: ɪ é curto, língua relaxada, boca um pouco mais aberta. i é longo, com sorriso.
 trap: Usar o "i" do português para os dois.
 words: fit, feet, live, leave, hit, heat
@@ -82,12 +87,14 @@ words: call, coat, talk, toast, cold, hold
 pairs: call/coal, bought/boat, saw/so, law/low, caught/coat
 line: Joe wrote a note at the cold hotel.
 # ed-endings | t d ɪd | Final -ed (worked, called, wanted)
+also: pronúncia do passado regular
 mouth: Depois de som sem voz, T. Depois de som com voz, D. Só depois de T ou D nasce uma sílaba nova: ɪd.
 trap: Falar "work-ed" e "call-ed" com sílaba extra.
 words: worked, called, wanted, asked, rented, cleaned
 pairs: work/worked, rent/rented, call/called, need/needed, watch/watched
 line: She worked, cleaned, waited and finally relaxed.
 # s-endings | s z ɪz | Final -s (works, calls, watches)
+also: pronúncia do plural e da terceira pessoa
 mouth: Depois de som sem voz, S. Depois de som com voz, Z. Depois de s, z, sh, ch, x, a sílaba extra ɪz.
 trap: Esquecer o -s ou chiar todos iguais.
 words: works, calls, watches, boots, gloves, boxes
@@ -159,11 +166,13 @@ trap: Pronunciar "I am", "it is", "you are" inteiros o tempo todo.
 words: I'm, they're, it's, we're, isn't, aren't
 line: They're late, it's cold, and we're out of gloves.
 # weak-forms | ə | Palavrinhas fracas (to, for, of, and)
+also: formas fracas, *weak forms*
 mouth: Diga as palavras de conteúdo com força e passe correndo pelas outras: to = tə, for = fɚ, of = əv, and = ən.
 trap: Dar o mesmo peso a cada palavra.
 words: to, for, of, and, from, at
 line: It's a cup of coffee for you and a bag of ice for Tom.
 # linking | ‿ | Ligação entre palavras
+also: palavras emendadas, *connected speech*
 mouth: Consoante final gruda na vogal seguinte: "pick‿it‿up" vira "pi-ki-tup".
 trap: Fazer uma pausa entre cada palavra.
 words: pick, look, turn, off, of, up
@@ -175,28 +184,33 @@ words: did, would, could, got, meet, you
 pairs: did he/did you, would he/would you, got it/got you
 line: Did you say you would meet your friend? Would you call me?
 # reductions | gʌnə wɑnə | Reduções da fala rápida
+also: *gonna, wanna, gotta*
 mouth: "Going to" + verbo = gonna. "Want to" = wanna. "Have to" = hafta. Fala informal, não escrita formal.
 trap: Usar gonna antes de lugar: "I'm gonna the store" não existe.
 words: going, want, have, got, kind, out
 pairs: want to/wanted, going to/gone, have to/had to
 line: I'm going to leave early because I have to call my mom.
 # shifting-stress | ˈ | A sílaba forte (paCIfic, REcord e reCORD)
+also: sílaba tônica, tonicidade, *word stress*
 mouth: Uma sílaba leva quase toda a força, e as outras encolhem: paCIfic, hyPOthesis. Em muitos pares ela muda com o papel da palavra: substantivo na primeira, verbo na segunda.
 trap: Pôr a força onde o português poria, ou dizer o nome e o verbo do mesmo jeito.
 words: record, present, increase, export, contract, refund
 pairs: desert/dessert, contract/contact, present/percent
 line: They refund the deposit, and the refund takes a week.
 # compound-stress | ˈ | SKI boots, CREDIT card
+also: tonicidade dos nomes compostos
 mouth: Em nomes compostos, a força fica na primeira palavra: SKI boots, STATE Street. Em adjetivo + nome, e em nomes com Avenue, Park ou Station, na última: new BOOTS, Fifth AVenue.
 trap: Acentuar sempre a última palavra, como em português.
 words: ski boots, credit card, parking lot, bus stop, snow pants, front desk
 line: Leave your credit card at the front desk by the parking lot.
 # rising | ↗ | Entonação que sobe
+also: pergunta de sim ou não, *intonation*
 mouth: Em pergunta de sim ou não, a voz sobe na última palavra forte.
 trap: Fazer a pergunta com a voz caindo, que soa como afirmação ou impaciência.
 words: ready, okay, really, here, right, sure
 line: Are you ready? Is this your first time here?
 # falling | ↘ | Entonação que cai
+also: afirmações e pedidos, *intonation*
 mouth: Em pergunta com what, where, why, how, a voz sobe na palavra forte e cai no fim.
 trap: Subir no fim de toda pergunta.
 words: where, when, why, how, what, who
@@ -207,11 +221,13 @@ trap: Descer em cada item, como se a frase já tivesse acabado.
 words: skis, boots, poles, coffee, tea, water
 line: Would you like coffee, tea or hot chocolate?
 # contrast-stress | ˈ | Força para corrigir ou comparar
+also: ênfase, *sentence stress*
 mouth: A palavra que muda leva a força: "I said LEFT, not RIGHT."
 trap: Repetir a frase toda mais alto em vez de destacar a palavra certa.
 words: left, right, mine, yours, this, that
 line: This one isn't mine. Mine is the blue one.
 # teen-ty | -ˈtin -ti | Thirteen e thirty
+also: treze ou trinta
 mouth: -teen é forte e longo, com T de verdade. -ty é fraco, e o T vira o R de "caro".
 trap: Dizer os dois iguais e errar preço, idade e horário.
 words: thirteen, thirty, fifteen, fifty, eighteen, eighty
@@ -224,6 +240,7 @@ words: off, up, on, out, away, back
 pairs: off/of, out/ought, on/own
 line: Put it on, zip it up and turn the light off.
 # silent-letters | ∅ | Letras mudas
+also: letra muda, letra que não se pronuncia
 mouth: K em "know", W em "write", L em "walk", B em "climb", T em "listen", H em "hour": não se pronunciam.
 trap: Ler tudo que está escrito.
 words: know, write, walk, climb, listen, hour
@@ -235,12 +252,14 @@ words: information, station, decision, vacation, question, attention
 pairs: vision/fission, action/auction, nation/notion
 line: The decision about the station needs more information.
 # glottal-t | ʔ | T preso antes de N e no fim (button, not)
+also: *glottal stop*
 mouth: Prenda o ar na garganta e solte direto no N, pelo nariz: "moun-n". No fim da palavra, prenda e não solte: "not", "wait".
 trap: Dizer "moun-tain" com T forte, ou "noti" com uma vogal no fim.
 words: mountain, button, written, forgotten, not, wait
 pairs: written/rhythm, button/budding, certain/curtain
 line: It's written on the button of the mountain jacket.
 # thought-groups | / | Blocos de ideia
+also: ritmo, pausas
 mouth: Fale em blocos, com uma palavra forte em cada um, e respire entre eles.
 trap: Falar a frase inteira sem respirar ou parar no meio de um bloco.
 words: however, although, because, instead, actually, probably

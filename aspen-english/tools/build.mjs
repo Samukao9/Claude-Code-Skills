@@ -148,7 +148,7 @@ write('find.json', rows([
   ...units.flatMap(u => u.words.map(w => ({ k: 'word', at: u.id, t: w.w, s: w.pt }))),
   ...verbs.flatMap(g => g.verbs.map(v => ({ k: 'verb', at: v.b, t: `${v.b}, ${v.p}, ${v.pp}`, s: v.pt }))),
   ...Object.entries(set.tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
-  ...Object.values(set.sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
+  ...Object.values(set.sounds).map(x => ({ k: 'sound', at: x.id, t: x.name, a: x.also })),
   ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
   ...set.lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
   ...free.scenes.map(x => ({ k: 'free', at: x.key, t: x.name, s: x.about })),

@@ -124,8 +124,8 @@ Uma tradução que aceita vários caminhos e quer um só leva a pista entre par�
 | `verbs.txt` | `= família \| por quê` e, abaixo dela, `go went gone \| ir`. Uma barra separa duas formas do mesmo tempo, a americana primeiro |
 | `places.txt` | `in \| dentro de \| The boots are {in} the box. \| As botas estão na caixa.` |
 | `tenses.txt` | `# past-simple \| passado simples \| g011 b005` e as linhas `when:`, `why:`, `draw:` e `ex:` |
-| `topics.txt` | `be \| Be \| ser e estar \| g001-g003 b001`. Toda unidade entra em um assunto, e só em um |
-| `sounds.txt` | os sons, com os pares que os brasileiros confundem |
+| `topics.txt` | `formas \| Verbo + -ing ou to \| a forma do segundo verbo \| g050-g053 \| gerúndio, infinitivo`. Toda unidade entra em um assunto, e só em um. O último campo, opcional, traz os outros nomes do assunto, para a busca |
+| `sounds.txt` | os sons, com os pares que os brasileiros confundem. A linha `also:` traz os outros nomes do som: `r caipira, r retroflexo` |
 | `lists/*.txt` | as listas de consulta |
 | `shelves.txt` | `Verbos \| estado subjuntivo formas-curtas`. Cada linha é uma prateleira do catálogo, na ordem em que aparece. Toda lista fica em uma prateleira, e só em uma |
 | `helpers.txt` | as páginas de be, do, have, to e dos modais |
@@ -157,6 +157,16 @@ thirteen | treze | We need {thirteen} (13) helmets. | Precisamos de treze capace
 ```
 
 Um algarismo na pista pede a resposta por extenso. Quem escreve "13" recebe um aviso e tenta de novo sem perder a tentativa.
+
+A linha `~also`, logo abaixo do cabeçalho, dá os outros nomes da lista, separados por vírgula: `~also falsos cognatos, heterossemânticos`. A busca responde por eles.
+
+O corretor ignora maiúscula e pontuação, para não recusar uma resposta certa por causa delas. Por isso um item que ensina a escrever leva, num quinto campo, os jeitos errados separados por ` / `, e o treino vira uma escolha entre as frases:
+
+```
+Monday | segunda-feira | We open on {Monday}. | Abrimos na segunda. | We open on monday.
+```
+
+As frases erradas têm as mesmas letras da certa. O build recusa a que muda uma palavra.
 
 ### Verbos auxiliares
 

@@ -95,11 +95,13 @@ export function validateHelpers({ door, words }, ids, bench) {
 }
 
 /** What the search finds: the door, the page of each word by any of its forms, and the doubts. */
+/** What classes call them. The rest are modals. */
+const NAMED = { be: 'verbo *to be*', do: 'verbo *to do*', have: 'verbo *to have*', to: 'marca do infinitivo' };
 export function helperRows({ door, words }) {
   const doubts = (x, at) => (x.why?.asks ?? []).map((a, i) => ({ k: 'auxq', at, i, t: a.q }));
   return [
     { k: 'aux', at: '', t: door.title, a: 'auxiliar, ajudante, ajudantes, modal, modais, modal verbs, helping verbs' },
-    ...words.map(w => ({ k: 'aux', at: w.key, t: [...new Set([w.key, ...w.forms, ...w.short])].join(', '), s: w.pt })),
+    ...words.map(w => ({ k: 'aux', at: w.key, t: [...new Set([w.key, ...w.forms, ...w.short])].join(', '), s: w.pt, a: NAMED[w.key] ?? 'modal' })),
     ...doubts(door, ''), ...words.flatMap(w => doubts(w, w.key)),
   ];
 }

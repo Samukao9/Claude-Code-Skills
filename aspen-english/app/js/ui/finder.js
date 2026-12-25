@@ -15,7 +15,7 @@ const LOOK = {
   sound: ['ear', 'Som', r => `#guia/sons/${r.at}`], place: ['place', 'Lugar', r => `#guia/lugares/${encodeURIComponent(r.at)}`],
 };
 /** What a list is about takes a paragraph: its other names say more in one line. */
-const about = r => (r.k === 'lists' && r.a) || [r.s, r.a].filter(Boolean).join(': ');
+const about = r => (r.k === 'lists' && r.a) || (r.k === 'aux' ? [r.a, r.s] : [r.s, r.a]).filter(Boolean).join(': ');
 const inEnglish = r => !['ask', 'auxq', 'sound', 'free', 'topic', 'page', 'lists', 'group'].includes(r.k) && !(r.k === 'aux' && !r.at);
 
 /** The card of a word of the course, with the unit that teaches it. */

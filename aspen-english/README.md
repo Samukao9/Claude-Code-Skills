@@ -13,13 +13,13 @@ As outras telas servem para consultar e praticar sem sair do ponto da aula:
 | Tela | O que tem |
 |---|---|
 | Mapa | as pistas, as unidades e o ponto em que você está |
-| Guia | as 330 raízes por assunto, os verbos auxiliares e o *to* com uma bancada para montar frases, tempos verbais, verbos irregulares, 20 listas, sons, preposições desenhadas, conversas, palavras e livros. Ali também ficam a prática livre, para conversar sobre qualquer assunto e corrigir um texto seu, e a sondagem, que mostra o que você já usa e por onde começar |
+| Guia | as 330 raízes por assunto, os verbos auxiliares e o *to* com uma bancada para montar frases, tempos verbais, verbos irregulares, 21 listas, sons, preposições desenhadas, conversas, palavras e livros. Ali também ficam a prática livre, para conversar sobre qualquer assunto e corrigir um texto seu, e a sondagem, que mostra o que você já usa e por onde começar |
 | Caderno | erros recorrentes, vocabulário encontrado, palavras guardadas e os textos que você escreveu |
 | Progresso | o que está dominado em cada etapa, as pendências e o registro para levar a outra conversa |
 
-A correção aceita as respostas equivalentes e a grafia britânica. Uma contração sem apóstrofo ou uma palavra escrita junta demais conta como descuido de escrita: a resposta vale e a forma certa aparece ao lado.
+A correção aceita as respostas equivalentes e a grafia britânica. Uma contração sem apóstrofo ou uma palavra escrita junta demais conta como descuido de escrita: a resposta vale e a forma certa aparece ao lado. Uma maiúscula que faltou também não tira o acerto: o app só diz qual palavra a leva.
 
-A lupa procura no curso inteiro, em português ou inglês. O botão ao lado dela troca o modo claro pelo escuro, e o tamanho da letra fica em Ajustes.
+A lupa procura no curso inteiro, em português ou inglês: regras, palavras, listas e sons, pelos nomes que os livros e as aulas dão a eles ("verbo to be", "gerúndio", "passado do go"). Uma dúvida escrita inteira traz as páginas mais próximas e pode ir direto à Aspen. O botão ao lado dela troca o modo claro pelo escuro, e o tamanho da letra fica em Ajustes.
 
 ## Rodar no computador
 

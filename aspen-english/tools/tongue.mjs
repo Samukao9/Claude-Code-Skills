@@ -203,7 +203,7 @@ export function setApart(mark) {
     tense: t => ({ ...only(t, ['pt', 'when', 'why']), draw: drawn(t.draw) }),
     family: g => only(g, ['name', 'why']),
     list: l => ({ ...only(l, ['name', 'lead', 'also']), groups: l.groups.map(g => ({ ...only(g, ['name', 'why']), items: some(g.items, x => only(x, ['pt'])) })) }),
-    sound: s => only(s, ['name', 'mouth', 'trap']),
+    sound: s => only(s, ['name', 'mouth', 'trap', 'also']),
     topic: t => only(t, ['pt', 'about', 'also']),
     segment: x => only(x, ['pt']),
   };

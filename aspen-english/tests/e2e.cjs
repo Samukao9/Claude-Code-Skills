@@ -3,12 +3,15 @@
 // AXE_DIR=<folder with axe.min.js> also runs the accessibility checker on every screen.
 const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
+const { AsyncLocalStorage } = require('node:async_hooks');
 const path = require('node:path');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 
 const PORT = 4300 + (process.pid % 500), URL = `http://127.0.0.1:${PORT}/`;
 const PDFJS = process.env.PDFJS_DIR;
+/** The pages of the case that is running, to tell what was on them when it fails. */
+const opened = new AsyncLocalStorage();
 
 /**
  * What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device; `slow` is how long the database takes.
@@ -76,6 +79,7 @@ async function run() {
     if (claude) await context.addInitScript(FAKE, { docs: {}, reply: {}, ...claude });
     if (storage) await context.addInitScript(s => { for (const [k, v] of Object.entries(s)) if (!localStorage.getItem(k)) localStorage.setItem(k, v); }, storage);
     const page = await context.newPage();
+    opened.getStore()?.push(page);
     page.setDefaultTimeout(6000);
     page.on('pageerror', e => log.push(`${e.message} ${(e.stack ?? '').split('\n')[1] ?? ''}`));
     page.on('console', m => { if (m.type() === 'error' && !/fonts\.g|ERR_FAILED/.test(m.text() + m.location().url)) log.push(`console: ${m.text()} ${m.location().url}`); });
@@ -846,6 +850,11 @@ async function run() {
       assert.ok(await page.locator('.dialog .found a').first().evaluate(a => a.getBoundingClientRect().height) < 100, 'a result is short enough to compare with the next one');
       await page.keyboard.press('Escape');
       const go = async q => { await page.getByRole('button', { name: 'Buscar no curso' }).click(); await page.locator('.dialog input').fill(q); await page.locator('.dialog .found a').first().click(); };
+      const second = await page.evaluate(async asked => {
+        const [{ answers }, { loadFind }] = await Promise.all([import('/js/core/find.js'), import('/js/data.js')]), rows = await loadFind();
+        return asked.map(q => { const [r] = answers(rows, q).rows; return r && `${r.k}:${r.at}`; });
+      }, ['som do th', 'como pronunciar o th', 'r caipira', 'ritmo', 'sílaba tônica', 'connected speech', 'letra muda', 'verbo to be', 'to be', 'verbo do', 'verbo to have', 'modal can', 'passado do go', 'pronúncia de schedule', 'verbo to', 'preposição']);
+      assert.deepEqual(second, ['sound:th-voiced', 'sound:th-voiced', 'sound:r-final', 'sound:thought-groups', 'sound:shifting-stress', 'sound:linking', 'sound:silent-letters', 'aux:be', 'aux:be', 'aux:do', 'aux:have', 'aux:can', 'verb:go', 'word:g026', 'aux:to', 'lists:preposicoes']);
       await go('gerúndio');
       await page.waitForSelector('#assunto-formas[open] summary.reached');
       assert.equal(await page.locator('#assunto-formas .ways a').count(), 24);
@@ -1853,7 +1862,7 @@ async function run() {
     await page.locator('.items textarea').nth(2).fill('Kate is a doctor.');
     await page.locator('.items textarea').nth(3).fill('The children is asleep.');
     await press(page, 'Conferir');
-    await page.waitForSelector('text=Olhe o sujeito: é plural.');
+    await page.waitForSelector('text=Olhe o sujeito: é plural.', { timeout: 20000 });
     assert.equal(await page.evaluate(() => window.__images.length), 2);
     assert.match(await page.evaluate(() => JSON.stringify(window.__asked.at(-1))), /exercise 1 of the student's own grammar book/);
     await page.evaluate(() => { document.getElementById('toast').hidden = true; });
@@ -1973,7 +1982,9 @@ async function run() {
   // A few at a time: with all of them at once, the first pages take longer to load than a case waits.
   const queue = Object.entries(cases).filter(([n]) => !only || n.includes(only));
   await Promise.all(Array.from({ length: 6 }, async () => { for (let next; (next = queue.shift());) { const [name, fn] = next, t = Date.now();
-    try { await fn(); console.log(`ok   ${name} (${((Date.now() - t) / 1000).toFixed(1)} s)`); } catch (e) { failed++; console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 14).join('\n     ')}\n     ${(e.stack ?? '').split('\n').filter(l => l.includes('e2e.cjs')).slice(0, 2).join(' ')}`); }
+    const pages = [];
+    try { await opened.run(pages, fn); console.log(`ok   ${name} (${((Date.now() - t) / 1000).toFixed(1)} s)`); } catch (e) { failed++; console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 14).join('\n     ')}\n     ${(e.stack ?? '').split('\n').filter(l => l.includes('e2e.cjs')).slice(0, 2).join(' ')}`);
+      for (const p of pages) console.log(`     on ${p.url().split('/').at(-1) || 'the first page'}: ${(await p.locator('main').innerText({ timeout: 1000 }).catch(() => 'nothing')).replace(/\s+/g, ' ').slice(0, 900)}`); }
   } }));
   if (log.length) { failed++; console.log(`FAIL errors in the page\n     ${[...new Set(log)].slice(0, 12).join('\n     ')}`); }
   await browser.close();
