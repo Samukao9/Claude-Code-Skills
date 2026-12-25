@@ -55,7 +55,7 @@ Dev: The website can't tell me. It says "minus four".
 Lucia: Weren't you able to test it?
 Dev: I tested it with two people. There are forty.
 Grace: I managed to find another pen!
-Rafael: Mrs. Pratt couldn't wait. She signed with a lipstick.
+Rafael: Miss Pratt couldn't wait. She signed with a lipstick.
 Dev: She can't do that!
 Rafael: She could, and she did. It looks beautiful.
 Lucia: Dev, look at the line. It goes past the church.
@@ -127,7 +127,7 @@ No passado aparece uma diferença que o português também sente. "Eu sabia nada
 refs: int 26
 pt: poderia (agora) e poderia ter feito
 goal: Use could for possible actions now, and could have done for chances that nobody took.
-scene: It turns out that Jim knew about Mr. Shaw since October.
+scene: It turns out that Jim has known about Mr. Shaw since October.
 
 ~teach
 Could for suggestions and possible future actions: "We could go to the lake." || Sugestão, possibilidade: could = poderíamos.
@@ -285,7 +285,7 @@ You {must have been} a beautiful baby, because, baby, look at you now. | Você d
 If everyone is selling and he's buying, he {must know} something, or he {must have lost} his mind. | Se todo mundo está vendendo e ele comprando, ou ele sabe de algo, ou perdeu o juízo.
 
 ~words
-clue | noun | something that helps you solve a mystery | pista | The only {clue} is the handwriting. | I haven't got a clue = não faço ideia
+clue | noun | something that helps you solve a mystery | pista | The only {clue} is the handwriting. | I don't have a clue = não faço ideia
 handwriting | noun | the way someone writes by hand | letra, caligrafia | That can't be her {handwriting}. | letra de música = lyrics
 anonymous | adjective | without a name | anônimo | It was an {anonymous} gift. | a-NON-y-mous
 generous | adjective | who gives a lot | generoso | He must be very {generous}. | generosity
@@ -298,7 +298,7 @@ Lucia: There must be a mistake.
 Dev: I counted it three times. It's in a boot box.
 Maya: Who has forty thousand dollars in a boot box?
 Grace: Someone who doesn't trust banks. It must be an older person.
-Rafael: It smells of fish.
+Rafael: It smells like fish.
 Grace: It must be Lars! He's been selling fish since the seventies.
 Dev: It can't be Lars. He bought one share this morning, and he asked for a discount.
 Maya: Look at the handwriting. "A Friend." The F is backwards.
@@ -550,7 +550,7 @@ Rafael: I've already sold twelve.
 ? What has Rafael been doing? => Selling umbrellas. | He's been selling umbrellas. | He has sold umbrellas.
 
 ~read Instructions for the house-sitter
-The key sticks; you might have to talk to it. The heating may make a noise like a man looking for his glasses. Don't worry, it isn't one, though you might want to say good night. The neighbor might come to the door with eggs. Take them. She might ask you when I'm coming back, and you might as well tell her you don't know, because I might not know myself. The cat may sit on your chest at five. She used to be a ghost. If a woman calls and says nothing, it might be the wind, or it might be my mother; read her something, anything, the back of the rice. There's a room at the end of the hall that I haven't mentioned. You may open it. You might be disappointed. It might be the only empty room you've ever been in that seems to be waiting for you to put something down.
+The key sticks; you might have to talk to it. The heater may make a noise like a man looking for his glasses. Don't worry, it isn't one, though you might want to say good night. The neighbor might come to the door with eggs. Take them. She might ask you when I'm coming back, and you might as well tell her you don't know, because I might not know myself. The cat may sit on your chest at five. She used to be a ghost. If a woman calls and says nothing, it might be the wind, or it might be my mother; read her something, anything, the back of the rice. There's a room at the end of the hall that I haven't mentioned. You may open it. You might be disappointed. It might be the only empty room you've ever been in that seems to be waiting for you to put something down.
 ? What kind of person wrote this, probably? :: someone lonely with a sense of humor | a police officer | a child
 ? What should the house-sitter do if a silent woman calls? => Read her something. | Read her something, anything. | Read something to her. | Read to her.
 ? The neighbor {might come|may come} to the door with eggs. (come, perhaps)
@@ -656,7 +656,7 @@ compete | verb | to try to win | competir | You have to be ten to {compete}. | c
 ~talk Clause nine
 Dev: Clause four: "Competitors must wear the official hat."
 Eleanor: I've worn my mother's hat since 1946.
-Dev: You have to wear theirs, Mrs. Pratt.
+Dev: You have to wear theirs, Miss Pratt.
 Eleanor: I don't have to do anything. I'm eighty-six.
 Grace: Do we have to use skis? It doesn't say so.
 Dev: It says "equipment".
@@ -1071,7 +1071,7 @@ What is it time your country, your family or your best friend did?
 ? It's midnight. It's time you {went} home. (go)
 ? [Diga em inglês] É melhor você levar um casaco. => You'd better take a coat. | You had better take a coat. | You'd better bring a coat. | You'd better take a jacket.
 ? [Corrija] We'd better to go now, or we lose the train. It's time you will buy a watch. => We'd better go now, or we'll miss the train. It's time you bought a watch.
-open: You have ten minutes to prepare a friend for the most important dinner of their life. Tell them what they'd better do, had better not mention, and what it's time they admitted.
+open: You're in a cab with a friend, on the way to the most important dinner of their life. Tell them what they'd better do, had better not mention, and what it's time they admitted.
 
 ~covers
 int 33A | had better: é melhor, ou haverá problema | t1 t2 form w1 w2 x1 x2
@@ -1192,7 +1192,7 @@ What did people tell you adulthood would be like? What were they wrong about?
 ? The child {wouldn't|would not} eat the fish. She refused. (refuse)
 ? [Diga em inglês] Eu adoraria conhecer a sua família. => I'd love to meet your family. | I would love to meet your family.
 ? [Corrija] She said she will help, but when I called, she didn't would answer. Would be better to go alone. => She said she would help, but when I called, she wouldn't answer. It would be better to go alone. | She said she'd help, but when I called, she wouldn't answer. It would be better to go alone.
-open: Describe the life someone promised you, or one you promised yourself: how it would look, what it would smell of, who would be there. Then open the real door.
+open: Describe the life someone promised you, or one you promised yourself: how it would look, what it would smell like, who would be there. Then open the real door.
 
 ~covers
 int 34A | imaginar agora e imaginar o passado | t1 t2 form w1 w2 x2 x3

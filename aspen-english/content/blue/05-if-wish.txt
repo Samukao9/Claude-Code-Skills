@@ -293,8 +293,8 @@ Walt: "Open when you win." I never won. So I never opened it.
 Lucia: In thirty-eight years?
 Walt: If I'd opened it, I would have lost twice.
 Eleanor: Give it to me, you stubborn man. Joan was my friend.
-Walt: You read it. I haven't got my glasses.
-Eleanor: You haven't got any glasses. "Dear Walter. If you'd told me the truth, I would have married you sooner."
+Walt: You read it. I don't have my glasses.
+Eleanor: You don't have any glasses. "Dear Walter. If you'd told me the truth, I would have married you sooner."
 Walt: What?
 Eleanor: "I wish you'd seen your face on that bench. If you had really known how to ski, we wouldn't have had the chocolate. If we hadn't had the chocolate, I'd have gone home with my sister. I'm glad you're a liar. Joan."
 Walt: She knew.
@@ -305,7 +305,7 @@ Dev: It's yellow. It's old paper. It's torn along the top.
 ? What might the yellow paper be? :: the missing half of an old page | a map of Chicago | a wedding photo
 
 ~read The other brother
-If my mother hadn't dropped the plate, my father would have left. He told us this once, at a lake, looking at the lake. He had his coat on. He'd written the note. If it had been a cheap plate, she might not have cried; it was the blue one, from her mother, and it broke into three. He put down the suitcase and went to look for the glue. By the time it was dry it was midnight, and it was snowing, and there was no bus. If there had been a bus, there would be no me. I've done the sums. There's another life, with another boy in it, in some city where my father had meant to go, and sometimes I wish I'd met him. I'd have asked him if he had a plate. Ours hung on the kitchen wall. You could see the lines if you knew. "I wish I'd bought better glue," my mother used to say. She never asked about the suitcase. We don't know if she'd have dropped it if she hadn't seen it.
+If my mother hadn't dropped the plate, my father would have left. He told us this once, at a lake, looking at the lake. He had his coat on. He'd written the note. If it had been a cheap plate, she might not have cried; it was the blue one, from her mother, and it broke into three. He put down the suitcase and went to look for the glue. By the time it was dry it was midnight, and it was snowing, and there was no bus. If there had been a bus, there would be no me. I've done the math. There's another life, with another boy in it, in some city where my father had meant to go, and sometimes I wish I'd met him. I'd have asked him if he had a plate. Ours hung on the kitchen wall. You could see the lines if you knew. "I wish I'd bought better glue," my mother used to say. She never asked about the suitcase. We don't know if she'd have dropped it if she hadn't seen it.
 ? What does the last sentence suggest? :: She may have dropped the plate on purpose. | She didn't like the plate. | She was careless.
 ? Why didn't the father leave after the glue was dry? => There was no bus. | It was snowing and there was no bus. | It was midnight, it was snowing and there was no bus. | There wasn't a bus.
 ? If there {had been} a bus, the writer wouldn't exist. (be)

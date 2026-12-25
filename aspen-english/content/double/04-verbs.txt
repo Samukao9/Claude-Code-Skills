@@ -209,7 +209,7 @@ words: liable, feasible, inconceivable, prospect
 line: It's bound to rain, it may well snow, and we might as well dance.
 
 ~role
-you: a fortune-teller who's honest about the odds
+you: a fortune teller who's honest about the odds
 they: a client who only wants good news
 goal: Measure everything: bound to, may well, liable to, there's no way, you might as well.
 twist: The client can see the future, too, and has come to warn you.
@@ -218,7 +218,7 @@ twist: The client can see the future, too, and has come to warn you.
 > If I'm to believe you, what should I do on Thursday?
 
 ~write
-Write the forecast for your next year, as an honest fortune-teller would.
+Write the forecast for your next year, as an honest fortune teller would.
 - five degrees of certainty, from bound to down to no way
 - one might as well
 - one thing that somebody else has already decided for you: I'm to

@@ -8,6 +8,9 @@ const POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'phra
 const BRITISH = /\b(colou?rs?|favou?rites?|neighbou?rs?|centre|theatre|travell(?:ing|ed|er)|cancelled|(?<!Earl )grey|(?:organ|real|apolog|recogn|critic|emphas|special|priorit)is(?:e|es|ed|er|ers|ing|ation|ations)|cheque|tyres?|mum|behaviou?r|labour|honour|jewellery|metres?|litres?|programme|whilst|flat ?mate)\b/i;
 const BRITISH_ONLY = w => /our|re\b|ll|grey|is|que|yr|mum|mme|whilst|flat/i.test(w) && !/^(color|colors|favorite|favorites|neighbor|neighbors|behavior)$/i.test(w);
 const FANCY = /[\u2013\u2014\u201C\u201D\u2018\u2019]/;
+const COUNT = '(?:an?|one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty|forty|fifty|sixty|ninety|\\d+)';
+/** A request that times the learner: "Give a two-minute speech", "You have ten minutes to...", "Tell it in five minutes". Nothing in the course runs against a clock. */
+const CLOCK = new RegExp(`\\b(?:you have|you've got|you only have)(?: only| just| exactly)? ${COUNT}[ -](?:seconds?|minutes?)\\b|\\b(?:talk|speak|write|answer|tell|explain|describe|say|give|present)\\b[^.?!;:]*\\b(?:for|in|under|within) ${COUNT} (?:seconds?|minutes?)\\b|\\b${COUNT}-(?:second|minute) (?:speech|talk|story|answer|summary|pitch)\\b`, 'i');
 const LEAST = { teach: 3, watch: 2, say: 6, words: 5, think: 2 };
 
 /** Every English string of a unit, with a name for its place. The US/UK note may show British spelling on purpose. */
@@ -42,6 +45,14 @@ function* questionText(where, q) {
     if (q.stem && q.lang !== 'pt') yield [where, q.stem];
     for (const a of q.answers) yield [where, a];
   }
+}
+
+/** What the unit asks the learner to say or write in their own words. */
+function* requests(u) {
+  for (const s of [u.role?.you, u.role?.goal, u.role?.twist, ...(u.role?.lines ?? [])]) yield ['role', s];
+  for (const s of [u.write?.prompt, ...(u.write?.checks ?? [])]) yield ['write', s];
+  for (const [i, s] of u.think.entries()) yield [`think ${i + 1}`, s];
+  yield ['test', u.test?.open];
 }
 
 /** Lowercase English words that need a pronunciation. */
@@ -112,6 +123,7 @@ export function validateUnit(u, { sounds }) {
     if (!POS.has(w.pos)) bad(`words ${w.w}`, `unknown class "${w.pos}"`);
     if (gapsIn(w.ex).filter(Array.isArray).length !== 1) bad(`words ${w.w}`, 'the example needs exactly one {word}');
   }
+  for (const [where, s] of requests(u)) if (CLOCK.test(s ?? '')) bad(where, `no clock on the learner: "${s.slice(0, 60)}"`);
   for (const [where, s] of english(u)) {
     const problem = textProblem(s);
     if (problem) bad(where, problem);

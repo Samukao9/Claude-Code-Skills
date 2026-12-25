@@ -101,7 +101,7 @@ Report the last conversation you had, as if you were explaining it to the police
 ? You said you {were} hungry, but you haven't eaten anything. (be)
 ? [Diga em inglês] Ela disse que já tinha visto o filme. => She said she had already seen the movie. | She said she'd already seen the movie. | She said that she had already seen the movie. | She said she'd already seen the film.
 ? [Corrija] He said me that he will help, but he didn't came. => He told me that he would help, but he didn't come. | He told me he would help, but he didn't come. | He said that he would help, but he didn't come.
-open: Pass a message through seven people: a child, a lawyer, someone deaf, someone in love, a liar, a parrot and you. Tell us what each one said that the last one had said.
+open: Pass a message through seven people: a child, a lawyer, someone half asleep, someone in love, a liar, a parrot and you. Tell us what each one said that the last one had said.
 
 ~covers
 int 45A | fala direta e fala relatada | t1 form w1
@@ -346,7 +346,7 @@ Choose an object near you. Ask it eight questions. Which answer would you like t
 ? Who {did} you {go} to the movies with? (go, past) || dois espaços
 ? [Diga em inglês] O que aconteceu ontem à noite? => What happened last night?
 ? [Corrija] Who did break the window? And what you were looking? => Who broke the window? And what were you looking for? | Who broke the window? And what were you looking at?
-open: You have one minute live with the oldest person in the world, and they answer every question with a question. Act out the interview.
+open: You're live on the radio with the oldest person in the world, and they answer every question with a question. Act out the interview.
 
 ~covers
 int 47A | o sujeito depois do primeiro auxiliar | t1 form w1
@@ -581,7 +581,7 @@ Write a conversation in an elevator between two strangers who agree about everyt
 
 ~think
 What does everyone like that you don't? What have you done that your friends haven't?
-Will robots write poems people cry over? Is that good? Answer first in three words, then in three minutes.
+Will robots write poems people cry over? Is that good? Answer first in three words, and then in as many as you like.
 
 ~test
 ? "I've never been to Asia." "__" :: Neither have I. | So have I. | Neither did I.

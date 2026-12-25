@@ -549,7 +549,7 @@ Write a dialogue between a shy guest and a very polite host at a party.
 
 ~think
 You can have dinner with anyone in history. Who would you like to invite, and what would you ask?
-What would you like to learn before you turn thirty?
+What would you like to learn that nobody has ever taught you?
 
 ~test
 ? "__ to see my photos?" "Sure!" :: Would you like | Do you like | Are you liking

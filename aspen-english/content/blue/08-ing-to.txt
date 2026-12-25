@@ -176,12 +176,12 @@ armchair | noun | a soft chair with places for your arms | poltrona | She fell a
 
 ~talk Asleep
 Lucia: Mrs. Lindgren agreed to see us, didn't she?
-Nurse: She did. Then she decided to have a nap.
+Nurse: She did. Then she decided to take a nap.
 Rafael: She seems to be smiling.
 Nurse: She appears to be dreaming.
 Lindgren: Mother, I know you're pretending.
 Rafael: She's refusing to open her eyes.
-Lindgren: I promised her never to sell the hill. She made me promise it when I was nine.
+Lindgren: I promised her never to sell the hill. She made me promise it the day I bought it.
 Lucia: And you agreed to sell it to strangers?
 Lindgren: I didn't know how to tell her. So I decided to go fishing.
 Mrs. Lindgren: Coward.
@@ -191,11 +191,11 @@ Mrs. Lindgren: Come here, girl. Show me where to put my name.
 ? Is Mrs. Lindgren asleep? => No. | No, she isn't. | No, she's pretending. | No, she's pretending to be asleep.
 ? Why did he go fishing? :: He was afraid to tell his mother. | He was hungry. | He needed money.
 
-~read How to be a statue
-You have to learn to breathe where nobody looks. The boy who taught me had learned to do it from a real one, he said, in Prague. We agreed to share the corner: he was marble from ten to two, and I was bronze. People pretend not to be frightened. They offer you a finger. They dare each other to touch your nose, and they fail to, and they laugh as if they'd managed to do something else. A woman used to come at one and tell me how she'd arranged to leave him. She'd decided to go on Friday. She'd managed to save the money for the bus. I'd promised never to move; it's the only thing you promise. On Friday she came with a bag. "I don't know what to do," she said to my shoes. You're not supposed to know anything. You're bronze. I had a coin in my hand that somebody had given me to make me bow. I decided to open it.
-? What does the statue do at the end? => It opens its hand and gives her the coin. | He opens his hand and gives her the coin. | He opens his hand. | He gives her the coin. | The statue moves. | He gives her money for the bus.
-? What had the woman decided to do? :: leave a man | become a statue | go to Prague
-? People pretend {not to be} frightened. (not / be)
+~read The elevator man
+For forty years my uncle ran the elevator in the tallest building in Cleveland. He'd learned to stop it exactly at the floor with his eyes closed, and he refused to wear the hat. In an elevator, he said, people pretend to be alone. He'd agreed to pretend, too, and so they told each other everything behind his back. He knew who had decided to leave, and who had promised not to. He never offered to give advice. One man used to ride up to the thirtieth floor every Friday with a ring in a small box, and every Friday he failed to get out. "He doesn't know what to say," my uncle told us. There was a woman on thirty who seemed to be working late on Fridays, too. In the end my uncle did the one thing that he'd promised the building never to do. He stopped between two floors, with both of them inside. "It tends to happen," he said to the door. "They'll need an hour to fix it." They needed ten minutes. He managed not to turn around. "How did you know that she'd say yes?" I asked him. "I didn't," said my uncle. "I'd brought a sandwich."
+? What did the man have in the small box? => A ring. | The ring. | A ring for the woman. | An engagement ring. | A ring for the woman on thirty.
+? Why did the uncle stop the elevator? :: to give the man time to ask her | because it was broken | to eat his sandwich
+? He managed {not to turn} around. (not / turn)
 
 ~sound
 use: weak-forms, reductions
@@ -226,7 +226,7 @@ What do people pretend to like? What do they pretend not to know?
 ? He seems {to have forgotten} my name. It's strange, he knows me well. (forget, already)
 ? [Diga em inglês] Decidimos não vender a casa. => We decided not to sell the house. | We've decided not to sell the house.
 ? [Corrija] She refused helping me, so I had to learn how fix it. => She refused to help me, so I had to learn how to fix it.
-open: Someone in your family pretends to be asleep, deaf or ill whenever it's useful. Tell us how they do it, what they've managed to avoid, and the day it failed to work.
+open: Someone in your family pretends to be asleep, deaf or sick whenever it's useful. Tell us how they do it, what they've managed to avoid, and the day it failed to work.
 
 ~covers
 int 52A | verbos que pedem to; not to | t1 t2 form w1 w2 x1 x2
@@ -556,7 +556,7 @@ Mrs. Lindgren: I know. I didn't want to interrupt.
 ? The gate needs {oiling|to be oiled}. (oil)
 
 ~read Needs watering
-There was a note on the kitchen table. "Fern needs watering. Faucet needs fixing. Try not to worry." I'd never been alone in a house for more than a night. I tried opening all the windows; I tried singing. I tried to sleep in her bed and couldn't, and then I tried sleeping in the bath, with a pillow, and that worked. The tap went on dripping. I tried to fix it with string. Everything needed something. The clock needed winding, and the cat needed letting out and then, immediately, letting in. On the fourth day I couldn't help reading the note again. The hand was hers, but it shook on the "worry". I tried calling the hospital, and they said, "Who is this?" and I had to try to remember. I watered the fern. I watered it again. When she came back, thin as a coat, she stood in the door and looked: the string, the bath, the lake around the fern. "Well," she said, "somebody's been trying."
+There was a note on the kitchen table. "Fern needs watering. Faucet needs fixing. Try not to worry." I'd never been alone in a house for more than a night. I tried opening all the windows; I tried singing. I tried to sleep in her bed and couldn't, and then I tried sleeping in the bath, with a pillow, and that worked. The faucet went on dripping. I tried to fix it with string. Everything needed something. The clock needed winding, and the cat needed letting out and then, immediately, letting in. On the fourth day I couldn't help reading the note again. The hand was hers, but it shook on the "worry". I tried calling the hospital, and they said, "Who is this?" and I had to try to remember. I watered the fern. I watered it again. When she came back, thin as a coat, she stood in the door and looked: the string, the bath, the lake around the fern. "Well," she said, "somebody's been trying."
 ? Where had she been? => In the hospital. | At the hospital.
 ? What does the last line mean? :: She sees the effort behind the mess. | She's angry about the water. | She wants a new house.
 ? I tried {to sleep} in her bed, and I couldn't. (sleep, effort)
@@ -1299,7 +1299,7 @@ they: a friend who has given up on worse
 goal: Say what's no use, what you've spent time doing and what's still worth saving.
 twist: Your friend wants to buy it from you.
 > How long have you spent looking at it? Not fixing it. Looking.
-> If there's no point in trying, why have you still got the manual?
+> If there's no point in trying, why do you still have the manual?
 > I'll give you ten dollars. It's worth having for the horn.
 
 ~write
@@ -1423,7 +1423,7 @@ goal: Invent uses with for + -ing, to and so that, and sell three things.
 twist: The customer knows exactly what one of them is for.
 > And this one, with the feather? What's it for?
 > Is it for a child to use, or for an adult to hide?
-> My father made this. It's for opening something. You haven't got the something, have you?
+> My father made this. It's for opening something. You don't have the something, do you?
 
 ~write
 Write the instructions for a tool that would make your life easier. It doesn't exist.
@@ -1521,12 +1521,12 @@ Dev: Two hundred. I'm sorry to rush you, but it's eleven.
 Bowler: It's hard to say no to a man who's crying.
 Dev: I'm not crying. I'm delighted.
 Bowler: Put the whole team down. Who was the first person to buy one?
-Dev: Mrs. Pratt.
+Dev: Miss Pratt.
 Bowler: And who's going to be the last?
 Dev: That's impossible to say.
 Bowler: Hey, is that lady in the suit wearing rental boots?
 Margaret: They're surprisingly easy to walk in.
-? Who was the first person to buy a share? => Eleanor. | Mrs. Pratt. | Eleanor Pratt.
+? Who was the first person to buy a share? => Eleanor. | Miss Pratt. | Eleanor Pratt. | Ms. Pratt. | Mrs. Pratt.
 ? Is Dev crying? :: Yes, with relief, but he denies it. | No, he's laughing at them. | No, he has an allergy.
 ? "It's hard {to say} no to a man who's crying." (say)
 

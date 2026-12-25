@@ -62,7 +62,7 @@ Maya: He's gone to Milwaukee.
 Lucia: Gone, or been?
 Maya: Gone. His car isn't there. And Mr. Shaw's room is empty.
 Tyler: So they've gone together.
-Mrs. Novak: He's paid for the whole week and left on Tuesday. In my life I've met two kinds of men who do that, and I've married one of them.
+Mrs. Novak: He paid for the whole week and left on Tuesday. In my life I've met two kinds of men who do that, and I've married one of them.
 ? What has Mr. Lindgren received, according to Dev? => An offer. | He has received an offer. | An offer for the mountain.
 ? Where is Mr. Lindgren? => In Milwaukee. | He's in Milwaukee. | He has gone to Milwaukee. | He's gone to Milwaukee.
 ? Why does Lucia ask "Gone, or been?" :: She wants to know if he is still there. | She doesn't speak English. | She's correcting Maya's spelling.
@@ -181,7 +181,7 @@ Mr. Lindgren: I haven't signed anything. I've read it nine times. Yesterday I re
 Tyler: What did the cat say?
 Mr. Lindgren: She left the room.
 Maya: How much did they offer?
-Mr. Lindgren: Enough to pay every debt I've made since 1998. They've given me until March 31.
+Mr. Lindgren: Enough to pay every debt I've made since 2008. They've given me until March 31.
 Walt: And what have you told them?
 Mr. Lindgren: I told them I had to talk to my family. So. I'm talking to my family.
 ? Has Mr. Lindgren signed the offer? => No. | No, he hasn't. | No, not yet. | Not yet.
@@ -373,7 +373,7 @@ scene: Dev has been reading the town's budget all night. He has filled two noteb
 
 ~teach
 Continuous: the activity matters, finished or not. "Her clothes are covered in paint. She's been painting the ceiling." || Foco na atividade (terminou ou não, tanto faz).
-? Where have you been? You smell of fish. __? :: Have you been fishing | Have you fished it | Do you have been fishing || A atividade explica o cheiro. || Have you been fishing?
+? Where have you been? You smell like fish. __? :: Have you been fishing | Have you fished it | Do you have been fishing || A atividade explica o cheiro. || Have you been fishing?
 Simple: the result matters, it's complete. "The ceiling was white. Now it's blue. She's painted it." || Foco no resultado pronto.
 ? The bike is OK now. I {have fixed|'ve fixed} it. (fix) || Resultado pronto. || I've fixed it.
 "How much, how many, how many times" → simple. "How long" → continuous. || Quantos, quantas vezes: simples. Há quanto tempo: contínuo.
@@ -420,15 +420,15 @@ Dev: Since nine. Last night's nine.
 Lucia: What have you been doing?
 Dev: Reading the town budget. I've read four hundred pages. I've cried twice.
 Lucia: Have you found anything?
-Dev: Two notebooks of nothing. And then page 212. Listen: "In 1961 the town lent the ski club nine thousand dollars, and in return..."
+Dev: Two notebooks of nothing. And then the end of page 211. Listen: "In 1961 the town lent the ski club nine thousand dollars, and in return..."
 Lucia: In return what?
-Dev: The page is torn.
+Dev: That's on page 212. And there is no page 212.
 Lucia: Dev, how many coffees have you had?
-Dev: Coffee isn't a number, it's a feeling. Lucia, somebody has torn this page. The paper is still white.
+Dev: Coffee isn't a number, it's a feeling. Lucia, somebody has torn it out. Look at the edge. The paper is still white.
 Lucia: White?
 Dev: Old paper turns yellow. This was torn this week.
 ? How many pages has Dev read? => Four hundred. | 400. | Four hundred pages. | 400 pages.
-? Why is the white paper important? :: The page was torn very recently. | The paper is cheap. | The budget is new.
+? Why is the white paper important? :: The page was torn out very recently. | The paper is cheap. | The budget is new.
 ? Which question asks about the activity? :: What have you been doing? | How many coffees have you had? | Have you found anything?
 
 ~read What the carpenter has been making
@@ -661,10 +661,10 @@ Rafael: It's open. "Dear T., it's been eleven days since you left, and I've alre
 Dev: When was it written?
 Rafael: February 2006. It's been here for nineteen years.
 Lucia: How long have we had these jackets?
-Maya: Since 2004. They've been to three owners and one fire.
+Maya: Since 2004. They've been through three owners and one fire.
 Rafael: There's a stamp, but no address. She never sent it. Or he.
 Lucia: T. Who was working here in 2006?
-Maya: I was in fifth grade. Jim, of course. Grace had just started. And Tyler's dad.
+Maya: I was in fifth grade. Jim, of course. The old cook. And Tyler's dad.
 Dev: What was his name?
 Maya: Todd.
 ? How long has the letter been in the jacket? => Nineteen years. | For nineteen years. | 19 years. | For 19 years.
@@ -787,13 +787,13 @@ Dev: When did he come?
 Archivist: Last Tuesday. He was very polite. He didn't have a pencil, so I lent him mine.
 Lucia: Did he take anything?
 Archivist: Oh no. I've never lost a page.
-Dev: Page 212 has lost its bottom half.
+Dev: You've lost page 212.
 Archivist: That's impossible. I made a copy of that book in 2003.
 Grace: You've had a copy this whole time?
 Archivist: Nobody ever asked.
 ? How many people have asked for the 1961 papers? => Two. | 2. | Two people.
 ? When did Mr. Shaw visit the archive? => Last Tuesday. | On Tuesday.
-? What good news does the archivist have? :: There is a complete copy. | Mr. Shaw gave the page back. | The archive is closing.
+? What good news does the archivist have? :: There is a copy of the book. | Mr. Shaw gave the page back. | The archive is closing.
 
 ~read Never have I ever
 On our last night we played a game. "Never have I ever," says someone, and if you have, you drink. Never have I ever flown a plane. Two people drank. Never have I ever broken a bone, stolen a flower, eaten snow. We'd been together for a whole summer, and we thought we knew each other. "Never have I ever told my father I loved him," said the quiet one, the one who had fixed the boat. Nobody lifted a glass. We heard the lake for a while. "I did once," somebody said. "On the phone. He asked if I was sick." We laughed, and then we didn't. It has been nine years. I've forgotten the names of half of them. But that night, after everyone had gone to bed, I stood on the dock and called home. It was four in the morning there. "What's happened?" said my father. "Are you sick?"

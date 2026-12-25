@@ -56,6 +56,17 @@ test('American words that only look British are left alone', () => {
   for (const s of ['I realised it late.', 'The organisation grew.', 'She apologises a lot.', 'The earl wore a grey hat.']) assert.match(problems(u => { u.role.they = s; }), /British/, s);
 });
 
+test('a request that puts the learner against a clock is reported, and a story that mentions one is not', () => {
+  for (const s of ['Give a two-minute speech about your street.', 'You have ten minutes to prepare a friend for dinner.', 'Tell the history of a place in five minutes.', 'Keep talking. You have to talk for a minute before they find out who you are.', "You've got sixty seconds. Go."]) {
+    assert.match(problems(u => { u.test.open = s; }), /test: no clock/, s);
+    assert.match(problems(u => { u.think[0] = s; }), /think 1: no clock/, s);
+    assert.match(problems(u => { u.role.goal = s; }), /role: no clock/, s);
+    assert.match(problems(u => { u.write.prompt = s; }), /write: no clock/, s);
+    assert.match(problems(u => { u.write.checks[0] = s; }), /write: no clock/, s);
+  }
+  for (const s of ['You are stuck on a lift with a stranger for an hour. Talk about your childhood.', 'What takes one minute, but people never do it?', 'Describe one minute in a city from five windows.', 'What do you do well in the last five minutes before you sleep?']) assert.doesNotMatch(problems(u => { u.test.open = s; }), /clock/, s);
+});
+
 test('collects every English word that needs a pronunciation', () => {
   const words = collectWords(read()[0]);
   for (const w of ['afraid', "they're", 'penguin', 'recife']) assert.ok(words.has(w), w);

@@ -195,7 +195,7 @@ Dev: Then everybody else is early.
 
 ~read Only the end
 I've seen the end of four thousand movies. I come in at ten to eleven, and I wait by the door with my broom. So I know that the ship goes down, and that the dog comes home. I know that in the end he runs after her in the rain. I don't know who she is or what he did. I used to make up the beginnings while I swept. At first they were terrible, my beginnings; after some years I got better, and people seemed to deserve what happened to them. On my last night the owner said I could watch one from the start. I got there in time. I sat in the front row. A young woman was standing on a platform with a suitcase, and she hadn't met anybody yet. She looked so worried. I wanted to tell her. I stayed for twenty minutes, and then I went and got my broom. I didn't need to see the rest. I knew that she'd be all right in the end.
-? What is the narrator's job? => Cleaner. | A cleaner. | He cleans the theater. | He sweeps the theater. | She cleans the theater. | Cleaning a movie theater. | He's a cleaner. | She's a cleaner. | A cleaner at a movie theater.
+? What is the narrator's job? => Cleaner. | A cleaner. | He cleans the theater. | He sweeps the theater. | She cleans the theater. | Cleaning a movie theater. | He's a cleaner. | She's a cleaner. | A cleaner at a movie theater. | Janitor. | A janitor. | He's a janitor. | She's a janitor.
 ? Why does the narrator leave the movie? :: The end is already known. | The movie is boring. | There's no broom.
 ? I got there {in} {time} to see the beginning. (soon enough)
 
@@ -324,7 +324,7 @@ My grandmother didn't trust banks. She kept her money in the house, and she told
 ~sound
 use: linking, weak-forms
 words: in it, on it, at it, in a box
-line: It's in a box on a shelf at the end of an old hall.
+line: The key's in a cup on a table at the back of an empty office.
 
 ~role
 you: somebody hiding a very large present in a very small apartment
@@ -1188,9 +1188,9 @@ Walt: What do you have in your pocket?
 Jim: Nothing. A nut. I took it off chair nine this morning.
 Walt: The chair where she said yes?
 Jim: I was going to replace it.
-Walt: Give it a clean. If I were her, I'd be very pleased with that.
+Walt: Clean it up a little. If I were her, I'd be very pleased with that.
 Jim: It's a piece of an old lift!
-Walt: It held the two of you up there for two hours and a half.
+Walt: It held the two of you up there for two and a half hours.
 Jim: That's nice of you, Walt.
 Walt: Now stop being nervous about it, and let me fix that tie.
 ? What is Jim going to use as a ring? => A nut. | The nut. | A nut from chair nine. | The nut from chair nine.
@@ -1243,7 +1243,7 @@ What were you worried about a year ago? Are you still worried about it?
 ? I'm really excited {about} meeting your family.
 ? [Diga em inglês] Você está bravo comigo? => Are you angry with me? | Are you mad at me? | Are you angry at me?
 ? [Corrija] I'm sorry for the noise of last night, and I'm not satisfied of the answer that you were so kind from giving. => I'm sorry about the noise last night, and I'm not satisfied with the answer that you were so kind to give. | I'm sorry about the noise last night, and I'm not satisfied with the answer you were so kind to give. | I'm sorry for the noise last night, and I'm not satisfied with the answer you were so kind to give. | I'm sorry for the noise last night, and I'm not satisfied with the answer that you were so kind to give.
-open: Give a short speech at the funeral of an umbrella. Say what you were proud about, tired of, sorry for, and how kind it was of it to try.
+open: Give a short speech at the funeral of an umbrella. Say what you were proud of, tired of and sorry about, and how kind it was of it to try.
 
 ~covers
 int 127A | nice of you, nice to me | t1 t2 form w1 w2 x2
@@ -1355,7 +1355,7 @@ twist: You get the job, and you're not sure you want it.
 > Are you capable of working under pressure, or only of causing it?
 
 ~write
-Write the advertisement of a village, a person or a dog that doesn't want visitors.
+Write the advertisement for a village, a person or a dog that doesn't want visitors.
 - proud of, full of, short of, famous for
 - good at, bad at, similar to
 - one honest sentence that would make somebody come anyway
@@ -1369,7 +1369,7 @@ Which of your habits are typical of your family?
 ? I'm not interested {in} buying anything, thank you.
 ? [Diga em inglês] Ela é casada com um médico. => She's married to a doctor.
 ? [Corrija] He's afraid from dogs, good in cooking and responsible by three children. => He's afraid of dogs, good at cooking and responsible for three children.
-open: Write and read aloud the vows of two people who know each other much too well. They're proud of, tired of, bad at and still interested in.
+open: Write and read aloud the vows of two people who know each other much too well. Say what each of them is proud of, tired of, bad at and still interested in.
 
 ~covers
 int 128A | afraid of, proud of, capable of, full of | t1 t2 form w1 w2
@@ -1394,7 +1394,7 @@ O português resolve quase tudo com "de", "em" e "com". Três trocas causam a ma
 refs: int 129
 pt: verbo + to e verbo + at
 goal: Tell throw to from throw at, and stop saying "explain me".
-scene: The bride turns her back to the crowd with the roses in her hand. For forty years she threw potatoes into a pot from across the room.
+scene: The bride turns her back to the crowd with the roses in her hand. For forty years she's been throwing potatoes into a pot from across the room.
 
 ~teach
 To: talk to, listen to, write to, apologize to, happen to. || To: falar com, ouvir, escrever para, pedir desculpas a.
@@ -1452,11 +1452,11 @@ Grace: Everybody's pointing at you. Smile at them.
 Lucia: What happens to the person who catches it?
 Grace: She's the next one to get married.
 Lucia: To whom? I'm not even talking to anybody!
-Grace: Tyler's gone red. He's been staring at his shoes for a minute.
+Grace: Tyler's turned red. He's been staring at his shoes for a minute.
 Lucia: Explain to him that it was an accident!
 Grace: Explain it to him yourself.
 ? Where did the bouquet hit Lucia? => In the eye. | Her eye. | It hit her in the eye.
-? Why did Tyler go red? :: He likes Lucia. | He's angry with Grace. | He was cold.
+? Why did Tyler turn red? :: He likes Lucia. | He's angry with Grace. | He was cold.
 ? She threw it {to} you, not {at} you.
 
 ~read The train
@@ -1749,7 +1749,7 @@ What do you think about when you can't sleep? What's the last thing you thought 
 ? Remind me {to} buy bread, will you?
 ? [Diga em inglês] Sonhei com você ontem à noite. => I dreamed about you last night. | Last night I dreamed about you. | I dreamt about you last night. | I had a dream about you last night.
 ? [Corrija] He complained with his boss of the noise, and she remembered him that he was the noise. => He complained to his boss about the noise, and she reminded him that he was the noise.
-open: Call somebody you haven't heard from for ten years. What did you dream about them? What reminded you of them? You have to talk for a minute before they find out who you are.
+open: Call somebody you haven't heard from for ten years. What did you dream about them? What reminded you of them? Say all of that before you tell them who you are.
 
 ~covers
 int 131A | hear about, hear of, hear from | t2 form w2

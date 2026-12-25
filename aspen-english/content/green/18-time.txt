@@ -183,7 +183,7 @@ Dev: For about nine years. I study economics.
 Guest: Can I sit here for a while?
 Dev: Until seven, if you like. The nights are long, and the chair is free.
 ? What are Dev's hours? => From eleven to seven. | Eleven to seven. | From 11 to 7. | 11 to 7.
-? How long hasn't the guest slept? => Since Sunday.
+? The guest is very tired. Since when has the guest been awake? => Since Sunday. | Sunday.
 ? What does Dev offer besides tea? :: company | a room | a job
 
 ~read From here to there

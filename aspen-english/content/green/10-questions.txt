@@ -4,7 +4,7 @@
 refs: ess 43; bas 42; int 47
 pt: fazer perguntas em qualquer tempo
 goal: Build any question quickly, in any tense, with or without a question word.
-scene: You have ninety seconds with a famous skier. No time to stop and think.
+scene: Dev has ninety seconds with a famous skier. No time to stop and think.
 
 ~teach
 All questions follow the same map: question word + helper + person + verb. || Guarde a ordem: palavra, ajudante, pessoa, verbo. Ela resolve quase tudo.
@@ -73,11 +73,11 @@ words: why, who, when, ever
 line: Why did you start? Were you ever afraid?
 
 ~role
-you: a student journalist with very little time
+you: a student journalist on a first interview
 they: a famous athlete who is tired of boring questions
 goal: Ask at least eight questions in five different tenses, and follow up on one answer.
 twist: The athlete says, "Ask me something nobody has ever asked."
-> Hi. You have ninety seconds. Go.
+> Hi. I don't usually do interviews. Go ahead.
 > I've answered that a thousand times. What else?
 > Hmm. Ask me something nobody has ever asked me.
 
@@ -561,7 +561,7 @@ What takes one minute, but people never do it?
 ? [Diga em inglês] Vai demorar uns dez minutos. => It'll take about ten minutes. | It'll take around ten minutes. | It's going to take about ten minutes. | It'll take ten minutes or so.
 ? [Corrija] I take one hour for go to work. => It takes me an hour to get to work. | It takes me one hour to get to work. | It takes me an hour to go to work. | It takes me one hour to go to work.
 ? [Faça a pergunta] It took them two years to build the house. => How long did it take them to build the house? | How long did it take to build the house?
-open: Explain a process with many steps, such as moving house, making a traditional dish or getting a visa. Say how long each step takes and what always takes longer than you expect.
+open: Explain a process with many steps, such as moving to a new apartment, making a traditional dish or getting a visa. Say how long each step takes and what always takes longer than you expect.
 
 ~covers
 ess 47A, bas 46A | How long does it take? It takes ten minutes | t1 t3 form w1

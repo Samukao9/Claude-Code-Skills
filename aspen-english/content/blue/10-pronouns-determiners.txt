@@ -4,7 +4,7 @@
 refs: int 80
 pt: myself, yourself, themselves
 goal: Use myself, yourself and the rest when the action comes back to the person, and leave them out when Portuguese would put them in.
-scene: May, the high school gym. The first meeting of the new owners. There are twenty thousand of them, and nobody is in charge.
+scene: May, the high school gym. The first meeting of the new owners. There are almost twenty thousand of them, and nobody is in charge.
 
 ~teach
 When the person who acts and the person who receives are the same: "I hurt myself." || Quem faz é quem recebe: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
@@ -186,7 +186,7 @@ Mrs. Novak: Then he's a neighbor of ours. Two bowls.
 ? She made it on her {own}.
 
 ~read The shed
-At the bottom of the yard my father had a shed of his own. He'd built it by himself, in a week, without a word. After dinner he went out there, all on his own, and there was a light, and at ten the light went off. "What does he do in there?" I asked. "He's by himself," said my mother. "That's what he does." She had her own chair and her own radio. She had sayings of her own about men and sheds. The day after the funeral she took the key from its nail. It was a real room. There was a table he'd made himself, a lamp, some boats, no bigger than your thumb. There were two chairs. One of them was worn right through. On the other there was a cushion, a green one, green being a color of hers; it must have been thirty years old, and nobody had ever sat on it. "He never said," said my mother. She stood there for quite some time. "It's cold in here," she said, and she sat down.
+At the back of the yard my father had a shed of his own. He'd built it by himself, in a week, without a word. After dinner he went out there, all on his own, and there was a light, and at ten the light went off. "What does he do in there?" I asked. "He's by himself," said my mother. "That's what he does." She had her own chair and her own radio. She had sayings of her own about men and sheds. The day after the funeral she took the key from its nail. It was a real room. There was a table he'd made himself, a lamp, some boats, no bigger than your thumb. There were two chairs. One of them was worn right through. On the other there was a cushion, a green one, green being a color of hers; it must have been thirty years old, and nobody had ever sat on it. "He never said," said my mother. She stood there for quite some time. "It's cold in here," she said, and she sat down.
 ? What did the mother believe about the shed? => He wanted to be alone. | Her husband wanted to be alone. | That he wanted to be alone. | He wanted to be by himself.
 ? Who was the second chair for? :: his wife | a friend of his | nobody
 ? He'd built it by {himself}, in a week.

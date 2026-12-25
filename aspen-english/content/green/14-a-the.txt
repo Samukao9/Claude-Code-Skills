@@ -932,7 +932,7 @@ A pergunta que resolve é: quais? Se a resposta for "todos, em geral", nada. Se 
 refs: ess 72; bas 71; int 75; int 76
 pt: nomes de lugares com e sem the
 goal: Say place names correctly: countries, lakes, rivers, streets, hotels.
-scene: Walt wins the pub quiz every Thursday. Tonight the topic is geography.
+scene: Walt wins trivia night at the bar every Thursday. Tonight the topic is geography.
 
 ~teach
 No "the" with cities, most countries, states, continents, lakes and streets: Brazil, Wisconsin, Lake Michigan, Main Street. || Em português "o Brasil", "a Itália". Em inglês, sem artigo.
@@ -975,7 +975,7 @@ border | noun | the line between two countries | fronteira | We crossed the {bor
 island | noun | land with water all around it | ilha | I'd like to live on an {island}. | o S é mudo; on an island
 coast | noun | land next to the sea | costa, litoral | She lives on the West {Coast}. | the coast; the East Coast
 
-~talk Quiz night
+~talk Trivia night
 Host: Question one: what's the longest river in the United States?
 Walt: The Missouri! Everybody says the Mississippi, and everybody's wrong.
 Host: Correct. Which ocean is west of Peru?

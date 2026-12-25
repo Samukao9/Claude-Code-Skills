@@ -199,7 +199,7 @@ You are preparing a surprise party. Write a message to the group.
 - one thing that has just gone wrong
 
 ~think
-It's January. What have you already done this month, and what haven't you done yet?
+What have you already done this month, and what haven't you done yet?
 Explain "just", "already" and "yet" to a friend, using a pizza.
 
 ~test
@@ -511,14 +511,14 @@ Tyler: And how long have you and Ben been together?
 Grace: We're not. We broke up two months ago.
 Tyler: Oh. I'm sorry. I haven't seen you since then, I guess.
 Grace: Tyler, I've had lunch with you every day for two months.
-? How long has Grace worked there? => For four winters. | Four winters. | Four years. | For four years. | Since four winters ago.
+? How long has Grace worked there? => For four winters. | Four winters. | Four years. | For four years.
 ? What didn't Tyler notice? :: that Grace had broken up with Ben | that Grace worked there | that the coffee machine was new
 ? When did Grace and Ben break up? :: two months ago | for two months | since two months
 
-~read A clock with no hands
-The clock in the lodge stopped at 4:20 one afternoon in 1996. Nobody has fixed it since. At first people complained. Then they got used to it. For almost thirty years it has been 4:20 at Badger Bluff, and strange as it sounds, it's a very good time. Lunch was a while ago. Dinner isn't for hours. The light is gold. Last month a new manager wanted to repair the clock. Two hundred people signed a letter against it.
+~read The clock that stopped
+The clock in the lodge stopped at 4:10 one afternoon in 1996. Nobody has fixed it since. At first people complained. Then they got used to it. For almost thirty years it has been 4:10 at Badger Bluff, and strange as it sounds, it's a very good time. Lunch was a while ago. Dinner isn't for hours. The light is gold. Last month a new manager wanted to repair the clock. Two hundred people signed a letter against it.
 ? How long has the clock been stopped? :: since 1996 | for one month | since lunch
-? Why do people like 4:20? :: It feels like a relaxed time of day. | It's when the lodge closes. | It's when dinner is ready.
+? Why do people like 4:10? :: It feels like a relaxed time of day. | It's when the lodge closes. | It's when dinner is ready.
 ? What happened when a manager wanted to fix the clock? :: Many people were against it. | Nobody cared. | The clock started again.
 
 ~sound

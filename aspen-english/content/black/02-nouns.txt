@@ -501,7 +501,7 @@ Describe a country in which there's a shortage of something strange.
 ~test
 ? We have __ time, so walk, don't run. :: a little | little | a few || Dá para o gasto. || We have a little time.
 ? Most {of} the people in this photograph are my cousins. (preposition) || The pede of. || Most of the people in this photograph.
-? [Diga em inglês] A maioria das pessoas não lê o contrato. => Most people don't read the contract.
+? [Diga em inglês] Quase nenhum dos convidados comeu o queijo. => Hardly any of the guests ate the cheese. | Almost none of the guests ate the cheese. | Hardly any of the guests ate any cheese. | Almost none of the guests ate any cheese. | Hardly any guests ate the cheese. | Barely any of the guests ate the cheese. | Practically none of the guests ate the cheese.
 ? [Corrija] There were less people than last year, and the most of them left early. => There were fewer people than last year, and most of them left early.
 open: Describe a party, a journey or a family dinner only through quantities: what there was plenty of, what ran out, and what there was one too many of.
 

@@ -72,7 +72,7 @@ Gus: Thirty-one years of nights, Ms. Okafor. There's not much to read down there
 ? "I don't know what EBITDA means." "{Neither|Nor} {do} I."
 
 ~read Not once
-"Not once did you turn around," my mother used to say. She said it to him on the phone at Christmas, and she said it to the soup. My brother had left on the six o'clock bus with one bag and my father's good shoes, and she'd stood at the gate, and he'd walked the whole length of the street without looking back. Never had she seen a person with so little neck, she said. Forty years went by. He came home last week, for good, with a stick. She put his plate in front of him, and hardly had he picked up his fork when she started. "Not once," she said. He chewed for a while. "I turned around at the corner," said my brother. "There was a corner after the corner. You'd gone in." There was a silence at that table such as I've seldom heard. My mother got up and moved a pot from one side of the stove to the other. She has a beautiful straight back. "Nor would I have told you this," she said to the pot, "if you hadn't come back with that stick. I hadn't gone in. I'd gone up on the roof."
+"Not once did you turn around," my mother used to say. She said it to him on the phone at Christmas, and she said it to the soup. My brother had left on the six o'clock bus with one bag and my father's good shoes, and she'd stood at the gate, and he'd walked the whole length of the street without looking back. Never had she seen a person with so little neck, she said. Forty years went by. He came home last week, for good, with a cane. She put his plate in front of him, and hardly had he picked up his fork when she started. "Not once," she said. He chewed for a while. "I turned around at the corner," said my brother. "There was a corner after the corner. You'd gone in." There was a silence at that table such as I've seldom heard. My mother got up and moved a pot from one side of the stove to the other. She has a beautiful straight back. "Nor would I have told you this," she said to the pot, "if you hadn't come back with that cane. I hadn't gone in. I'd gone up on the roof."
 ? What did the mother complain about for forty years? => That he never turned around. | That he didn't look back. | He hadn't looked back. | He never looked back. | That he left without looking back. | Her son hadn't turned around. | That he hadn't turned around.
 ? Why was she on the roof? :: to see him for longer | to repair it | because she was angry
 ? Not once {did} he tell her that he'd looked back.
@@ -334,7 +334,7 @@ To whom it may concern. I have known Mr. Harold Pym for thirty-four years, twent
 ~sound
 use: thought-groups, silent-letters
 words: such as, namely, thorough, furthermore
-line: He's good with animals, such as he can catch, and, furthermore, he sings.
+line: He's good with small animals, such as mice, and, furthermore, he sings.
 
 ~role
 you: somebody who's recommending a very unusual person for a very ordinary job

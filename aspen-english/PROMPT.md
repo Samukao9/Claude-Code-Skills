@@ -16,7 +16,7 @@ Esses dados ficam no banco privado do app. O repositório é público e fica sem
 
 ## Ponto de partida
 
-Se a pasta `aspen-english/` já existir, leia o `README.md` e a spec, rode os testes e compare o que existe com o critério de cada fase abaixo. Me mostre o que falta e siga da primeira fase incompleta. Se a pasta não existir, comece pela fase 1.
+Se a pasta `aspen-english/` já existir, leia o `README.md` e as specs que ele aponta, rode os testes e compare o que existe com o critério de cada fase abaixo. Me mostre o que falta e siga da primeira fase incompleta. Se a pasta não existir, comece pela fase 1.
 
 ## Skills
 

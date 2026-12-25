@@ -36,7 +36,7 @@ It's very probable that he comes. => It's very likely that he'll come. | It's ve
 In Britain you have a bath and have a go; in America you take a bath and give it a try. In neither country does anybody make a bath.
 
 ~say
-It was {bitterly cold}, and the heating had a nervous breakdown. | Fazia um frio de rachar, e o aquecimento teve um colapso nervoso.
+It was {bitterly cold}, and the furnace had a nervous breakdown. | Fazia um frio de rachar, e o aquecimento teve um colapso nervoso.
 They had a {heated argument} about the thermostat. | Eles tiveram uma discussão acalorada por causa do termostato.
 She's a {staunch supporter} of other people's diets. | Ela é defensora ferrenha da dieta dos outros.
 He paid a {steep price} for a cheap joke. | Ele pagou caro por uma piada barata.
@@ -56,7 +56,7 @@ Maya: Forty-one degrees. In February.
 Tyler: I saw a bee on the rope tow.
 Maya: We've incurred a loss every single day since Christmas. It's taking its toll on the snow, on the staff and on the goat.
 Walt: And now there's the letter.
-Maya: He's written to every owner. Twenty thousand of them. "It's highly unlikely that it will ever snow again."
+Maya: He's written to every owner. Almost twenty thousand of them. "It's highly unlikely that it will ever snow again."
 Tyler: Can he say that?
 Maya: He's offering fifty dollars a share. They paid two hundred.
 Walt: He's exerting pressure.
@@ -315,8 +315,8 @@ Pike: Waiter! The check, please.
 ? "With all {due} respect, Mr. Pike, nothing has ever happened to my career."
 
 ~read Such brave curtains
-My mother and my aunt Sylvia hadn't exchanged one unkind word since 1988. "What brave curtains," Sylvia would say in our front hall. "I could never." "How clever of you to come by bus," my mother would answer. "At your age." It went on for thirty years, twice a month, over tea, and my father and my uncle, who were brothers, sat by the radio and said what a pleasure it was to see their wives getting along. We children kept score behind the sofa. "You're looking well. I do love it when people stop worrying about their figures." That was an eight. When my mother fell ill, Sylvia came every day with soup. "I've left out the salt," she said, "since you've never noticed it." My mother tasted it, and she shut her eyes. "It's very good, Sylvia," she said. Nobody breathed. My aunt had gone white. She looked at the doctor's letter on the night table, and at the spoon, and at my mother's thin hand around it. Then she looked at the window, and when she spoke we could hear what it cost her. "Those curtains," she said, "are hideous." "Thank you, dear," said my mother, and she had a little more of the soup.
-? Why does Sylvia go white? :: A sincere compliment means that something's very wrong. | She's forgotten the salt. | She's been insulted.
+My mother and my aunt Sylvia hadn't exchanged one unkind word since 1988. "What brave curtains," Sylvia would say in our front hall. "I could never." "How clever of you to come by bus," my mother would answer. "At your age." It went on for thirty years, twice a month, over tea, and my father and my uncle, who were brothers, sat by the radio and said what a pleasure it was to see their wives getting along. We children kept score behind the sofa. "You're looking well. I do love it when people stop worrying about their figures." That was an eight. When my mother fell ill, Sylvia came every day with soup. "I've left out the salt," she said, "since you've never noticed it." My mother tasted it, and she shut her eyes. "It's very good, Sylvia," she said. Nobody breathed. My aunt had turned white. She looked at the doctor's letter on the night table, and at the spoon, and at my mother's thin hand around it. Then she looked at the window, and when she spoke we could hear what it cost her. "Those curtains," she said, "are hideous." "Thank you, dear," said my mother, and she had a little more of the soup.
+? Why does Sylvia turn white? :: A sincere compliment means that something's very wrong. | She's forgotten the salt. | She's been insulted.
 ? How do the two women usually insult each other? => With compliments. | With kind words. | Politely. | By being polite. | With backhanded compliments. | By paying each other compliments. | They use compliments.
 ? "How clever {of} you to come by bus." (preposition)
 
@@ -451,7 +451,7 @@ line: After the breakup he broke down, and after the breakdown he broke through.
 ~role
 you: the manager of a hotel where everything's going wrong tonight
 they: a guest who's just arrived, wet, with two children and a parrot
-goal: Explain with verbs and with their nouns: the lift has broken down, there's been a mix-up, the heating's been turned off.
+goal: Explain with verbs and with their nouns: the elevator has broken down, there's been a mix-up, the heat's been turned off.
 twist: It was the parrot who set off the alarm.
 > Why's everybody standing outside in their pajamas?
 > A mix-up? What kind of mix-up puts a bed in the swimming pool?

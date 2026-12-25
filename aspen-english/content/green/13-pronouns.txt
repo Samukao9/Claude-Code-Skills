@@ -97,7 +97,7 @@ Describe a movie using only pronouns: "He loves her, but she..."
 ? [Diga em inglês] Ela nos ajudou, e nós a ajudamos. => She helped us, and we helped her.
 ? [Corrija] Me and him are friends, and I like. (two problems) => He and I are friends, and I like him.
 ? Is this for Dev? Give it to {him}. (he)
-open: Tell the story of a love triangle, a football match or a robbery with at least four people. Use pronouns, but make sure we always know who is who.
+open: Tell the story of a love triangle, a football game or a robbery with at least four people. Use pronouns, but make sure we always know who is who.
 
 ~covers
 ess 58A, bas 57A | I, he, she e me, him, her | t1 form w1 w2 x1
