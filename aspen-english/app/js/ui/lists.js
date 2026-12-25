@@ -21,7 +21,7 @@ export function listsPart(app, actions, [key, item]) {
   if (about) return listPage(app, actions, about, item);
   const { mem } = app.store.get(), firm = l => Object.keys(mem).filter(k => k.startsWith(`list:${l.key}:`) && mem[k].s >= 3).length;
   return page({ title: 'Listas', lead: 'O que nenhuma regra resolve sozinha, em grupos com o mesmo porquê.', back: ['#guia', 'Guia'], seed: 101 },
-    finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes, although', tries: ['afraid', 'dentes', 'although', 'enjoy', 'desistir'] }),
+    finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['afraid', 'dentes', 'although', 'enjoy', 'desistir'] }),
     h('ul', { class: 'catalog' }, app.index.lists.map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, l.name), h('span', { class: 'muted' }, l.lead), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))));
 }
 

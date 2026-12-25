@@ -1,5 +1,5 @@
 // The mountain: four runs, one aspen for each unit, the lift, the village and the point where the learner is.
-import { runSign } from './dom.js';
+import { h, runSign } from './dom.js';
 import { s, dice, tree, closeTrunk, bough } from './art.js';
 import { RUNS } from '../core/plan.js';
 
@@ -65,16 +65,27 @@ function pines(near) {
  */
 export function mountain(app, here, onSegment) {
   const { segments, byId } = app.index, state = app.store.get(), narrow = matchMedia('(max-width: 899px)');
-  const svg = s('svg', { class: 'scene', role: 'group', 'aria-label': 'Mapa das pistas', preserveAspectRatio: 'xMaxYMax slice' });
-  const frame = () => svg.setAttribute('viewBox', narrow.matches ? '604 14 800 672' : `0 0 ${W} ${H}`);
+  // Three sheets, one over the other: moving the chairs redraws only the thin one in the middle, and the woods stay as they are.
+  const sheet = (attrs, ...kids) => s('svg', { preserveAspectRatio: 'xMaxYMax slice', ...attrs }, ...kids);
+  const land = sheet({ 'aria-hidden': 'true' }), cables = sheet({ class: 'cables', 'aria-hidden': 'true' }, lift([884, 600], [1040, 108], 13, [0.16, 0.34, 0.52, 0.7, 0.88]), lift([1128, 604], [1206, 148], 11, [0.2, 0.42, 0.64, 0.86]));
+  const svg = sheet({ role: 'group', 'aria-label': 'Mapa das pistas' }), scene = h('div', { class: 'scene' }, land, cables, svg);
+  const frame = () => { for (const x of [land, cables, svg]) x.setAttribute('viewBox', narrow.matches ? '604 14 800 672' : `0 0 ${W} ${H}`); };
   frame();
   narrow.addEventListener('change', frame);
+  // A finger is thicker than a stop: what it touches opens the nearest one.
+  scene.addEventListener('click', e => {
+    if (e.target.closest('.stop')) return;
+    const far = a => { const r = a.lastElementChild.getBoundingClientRect(); return Math.hypot(r.x + r.width / 2 - e.clientX, r.y + r.height / 2 - e.clientY); };
+    const near = [...stops.children].map(a => [far(a), a]).sort((a, b) => a[0] - b[0])[0];
+    if (near?.[0] < 32) near[1].dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+  });
+  new IntersectionObserver(([e]) => scene.classList.toggle('unseen', !e.isIntersecting)).observe(scene);
   const roll = dice(5), front = s('g', {}), runs = s('g', { 'clip-path': 'url(#mass-edge)' }), wood = s('g'), stops = s('g'), lamps = s('g', { class: 'lamps' });
   const paths = Object.fromEntries(Object.entries(WAY).map(([run, w]) => {
     runs.append(s('path', { class: 'cut-edge', d: w.d }), s('path', { class: 'cut', d: w.d }));
     return [run, s('path', { class: `way way-${run}`, d: w.d, pathLength: 100 })];
   }));
-  svg.append(
+  land.append(
     s('defs', {}, s('clipPath', { id: 'mass-edge' }, s('path', { d: MASS })), s('radialGradient', { id: 'glow' }, s('stop', { offset: '0', class: 'glow-in' }), s('stop', { offset: '1', class: 'glow-out' }))),
     ...Array.from({ length: 90 }, () => s('circle', { class: 'star', cx: Math.round(roll() * W), cy: Math.round(roll() * 330), r: (0.6 + roll() * 1.1).toFixed(1) })),
     s('circle', { class: 'sun-halo', cx: 640, cy: 150, r: 300 }), s('circle', { class: 'sun', cx: 640, cy: 150, r: 34 }),
@@ -84,11 +95,12 @@ export function mountain(app, here, onSegment) {
     s('path', { class: 'near', d: 'M0 520C120 470 220 500 330 476S520 470 640 520V700H0Z' }),
     s('path', { class: 'mass', d: MASS }), ...SHADE.map(d => s('path', { class: 'mass-shade', d })),
     s('path', { class: 'near', d: 'M0 588C140 548 300 560 460 590S760 640 900 640V700H0Z' }),
-    runs, wood, lamps, lift([884, 600], [1040, 108], 13, [0.16, 0.34, 0.52, 0.7, 0.88]), lift([1128, 604], [1206, 148], 11, [0.2, 0.42, 0.64, 0.86]),
-    ...Object.values(paths), stops, lodge(),
+    runs, wood, lamps);
+  svg.append(...Object.values(paths), stops, lodge(),
     s('path', { class: 'snow', d: 'M0 700V640C180 606 340 640 520 648S860 652 1010 660 1290 640 1440 652V700Z' }),
     front);
-  front.append(closeTrunk(1404, 42, H, 9), closeTrunk(1352, 24, H, 4), closeTrunk(16, 40, H, 3), bough(1380, 26, 150, 74, 60, 21), bough(1430, 150, 60, 60, 20, 8), bough(30, 14, 150, 62, 48, 14));
+  front.append(closeTrunk(1404, 42, H, 9), closeTrunk(1352, 24, H, 4), closeTrunk(16, 40, H, 3), bough(1380, 26, 150, 74, 60, 21), bough(1430, 150, 60, 60, 20, 8), bough(30, 14, 150, 62, 48, 14),
+    s('path', { class: 'snow', d: 'M1290 700C1326 676 1364 668 1402 670S1430 672 1440 674V700ZM0 700V672C22 670 48 678 78 700Z' }));
 
   // Lengths and points are only known once the drawing is on the page.
   requestAnimationFrame(() => {
@@ -129,5 +141,5 @@ export function mountain(app, here, onSegment) {
       svg.insertBefore(s('g', { class: 'pin', 'aria-hidden': 'true' }, s('path', { d: `M${x} ${y - 4}c-14-20-18-25-18-34a18 18 0 1 1 36 0c0 9-4 14-18 34z` }), s('circle', { class: 'eye', cx: x, cy: y - 38, r: 6.5 })), front);
     }
   });
-  return svg;
+  return scene;
 }

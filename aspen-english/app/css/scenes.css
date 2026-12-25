@@ -13,4 +13,5 @@
 .l { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .l-ink { stroke: var(--inky); } .l-pants { stroke: var(--pants); } .l-steel { stroke: var(--steel); } .l-wood { stroke: var(--wood); } .l-wood-dark { stroke: var(--wood-dark); } .l-wood-light { stroke: var(--wood-light); } .l-root { stroke: light-dark(#f0e4cf, #bba98f); } .l-twig { stroke: light-dark(#6d5039, #8d7763); } .l-vein { stroke: rgb(120 66 8 / .5); }
 .l-red { stroke: var(--red); } .l-red-dark { stroke: var(--red-dark); } .l-blue { stroke: var(--bluish); } .l-blue-dark { stroke: var(--bluish-dark); } .l-gold { stroke: var(--yellow); } .l-gold-dark { stroke: var(--yellow-dark); } .l-cream { stroke: var(--cream); } .l-snow-shade { stroke: light-dark(#a9bfd2, #7b93ab); } .l-track { stroke: light-dark(#9dbdd6, #7da3cc); } .l-breath { stroke: light-dark(#fff, #a9bfd4); opacity: .9; } .l-run { stroke: var(--run); }
+.chair-word { font: 700 23px var(--en); fill: var(--cream); }
 .glimpse { display: block; border-radius: 10px; background: linear-gradient(var(--sky-a), var(--sky-b) 82%, var(--snow) 97%); }

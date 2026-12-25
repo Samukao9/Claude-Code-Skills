@@ -22,11 +22,11 @@ async function openWord({ at, t }) {
 const TRY = ['por que', 'desde', 'would', 'ship', 'get', 'medo'];
 
 /** The field and its answers. `onGo` runs when one of them is chosen. */
-export function finder({ onGo, kinds, label = 'Buscar no curso', hint = 'Uma dúvida, uma palavra ou um verbo, em português ou inglês', tries = TRY } = {}) {
+export function finder({ onGo, kinds, label = 'Buscar no curso', hint = matchMedia('(max-width: 599px)').matches ? 'Dúvida, palavra ou verbo' : 'Uma dúvida, uma palavra ou um verbo, em português ou inglês', tries = TRY } = {}) {
   let rows = null, asked = 0;
   const say = h('p', { class: 'small muted', role: 'status' }), list = h('ul', { class: 'found' });
   const field = h('input', { class: 'field', type: 'search', 'aria-label': label, placeholder: hint, autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search' });
-  const ideas = h('div', { class: 'row small' }, h('span', { class: 'muted' }, 'Experimente:'), tries.map(t => h('button', { type: 'button', class: 'linkish', on: { click: () => { field.value = t; look(); field.focus(); } } }, t)));
+  const ideas = h('div', { class: 'row small tries' }, h('span', { class: 'muted' }, 'Experimente:'), tries.map(t => h('button', { type: 'button', class: 'linkish', on: { click: () => { field.value = t; look(); field.focus(); } } }, t)));
   async function look() {
     const mine = ++asked, q = field.value;
     ideas.hidden = !!q.trim();

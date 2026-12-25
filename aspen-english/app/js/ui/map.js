@@ -1,7 +1,7 @@
 // The map: the mountain, the sign where the learner stands, and one grove of aspens for each stretch of the runs.
 import { h, icon, button, runSign, dialog, slideTo } from './dom.js';
 import { en } from './parts.js';
-import { stepList } from './report.js';
+import { stepList, bend, flagpin } from './report.js';
 import { probeTag } from './probe.js';
 import { mountain } from './scene.js';
 import { s, dice, tree, SKY } from './art.js';
@@ -59,30 +59,47 @@ function grove(app, seg, here, onUnit, seed) {
     }));
 }
 
+/** On a phone a stretch is a stop on the way down, with one young aspen for each unit. */
+function trailBit(i, last) {
+  const [a, b] = [bend(i), bend(i + 1)].map(x => x.toFixed(1)), d = `M${a} ${i ? 0 : 0.2}V.3${last ? '' : `C${a} .7 ${b} .7 ${b} 1`}`;
+  return s('svg', { class: 'trail', viewBox: '0 0 48 1', preserveAspectRatio: 'none', 'aria-hidden': 'true' }, ['edge', 'swath', 'dots'].map(c => s('path', { class: c, d, 'vector-effect': 'non-scaling-stroke' })));
+}
+const saplings = (kinds, now) => h('span', { class: 'saplings', 'aria-hidden': 'true' }, kinds.map((kind, i) => s('svg', { class: i === now ? 'now' : '', viewBox: '-13 -46 26 48' }, tree(`${kind}-s`, 0, 1, 46))));
+
+/** The run on show. It stays as the learner left it, until the lesson moves to another run. */
+let shown = {};
+
 /** @param {{study: (id: string, step?: string) => void, paste: () => void}} act */
 export function mapScreen(app, { study, paste }) {
   const { segments, units, byId } = app.index, state = app.store.get(), here = place(state, units), u = byId[here.unit];
-  const show = key => { const d = document.getElementById(`seg-${key}`); d.open = true; slideTo(d, 'center'); d.querySelector('summary').focus({ preventScroll: true }); };
+  const show = key => { put(segments.find(x => x.key === key).run); const d = document.getElementById(`seg-${key}`); d.open = true; slideTo(d, 'center'); d.querySelector('summary').focus({ preventScroll: true }); };
   const sign = h('div', { class: 'here' }, h('div', { class: 'board wood' },
     h('p', { class: 'where' }, runSign(u.run), here.fresh ? `Pista verde, unidade 1 de ${units.length} até o topo do C2` : `${nameOf(u)}, etapa ${stepIndex(here.step) + 1} de 13: ${stepOf(here.step).en}`),
     h('h1', { lang: 'en' }, u.title), en(u.goal, 'p'),
     button(here.fresh ? 'Começar a primeira aula' : 'Continuar', { kind: 'main', on: () => study() }),
     here.fresh && h('p', {}, 'Já estudou com a Aspen antes? ', h('button', { type: 'button', class: 'linkish', on: { click: paste } }, 'Cole seu último registro'), '. Já usa um pouco de inglês? ', h('a', { href: '#guia/sondagem' }, 'Faça uma sondagem'), '.')));
 
-  const blocks = Object.entries(RUNS).map(([run, r], k) => {
-    const mine = segments.filter(x => x.run === run), all = mine.flatMap(x => x.units);
-    if (!all.length) return null;
-    const closed = all.filter(id => state.closed.includes(id)).length;
+  const kindOf = id => (state.closed.includes(id) ? 'gold' : state.units[id] ? 'part' : 'bare');
+  const block = run => {
+    const r = RUNS[run], k = Object.keys(RUNS).indexOf(run), mine = segments.filter(x => x.run === run), all = mine.flatMap(x => x.units), closed = all.filter(id => state.closed.includes(id)).length;
     return h('section', { class: 'runblock', data: { run, sky: SKY[run] } },
-      h('header', {}, h('h2', { class: 'wood' }, runSign(run), `${r.name}, ${r.level}`), h('p', { class: 'muted about' }, r.about), h('span', { class: 'count' }, `${closed} de ${all.length} encerradas`)),
+      h('header', {}, h('h2', {}, r.name), h('span', { class: 'count' }, `${closed} de ${all.length} encerradas`), h('p', { class: 'muted about' }, r.about)),
+      h('ul', { class: 'legend' }, h('li', {}, 'Cada árvore é uma unidade:'), [['bare', 'por fazer'], ['part', 'começada'], ['gold', 'encerrada']].map(([kind, text]) => h('li', {}, s('svg', { viewBox: '-15 -46 30 48', 'aria-hidden': 'true' }, tree(`${kind}-0`, 0, 1, 46)), text))),
       h('div', { class: 'groves' }, mine.map((seg, i) => {
-        const list = h('ul', { class: 'units' }), done = seg.units.filter(id => state.closed.includes(id)).length;
+        const list = h('ul', { class: 'units' }), done = seg.units.filter(id => state.closed.includes(id)).length, kinds = seg.units.map(kindOf), now = here.fresh ? -1 : seg.units.indexOf(here.unit);
+        const stop = done === kinds.length ? 'done' : kinds.some(x => x !== 'bare') ? 'part' : 'none';
         const fill = () => { if (!list.children.length) list.append(...seg.units.map(id => unitRow(app, byId[id], here, study))); };
-        const d = h('details', { class: 'seg', id: `seg-${seg.key}`, on: { toggle: fill } }, h('summary', {}, h('span', {}, seg.pt, en(seg.en)), h('span', { class: 'count' }, `${done} de ${seg.units.length}`), icon('down')), list);
-        return h('div', { class: 'grove' }, h('div', { class: 'band' }, grove(app, seg, here, id => openUnit(app, id, study), k * 40 + i + 3)), d);
+        const d = h('details', { class: 'seg', id: `seg-${seg.key}`, on: { toggle: fill } }, h('summary', {}, h('span', {}, seg.pt, en(seg.en)), saplings(kinds, now), h('span', { class: 'count' }, `${done} de ${seg.units.length}`), icon('down')), list);
+        return h('div', { class: `grove ${now < 0 ? '' : 'at-now'}`.trim() }, trailBit(i, i === mine.length - 1), h('span', { class: `dot ${stop}`, style: `--x:${bend(i).toFixed(1)}px` }, stop === 'done' && icon('check'), now >= 0 && flagpin()), h('div', { class: 'band' }, grove(app, seg, here, id => openUnit(app, id, study), k * 40 + i + 3)), d);
       })));
-  }).filter(Boolean);
-  const mark = (kind, text) => h('li', {}, s('svg', { viewBox: '-15 -46 30 48', 'aria-hidden': 'true' }, tree(`${kind}-0`, 0, 1, 46)), text);
+  };
+  const area = h('div'), tabs = Object.entries(RUNS).map(([run, r]) => h('button', { type: 'button', data: { run }, on: { click: () => put(run) } }, runSign(run), h('span', {}, h('span', { class: 'name' }, `${r.name} `), h('strong', {}, r.level))));
+  function put(run) {
+    shown = { run, of: u.run };
+    for (const t of tabs) t.setAttribute('aria-pressed', String(t.dataset.run === run));
+    if (area.firstChild?.dataset.run !== run) area.replaceChildren(block(run));
+  }
+  put(shown.of === u.run ? shown.run : u.run);
   return h('div', {}, h('div', { class: 'hill', data: { sky: SKY[u.run] } }, mountain(app, here, show), sign),
-    h('div', { class: 'report' }, h('ul', { class: 'legend' }, mark('bare', 'Por fazer'), mark('part', 'Começada'), mark('gold', 'Encerrada'), h('li', {}, 'Cada árvore é uma unidade. Toque em uma para abrir.')), blocks));
+    h('div', { class: 'report' }, h('div', { class: 'run-tabs wood', role: 'group', 'aria-label': 'Qual pista mostrar' }, tabs), area));
 }

@@ -134,6 +134,10 @@ const PLACES = {
   signs: { look: [6, -122, 138], clear: 88, front: () => [
     box('m-wood-dark', -6, -120, 12, 124, 2), p('m-snow', 'M-9-119C-9-128 9-128 9-119Z'), p('m-wood', 'M-34-112H54L66-101 54-90H-34Z'), p('m-wood-light', 'M34-82H-52L-64-71-52-60H34Z'), p('m-wood', 'M-28-52H46L58-41 46-30H-28Z'),
     line('l-cream', 'M-10-101H42M-38-71H4M-4-41H32', 4.4), o('m-green', -22, -101, 5.6), box('m-blue', 14, -76.500, 11, 11, 1), p('m-ink', 'M-16-48-9.500-41-16-34-22.500-41Z'), p('m-snow', 'M-36-112C-20-117 30-118 56-112ZM36-82C10-87-40-87-54-82ZM-30-52C-10-57 30-57 48-52Z')] },
+  /* The helper verbs: each word on a chair of its own. */
+  words: { look: [-4, -112, 158], clear: 128, front: () => [line('l-steel', 'M-1300-132-160-124 0-120 1300-116', 2.6),
+    ...[['be', -78, 'm-green'], ['do', 0, 'm-red'], ['to', 78, 'm-blue']].flatMap(([word, x, c], i) => { const y = -122 + i * 2; return [line('l-steel', `M${x} ${y}V-104M${x - 30}-50V-86C${x - 30}-99 ${x - 20}-104 ${x}-104S${x + 30}-99 ${x + 30}-86V-50`, 3), box('m-wood', x - 27, -78, 54, 28, 4), box('m-wood-dark', x - 32, -51, 64, 7, 3), box(c, x - 27, -78, 54, 5, 2),
+      s('text', { class: 'chair-word', x, y: -56, 'text-anchor': 'middle' }, word)]; })] },
   /* The tenses: the same sun, before, now and later. */
   days: { look: [0, -150, 190], behind: () => [line('l-gold', 'M-176-8C-150-90-70-122 0-122S150-90 176-8', 2.6, { 'stroke-dasharray': '.1 8' }), ...[[-160, -44, 0.45], [-98, -98, 0.7]].map(([x, y, op]) => s('g', { opacity: op }, o('m-gold', x, y, 12))), o('v-fireglow', 0, -118, 44), o('m-gold', 0, -118, 17), ...[[98, -98], [160, -44]].map(([x, y]) => s('circle', { class: 'l l-gold', cx: x, cy: y, r: 11, 'stroke-width': 3 }))] },
   /* The verbs: piles that keep the same shape. */
@@ -177,7 +181,7 @@ const PLACES = {
 export const STEP_PLACE = { grammar: 'roots', vocab: 'leaves', book: 'cabin', listening: 'bell', speaking: 'chair', pron: 'breath', shadowing: 'tracks', reading: 'fire', writing: 'script', translation: 'bridge', thinking: 'above', review: 'fox', final: 'summit' };
 export const placeNames = Object.keys(PLACES);
 /** Where each page, each part of the guide and each practice takes place. */
-const PAGE_PLACE = { guia: 'signs', gramatica: 'roots', auxiliares: 'chair', tempos: 'days', verbos: 'logs', listas: 'board', sons: 'breath', lugares: 'birds', conversas: 'chair', palavras: 'leaves', sondagem: 'probe', livros: 'cabin', caderno: 'desk', progresso: 'climb', ajustes: 'bench' };
+const PAGE_PLACE = { guia: 'signs', gramatica: 'roots', auxiliares: 'words', tempos: 'days', verbos: 'logs', listas: 'board', sons: 'breath', lugares: 'birds', conversas: 'chair', palavras: 'leaves', sondagem: 'probe', livros: 'cabin', caderno: 'desk', progresso: 'climb', ajustes: 'bench' };
 /** @param {string} address of the page, like "#guia/verbos" */
 export const placeAt = address => { const [page, part = ''] = address.replace('#', '').split('/'); return Object.hasOwn(PAGE_PLACE, part) ? PAGE_PLACE[part] : PAGE_PLACE[page]; };
 /** The learner on the way through a step. */

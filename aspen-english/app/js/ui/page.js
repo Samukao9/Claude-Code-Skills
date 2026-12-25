@@ -1,13 +1,13 @@
 // The frame of the pages outside the lesson.
 import { h, icon, button, runSign } from './dom.js';
 import { en } from './parts.js';
-import { horizon } from './art.js';
+import { scenery, placeAt } from './vignettes.js';
 import { plain } from '../core/find.js';
 import { RUNS } from '../core/plan.js';
 
-/** Title on the snow, under the same sky as the run the learner is in. `back` is [address, name]. Without `sky`, the page brings a landscape of its own. */
+/** Title on the snow, under the place that belongs to the address and the sky of the run the learner is in. `back` is [address, name]. Without `sky`, the page brings a landscape of its own. */
 export function page({ title, lead, back, seed = 5, sky = true }, ...parts) {
-  return h('div', { class: 'strip' }, sky && horizon({ sky: document.documentElement.dataset.sky, seed }),
+  return h('div', { class: 'strip' }, sky && scenery(placeAt(location.hash), { sky: document.documentElement.dataset.sky, seed }),
     h('div', { class: 'page' }, h('header', {}, back && h('a', { class: 'back', href: back[0] }, icon('back'), back[1]), h('h1', { tabIndex: -1 }, title), lead && h('p', { class: 'lead muted' }, lead)), parts));
 }
 export const part = (title, ...kids) => h('section', { class: 'part' }, h('h2', {}, title), kids);

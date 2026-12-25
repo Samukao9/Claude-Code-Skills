@@ -67,7 +67,10 @@ export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce,
       next && h('p', { class: 'small' }, 'Depois desta: ', en(next.title), `, ${next.pt}.`)));
 }
 
-const bend = i => 24 + Math.sin(i * 1.15) * 9;
+/** How far from the edge a run passes by its stop number `i`. */
+export const bend = i => 24 + Math.sin(i * 1.15) * 9;
+/** The red pin where the learner is. */
+export const flagpin = () => svg('svg', { class: 'flagpin pin', viewBox: '-13 -33 26 35', 'aria-hidden': 'true' }, svg('path', { d: 'M0 0C-4-9-11-13-11-21a11 11 0 0 1 22 0C11-13 4-9 0 0Z' }), svg('circle', { class: 'eye', cx: 0, cy: -21, r: 4.2 }));
 /** The 13 stops of the unit on a run of their own, with the red pin where the learner is. */
 export function stepList(state, unitId, status, current, onStep) {
   const n = STEPS.length, owed = new Set(pending(state).filter(p => p.unit === unitId).map(p => p.step));
@@ -77,7 +80,7 @@ export function stepList(state, unitId, status, current, onStep) {
     h('ol', {}, STEPS.map((x, i) => {
       const now = status(state, unitId, x.key), st = now === 'done' && owed.has(x.key) ? 'owed' : now;
       return h('li', {}, h('button', { type: 'button', 'aria-current': x.key === current ? 'step' : null, on: { click: () => onStep(x.key) } },
-        h('span', { class: `dot ${st}`, style: `--x:${bend(i).toFixed(1)}px` }, st === 'done' && icon('check'), x.key === current && svg('svg', { class: 'flagpin pin', viewBox: '-13 -33 26 35', 'aria-hidden': 'true' }, svg('path', { d: 'M0 0C-4-9-11-13-11-21a11 11 0 0 1 22 0C11-13 4-9 0 0Z' }), svg('circle', { class: 'eye', cx: 0, cy: -21, r: 4.2 }))),
+        h('span', { class: `dot ${st}`, style: `--x:${bend(i).toFixed(1)}px` }, st === 'done' && icon('check'), x.key === current && flagpin()),
         h('span', {}, x.en, h('span', { class: 'visually-hidden' }, { done: ', concluída', part: ', em andamento', owed: ', com pendências', none: '' }[st]))));
     })));
 }

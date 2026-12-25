@@ -1,5 +1,5 @@
 // Progress, notebook and settings.
-import { h, icon, button, runSign, toast, copyText, dialog } from './dom.js';
+import { h, icon, button, runSign, toast, copyText, dialog, coarse } from './dom.js';
 import { en, hear, fixList, wordCard, noVoice } from './parts.js';
 import { page, part, choice } from './page.js';
 import { shortcuts } from './keys.js';
@@ -127,7 +127,8 @@ export function notebookScreen(app, { study, practise }) {
 }
 
 const AI = { on: 'Ligado: correção de textos, simulações e conversa com a Aspen.', off: 'Não disponível nesta página. A aula funciona com pistas, gabarito, listas de conferência e textos prontos para copiar.', checking: 'Procurando o Claude nesta página.' };
-const VOICE = { claude: 'Voz do Claude.', browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.' };
+/** A phone in silent mode also silences the voice of its browser. */
+const VOICE = () => ({ claude: 'Voz do Claude.', ...(coarse() ? { browser: 'Voz do aparelho, em inglês. Se não ouvir nada, confira o volume e o modo silencioso.', maybe: 'Voz do aparelho. Se não ouvir nada, confira o volume e o modo silencioso.' } : { browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.' }) });
 
 /** Where the progress is, as it is: a browser can refuse to keep anything while the private space works, and the other way around. */
 function keptIn({ local, status }) {
@@ -156,8 +157,8 @@ export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
     part('Aparência', h('div', { class: 'lab' }, h('span', {}, 'Modo'), choice('Modo claro ou escuro', LOOKS, now.look ?? 'auto', look => setPrefs({ look }))), h('div', { class: 'lab' }, h('span', {}, 'Tamanho das letras'), choice('Tamanho das letras', SIZES, now.size ?? '', size => setPrefs({ size })))),
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Aspen passa a usar isto nas próximas atividades.'); } }))),
     part('Seus livros', h('p', {}, `Abra cada PDF uma vez: a página e o exercício certos passam a aparecer na etapa PDF Exercises. ${PRIVATE}`), watch(onBooks, shelf)),
-    part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
-    part('Atalhos do teclado', shortcuts()),
+    part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE()[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
+    !coarse() && part('Atalhos do teclado', shortcuts()),
     part('Cópia de segurança', h('p', {}, keptIn(app.store)),
       h('div', { class: 'row' }, button('Baixar tudo', { icon: 'save', on: () => saveFile('aspen-copia.json', app.store.exportText()).catch(async () => toast((await copyText(app.store.exportText())) ? 'O download não está liberado: a cópia foi para a área de transferência.' : 'Não consegui salvar nem copiar.')) }), button('Restaurar de um texto', { icon: 'open', on: paste }), h('claude-share'))));
 }

@@ -140,6 +140,7 @@ async function run() {
   async function onMap(page, unit) {
     await page.go('mapa');
     const [seg, title] = await page.evaluate(id => import('/js/data.js').then(d => d.loadIndex()).then(x => [x.byId[id].segment, x.byId[id].title]), unit);
+    await page.locator(`.run-tabs button[data-run="${seg.split('-')[0]}"]`).click();
     await page.locator(`#seg-${seg} > summary`).click();
     await page.locator(`#seg-${seg} .units a`, { hasText: title }).first().click();
     await page.waitForSelector('.dialog');
@@ -611,9 +612,84 @@ async function run() {
       await page.go('mapa');
       await page.locator('.stop').last().dispatchEvent('click');
       const [at, then] = await page.evaluate(async () => { const y = scrollY; await new Promise(ok => setTimeout(ok, 250)); return [y, scrollY]; });
-      assert.ok(at > 1000, 'far down the page');
+      assert.ok(at > 500, 'far down the page');
       assert.equal(then, at);
       assert.ok(await page.locator('.seg').last().evaluate(d => d.open && d.contains(document.activeElement)));
+    },
+    async 'the map shows one run at a time, the one of the learner first, and a stop of another run brings it'() {
+      const page = await screen({ width: 390, height: 749, touch: true, storage: await here({ pos: { unit: 'b012', step: 'listening', i: 0 }, closed: ['b001', 'b002'], units: { b012: { steps: {} } } }) });
+      await page.go('mapa');
+      const runs = () => page.locator('.runblock').evaluateAll(all => all.map(x => x.dataset.run)), pressed = () => page.locator('.run-tabs [aria-pressed="true"]').innerText();
+      assert.deepEqual([await runs(), await page.locator('.runblock .grove.at-now .flagpin').count()], [['blue'], 1]);
+      assert.match(await pressed(), /B1 e B2/);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollHeight) < 4500, 'a run is not an endless page');
+      await page.locator('.run-tabs').getByRole('button', { name: 'Pista verde' }).click();
+      assert.deepEqual(await runs(), ['green']);
+      await page.go('guia');
+      await page.go('mapa');
+      assert.deepEqual(await runs(), ['green'], 'the run on show stays while the app is open');
+      await page.locator('.stop').last().dispatchEvent('click');
+      assert.deepEqual(await runs(), ['double']);
+      assert.ok(await page.locator('.seg').last().evaluate(d => d.open && d.contains(document.activeElement)));
+      // The unit where the learner is opens from its stretch.
+      await onMap(page, 'b012');
+      await page.locator('.dialog').getByRole('button', { name: 'Continuar daqui' }).waitFor();
+    },
+    async 'on a phone the settings speak of the phone, and what a finger touches is big enough'() {
+      const page = await screen({ width: 390, height: 749, touch: true, storage: await here({ pos: { unit: 'g001', step: 'shadowing', i: 0 } }) }), desk = await screen();
+      assert.ok(await page.evaluate(() => matchMedia('(pointer: coarse)').matches), 'the screen is touched');
+      for (const p of [page, desk]) await p.go('ajustes');
+      const [phone, computer] = await Promise.all([page, desk].map(p => p.locator('main').innerText()));
+      assert.doesNotMatch(phone, /Atalhos do teclado|Chrome ou no Edge/);
+      assert.match(computer, /Atalhos do teclado/);
+      assert.match(phone, /volume e o modo silencioso/);
+      for (const at of ['guia', 'guia/gramatica', 'guia/listas', 'guia/listas/preposicoes', 'guia/verbos', 'guia/palavras']) {
+        await page.go(at);
+        const field = page.locator('.ask-field input').first();
+        if (!(await field.count())) continue;
+        const [hint, room] = await field.evaluate(f => { const pen = document.createElement('canvas').getContext('2d'), st = getComputedStyle(f); pen.font = st.font; return [f.placeholder, f.offsetWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight) - pen.measureText(f.placeholder).width]; });
+        assert.ok(room > 0, `the hint of the search fits in the field of ${at}: "${hint}" ${room}`);
+      }
+      const tall = async what => { await page.waitForSelector(`.stage ${what}`); return page.locator(`.stage ${what}`).evaluateAll(all => Math.min(...all.map(x => x.getBoundingClientRect().height))); };
+      await page.go('aula');
+      assert.ok(await tall('.chunk') >= 44, 'the pieces of a sentence to imitate');
+      await page.go('guia/verbos');
+      await page.getByRole('button', { name: 'Treinar todas' }).click();
+      assert.ok(await tall('.gap') >= 44, 'the gaps to fill');
+    },
+    async 'only the lift moves by itself, on a small layer of its own, and it rests when nobody sees it'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.emulateMedia({ reducedMotion: 'no-preference' });
+      await page.go('mapa');
+      await page.waitForSelector('.scene .run-name');
+      const lift = () => page.evaluate(() => {
+        const moving = document.getAnimations().filter(a => a.effect.getTiming().iterations === Infinity), chairs = document.querySelector('.scene .chairs'), layer = chairs.closest('svg');
+        return { moving: moving.map(a => a.effect.target.getAttribute('class')), drawn: layer.querySelectorAll('*').length, woods: document.querySelectorAll('.scene *').length, state: getComputedStyle(chairs).animationPlayState, links: document.querySelectorAll('.scene .stop').length };
+      });
+      const seen = await lift();
+      assert.deepEqual([...new Set(seen.moving)], ['chairs']);
+      assert.ok(seen.woods > 1000 && seen.drawn < 60, `the chairs move without redrawing the ${seen.woods} pieces of the mountain: ${seen.drawn}`);
+      assert.deepEqual([seen.state, seen.links], ['running', 57]);
+      await page.evaluate(() => scrollTo(0, 1400));
+      await page.waitForFunction(() => getComputedStyle(document.querySelector('.scene .chairs')).animationPlayState === 'paused');
+      await page.evaluate(() => scrollTo(0, 0));
+      await page.waitForFunction(() => getComputedStyle(document.querySelector('.scene .chairs')).animationPlayState === 'running');
+      // The stops stay on top of everything: a finger on one of them opens its stretch.
+      await page.locator('.stop').nth(3).locator('.hit').click();
+      assert.ok(await page.locator('.seg').nth(3).evaluate(d => d.open));
+      // A finger is thicker than a stop: what it touches opens the nearest one.
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.go('guia');
+      await page.go('mapa');
+      await page.waitForSelector('.scene .stop');
+      const [x, y, name] = await page.evaluate(() => {
+        const all = [...document.querySelectorAll('.stop')].map(a => { const r = a.querySelector('.hit').getBoundingClientRect(); return { a, x: r.x + r.width / 2, y: r.y + r.height / 2 }; }), last = all.at(-1), at = [last.x + 24, last.y + 3];
+        return [...at, all.toSorted((p, q) => Math.hypot(p.x - at[0], p.y - at[1]) - Math.hypot(q.x - at[0], q.y - at[1]))[0].a.getAttribute('aria-label').split(',')[0]];
+      });
+      await page.touchscreen.tap(x, y);
+      const open = page.locator('.seg[open]').last();
+      assert.ok((await open.locator('summary').innerText()).startsWith(name), `${name} opens`);
+      assert.equal(await page.locator('.run-tabs [aria-pressed="true"]').getAttribute('data-run'), 'double');
     },
     async 'an address that arrives cut in the middle opens the nearest page'() {
       const page = await screen();

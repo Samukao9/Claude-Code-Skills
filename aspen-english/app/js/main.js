@@ -19,6 +19,8 @@ import { initVoice, prefs, stop } from './voice.js';
 import { restoreBooks } from './book.js';
 import { remoteStore, onClaude } from './platform.js';
 
+// Safari only shows the pressed look of a button on a page that listens to touches.
+document.addEventListener('touchstart', () => {}, { passive: true });
 const PAGES = [['mapa', 'Mapa', 'map'], ['guia', 'Guia', 'guide'], ['aula', 'Aula', 'lesson'], ['caderno', 'Caderno', 'notebook'], ['progresso', 'Progresso', 'chart'], ['ajustes', 'Ajustes', 'tune']];
 const TOLD = {
   CONTINUAR: 'Retomar do ponto em que parei', APROFUNDAR: 'Mais exemplos e prática deste assunto', REVISAR: 'Trabalhar as dificuldades acumuladas',

@@ -11,6 +11,7 @@ import { listsPart } from './lists.js';
 import { helpersPart } from './helpers.js';
 import { probePart } from './probe.js';
 import { s, tree } from './art.js';
+import { glimpse, placeAt } from './vignettes.js';
 import { isOpen } from '../book.js';
 import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
 import { sectionAt, printed, chapterName } from '../core/books.js';
@@ -21,28 +22,28 @@ import { stepStatus } from '../core/session.js';
 import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
 const PARTS = {
-  gramatica: ['root', 'Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
-  auxiliares: ['helpers', 'Verbos auxiliares', 'Be, do, have, will, can e o to: o trabalho de cada um', helpersPart],
-  tempos: ['time', 'Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
-  verbos: ['verbs', 'Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
-  listas: ['list', 'Listas', 'Preposições, phrasal verbs, plurais e outras, por grupo', listsPart],
-  sons: ['ear', 'Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
-  lugares: ['place', 'Lugares e caminhos', 'In, on, at e os outros, desenhados', placesPart],
-  conversas: ['talk', 'Conversas', 'Todas as simulações do curso', talksPart],
-  palavras: ['words', 'Palavras', 'O vocabulário inteiro, para treinar', wordsPart],
-  sondagem: ['probe', 'Sondagem', 'O que você já usa, e por onde começar', probePart],
-  livros: ['book', 'Os quatro livros', 'Onde cada seção entra na aula', booksPart],
+  gramatica: ['Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
+  auxiliares: ['Verbos auxiliares', 'Be, do, have, will, can e o to: o trabalho de cada um', helpersPart],
+  tempos: ['Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
+  verbos: ['Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
+  listas: ['Listas', 'Preposições, phrasal verbs, plurais e outras, por grupo', listsPart],
+  sons: ['Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
+  lugares: ['Lugares e caminhos', 'In, on, at e os outros, desenhados', placesPart],
+  conversas: ['Conversas', 'Todas as simulações do curso', talksPart],
+  palavras: ['Palavras', 'O vocabulário inteiro, para treinar', wordsPart],
+  sondagem: ['Sondagem', 'O que você já usa, e por onde começar', probePart],
+  livros: ['Os quatro livros', 'Onde cada seção entra na aula', booksPart],
 };
 const HOME = ['#guia', 'Guia'];
 
 export function guideScreen(app, actions, [name, ...rest]) {
-  return Object.hasOwn(PARTS, name ?? '') ? PARTS[name][3](app, actions, rest) : index();
+  return Object.hasOwn(PARTS, name ?? '') ? PARTS[name][2](app, actions, rest) : index();
 }
 
 /** A signpost where the ways part. */
 function index() {
   return page({ title: 'Guia', lead: 'Para consultar quando a dúvida aparece, fora da ordem da aula.', seed: 12 }, finder(),
-    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(PARTS).map(([key, [i, name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, icon(i), h('span', {}, h('strong', {}, name), h('small', {}, about)))))))));
+    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(PARTS).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, about)))))))));
 }
 
 /* Grammar */
