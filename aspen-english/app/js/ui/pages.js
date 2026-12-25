@@ -106,7 +106,7 @@ export function notebookScreen(app, { study, practise }) {
   async function drawWords(all) {
     const mine = ++turn;
     const list = met.filter(w => all || w.strength < 3).sort((a, b) => a.strength - b.strength || b.at - a.at);
-    if (!list.length) { words.replaceChildren(h('p', { class: 'muted' }, all || !met.length ? 'As palavras aparecem aqui depois que você as encontra na etapa Vocabulary.' : 'Nenhuma palavra pedindo reforço.')); return; }
+    if (!list.length) { words.replaceChildren(h('p', { class: 'muted' }, mixed(all || !met.length ? 'As palavras aparecem aqui depois que você as encontra na etapa *Vocabulary*.' : 'Nenhuma palavra pedindo reforço.'))); return; }
     const grid = h('div', { class: 'wordlist' }), left = h('p', { class: 'small muted', role: 'status' });
     let shown = 0;
     const next = button('Mostrar mais palavras', { on: async () => { const from = grid.children.length; await add(); grid.children[from]?.focus(); } });
@@ -161,7 +161,7 @@ export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
   return page({ title: 'Ajustes', lead: 'Só você vê o que escreve aqui.', seed: 121 },
     part('Aparência', h('div', { class: 'lab' }, h('span', {}, 'Modo'), choice('Modo claro ou escuro', LOOKS, now.look ?? 'auto', look => setPrefs({ look }))), h('div', { class: 'lab' }, h('span', {}, 'Tamanho das letras'), choice('Tamanho das letras', SIZES, now.size ?? '', size => setPrefs({ size })))),
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Aspen passa a usar isto nas próximas atividades.'); } }))),
-    part('Seus livros', h('p', {}, `Abra cada PDF uma vez: a página e o exercício certos passam a aparecer na etapa PDF Exercises. ${PRIVATE}`), watch(onBooks, shelf)),
+    part('Seus livros', h('p', {}, mixed(`Abra cada PDF uma vez: a página e o exercício certos passam a aparecer na etapa *PDF Exercises*. ${PRIVATE}`)), watch(onBooks, shelf)),
     part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE()[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
     !coarse() && part('Atalhos do teclado', shortcuts()),
     part('Cópia de segurança', h('p', {}, keptIn(app.store)),

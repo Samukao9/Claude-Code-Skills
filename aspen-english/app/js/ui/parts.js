@@ -172,11 +172,11 @@ export function sounded(text, { ipa = true } = {}) {
     ipa && x.ipa && h('span', { class: 'ipa', 'aria-hidden': 'true' }, x.ipa))));
 }
 
-const KIND = { reduction: 'na fala rápida', palatal: 'os sons se juntam em', flap: 'o T vira um toque', 'h-drop': 'o H some' };
+const KIND = { reduction: 'na fala rápida', palatal: 'os sons se juntam em', flap: 'o *T* vira um toque', 'h-drop': 'o *H* some' };
 export function speechNotes(text) {
   const { notes } = annotate(text, lookup);
   const seen = notes.filter((n, i) => notes.findIndex(x => x.span.toLowerCase() === n.span.toLowerCase()) === i).slice(0, 5);
-  return seen.length ? h('ul', { class: 'notes' }, seen.map(n => h('li', {}, en(n.span, 'b'), ` ${KIND[n.kind]}: `, en(n.kind === 'reduction' ? `"${n.says}"` : `/${n.says}/`)))) : null;
+  return seen.length ? h('ul', { class: 'notes' }, seen.map(n => h('li', {}, en(n.span, 'b'), ' ', mixed(KIND[n.kind]), ': ', en(n.kind === 'reduction' ? `"${n.says}"` : `/${n.says}/`)))) : null;
 }
 
 /** Ready text for any conversation with Claude, when the page itself cannot ask. */

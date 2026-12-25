@@ -106,9 +106,12 @@ label.lab .small { font-weight: 400; }
 .seg-ctl button + button { border-left: 1.5px solid var(--line); }
 .seg-ctl button[aria-pressed="true"] { background: var(--ink); color: var(--snow); }
 .seg-ctl button:focus-visible { outline-offset: -4px; outline-color: currentColor; }
-.checks { display: grid; gap: 4px; }
-.checks label { display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer; }
-.checks input { width: 22px; height: 22px; accent-color: var(--run); flex: none; }
+.checks { display: grid; }
+.checks label { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; padding-block: 9px; box-sizing: border-box; line-height: 1.5; cursor: pointer; }
+.checks input { appearance: none; flex: none; display: grid; place-content: center; box-sizing: border-box; width: 24px; height: 24px; margin: 0; border: 2px solid var(--edge); border-radius: 7px; background: var(--surface); cursor: pointer; }
+.checks input::before { content: ""; width: 14px; height: 14px; background: #14202d; clip-path: polygon(14% 46%, 0 61%, 38% 98%, 100% 24%, 85% 9%, 37% 67%); scale: 0; }
+.checks input:checked { border-color: var(--gold-deep); background: var(--gold); } .checks input:checked::before { scale: 1; }
+@media (forced-colors: active) { .checks input { appearance: auto; } }
 .linkish { background: none; border: 0; padding: 10px 0; font: inherit; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 
 /* frame */

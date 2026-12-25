@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { marker, parseTongues } from '../tools/tongue.mjs';
+import { unmarked } from '../app/js/core/markup.js';
 import { VERBS, WHO, HELPERS, helpersFor, helpersOnPage, sentence, written, spoken, answering, benchDrill, helpersOf } from '../app/js/core/helpers.js';
 import { checkAnswer } from '../app/js/core/check.js';
 
@@ -146,12 +149,30 @@ test('every sentence of the bench is whole, and every one says what happened', (
     n++;
     const said = form === 'a' ? `${s.ask} ${s.yes} ${s.no} ${s.askPt} ${s.yesPt} ${s.noPt}` : `${s.en.map(p => p.t + (p.end ?? '')).join(' ')} ${s.pt.flat().join('')}`;
     assert.doesNotMatch(said, /undefined|null|NaN| {2}|\[object/, `${key} ${form} ${who} ${verb}`);
-    assert.ok(s.note.length > 20 && /[.?!]$/.test(s.note), `${key} ${form} ${who} ${verb}: ${s.note}`);
+    assert.ok(s.note.length > 20 && /[.?!]\*?$/.test(s.note), `${key} ${form} ${who} ${verb}: ${s.note}`);
     if (form !== 'a') assert.ok(s.pt.some(Array.isArray), 'something stands out in the Portuguese');
     // Only one piece of a sentence carries the person and the time.
     if (form !== 'a') assert.ok(s.en.filter(p => p.end && p.end !== 'ing').length <= 1, said);
   }
   assert.equal(n, (15 + 17 * 2) * 5 * 5);
+});
+
+test('the English inside what the bench explains is marked, as the build marks it in the course', () => {
+  const said = new Set(), english = new Set(['cannot', 'use', 'think']);
+  for (const verb of Object.keys(VERBS)) for (const who of WHO) for (const { key } of HELPERS) for (const form of ['+', '-', '?', 'a', '!']) {
+    const s = sentence({ helper: key, form, who, verb });
+    if (!s) continue;
+    said.add(s.note);
+    for (const line of s.en ? [written(s.en), ...(spoken(s) ? [spoken(s)] : [])] : [s.ask, s.yes, s.no]) for (const w of line.toLowerCase().match(/[a-z']+/g)) english.add(w);
+  }
+  for (const { q, label } of Array.from({ length: 40 }, (_, r) => benchDrill({}, r)).flat()) said.add(q.hint).add(label);
+  const { errors, ...lists } = parseTongues(fs.readFileSync(new URL('../content/tongues.txt', import.meta.url), 'utf8')), mark = marker({ isEnglish: w => english.has(w), ...lists });
+  assert.ok(said.size > 200);
+  // "Use" is Portuguese too, so in "use to" only a hand can tell. What stands in quotes here is Portuguese: "come", "deve".
+  for (const s of said) {
+    const bare = s.replace(/"[^"]*"/g, '""').replace('*d*: *use to*', '*d*: use *to*');
+    assert.equal(bare, mark(unmarked(bare)));
+  }
 });
 
 test('practice made from the bench: it goes both ways, and every natural answer counts', () => {

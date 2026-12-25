@@ -49,6 +49,7 @@ test('a word of both languages is English beside English, unless the grammar of 
     '*The hospital* é o prédio, e o hospital é o hospital.',
     'O tom formal pede *would*.',
     'Se for possível, use *for*. *Look for* pede *for*.',
+    'Falta uma ação, *come*, e o *do* fica no lugar dela.',
   );
 });
 

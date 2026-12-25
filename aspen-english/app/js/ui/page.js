@@ -77,7 +77,7 @@ export function families(groups, { label, hint, none, at }) {
     show(leftOpen.has(key));
     return { el, rows, show, kept: () => leftOpen.has(key) };
   });
-  const nothing = h('p', { class: 'muted', role: 'status', hidden: true }, none);
+  const nothing = h('p', { class: 'muted', role: 'status', hidden: true }, mixed(none));
   const field = h('input', { class: 'field', type: 'search', 'aria-label': label, placeholder: hint, autocomplete: 'off', spellcheck: 'false', on: { input: () => {
     const q = plain(field.value);
     for (const { el, rows, show, kept } of all) { for (const r of rows) r.hidden = !r.dataset.find.includes(q); el.hidden = rows.every(r => r.hidden); show(q ? true : kept()); }

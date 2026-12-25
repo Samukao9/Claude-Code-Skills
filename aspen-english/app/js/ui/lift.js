@@ -1,6 +1,6 @@
 // The bench of the helper verbs. Each helper rides a chair of the lift, and the chosen one comes down into the sentence.
 import { h, button } from './dom.js';
-import { en, hear, hearSlow, noVoice } from './parts.js';
+import { en, mixed, hear, hearSlow, noVoice } from './parts.js';
 import { choice } from './page.js';
 import { lit } from './root.js';
 import { s, horizon } from './art.js';
@@ -8,7 +8,7 @@ import { VERBS, WHO, helpersFor, helpersOnPage, sentence, written, spoken, answe
 
 const FORMS = [['+', 'afirma'], ['-', 'nega'], ['?', 'pergunta'], ['a', 'responde'], ['!', 'insiste']];
 /** What the sign at the start of each stretch of the cable says. The rest are the modals. */
-const STRETCH = { present: 'Tempo', past: 'Tempo', now: 'Tempo', then: 'Tempo', have: 'Tempo', had: 'Tempo', going: 'Com to', 'have-to': 'Com to', 'used-to': 'Com to' };
+const STRETCH = { present: 'Tempo', past: 'Tempo', now: 'Tempo', then: 'Tempo', have: 'Tempo', had: 'Tempo', going: 'Com *to*', 'have-to': 'Com *to*', 'used-to': 'Com *to*' };
 /** The open action has no place with be, where the present and the past are be itself. */
 const TWIN = { now: 'present', then: 'past' }, AGAIN = { present: 'now', past: 'then' };
 
@@ -72,7 +72,7 @@ export function lift({ page } = {}) {
     const list = chairs(), rides = [];
     for (const x of list) {
       const name = STRETCH[x.key] ?? 'Modais', chair = h('button', { type: 'button', role: 'radio', class: 'chair', data: { helper: x.key }, on: { click: () => pick(x.key) } }, h('span', { class: 'seat en', lang: 'en' }, x.name));
-      if (rides.at(-1)?.dataset.name !== name) rides.push(h('div', { class: 'ride', data: { name } }, !page && h('span', { class: 'post' }, h('span', {}, name))));
+      if (rides.at(-1)?.dataset.name !== name) rides.push(h('div', { class: 'ride', data: { name } }, !page && h('span', { class: 'post' }, h('span', {}, mixed(name)))));
       rides.at(-1).append(chair);
     }
     cable.replaceChildren(...rides);
@@ -89,7 +89,7 @@ export function lift({ page } = {}) {
     glide(box, () => box.replaceChildren(...(s.en
       ? [h('p', { class: 'visually-hidden', lang: 'en' }, written(s.en)), h('p', { class: `said-now en${at.helper === 'can' && at.form === '-' ? ' joined' : ''}`, 'aria-hidden': 'true' }, words(s.en)), h('p', { class: 'said-pt' }, s.pt.map(x => (Array.isArray(x) ? h('mark', {}, x[0]) : x)))]
       : [h('p', { class: 'said-ask' }, en(s.ask), h('span', { class: 'pt' }, s.askPt)), h('ul', { class: 'replies' }, [[s.yes, s.yesPt], [s.no, s.noPt]].map(([short, pt]) => h('li', {}, en(lit(answering(short))), h('span', { class: 'pt' }, pt))))])), () => chosen().lastChild);
-    note.textContent = s.note;
+    note.replaceChildren(mixed(s.note));
     aloud.replaceChildren(...(s.en ? ['Na fala: ', en(say)] : ['A pergunta e as duas respostas']));
     sound.replaceChildren(...(noVoice() ? [] : [hear(say, { only: true }), hearSlow(say, { only: true })]));
   }

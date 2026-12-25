@@ -699,6 +699,8 @@ async function run() {
       await page.go('guia');
       await page.go('mapa');
       await page.waitForSelector('.scene .stop');
+      // Going back lands on the stretch that was opened above, and the mountain is at the top.
+      await page.evaluate(() => scrollTo(0, 0));
       const [x, y, name] = await page.evaluate(() => {
         const all = [...document.querySelectorAll('.stop')].map(a => { const r = a.querySelector('.hit').getBoundingClientRect(); return { a, x: r.x + r.width / 2, y: r.y + r.height / 2 }; }), last = all.at(-1), at = [last.x + 24, last.y + 3];
         return [...at, all.toSorted((p, q) => Math.hypot(p.x - at[0], p.y - at[1]) - Math.hypot(q.x - at[0], q.y - at[1]))[0].a.getAttribute('aria-label').split(',')[0]];
@@ -1400,6 +1402,9 @@ async function run() {
       await pieces('a unit of the guide', 'Funciona como um sinal de igual', ['Be', 'Rafael = cold, I = from Recife']);
       await page.go('guia/auxiliares/do');
       await pieces('an auxiliary', 'não tem tradução?', ['do']);
+      await page.go('guia/auxiliares');
+      await pieces('the bench', 'precisa de um ajudante para se apoiar', ['not', 'does', '-s', 'works', 'work']);
+      await pieces('a sign of the bench', 'Com to', ['to']);
       await page.go('guia/verbos');
       await pieces('a family of verbs', 'O verbo já terminava em', ['t', 'd', 't', 'd', 'I put it here yesterday']);
       await page.go('guia/tempos/present-perfect');
@@ -1413,6 +1418,16 @@ async function run() {
       await page.keyboard.press('/');
       await page.locator('.dialog input').fill('hunger');
       await pieces('the search', 'e não I have hunger?', ["I'm hungry", 'I have hunger']);
+      await page.keyboard.press('Escape');
+      await page.go('aula');
+      await toStep(page, 'Writing');
+      const criteria = where => page.locator(`.stage ${where}`).evaluateAll(all => all.map(x => x.querySelector('.en')?.lang ?? `${x.textContent} (not set apart)`));
+      const aims = await criteria('.aim li');
+      assert.ok(aims.length > 1 && aims.every(x => x === 'en'), `what a good text has is written in English: ${aims}`);
+      await page.locator('.stage textarea').first().fill('My first day was long.');
+      await press(page, 'Corrigir');
+      await pieces('the check of a text', 'no presente.', ['He, she', 'it', '-s']);
+      assert.deepEqual((await criteria('.checks label')).slice(0, aims.length), aims);
       assert.deepEqual(wrong, []);
     },
     async 'every screen fits from 360 to 1440 wide, in both themes, and every control has a name'() {

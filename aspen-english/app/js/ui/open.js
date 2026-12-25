@@ -7,9 +7,11 @@ import { correctionPrompt, readCorrection, translationPrompt, reasonPrompt, read
 import { aiReady, ask, askFor, explainAi } from '../ai.js';
 import { speak, stop } from '../voice.js';
 
-const BASICS = ['Toda frase tem sujeito: It is..., There is...', 'He, she e it levam -s no presente.', 'Idade, fome, frio e medo usam be, e não have.', 'O adjetivo vem antes do substantivo e não vai para o plural.'];
+const BASICS = ['Toda frase tem sujeito: *It is..., There is...*', '*He, she* e *it* levam *-s* no presente.', 'Idade, fome, frio e medo usam *be*, e não *have*.', 'O adjetivo vem antes do substantivo e não vai para o plural.'];
 const FINE = ['Os tempos verbais combinam entre si.', 'Cada conectivo faz o que eu quis dizer.', 'As palavras andam juntas como no inglês de verdade (collocations).', 'O tom combina com a situação.'];
 const listFor = unit => (/^[BC]2|^C/.test(unit?.level) ? FINE : BASICS);
+/** What a good answer has. The criteria of a writing task are in English, and the others in Portuguese. */
+const criterion = (c, lang) => (lang === 'en' ? en(c) : mixed(c));
 
 /** The natural version belongs to one mistake only when the whole text is one short sentence. */
 const missesOf = (c, text) => c.errors.map(e => ({ mine: e.mine, fix: e.fix, why: e.why, tag: e.tag, ...(c.natural && c.errors.length === 1 && tokens(text).length <= 20 && { natural: c.natural }) }));
@@ -22,9 +24,8 @@ const says = (text, part) => {
 };
 
 /** Correction without AI: criteria the learner checks one by one, and the text ready to take elsewhere. */
-function selfCheck({ checks, unit, make, onDone }) {
-  const all = [...checks, ...listFor(unit)];
-  const boxes = all.map(c => h('label', {}, h('input', { type: 'checkbox' }), h('span', {}, c)));
+function selfCheck({ checks, checksLang, unit, make, onDone }) {
+  const boxes = [...checks.map(c => criterion(c, checksLang)), ...listFor(unit).map(mixed)].map(c => h('label', {}, h('input', { type: 'checkbox' }), h('span', {}, c)));
   return verdict('', 'Confira você mesmo',
     h('p', {}, 'Leia o que escreveu procurando uma coisa de cada vez. Marque o que já está certo e ajuste o resto.'),
     h('div', { class: 'checks' }, boxes),
@@ -90,7 +91,7 @@ export function open(a, env) {
     a.ctx.text && more('Ver o texto', readingBox(a.ctx.text, env)),
     a.reason || a.promptLang === 'pt' ? h('p', { class: 'stem pt' }, mixed(a.prompt)) : en(a.prompt, 'p', 'stem'),
     a.reason && h('p', { class: 'muted small' }, 'Responda em português ou em inglês, como se explicasse a um amigo. Depois você compara.'),
-    a.checks.length > 0 && h('ul', { class: 'aim', 'aria-label': 'O que uma boa resposta tem' }, a.checks.map(c => h('li', {}, c))),
+    a.checks.length > 0 && h('ul', { class: 'aim', 'aria-label': 'O que uma boa resposta tem' }, a.checks.map(c => h('li', {}, criterion(c, a.checksLang)))),
     a.voiceFirst && pen.mic && h('p', { class: 'muted small' }, 'Fale primeiro, sem planejar demais. Se preferir, escreva.'),
     pen.field, tools, out);
   body.start = () => { if (!coarse() && !a.voiceFirst) take(pen.field); };
@@ -104,7 +105,7 @@ export function open(a, env) {
     if (a.saveAs) env.keep(a.saveAs, text);
     if (pt) { await compare(text); return; }
     const request = { task: a.task ?? a.prompt, text, checks: a.checks, idea: a.idea, spoken: pen.spoken };
-    const self = () => tell(selfCheck({ checks: a.checks, unit: env.unit, make: () => correctionPrompt({ unit: env.unit, learner: env.learner, ...request }), onDone: selfDone }));
+    const self = () => tell(selfCheck({ checks: a.checks, checksLang: a.checksLang, unit: env.unit, make: () => correctionPrompt({ unit: env.unit, learner: env.learner, ...request }), onDone: selfDone }));
     if (!aiReady()) { self(); return; }
     main.disabled = true;
     const ok = await correct(env, out, request, c => corrected(c, text));

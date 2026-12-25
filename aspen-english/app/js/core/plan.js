@@ -20,7 +20,7 @@ export const stepOf = key => STEPS[stepIndex(key)];
 /** The four runs, from the first unit to the last. */
 export const RUNS = {
   green: { name: 'Pista verde', in: 'da pista verde', level: 'A1 e A2', about: 'A base inteira, na ordem do Essential. Cada unidade tem a página equivalente do Basic, a edição americana.' },
-  blue: { name: 'Pista azul', in: 'da pista azul', level: 'B1 e B2', about: 'Tempos, condicionais, relativas e phrasal verbs, na ordem do Intermediate.' },
+  blue: { name: 'Pista azul', in: 'da pista azul', level: 'B1 e B2', about: 'Tempos, condicionais, relativas e *phrasal verbs*, na ordem do Intermediate.' },
   black: { name: 'Pista preta', in: 'da pista preta', level: 'C1', about: 'O sistema por dentro, com os capítulos do Azar.' },
   double: { name: 'Diamante duplo', in: 'da pista de diamante duplo', level: 'C2', about: 'O que os quatro livros não cobrem: ênfase, tom, ironia, persuasão, fala rápida. Unidades criadas pela Aspen.' },
 };

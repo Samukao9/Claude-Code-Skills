@@ -80,6 +80,26 @@ places: in, on, at
 
 Em `~covers`, a primeira parte é a seção: `ess 1A`, `bas 1B`, `int 13A` ou `azar 1-2`. A última aponta para uma ou mais atividades: `t1` (ideia 1 de `~teach`), `x1` (erro de `~watch`), `w1` (uso de `~why`), `q1` (dúvida de `~why`), `form`, `usuk`, `words`, `talk`, `read`, `say`, e `pdf` quando a seção só tem exercícios. O build recusa seção sem dono.
 
+## O inglês dentro do português
+
+Numa explicação em português, escreva o inglês solto e o exemplo em português entre aspas retas: `O do some, e "você trabalha" continua igual.` O build acha as palavras inglesas e grava em `app/data/` a frase com asteriscos em volta delas: `O *do* some`. A página desenha esses trechos na letra do inglês e avisa o leitor de tela que a língua mudou.
+
+Letras e sons também são marcados: `troque o T por um toque`. Entre aspas ficam como estão: `o "th" de think`.
+
+Depois do build, leia em `app/data/` o que você escreveu. Se uma marca saiu errada, use a medida mais estreita que resolva:
+
+| O que aconteceu | O que fazer |
+|---|---|
+| Só esta frase saiu errada: `perde o d: use to` | Asteriscos na própria frase: `perde o d: *use to*`. A marca escrita à mão vence, e o resto da frase continua automático. |
+| Um trecho português usa palavras que em outro lugar são inglesas: `fazer home office` | Linha `trecho:` em `tongues.txt`, com os trechos separados por `\|`. Uma palavra sozinha só conta quando é o texto inteiro. |
+| Uma palavra portuguesa sai em inglês em qualquer frase | Linha `pt:`. |
+| Uma palavra inglesa que nenhum dicionário tem | Linha `en:`. |
+| A palavra existe nas duas línguas | `encostada:` se basta uma palavra inglesa ao lado; `cercada:` se precisa de uma de cada lado; `listada:` se vale também na ponta de uma lista de verbos. |
+
+`do`, `a`, `no`, `as`, `me`, `for`, `some`, `use` e `come` têm regras próprias em `tools/tongue.mjs`, e cada regra tem a sua frase em `tests/tongue.test.mjs`. Ao mudar uma lista ou uma regra, compare `app/data/` antes e depois: uma palavra a mais em `pt:` pode apagar marcas certas em outra unidade.
+
+As frases que o código monta, como as da bancada em `app/js/core/helpers.js`, e os avisos fixos das telas levam os asteriscos à mão. A página desenha com `mixed`, e `unmarked` tira as marcas de tudo que vira dado, rótulo para leitor de tela, cópia ou pedido ao Claude.
+
 ## Perguntas
 
 Toda pergunta começa com `? ` e pode terminar com ` || pista || por quê`.
@@ -200,6 +220,7 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 - Aspas curvas e travessões no inglês.
 - Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
 - Um pedido com o relógio correndo, como `Give a two-minute speech` ou `You have ten minutes to...`. Nada no curso tem tempo marcado.
+- Asterisco sem par ou num campo que a página não desenha, como uma frase em inglês. Em `tongues.txt`, palavra repetida ou lista que não existe.
 - Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês.
 
 ## O que só a leitura pega

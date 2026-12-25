@@ -16,7 +16,7 @@ test('verbs ask for the two past forms, accept both when there are two, and say 
   assert.deepEqual(of('be').q.stem[1], ['was', 'were', 'was/were', 'was, were']);
   assert.equal(of('go').q.why, 'Vêm de verbos diferentes.');
   assert.equal(of('go').say, 'go, went, gone');
-  assert.match(of('go').label, /ir/);
+  assert.equal(of('go').label, 'Passado e particípio de *go*: ir');
 });
 
 test('what is weak or was never seen comes first, and another round changes the order', () => {

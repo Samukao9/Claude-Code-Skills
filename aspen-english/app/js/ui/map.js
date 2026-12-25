@@ -84,7 +84,7 @@ export function mapScreen(app, { study, paste }) {
   const block = run => {
     const r = RUNS[run], k = Object.keys(RUNS).indexOf(run), mine = segments.filter(x => x.run === run), all = mine.flatMap(x => x.units), closed = all.filter(id => state.closed.includes(id)).length;
     return h('section', { class: 'runblock', data: { run, sky: SKY[run] } },
-      h('header', {}, h('h2', {}, r.name), h('span', { class: 'count' }, `${closed} de ${all.length} encerradas`), h('p', { class: 'muted about' }, r.about)),
+      h('header', {}, h('h2', {}, r.name), h('span', { class: 'count' }, `${closed} de ${all.length} encerradas`), h('p', { class: 'muted about' }, mixed(r.about))),
       h('ul', { class: 'legend' }, h('li', {}, 'Cada árvore é uma unidade:'), [['bare', 'por fazer'], ['part', 'começada'], ['gold', 'encerrada']].map(([kind, text]) => h('li', {}, s('svg', { viewBox: '-15 -46 30 48', 'aria-hidden': 'true' }, tree(`${kind}-0`, 0, 1, 46)), text))),
       h('div', { class: 'groves' }, mine.map((seg, i) => {
         const list = h('ul', { class: 'units' }), done = seg.units.filter(id => state.closed.includes(id)).length, kinds = seg.units.map(kindOf), now = here.fresh ? -1 : seg.units.indexOf(here.unit);

@@ -230,7 +230,7 @@ const BUILD = {
       open(id('summary'), `Tell the story of "${u.read.title}" in your own words. Two or three sentences are enough.`, { label: 'Resuma com suas palavras', checks: ['conta o principal', 'não copia frases do texto'], ctx: { text } }),
     ];
   },
-  writing: (u, id) => [open(id('text'), u.write.prompt, { checks: u.write.checks, rewrite: true })],
+  writing: (u, id) => [open(id('text'), u.write.prompt, { checks: u.write.checks, checksLang: 'en', rewrite: true })],
   translation(u, id, env) {
     const n = u.say.length;
     const there = pickIndexes(n, [3, 5]);
