@@ -7,7 +7,8 @@ import { say, pair, shadow, readaloud, transcript, info } from './sound.js';
 import { book } from './bookstep.js';
 import { openBook, openChat, openRoot } from './side.js';
 import { rootView, helperLinks } from './root.js';
-import { horizon, SKY } from './art.js';
+import { SKY } from './art.js';
+import { scenery, glimpse, rider, placeAt, STEP_PLACE } from './vignettes.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
 import { showWord, closeWord } from './word.js';
 import { STEPS, stepOf, stepIndex } from '../core/plan.js';
@@ -24,7 +25,7 @@ const root = (a, env) => { env.enable('Entendi a lógica'); return rootView(env.
 const RENDER = { question, open, role, say, pair, shadow, readaloud, transcript, info, book, root };
 const ORIGIN = { aspen: ['leaf', 'da Aspen'], livro: ['book', 'do livro'] };
 
-let app = null, run = null, frame = null, stage = null, rail = null, head = null, strip = null, pocket = null;
+let app = null, run = null, frame = null, stage = null, rail = null, head = null, strip = null, pocket = null, small = null;
 /** Goes up whenever something else takes the stage: what was still loading for an earlier request is dropped. */
 let turn = 0;
 /** When what is on the stage got there. */
@@ -176,26 +177,38 @@ function envOf(a, foot) {
   };
 }
 
-/** Windows too low to hold the landscape and an activity. The style sheet has the same height. */
-const low = matchMedia('(max-height: 820px)');
+/** Below this width the steps close into a strip above the activity. The style sheet has the same width. */
 const narrow = () => innerWidth < 1000;
+/** Whether the window holds what comes above the activity too. On a phone, only the first activity of a step has the landscape. A unit always opens on its name. */
+const roomy = arriving => arriving === 'unit' || innerHeight > (narrow() ? 480 : arriving ? 640 : 820);
+
+/** The place on the mountain of what is on the stage. */
+const placeNow = () => (run.kind === 'step' ? STEP_PLACE[run.step] : run.back ? placeAt(run.back) : run.name === 'Aprofundar' ? 'roots' : 'fox');
+/** The same place through a small window, drawn once for each place. */
+function thumb() {
+  const place = placeNow(), sky = SKY[app.index.byId[run.unit.id].run];
+  if (small?.dataset.place !== place || small.dataset.sky !== sky) { small = glimpse(place, { sky, seed: 7 }); small.dataset.sky = sky; }
+  return small;
+}
 
 /** Where the page was left for what is on the stage. What arrives late above it, like a font, brings it back there, unless the learner moved the page since. */
 let spot = null;
 const holdSpot = () => { if (spot && frame.isConnected && Math.abs(scrollY - spot.y) < 2) toSpot(); };
 function toSpot() { spot.find(); spot.y = scrollY; }
 
-/** Finds the place of what was just put on the stage. `opening` is the first look at a unit, with its landscape and its name. */
-function settle(opening) {
+/** Finds the place of what was just put on the stage. `arriving` is the first look at a "step", or at a whole "unit", with its landscape and its name. */
+function settle(arriving = '') {
   arrived = performance.now();
   // Practice about something else: the tip and the steps of this unit step back.
   frame.classList.toggle('elsewhere', run.kind === 'extra' && !!run.back);
+  frame.classList.toggle('practice', run.kind === 'extra');
+  frame.classList.toggle('arriving', !!arriving);
   if (narrow()) rail.open = false;
   drawHead();
   drawRail();
   if (!frame.isConnected) return;
-  // A detour says its name before the first activity. On a phone, the name of the step stays in sight.
-  spot = { find: () => (opening || !low.matches ? scrollTo({ top: 0 }) : ((run.i === 0 && stage.querySelector('.detour')) || (narrow() && !run.detour && rail) || stage.querySelector('.act')).scrollIntoView({ block: 'start' })) };
+  // In a low window the activity starts under the bar, and a detour says its name before the first one.
+  spot = { find: () => (roomy(arriving) ? scrollTo({ top: 0 }) : ((run.i === 0 && stage.querySelector('.detour')) || stage.querySelector('.along') || stage.querySelector('.act')).scrollIntoView({ block: 'start' })) };
   toSpot();
 }
 /** The second click of a double click belongs to what was on the stage before. */
@@ -225,18 +238,25 @@ function show() {
   } });
   const body = RENDER[a.kind](a, envOf(a, foot));
   const title = h('h2', { tabIndex: -1 }, a.label);
-  const first = run.kind === 'step' && run.step === 'grammar' && run.i === 0;
+  const arriving = run.kind === 'step' && run.i === 0, first = arriving && run.step === 'grammar';
   stage.replaceChildren(...[
     run.detour && detourStrip(),
     first && h('div', { class: 'opening' }, [['flag', 'O que você vai conseguir', run.unit.goal], ['talk', 'A cena', run.unit.scene]].map(([i, name, text]) => h('div', {}, h('p', { class: 'small muted' }, icon(i), name), en(text, 'p')))),
-    h('div', { class: 'act' }, h('div', { class: 'along', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * (run.i + 1)) / run.acts.length}%` })),
+    along(), h('div', { class: 'act' },
       h('div', { class: 'act-head' }, title, h('span', { class: 'origin' }, icon(ORIGIN[a.origin][0]), `${ORIGIN[a.origin][1]}, ${run.i + 1} de ${run.acts.length}`)),
       a.kind === 'book' && bookChoice(), body,
       h('div', { class: 'row foot' }, next, skip, run.i > 0 && button('Voltar uma', { icon: 'back', kind: 'quiet', on: () => go(-1) }))),
   ].filter(Boolean));
-  settle(first);
+  settle(first ? 'unit' : arriving && 'step');
   title.focus({ preventScroll: true });
   body.start?.();
+}
+
+/** How far the block has come: the learner skis along the top of the card. */
+function along() {
+  const to = (100 * Math.min(run.i + 1, run.acts.length)) / run.acts.length, from = run.way ?? 0;
+  run.way = to;
+  return h('div', { class: 'along', 'aria-hidden': 'true' }, h('i', { style: `--from:${from.toFixed(1)}%;--to:${to.toFixed(1)}%` }, rider()));
 }
 
 /** Units with two books let the learner pick the edition. */
@@ -247,7 +267,7 @@ function bookChoice() {
   return h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Livro desta etapa' }, keys.map(k => h('button', { type: 'button', 'aria-pressed': String(k === now), on: { click: () => { update(s => ({ ...s, prefs: { ...s.prefs, book: k } })); openStep(run.unit.id, 'book', { detour: run.detour }); } } }, app.books[k].short)));
 }
 
-const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), h('div', { class: 'row' }, wayBack(), button('Voltar para a aula', { on: resume })));
+const detourStrip = () => h('div', { class: `detour ${run.i ? 'going' : ''}`.trim() }, run.kind === 'extra' && thumb(), h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), h('span', { class: 'small' }, 'Desvio da aula. O ponto de retomada está guardado.')), h('div', { class: 'row' }, wayBack(), button('Voltar para a aula', { on: resume })));
 
 function go(by) {
   // The answers so far can leave an activity with nothing to add.
@@ -340,9 +360,10 @@ function drawHead() {
   const u = app.index.byId[run.unit.id];
   const refs = run.unit.refs.filter(r => app.books[r.book]);
   const books = [...new Set(refs.map(r => r.book))].map(k => [app.books[k], refs.filter(r => r.book === k)]);
-  if (strip.dataset.unit !== u.id) {
-    Object.assign(strip.dataset, { unit: u.id, sky: SKY[u.run] });
-    strip.replaceChildren(horizon({ sky: SKY[u.run], seed: u.n + 3, h: 150 }));
+  const place = placeNow();
+  if (strip.dataset.unit !== u.id || strip.dataset.place !== place) {
+    Object.assign(strip.dataset, { unit: u.id, place, sky: SKY[u.run] });
+    strip.replaceChildren(scenery(place, { sky: SKY[u.run], seed: u.n + 3 }));
   }
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
@@ -350,12 +371,18 @@ function drawHead() {
     h('div', { class: 'unit-tools' }, unitTools()));
   pocket.replaceChildren(...[run.unit.why && h('div', { class: 'wood' }, h('p', {}, 'Na hora de falar, pergunte'), h('p', {}, run.unit.why.tip)), ...unitTools()].filter(Boolean));
   if (!frame.isConnected) return;
+  // On a phone the bar at the top belongs to the lesson: the way out, the reasons and the book.
+  const [way, name] = run.back ? [run.back, run.back.startsWith('#guia') ? 'Guia' : 'Caderno'] : ['#mapa', 'Mapa'], out = document.getElementById('way-out');
+  out.href = way;
+  out.replaceChildren(icon('back'), name);
+  document.getElementById('at-hand').replaceChildren(...(frame.classList.contains('elsewhere') ? [] : unitTools().slice(0, -1)));
   document.documentElement.dataset.run = u.run;
   document.title = `${run.unit.title} | Aspen`;
 }
 function drawRail() {
   const wasOpen = rail.open;
-  rail.replaceChildren(h('summary', {}, icon('lesson'), `Etapa ${stepIndex(run.step) + 1} de ${STEPS.length}: ${stepOf(run.step).en}`, icon('down')),
+  const { en: name, pt: about } = stepOf(run.step);
+  rail.replaceChildren(h('summary', {}, run.kind === 'step' && thumb(), h('span', { class: 'step-name' }, h('strong', { lang: 'en' }, name), h('span', { class: 'about' }, about), en(run.unit.title, 'span', 'of-unit')), h('span', { class: 'n' }, h('span', { class: 'word-step' }, 'Etapa '), `${stepIndex(run.step) + 1} de ${STEPS.length}`), icon('down')),
     h('nav', { 'aria-label': 'Etapas da unidade' }, stepList(get(), run.unit.id, stepStatus, run.step, key => { rail.open = false; openStep(run.unit.id, key, { redo: stepStatus(get(), run.unit.id, key) === 'done' }); })));
   rail.open = wasOpen || !narrow();
 }

@@ -1036,16 +1036,16 @@ async function run() {
   };
   cases['on a short window every activity starts right under the bar, and a tall one keeps the landscape'] = async () => {
     const at = page => page.evaluate(() => { const top = q => document.querySelector(q)?.getBoundingClientRect().top; return { card: top('.stage .act'), rail: top('.rail'), detour: top('.detour'), under: document.querySelector('.top').getBoundingClientRect().bottom, scrolled: scrollY }; });
-    const near = (y, under, what) => assert.ok(y >= under && y <= under + 24, `${what}: ${Math.round(y)}, and the bar ends at ${under}`);
+    const near = (y, under, what, room = 24) => assert.ok(y >= under && y <= under + room, `${what}: ${Math.round(y)}, and the bar ends at ${under}`), CARD = 40; // the skier stands on the card
     const laptop = await screen({ width: 1366, height: 610 });
     await laptop.go('aula');
     assert.equal((await at(laptop)).scrolled, 0, 'the lesson opens at its title');
     await press(laptop, 'Entendi a lógica');
     let now = await at(laptop);
-    near(now.card, now.under, 'the second activity');
+    near(now.card, now.under, 'the second activity', CARD);
     await laptop.locator('.rail button', { hasText: 'Listening' }).click();
     now = await at(laptop);
-    near(now.card, now.under, 'the first activity of another step');
+    near(now.card, now.under, 'the first activity of another step', CARD);
     await laptop.locator('.cmd textarea').fill('APROFUNDAR');
     await laptop.locator('.cmd textarea').press('Enter');
     await laptop.waitForSelector('.detour');
@@ -1053,20 +1053,29 @@ async function run() {
     near(now.detour, now.under, 'a detour says its name first');
     await press(laptop, 'Pular por enquanto');
     now = await at(laptop);
-    near(now.card, now.under, 'the second activity of a detour');
+    near(now.card, now.under, 'the second activity of a detour', CARD);
     const phone = await screen({ width: 390, height: 700, touch: true });
     await phone.go('aula');
     await phone.locator('.rail > summary').click();
     await press(phone, 'Entendi a lógica');
     now = await at(phone);
     near(now.rail, now.under, 'on a phone the name of the step stays above the activity');
-    assert.ok(now.card - now.rail < 80, 'the list of steps closed');
+    assert.ok(now.card - now.rail < 120, 'the list of steps closed');
     await phone.go('guia/verbos');
     await phone.locator('main').getByRole('button', { name: /^Treinar/ }).first().click();
     await phone.waitForSelector('.detour');
     await press(phone, 'Pular por enquanto');
     now = await at(phone);
-    near(now.card, now.under, 'a short activity in a detour, on a phone');
+    near(now.detour, now.under, 'the name of the practice stays above a short activity, on a phone');
+    near(now.card, now.under, 'and the activity comes right after it', 130);
+    const laptop2 = await screen({ width: 1366, height: 690 });
+    await laptop2.go('aula');
+    await laptop2.locator('.rail button', { hasText: 'Listening' }).click();
+    now = await at(laptop2);
+    assert.equal(now.scrolled, 0, 'a step opens on its landscape when there is room for it');
+    await press(laptop2, 'Pular por enquanto');
+    now = await at(laptop2);
+    near(now.card, now.under, 'and goes on right under the bar', CARD);
     const tall = await screen({ width: 1280, height: 1000 });
     await tall.go('aula');
     await press(tall, 'Entendi a lógica');
@@ -1094,14 +1103,53 @@ async function run() {
     await row(lost).getByText('Aberto só nesta visita').waitFor();
   };
   cases['what arrives late above the activity does not push it behind the bar'] = async () => {
-    const page = await screen({ width: 390, height: 749, touch: true });
+    const page = await screen({ width: 1280, height: 700 });
     await page.go('aula');
     await page.addStyleTag({ content: '* { overflow-anchor: none !important }' }); // Safari does not hold the place by itself
     await press(page, 'Entendi a lógica');
-    const grow = size => page.evaluate(async size => { document.querySelector('.lesson-head h1').style.fontSize = size; await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(ok, 50)))); return { rail: document.querySelector('.rail').getBoundingClientRect().top, under: document.querySelector('.top').getBoundingClientRect().bottom, y: scrollY }; }, size);
-    for (const size of ['70px', '20px']) { const { rail, under } = await grow(size); assert.ok(rail >= under && rail <= under + 24, `the step is at ${Math.round(rail)}, and the bar ends at ${under}`); }
+    const grow = size => page.evaluate(async size => { document.querySelector('.lesson-head h1').style.fontSize = size; await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(ok, 50)))); return { card: document.querySelector('.stage .act').getBoundingClientRect().top, under: document.querySelector('.top').getBoundingClientRect().bottom, y: scrollY }; }, size);
+    for (const size of ['70px', '20px']) { const { card, under } = await grow(size); assert.ok(card >= under && card <= under + 40, `the activity is at ${Math.round(card)}, and the bar ends at ${under}`); }
     const mine = await page.evaluate(() => { scrollBy(0, 60); return scrollY; });
     assert.equal((await grow('70px')).y, mine, 'who has moved the page since then stays where they are');
+  };
+  cases['on a phone each step opens on its own place of the mountain, and the activities after that keep only a strip'] = async () => {
+    const page = await screen({ width: 390, height: 749, touch: true });
+    const seen = () => page.evaluate(() => {
+      const box = q => { const el = [...document.querySelectorAll(q)].find(x => x.checkVisibility()); return el ? el.getBoundingClientRect() : null; };
+      return { place: document.querySelector('.lesson > .strip .scenery')?.dataset.place, scene: !!box('.lesson > .strip'), title: (box('.lesson-head')?.height ?? 0) > 1, window: document.querySelector('.rail .glimpse')?.dataset.place, small: !!box('.rail .glimpse'), y: scrollY, card: box('.stage .act')?.top, under: box('.top').bottom, wide: document.documentElement.scrollWidth };
+    });
+    await page.go('aula');
+    let now = await seen();
+    assert.deepEqual([now.place, now.scene, now.title, now.small, now.y, now.wide], ['roots', true, true, false, 0, 390]);
+    await press(page, 'Entendi a lógica');
+    now = await seen();
+    assert.deepEqual([now.window, now.scene, now.title, now.small, now.y, now.wide], ['roots', false, false, true, 0, 390]);
+    assert.ok(now.card - now.under < 110, `the activity starts ${Math.round(now.card - now.under)}px under the bar`);
+    assert.match(await page.locator('.rail > summary').innerText(), /Grammar\s+am, is, are\s+Etapa\s+1 de 13/);
+    await page.locator('.rail > summary').click();
+    await toStep(page, 'Listening');
+    now = await seen();
+    assert.deepEqual([now.place, now.scene, now.small, now.y], ['bell', true, false, 0]);
+    // What the lesson needs is in the bar, the way out included; the rest is among the commands.
+    const bar = page.locator('.top');
+    for (const name of ['A raiz', 'O livro', 'Buscar no curso']) assert.ok(await bar.getByRole('button', { name }).isVisible(), name);
+    assert.equal(await bar.getByRole('link', { name: 'Ajustes' }).isVisible(), false);
+    await page.locator('.cmd').getByRole('button', { name: 'Ver os comandos' }).click();
+    await page.locator('dialog[open]').getByRole('button', { name: 'Modo escuro' }).click();
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.look), 'dark');
+    await page.locator('.cmd').getByRole('button', { name: 'Ver os comandos' }).click();
+    await page.locator('dialog[open]').getByRole('link', { name: 'Ajustes' }).click();
+    await page.waitForFunction(() => location.hash === '#ajustes' && !document.querySelector('dialog'));
+    await page.go('aula');
+    await bar.getByRole('link', { name: 'Mapa' }).click();
+    await page.waitForFunction(() => location.hash === '#mapa');
+    // A practice about something else has a place of its own, and the steps of this unit wait out of sight.
+    await page.go('guia/verbos');
+    await page.locator('main').getByRole('button', { name: /^Treinar/ }).first().click();
+    await page.waitForSelector('.detour');
+    assert.equal(await page.locator('.detour .glimpse').getAttribute('data-place'), 'logs');
+    assert.equal(await page.locator('.rail').isVisible(), false);
+    assert.equal(await bar.getByRole('button', { name: 'A raiz' }).isVisible(), false);
   };
   cases['an address with a name that every object has opens the page it is under'] = async () => {
     const page = await screen();
@@ -1134,10 +1182,11 @@ async function run() {
     const page = await screen({ width: 360, height: 740, touch: true, claude: { reply: { text: 'Because the subject is I.' } } }), paper = await (await browser.newContext()).newPage();
     const out = () => page.evaluate(() => { const pane = document.querySelector('.side'); return [...pane.querySelectorAll('*')].filter(x => !x.closest('svg, .visually-hidden')).filter(x => { const { left, right, width } = x.getBoundingClientRect(); return width > 1 && (left < 0 || right > innerWidth); }).map(x => `${x.tagName} ${x.className} ${Math.round(x.getBoundingClientRect().right)}`); });
     await page.go('aula');
-    await page.locator('.lesson-head').getByRole('button', { name: 'A raiz' }).click();
+    await page.locator('.top').getByRole('button', { name: 'A raiz' }).click();
     assert.deepEqual(await out(), []);
     await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
-    await page.locator('.lesson-head').getByRole('button', { name: 'Perguntar' }).click();
+    await page.locator('.cmd textarea').fill('Why "I am"?');
+    await page.locator('.cmd').getByRole('button', { name: 'Enviar' }).click();
     assert.deepEqual(await out(), []);
     await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
     await page.go('ajustes');
@@ -1234,7 +1283,7 @@ async function run() {
   };
   if (process.env.ASPEN_BOOKS && PDFJS) cases['another book that opens leaves the exercise alone, and the book of the unit brings its page into it'] = async () => {
     const page = await screen();
-    const put = async file => { await page.go('ajustes'); await page.locator('input[type=file]').setInputFiles(path.join(process.env.ASPEN_BOOKS, file)); await page.waitForFunction(() => / aberto\.$/.test(document.getElementById('toast').textContent), null, { timeout: 20000 }); await page.evaluate(() => { document.getElementById('toast').textContent = ''; }); await page.go('aula'); };
+    const put = async file => { await page.go('ajustes'); await page.locator('input[type=file]').first().setInputFiles(path.join(process.env.ASPEN_BOOKS, file)); await page.waitForFunction(() => / aberto\.$/.test(document.getElementById('toast').textContent), null, { timeout: 20000 }); await page.evaluate(() => { document.getElementById('toast').textContent = ''; }); await page.go('aula'); };
     await page.go('aula');
     await toStep(page, 'PDF Exercises');
     await page.getByRole('button', { name: 'Estou com o livro em papel' }).click();

@@ -19,7 +19,7 @@ import { initVoice, prefs, stop } from './voice.js';
 import { restoreBooks } from './book.js';
 import { remoteStore, onClaude } from './platform.js';
 
-const PAGES = [['mapa', 'Mapa', 'map'], ['aula', 'Aula', 'lesson'], ['guia', 'Guia', 'guide'], ['caderno', 'Caderno', 'notebook'], ['progresso', 'Progresso', 'chart'], ['ajustes', 'Ajustes', 'tune']];
+const PAGES = [['mapa', 'Mapa', 'map'], ['guia', 'Guia', 'guide'], ['aula', 'Aula', 'lesson'], ['caderno', 'Caderno', 'notebook'], ['progresso', 'Progresso', 'chart'], ['ajustes', 'Ajustes', 'tune']];
 const TOLD = {
   CONTINUAR: 'Retomar do ponto em que parei', APROFUNDAR: 'Mais exemplos e prática deste assunto', REVISAR: 'Trabalhar as dificuldades acumuladas',
   SPEAKING: 'Simular uma conversa desta unidade', LISTENING: 'Ouvir e responder', SHADOWING: 'Imitar a fala em blocos',
@@ -68,7 +68,9 @@ function saveProfile(p) {
 async function onCommand(name) {
   if (name === 'LISTA') {
     const d = dialog('Comandos', h('p', { class: 'muted' }, 'Toque em um ou escreva o nome dele no campo. Qualquer outra frase vai como pergunta para a Aspen.'),
-      h('div', { class: 'cmdlist' }, COMMANDS.map(c => h('button', { type: 'button', class: 'btn', on: { click: () => { d.close(); onCommand(c); } } }, h('span', {}, c, h('small', {}, TOLD[c]))))));
+      h('div', { class: 'cmdlist' }, COMMANDS.map(c => h('button', { type: 'button', class: 'btn', on: { click: () => { d.close(); onCommand(c); } } }, h('span', {}, c, h('small', {}, TOLD[c]))))),
+      // On a phone the bar of the lesson has no room for these two.
+      h('div', { class: 'row' }, button(isDark() ? 'Modo claro' : 'Modo escuro', { icon: isDark() ? 'sun' : 'moon', on: () => { d.close(); setPrefs({ look: isDark() ? 'light' : 'dark' }); } }), h('a', { class: 'btn', href: '#ajustes', on: { click: () => d.close() } }, icon('tune'), 'Ajustes')));
     return;
   }
   if (name === 'PROGRESSO') { goTo('progresso'); return; }
@@ -85,7 +87,7 @@ function draw() {
   document.body.classList.toggle('in-lesson', r === 'aula');
   const { run } = app.index.byId[place(store.get(), app.index.units).unit];
   Object.assign(document.documentElement.dataset, { run, sky: SKY[run] });
-  $('nav').replaceChildren(...PAGES.filter(p => p[0] !== 'ajustes').map(([key, name, i]) => h('a', { href: `#${key}`, 'aria-current': key === r ? 'page' : null }, icon(i), h('span', {}, name))));
+  $('nav').replaceChildren(...PAGES.filter(p => p[0] !== 'ajustes').map(([key, name, i]) => h('a', { href: `#${key}`, class: key === 'aula' ? 'go' : null, 'aria-current': key === r ? 'page' : null }, icon(i), h('span', {}, name))));
   $('tools').lastChild.setAttribute('aria-current', r === 'ajustes' ? 'page' : 'false');
   if (r === 'aula') { const { el, ready } = lessonScreen(app, { onCommand }); lessonReady = ready; main.replaceChildren(el); }
   else main.replaceChildren({ mapa: mapScreen, guia: guideScreen, progresso: progressScreen, caderno: notebookScreen, ajustes: settingsScreen }[r](app, actions, path));

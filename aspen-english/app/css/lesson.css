@@ -1,6 +1,7 @@
-/* The lesson: a strip of landscape, the run with its 13 stops, one activity on a card, and the pocket at the side. */
+/* The lesson: the place of the step, the run with its 13 stops, one activity on a card, and the pocket at the side. */
 .lesson { --pad: clamp(18px, 3vw, 30px); display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
-.strip .horizon { height: clamp(60px, min(9vw, 12vh), 128px); }
+.lesson > .strip { overflow: clip; }
+.lesson > .strip .horizon { height: clamp(84px, min(11vw, 15vh), 156px); }
 .lesson-head { display: grid; gap: 4px; padding: 6px var(--gap) 12px; }
 .lesson-head .line { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; }
 .lesson-head h1 { font: 700 clamp(1.5rem, 3.4vw, 2.125rem)/1.15 var(--en); }
@@ -8,9 +9,17 @@
 
 /* the run: the same dotted line and stops of the big map, with the red pin at the current step */
 .rail { padding: 0 var(--gap); }
-.rail > summary { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 14px; font-weight: 600; cursor: pointer; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.rail > summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 60px; cursor: pointer; list-style: none; border-radius: 12px; }
 .rail > summary::-webkit-details-marker { display: none; }
-.rail > summary .icon:last-child { margin-left: auto; transition: transform .2s; } .rail[open] > summary .icon:last-child { transform: rotate(180deg); }
+.step-name { display: grid; } .rail > summary strong { font-weight: 800; font-size: 1.1875rem; line-height: 1.2; }
+.rail > summary .of-unit { color: var(--muted); font-size: 1.0625rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rail > summary .n { font-weight: 600; color: var(--muted); font-size: .9375rem; }
+.rail > summary > .icon { transition: transform .2s; } .rail[open] > summary > .icon { transform: rotate(180deg); }
+.glimpse { width: 68px; height: 56px; }
+/* arriving at a step: its name is written on the snow, under its place */
+.arriving .glimpse, .arriving .of-unit, body .lesson .rail:not(.arriving *) .about { display: none; }
+.arriving .rail > summary { grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 12px; } .arriving .step-name { display: contents; }
+.arriving .rail > summary strong { grid-column: 1 / -1; font-size: clamp(1.75rem, 8.2vw, 2.25rem); line-height: 1.1; } .arriving .rail > summary .about { color: var(--muted); line-height: 1.3; }
 .steps { position: relative; padding: 8px 0 12px; }
 .steps ol { position: relative; display: grid; }
 .steps .trail { position: absolute; left: 0; top: 8px; width: 48px; height: calc(100% - 20px); overflow: visible; fill: none; }
@@ -25,17 +34,22 @@
 .steps .dot.none { border-width: 2.5px; border-color: var(--edge); } .steps .dot.part, .steps .dot.owed { background: linear-gradient(90deg, var(--run) 50%, var(--surface) 50%); } .steps .dot.done { background: var(--run); }
 .steps .flagpin { position: absolute; left: 50%; bottom: 60%; width: 24px; height: 32px; transform: translateX(-50%); overflow: visible; }
 
-.stage { width: 100%; max-width: 780px; margin: 0 auto; padding: 16px var(--gap) 160px; }
-.detour { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding: 10px 10px 10px 18px; margin-bottom: 16px; background: var(--near-bg); border-radius: 14px; }
+.stage { width: 100%; max-width: 780px; margin: 0 auto; padding: 4px var(--gap) 160px; }
+.detour { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; } .detour:not(:has(.glimpse)) { grid-template-columns: minmax(0, 1fr) auto; }
+.detour p { display: grid; line-height: 1.3; } .detour strong { font-weight: 800; font-size: 1.1875rem; line-height: 1.2; } .detour .small { color: var(--muted); }
 .act { display: grid; gap: 20px; }
 .stage > .act { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px var(--pad) var(--pad); overflow: clip; }
-.along { position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--raised); } .along i { display: block; height: 100%; background: var(--run); border-radius: 0 3px 3px 0; }
+/* the way through a step: the learner skis along the top of the card */
+.along { position: relative; z-index: 1; height: 5px; margin: 30px 24px -3px; border-radius: 3px; background: var(--line); clip-path: inset(-32px -16px 0 0 round 3px); scroll-margin-top: 20px; }
+.along i { position: relative; display: block; height: 100%; background: var(--run); border-radius: 3px; transform: translateX(calc(var(--to) - 100%)); }
+.on-way { position: absolute; right: -14px; bottom: 3px; width: 30px; height: 28px; }
+.ahead { margin: -26px calc(-1 * var(--pad)) 0; } .ahead .horizon { height: clamp(120px, 34vw, 176px); }
 .act-head { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; justify-content: space-between; }
 .act-head h2 { font-size: 1.25rem; }
 .act-head h2:focus, .side-head h2:focus { outline: none; }
 .origin { font-size: .9375rem; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
-.foot { padding-top: 18px; border-top: 1px solid var(--line); }
-.opening { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px 28px; margin-bottom: 16px; padding: 18px var(--pad) 20px; }
+.foot { padding-top: 14px; border-top: 1px solid var(--line); } .foot > [hidden] + .quiet { margin-left: -11px; }
+.opening { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px 28px; padding: 14px var(--pad) 0; }
 .opening .en { font-size: 1.1875rem; line-height: 1.42; } .opening .small { display: flex; align-items: center; gap: 6px; font-weight: 600; margin-bottom: 4px; }
 
 /* the explanation is a band of the card, and the question comes under it */
@@ -194,12 +208,12 @@
 .place .ball { fill: var(--gold); stroke: var(--gold-deep); stroke-width: 2; }
 
 /* the pocket: what stays at hand while the activities change */
-.pocket, .elsewhere .unit-tools { display: none; } .elsewhere .rail { opacity: .6; } .elsewhere .rail:is(:hover, :focus-within) { opacity: 1; }
+.pocket, .elsewhere .unit-tools { display: none; } .practice .rail { opacity: .6; } .practice .rail:is(:hover, :focus-within) { opacity: 1; }
 .pocket .wood { display: grid; gap: 8px; padding: 18px 18px 20px; } .pocket .wood p:first-child { font-weight: 600; color: #ffd56b; } .pocket .wood p:last-child { font-size: 1.125rem; line-height: 1.4; }
 .pocket .btn { justify-content: flex-start; width: 100%; }
 
 /* command bar */
-.cmd { position: fixed; inset: auto 0 0 0; z-index: 15; background: var(--surface); border-top: 1px solid var(--line); padding: 10px var(--gap) max(10px, env(safe-area-inset-bottom)); }
+.cmd { position: fixed; inset: auto 0 0 0; z-index: 15; background: var(--surface); border-top: 1px solid var(--line); padding: 10px var(--gap) max(10px, var(--home)); }
 .cmd form { display: flex; gap: 8px; max-width: 780px; margin: 0 auto; }
 .cmd .field { font-family: var(--pt); font-size: 1rem; min-height: 46px; }
 .cmd .btn { min-width: 46px; padding-inline: 12px; }
@@ -212,7 +226,7 @@
 .side-body { overflow: auto; padding: 18px; display: grid; gap: 14px; align-content: start; }
 .talkbox { display: grid; grid-template-rows: 1fr auto; min-height: 0; }
 .talkbox .side-body .bubble { font-size: 1.125rem; }
-.talkbox form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); }
+.talkbox form { display: flex; gap: 8px; padding: 12px 12px max(12px, var(--home)); border-top: 1px solid var(--line); }
 .pager { flex-wrap: nowrap; gap: 4px; }
 .pageno { width: 5.5rem; text-align: center; min-height: 44px; }
 @media (max-width: 479px) {
@@ -221,20 +235,30 @@
   .pager + .btn > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 
-@media (max-width: 999px) { .lesson-head .small { display: none; } }
+@media (max-width: 999px) {
+  .lesson-head .small, .lesson-head .unit-tools, .practice .rail { display: none; }
+  .lesson-head { padding-block: 12px 0; } .lesson-head h1 { font-size: 1.25rem; } .lesson-head .line { gap: 2px 8px; } .lesson-head .sign { width: 1.25em; height: 1.25em; }
+  .lesson > .strip .horizon { height: clamp(72px, min(38vw, 20vh), 176px); }
+  /* after the first activity of a step, its place is only a small window in the strip */
+  .lesson > .strip:not(.arriving *) { display: none; }
+  .lesson-head:not(.arriving *), .word-step:not(.arriving *) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+  .rail { padding-top: 8px; }
+  .detour { padding: 10px 6px 0; gap: 6px 12px; } .detour .row a, .detour.going .small { display: none; } .detour .btn { font-size: .9375rem; padding-inline: 12px; }
+  .detour:has(.glimpse) p { display: contents; } .detour strong { font-size: 1.0625rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .detour:has(.glimpse) .small { grid-area: 2 / 1 / 2 / -1; }
+  .stage > .act:not(.along + .act) { margin-top: 18px; }
+}
 /* a low window starts at the activity, however short it is */
-@media (max-height: 820px) { .stage { min-height: calc(100vh + 60px); } .stage:has(> .detour) { min-height: calc(100vh + 160px); } }
+@media (min-width: 1000px) and (max-height: 820px), (max-height: 480px) { .stage { min-height: calc(100vh + 60px); } .stage:has(> .detour) { min-height: calc(100vh + 160px); } }
 @media (max-width: 560px) {
   .fix { grid-template-columns: 1fr; gap: 2px; } .fix dd { margin-bottom: 10px; }
   .stage { padding-inline: 10px; } .rail, .lesson-head { padding-inline: 16px; }
-  .unit-tools .btn { flex: 1; padding-inline: 8px; }
   .branches { padding-left: 34px; } .branches::before { left: 0; } .branches > li::before { left: -21px; width: 23px; }
 }
 @media (min-width: 1000px) {
   .lesson, .cmd { grid-template-columns: minmax(0, 1fr) 236px minmax(0, 780px) minmax(0, 1fr); }
   .strip, .lesson-head { grid-column: 1 / -1; }
   .lesson-head { padding-inline: max(var(--gap), calc((100% - 1016px) / 2 + 12px)); padding-top: 2px; }
-  .rail { grid-column: 2; position: sticky; top: calc(var(--bar) + 6px); padding: 0 4px 0 12px; max-height: calc(100dvh - 156px); overflow: auto; scrollbar-width: thin; }
+  .rail { grid-column: 2; position: sticky; top: calc(var(--bar) + 6px); padding: 0 4px 0 12px; margin-bottom: 84px; max-height: calc(100dvh - 156px); overflow: auto; scrollbar-width: thin; }
   .rail > summary { display: none; }
   .stage { grid-column: 3; }
   .cmd { display: grid; padding-inline: 0; }
@@ -251,4 +275,9 @@
   .has-side .cmd { right: 480px; grid-template-columns: 0 210px minmax(0, 1fr); }
   .has-side .lesson-head { padding-inline: 24px; } .has-side .lesson-head .unit-tools { display: flex; }
   .side { inset: var(--bar) 0 0 auto; width: 480px; border-left: 1px solid var(--line); z-index: 10; }
+}
+/* one arrival, and one step at a time after it */
+@media (prefers-reduced-motion: no-preference) {
+  .arriving .lesson > .strip .horizon { animation: arrive .7s cubic-bezier(.2, .7, .2, 1) both; } @keyframes arrive { from { transform: translateX(5%) scale(1.06); } }
+  .along i { animation: glide .5s cubic-bezier(.3, .1, .3, 1); } @keyframes glide { from { transform: translateX(calc(var(--from) - 100%)); } }
 }

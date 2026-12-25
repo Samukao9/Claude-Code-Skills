@@ -92,28 +92,31 @@ const AURORA = [
 /**
  * The horizon that opens every page: sky, far mountains, a line of trees, and snow that becomes the page.
  * It is drawn long enough for a wide and low window to show it from the snow to the sky, and a narrow one shows the middle, where the sun is.
- * @param {{sky: string, seed?: number, w?: number, h?: number, gold?: number}} opts `gold`: how many of the aspens have leaves, 0 to 1
+ * @param {{sky: string, seed?: number, w?: number, h?: number, gold?: number, clear?: number, deep?: number, behind?: Element[], front?: Element[]}} opts
+ *   `gold`: how many of the aspens have leaves, 0 to 1. `clear`: how far from the middle the wood begins, to leave room for a scene, which stands on flat snow `deep` above the bottom.
  */
-export function horizon({ sky, seed = 7, w = innerWidth < 700 ? 1440 : 2400, h = 170, gold = 1 }) {
-  const roll = dice(seed), ground = x => h - 34 + Math.sin(x / 210 + seed) * 9 + Math.sin(x / 77) * 3;
+export function horizon({ sky, seed = 7, w = innerWidth < 700 ? 1440 : 2400, h = 170, gold = 1, clear, deep = 34, behind, front }) {
+  const flat = x => (clear === undefined ? 1 : Math.min(1, Math.max(0, (Math.abs(x - w / 2) - clear) / 130)));
+  const roll = dice(seed), ground = x => h - deep + (Math.sin(x / 210 + seed) * 9 + Math.sin(x / 77) * 3) * flat(x);
+  const middle = kids => (kids ? [s('g', { transform: `translate(${w / 2} ${h - deep})` }, kids)] : []);
   const el = s('svg', { class: 'horizon', viewBox: `0 0 ${w} ${h}`, preserveAspectRatio: 'xMidYMax slice', 'aria-hidden': 'true' });
   const sun = { cx: w / 2 + 403, cy: h * 0.42 }, stars = Array.from({ length: Math.round(w / 24) }, () => s('circle', { class: 'star', cx: n1(roll() * w), cy: n1(roll() * h * 0.55), r: n1(0.5 + roll() * 0.9) }));
   el.append(...stars,
     s('circle', { class: 'sun-halo', ...sun, r: h * 0.9 }), s('circle', { class: 'sun', ...sun, r: h * 0.12 }),
     ...AURORA.map(ribbon => s('path', { class: 'aurora', d: ribbon.replace(/(-?\d+),(-?[\d.]+)/g, (_, x, y) => `${w / 2 + +x} ${n1(y * h)}`) })),
     s('path', { class: 'far', d: ridge(roll, w, h * 0.3, h * 0.26, 96, h, true) }),
-    s('path', { class: 'near', d: ridge(roll, w, h * 0.52, h * 0.16, 180, h) }));
+    s('path', { class: 'near', d: ridge(roll, w, h * 0.52, h * 0.16, 180, h) }), ...middle(behind));
   const wood = [];
   for (let x = -6; x < w + 10; x += 11 + roll() * 9) {
     const open = Math.sin(x / 170 + seed * 2) > 0.62; // clearings, so that the line breathes
-    if (open) continue;
+    if (open || (clear !== undefined && Math.abs(x - w / 2) < clear)) continue;
     const pineHere = roll() < 0.62, y = ground(x) + 2 - roll() * 8, size = (pineHere ? 30 : 34) + roll() * 24;
     wood.push([y, tree(pineHere ? `pine-${Math.floor(roll() * 3)}` : `${roll() < gold ? 'gold' : 'bare'}-${Math.floor(roll() * 3)}`, x, y, size)]);
   }
   el.append(...wood.sort((a, b) => a[0] - b[0]).map(x => x[1]));
   let d = `M0 ${n1(ground(0))}`;
   for (let x = 40; x <= w; x += 40) d += `L${x} ${n1(ground(x))}`;
-  el.append(s('path', { class: 'snow', d: `${d}V${h}H0Z` }));
+  el.append(s('path', { class: 'snow', d: `${d}V${h}H0Z` }), ...middle(front));
   return el;
 }
 
@@ -138,13 +141,14 @@ export function closeTrunk(x, w, h, seed) {
   return s('g', {}, s('path', { class: 'bark', d: `M${n1(x - half)} 0L${n1(at(h) - half * 1.16)} ${h}H${n1(at(h) + half * 1.16)}L${n1(x + half)} 0Z` }), s('path', { class: 'bark-shade', d: sh }), marks);
 }
 
+export const LEAF = 'M0 9.5C-7 7.5-10 2.5-8.4-2.4-7-6.6-3-7.6 0-11 3-7.6 7-6.6 8.4-2.4 10 2.5 7 7.5 0 9.5Z';
 /** A bough of golden leaves, near enough to see their shape. */
 export function bough(cx, cy, rx, ry, count, seed) {
   const roll = dice(seed), out = [];
   for (let i = 0; i < count; i++) {
     const a = roll() * Math.PI * 2, d = roll() ** 0.6, x = cx + Math.cos(a) * d * rx, y = cy + Math.sin(a) * d * ry, r = 7 + roll() * 8;
     const c = ['leaf-a', 'leaf-b', 'leaf-b', 'leaf-c'][Math.floor(roll() * 4)];
-    out.push(s('path', { class: c, transform: `translate(${n1(x)} ${n1(y)}) rotate(${Math.round(roll() * 360)}) scale(${n1(r / 10)})`, d: 'M0 9.5C-7 7.5-10 2.5-8.4-2.4-7-6.6-3-7.6 0-11 3-7.6 7-6.6 8.4-2.4 10 2.5 7 7.5 0 9.5Z' }));
+    out.push(s('path', { class: c, transform: `translate(${n1(x)} ${n1(y)}) rotate(${Math.round(roll() * 360)}) scale(${n1(r / 10)})`, d: LEAF }));
   }
   return s('g', {}, out);
 }

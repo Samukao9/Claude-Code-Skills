@@ -1,6 +1,7 @@
 // What the learner sees at the end of a step and at the end of a unit.
 import { h, icon, button } from './dom.js';
 import { s as svg, tree, dice } from './art.js';
+import { scenery, STEP_PLACE } from './vignettes.js';
 import { en, verdict, fixList } from './parts.js';
 import { STEPS, stepOf } from '../core/plan.js';
 import { unitReport, mastery, pending } from '../core/progress.js';
@@ -12,7 +13,8 @@ export const statusTag = (status, [name, text] = STATUS[status]) => h('span', { 
 
 export function stepEnd({ state, unit, step, next, detour, onNext, onMore, onBack }) {
   const s = stepOf(step), n = next && stepOf(next), ev = state.units[unit.id]?.steps[step]?.ev ?? '';
-  return h('div', { class: 'act' },
+  const ahead = !detour && n && scenery(STEP_PLACE[next], { sky: document.documentElement.dataset.sky, w: 1000 });
+  return h('div', { class: 'act' }, ahead && h('div', { class: 'ahead' }, ahead),
     h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, `${s.en}: fim da etapa`), statusTag(mastery(ev))),
     detour ? h('p', {}, 'Seu ponto de retomada continua onde você o deixou.') : n && h('p', {}, `A próxima etapa é ${n.en}: ${n.pt.toLowerCase()}. Ela espera por você, agora ou quando quiser voltar.`),
     h('div', { class: 'row' },

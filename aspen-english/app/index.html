@@ -15,6 +15,7 @@ try { const { look, size } = JSON.parse(localStorage.getItem('teresa:look')) ?? 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:wght@400;700&family=National+Park:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif&text=%CB%88%CB%8C%CB%90&display=swap">
 <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/scenes.css">
 <link rel="stylesheet" href="css/map.css">
 <link rel="stylesheet" href="css/lesson.css">
 <link rel="stylesheet" href="css/guide.css">
@@ -23,8 +24,10 @@ try { const { look, size } = JSON.parse(localStorage.getItem('teresa:look')) ?? 
 <a class="skip" href="#main" id="skip">Ir para o conteúdo</a>
 <header class="top">
   <a class="brand" href="#mapa" id="brand">Aspen</a>
+  <a class="way-out" href="#mapa" id="way-out"></a>
   <nav class="nav" id="nav" aria-label="Principal"></nav>
   <span class="sync" id="sync" role="status"></span>
+  <div class="tools at-hand" id="at-hand"></div>
   <div class="tools" id="tools"></div>
 </header>
 <main id="main" tabindex="-1">
