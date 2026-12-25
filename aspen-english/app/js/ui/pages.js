@@ -90,12 +90,16 @@ export function progressScreen(app, { study, redo, paste, next }) {
     part('Registro', h('p', {}, 'Um texto curto com unidade, etapa, erros, vocabulário e próxima atividade.'), h('div', { class: 'row' }, button('Gerar registro', { icon: 'flag', kind: 'main', on: () => finishDialog(app, next()) }), button('Colar um registro', { on: paste }))));
 }
 
+/** Practice that belongs to no unit keeps its mistakes and its texts under these names. */
+const OUTSIDE = { guia: 'Guia', livre: 'Prática livre' };
+
 export function notebookScreen(app, { study, practise }) {
   const state = app.store.get(), { byId } = app.index;
   const met = Object.keys(state.mem).filter(k => /^[a-z]\d{3}:w:/.test(k)).map(k => ({ unit: k.slice(0, 4), w: k.slice(7), strength: state.mem[k].s, at: state.mem[k].at }));
   const saved = Object.entries(state.mine).filter(([k, v]) => v && k.startsWith('w:')).map(([k, v]) => ({ key: k, ...v }));
   const words = h('div', { class: 'part' }), errors = state.errors;
-  const texts = Object.entries(state.mine).filter(([k, v]) => typeof v === 'string' && v.trim().split(/\s+/).length > 3 && /^[a-z]\d{3}:(writing|thinking|reading|vocab|grammar|final):/.test(k));
+  const texts = Object.entries(state.mine).filter(([k, v]) => typeof v === 'string' && v.trim().split(/\s+/).length > 3 && (/^[a-z]\d{3}:(writing|thinking|reading|vocab|grammar|final):/.test(k) || /^livre:(texto|dizer):/.test(k)));
+  const origin = k => { const [unit, of] = k.split(':'); return byId[unit] ? `${byId[unit].title}, ${stepOf(of)?.en ?? ''}` : `${OUTSIDE[unit]}, ${of === 'dizer' ? 'dito em inglês' : 'um texto seu'}`; };
   let turn = 0;
   /** A few cards at a time, so that what comes after the vocabulary stays in reach. */
   async function drawWords(all) {
@@ -120,10 +124,10 @@ export function notebookScreen(app, { study, practise }) {
   drawWords(false);
   const train = () => { const ids = [...new Set(met.map(w => w.unit))].filter(id => byId[id]), known = new Set(met.map(w => `${w.unit}:${w.w}`)); return practise('Suas palavras', async round => wordDrill((await Promise.all(ids.map(loadUnit))).map(u => ({ ...u, words: u.words.filter(w => known.has(`${u.id}:${w.w}`)) })), app.store.get().mem, round)); };
   return page({ title: 'Caderno', lead: 'O que você já encontrou e o que ainda tropeça.', seed: 111 },
-    part('Erros recorrentes', errors.length ? [h('div', { class: 'row' }, button('Praticar os abertos', { icon: 'again', kind: 'main', on: () => study('REVISAR') })), h('ul', { class: 'errs' }, errors.slice(0, 40).map(e => h('li', {}, h('p', { class: 'small muted' }, en(byId[e.unit]?.title ?? ''), ` (${e.n} ${e.n === 1 ? 'vez' : 'vezes'}, ${e.open ? 'em aberto' : 'resolvido'})`), fixList([['Você escreveu', e.mine], ['Correção', e.fix], ['Mais natural', e.natural], ['Por quê', e.why, true]]))))] : h('p', { class: 'muted' }, 'Quando algo não sair, a sua frase e a correção ficam aqui e voltam nas revisões.')),
+    part('Erros recorrentes', errors.length ? [h('div', { class: 'row' }, button('Praticar os abertos', { icon: 'again', kind: 'main', on: () => study('REVISAR') })), h('ul', { class: 'errs' }, errors.slice(0, 40).map(e => h('li', {}, h('p', { class: 'small muted' }, byId[e.unit] ? en(byId[e.unit].title) : OUTSIDE[e.unit], ` (${e.n} ${e.n === 1 ? 'vez' : 'vezes'}, ${e.open ? 'em aberto' : 'resolvido'})`), fixList([['Você escreveu', e.mine], ['Correção', e.fix], ['Mais natural', e.natural], ['Por quê', e.why, true]]))))] : h('p', { class: 'muted' }, 'Quando algo não sair, a sua frase e a correção ficam aqui e voltam nas revisões.')),
     part('Vocabulário', met.length > 0 && h('div', { class: 'row' }, filter, button('Treinar as que encontrei', { icon: 'again', kind: 'main', on: train })), words),
     saved.length > 0 && part('Palavras que você guardou', h('ul', { class: 'errs' }, saved.map(w => h('li', {}, h('div', { class: 'word' }, en(w.w, 'b', 'big'), w.ipa && h('span', { class: 'ipa' }, `/${w.ipa}/`)), en(w.ex, 'p'), h('div', { class: 'row' }, !noVoice() && hear(w.w), button('Tirar', { kind: 'quiet', on: e => { app.store.update(s => write(s, w.key, null)); e.currentTarget.closest('li').remove(); } })))))),
-    texts.length > 0 && part('Seus textos', h('ul', { class: 'errs' }, texts.slice(-30).reverse().map(([k, v]) => h('li', {}, h('p', { class: 'small muted' }, `${byId[k.slice(0, 4)]?.title ?? ''}, ${stepOf(k.split(':')[1])?.en ?? ''}`), h('p', { class: 'en', lang: 'en', style: 'white-space:pre-wrap' }, v))))));
+    texts.length > 0 && part('Seus textos', h('ul', { class: 'errs' }, texts.slice(-30).reverse().map(([k, v]) => h('li', {}, h('p', { class: 'small muted' }, origin(k)), h('p', { class: 'en', lang: 'en', style: 'white-space:pre-wrap' }, v))))));
 }
 
 const AI = { on: 'Ligado: correção de textos, simulações e conversa com a Aspen.', off: 'Não disponível nesta página. A aula funciona com pistas, gabarito, listas de conferência e textos prontos para copiar.', checking: 'Procurando o Claude nesta página.' };

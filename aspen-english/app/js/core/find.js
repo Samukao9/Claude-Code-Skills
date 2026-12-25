@@ -5,7 +5,7 @@ export const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 export const slug = s => plain(s).replaceAll(' ', '-');
 
 /** Units first, then what is inside them, when two rows match equally well. */
-const ORDER = ['unit', 'aux', 'tense', 'ask', 'auxq', 'use', 'verb', 'list', 'word', 'sound', 'place'];
+const ORDER = ['unit', 'aux', 'tense', 'ask', 'auxq', 'use', 'verb', 'list', 'word', 'sound', 'place', 'free'];
 /** Who types "went" is after the verb, and who types "do" or "have to" is after the page of that helper, wherever else the words appear. */
 const WHOLE = { aux: 8, verb: 2 };
 

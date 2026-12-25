@@ -8,6 +8,7 @@ import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.
 import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
+import { parseFree, freeWords } from './free.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
 import { toEntry } from '../app/js/core/phonetics.js';
 import { bare, unclued } from '../app/js/core/markup.js';
@@ -75,6 +76,11 @@ errors.push(...helpers.errors, ...validateHelpers(helpers, ids, HELPERS.map(x =>
 for (const w of helperWords(helpers)) say(w, 'helpers.txt');
 for (const { key, page } of HELPERS) if (!helpers.words.some(w => w.key === page)) errors.push(`helpers.txt: the bench sends "${key}" to a page that is not there: ${page}`);
 
+// Conversations that belong to no unit.
+const free = parseFree(read('free.txt'));
+errors.push(...free.errors);
+for (const w of freeWords(free)) say(w, 'free.txt');
+
 // In the order the learner meets them.
 const books = Object.fromEntries([...new Set(units.flatMap(u => u.refs.map(r => r.book)))].filter(k => fs.existsSync(path.join(content, 'books', `${k}.json`))).map(k => [k, JSON.parse(read(`books/${k}.json`))]));
 const { errors: wrong, loose } = checkBooks(units, books);
@@ -115,6 +121,7 @@ for (const l of lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
 write('guide.json', `${JSON.stringify({ verbs, places, tenses })}\n`);
 write('helpers.json', `${JSON.stringify({ door: helpers.door, words: helpers.words })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
+write('free.json', `${JSON.stringify({ scenes: free.scenes, partners: free.partners })}\n`);
 write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
 write('find.json', rows([
   ...units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
@@ -127,6 +134,7 @@ write('find.json', rows([
   ...Object.values(sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
   ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
   ...lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
+  ...free.scenes.map(x => ({ k: 'free', at: x.key, t: x.name, s: x.about })),
 ]));
 write('books.json', `{\n${Object.entries(books).map(([k, b]) => `${JSON.stringify(k)}:${JSON.stringify(b)}`).join(',\n')}\n}\n`);
 const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);

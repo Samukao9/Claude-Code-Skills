@@ -97,7 +97,7 @@ export function fixList(rows) {
 /** Mine, correction, natural, why. Style suggestions stay apart from real errors. */
 export function correctionCard(c, text) {
   const same = c.ok && !c.errors.length;
-  return verdict(same ? 'right' : c.errors.length > 1 ? 'miss' : 'near', same ? 'Está correto' : c.errors.length === 1 ? 'Um ponto para acertar' : `${c.errors.length} pontos para acertar`,
+  const card = verdict(same ? 'right' : c.errors.length > 1 ? 'miss' : 'near', same ? 'Está correto' : c.errors.length === 1 ? 'Um ponto para acertar' : `${c.errors.length} pontos para acertar`,
     c.praise && h('p', {}, c.praise),
     fixList([
       ['Seu texto', same ? text : marked(text, c.corrected, 'a')],
@@ -106,6 +106,8 @@ export function correctionCard(c, text) {
     ]),
     c.errors.length > 0 && h('ul', { class: 'lines-why' }, c.errors.map(e => h('li', {}, en(e.mine, 'del'), ' ', en(e.fix, 'strong'), h('p', {}, e.why)))),
     c.style.length > 0 && h('div', { class: 'style-note' }, h('p', { class: 'small' }, h('strong', {}, 'Sugestão de estilo, não é erro')), h('ul', { class: 'lines-why' }, c.style.map(e => h('li', {}, en(e.fix, 'strong'), h('p', {}, e.why))))));
+  card.classList.add('sheet');
+  return card;
 }
 
 export function wordCard(w, { hearIt = true } = {}) {

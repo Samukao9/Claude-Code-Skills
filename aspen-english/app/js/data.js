@@ -37,6 +37,7 @@ export const loadHelpers = () => get('helpers.json');
 /** One list of the course, with its groups and their reasons. */
 export const loadList = key => get(`lists/${encodeURIComponent(key)}.json`);
 export const loadTalks = () => get('talks.json');
+export const loadFree = () => get('free.json');
 /** What each section of the books teaches, and in which unit. */
 export const loadShelf = () => get('shelf.json');
 export const loadFind = () => get('find.json');

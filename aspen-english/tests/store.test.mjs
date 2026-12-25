@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createStore, split, join } from '../app/js/core/store.js';
-import { newState, record, registerText } from '../app/js/core/progress.js';
+import { newState, record, registerText, addError } from '../app/js/core/progress.js';
 
 const index = { g001: { id: 'g001', title: 'am, is, are' }, g002: { id: 'g002', title: 'Questions' } };
 const memoryStorage = (data = {}) => ({ data, getItem: k => data[k] ?? null, setItem: (k, v) => { data[k] = v; }, removeItem: k => { delete data[k]; } });
@@ -25,6 +25,17 @@ test('split keeps one small document per unit and join puts it back', () => {
   assert.deepEqual(Object.keys(parts).sort(), ['g001', 'g002', 'main']);
   assert.deepEqual(Object.keys(parts.g001.mem), ['g001:s0']);
   assert.equal(parts.g001.mine['g001:pt3'], 'minha frase');
+  assert.deepEqual(join(parts), s);
+});
+
+test('what belongs to no unit has its own documents, so the one of the learner stays small', () => {
+  const m = { s: 1, at: 1, n: 1, x: 0 };
+  let s = { ...newState(), words: ['boot'], mem: { 'list:plurais:foot, feet': m, 'verb:go': m, 'aux:be.0': m, 'g001:s0': m }, mine: { 'livre:texto:4': 'A long letter.', 'w:boot': { w: 'boot' } } };
+  s = addError({ ...addError(s, { unit: 'livre', mine: 'I have 22 years.', fix: 'I am 22.', why: '', tag: 'idade' }), clock: 1 }, { unit: 'guia', mine: 'foots', fix: 'feet', why: '', tag: 'plural' });
+  const parts = split(s);
+  assert.deepEqual(Object.keys(parts).sort(), ['aux', 'g001', 'guia', 'list', 'livre', 'main', 'verb']);
+  assert.deepEqual([parts.main.mem, Object.keys(parts.main.mine)], [{}, ['w:boot']]);
+  assert.deepEqual([parts.livre.errors[0].tag, Object.keys(parts.livre.mine)], ['idade', ['livre:texto:4']]);
   assert.deepEqual(join(parts), s);
 });
 

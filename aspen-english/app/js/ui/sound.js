@@ -10,7 +10,7 @@ import { stop, canListen, canRecord } from '../voice.js';
 /** The learner decides how it went. The app never grades an accent. */
 function selfMark(env, { ask = 'Como saiu?', yes = 'Saiu como eu queria', no = 'Preciso praticar mais' } = {}) {
   const box = h('div', { class: 'act' });
-  const done = (code, text) => { stop(); box.replaceChildren(verdict(code === 's' ? 'right' : 'near', text)); env.finish(code); };
+  const done = (code, text) => { stop(); box.replaceChildren(verdict(code === 's' ? 'right' : 'near', text)); env.finish(code, { said: box }); };
   box.append(h('p', {}, h('strong', {}, ask)), h('div', { class: 'row' },
     button(yes, { icon: 'check', on: () => done('s', 'Registrado como avaliação sua') }),
     button(no, { icon: 'again', on: () => done('n', 'Anotado. Este ponto volta na revisão') })));

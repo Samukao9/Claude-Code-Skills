@@ -48,7 +48,7 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
 };
 
 /** Every kind of page of the guide. */
-const GUIDE = ['guia', 'guia/auxiliares', 'guia/auxiliares/do', 'guia/auxiliares/to', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
+const GUIDE = ['guia', 'guia/auxiliares', 'guia/auxiliares/do', 'guia/auxiliares/to', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/livre', 'guia/palavras', 'guia/livros'];
 
 async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
@@ -823,7 +823,7 @@ async function run() {
       await press(page, 'Conferir');
       await page.waitForSelector('.fb.right');
       let state = await saved(page);
-      assert.equal(state.main.mem[`verb:${verb}`].s > 0, true);
+      assert.equal(state.verb.mem[`verb:${verb}`].s > 0, true);
       assert.equal(state.guia.steps.grammar.ev, '1');
       assert.equal(state.g002, undefined, 'the unit of the lesson has nothing to do with it');
       assert.deepEqual([state.main.pos.unit, state.main.pos.step], ['g002', 'vocab']);
@@ -880,7 +880,7 @@ async function run() {
       await press(page, 'Conferir');
       await page.waitForSelector('.fb.right');
       const state = await saved(page);
-      assert.equal(state.main.mem[a.mem].s > 0, true);
+      assert.equal(state[a.mem.split(':')[0]].mem[a.mem].s > 0, true);
       assert.equal(state.guia.steps.grammar.ev, '1');
       await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
       await page.waitForSelector('.lift');
@@ -1009,7 +1009,7 @@ async function run() {
       await press(page, 'Conferir de novo');
       await page.waitForSelector('.fb.right');
       const state = await saved(page);
-      assert.equal(state.main.mem[`list:plurais:${name}`].s >= 0, true);
+      assert.equal(state.list.mem[`list:plurais:${name}`].s >= 0, true);
       assert.equal(state.guia.steps.grammar.ev.length, 1);
       await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
       await page.waitForSelector('.listing');
@@ -1097,6 +1097,186 @@ async function run() {
       await page.getByRole('button', { name: 'Treinar estas palavras' }).first().click();
       await page.waitForSelector('.detour >> text=Palavras');
       assert.match(await page.locator('.act-head .origin').innerText(), /1 de 10/);
+    },
+    async 'with Claude, a scene of another unit is played with the language of that unit, and not with that of the lesson'() {
+      const page = await screen({ claude: { reply: { text: FIXED } } });
+      await page.go('guia/conversas/b050');
+      const title = await page.evaluate(async () => (await (await import('/js/data.js')).loadUnit('b050')).title);
+      await page.locator('#cena-b050').getByRole('button', { name: 'Conversar' }).click();
+      await press(page, 'Começar a cena');
+      await page.waitForSelector('.bubble >> text=No kidding');
+      let asked = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.ok(asked.includes(title), asked.slice(0, 900));
+      assert.ok(!asked.includes('am, is, are'), 'the lesson is at the first unit');
+      for (const line of ['It is my first winter.', 'I have 22 years.']) { await page.locator('.stage textarea').fill(line); await press(page, 'Responder'); await page.waitForFunction(n => document.querySelectorAll('.stage .bubble').length >= n && !/respondendo/.test(document.querySelector('.stage').innerText), line.startsWith('It') ? 3 : 5); }
+      await press(page, 'Encerrar e corrigir');
+      await page.waitForSelector('text=Idade usa be.');
+      asked = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.ok(asked.includes(title) && !asked.includes('am, is, are'), asked.slice(0, 900));
+      assert.equal((await saved(page)).b050.errors[0].tag, 'idade');
+    },
+    async 'a conversation about whatever the learner writes, with the partner they choose'() {
+      const page = await screen({ claude: { reply: { text: FIXED } } }), field = page.getByLabel('Outro assunto');
+      await page.go('guia/livre');
+      const talk = page.getByRole('button', { name: 'Conversar sobre isto' });
+      await talk.click();
+      assert.match(await page.locator('main [role=status]:visible').innerText(), /Escreva um assunto/);
+      assert.equal(await field.evaluate(n => n === document.activeElement), true, 'the empty field takes the focus');
+      await field.fill('  Futebol de "botão" ');
+      await page.getByRole('group', { name: 'Quem está do outro lado' }).getByRole('button', { name: /contra/ }).click();
+      await talk.click();
+      await page.waitForSelector('.detour');
+      assert.match(await page.locator('.detour').innerText(), /Prática livre[\s\S]*Futebol de botão/);
+      await press(page, 'Começar a cena');
+      await page.waitForSelector('.bubble >> text=No kidding');
+      const prompt = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.ok(prompt.includes('Futebol de botão') && prompt.includes('Morgan'), prompt.slice(0, 900));
+      assert.ok(!prompt.includes('am, is, are') && !/undefined|\bnull\b/.test(prompt), 'the lesson has nothing to do with it');
+      for (const [i, line] of ['I have 22 years.', 'I like it because is fun.'].entries()) { await page.locator('.stage textarea').fill(line); await press(page, 'Responder'); await page.waitForFunction(n => document.querySelectorAll('.stage .bubble').length === n && !/respondendo/.test(document.querySelector('.stage').innerText), 3 + 2 * i); }
+      await press(page, 'Encerrar e corrigir');
+      await page.waitForSelector('text=Idade usa be.');
+      const { livre } = await saved(page);
+      assert.equal(livre.errors[0].tag, 'idade');
+      assert.ok(Object.values(livre.mine).every(v => v === null), 'a finished conversation is not brought back');
+      await page.locator('.detour').getByRole('link', { name: 'Voltar para o guia' }).click();
+      await page.waitForSelector('main h1');
+      assert.equal(await field.inputValue(), '  Futebol de "botão" ', 'what was written is still here');
+      await talk.click();
+      await page.waitForSelector('text=Começar a cena');
+      await page.go('caderno');
+      assert.match(await page.locator('.errs').first().innerText(), /Prática livre/);
+    },
+    async 'a text of the learner is corrected for who is going to read it, and can be taken away'() {
+      const page = await screen({ claude: { reply: { text: FIXED } } });
+      await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+      await page.go('guia/livre');
+      await page.getByRole('group', { name: 'Quem vai ler o texto' }).getByRole('button', { name: 'Trabalho' }).click();
+      await page.getByRole('button', { name: 'Trazer um texto' }).click();
+      await page.locator('.stage textarea').fill('Hi Ana,\nI have 22 years and I want to change my shift.\nThank you.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=Idade usa be.');
+      const prompt = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
+      assert.ok(/someone at work/.test(prompt) && !prompt.includes('am, is, are') && !/undefined|\bnull\b/.test(prompt), prompt.slice(0, 900));
+      await press(page, 'Copiar a correção');
+      await page.waitForSelector('#toast:has-text("Copiado")');
+      assert.equal(await page.evaluate(() => navigator.clipboard.readText()), JSON.parse(FIXED).corrected);
+      await press(page, 'Reescrever sem olhar');
+      const again = page.getByLabel('Sua versão reescrita'), card = page.locator('.stage .fb').first();
+      assert.equal(await again.evaluate(n => n.scrollHeight <= n.clientHeight + 2), true, 'the whole text fits in the field');
+      assert.equal(await card.isVisible(), false);
+      await press(page, 'Ver a correção');
+      assert.equal(await card.isVisible(), true);
+      await press(page, 'Esconder a correção');
+      assert.equal(await card.isVisible(), false);
+      await page.go('caderno');
+      const mine = page.locator('main .part', { has: page.getByRole('heading', { name: 'Seus textos' }) });
+      assert.match(await mine.innerText(), /Prática livre, um texto seu[\s\S]*Hi Ana/);
+    },
+    async 'an idea in Portuguese is tried in English first, and only then it is shown how to say it'() {
+      const page = await screen({ claude: { reply: { text: FIXED } } }), idea = page.getByLabel('O que você quer dizer, em português');
+      await page.go('guia/livre');
+      await page.getByRole('button', { name: 'Tentar em inglês' }).click();
+      assert.equal(await idea.evaluate(n => n === document.activeElement), true);
+      await idea.fill('Queria trocar de turno, mas sem parecer folgado.');
+      await page.getByRole('button', { name: 'Tentar em inglês' }).click();
+      const stem = page.locator('.stage .stem');
+      assert.match(await stem.innerText(), /Queria trocar de turno/);
+      assert.equal(await stem.evaluate(n => n.closest('[lang]').lang), 'pt-BR', 'a screen reader says it in Portuguese');
+      await press(page, 'Corrigir');
+      assert.match(await page.locator('.stage').innerText(), /Escreva ou fale alguma coisa antes/);
+      assert.equal(await page.evaluate(() => (window.__asked ?? []).length), 0, 'nothing is given away before the attempt');
+      await page.locator('.stage textarea').fill('I have 22 years.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=Idade usa be.');
+      assert.match(await page.evaluate(() => JSON.stringify(window.__asked.at(-1))), /Queria trocar de turno/);
+      // Another idea does not open with the answer of this one.
+      await page.go('guia/livre');
+      await idea.fill('Vou me atrasar.');
+      await idea.press('Enter');
+      await page.waitForSelector('.stage .stem');
+      assert.equal(await page.locator('.stage textarea').inputValue(), '');
+    },
+    async 'without Claude the free practice says how it works, and its conversations have lines of their own'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.go('guia/livre/rental');
+      await page.waitForSelector('#assunto-rental');
+      assert.match(await page.locator('main').innerText(), /O Claude não está nesta página/);
+      await page.locator('#assunto-rental button').click();
+      await press(page, 'Começar a cena');
+      const lines = await page.evaluate(async () => (await (await import('/js/data.js')).loadFree()).scenes[0].role.lines);
+      for (const line of lines) {
+        await page.waitForSelector(`.bubble >> text=${line.slice(0, 40)}`);
+        await page.locator('.stage textarea').fill('Sure, let me help you with that.');
+        await press(page, 'Responder');
+      }
+      await press(page, 'Encerrar e corrigir');
+      await press(page, 'Está como eu queria');
+      assert.match(await page.locator('.stage').innerText(), /avaliação sua/);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390);
+    },
+    async 'on a phone, a conversation keeps the field and its button in sight, and a correction opens at its beginning'() {
+      const why = 'Em inglês, idade é um estado, por isso vai com be. Com have, parece que você possui os anos, como quem possui um par de botas.', words = ['one', 'two', 'three', 'four', 'five'];
+      const long = { praise: '', corrected: "I'm 22.", natural: '', fixes: words.map(w => ({ mine: `I have ${w} years`, fix: `I'm ${w}`, why, tag: w, kind: 'error' })), retry: '' };
+      const page = await screen({ width: 390, height: 749, touch: true, claude: { reply: { text: JSON.stringify(long) } } });
+      const seen = name => page.waitForFunction(name => {
+        const b = [...document.querySelectorAll('.stage button')].find(x => x.textContent.trim() === name), r = b?.getBoundingClientRect();
+        return r && r.top > document.querySelector('.top').getBoundingClientRect().bottom && r.bottom <= document.querySelector('.cmd').getBoundingClientRect().top;
+      }, name);
+      await page.go('guia/livre');
+      await page.locator('#assunto-historia button').click();
+      await press(page, 'Começar a cena');
+      for (let n = 1; n < 6; n += 2) {
+        await page.waitForFunction(n => document.querySelectorAll('.stage .bubble').length === n && !!document.querySelector('.stage textarea'), n);
+        await seen('Responder');
+        await page.locator('.stage textarea').fill('I come from a small city in the south of Brazil, and I have worked in a rental shop since December. It is cold, but I like it.');
+        await page.evaluate(() => [...document.querySelectorAll('.stage button')].find(x => x.textContent.trim() === 'Responder').click());
+      }
+      await page.waitForFunction(() => document.querySelectorAll('.stage .bubble').length === 7);
+      await press(page, 'Encerrar e corrigir');
+      await page.waitForSelector('text=5 pontos para acertar');
+      await page.waitForTimeout(150);
+      const { card, under, half } = await page.evaluate(() => ({ card: document.querySelector('.stage .fb').getBoundingClientRect().top, under: document.querySelector('.top').getBoundingClientRect().bottom, half: innerHeight / 2 }));
+      assert.ok(card >= under && card < half, `the correction starts at ${Math.round(card)}, and the bar ends at ${under}`);
+      await press(page, 'Continuar');
+      assert.match(await page.locator('.stage h2').innerText(), /^Prática livre\s+Contar a sua história$/);
+      // A short answer shows what was said and the way on together.
+      await page.go('guia/listas/plurais');
+      await page.locator('.family-name').first().click();
+      await page.getByRole('button', { name: /^Treinar/ }).first().click();
+      await page.waitForSelector('.stage .gap');
+      await page.locator('.stage .gap').first().fill('zzz');
+      for (let i = 0; i < 6 && !await page.locator('.stage .foot .btn.main:visible').count(); i++) { await page.evaluate(() => [...document.querySelectorAll('.stage button')].find(x => /^(Conferir|Ver a resposta)/.test(x.textContent.trim()) && x.offsetParent)?.click()); await page.waitForTimeout(80); }
+      await seen('Continuar');
+    },
+    async 'a conversation left halfway goes on where it was, or starts again'() {
+      const page = await screen(), begin = async () => { await page.go('guia/livre'); await page.locator('#assunto-telefone button').click(); await page.waitForSelector('.stage .act-head'); };
+      await begin();
+      assert.equal(await page.locator('.stage').getByRole('button', { name: 'Começar do zero' }).count(), 0);
+      await press(page, 'Começar a cena');
+      await page.locator('.stage textarea').fill('Hi, this is Ana.');
+      await press(page, 'Responder');
+      await page.waitForFunction(() => document.querySelectorAll('.stage .bubble').length === 3);
+      await begin();
+      assert.equal(await page.locator('.stage .bubble').count(), 3, 'what was said is still there');
+      await press(page, 'Começar do zero');
+      assert.equal(await page.locator('.stage .bubble').count(), 0);
+      await press(page, 'Começar a cena');
+      await page.waitForFunction(() => document.querySelectorAll('.stage .bubble').length === 1);
+      await begin();
+      await page.locator('.stage textarea').fill('Hi, this is Ana.');
+      await press(page, 'Responder');
+      await page.waitForFunction(() => document.querySelectorAll('.stage .bubble').length === 3);
+      assert.equal(await page.locator('.stage').getByRole('button', { name: 'Começar do zero' }).count(), 0, 'who answered chose to go on');
+    },
+    async 'the search finds a conversation and opens it on the page of the free practice'() {
+      const page = await screen();
+      await page.go('mapa');
+      await page.getByRole('button', { name: /^Buscar/ }).first().click();
+      await page.locator('dialog[open] input').fill('entrevista de emprego');
+      await page.locator('dialog[open] a', { hasText: 'Entrevista de emprego' }).first().click();
+      await page.waitForSelector('#assunto-entrevista');
+      assert.equal(await page.evaluate(() => location.hash), '#guia/livre/entrevista');
+      await page.waitForFunction(() => { const { top, bottom } = document.getElementById('assunto-entrevista').getBoundingClientRect(); return top >= 0 && bottom <= innerHeight; });
     },
     async 'every section of the four books has a place in the course'() {
       const page = await screen();

@@ -1,7 +1,8 @@
 // Keeps the learner's state on this device and, when there is one, in the private database.
 import { newState, mergeStates, sortErrors, sortPending, parseRegister } from './progress.js';
 
-const UNIT_KEY = /^[a-z]\d{3}(?=:)/;
+/** What has a document of its own: each unit, and each kind of practice that belongs to none. The lists alone could fill the one of the learner. */
+const HOME = /^(?:[a-z]\d{3}|aux|bench|guia|list|livre|tense|verb)(?=:)/;
 /** The name the app had when people started to save progress. It stays, so that nobody loses anything. */
 const PREFIX = 'teresa:';
 /** The database refuses these for what one document is; the others can still go. */
@@ -9,12 +10,12 @@ const REFUSED = ['invalid_argument', 'too_large'];
 /** The longest pause between two tries when the database does not answer, in ms. */
 const SLOWEST = 300_000;
 
-/** One document for the learner and one per unit, so none of them grows past what the database accepts. */
+/** One document for the learner, one per unit and one per kind of practice, so none of them grows past what the database accepts. */
 export function split(state) {
   const { units, mem, mine, errors, pend, ...rest } = state;
   const parts = { main: { ...rest, mem: {}, mine: {} } };
-  const part = unit => (parts[unit] ??= { steps: {}, mem: {}, mine: {} });
-  const home = key => { const unit = UNIT_KEY.exec(key)?.[0]; return unit ? part(unit) : parts.main; };
+  const part = name => (parts[name] ??= { steps: {}, mem: {}, mine: {} });
+  const home = key => { const own = HOME.exec(key)?.[0]; return own ? part(own) : parts.main; };
   for (const [unit, u] of Object.entries(units)) part(unit).steps = u.steps;
   // Mistakes ("e:") used to be here too; each one keeps its own count now.
   for (const [k, v] of Object.entries(mem)) if (!k.startsWith('e:')) home(k).mem[k] = v;

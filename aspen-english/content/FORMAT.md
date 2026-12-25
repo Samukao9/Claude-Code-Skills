@@ -107,7 +107,12 @@ Uma tradução que aceita vários caminhos e quer um só leva a pista entre par�
 | `topics.txt` | `be \| Be \| ser e estar \| g001-g003 b001`. Toda unidade entra em um assunto, e só em um |
 | `sounds.txt` | os sons, com os pares que os brasileiros confundem |
 | `lists/*.txt` | as listas de consulta |
+| `shelves.txt` | `Verbos \| estado subjuntivo formas-curtas`. Cada linha é uma prateleira do catálogo, na ordem em que aparece. Toda lista fica em uma prateleira, e só em uma |
+| `helpers.txt` | as páginas de be, do, have, to e dos modais |
+| `free.txt` | as conversas da prática livre |
 | `books/*.json` | o que existe em cada livro e em que página, sem o texto dele. `study` lista as partes do guia de estudo impresso (nome, página, altura na página) e os assuntos de `topics.txt` a que cada uma leva |
+
+### Listas
 
 Uma lista junta itens que obedecem ao mesmo porquê:
 
@@ -122,6 +127,68 @@ oxygen | oxigênio
 
 A parte entre chaves vira a lacuna do treino. Sem frase, a lacuna sai do próprio item, e sem chaves o item fica só para leitura. Dentro das chaves, `|` sem espaços separa respostas válidas: `{to snow|snowing}`.
 
+Quando a frase sozinha deixa dúvida sobre a palavra, a pista vai entre parênteses logo depois da lacuna. O app a mostra separada da frase, e a voz não a lê. Se as pistas estão em português, o cabeçalho da lista termina em `| pt`:
+
+```
+# numeros | Números, datas, horas e medidas | Uma ou duas frases sobre a lista. | g038 b094 | pt
+
+= Treze ou trinta | O porquê deste grupo.
+thirteen | treze | We need {thirteen} (13) helmets. | Precisamos de treze capacetes.
+```
+
+Um algarismo na pista pede a resposta por extenso. Quem escreve "13" recebe um aviso e tenta de novo sem perder a tentativa.
+
+### Verbos auxiliares
+
+`helpers.txt` começa pela porta, a página que explica o que é um ajudante, e segue com uma página por palavra. `~why`, `~form`, `~watch` e `~usuk` têm o mesmo formato das unidades, e `//` abre um comentário.
+
+```
+@ Verbos auxiliares | Uma frase sobre o assunto.
+~why
+...
+~pairs
+will | would | I {will} help you. | I {would} help you. | O que muda da primeira para a segunda.
+~bridge
+trabalh{aria} | {would} work | would
+
+# be | be | am, is, are, was, were | I'm, she's, isn't | ser, estar | g001 g002
+job: O que a palavra faz na frase.
+~why
+...
+~weak
+was | wəz | She {was} at work. | a vogal encolhe, e a força vai para work
+~quiz
+? [Corrija] Is very late. => It's very late. || Quem está na cadeira do sujeito? || Para a hora, o sujeito é it.
+```
+
+| Linha | O que é |
+|---|---|
+| `#` | `chave \| nome \| formas \| contrações, ou - \| sentido em português \| unidades que a ensinam`. A chave é o endereço da página |
+| `job:` | o trabalho da palavra, em uma frase |
+| `~weak` | `palavra \| som em IPA \| frase com {palavra} \| quando ela soa assim` |
+| `~quiz` | perguntas do mesmo formato das unidades. Aqui a pista é obrigatória |
+| `~pairs` | `perto \| longe \| frase com {uma} \| a mesma frase com {a outra} \| o que muda`. Só na porta |
+| `~bridge` | `português {marcado} \| English {marked} \| ajudante da bancada` (as chaves de `app/js/core/helpers.js`). Só na porta |
+
+Cada palavra precisa de `~why`, `~form`, `~weak`, `~watch` e `~quiz`.
+
+### Prática livre
+
+`free.txt` tem as conversas que não pertencem a nenhuma unidade. `#` abre uma cena pronta. `@` abre um parceiro para o assunto que o aluno escrever, e o objetivo dele leva `{subject}` no lugar desse assunto.
+
+```
+# rental | No balcão da loja | Atender quem chega, medir, explicar e resolver
+they: Casey, a customer who has never skied and is a little nervous
+you: the person at the rental counter
+goal: Find out what Casey needs, explain how it works and calm them down.
+twist: One of the boots hurts, and Casey wants to give up before even trying.
+- Hi! I have a reservation, I think. It's my first time on skis, so where do I start?
+```
+
+Os quatro campos são obrigatórios. As linhas com `- `, cinco no mínimo, são o que a pessoa diz quando não há Claude, então cada uma precisa fazer sentido depois de qualquer resposta.
+
+### Sondagem
+
 A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergunta de `~teach` e um par de `~watch` de cada unidade do assunto.
 
 ## O que costuma quebrar o build
@@ -132,6 +199,7 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 - `{lacuna}` e `__` na mesma pergunta, `{}` vazio ou célula vazia em `~form`.
 - Aspas curvas e travessões no inglês.
 - Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
+- Um pedido com o relógio correndo, como `Give a two-minute speech` ou `You have ten minutes to...`. Nada no curso tem tempo marcado.
 - Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês.
 
 ## O que só a leitura pega

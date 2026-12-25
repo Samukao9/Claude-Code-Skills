@@ -1,5 +1,5 @@
 // The lesson on screen: where the learner is, one activity, the way forward, the detours and the way back.
-import { h, icon, button, textbox, runSign, toast, coarse } from './dom.js';
+import { h, icon, button, textbox, runSign, toast, coarse, bring } from './dom.js';
 import { en, waiting } from './parts.js';
 import { question } from './question.js';
 import { open, role } from './open.js';
@@ -68,7 +68,9 @@ function failed(again) {
   stage.querySelector('h2').focus({ preventScroll: true });
 }
 
-const unitsFor = async keys => Object.fromEntries(await Promise.all([...new Set(keys.map(k => k.split(':')[0]))].map(async id => [id, await loadUnit(id)])));
+const unitsFor = async keys => Object.fromEntries(await Promise.all([...new Set(keys.filter(Boolean).map(k => k.split(':')[0]))].filter(id => app.index.byId[id]).map(async id => [id, await loadUnit(id)])));
+/** The unit an activity is about, for whoever judges the answer. In a practice or in a review it may not be the one on screen, and it may be none. */
+const topicOf = a => { const id = a.about ?? a.unit ?? run.unit.id; return id === run.unit.id ? run.unit : run.units?.[id] ?? null; };
 const mistakes = tags => tags.map(t => get().errors.find(e => e.tag === t)).filter(Boolean);
 const envNow = () => ({ sounds: app.sounds, books: app.books, mine: get().mine, bookPref: get().prefs?.book, units: {}, review: [], errors: [] });
 
@@ -78,14 +80,15 @@ async function bringUnit(id, step) {
   if (step !== 'review') return { unit, env: envNow() };
   let plan = get().mine[`${id}:plan`];
   if (!plan || !doneIn(get(), id, step).size) { plan = reviewPlan(get(), x => !!app.index.byId[x]); keep(`${id}:plan`, plan, { quiet: true }); }
-  return { unit, env: { ...envNow(), units: await unitsFor(plan.keys), review: plan.keys, errors: mistakes(plan.errors) } };
+  const errors = mistakes(plan.errors);
+  return { unit, env: { ...envNow(), units: await unitsFor([...plan.keys, ...errors.map(e => e.unit)]), review: plan.keys, errors } };
 }
 
 const openStep = (unitId, step, { detour = false, redo = false, quiet = false } = {}) => load(() => bringUnit(unitId, step), ({ unit, env }) => {
   const acts = buildStep(unit, step, env);
   let i = redo ? 0 : firstOpen(acts, doneIn(get(), unitId, step));
   if (i >= acts.length && step !== 'final') i = 0;
-  run = { kind: 'step', unit, step, acts, i, detour };
+  run = { kind: 'step', unit, step, acts, i, detour, units: env.units };
   if (!detour) update(s => ({ ...s, pos: { unit: unitId, step, i } }), { quiet });
   if (acts[i]) show(); else showUnitEnd();
 });
@@ -100,20 +103,21 @@ export function resume() {
 export const redoPending = p => load(() => bringUnit(p.unit, p.step), ({ unit, env }) => {
   const acts = buildStep(unit, p.step, env), act = actOf(acts, p.id);
   if (!act) { update(s => dropPending(s, p.id)); toast('Esta atividade mudou e saiu das pendências.'); return; }
-  run = { kind: 'step', unit, step: p.step, acts, i: acts.indexOf(act), detour: true, owed: { act: act.id, id: p.id } };
+  run = { kind: 'step', unit, step: p.step, acts, i: acts.indexOf(act), detour: true, units: env.units, owed: { act: act.id, id: p.id } };
   show();
 });
 
 /** `around` is the unit and the step that stay on screen around the practice: those of the lesson, unless it has not opened yet. */
-function startExtra(name, again, acts, { back, report, around = run } = {}) {
+function startExtra(name, again, acts, { back, report, units, around = run } = {}) {
   if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
-  run = { kind: 'extra', name, again, back, report, unit: around.unit, step: around.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
+  run = { kind: 'extra', name, again, back, report, units, unit: around.unit, step: around.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
   show();
 }
 
 /** Practice asked for on another page. `make(round)` brings the activities, and each new block is another round. With `report`, the page it came from shows how it went. */
 export function practise(name, make, { back, report, round = (get().clock % 997) + 1 } = {}) {
-  return load(async () => [await make(round), run ?? await resumePoint()], ([acts, around]) => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, { back, report, around }));
+  const bring = async () => { const acts = await make(round); return [acts, run ?? await resumePoint(), await unitsFor(acts.map(a => a.about ?? a.unit))]; };
+  return load(bring, ([acts, around, units]) => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, { back, report, around, units }));
 }
 async function resumePoint() {
   const { unit, step } = place(get(), app.index.units);
@@ -143,8 +147,9 @@ function envOf(a, foot) {
     if (owed) update(s => dropPending(s, owed));
   }
   return {
-    unit, books: app.books, get learner() { return app.learner; },
-    finish(code, { mine } = {}) {
+    unit: topicOf(a), books: app.books, get learner() { return app.learner; },
+    /** `said` is what the page answered: it stays in sight, with the way on. */
+    finish(code, { mine, said } = {}) {
       // What only finds out where the learner is does not count as study.
       if (a.keep) { if (!counted) update(s => a.keep(s, code, mine)); counted = true; } else {
         if (!counted && mine !== undefined) keep(a.id, mine);
@@ -152,7 +157,7 @@ function envOf(a, foot) {
       }
       if (left) return;
       run.closed = true;
-      foot.enable('Continuar', true);
+      foot.enable('Continuar', true, null, said);
       drawRail();
     },
     enable: label => foot.enable(label, false, () => count('-')),
@@ -222,13 +227,13 @@ function show() {
   const next = button('Continuar', { kind: 'main', hidden: true, on: advance });
   let onLeave = null;
   const foot = {
-    enable(label, focus, before) {
+    enable(label, focus, before, said = next) {
       next.lastChild.textContent = label;
       onLeave = before;
       next.hidden = false;
       skip.hidden = true;
       if (focus && !coarse()) next.focus({ preventScroll: true });
-      if (focus) requestAnimationFrame(() => next.scrollIntoView({ block: 'nearest' }));
+      if (focus) bring(said, next);
     },
   };
   const skip = a.keep ? button('Ainda não sei', { on: () => { update(s => a.keep(s, '0', '')); advance(); } }) : button('Pular por enquanto', { kind: 'quiet', on: () => {
@@ -301,7 +306,7 @@ function paint(node) {
   node.querySelector('h2')?.focus({ preventScroll: true });
 }
 
-const showExtraEnd = () => paint(h('div', { class: 'act' }, h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, `${run.name}: fim deste bloco`)), h('p', {}, 'O que não saiu de primeira volta em outra forma nas próximas revisões.'),
+const showExtraEnd = () => paint(h('div', { class: 'act' }, h('div', { class: 'act-head' }, h('h2', { class: 'done-name', tabIndex: -1 }, titled(run.name))), h('p', {}, 'Fim deste bloco. O que não saiu de primeira volta em outra forma nas próximas revisões.'),
   h('div', { class: 'row' }, button('Voltar para a aula', { kind: 'main', on: resume }), button('Mais um bloco', { icon: 'again', on: run.again }), wayBack())));
 
 function showUnitEnd() {
@@ -322,8 +327,8 @@ function reinforce(unit) {
 }
 
 function review() {
-  const { clock } = get(), plan = reviewPlan(get(), id => !!app.index.byId[id], { errors: 5, items: 8 });
-  return load(() => unitsFor(plan.keys), units => startExtra('Revisão', review, reviewItems({ errors: mistakes(plan.errors), review: plan.keys, units }, clock)));
+  const { clock } = get(), plan = reviewPlan(get(), id => !!app.index.byId[id], { errors: 5, items: 8 }), errors = mistakes(plan.errors);
+  return load(() => unitsFor([...plan.keys, ...errors.map(e => e.unit)]), units => startExtra('Revisão', review, reviewItems({ errors, review: plan.keys, units }, clock), { units }));
 }
 
 async function deepen() {

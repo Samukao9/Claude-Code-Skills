@@ -16,6 +16,7 @@ export function h(tag, props = {}, ...kids) {
 
 const ICONS = {
   play: '<path d="M7 4v16l13-8z"/>',
+  pen: '<path d="M4 20l1.200-4.800L15.800 4.600a2 2 0 0 1 2.900 0l.7.7a2 2 0 0 1 0 2.900L8.800 18.800z"/><path d="m13.800 6.600 3.600 3.600"/>',
   stop: '<rect x="6" y="6" width="12" height="12" rx="1.5"/>',
   slow: '<circle cx="12" cy="12" r="9"/><path d="M12 12 8 9"/><path d="M12 3v2M3 12h2M19 12h2"/>',
   mic: '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/>',
@@ -93,9 +94,23 @@ export function button(text, { icon: name, kind = '', on, label, ...rest } = {})
 }
 
 export const coarse = () => matchMedia('(pointer: coarse)').matches;
+/** Gives the focus and leaves the place on the page to whoever is showing something. Safari moves the page a moment later, and that stops any other movement. */
+export const take = el => el?.focus({ preventScroll: true });
 
-/** Brings something into view. The sweep of the page is only for those who accept motion. */
-export const slideTo = (el, block) => el.scrollIntoView({ block, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+/** The sweep of the page is only for those who accept motion. */
+const sweep = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+/** Brings something into view. */
+export const slideTo = (el, block) => el.scrollIntoView({ block, behavior: sweep() });
+
+/** Once the page is drawn, shows what was just said and, up to `last`, what comes after it. When it does not all fit, the beginning counts more. The keyboard of a phone covers a part of the page. */
+export const bring = (first, last = first) => requestAnimationFrame(() => {
+  if (!first.isConnected || !last.isConnected) return;
+  const { scrollPaddingTop, scrollPaddingBottom } = getComputedStyle(document.documentElement), view = globalThis.visualViewport;
+  const from = parseFloat(scrollPaddingTop) || 0, to = Math.min(innerHeight - (parseFloat(scrollPaddingBottom) || 0), view ? view.offsetTop + view.height - 12 : Infinity);
+  const { top } = first.getBoundingClientRect(), { bottom } = last.getBoundingClientRect();
+  const by = top < from || bottom - top > to - from ? top - from : Math.max(0, bottom - to);
+  if (Math.abs(by) > 1) scrollBy({ top: by, behavior: sweep() });
+});
 
 /** A text box that grows with what is written. */
 export function textbox({ rows = 1, onInput, ...props } = {}) {

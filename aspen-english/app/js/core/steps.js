@@ -69,11 +69,11 @@ function standIn(u, id) {
 
 /** The learner's own mistakes first, then what the memory asked for. `round` changes the shape of each item. */
 export function reviewItems({ errors, review, units }, round = 0) {
-  const out = errors.map(e => ({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [e.fix, ...(e.natural ? [e.natural] : [])], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag }));
+  const out = errors.map(e => ({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [e.fix, ...(e.natural ? [e.natural] : [])], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag, about: e.unit }));
   review.forEach((key, i) => {
     const [unit, ...item] = key.split(':');
     const a = units[unit] && fromItem(units[unit], item.join(':'), round + i + 1);
-    if (a && !out.some(x => x.mem === a.mem)) out.push(a);
+    if (a && !out.some(x => x.mem === a.mem)) out.push({ ...a, about: unit });
   });
   return out;
 }

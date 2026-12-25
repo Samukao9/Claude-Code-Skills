@@ -170,6 +170,15 @@ const PLACES = {
     at(-116, 0, [p('m-blue', 'M-6 4V-104C-6-114 4-116 5-106V4Z'), p('m-gold', 'M9 4V-104C9-114 19-116 20-106V4Z'), box('m-ink', -8, -48, 14, 7, 2), box('m-ink', 7.5, -48, 14, 7, 2)], { turn: -5 }), box('m-wood-dark', -84, -40, 11, 44), box('m-wood-dark', 88, -40, 11, 44), box('m-wood', -96, -48, 206, 11, 3), line('l-wood-dark', 'M-78-14H93', 5),
     box('m-ink', -52, -60, 20, 13, 2), box('m-ink', 44, -60, 20, 13, 2), p('m-red', 'M-92-66H88C104-66 116-71 126-82L131-79C122-64 108-59 90-59H-92C-97-59-97-66-92-66Z'), line('l-cream', 'M-78-62.500H-36M38-62.500H82', 1.8), p('m-steel', 'M-22-66V-74H-12L-8-66ZM10-66 14-76H26V-66Z'), box('m-ink', -25, -68, 54, 3),
     at(1, -68, [line('l-steel', 'M0-1V-24', 3.4), p('m-gold', 'M-5.500-24H5.500L4.500-46C4.500-52-4.500-52-4.500-46Z'), line('l-gold-dark', 'M-1.800-28V-44M2-28V-44', 1.2)], { turn: 12 })] },
+  /* The free practice: the gate in the rope, and snow that nobody has marked. */
+  gate: { look: [-22, -124, 156], clear: 300, deep: 38, front: () => {
+    const rope = 'M-900-30C-760-14-640-14-520-28S-300-8-204-34-92-24-54-46M66-46C104-26 158-22 214-24S330-4 420-16 640-10 900-24', flags = [[-462, -20], [-402, -18], [-266, -18], [-158, -32], [-108, -32], [108, -28], [160, -24], [272, -14], [326, -10]];
+    return [p('m-snow', 'M-460 44C-360 12-220-8-110-12S62-14 118 0 230 34 340 44Z'), p('m-snow-shade', 'M78-10C96-8 108-4 118 0 170 14 230 34 340 44H196C150 26 104 10 78-10Z', { opacity: 0.6 }), tree('pine-2', -240, 2, 88), tree('pine-0', -156, -4, 78), tree('gold-0', -130, -4, 58), tree('gold-1', 184, 20, 72), tree('pine-0', 212, 30, 96), tree('pine-2', 250, 36, 80),
+      line('l-track', 'M-330 32C-250 8-150-2-60-5S62-6 108 6', 3), line('l-track', 'M-318 37C-240 14-146 4-60 1S58 0 102 12', 3),
+      box('m-wood-dark', -207, -46, 7, 50, 2), box('m-wood-dark', 211, -36, 7, 40, 2), line('l-red', rope, 2.4), ...flags.map(([x, y]) => p('m-orange', `M${x - 6} ${y}H${x + 6}L${x} ${y + 13}Z`)),
+      box('m-wood', -58, -90, 8, 90, 2), box('m-wood', 62, -62, 8, 58, 2), box('m-wood-dark', -94, -114, 80, 38, 5), box('gate-board', -90, -110, 72, 30, 3), s('text', { class: 'gate-word', x: -54, y: -89, 'text-anchor': 'middle' }, 'OPEN'), p('m-snow', 'M-97-113C-82-123-26-123-11-113Z'),
+      skier(132, 6, 'red', { turn: 15 })];
+  } },
   /* Progress: from the first hill to the last peak. */
   climb: { look: [40, -112, 170], clear: 290, front: () => [at(0, 4, [
     p('m-snow', 'M-330 10C-280-6-250-34-206-36S-150-8-118-12-84-62-50-64-14-22 8-26L58-92 78-84 106-44 130-60 176-122 204-104 262-30 330 10Z'), p('m-snow-shade', 'M-206-36C-184-36-166-22-150-14L-176 6ZM-50-64C-34-60-14-22 8-26L-14 6ZM58-92 78-84 106-44 116-52 92 6ZM176-122 204-104 262-30 330 10H230Z'),
@@ -181,7 +190,7 @@ const PLACES = {
 export const STEP_PLACE = { grammar: 'roots', vocab: 'leaves', book: 'cabin', listening: 'bell', speaking: 'chair', pron: 'breath', shadowing: 'tracks', reading: 'fire', writing: 'script', translation: 'bridge', thinking: 'above', review: 'fox', final: 'summit' };
 export const placeNames = Object.keys(PLACES);
 /** Where each page, each part of the guide and each practice takes place. */
-const PAGE_PLACE = { guia: 'signs', gramatica: 'roots', auxiliares: 'words', tempos: 'days', verbos: 'logs', listas: 'board', sons: 'breath', lugares: 'birds', conversas: 'chair', palavras: 'leaves', sondagem: 'probe', livros: 'cabin', caderno: 'desk', progresso: 'climb', ajustes: 'bench' };
+const PAGE_PLACE = { guia: 'signs', gramatica: 'roots', auxiliares: 'words', tempos: 'days', verbos: 'logs', listas: 'board', sons: 'breath', lugares: 'birds', conversas: 'chair', livre: 'gate', palavras: 'leaves', sondagem: 'probe', livros: 'cabin', caderno: 'desk', progresso: 'climb', ajustes: 'bench' };
 /** @param {string} address of the page, like "#guia/verbos" */
 export const placeAt = address => { const [page, part = ''] = address.replace('#', '').split('/'); return Object.hasOwn(PAGE_PLACE, part) ? PAGE_PLACE[part] : PAGE_PLACE[page]; };
 /** The learner on the way through a step. */

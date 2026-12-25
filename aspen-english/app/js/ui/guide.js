@@ -10,6 +10,7 @@ import { tensesPart, verbsPart, soundsPart } from './lab.js';
 import { listsPart } from './lists.js';
 import { helpersPart } from './helpers.js';
 import { probePart } from './probe.js';
+import { freePart } from './free.js';
 import { s, tree } from './art.js';
 import { glimpse, placeAt } from './vignettes.js';
 import { isOpen } from '../book.js';
@@ -26,10 +27,11 @@ const PARTS = {
   auxiliares: ['Verbos auxiliares', 'Be, do, have, will, can e o to: o trabalho de cada um', helpersPart],
   tempos: ['Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
   verbos: ['Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
-  listas: ['Listas', 'Preposições, phrasal verbs, plurais e outras, por grupo', listsPart],
+  listas: ['Listas', 'Falsos amigos, frases prontas, preposições, números e outras', listsPart],
   sons: ['Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
   lugares: ['Lugares e caminhos', 'In, on, at e os outros, desenhados', placesPart],
   conversas: ['Conversas', 'Todas as simulações do curso', talksPart],
+  livre: ['Prática livre', 'Converse sobre o que quiser e corrija textos seus', freePart],
   palavras: ['Palavras', 'O vocabulário inteiro, para treinar', wordsPart],
   sondagem: ['Sondagem', 'O que você já usa, e por onde começar', probePart],
   livros: ['Os quatro livros', 'Onde cada seção entra na aula', booksPart],
@@ -106,6 +108,7 @@ function talksPart(app, actions, [id]) {
   /** The scene that was chosen comes first. Another block brings the conversation of the lesson, with the learner in it. */
   const begin = u => { let n = 0; return actions.practise('Conversa', async () => { const all = buildStep(await loadUnit(u), 'speaking', { sounds: {}, books: {}, mine: {}, units: {}, review: [], errors: [] }).reverse(); return [all[n++ % all.length]]; }); };
   return page({ title: 'Conversas', lead: 'Escolha uma cena. Você fala do seu jeito, e a outra pessoa sempre traz um imprevisto.', back: HOME, seed: 41 },
+    h('p', {}, 'Quer falar de outra coisa? ', h('a', { href: '#guia/livre' }, 'Na prática livre você escolhe o assunto'), '.'),
     later(loadTalks, talks => {
       const of = Object.fromEntries(talks.map(t => [t.u, t])), row = u => { const t = of[u]; return h('li', { id: `cena-${u}` }, h('p', { class: 'en', lang: 'en' }, h('span', { class: 'who' }, 'You: '), `${t.you}.`), h('p', { class: 'en', lang: 'en' }, h('span', { class: 'who' }, 'With: '), `${t.they}.`), en(t.goal, 'p', 'goal'), h('div', { class: 'row' }, button('Conversar', { icon: 'talk', on: () => begin(u) }), h('a', { class: 'linkish', href: `#guia/gramatica/${u}` }, en(app.index.byId[u].title)))); };
       if (id) requestAnimationFrame(() => reach(document.getElementById(`cena-${id}`)));

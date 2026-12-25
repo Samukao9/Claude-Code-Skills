@@ -1,5 +1,5 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
-import { h, icon, button, textbox, coarse } from './dom.js';
+import { h, icon, button, textbox, coarse, bring, take } from './dom.js';
 import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords } from './parts.js';
 import { startAttempt, submit, askHint, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
@@ -69,7 +69,7 @@ const CONTROL = {
     return {
       el, inputs,
       read: () => inputs.map(i => i.value),
-      focus: () => (inputs.find(i => !i.classList.contains('right')) ?? inputs[0]).focus(),
+      focus: () => take(inputs.find(i => !i.classList.contains('right')) ?? inputs[0]),
       paint: at => inputs.forEach((i, k) => { i.classList.toggle('right', at.gaps?.[k] === 'right'); i.classList.toggle('wrong', at.gaps?.[k] === 'wrong'); }),
       lock: () => inputs.forEach(i => { i.readOnly = true; }),
     };
@@ -86,7 +86,7 @@ const CONTROL = {
       el: h('div', { class: 'act' }, h('p', { class: 'stem', lang: 'en' }, stem), h('div', { class: 'options' }, options.map(o => o[1]))),
       auto: true,
       read: () => '',
-      focus: () => options[0][1].focus(),
+      focus: () => take(options[0][1]),
       paint(at) {
         const over = at.status !== 'open';
         for (const [o, b] of options) {
@@ -115,7 +115,7 @@ const CONTROL = {
       el: h('div', { class: 'act' }, a.q.stem && h('p', { class: `stem ${pt ? 'pt' : ''} ${a.wrongStem ? 'wrong' : ''}`.trim(), lang: pt ? 'pt-BR' : 'en' }, clued(a.q.stem, a)), field),
       mic,
       read: () => field.value,
-      focus: () => field.focus(),
+      focus: () => take(field),
       paint() {},
       lock: () => { field.readOnly = true; if (mic) mic.hidden = true; },
     };
@@ -135,7 +135,7 @@ const CONTROL = {
     return {
       el: h('div', { class: 'act' }, answer, bank),
       read: () => (chosen.length ? `${chosen.map(p => p.w).join(' ')}${a.q.end ?? ''}` : ''),
-      focus: () => bank.querySelector('button')?.focus(),
+      focus: () => take(bank.querySelector('button')),
       paint() {},
       lock: () => { locked = true; draw(); },
     };
@@ -153,6 +153,7 @@ export function question(a, env, { practice = false } = {}) {
   const top = context(a, env);
   const control = CONTROL[q.k](a, check);
   const feedback = h('div', { 'aria-live': 'polite' }), tools = h('div', { class: 'row' }), body = h('div', { class: 'act' }, top, control.el, tools, feedback);
+  const tell = (...said) => { feedback.replaceChildren(...said); if (said.length) bring(feedback); };
   body.start = () => { if (!coarse() && !control.auto && !a.ctx.audio) control.focus(); };
   control.inputs?.forEach((input, i) => input.addEventListener('keydown', e => {
     if (e.key !== 'Enter' || e.repeat) return;
@@ -180,7 +181,7 @@ export function question(a, env, { practice = false } = {}) {
     }
     if (a.settle) env.settle(a.settle, code === '1');
     if (a.after?.word) env.learn(a.after.word.w);
-    env.finish(code, test ? { mine: at.answer } : {});
+    env.finish(code, { said: feedback, ...(test && { mine: at.answer }) });
   }
 
   function drawTools() {
@@ -208,7 +209,7 @@ export function question(a, env, { practice = false } = {}) {
       a.say && !noVoice() && h('div', { class: 'row' }, hear(a.say, { label: 'Ouvir a frase' })),
       a.say && speechNotes(a.say),
       a.after?.word && wordCard(a.after.word),
-      h('div', { class: 'row' }, at.status === 'revealed' && q.k !== 'pick' && button('Tentar de novo sem olhar', { icon: 'again', on: () => { const again = question(a, env, { practice: true }); body.replaceWith(again); again.start?.(); } }), at.status === 'revealed' && env.openRoot && button('Por que é assim?', { icon: 'root', on: env.openRoot })),
+      h('div', { class: 'row' }, at.status === 'revealed' && q.k !== 'pick' && button('Tentar de novo sem olhar', { icon: 'again', on: () => { const again = question(a, env, { practice: true }); body.replaceWith(again); bring(again); again.start?.(); } }), at.status === 'revealed' && env.openRoot && button('Por que é assim?', { icon: 'root', on: env.openRoot })),
     ];
   }
 
@@ -220,44 +221,44 @@ export function question(a, env, { practice = false } = {}) {
     const { last } = at;
     const hints = at.hints.map(hintLine);
     if (at.status === 'open') {
-      if (last?.verdict === 'empty') { feedback.replaceChildren(verdict('', 'Escreva uma resposta antes de conferir.')); return; }
-      if (last?.verdict === 'digits') { feedback.replaceChildren(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
-      if (!last) { feedback.replaceChildren(...(hints.length ? [verdict('', 'Pista', ...at.hints.map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)))] : [])); return; }
+      if (last?.verdict === 'empty') { tell(verdict('', 'Escreva uma resposta antes de conferir.')); return; }
+      if (last?.verdict === 'digits') { tell(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
+      if (!last) { tell(...(hints.length ? [verdict('', 'Pista', ...at.hints.map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)))] : [])); return; }
       top.forEach(t => t.explain?.());
       const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target) >= 0.4;
-      feedback.replaceChildren(verdict(last.close ? 'near' : 'miss', last.close ? 'Quase: falta um detalhe' : 'Ainda não',
+      tell(verdict(last.close ? 'near' : 'miss', last.close ? 'Quase: falta um detalhe' : 'Ainda não',
         near && h('p', {}, marked(at.answer, last.target, 'a')),
         near && h('p', { class: 'small muted' }, 'O sublinhado precisa mudar. O traço mostra onde falta uma palavra.'), hints));
       return;
     }
-    if (test) { feedback.replaceChildren(verdict('', 'Resposta registrada. O resultado aparece no fim.')); close(evidence(at)); return; }
+    if (test) { tell(verdict('', 'Resposta registrada. O resultado aparece no fim.')); close(evidence(at)); return; }
     if (at.status === 'right') {
       const typo = last.verdict === 'typo';
-      feedback.replaceChildren(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],
+      tell(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],
         typo && fixList(last.typos.map(t => [t.got, t.want])), after()));
-    } else feedback.replaceChildren(verdict('miss', q.k === 'pick' ? 'A resposta era a outra' : 'Esta ainda não saiu', after()));
+    } else tell(verdict('miss', q.k === 'pick' ? 'A resposta era a outra' : 'Esta ainda não saiu', after()));
     if (evidence(at) === '1') leaffall(feedback.firstChild);
     close(evidence(at));
   }
 
   async function dispute() {
     const answer = q.k === 'gap' ? solutionWith(control.read()) : at.answer;
-    const accept = (code, title, ...notes) => { at = { ...at, status: 'right' }; control.lock(); tools.replaceChildren(); feedback.replaceChildren(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };
+    const accept = (code, title, ...notes) => { at = { ...at, status: 'right' }; control.lock(); tools.replaceChildren(); tell(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };
     if (!aiReady()) {
-      feedback.replaceChildren(verdict('', 'O app não reconheceu esta resposta',
+      tell(verdict('', 'O app não reconheceu esta resposta',
         h('p', {}, 'Compare com a pista e com a regra. Se você tem certeza de que ela está certa, conte como certa: isso fica registrado como avaliação sua.'),
         h('div', { class: 'row' }, button('Contar como certa', { on: () => accept('s', 'Registrada como certa por você', fixList([['Sua resposta', answer], ['Resposta do app', solutionOf(q)]])) }), button('Tentar de novo', { on: () => { paint(); control.focus(); } }))));
       return;
     }
     asking?.abort();
     const stopper = asking = env.stopper();
-    feedback.replaceChildren(waiting('A Aspen está avaliando a sua resposta', () => stopper.abort()));
+    tell(waiting('A Aspen está avaliando a sua resposta', () => stopper.abort()));
     try {
       const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit }), { signal: stopper.signal });
       if (asking !== stopper) return;
       if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better]]));
-      else feedback.replaceChildren(verdict('miss', 'Ainda não', h('p', {}, j.why), at.hints.map(hintLine)));
-    } catch (e) { if (asking === stopper) feedback.replaceChildren(verdict('', explainAi(e))); }
+      else tell(verdict('miss', 'Ainda não', h('p', {}, j.why), at.hints.map(hintLine)));
+    } catch (e) { if (asking === stopper) tell(verdict('', explainAi(e))); }
   }
   const solutionWith = values => { let i = 0; return q.stem.map(p => (Array.isArray(p) ? values[i++] : p)).join(''); };
 

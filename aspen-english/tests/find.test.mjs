@@ -9,6 +9,7 @@ const rows = [
   { k: 'word', at: 'g003', t: 'hungry', s: 'com fome' },
   { k: 'word', at: 'g004', t: 'rental', s: 'aluguel' },
   { k: 'verb', at: 'have', t: 'have, had, had', s: 'ter' },
+  { k: 'free', at: 'loja', t: 'Compras', s: 'aluguel de esqui' },
 ];
 const found = q => search(rows, q).map(r => `${r.k}:${r.at}`);
 
@@ -54,4 +55,8 @@ test('a plural finds the singular, after what has the plural itself', () => {
   const some = [{ k: 'list', at: 'x', t: 'tooth, teeth', s: 'dente' }, { k: 'word', at: 'g1', t: 'teeth', s: 'dentes' }, { k: 'word', at: 'g2', t: 'bus', s: 'ônibus' }];
   assert.deepEqual(search(some, 'dentes').map(r => r.at), ['g1', 'x']);
   assert.deepEqual(search(some, 'bus').map(r => r.at), ['g2']);
+});
+
+test('a conversation comes after what teaches the same word', () => {
+  assert.deepEqual(found('aluguel'), ['word:g004', 'free:loja']);
 });
