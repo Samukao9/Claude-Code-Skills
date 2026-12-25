@@ -490,7 +490,7 @@ question | How long {does it take}?
 ~watch
 How long time does it take? => How long does it take? :: How long já inclui "tempo".
 I need two hours for arrive home. => It takes me two hours to get home. | I need two hours to get home. :: To + verbo, nunca "for arrive".
-Took me ten years to learn. => It took me ten years to learn. :: Falta o it.
+Took me ten years to learn. => It took me ten years to learn. :: Falta o it. Na fala rápida ele às vezes some, na escrita fica.
 
 ~usuk
 Same in both. Americans often measure distance in time: "How far is it?" "About twenty minutes."

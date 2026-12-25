@@ -252,7 +252,7 @@ Say what a person or thing is with a/an: "She's a doctor." "What a lovely dress!
 ? My brother is __. :: an engineer | engineer | the engineer of || Profissão: a/an. || He's an engineer.
 ? Rafael isn't {a} vegetarian. He's {an} optimist. || A antes de consoante, an antes de som de vogal. || a vegetarian; an optimist.
 Plural: no article. "They're nurses." "Are those your friends? They're good people." || No plural, nada: They're nurses.
-? Most of my friends {are students|are nurses}. (be / student) || Plural sem artigo. || are students.
+? Most of my friends {are students}. (be / student) || Plural sem artigo. || are students.
 Some + plural = a number of, or some but not all: "Some birds can't fly." || Some: alguns, nem todos.
 ? __ people learn languages quickly. Others need more time. :: Some | The | A || Alguns, não todos. || Some people.
 In general, no article: "I love bananas." "Do you wear glasses?" || Em geral: sem artigo.
@@ -500,7 +500,7 @@ The top, the end, the middle, the left, the right, the first, the next stop, the
 The country, the ocean, the movies, the theater, the radio, the internet. But: watch TV, in space. || The movies, the radio, the internet. Mas TV (programas) sem the: watch TV.
 ? I heard it on __ radio, but I didn't see it on __ TV. :: the ... (nothing) | (nothing) ... the | a ... a || The radio, mas on TV. || on the radio; on TV.
 Meals: no article. "What time is lunch?" But "a big lunch", "the lunch we had". || Refeições sem artigo: have breakfast. Com adjetivo: a big breakfast.
-? What did you have for {breakfast|lunch|dinner}? (first meal) || Sem the. || for breakfast.
+? What did you have for {breakfast}? (first meal) || Sem the. || for breakfast.
 Platform 5, room 126, page 29, size 8: no article. || Substantivo + número: sem artigo.
 ? [Diga em inglês] Nosso trem sai da plataforma cinco. => Our train leaves from platform five. | Our train leaves from platform 5. || Sem the. || from platform five.
 
@@ -623,7 +623,7 @@ scene: Eleanor has disappeared. A message says, "I'm at the hospital." Everyone 
 ? My son is six. He goes to __. :: school | the school | a school's || Para estudar. || goes to school.
 ? The parents went to {the} school to talk to the teacher. || Foram ao prédio. || went to the school.
 The same with prison/jail, church, college, class. "He's in prison" (he's a prisoner); "She visited him at the prison." || Preso: in prison. Visitante: at the prison.
-? What did you do after you finished {high school|college|school}? (secondary education, two words) || Sem the. || after high school.
+? What did you do after you finished {high school}? (secondary education, two words) || Sem the. || after high school.
 Bed, work, home: never the. "Go to bed", "at work", "go home" (no to). || To bed, at work, home: sem the. Go home sem to!
 ? It's late. I'm going __. :: home | to home | to the home || Home é advérbio aqui. || I'm going home.
 ? "Where's Tyler?" "He's still in {bed}." (not up yet) || In bed. || in bed.
@@ -726,7 +726,7 @@ int 72C | go to bed, go to work, go home | t3 form w3 w4 x1 x2 x3
 A palavra school tem duas vidas. Uma é o prédio de tijolos, que se pode pintar e visitar. A outra é o que se faz lá, estudar, e essa vida não tem paredes nem endereço. Quando o inglês fala da segunda, tira o the, porque não há um objeto para apontar.
 
 O português distingue quase sem perceber: "na escola" e "na escola do bairro", "na cama" e "sentado na cama". Aqui a diferença fica escrita: in bed é dormindo ou deitado, on the bed é em cima do móvel.
-= she's at school, he's in prison | a pessoa está lá pelo motivo que o lugar existe | Aluno, preso, fiel. | The kids are {in class}. | As crianças estão em aula. | He went {to college} in Ohio.
+= she's at school, he's in prison | a pessoa está lá para fazer o que se faz lá | Aluno, preso, fiel. | The kids are {in class}. | As crianças estão em aula. | He went {to college} in Ohio.
 = I'll meet you at the school | falo do prédio ou do endereço | O pai na reunião, o encanador, o visitante. | We parked behind {the church}. | Paramos atrás da igreja. | She works at {the prison}.
 = I'm going to bed, I'm at work | falo de dormir e de trabalhar | Nunca the, enquanto for a atividade. | He's still {in bed}. | Ele ainda está na cama. | I start {work} at eight.
 = let's go home | falo de casa | Home é quase um advérbio, como here. Por isso dispensa até o to. | What time did you {get home}? | A que horas você chegou em casa? | She works {at home}.

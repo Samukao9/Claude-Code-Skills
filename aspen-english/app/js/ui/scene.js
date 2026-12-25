@@ -76,8 +76,8 @@ export function mountain(app, here, onSegment) {
   }));
   svg.append(
     s('defs', {}, s('clipPath', { id: 'mass-edge' }, s('path', { d: MASS })), s('radialGradient', { id: 'glow' }, s('stop', { offset: '0', class: 'glow-in' }), s('stop', { offset: '1', class: 'glow-out' }))),
-    s('circle', { class: 'sun-halo', cx: 640, cy: 150, r: 300 }), s('circle', { class: 'sun', cx: 640, cy: 150, r: 34 }),
     ...Array.from({ length: 90 }, () => s('circle', { class: 'star', cx: Math.round(roll() * W), cy: Math.round(roll() * 330), r: (0.6 + roll() * 1.1).toFixed(1) })),
+    s('circle', { class: 'sun-halo', cx: 640, cy: 150, r: 300 }), s('circle', { class: 'sun', cx: 640, cy: 150, r: 34 }),
     s('path', { class: 'cloud', d: 'M690 214c14-24 46-26 60-8 20-16 50-6 52 12 26-4 38 14 34 24H676c-12-8-6-26 14-28zM250 120c10-18 36-20 46-6 16-12 38-4 40 10 20-4 30 10 26 18H240c-10-6-6-20 10-22z' }),
     s('path', { class: 'far', d: 'M0 420 76 372 130 396 214 318 286 372 352 340 430 268 494 336 560 306 640 352 730 290 800 340 900 300 1440 360V700H0Z' }),
     s('path', { class: 'far-snow', d: 'M214 318 246 342 226 352 206 344 188 350ZM430 268 462 302 438 316 420 304 396 312ZM76 372 100 383 82 392 62 384ZM730 290 756 314 734 322 712 314Z' }),

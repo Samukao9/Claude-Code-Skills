@@ -310,7 +310,7 @@ Rafael: Inadvertently!
 Dev: Write to her. There's a phone number on the handle. And we're out of milk.
 ? Whose mistake was it at the airport? => Rafael's. | It was Rafael's. | It was Rafael's mistake. | Rafael took the wrong suitcase. | His. | It was his.
 ? What worries Rafael the most? :: the name on the papers | the stains | the socks
-? "What I did was {grab} the one with the red ribbon." (grab)
+? "What I did was {grab|to grab} the one with the red ribbon." (grab)
 
 ~read The vase
 "What I've never told any of you," said my brother Paul, "is that it was I who broke the vase." We were all there for our mother's ninetieth birthday. He'd gone quite white. It was in 1969, he said; he'd been running, and what he'd heard behind him was the crash, and he hadn't turned around. My sister put down her spoon. "But it was me," she said. "I'd moved it to dust the shelf. I didn't put it back straight." What they'd both forgotten was the ball. It was my ball, and I'd been carrying it around inside me for nearly sixty years. So there we sat, three gray heads around a cake, each of us rather annoyed with the other two. It had been blue, that vase, and it was the only thing that she'd brought from home. All our mother did was chew. "What none of you ever asked me," she said at last, "is why there were flowers all over the ceiling." We looked at her. "It was your father's birthday," she said, "and he was four hours late. I used to have a very good arm."
@@ -344,7 +344,7 @@ Who was it that taught you the most, and what was it that they did?
 
 ~test
 ? It was only yesterday __ I learned her real name. :: that | when that | what || It was only yesterday that... || that I learned her real name.
-? What he did was {sell} the house and keep the key. (sell) || Verbo sem to. || What he did was sell the house.
+? What he did was {sell|to sell} the house and keep the key. (sell) || Verbo sem to. || What he did was sell the house.
 ? [Diga em inglês] O que eu preciso é de um café. => What I need is a coffee. | What I need is coffee. | What I need is some coffee. | What I need is a cup of coffee.
 ? [Corrija] Was you who called me, and the reason is because you were alone. => It was you who called me, and the reason is that you were alone. | It was you that called me, and the reason is that you were alone. | It was you who called me, and the reason is you were alone.
 open: You're accused of something, and what you did was something else entirely. Explain it, one lamp at a time: what happened, who it was, and what you'd really like to know.

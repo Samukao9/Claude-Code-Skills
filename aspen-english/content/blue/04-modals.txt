@@ -255,7 +255,7 @@ scene: Someone has bought two hundred shares in cash. The name on the form is "A
 Must = I'm sure, because the evidence says so. "You've been driving all day. You must be tired." || Deve estar (tenho quase certeza): must + verbo.
 ? You've been traveling all night. You __ exhausted. :: must be | must to be | can't be || Conclusão lógica. || You must be exhausted.
 Can't = I'm sure it isn't. "You just ate! You can't be hungry." || Não pode estar, não é possível: can't. Nunca mustn't.
-? It {can't} be her. She's in Peru. (I'm sure it isn't) || Impossível. || It can't be her.
+? It {can't|couldn't} be her. She's in Peru. (I'm sure it isn't) || Impossível. || It can't be her.
 Past: must have + participle, can't have or couldn't have + participle. || Deve ter ido: must have gone. Não pode ter ido: can't have gone.
 ? The lights are off. They {must have gone|must've gone} to bed. (go) || Dedução sobre o passado. || must have gone.
 ? She walked past me without a word. She __ me. :: must not have seen | mustn't saw | doesn't must see || "Não deve ter visto": must not have. || must not have seen me.
@@ -616,10 +616,10 @@ scene: The sponsor has sent a contract with fourteen rules for a race that Elean
 "Have to" = necessary because of rules or the situation. It works in every tense: had to, will have to, have had to. || Ter que: have to, em qualquer tempo.
 ? I can't stay. I __ get up early tomorrow. :: have to | must to | have || Situação. || I have to get up early.
 Questions and negatives use do: "Do you have to go?" "She doesn't have to come." || Pergunta e negativa com do.
-? How old {do} you {have to be|have to} be to drive here? (necessary) || Do + have to. || How old do you have to be...?
+? How old {do} you {have to|need to} be to drive here? (necessary) || Do + have to. || How old do you have to be...?
 "Don't have to" = not necessary, you can choose. "Must not" = it's forbidden. || Não precisa: don't have to. É proibido: must not. Diferença enorme!
 ? It's a secret. You __ tell anyone. :: must not | don't have to | haven't to || Proibição. || must not tell.
-? It's a holiday. We {don't have to} work today. (not necessary) || Sem obrigação. || We don't have to work.
+? It's a holiday. We {don't have to|don't need to} work today. (not necessary) || Sem obrigação. || We don't have to work.
 "Must" is for written rules and strong feelings: "You must see this movie!" In the past, only had to. || Must: regra escrita ou entusiasmo. No passado: had to.
 ? [Diga em inglês] Tivemos que voltar porque a estrada estava fechada. => We had to go back because the road was closed. | We had to come back because the road was closed. | We had to turn back because the road was closed. | We had to turn around because the road was closed. || Passado: had to. || We had to go back...
 

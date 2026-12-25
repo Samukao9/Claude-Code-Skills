@@ -134,7 +134,7 @@ Attack the link, and not the person: "That doesn't follow." || Ataque a ligaçã
 Ask what it's standing on: "On what grounds?" || On what grounds? = com base em quê?
 ? On what {grounds} do you say that the whale was drunk? (g...) || Com base em quê. || On what grounds.
 Make it smaller: "Even if that were true, it wouldn't change a thing." || Mesmo que fosse verdade, não mudaria nada.
-? Even if that {were} true, it wouldn't explain the feathers. (be) || Subjuntivo: were. || Even if that were true.
+? Even if that {were|was} true, it wouldn't explain the feathers. (be) || Subjuntivo: were. || Even if that were true.
 Keep the floor: "If you'd let me finish", "If I may." || Mantenha a palavra: se você me deixar terminar.
 ? If you'd let me __, I was about to agree with you. :: finish | to finish | finishing || Let + verbo simples. || If you'd let me finish.
 And when it has nothing to do with the question, say so: "That's beside the point." || That's beside the point = isso não vem ao caso.
@@ -224,7 +224,7 @@ When did you last change your mind? What did it: a fact, a person or a silence?
 
 ~test
 ? "She owns three hats." "That's {beside} the point." (b..., one word) || Não vem ao caso. || That's beside the point.
-? Even if he {were} innocent, he'd still owe me a ladder. (be) || Mesmo que fosse. || Even if he were innocent.
+? Even if he {were|was} innocent, he'd still owe me a ladder. (be) || Mesmo que fosse. || Even if he were innocent.
 ? [Diga em inglês] Com base em quê você diz isso? => On what grounds do you say that? | On what grounds are you saying that? | On what grounds do you say this? | What do you base that on? | What are you basing that on?
 ? [Corrija] Until when will this last? It has nothing to see with me. => How much longer will this last? It has nothing to do with me. | How long will this last? It has nothing to do with me.
 open: Defend one side of an argument that has split your family for years. Then answer yourself.
@@ -253,13 +253,13 @@ scene: The next morning, in a small room behind the town hall. Mr. Pike has come
 Don't give: trade. The condition comes first, and the present comes second. || Não ceda: troque. Primeiro a condição, depois o que você dá.
 ? __ you throw in the goat, we'll take the barn. :: If | Unless | Until || A condição na frente. || If you throw in the goat.
 Float an idea without signing it: "What if we...?", "Suppose we..." || Solte a ideia sem se comprometer: e se...? suponha que...
-? {Suppose} we split the cost of the piano? (imagine: s...) || Suponha que. || Suppose we split the cost?
+? {Suppose|Supposing} we split the cost of the piano? (imagine: s...) || Suponha que. || Suppose we split the cost?
 The past makes a wish polite: "We were hoping for nine." || O passado deixa o pedido educado: we were hoping for...
 ? We {were} hoping for a slightly smaller crocodile. (be) || Passado de polidez. || We were hoping for.
 Say no to the number and yes to the person: "I can't do five, but here's what I can do." || Diga não ao número e sim à pessoa.
 ? I can't go below forty. Here's what I __ do. :: can | must | would to || O que eu posso fazer. || Here's what I can do.
 "Provided that" and "as long as" put a small lock on a big yes. || Provided that, as long as = desde que.
-? I'd be willing to sing, {provided} that nobody listens. (p...) || Desde que. || provided that nobody listens.
+? I'd be willing to sing, {provided|providing} that nobody listens. (p...) || Desde que. || provided that nobody listens.
 Leave them a ladder. People sign more easily when they can say that it was their idea. || Deixe uma escada: as pessoas assinam melhor quando podem dizer que a ideia foi delas.
 ? Which one leaves a ladder? __ :: You were right to raise the question of the roof. | You've lost. Sign here. | Everybody knows that you lied. || Deixa a pessoa sair com dignidade. || You were right to raise the question.
 

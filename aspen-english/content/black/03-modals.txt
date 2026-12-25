@@ -12,7 +12,7 @@ Would you mind + -ing = please do it. Would you mind if I + past = may I? The be
 ? Would you mind if I {opened} a window? (open) || If I + passado, por delicadeza. || if I opened a window?
 Must not = it's forbidden. Don't have to = you can, but there's no need. They're not neighbors. || Must not = proibido. Don't have to = não precisa. São mundos opostos.
 ? You __ mention the beard, or they'll leave. :: must not | don't have to | wouldn't || Proibido. || You must not mention the beard.
-? It's cheese, not medicine. You {don't have to} finish it. (no need) || Não precisa. || You don't have to finish it.
+? It's cheese, not medicine. You {don't have to|don't need to} finish it. (no need) || Não precisa. || You don't have to finish it.
 Must has no past. For an obligation in the past, use had to. || Must não tem passado: had to.
 ? Yesterday they {had to} rewrite the whole menu. (must) || Obrigação no passado. || They had to rewrite it.
 Had better = do it, or something bad will happen. It has no to, and not comes after better. || Had better = é melhor que (senão...). Sem to; negativa: had better not.
@@ -66,7 +66,7 @@ Rafael: And forty-one?
 Harriet: You must try the cheese. That one isn't advice.
 ? What must they never talk about? => 1961. | The year 1961. | The state fair. | Any year. | The feud.
 ? What should they say when they don't know something? :: that they'll get back to them | that it's confidential | that Harriet knows
-? They {don't have to} wear ties, but they {must} try the cheese.
+? They {don't have to|don't need to} wear ties, but they {must|have to} try the cheese.
 
 ~read Rules of the house
 When my aunt went away, she left me her apartment for a week, and a list on the fridge. "You must water the fern on Monday. You must not open the blue door. You don't have to feed the cat, he belongs to the neighbors, but he'll tell you otherwise. If the phone rings twice and stops, you had better call me." On Monday I watered the fern. On Tuesday I fed the cat. On Wednesday I stood in front of the blue door for a long time. I'm forty-three, and I've signed contracts for more money than there is in this town, and I can tell you that my hand was shaking. It was a closet. It had a mop in it, and a bucket, and a note at the level of my eyes, in my aunt's handwriting. "I should have locked it," it said. "But then what would you have told me at dinner? P.S. The mop is for the fern. You've given it too much."
@@ -268,7 +268,7 @@ From sure to maybe: it is, it must be, it may be, it might or could be. || Da ce
 ? The lights are on, and there's music. Somebody __ at home. :: must be | might not be | can't be || Conclusão lógica. || Somebody must be at home.
 Going down on the other side: may not, might not = perhaps it isn't. Can't, couldn't = it's impossible. Must not = I'm almost sure it isn't. || Negativas: may / might not = talvez não; can't, couldn't = impossível; must not = quase certo que não.
 ? He's eaten nothing. He __ like cheese. :: must not | can | could || Conclusão negativa. || He must not like cheese.
-? It {can't} be Herman. He was in the hospital that week. (impossible) || Impossível. || It can't be Herman.
+? It {can't|couldn't} be Herman. He was in the hospital that week. (impossible) || Impossível. || It can't be Herman.
 For the past, add have + participle: must have been, might have been, couldn't have been. || Passado: + have + particípio.
 ? The paper's yellow. Somebody {must have typed} it a long time ago. (type, almost sure) || Dedução sobre o passado. || Somebody must have typed it.
 ? Stan and Herman __ this together. They haven't spoken since 1961! :: couldn't have written | must have written | might have written || Impossível no passado. || They couldn't have written this together.
@@ -324,7 +324,7 @@ Dev: It can't be. They've hated each other for sixty-five years.
 Rafael: The husbands have. Nobody ever asked the wives.
 ? Why do they think that two people made the cheese? => It weighs forty pounds. | It's too heavy for one person. | It's heavy. | It was too heavy for one person. | One person couldn't have lifted it. | It weighs too much for one person.
 ? Who must D.K. and T.B. be? :: Dolores Kowalski and Trudy Brandt | two lawyers | Dev and Thomas Brandt
-? They {couldn't have} hated each other. They've been playing cards since at least 1974.
+? They {couldn't have|can't have} hated each other. They've been playing cards since at least 1974.
 
 ~read The painting
 The expert stood in front of it for eleven minutes. "It can't be a Vermeer," he said at last. "It must be a copy. A good one, but look at the window. He'd never have painted a window like that." My mother, who'd carried it through two wars in a rolled-up carpet, asked him if he'd like some tea. "It might be from the same workshop," he said. "The frame's worth something." When he'd gone she put it back over the sofa, where it covers the crack in the wall. "He seems to know a lot," I said. "He must," she said. "He was here in 1962. He'd have been about ten. They lived upstairs. He came down every day that winter, because we had a stove, and he used to sit right there and look at it." I said that he might not have remembered. My mother moved the frame a little to the left. "He said the same thing about the window," she said. "I told him then, and I didn't like to tell him again. It was he who painted that one in."
@@ -358,7 +358,7 @@ Look at the objects on your table. What would a detective infer?
 
 ~test
 ? The ground's wet. It __ during the night. :: must have rained | must rain | should have rained || Dedução sobre o passado. || It must have rained.
-? That {can't} be your grandfather! He looks younger than you. (impossible) || Impossível agora. || That can't be your grandfather.
+? That {can't|couldn't} be your grandfather! He looks younger than you. (impossible) || Impossível agora. || That can't be your grandfather.
 ? [Diga em inglês] Ela deve ter perdido o trem. => She must have missed the train. | She must've missed the train.
 ? [Corrija] It must have a reason. They must to have been afraid. => There must be a reason. They must have been afraid. | There must have been a reason. They must have been afraid.
 open: You find a suitcase with a wig, eleven train tickets, a child's drawing and a key. Who must the owner be? What might they have been doing? What can't be true?
@@ -452,7 +452,7 @@ Gus: They must be working on your cheese.
 Okafor: At midnight? I might have to start paying them.
 ? How did her father check her homework? => With the broom. | He tapped with the broom. | He tapped the broom, once for right and twice for wrong. | One tap for right, and two for wrong. | He'd tap the broom.
 ? Why did he whistle? :: so that she wouldn't be afraid | because he was happy | to call the elevator
-? She {used to} do her homework on the stairs, and he'd check it.
+? She {used to|would} do her homework on the stairs, and he'd check it.
 
 ~read The piano upstairs
 The man upstairs used to play the same piece every night, badly, at eleven. We'd lie in bed and wait for the wrong note. It came near the end, and he'd stop, and go back, and hit it again, and my husband would say, "B flat, you idiot," into the pillow. It went on for nine years. I'd rather have had a drummer. Then one Monday it stopped. "He must be on vacation," I said. By Thursday we were lying there with our eyes open. "He might be sick," said my husband. "We should be enjoying this." On Friday he got up in the dark, and I heard him go out in his slippers. I thought that he must be complaining, at last, because the door upstairs opened, and somebody was talking. Then it was quiet. Then I heard the piece. It was slower than usual, with one hand only, and near the end there was a pause, and I held my breath, and there it was, perfectly clear, B flat. After that they started again from the beginning.

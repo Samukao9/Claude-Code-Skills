@@ -725,7 +725,7 @@ Rafael: I thought that the two families had nothing to do with each other.
 Trudy: Nothing. Have another cracker.
 ? What does Trudy say is behind the door? => A cupboard. | Nothing, it's a cupboard. | It's a cupboard. | Only a cupboard.
 ? What makes Rafael suspicious? :: the cold air under the door | the taste of the cracker | the number of stairs
-? "The two families have nothing to do with {each other}."
+? "The two families have nothing to do with {each other|one another}."
 
 ~read The other brother
 There were two of us. One was good at everything, and the other was me. Teachers would open the list on the first day of school, look up, and say, "Another one!" and smile, and by the second week they'd stopped smiling. He played the piano every other evening, and on the others he won things. I'm not complaining. We were fond of each other. When he was twenty he went to the capital, and he became a famous man, and people here began to stop me in the street. "Aren't you the brother?" they'd say. I got used to that, too. Last month I went to visit him for the first time in years. He has a house with another house inside it, for guests. In the kitchen there was an old woman who'd worked for him since the beginning. She put down her knife when she saw me, and she wiped her hands. "Oh," she said. "So you're the one he's always talking about."

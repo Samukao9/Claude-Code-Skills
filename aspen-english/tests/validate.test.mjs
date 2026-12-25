@@ -22,6 +22,18 @@ test('a "mistake" that the checker would accept is reported', () => {
   assert.match(problems(u => { u.watch[0] = { wrong: 'I am 22.', right: ["I'm 22."], why: 'x' }; }), /watch 1/);
 });
 
+test('an answer that repeats the word next to its gap is reported, unless English really doubles it', () => {
+  const gap = stem => problems(u => { u.test.qs[0] = { k: 'gap', stem }; });
+  assert.match(gap(['How old do you ', ['have to', 'have to be'], ' be to drive here?']), /"have to be" repeats "be"/);
+  assert.match(gap(['She walked to ', ['to school'], '.']), /"to school" repeats "to"/);
+  assert.equal(gap(['By noon she had ', ['had'], ' enough.']), '');
+  assert.equal(gap(['He was late, ', ['late'], ' again.']), '');
+});
+
+test('two mistakes written as one sentence are reported, even when only one of them is wrong', () => {
+  assert.match(problems(u => { u.watch[0] = { wrong: "I am 22. | I have 22.", right: ["I'm 22."], why: 'x' }; }), /watch 1: one mistake/);
+});
+
 test('a transformation whose answer equals the prompt is reported', () => {
   assert.match(problems(u => { u.test.qs[1] = { k: 'full', stem: 'We are ready.', answers: ["We're ready."] }; }), /same as the prompt/);
 });

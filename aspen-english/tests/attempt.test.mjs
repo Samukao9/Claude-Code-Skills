@@ -63,6 +63,20 @@ test('in a choice, a wrong option is ruled out; the last one standing is a revea
   assert.equal(a.solution, 'are');
 });
 
+test('a contraction typed in a gap counts like its full form, and the other way round', () => {
+  const typed = (before, accepted, after, answer) => submit(startAttempt({ k: 'gap', stem: [before, accepted, after] }), [answer]).status;
+  assert.equal(typed('We ', ['will be having'], ' dinner.', "'ll be having"), 'right');
+  assert.equal(typed('The bus ', ['has left'], '.', "'s left"), 'right');
+  assert.equal(typed('It ', ['is snowing'], '.', "'s snowing"), 'right');
+  assert.equal(typed('She ', ['had taken'], ' it.', "'d taken"), 'right');
+  assert.equal(typed('I ', ['would take'], ' it.', "'d take"), 'right');
+  assert.equal(typed('The man ', ["who's"], ' waving is the mayor.', 'who is'), 'right');
+  assert.equal(typed('"', ["Here's"], ' what I can do."', 'Here is'), 'right');
+  assert.equal(typed('I ', ['will take'], ' it.', "'d take"), 'open');
+  assert.equal(typed('It ', ['was snowing'], '.', "'s snowing"), 'open');
+  assert.equal(typed('Is he ready? Yes, ', ['he is'], '.', "he's"), 'open');
+});
+
 test('each gap is checked on its own', () => {
   let a = submit(startAttempt(gap), ["I'm", 'are']);
   assert.deepEqual(a.gaps, ['right', 'wrong']);

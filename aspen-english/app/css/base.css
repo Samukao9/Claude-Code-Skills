@@ -38,12 +38,13 @@
 /* what the learner chose wins over the system and over the page that shows the app */
 :root[data-look="light"] { color-scheme: light; } :root[data-look="dark"] { color-scheme: dark; }
 [data-run="green"] { --run: var(--green); } [data-run="blue"] { --run: var(--blue); } [data-run="black"], [data-run="double"] { --run: var(--black); }
-/* the hour of the day of each run */
+/* the hour of the day of each run. The sun fills the sky around it, the moon only a little */
+[data-sky] { --halo: light-dark(var(--sun), color-mix(in srgb, var(--sun) 46%, transparent)); }
 [data-sky="morning"] { --sky-a: light-dark(#9fcfea, #101f39); --sky-b: light-dark(#fde9c8, #6a5563); --far: light-dark(#a7c2d8, #22344f); --near: light-dark(#e2ecf4, #1a2f45); --sun: light-dark(#fff2cf, #f3e6cf); }
 [data-sky="midday"] { --sky-a: light-dark(#53a8de, #0b1c38); --sky-b: light-dark(#cfeafa, #28527c); --far: light-dark(#93bdda, #1b3556); --near: light-dark(#e2eef7, #1a3049); --sun: light-dark(#ffffff, #eaf3ff); }
 [data-sky="sunset"] { --sky-a: light-dark(#6a5596, #17122f); --sky-b: light-dark(#fdb386, #7a3a4a); --far: light-dark(#8f78ab, #2f2647); --near: light-dark(#e4d7e4, #22293f); --sun: light-dark(#ffe0ad, #ffcf9e); }
 [data-sky="night"] {
-  --sky-a: light-dark(#0f1d3f, #060d1c); --sky-b: light-dark(#35598c, #17305a); --far: light-dark(#2c4872, #14274a); --near: light-dark(#b5c7dc, #182c45); --sun: light-dark(#eef4ff, #dfeaff);
+  --sky-a: light-dark(#0f1d3f, #060d1c); --sky-b: light-dark(#35598c, #17305a); --far: light-dark(#2c4872, #14274a); --near: light-dark(#b5c7dc, #182c45); --sun: light-dark(#eef4ff, #dfeaff); --halo: color-mix(in srgb, var(--sun) 46%, transparent);
   --mass: light-dark(#d5e0ed, #2c4769); --mass-shade: light-dark(#9fb5cf, #1e3654); --pine-a: light-dark(#17404a, #0d2730); --pine-b: light-dark(#23555c, #14353e);
 }
 
@@ -124,7 +125,7 @@ main { display: block; } main:focus { outline: none; }
 .horizon { display: block; width: 100%; height: clamp(96px, 15vw, 168px); background: linear-gradient(var(--sky-a), var(--sky-b) 82%); }
 .snow { fill: var(--snow); } .far { fill: var(--far); } .near { fill: var(--near); } .mass { fill: var(--mass); } .mass-shade { fill: var(--mass-shade); }
 .far-snow { fill: color-mix(in oklab, var(--near) 80%, var(--far)); }
-.sun { fill: var(--sun); } .sun-halo { fill: url(#sun-glow); } .sun-in { stop-color: var(--sun); stop-opacity: .75; } .sun-out { stop-color: var(--sun); stop-opacity: 0; } .cloud { fill: light-dark(rgb(255 255 255 / .82), rgb(255 255 255 / .1)); }
+.sun { fill: var(--sun); } .sun-halo { fill: url(#sun-glow); } .sun-in, .sun-mid, .sun-out { stop-color: var(--halo); } .sun-in { stop-opacity: .75; } .sun-mid { stop-opacity: .3; } .sun-out { stop-opacity: 0; } .cloud { fill: light-dark(rgb(255 255 255 / .82), rgb(255 255 255 / .1)); }
 .star { fill: light-dark(transparent, rgb(255 255 255 / .8)); } .aurora { fill: #6ff0b4; opacity: 0; filter: blur(9px); }
 [data-sky="night"] .star { fill: rgb(255 255 255 / .9); } [data-sky="night"] .aurora { opacity: .5; } [data-sky="night"] .cloud, [data-sky="sunset"] .cloud { fill: rgb(255 255 255 / .14); }
 .pine-a, .pine-trunk { fill: var(--pine-a); } .pine-b { fill: var(--pine-b); } .pine-snow { fill: var(--pine-snow); }

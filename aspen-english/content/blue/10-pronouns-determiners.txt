@@ -96,7 +96,7 @@ Do you talk to yourself? In which language? Who wins?
 
 ~test
 ? She's old enough to look after __. :: herself | himself | her
-? They've known {each other} since they were children. (two words)
+? They've known {each other|one another} since they were children. (two words)
 ? [Diga em inglês] Você se machucou? => Did you hurt yourself? | Have you hurt yourself?
 ? [Corrija] Relax yourself! We enjoyed very much, and nobody hurt himselves. => Relax! We enjoyed ourselves very much, and nobody hurt themselves. | Relax! We really enjoyed ourselves, and nobody hurt themselves. | Relax! We enjoyed ourselves very much, and nobody got hurt.
 open: Describe an evening on which everything went wrong and nobody was guilty: things that broke themselves, people who hurt themselves, and two who blamed each other.
@@ -340,7 +340,7 @@ What's the weather like in your best memory? How far is it from here?
 
 ~test
 ? "What time __?" "Ten past nine." :: is it | is there | is
-? There {will|is going to} be a lot of people at the wedding tomorrow, so go early. (future, one word)
+? There {will} be a lot of people at the wedding tomorrow, so go early. (future, one word)
 ? [Diga em inglês] É longe daqui até a estação? => Is it far from here to the station? | Is it a long way from here to the station? | Is it far to the station from here?
 ? [Corrija] Has a problem with the car. Was snowing, and had a lot of ice on the road. => There's a problem with the car. It was snowing, and there was a lot of ice on the road. | There is a problem with the car. It was snowing, and there was a lot of ice on the road.
 open: Forecast the weather inside a house where a family of six is about to have dinner. What is there on the horizon? What's it going to be like by dessert?
@@ -459,7 +459,7 @@ If you could live anywhere, where would it be? Is there something that stops you
 
 ~test
 ? I'm so hungry that I could eat __. :: anything | something | nothing
-? She refuses to eat {any} vegetables, and hardly {anybody|anyone} can change her mind. (gaps: quantity / person)
+? She refuses to eat {any} vegetables, and hardly {anybody|anyone} can change her mind. (quantity / person)
 ? [Diga em inglês] Alguém esqueceu o casaco. => Someone forgot their coat. | Somebody forgot their coat. | Someone left their coat. | Somebody left their coat. | Someone has forgotten their coat. | Somebody has forgotten their coat. | Someone has left their coat. | Somebody has left their coat.
 ? [Corrija] If someone have some question, he can ask in some moment. => If anyone has any questions, they can ask at any time. | If anybody has any questions, they can ask at any time. | If anyone has a question, they can ask at any time. | If anybody has a question, they can ask at any time.
 open: You're opening a school where anyone can learn anything from somebody. Present it to parents who don't believe a word.
@@ -620,7 +620,7 @@ scene: Dev reads the accounts to the owners. He has thirty-one cents and a graph
 Much + uncountable, many + countable, mostly in questions and negatives. In positive sentences we say a lot of. || Em frases afirmativas, a lot of: We have a lot of snow (não "much snow").
 ? We have __ friends in Milwaukee. :: a lot of | much | plenty || Afirmativa. || a lot of friends.
 Plenty of = more than enough. || Plenty of = de sobra.
-? Don't hurry. We have {plenty} of time. (more than enough) || De sobra. || plenty of time.
+? Don't hurry. We have {plenty|lots} of time. (more than enough) || De sobra. || plenty of time.
 Little and few are negative: almost nothing. A little and a few are positive: some. || Little, few = pouco(s), quase nada. A little, a few = um pouco, alguns.
 ? He isn't popular. He has __ friends. :: few | a few | little || Quase nenhum. || few friends.
 ? Let's get coffee. We have __ time before the bus. :: a little | little | a few || Um pouquinho, dá tempo. || a little time.
@@ -1047,7 +1047,7 @@ Rafael: Everyone. Isn't that the whole idea of a cooperative?
 Every winter my mother did the world. It came in a box, five thousand pieces, and it took up the whole table, so we all ate on our knees until March. She did the edges first. She did the whole of Africa in one night. The oceans took her all of January, because the sea is the same all over. Everybody was allowed to look. And every year, when it was all done, there was a hole in it. "Every time!" she'd say. "They must have made it like that." It was no bigger than a thumb, in the south, on the coast. My father would look at it, and then at her, and go out and stay with the birds all afternoon. I was fourteen when I found the piece. I was looking for a handkerchief, and it was in the pocket of her good coat. It was worn quite smooth, like a coin that's been carried its whole life. There was an entire harbor on it, and half a name.
 ? Why was there a hole in the map every year? => The mother had the piece. | Her mother kept the piece. | The mother kept the piece in her pocket. | She had the piece in her pocket. | The piece was in her coat. | Because the mother kept the piece.
 ? What does the piece tell us? :: There's a place, or a person, she never forgot. | The factory made a mistake. | She doesn't like puzzles.
-? The puzzle took up the {whole} table.
+? The puzzle took up the {whole|entire} table.
 
 ~sound
 use: h, dark-l
@@ -1170,7 +1170,7 @@ Eleanor: Not every one. That's why you need twenty thousand.
 My grandfather lit the lamps on Harbor Street. There were sixty-two, and he lit each one by hand, with a pole, every evening. He knew each of them. This one smoked; that one went out in an east wind. He said good night to every one of them, and people set their clocks by him. When the electric light came, it took one man in an office one second. "Every lamp at once!" said the mayor, and everyone clapped. My grandfather clapped. Then he walked home by the usual way, and it took him the usual time. My grandmother watched from the window. Each time he came to a lamp, he lifted his hat. He did it every night until he died. I don't believe in things. But every winter, at about ten past six, one lamp on Harbor Street goes out. It's never the same one. The company has sent a man each time, and each time the man has written, "No fault found." It comes back on when somebody says good night.
 ? What did the grandfather do after the electric light came? => He greeted every lamp. | He lifted his hat to each lamp. | He still walked past every lamp and lifted his hat. | He said good night to each lamp. | He lifted his hat to every lamp. | He walked home the usual way and lifted his hat.
 ? What does the lamp seem to want? :: to be spoken to | a new bulb | to be painted
-? He knew {each} of them.
+? He knew {each} of them. (one by one)
 
 ~sound
 use: sh-ch, ship-sheep

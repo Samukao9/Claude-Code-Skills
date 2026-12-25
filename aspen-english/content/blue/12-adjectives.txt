@@ -186,7 +186,7 @@ Jim: And how are you going to get it up the hill?
 Rafael: Slowly.
 ? What was the barrel for before? => Cheese. | For cheese. | It was for cheese. | To make cheese.
 ? Who's inside it? => A cat. | A small gray cat. | A small gray farm cat. | The cat.
-? Rafael says that it'll look {beautiful} with some paint.
+? Rafael says that it'll look {beautiful} with some paint. (beautiful or beautifully)
 
 ~read Unclaimed
 At the lost luggage sale they sell the suitcases closed. You may lift them, and you may smell them. There was a big new blue plastic one, and everybody wanted it, because it sounded expensive. My wife chose a small old brown leather one. "It feels sad," she said. It smelled of oranges. We paid eleven dollars. At home she put it on the bed, where it looked comfortable, and we sat down on each side of it and felt guilty. Inside there was a long gray wool scarf, not quite finished, with the needles still in it. There was no name; there was nothing that looked useful. "Well," I said. It's strange how a house sounds when nobody is talking. She picked up the needles. She looked at the last row for a long time, the way you look at somebody's handwriting. It was a hard winter. It's a beautiful warm scarf. You can't see it, but you can feel, if you know where, the place where one woman stopped.
@@ -381,7 +381,7 @@ Fast, hard, late and early don't change: "a fast car", "Don't drive so fast." ||
 Hardly isn't "with effort". It means almost not. "I hardly know him." || Hardly = mal, quase não.
 ? It was so dark that I could __ see my hand. :: hardly | hard | not hardly || Quase não. || I could hardly see.
 Hardly any, hardly anyone, hardly ever: almost no, almost nobody, almost never. || Quase nenhum, quase ninguém, quase nunca.
-? There's {hardly} anything in the fridge. (almost nothing) || Quase nada. || hardly anything.
+? There's {hardly|barely|scarcely} anything in the fridge. (almost nothing) || Quase nada. || hardly anything.
 Late = not early. Lately = recently. || Lately = ultimamente, com present perfect.
 ? Have you seen any good movies __? :: lately | late | later || Ultimamente. || lately.
 ? [Diga em inglês] Ela fala inglês muito bem. => She speaks English very well. | She speaks very good English. || Fala bem: well. || She speaks English very well.
@@ -431,13 +431,13 @@ Jim: And?
 Mrs. Novak: And I'm thinking hard. Eat.
 ? What keeps Jim awake? => The note. | The note he wrote. | The note he wrote in May. | A note he wrote in May. | His note.
 ? Has Mrs. Novak made up her mind? :: Not yet, but she's thinking about it. | Yes, and it's no. | She hasn't read the note.
-? You've {hardly} touched your soup. (almost not)
+? You've {hardly|barely|scarcely} touched your soup. (almost not)
 
 ~read Late
 My brother was born three weeks late, and he never caught up. He ran fast, and he got there late. He tried hard. He'd hardly sat down at the table before the rest of us were getting up. My father, who worked hard and hardly spoke, used to look at the clock. When my father was dying, the doctor called us early. I drove fast. My sister flew straight there. We sat with him all night, and he was hardly breathing, and at six the nurse said that it was a matter of minutes. At eight he was still with us. At eleven he was still with us. He was looking at the door. "He's doing well," said the nurse, who couldn't understand it. My brother got there at ten past four, breathing hard, with one shoe untied. "Am I late?" he said. My father looked at the clock for a long time. "No," he said, quite well. Then he closed his eyes.
 ? Why did the father live so many hours longer? => He was waiting for his son. | He was waiting for the brother. | He was waiting for his other son. | To wait for his son. | Because he was waiting for his son.
 ? Was the brother late? :: No, not for his father. | Yes, it was too late. | We don't know when he came.
-? He'd {hardly} sat down before we got up.
+? He'd {hardly|barely|scarcely} sat down before we got up.
 
 ~sound
 use: h, r-final
@@ -499,7 +499,7 @@ scene: The day of the festival. It's ninety-eight degrees, and the line for lemo
 ~teach
 So + adjective or adverb: "so hot", "so slowly". Such + (adjective) + noun: "such a hot day". || So: antes de adjetivo ou advérbio. Such: quando vem um nome.
 ? It was __ hot day that the candles bent. :: such a | so | so a || Tem um nome (day). || such a hot day.
-? Everybody was {so} kind to us. || Adjetivo sozinho: so. || so kind.
+? Everybody was {so} kind to us. (so or such) || Adjetivo sozinho: so. || so kind.
 Such a + singular countable; such + plural or uncountable: "such nice people", "such weather". || Incontável e plural: sem a.
 ? I've never seen __ weather in my life. :: such | such a | so || Incontável. || such weather.
 With a result: so ... that, such ... that. The word that can disappear. || Tão ... que. O that pode cair.
@@ -830,7 +830,7 @@ Compare two smells, two silences or two kinds of tired.
 
 ~test
 ? This road is __ than the other one. :: more dangerous | dangerouser | most dangerous
-? My room is {bigger} than yours, but yours is {sunnier|brighter|lighter|quieter}. (big / a better quality)
+? My room is {bigger} than yours, but yours is {sunnier}. (big / sunny)
 ? [Diga em inglês] O inglês é mais fácil que o alemão. => English is easier than German.
 ? [Corrija] The new job is more hard that the old one, but the salary is gooder. => The new job is harder than the old one, but the salary is better.
 open: Two old friends compare everything: backs, children, soups, winters. Each must win. Write it, and let one of them lose on purpose.

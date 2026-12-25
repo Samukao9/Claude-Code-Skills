@@ -357,7 +357,7 @@ Decide now, while you're speaking: "The phone's ringing." "I'll get it." || Deci
 Offer or promise: "I'll help you with that." "I won't be late." || Em português dizemos no presente: "eu te ajudo", "eu pego". Em inglês é I'll.
 ? [Diga em inglês] Deixa que eu carrego. (that bag) => I'll carry that bag. | I'll carry it. | I'll get that bag. | I'll carry it for you. | I'll carry that bag for you. || Oferta em inglês: I'll... || I'll carry it.
 "Won't" can mean "refuses": "The door won't open." "She won't listen." || Won't também é teimosia, até das coisas: a porta não quer abrir.
-? The car {won't start}. I think the battery is dead. (not / start) || O carro "se recusa". || The car won't start.
+? The car {won't start}. I think the battery is dead. (not / start, it refuses) || O carro "se recusa". || The car won't start.
 Compare: "I'm going to call him" (I decided before) and "I'll call him" (I'm deciding now). || O ouvinte percebe a diferença: plano ou reação.
 ? "Did you buy milk?" "Oh no, I forgot. I __ now." :: 'll go | 'm going to go | went || Ele não tinha planejado: lembrou agora. || I'll go now.
 
@@ -471,7 +471,7 @@ scene: Dev has three job interviews and no answers.
 
 ~teach
 "Might" + verb = maybe. "I might go" means maybe I'll go, maybe I won't. || Might = pode ser que, talvez. Uma forma para todas as pessoas.
-? Take an umbrella. It {might rain}. (rain) || Might + verbo simples, sem to e sem S. || It might rain.
+? Take an umbrella. It {might rain|may rain|could rain}. (rain, perhaps) || Might + verbo simples, sem to e sem S. || It might rain.
 The negative is "might not": "We might not have time." || Talvez não. Não se encurta: "mightn't" quase não existe nos EUA.
 ? [Diga em inglês] Talvez ela não venha. => She might not come. | Maybe she won't come. || Might + not + verbo. || She might not come.
 "May" has almost the same meaning and sounds more formal: "Prices may change." || May aparece em avisos e textos. Na conversa, might ou maybe.
@@ -556,7 +556,7 @@ A friend buys a lottery ticket. What might change, and what won't?
 ? Ask Tyler. He __ know. :: might | mights | maybe
 ? [Diga em inglês] Talvez eu viaje, talvez não. => I might travel, I might not. | I might travel, or I might not. | I might travel, or maybe not. | Maybe I'll travel, maybe not. | Maybe I'll travel, maybe I won't.
 ? [Corrija] They might not to have a table for us. => They might not have a table for us.
-? I'm not sure about dinner. I {might cook}, or I {might order} a pizza. (cook / order)
+? I'm not sure about dinner. I {might cook|may cook|could cook}, or I {might order|may order|could order} a pizza. (cook / order, perhaps)
 open: Your friend asks what you're doing next summer. You have three ideas and no decision. Explain the possibilities, the problems and what might help you decide.
 
 ~covers

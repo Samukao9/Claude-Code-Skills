@@ -100,24 +100,25 @@ const lowered = s => canonical(tokens(spelled(s)).map(w => w.toLowerCase()));
 const QUESTION = new Set('what where who how why when'.split(' '));
 const behindSubject = (list, i) => nextMeaningful(list, /^(the|an?|my|your|his|her|our|their)$/.test(list[i + 1]) ? i + 2 : i + 1);
 
-/** Every full form a sentence can stand for: "he's gone" -> "he is gone", "he has gone". */
-function readings(s) {
-  const merged = lowered(s);
+/** Every full form a sentence can stand for: "he's gone" -> "he is gone", "he has gone". A piece of a sentence may start with
+ *  its contraction ("'ll go") and be read together with the words `after` it. */
+function readings(s, after = '') {
+  const merged = lowered(s), ahead = merged.concat(lowered(after).slice(0, 4));
   let out = [[]];
   const add = options => { out = out.flatMap(r => options.map(o => r.concat(o.split(' ')))).slice(0, 64); };
   merged.forEach((w, i) => {
-    const m = /^(.+)'(s|d|m|re|ve|ll)$/.exec(w);
-    const next = nextMeaningful(merged, i);
+    const m = /^(.*)'(s|d|m|re|ve|ll)$/.exec(w);
+    const next = nextMeaningful(ahead, i), full = verb => `${m[1]} ${verb}`.trim();
     if (IRREGULAR_NEGATIVES[w]) add([IRREGULAR_NEGATIVES[w]]);
     else if (/n't$/.test(w)) add([`${w.slice(0, -3)} not`]);
     else if (w === "let's") add(['let us']);
-    else if (!m || i === merged.length - 1) add([w]);
-    else if (m[2] === 'm') add([`${m[1]} am`]);
-    else if (m[2] === 're') add([`${m[1]} are`]);
-    else if (m[2] === 've') add([`${m[1]} have`]);
-    else if (m[2] === 'll') add([`${m[1]} will`]);
-    else if (m[2] === 'd') add(ONE_FORM.has(next) ? [`${m[1]} had`, `${m[1]} would`] : [`${m[1]} ${next === 'better' || isParticiple(next) ? 'had' : 'would'}`]);
-    else add(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(merged, i))) ? [`${m[1]} is`, `${m[1]} has`, w] : [`${m[1]} is`, w]);
+    else if (!m || i === ahead.length - 1) add([w]);
+    else if (m[2] === 'm') add([full('am')]);
+    else if (m[2] === 're') add([full('are')]);
+    else if (m[2] === 've') add([full('have')]);
+    else if (m[2] === 'll') add([full('will')]);
+    else if (m[2] === 'd') add(ONE_FORM.has(next) ? [full('had'), full('would')] : [full(next === 'better' || isParticiple(next) ? 'had' : 'would')]);
+    else add(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(ahead, i))) ? [full('is'), full('has'), w] : [full('is'), w]);
   });
   return out.map(r => r.join(' '));
 }
@@ -183,14 +184,14 @@ function typosOnly(diff, isWord) {
 /**
  * @param {string} answer what the learner typed
  * @param {string[]} accepted accepted answers, best one first
- * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean}} [opts]
+ * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string}} [opts] `after`: the words that follow, when the answer is a piece of a sentence
  * @returns {{verdict: 'right'|'typo'|'wrong'|'empty', target: string, diff: object[], typos?: object[], close?: boolean}}
  */
-export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true } = {}) {
+export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true, after = '' } = {}) {
   if (!tokens(answer).length) return { verdict: 'empty', target: accepted[0], diff: [] };
-  const mine = strictContractions ? [plain(answer)] : readings(answer);
+  const mine = strictContractions ? [plain(answer)] : readings(answer, after);
   for (const target of accepted) {
-    const theirs = strictContractions ? [plain(target)] : readings(target);
+    const theirs = strictContractions ? [plain(target)] : readings(target, after);
     if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target) };
   }
   const { target, diff } = nearest(answer, accepted);

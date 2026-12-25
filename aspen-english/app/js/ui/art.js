@@ -64,7 +64,7 @@ const BOX = '-16 -46 32 48';
 export function symbols() {
   const sym = (id, kids) => s('symbol', { id, viewBox: BOX, overflow: 'visible' }, kids);
   return s('svg', { class: 'symbols', width: 0, height: 0, 'aria-hidden': 'true' },
-    s('defs', {}, s('radialGradient', { id: 'sun-glow' }, s('stop', { offset: '0.1', class: 'sun-in' }), s('stop', { offset: '1', class: 'sun-out' })), s('marker', { id: 'tip', viewBox: '0 0 8 8', refX: 5, refY: 4, markerWidth: 5, markerHeight: 5, orient: 'auto' }, s('path', { class: 'tip-head', d: 'M0 0 8 4 0 8z' }))),
+    s('defs', {}, s('radialGradient', { id: 'sun-glow' }, s('stop', { offset: '0.1', class: 'sun-in' }), s('stop', { offset: '0.4', class: 'sun-mid' }), s('stop', { offset: '1', class: 'sun-out' })), s('marker', { id: 'tip', viewBox: '0 0 8 8', refX: 5, refY: 4, markerWidth: 5, markerHeight: 5, orient: 'auto' }, s('path', { class: 'tip-head', d: 'M0 0 8 4 0 8z' }))),
     ['gold', 'part', 'bare'].flatMap(k => [0, 1, 2].map(v => sym(`t-${k}-${v}`, aspen(k, v)))),
     [0, 1, 2].map(v => sym(`t-pine-${v}`, pine(v))),
     Object.entries(SMALL).map(([k, make]) => sym(`t-${k}-s`, make())));
@@ -91,8 +91,8 @@ export function horizon({ sky, seed = 7, w = 1440, h = 170, gold = 1 }) {
   const roll = dice(seed), ground = x => h - 34 + Math.sin(x / 210 + seed) * 9 + Math.sin(x / 77) * 3;
   const el = s('svg', { class: 'horizon', viewBox: `0 0 ${w} ${h}`, preserveAspectRatio: 'xMidYMax slice', 'aria-hidden': 'true' });
   const stars = Array.from({ length: 60 }, () => s('circle', { class: 'star', cx: n1(roll() * w), cy: n1(roll() * h * 0.55), r: n1(0.5 + roll() * 0.9) }));
-  el.append(
-    s('circle', { class: 'sun-halo', cx: w * 0.78, cy: h * 0.42, r: h * 0.9 }), s('circle', { class: 'sun', cx: w * 0.78, cy: h * 0.42, r: h * 0.12 }), ...stars,
+  el.append(...stars,
+    s('circle', { class: 'sun-halo', cx: w * 0.78, cy: h * 0.42, r: h * 0.9 }), s('circle', { class: 'sun', cx: w * 0.78, cy: h * 0.42, r: h * 0.12 }),
     s('path', { class: 'aurora', d: `M${w * 0.42} ${h * 0.52}C${w * 0.52} ${-h * 0.1} ${w * 0.6} ${h * 0.5} ${w * 0.7} ${h * 0.05}S${w * 0.9} ${h * 0.36} ${w} ${-h * 0.05}V${h * 0.3}C${w * 0.9} ${h * 0.66} ${w * 0.82} ${h * 0.3} ${w * 0.7} ${h * 0.46}S${w * 0.52} ${h * 0.4} ${w * 0.42} ${h * 0.52}Z` }),
     s('path', { class: 'far', d: ridge(roll, w, h * 0.3, h * 0.26, 96, h, true) }),
     s('path', { class: 'near', d: ridge(roll, w, h * 0.52, h * 0.16, 180, h) }));

@@ -313,7 +313,7 @@ export async function command(name) {
 function unitTools() {
   const { unit } = run, ref = unit.refs.find(r => r.book === get().prefs?.book && app.books[r.book]) ?? unit.refs.find(r => app.books[r.book]);
   return [unit.why && button('A raiz', { icon: 'root', on: () => openRoot(unit) }),
-    ref && button('Abrir o livro', { icon: 'book', on: () => openBook(app.books, ref.book, refPages(app.books[ref.book], ref)[0]) }),
+    ref && button('O livro', { icon: 'book', on: () => openBook(app.books, ref.book, refPages(app.books[ref.book], ref)[0]) }),
     button('Perguntar', { icon: 'chat', on: () => openChat(where) })].filter(Boolean);
 }
 

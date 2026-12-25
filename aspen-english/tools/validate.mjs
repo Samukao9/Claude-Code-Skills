@@ -57,6 +57,14 @@ export function textProblem(s = '') {
   return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : FANCY.test(s) ? `use plain quotes and no dashes: "${s.slice(0, 50)}"` : '';
 }
 
+/** Words that an answer shares with the text right beside its gap: "have to be" before " be to drive". */
+function echoes(answer, before, after) {
+  const first = /^[\w']+/.exec(answer)?.[0].toLowerCase(), last = /[\w']+$/.exec(answer)?.[0].toLowerCase();
+  const left = typeof before === 'string' && /([\w']+) $/.exec(before)?.[1].toLowerCase();
+  const right = typeof after === 'string' && /^ ([\w']+)/.exec(after)?.[1].toLowerCase();
+  return [first === left && left, last === right && right].filter(w => w && w !== 'had' && w !== 'that');
+}
+
 export function validateUnit(u, { sounds }) {
   const out = [];
   const bad = (where, why) => out.push(`${u.id} ${where}: ${why}`);
@@ -86,6 +94,7 @@ export function validateUnit(u, { sounds }) {
     } else if (q.k === 'gap') {
       if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) bad(where, 'empty gap');
       if (q.stem.some(p => p.includes('__'))) bad(where, 'stray blank: use {answer} or __, not both');
+      q.stem.forEach((p, i) => { if (Array.isArray(p)) for (const a of p) for (const w of echoes(a, q.stem[i - 1], q.stem[i + 1])) bad(where, `the answer "${a}" repeats "${w}", which is already beside the gap`); });
     }
   };
   u.teach.forEach((t, i) => t.qs.forEach(q => checkQuestion(`teach ${i + 1}`, q)));
@@ -94,7 +103,10 @@ export function validateUnit(u, { sounds }) {
   const asked = new Set();
   u.teach.forEach((t, i) => t.qs.forEach(q => { const k = JSON.stringify(q); if (asked.has(k)) bad(`teach ${i + 1}`, 'the unit already asks one of these questions'); asked.add(k); }));
   for (const [name, qs] of [['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]]) (qs ?? []).forEach(q => checkQuestion(name, q));
-  u.watch.forEach((x, i) => { if (checkAnswer(x.wrong, x.right).verdict === 'right') bad(`watch ${i + 1}`, `the checker accepts "${x.wrong}"`); });
+  u.watch.forEach((x, i) => {
+    if (x.wrong.includes('|')) bad(`watch ${i + 1}`, `one mistake at a time: "${x.wrong}"`);
+    else if (checkAnswer(x.wrong, x.right).verdict === 'right') bad(`watch ${i + 1}`, `the checker accepts "${x.wrong}"`);
+  });
   u.say.forEach((s, i) => { if (!s.target.includes('{')) bad(`say ${i + 1}`, 'no {target}'); });
   for (const w of u.words) {
     if (!POS.has(w.pos)) bad(`words ${w.w}`, `unknown class "${w.pos}"`);

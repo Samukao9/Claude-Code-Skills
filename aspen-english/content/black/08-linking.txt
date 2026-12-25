@@ -194,7 +194,7 @@ Rafael: So they're bitter because they lost the ribbon?
 Dev: No. They're bitter because they lost each other.
 ? Why did Stan call Herman a thief? => He thought that Herman had pulled the label off. | He thought Herman had pulled off the label. | Because he thought Herman had pulled the label off. | He thought that Herman had taken off the label.
 ? What were the two men before 1961? :: best friends | cousins | strangers
-? "Stan talks about the beard, {whereas} Herman talks about the word thief."
+? "Stan talks about the beard, {whereas|while} Herman talks about the word thief."
 
 ~read Five minutes fast
 My grandfather's watch was five minutes fast. When I was six I asked him why, and he said that it was because the trains were early in those days. When I was ten, it was because my grandmother was slow. It was because the shop was cheap, it was because time ought to be pulled along a little by the ear. Although he gave me a different reason every year, he gave it at once, the way you'd hand somebody the salt. I had it seen to for his eightieth birthday. The man in the shop set it right, and I wrapped it, and he thanked me, and before the cake was cut he'd turned it back. "Since you're old enough," said my grandmother that evening, over the dishes, "I'll tell you. He had a brother. They were sending him away to the war, and your grandfather ran all the way to the station, because he'd fallen asleep." She dried a plate, even though it was dry. Now that he's gone, I'm the one who wears it. People tell me that it's fast. I tell them that it was my father's, that it's the heat, that it's because of the bridge.
@@ -228,7 +228,7 @@ What do you do, even though you know that it's silly?
 
 ~test
 ? __ it was his own party, he left before the cake. :: Even though | Since | Because of || Surpresa. || Even though it was his own party.
-? My sister saves every coin, {whereas} I can't even find my wallet. (direct contrast, one word) || Contraste direto. || whereas I can't find my wallet.
+? My sister saves every coin, {whereas|while} I can't even find my wallet. (direct contrast, one word) || Contraste direto. || whereas I can't find my wallet.
 ? [Diga em inglês] Já que você está aqui, me ajude. => Since you're here, help me. | As you're here, help me. | Since you're here, give me a hand.
 ? [Corrija] Because of the bus was late, but we arrived on time. => Although the bus was late, we arrived on time. | Even though the bus was late, we arrived on time. | The bus was late, but we arrived on time.
 open: Choose two people who are very different and who can't live without each other. Compare them, explain them, and say what surprises you.
@@ -646,7 +646,7 @@ Because of, due to and owing to take a noun: owing to the storm. || Because of, 
 Therefore, consequently and as a result join two sentences, with a period or a semicolon before and a comma after. || Therefore, consequently, as a result: ponto ou ponto e vírgula antes, vírgula depois.
 ? Which one is written correctly? __ :: It rained; therefore, we stayed. | It rained, therefore we stayed, | It rained therefore; we stayed. || Ponto e vírgula antes, vírgula depois. || It rained; therefore, we stayed.
 They can also stand in the middle: "We, consequently, stayed." || Também podem ir no meio, entre vírgulas.
-? The two companies are already one. There is, {consequently}, nothing to merge. (as a result, adverb) || No meio, entre vírgulas. || There is, consequently, nothing to merge.
+? The two companies are already one. There is, {consequently|therefore|thus}, nothing to merge. (as a result, adverb) || No meio, entre vírgulas. || There is, consequently, nothing to merge.
 So + adjective or adverb + that; such + noun + that. || So + adjetivo; such + (a) + substantivo.
 ? It was __ long memo that the printer fainted. :: such a | so | so a || Há substantivo: such a. || such a long memo that the printer fainted.
 ? It was {so} quiet that you could hear the numbers. || Só adjetivo: so. || so quiet that you could hear the numbers.
@@ -736,7 +736,7 @@ What's the bottleneck in your day?
 
 ~test
 ? The hotel had __ view that nobody ever slept. :: such a beautiful | so beautiful | such beautiful || Substantivo contável: such a. || such a beautiful view.
-? The lake was frozen; {therefore}, the ducks were walking. (for this reason, not hence) || Entre duas frases, com vírgula. || The lake was frozen; therefore, the ducks were walking.
+? The lake was frozen; {therefore|consequently|thus}, the ducks were walking. (for this reason, not hence) || Entre duas frases, com vírgula. || The lake was frozen; therefore, the ducks were walking.
 ? [Diga em inglês] Estava tão frio que o rio parou. => It was so cold that the river stopped. | It was so cold the river stopped. | It was so cold that the river froze.
 ? [Corrija] Because of it was late, I ran for not miss the train. => Because it was late, I ran so that I wouldn't miss the train. | Because it was late, I ran so as not to miss the train. | Because it was late, I ran in order not to miss the train.
 open: Explain why you're here today, learning English, by going back six causes. Begin with something as small as a hen.
@@ -773,10 +773,10 @@ scene: Six months of work, three hundred cups of coffee, and a merger that happe
 Nevertheless and nonetheless = but, between two sentences, with a period or a semicolon before and a comma after. || Nevertheless, nonetheless = no entanto; ponto ou ponto e vírgula antes, vírgula depois.
 ? The soup was cold; __, I finished it. :: nevertheless | although | despite || Entre duas frases. || nevertheless, I finished it.
 Despite and in spite of take a noun or -ing, never a sentence. || Despite / in spite of + substantivo ou -ing.
-? {Despite} the noise, the baby and the mayor slept. (one word) || Apesar de + substantivo. || Despite the noise.
+? {Despite|Notwithstanding} the noise, the baby and the mayor slept. (one word) || Apesar de + substantivo. || Despite the noise.
 ? In spite of __ lost, they went on singing. :: being | they were | to be || In spite of + -ing. || In spite of being lost.
 However can start the second sentence, or stand inside it, or end it, always with its commas. || However: no começo, no meio ou no fim, sempre com vírgula.
-? She agreed to the price. She did not, {however}, agree to the hat. || No meio, entre vírgulas. || She did not, however, agree to the hat.
+? She agreed to the price. She did not, {however|though}, agree to the hat. || No meio, entre vírgulas. || She did not, however, agree to the hat.
 On the other hand puts the second side on the table. Notwithstanding and albeit are for paper. || On the other hand = por outro lado. Notwithstanding (não obstante) e albeit (embora) são da escrita.
 ? It was a victory, __ a small one. :: albeit | nevertheless | despite || Embora pequena. || a victory, albeit a small one.
 Otherwise = if not. In speech, or else. || Otherwise = senão, caso contrário; na fala, or else.
@@ -836,7 +836,7 @@ Harriet: Albeit very small.
 It hasn't rained in our town for nine years. Nevertheless, there's an umbrella shop on the main street, between the bank and the dentist, and it isn't doing badly. Visitors laugh at it. We explain that umbrellas are good against the sun, which is true, and that a man has to sell something, which is also true. However, it was my aunt who told a visitor the real reason. "If it looked down," she said, "and nobody was carrying one, it would think that it wasn't needed." So we carry them. You see them at funerals and at football games, neatly rolled. Every spring, despite owning six, I buy a new one, albeit a cheap one, and Mr. Odell puts it in my hand and says what he always says: "Any day now." Last Friday, at ten past four, something hit the back of my neck. I looked up. All along the street the doors were opening. They came out, the bank, the dentist, the dentist's patient with cotton in his cheek, and we stood there while it got into our eyes and ran down inside our collars. Mr. Odell came out last. There must have been two hundred umbrellas in that street. Not one of them was open.
 ? Why do the people carry umbrellas? => So that the rain knows it's needed. | So that the rain will come. | To show the rain that it's needed. | So the rain knows that it's needed. | They think that otherwise the rain won't come. | Otherwise the rain would think that it wasn't needed.
 ? What do they do when it finally rains? :: They stand in it and don't open their umbrellas. | They buy more umbrellas. | They run into the bank.
-? {Despite} owning six umbrellas, the narrator buys a new one every year.
+? {Despite|In spite of} owning six umbrellas, the narrator buys a new one every year.
 
 ~sound
 use: thought-groups, contrast-stress
