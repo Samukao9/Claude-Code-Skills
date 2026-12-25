@@ -10,7 +10,7 @@ scene: Dev draws two columns on the window: what we know, and what we don't know
 A question inside a sentence loses its do and goes back to normal order. || Pergunta dentro de frase: sem do, ordem normal.
 ? Do you know where __? :: she lives | does she live | lives she || Ordem normal. || Do you know where she lives?
 ? [Diga em inglês] Eu não sei o que ele quer. => I don't know what he wants. || Sem does. || I don't know what he wants.
-Yes-or-no questions go in with whether or if. Whether is the one that can start a sentence. || Perguntas de sim ou não: whether / if. No começo da frase, só whether.
+Yes-or-no questions go in with whether or if. When the whole clause is the subject, only whether works: "Whether he knows isn't clear." || Perguntas de sim ou não: whether / if. Quando a oração inteira é o sujeito, só whether.
 ? __ they play for money is none of our business. :: Whether | If | As if || No início: whether. || Whether they play for money is none of our business.
 The whole clause can be the subject, and then the verb is singular: "What they did is legal." || A oração inteira pode ser o sujeito, com verbo no singular.
 ? What she wrote on the last pages {is} the best part. (be, present) || Oração como sujeito: singular. || What she wrote is the best part.
@@ -315,7 +315,7 @@ The lender {demanded that the company sell} the building, {whatever} the price. 
 ~words
 stipulate | verb | to say in a contract that something must be done | estipular | The contract {stipulates} that they meet on Thursdays. | stipulation
 imperative | adjective | extremely important and urgent | imperativo, imprescindível | It's {imperative} that nobody laugh. | também: o modo imperativo
-motion | noun | a formal proposal that a meeting votes on; movement | moção; movimento | I second the {motion}. | put forward a motion; file a motion
+motion | noun | a formal proposal that a meeting votes on; movement | moção; movimento | I second the {motion}. | make a motion; file a motion (na justiça)
 unanimous | adjective | agreed by everybody | unânime | The vote was {unanimous}. | yoo-NAN-uh-mus; unanimously
 abstain | verb | to decide not to vote, or not to have something | abster-se | Two members {abstained}. | abstain from; abstention
 adjourn | verb | to stop a meeting until later | suspender, encerrar (sessão) | The meeting is {adjourned}. | uh-JURN
