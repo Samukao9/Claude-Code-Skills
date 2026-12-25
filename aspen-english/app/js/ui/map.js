@@ -1,6 +1,6 @@
 // The map: the mountain, the sign where the learner stands, and one grove of aspens for each stretch of the runs.
 import { h, icon, button, runSign, dialog, slideTo } from './dom.js';
-import { en } from './parts.js';
+import { en, mixed } from './parts.js';
 import { stepList, bend, flagpin } from './report.js';
 import { probeTag } from './probe.js';
 import { mountain } from './scene.js';
@@ -9,6 +9,7 @@ import { printed, refPages, span, chapterName } from '../core/books.js';
 import { stepOf, stepIndex, STEPS, RUNS, numberIn, nameOf } from '../core/plan.js';
 import { place, stepStatus } from '../core/session.js';
 import { probeStatus } from '../core/probe.js';
+import { capital, unmarked } from '../core/markup.js';
 
 /** Where in the books a unit comes from, one line for each. */
 export const refLines = (app, u) => u.refs.map(r => {
@@ -21,7 +22,7 @@ export function openUnit(app, id, study) {
   const u = app.index.byId[id], state = app.store.get(), now = place(state, app.index.units), refs = refLines(app, u);
   const begin = step => { d.close(); study(id, step); };
   const d = dialog(nameOf(u),
-    h('div', { class: 'part' }, en(u.title, 'p', 'stem'), h('p', {}, u.pt[0].toUpperCase() + u.pt.slice(1), '.'), en(u.goal, 'p')),
+    h('div', { class: 'part' }, en(u.title, 'p', 'stem'), h('p', {}, mixed(`${capital(u.pt)}.`)), en(u.goal, 'p')),
     h('ul', { class: 'aim' }, (refs.length ? refs : ['Unidade criada pela Aspen, sem página de livro']).map(t => h('li', {}, t))),
     h('div', { class: 'row' }, button(u.id === now.unit ? 'Continuar daqui' : 'Estudar esta unidade', { kind: 'main', on: () => begin() }),
       h('a', { class: 'btn', href: `#guia/gramatica/${id}`, on: { click: () => d.close() } }, icon('root'), 'Ver o porquê antes'),
@@ -35,7 +36,7 @@ export function openUnit(app, id, study) {
 export function unitRow(app, u, here, study) {
   const state = app.store.get(), steps = STEPS.filter(x => stepStatus(state, u.id, x.key) === 'done').length, closed = state.closed.includes(u.id);
   return h('li', {}, h('a', { href: '#mapa', 'aria-current': u.id === here.unit && !here.fresh ? 'true' : null, on: { click: e => { e.preventDefault(); openUnit(app, u.id, study); } } },
-    h('span', { class: 'n' }, String(numberIn(u))), en(u.title), h('span', { class: `state ${closed ? 'done' : ''}` }, closed ? [icon('check'), 'Encerrada'] : steps ? `${steps} de 13 etapas` : ''), h('span', { class: 'pt' }, u.pt)));
+    h('span', { class: 'n' }, String(numberIn(u))), en(u.title), h('span', { class: `state ${closed ? 'done' : ''}` }, closed ? [icon('check'), 'Encerrada'] : steps ? `${steps} de 13 etapas` : ''), h('span', { class: 'pt' }, mixed(u.pt))));
 }
 
 /** One aspen for each unit. The list under it says the same in words, so the drawing is only a shortcut. */
@@ -52,7 +53,7 @@ function grove(app, seg, here, onUnit, seed) {
     seg.units.map((id, i) => {
       const x = 22 + step * (i + 0.5) + (roll() - 0.5) * step * 0.3, y = ground(x) + 5 + roll() * 7, size = 70 + roll() * 16, u = app.index.byId[id];
       const kind = state.closed.includes(id) ? 'gold' : state.units[id] ? 'part' : 'bare', mine = id === here.unit && !here.fresh;
-      const g = s('g', { class: 'tree' }, s('title', {}, `${u.title}\n${u.pt}`), s('rect', { class: 'hit', x: x - step / 2, y: 20, width: step, height: 108 }), tree(`${kind}-${i % 3}`, x, y, size),
+      const g = s('g', { class: 'tree' }, s('title', {}, `${u.title}\n${unmarked(u.pt)}`), s('rect', { class: 'hit', x: x - step / 2, y: 20, width: step, height: 108 }), tree(`${kind}-${i % 3}`, x, y, size),
         mine && s('g', {}, s('path', { class: 'pole', d: `M${x + 11} ${y + 1}v-34` }), s('path', { class: 'flag', d: `M${x + 12} ${y - 33}l15 5-15 6z` })));
       g.addEventListener('click', () => onUnit(id));
       return g;
@@ -89,7 +90,7 @@ export function mapScreen(app, { study, paste }) {
         const list = h('ul', { class: 'units' }), done = seg.units.filter(id => state.closed.includes(id)).length, kinds = seg.units.map(kindOf), now = here.fresh ? -1 : seg.units.indexOf(here.unit);
         const stop = done === kinds.length ? 'done' : kinds.some(x => x !== 'bare') ? 'part' : 'none';
         const fill = () => { if (!list.children.length) list.append(...seg.units.map(id => unitRow(app, byId[id], here, study))); };
-        const d = h('details', { class: 'seg', id: `seg-${seg.key}`, on: { toggle: fill } }, h('summary', {}, h('span', {}, seg.pt, en(seg.en)), saplings(kinds, now), h('span', { class: 'count' }, `${done} de ${seg.units.length}`), icon('down')), list);
+        const d = h('details', { class: 'seg', id: `seg-${seg.key}`, on: { toggle: fill } }, h('summary', {}, h('span', {}, mixed(seg.pt), en(seg.en)), saplings(kinds, now), h('span', { class: 'count' }, `${done} de ${seg.units.length}`), icon('down')), list);
         return h('div', { class: `grove ${now < 0 ? '' : 'at-now'}`.trim() }, trailBit(i, i === mine.length - 1), h('span', { class: `dot ${stop}`, style: `--x:${bend(i).toFixed(1)}px` }, stop === 'done' && icon('check'), now >= 0 && flagpin()), h('div', { class: 'band' }, grove(app, seg, here, id => openUnit(app, id, study), k * 40 + i + 3)), d);
       })));
   };

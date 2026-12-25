@@ -1,6 +1,6 @@
 // The learner's own book: opening it, its original exercises, and checking against its key.
 import { h, icon, button, textbox, toast } from './dom.js';
-import { verdict, waiting, copyForClaude } from './parts.js';
+import { mixed, verdict, waiting, copyForClaude } from './parts.js';
 import { isOpen, openFile, onBooks, draw, toImage, explainBook } from '../book.js';
 import { aiReady, askFor, imageLimit, explainAi } from '../ai.js';
 import { bookPrompt, readBook } from '../core/prompts.js';
@@ -161,7 +161,7 @@ export function book(a, env) {
           row.el.classList.toggle('right', !!(used && i?.ok));
           row.el.classList.toggle('wrong', !!(used && i && !i.ok));
           if (used && i && !i.ok) wrong++;
-          row.note.textContent = used && unread ? 'Ilegível no PDF: ficou nas pendências.' : used && i ? i.note : '';
+          row.note.replaceChildren(...[used && unread ? 'Ilegível no PDF: ficou nas pendências.' : used && i ? mixed(i.note) : []].flat());
           row.note.hidden = !row.note.textContent;
           if (unread) env.pending(`Exercício ${ctx.n}, item ${row.n} ilegível`);
         }

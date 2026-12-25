@@ -2,6 +2,7 @@
 import { h, runSign } from './dom.js';
 import { s, dice, tree, closeTrunk, bough } from './art.js';
 import { RUNS } from '../core/plan.js';
+import { unmarked } from '../core/markup.js';
 
 const W = 1440, H = 700;
 /** The way down of each run, and where its name stands at the bottom. */
@@ -122,7 +123,7 @@ export function mountain(app, here, onSegment) {
       mine.forEach((seg, i) => {
         const p = path.getPointAtLength(mine.length === 1 ? len * 0.12 : len * (0.03 + (0.94 * i) / (mine.length - 1)));
         const closed = seg.units.filter(id => state.closed.includes(id)).length, full = closed === seg.units.length;
-        const a = s('a', { href: '#mapa', class: `stop way-${run} ${full ? 'full' : ''}`, 'aria-label': `${seg.pt}, ${RUNS[run].level}, ${closed} de ${seg.units.length} unidades encerradas` }, s('title', {}, `${seg.en}\n${seg.pt}`), s('circle', { cx: p.x, cy: p.y, r: 6.5 }), s('circle', { class: 'hit', cx: p.x, cy: p.y, r: 20 }));
+        const a = s('a', { href: '#mapa', class: `stop way-${run} ${full ? 'full' : ''}`, 'aria-label': `${unmarked(seg.pt)}, ${RUNS[run].level}, ${closed} de ${seg.units.length} unidades encerradas` }, s('title', {}, `${seg.en}\n${unmarked(seg.pt)}`), s('circle', { cx: p.x, cy: p.y, r: 6.5 }), s('circle', { class: 'hit', cx: p.x, cy: p.y, r: 20 }));
         a.addEventListener('click', e => { e.preventDefault(); onSegment(seg.key); });
         stops.append(a);
       });

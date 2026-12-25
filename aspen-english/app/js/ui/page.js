@@ -1,16 +1,19 @@
 // The frame of the pages outside the lesson.
 import { h, icon, button, runSign } from './dom.js';
-import { en } from './parts.js';
+import { en, mixed } from './parts.js';
 import { scenery, placeAt } from './vignettes.js';
 import { plain, slug } from '../core/find.js';
 import { RUNS } from '../core/plan.js';
 
+/** A text may bring marks around its English. What is already on the page goes as it is. */
+const drawn = x => (typeof x === 'string' ? mixed(x) : Array.isArray(x) ? x.map(drawn) : x);
+
 /** Title on the snow, under the place that belongs to the address and the sky of the run the learner is in. `back` is [address, name]. Without `sky`, the page brings a landscape of its own. */
 export function page({ title, lead, back, seed = 5, sky = true }, ...parts) {
   return h('div', { class: 'strip' }, sky && scenery(placeAt(location.hash), { sky: document.documentElement.dataset.sky, seed }),
-    h('div', { class: 'page' }, h('header', {}, back && h('a', { class: 'back', href: back[0] }, icon('back'), back[1]), h('h1', { tabIndex: -1 }, title), lead && h('p', { class: 'lead muted' }, lead)), parts));
+    h('div', { class: 'page' }, h('header', {}, back && h('a', { class: 'back', href: back[0] }, icon('back'), drawn(back[1])), h('h1', { tabIndex: -1 }, drawn(title)), lead && h('p', { class: 'lead muted' }, drawn(lead))), parts));
 }
-export const part = (title, ...kids) => h('section', { class: 'part' }, h('h2', {}, title), kids);
+export const part = (title, ...kids) => h('section', { class: 'part' }, h('h2', {}, drawn(title)), kids);
 
 /** A place for what still has to load. Without a connection, it offers another try. */
 export function later(bring, make) {
@@ -29,7 +32,7 @@ export function later(bring, make) {
 }
 
 /** A unit in a list, with its sign, its name in the two languages and its level. */
-export const unitLink = (app, id) => { const u = app.index.byId[id]; return h('li', {}, h('a', { href: `#guia/gramatica/${id}` }, runSign(u.run, RUNS[u.run].name), en(u.title), h('span', { class: 'pt' }, u.pt), h('span', { class: 'n' }, u.level))); };
+export const unitLink = (app, id) => { const u = app.index.byId[id]; return h('li', {}, h('a', { href: `#guia/gramatica/${id}` }, runSign(u.run, RUNS[u.run].name), en(u.title), h('span', { class: 'pt' }, mixed(u.pt)), h('span', { class: 'n' }, u.level))); };
 
 /** One choice out of a few. */
 export function choice(label, options, now, onPick) {
@@ -42,7 +45,7 @@ export function choice(label, options, now, onPick) {
 /** Lists that open: the content is only made when someone looks. */
 export function fold(title, extra, make, { open = false, id } = {}) {
   const box = h('div', { class: 'seg-body' }), fill = () => { if (!box.children.length) box.append(...[make()].flat(Infinity).filter(Boolean)); };
-  const d = h('details', { class: 'seg', id, on: { toggle: () => { if (d.open) fill(); } } }, h('summary', {}, h('span', {}, title), extra && h('span', { class: 'count' }, extra), icon('down')), box);
+  const d = h('details', { class: 'seg', id, on: { toggle: () => { if (d.open) fill(); } } }, h('summary', {}, h('span', {}, drawn(title)), extra && h('span', { class: 'count' }, extra), icon('down')), box);
   if (open) { fill(); d.open = true; }
   return d;
 }
@@ -61,10 +64,10 @@ export function families(groups, { label, hint, none, at }) {
     const key = `${label} ${g.name}`, id = `${slug(label)}-${i}`, rows = [...g.table.querySelectorAll('tbody tr')];
     if (at && rows.some(r => r.id === at)) leftOpen.add(key);
     const name = h('button', { type: 'button', class: 'family-name', 'aria-controls': id, on: { click: () => { const open = !el.classList.contains('open'); show(open); leftOpen[open ? 'add' : 'delete'](key); if (!open && el.getBoundingClientRect().top < 0) el.scrollIntoView(); } } },
-      h('span', {}, g.name), h('span', { class: 'count' }, `${rows.length} ${rows.length === 1 ? 'item' : 'itens'}`), icon('down'));
+      h('span', {}, mixed(g.name)), h('span', { class: 'count' }, `${rows.length} ${rows.length === 1 ? 'item' : 'itens'}`), icon('down'));
     const words = h('p', { class: 'family-words en', lang: 'en', 'aria-hidden': 'true' }, g.words.join(', ')), table = h('div', { class: 'tablewrap', id }, g.table);
     const drill = g.drill && h('div', { class: 'row' }, button(g.label, { icon: 'again', on: g.drill }));
-    const el = h('section', { class: 'family' }, h('div', { class: 'family-head' }, h('h2', {}, name), g.mark, h('p', { class: 'family-why' }, g.why), drill), words, table);
+    const el = h('section', { class: 'family' }, h('div', { class: 'family-head' }, h('h2', {}, name), g.mark, h('p', { class: 'family-why' }, mixed(g.why)), drill), words, table);
     function show(open) {
       el.classList.toggle('open', open);
       name.setAttribute('aria-expanded', String(open));

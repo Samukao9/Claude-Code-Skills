@@ -1,6 +1,6 @@
 // The lesson on screen: where the learner is, one activity, the way forward, the detours and the way back.
 import { h, icon, button, textbox, runSign, toast, coarse, bring } from './dom.js';
-import { en, waiting } from './parts.js';
+import { en, mixed, waiting } from './parts.js';
 import { question } from './question.js';
 import { open, role } from './open.js';
 import { say, pair, shadow, readaloud, transcript, info } from './sound.js';
@@ -16,6 +16,7 @@ import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/st
 import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
 import { record, addError, settleError, owe, dropPending, write } from '../core/progress.js';
 import { whereIn, refPages } from '../core/books.js';
+import { unmarked } from '../core/markup.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
 import { loadUnit } from '../data.js';
@@ -237,12 +238,12 @@ function show() {
     },
   };
   const skip = a.keep ? button('Ainda não sei', { on: () => { update(s => a.keep(s, '0', '')); advance(); } }) : button('Pular por enquanto', { kind: 'quiet', on: () => {
-    if (run.kind === 'step') update(s => record(s, { unit: run.unit.id, step: run.step, id: a.id, code: 'k', why: a.label }));
+    if (run.kind === 'step') update(s => record(s, { unit: run.unit.id, step: run.step, id: a.id, code: 'k', why: unmarked(a.label) }));
     toast(run.kind === 'step' ? 'Guardada nas pendências.' : 'Pulada.');
     advance();
   } });
   const body = RENDER[a.kind](a, envOf(a, foot));
-  const title = h('h2', { tabIndex: -1 }, a.label);
+  const title = h('h2', { tabIndex: -1 }, mixed(a.label));
   const arriving = run.kind === 'step' && run.i === 0, first = arriving && run.step === 'grammar';
   stage.replaceChildren(...[
     run.detour && detourStrip(),
@@ -273,7 +274,7 @@ function bookChoice() {
 }
 
 /** "Falsos amigos: Verbos entre pessoas" is a subject and a name. A phone has no room for both in one line. */
-const titled = name => { const [subject, ...rest] = name.split(': '); return rest.length ? [h('span', { class: 'subject' }, subject, h('span', { class: 'colon' }, ': ')), h('span', { class: 'name' }, rest.join(': '))] : h('span', { class: 'name' }, name); };
+const titled = name => { const [subject, ...rest] = name.split(': '); return rest.length ? [h('span', { class: 'subject' }, mixed(subject), h('span', { class: 'colon' }, ': ')), h('span', { class: 'name' }, mixed(rest.join(': ')))] : h('span', { class: 'name' }, mixed(name)); };
 const detourStrip = () => h('div', { class: `detour ${run.i ? 'going' : ''}`.trim() }, run.kind === 'extra' && thumb(), h('p', {}, h('strong', {}, titled(run.kind === 'extra' ? run.name : stepOf(run.step).en)), h('span', { class: 'small' }, 'Desvio da aula. O ponto de retomada está guardado.')),
   h('div', { class: 'row' }, wayBack(), h('button', { type: 'button', class: 'btn', 'aria-label': 'Voltar para a aula', on: { click: resume } }, h('span', { class: 'at-length' }, 'Voltar para a aula'), h('span', { class: 'in-short' }, icon('back'), 'Aula'))));
 
@@ -374,10 +375,10 @@ function drawHead() {
     strip.replaceChildren(scenery(place, { sky: SKY[u.run], seed: u.n + 3 }));
   }
   head.replaceChildren(
-    h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, run.unit.pt)),
+    h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, mixed(run.unit.pt))),
     h('p', { class: 'small muted' }, `Unidade ${u.n} de ${app.index.units.length}, nível ${u.level}.`, books.length > 0 && ` No livro: ${books.map(([b, at]) => `${b.short}, ${whereIn(b, at)} (${whereIn(b, at, p => p).replace(/^\S+ /, '')} do PDF)`).join('; ')}.`),
     h('div', { class: 'unit-tools' }, unitTools()));
-  pocket.replaceChildren(...[run.unit.why && h('div', { class: 'wood' }, h('p', {}, 'Na hora de falar, pergunte'), h('p', {}, run.unit.why.tip)), ...unitTools()].filter(Boolean));
+  pocket.replaceChildren(...[run.unit.why && h('div', { class: 'wood' }, h('p', {}, 'Na hora de falar, pergunte'), h('p', {}, mixed(run.unit.why.tip))), ...unitTools()].filter(Boolean));
   if (!frame.isConnected) return;
   // On a phone the bar at the top belongs to the lesson: the way out, the reasons and the book.
   const [way, name] = run.back ? [run.back, run.back.startsWith('#guia') ? 'Guia' : 'Caderno'] : ['#mapa', 'Mapa'], out = document.getElementById('way-out');
@@ -433,6 +434,6 @@ export function forget() {
   run = null;
   stage?.replaceChildren();
 }
-export const nowDoing = () => (run?.acts[run.i] ? `${stepOf(run.step).en}, ${run.acts[run.i].label}` : '');
+export const nowDoing = () => (run?.acts[run.i] ? `${stepOf(run.step).en}, ${unmarked(run.acts[run.i].label)}` : '');
 /** Something is written on the stage and not answered yet. */
 export const writing = () => !!stage && [...stage.querySelectorAll('input, textarea')].some(x => !x.readOnly && x.type !== 'checkbox' && x.value.trim());

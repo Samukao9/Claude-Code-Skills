@@ -506,7 +506,7 @@ As + a job or a use = really that. "She works as a nurse." "We used the door as 
 As + subject + verb: "as I said", "as you know", "do as you like". In conversation, Americans also say like: "like I said". || Como você sabe = as you know. Nunca "how you know".
 ? {As} you know, I don't dance. || Vem sujeito + verbo. || As you know.
 As usual, as always. And for examples: like or such as. || As usual = como sempre. Such as = tais como.
-? She was late, __ usual. :: as | like | how || Expressão fixa. || as usual.
+? She was late, __ usual. :: as | like | how || Expressão fixa. || *as usual.*
 ? [Diga em inglês] Ele trabalha como motorista. => He works as a driver. || Função: as + a. || He works as a driver.
 
 ~form
@@ -597,7 +597,7 @@ open: Explain snow to somebody who's never seen it, using only like and as. Not 
 
 ~covers
 int 114A | like: parecido com; por exemplo | t1 t5 form w1 w4 x2
-int 114B | as + sujeito e verbo; as usual | t4 t5 form w3 w5
+int 114B | as + sujeito e verbo; *as usual* | t4 t5 form w3 w5
 int 114C | as you know, as I said, do as you like | t4 w3 x3
 int 114D | as a job, as a tool: na função de | t2 t3 form w2 x1
 

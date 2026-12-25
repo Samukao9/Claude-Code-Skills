@@ -46,3 +46,5 @@ export function rich(text) {
 
 /** The same words without the marks, for a reply in fields. */
 export const plain = text => text && spans(text).map(x => x.b ?? x.en ?? x).join('');
+/** A short note with the marks of the pages: only its English stays between asterisks. See `tonguesIn` in markup.js. */
+export const apart = text => text && spans(text).map(x => (x.en ? `*${x.en}*` : (x.b ?? x).replaceAll('*', ''))).join('');

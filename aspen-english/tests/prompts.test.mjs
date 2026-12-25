@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { correctionPrompt, reasonPrompt, readCorrection, judgePrompt, readJudge, bookPrompt, readBook, rolePrompt, chatPrompt, translationPrompt } from '../app/js/core/prompts.js';
+import { correctionPrompt, reasonPrompt, readCorrection, judgePrompt, readJudge, bookPrompt, readBook, rolePrompt, chatPrompt, translationPrompt, readMore } from '../app/js/core/prompts.js';
 
 const learner = { name: '', level: 'B1', about: 'works at a ski shop' };
 const unit = { id: 'g001', level: 'A1', title: 'am, is, are', teach: [{ en: 'Use be for age.' }] };
@@ -77,7 +77,7 @@ test('translation into Portuguese is judged by meaning, not by matching one vers
 });
 
 test('extra practice is only used when every question can really be checked', async () => {
-  const { morePrompt, readMore } = await import('../app/js/core/prompts.js');
+  const { morePrompt } = await import('../app/js/core/prompts.js');
   const p = morePrompt({ unit, errors: [{ mine: 'I have 22 years', fix: "I'm 22" }], learner });
   assert.match(p, /I have 22 years/);
   const good = { instr: 'Diga em inglês', stem: 'Estou com fome.', answers: ["I'm hungry.", 'I am hungry'], hint: 'Fome usa be.', why: 'be + hungry.' };
@@ -114,4 +114,21 @@ test('a side question can come from a page that has no unit, or only the name of
   const named = ask({ id: 'g001', title: unit.title, level: 'A1' });
   assert.ok(named.includes(`"${unit.title}" (A1)`));
   assert.doesNotMatch(named, /Key ideas|undefined/);
+});
+
+test('the English inside a note comes back marked, and the forms come back plain', () => {
+  const c = readCorrection({ ok: false, praise: 'O *since* saiu certo.', corrected: '*I am* here.', natural: '', fixes: [{ mine: 'I *is*', fix: 'I **am**', why: 'Com `I`, o verbo é *am*.', kind: 'error', tag: 'x' }], retry: '' });
+  assert.deepEqual([c.praise, c.corrected, c.errors[0].mine, c.errors[0].fix, c.errors[0].why], ['O *since* saiu certo.', 'I am here.', 'I is', 'I am', 'Com *I*, o verbo é *am*.']);
+  assert.deepEqual(readJudge({ accept: false, why: 'Falta o _to_.', better: '*to go*' }), { accept: false, why: 'Falta o *to*.', better: 'to go' });
+  assert.deepEqual(readBook({ items: [{ n: 1, ok: false, note: 'Olhe o `-s`.' }], unreadable: [] }).items, [{ n: 1, ok: false, note: 'Olhe o *-s*.' }]);
+  const [q] = readMore({ items: [{ instr: 'Reescreva começando com If', stem: 'You go.', answers: ['If you go.'], hint: 'Pense em **if**.', why: 'O *if* abre.' }] });
+  assert.deepEqual([q.hint, q.why], ['Pense em if.', 'O *if* abre.']);
+});
+
+test('the marks of the explanations stay on the page: what goes to Claude has none', () => {
+  const u = { ...unit, why: { core: ['O *be* liga.'] } };
+  const all = [correctionPrompt({ unit: u, task: 'x', text: 'I am.' }), judgePrompt({ q: { k: 'full', instr: 'Reescreva com *if*', stem: 'I am.', answers: ['x'] }, answer: 'y', unit: u }), reasonPrompt({ unit: u, question: 'Por que *am*?', model: 'O *are* não.', text: 'porque sim' }),
+    chatPrompt({ unit: u, step: 'Grammar', activity: 'Reescreva com *if*. I am.', open: true, turns: [['you', 'oi']], learner })[0].content];
+  for (const p of all) for (const x of ['*be*', '*am*', '*are*', '*if*']) assert.ok(!p.includes(x), `${x} in ${p.slice(-400)}`);
+  assert.match(all[1], /Reescreva com if/);
 });

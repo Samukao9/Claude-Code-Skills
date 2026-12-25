@@ -1,6 +1,6 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
 import { h, icon, button, textbox, coarse, bring, take } from './dom.js';
-import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
+import { en, mixed, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
 import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
@@ -13,7 +13,7 @@ import { leaffall } from './art.js';
 
 const PRAISE = ['Certo', 'Isso mesmo', 'Perfeito', 'Boa'];
 const whyOf = a => a.q.why ?? a.why;
-const whyNode = why => why && (typeof why === 'string' ? h('p', {}, why) : h('div', { class: 'whybox' }, en(why.en, 'p'), h('p', { class: 'muted' }, why.pt)));
+const whyNode = why => why && (typeof why === 'string' ? h('p', {}, mixed(why)) : h('div', { class: 'whybox' }, en(why.en, 'p'), h('p', { class: 'muted' }, mixed(why.pt))));
 
 /** How much of the answer is already in the expected sentence, from 0 to 1. */
 function shared(answer, target) {
@@ -36,7 +36,7 @@ export function readingBox({ title, paragraphs }, env) {
 function context(a, env) {
   const c = a.ctx, out = [];
   if (c.idea) {
-    const pt = more('Em português', h('p', { class: 'pt' }, c.idea.pt));
+    const pt = more('Em português', h('p', { class: 'pt' }, mixed(c.idea.pt)));
     const places = (c.idea.from ?? []).map(t => sectionAt(env.books, t)).filter(Boolean);
     out.push(Object.assign(h('div', { class: 'idea' }, en(c.idea.en, 'p'), pt, places.length > 0 && h('div', { class: 'row small' }, h('span', { class: 'muted' }, 'No livro:'), places.map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => env.openBook(x.book, x.page, x.y) } }, x.name)))), { explain: () => { pt.open = true; } }));
   }
@@ -108,7 +108,7 @@ const CONTROL = {
     let stem = clued(q.stem, a);
     if (after !== undefined) stem = [clued(before, a), blank, clued(after, a)];
     else if (ctx.target && q.stem.includes(ctx.target)) { const i = q.stem.indexOf(ctx.target); stem = [q.stem.slice(0, i), h('mark', {}, ctx.target), q.stem.slice(i + ctx.target.length)]; }
-    const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, o))]);
+    const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, q.optLang === 'pt' ? mixed(o) : o))]);
     return {
       el: h('div', { class: 'act' }, h('p', { class: 'stem', lang: 'en' }, stem), h('div', { class: 'options' }, options.map(o => o[1]))),
       auto: true,
@@ -257,7 +257,7 @@ export function question(a, env, { practice = false } = {}) {
     if (at.status === 'open') {
       if (last?.verdict === 'empty') { tell(verdict('', last.left < control.inputs?.length ? (last.left === 1 ? 'Falta uma lacuna.' : `Faltam ${last.left} lacunas.`) : 'Escreva uma resposta antes de conferir.')); return; }
       if (last?.verdict === 'digits') { tell(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
-      if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)), at.hints.some(x => x.masks) && tally())] : [])); return; }
+      if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, mixed(t))), at.hints.some(x => x.masks) && tally())] : [])); return; }
       top.forEach(t => t.explain?.());
       const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target) >= 0.4;
       tell(verdict(last.close ? 'near' : 'miss', last.close ? 'Quase: falta um detalhe' : 'Ainda não',
@@ -290,8 +290,8 @@ export function question(a, env, { practice = false } = {}) {
     try {
       const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit }), { signal: stopper.signal });
       if (asking !== stopper) return;
-      if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better]]));
-      else tell(verdict('miss', 'Ainda não', h('p', {}, j.why), lines().map(hintLine)));
+      if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, mixed(j.why)), j.better && fixList([['Mais natural', j.better]]));
+      else tell(verdict('miss', 'Ainda não', h('p', {}, mixed(j.why)), lines().map(hintLine)));
     } catch (e) { if (asking === stopper) tell(verdict('', explainAi(e))); }
   }
   const solutionWith = values => { let i = 0; return q.stem.map(p => (Array.isArray(p) ? values[i++] : p)).join(''); };

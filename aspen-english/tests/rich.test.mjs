@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { rich, plain } from '../app/js/core/rich.js';
+import { rich, plain, apart } from '../app/js/core/rich.js';
 
 const one = text => { const [b, ...rest] = rich(text); assert.equal(rest.length, 0); assert.equal(b.k, 'p'); return b.of; };
 
@@ -38,4 +38,10 @@ test('an answer that is still arriving shows no half marks', () => {
 test('plain takes the marks out and keeps the words', () => {
   assert.equal(plain("Depois de **since**, use *I've lived*. 5 * 3"), "Depois de since, use I've lived. 5 * 3");
   assert.equal(plain(undefined), undefined);
+});
+
+test('a short note keeps only the marks around its English, the ones the pages draw', () => {
+  assert.equal(apart("Depois de `since`, use _I've lived_: **atenção**."), "Depois de *since*, use *I've lived*: atenção.");
+  assert.equal(apart('*I have 22 years is wrong, 5 * 3'), 'I have 22 years is wrong, 5  3');
+  assert.equal(apart(undefined), undefined);
 });

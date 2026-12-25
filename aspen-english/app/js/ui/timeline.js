@@ -1,6 +1,8 @@
 // A line of time drawn from the marks of the content: -6 is long ago, 0 is now, 6 is far ahead.
 import { h } from './dom.js';
 import { s } from './art.js';
+import { mixed } from './parts.js';
+import { unmarked } from '../core/markup.js';
 
 const at = x => ((x + 6) / 12) * 100;
 const TALL = 64, MID = 34;
@@ -31,8 +33,8 @@ function labels(marks) {
 export function timeline({ cap, items }) {
   const marks = items.filter(m => m.k !== 'now').map((m, i) => ({ ...m, c: i % 3 })), told = marks.filter(m => m.text);
   const up = told.length > 2 ? told.filter((_, i) => i % 2 === 0) : told, down = told.filter(m => !up.includes(m));
-  const say = `Linha do tempo. ${cap}. ${told.map(m => `${m.text}: ${m.k === 'dots' ? 'vezes separadas' : m.b === undefined ? (m.a < 0 ? 'antes de agora' : m.a > 0 ? 'depois de agora' : 'agora') : `de ${m.a < 0 ? 'antes de agora' : 'agora em diante'} até ${m.b < 0 ? 'antes de agora' : m.b > 0 ? 'depois de agora' : 'agora'}`}`).join('; ')}`;
-  return h('figure', { class: 'tl' }, h('figcaption', {}, cap),
+  const say = `Linha do tempo. ${unmarked(cap)}. ${told.map(m => `${m.text}: ${m.k === 'dots' ? 'vezes separadas' : m.b === undefined ? (m.a < 0 ? 'antes de agora' : m.a > 0 ? 'depois de agora' : 'agora') : `de ${m.a < 0 ? 'antes de agora' : 'agora em diante'} até ${m.b < 0 ? 'antes de agora' : m.b > 0 ? 'depois de agora' : 'agora'}`}`).join('; ')}`;
+  return h('figure', { class: 'tl' }, h('figcaption', {}, mixed(cap)),
     h('div', { role: 'img', 'aria-label': say }, labels(up),
       s('svg', { class: 'tl-track', width: '100%', height: TALL }, s('line', { class: 'axis', x1: 0, x2: '100%', y1: MID, y2: MID }), s('line', { class: 'now', x1: '50%', x2: '50%', y1: 10, y2: TALL - 6 }),
         marks.map(m => s('g', { class: `mark c${m.c}` }, DRAW[m.k](m)))),

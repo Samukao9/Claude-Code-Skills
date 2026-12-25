@@ -862,7 +862,7 @@ Aqui as imagens viram expressões prontas, e muitas ainda deixam ver o desenho. 
 Algumas não se explicam mais, e o caminho é aprender o bloco inteiro: on purpose, on fire, in love. Trate cada uma como uma palavra só.
 = in the rain, in the dark, in the sun | o tempo ou a luz envolve a pessoa | Não há under aqui. | We danced {in the rain}. | Dançamos na chuva. | Don't read {in the dark}.
 = in English, in cash, in a hurry, in love | digo o meio, a forma ou o estado | Também in ink, in a good mood, in my opinion. | Say it {in English}. | Diga em inglês. | I'm {in a hurry}, sorry.
-= on TV, on the phone, on the internet | falo de um canal | TV sem the, phone e radio com the. | What's {on TV}? | O que está passando na TV? | She's {on the phone}.
+= on TV, on the phone, on the internet | falo de um canal | *TV* sem the, *phone* e *radio* com the. | What's {on TV}? | O que está passando na TV? | She's {on the phone}.
 = on vacation, on strike, on fire, on purpose | falo de uma situação em curso, ou de propósito | Expressões fechadas. On a trip, com a. | They're {on vacation}. | Eles estão de férias. | You did it {on purpose}!
 = at the age of nine, at sixty miles an hour, at first sight | marco um ponto numa escala | Idade, velocidade, temperatura, preço. | Water boils {at} 212 degrees. | A água ferve a 212 graus Fahrenheit. | He left home {at 17}.
 ? Por que We danced under the rain está errado? || Under diz "abaixo de", como under the table. A chuva não fica em cima: está em volta de você.
@@ -2008,7 +2008,7 @@ open: Tell the story of a frog that's turned into a banker. What happened to it?
 
 ~covers
 int 133A | believe in, specialize in, succeed in | t1 form w1
-int 133B | run into, crash into, divide into, translate into | t2 form w2 w3 usuk
+int 133B | *run into, crash into, divide into, translate into* | t2 form w2 w3 usuk
 int 133C | fill with, provide with, collide with | t3 form w4
 int 133D | happen to, invite to, prefer to | t4 form w5 x1 x3
 int 133E | concentrate on, insist on, spend on | t5 form w6 x2

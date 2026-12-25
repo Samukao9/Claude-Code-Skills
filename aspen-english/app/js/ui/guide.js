@@ -1,6 +1,6 @@
 // The guide: everything the lessons teach, to look up in any order.
 import { h, icon, button, runSign } from './dom.js';
-import { en, hearRow, formTable } from './parts.js';
+import { en, mixed, hearRow, formTable } from './parts.js';
 import { page, part, later, fold, reach, choice, unitLink } from './page.js';
 import { finder } from './finder.js';
 import { rootView, formed, lit, helperLinks } from './root.js';
@@ -18,18 +18,18 @@ import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
 import { sectionAt, printed, chapterName } from '../core/books.js';
 import { causeDrill, wordDrill } from '../core/drills.js';
 import { fromItem, buildStep } from '../core/steps.js';
-import { bare } from '../core/markup.js';
+import { bare, capital } from '../core/markup.js';
 import { stepStatus } from '../core/session.js';
 import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
 const PARTS = {
   gramatica: ['Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
-  auxiliares: ['Verbos auxiliares', 'Be, do, have, will, can e o to: o trabalho de cada um', helpersPart],
+  auxiliares: ['Verbos auxiliares', '*Be, do, have, will, can* e o *to*: o trabalho de cada um', helpersPart],
   tempos: ['Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
   verbos: ['Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
   listas: ['Listas', 'Falsos amigos, frases prontas, preposições, números e outras', listsPart],
   sons: ['Sons', 'Onde fica a língua, e por que confundimos', soundsPart],
-  lugares: ['Lugares e caminhos', 'In, on, at e os outros, desenhados', placesPart],
+  lugares: ['Lugares e caminhos', '*In, on, at* e os outros, desenhados', placesPart],
   conversas: ['Conversas', 'Todas as simulações do curso', talksPart],
   livre: ['Prática livre', 'Converse sobre o que quiser e corrija textos seus', freePart],
   palavras: ['Palavras', 'O vocabulário inteiro, para treinar', wordsPart],
@@ -45,7 +45,7 @@ export function guideScreen(app, actions, [name, ...rest]) {
 /** A signpost where the ways part. */
 function index() {
   return page({ title: 'Guia', lead: 'Para consultar quando a dúvida aparece, fora da ordem da aula.', seed: 12 }, finder(),
-    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(PARTS).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, about)))))))));
+    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(PARTS).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, mixed(about))))))))));
 }
 
 /* Grammar */
@@ -54,7 +54,7 @@ function grammarPart(app, actions, [id, spot]) {
   if (Object.hasOwn(app.index.byId, id ?? '')) return rootPage(app, actions, id, spot);
   return page({ title: 'Gramática com o porquê', lead: 'Cada assunto junta as unidades do A1 ao C2, da ideia mais simples ao detalhe mais fino.', back: HOME, seed: 21 },
     finder({ kinds: ['unit', 'ask', 'use'], label: 'Buscar uma dúvida de gramática', hint: 'Por exemplo: por que are', tries: ['por que', 'desde', 'would', 'ainda', 'the'] }),
-    h('div', { class: 'groves' }, app.index.topics.map(t => fold([t.pt, h('small', { class: 'muted' }, t.about)], String(t.units.length), () => [h('ul', { class: 'units ways' }, t.units.map(u => unitLink(app, u))), h('div', { class: 'row' }, button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, t.pt, t.units) }), h('a', { class: 'btn', href: `#guia/sondagem/${t.key}` }, icon('probe'), 'Sondar este assunto'))]))));
+    h('div', { class: 'groves' }, app.index.topics.map(t => fold([t.pt, h('small', { class: 'muted' }, mixed(t.about))], String(t.units.length), () => [h('ul', { class: 'units ways' }, t.units.map(u => unitLink(app, u))), h('div', { class: 'row' }, button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, t.pt, t.units) }), h('a', { class: 'btn', href: `#guia/sondagem/${t.key}` }, icon('probe'), 'Sondar este assunto'))]))));
 }
 
 const drillCauses = (app, actions, name, ids) => actions.practise(`Porquês: ${name}`, async round => causeDrill(await Promise.all(ids.map(loadUnit)), app.store.get().mem, round));
@@ -63,11 +63,11 @@ const drillCauses = (app, actions, name, ids) => actions.practise(`Porquês: ${n
 function rootPage(app, actions, id, spot) {
   const u = app.index.byId[id];
   const where = () => ({ unit: { ...u, refs: u.refs }, step: 'Grammar', activity: `Reading in the guide why "${u.title}" works the way it does.`, open: false, learner: app.learner });
-  return page({ title: u.title, lead: `${u.pt[0].toUpperCase()}${u.pt.slice(1)}. ${nameOf(u)}, nível ${u.level}.`, back: ['#guia/gramatica', 'Gramática'], seed: u.n + 3 },
+  return page({ title: u.title, lead: `${capital(u.pt)}. ${nameOf(u)}, nível ${u.level}.`, back: ['#guia/gramatica', 'Gramática'], seed: u.n + 3 },
     h('div', { class: 'row' }, button('Estudar esta unidade', { icon: 'lesson', kind: 'main', on: () => actions.study(id) }), button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, u.title, [id]) }), button('Perguntar', { icon: 'chat', on: () => openChat(where) })),
     later(() => loadUnit(id), unit => {
       const topic = app.index.topics.find(t => t.units.includes(id)), why = unit.why && rootView(unit.why, { links: helperLinks(app.index.helpers, id) });
-      const shelf = (unit.covers ?? []).map(c => h('li', {}, h('span', {}, c.pt), h('span', { class: 'row' }, c.at.map(at => sectionAt(app.books, at)).filter(Boolean).map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, x.book, x.page, x.y) } }, x.name)))));
+      const shelf = (unit.covers ?? []).map(c => h('li', {}, h('span', {}, mixed(c.pt)), h('span', { class: 'row' }, c.at.map(at => sectionAt(app.books, at)).filter(Boolean).map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, x.book, x.page, x.y) } }, x.name)))));
       if (why && spot) requestAnimationFrame(() => {
         const [, k, i] = /^([pu])(\d+)$/.exec(spot) ?? [], el = k && why.querySelectorAll(k === 'p' ? '.ask' : '.branches > li')[i];
         if (k === 'p' && el) el.open = true;
@@ -75,7 +75,7 @@ function rootPage(app, actions, id, spot) {
       });
       return [why,
         unit.form.length > 1 && part('A forma', formTable(unit.form[0], unit.form.slice(1), c => [{ lang: 'en' }, lit(c)])),
-        unit.watch.length > 0 && part('Tropeços comuns', h('ul', { class: 'errs' }, unit.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, x.why))))),
+        unit.watch.length > 0 && part('Tropeços comuns', h('ul', { class: 'errs' }, unit.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, mixed(x.why)))))),
         unit.usuk && part('Americano e britânico', en(unit.usuk, 'p')),
         shelf.length > 0 && part('Nos livros', h('ul', { class: 'shelf-rows' }, shelf)),
         topic && part(`Do mesmo assunto: ${topic.pt.toLowerCase()}`, h('ul', { class: 'units ways' }, topic.units.filter(x => x !== id).map(x => unitLink(app, x)))),
@@ -89,7 +89,7 @@ const MOVES = new Set(['into', 'out of', 'onto', 'off', 'through', 'across', 'al
 function placesPart(app, actions, [name]) {
   const card = p => h('li', { class: 'place-card', id: `lugar-${p.w.replaceAll(' ', '-')}` }, place(p.w), h('div', {}, h('h3', { class: 'en', lang: 'en' }, p.w), h('p', { class: 'muted small' }, p.pt)), h('div', { class: 'ex' }, hearRow(bare(p.ex)), h('div', {}, formed(p.ex), h('p', { class: 'muted small' }, p.tr))));
   return page({ title: 'Lugares e caminhos', lead: 'A bola dourada é aquilo de que a frase fala.', back: HOME, seed: 31 },
-    h('p', {}, 'O português resolve quase tudo com "em". O inglês pergunta que imagem está na cabeça de quem fala: um espaço que envolve (in), uma superfície que encosta (on) ou só um ponto no mapa (at). ', h('a', { href: '#guia/gramatica/g099' }, 'Ver o porquê completo'), '.'),
+    h('p', {}, mixed('O português resolve quase tudo com "em". O inglês pergunta que imagem está na cabeça de quem fala: um espaço que envolve (*in*), uma superfície que encosta (*on*) ou só um ponto no mapa (*at*). '), h('a', { href: '#guia/gramatica/g099' }, 'Ver o porquê completo'), '.'),
     later(loadGuide, ({ places }) => {
       const all = places.filter(p => PLACES.includes(p.w)), of = keep => h('ul', { class: 'place-cards' }, all.filter(p => MOVES.has(p.w) === keep).map(card));
       if (name) requestAnimationFrame(() => reach(document.getElementById(`lugar-${name.replaceAll(' ', '-')}`)));
@@ -141,14 +141,14 @@ function booksPart(app, actions, [key]) {
     const link = (at, page, y, name) => h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, k, page, y) } }, name);
     const facts = [b.chapters ? `${b.chapters} capítulos e o apêndice` : `${Object.keys(b.units).length} unidades`, b.charts ? `${b.charts.length} quadros` : `${Object.values(b.units).reduce((n, u) => n + u.s.length, 0)} seções de explicação`, `${exercises} exercícios`, b.extra?.length && `${b.extra.length} exercícios adicionais`, b.appendix?.length && `${b.appendix.length} apêndices`].filter(Boolean);
     const rows = b.charts
-      ? Object.entries(Object.groupBy(b.charts, c => c[0].split('-')[0])).map(([c, charts]) => fold(chapterName(b, /^\d+$/.test(c) ? +c : 99) + (/^\d+$/.test(c) ? '' : `, unidade ${c}`), `${charts.length} quadros`, () => h('ul', { class: 'shelf-rows' }, charts.map(([id, p, y]) => { const t = topics[id]; return h('li', {}, link(id, p, y, `Quadro ${id}`), t && h('a', { href: `#guia/gramatica/${t.u}` }, t.t)); }))))
+      ? Object.entries(Object.groupBy(b.charts, c => c[0].split('-')[0])).map(([c, charts]) => fold(chapterName(b, /^\d+$/.test(c) ? +c : 99) + (/^\d+$/.test(c) ? '' : `, unidade ${c}`), `${charts.length} quadros`, () => h('ul', { class: 'shelf-rows' }, charts.map(([id, p, y]) => { const t = topics[id]; return h('li', {}, link(id, p, y, `Quadro ${id}`), t && h('a', { href: `#guia/gramatica/${t.u}` }, mixed(t.t))); }))))
       : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map(i => Object.entries(b.units).slice(i * 10, i * 10 + 10)).filter(x => x.length).map(list => fold(`Unidades ${list[0][0]} a ${list.at(-1)[0]}`, '', () => h('ul', { class: 'shelf-rows' }, list.flatMap(([n, u]) => {
         const owner = mine.find(x => x.refs.some(r => r.book === k && r.unit === +n));
-        return u.s.map((y, i) => { const id = `${n}${String.fromCharCode(65 + i)}`, t = topics[id]; return h('li', {}, link(id, u.p[0], y, id), h('a', { href: `#guia/gramatica/${t?.u ?? owner?.id}` }, t ? t.t : en(owner?.title ?? ''))); });
+        return u.s.map((y, i) => { const id = `${n}${String.fromCharCode(65 + i)}`, t = topics[id]; return h('li', {}, link(id, u.p[0], y, id), h('a', { href: `#guia/gramatica/${t?.u ?? owner?.id}` }, t ? mixed(t.t) : en(owner?.title ?? ''))); });
       }))));
     const extras = [...(b.appendix ?? []).map(a => [a.name, a.pages[0], a.after[0]]), ...(b.extra ?? []).map(e => [`Exercício adicional ${e.n}`, e.crop[0][0], e.after])];
     box.replaceChildren(h('p', {}, h('strong', {}, b.name), `, de ${b.by}. ${facts.join(', ')}. `, h('span', { class: 'muted' }, isOpen(k) ? 'Aberto neste aparelho: toque em uma seção para ver a página.' : 'Toque em uma seção e abra o seu PDF para ver a página.')),
-      h('div', { class: 'groves' }, rows, b.study && fold('Guia de estudo', `${b.study.length} assuntos`, () => h('ul', { class: 'shelf-rows' }, b.study.map(x => h('li', {}, link('', x.page, x.y, x.name), h('span', {}, x.of.map((key, i) => [i > 0 && ', ', h('a', { href: `#guia/sondagem/${key}` }, `Sondagem: ${app.index.topics.find(t => t.key === key).pt}`)])))))), extras.length > 0 && fold('Apêndices e exercícios adicionais', String(extras.length), () => h('ul', { class: 'shelf-rows' }, extras.map(([name, p, after]) => h('li', {}, link('', p, 0, name), h('span', { class: 'muted small' }, `página ${printed(b, p)}, depois da unidade ${after}`)))))));
+      h('div', { class: 'groves' }, rows, b.study && fold('Guia de estudo', `${b.study.length} assuntos`, () => h('ul', { class: 'shelf-rows' }, b.study.map(x => h('li', {}, link('', x.page, x.y, x.name), h('span', {}, x.of.map((key, i) => [i > 0 && ', ', h('a', { href: `#guia/sondagem/${key}` }, mixed(`Sondagem: ${app.index.topics.find(t => t.key === key).pt}`))])))))), extras.length > 0 && fold('Apêndices e exercícios adicionais', String(extras.length), () => h('ul', { class: 'shelf-rows' }, extras.map(([name, p, after]) => h('li', {}, link('', p, 0, name), h('span', { class: 'muted small' }, `página ${printed(b, p)}, depois da unidade ${after}`)))))));
   };
   return page({ title: 'Os quatro livros', lead: 'O que cada seção ensina e em qual unidade do curso ela entra.', back: HOME, seed: 61 },
     later(loadShelf, shelf => { draw(shelf); return [choice('Livro', Object.entries(app.books).map(([k, b]) => [k, b.short]), shelfBook, k => { shelfBook = k; draw(shelf); }), box]; }));

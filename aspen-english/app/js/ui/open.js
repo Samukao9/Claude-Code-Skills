@@ -1,6 +1,6 @@
 // Free production: writing, speaking freely, translating into Portuguese and role play.
 import { h, button, textbox, coarse, toast, copyText, bring, take } from './dom.js';
-import { en, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
+import { en, mixed, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
 import { readingBox } from './question.js';
 import { tokens } from '../core/check.js';
 import { correctionPrompt, readCorrection, translationPrompt, reasonPrompt, readJudge, rolePrompt } from '../core/prompts.js';
@@ -88,7 +88,7 @@ export function open(a, env) {
   const tools = h('div', { class: 'row' }, ...(a.voiceFirst && pen.mic ? [pen.mic, main] : [main, pen.mic]).filter(Boolean));
   const body = h('div', { class: 'act' },
     a.ctx.text && more('Ver o texto', readingBox(a.ctx.text, env)),
-    a.reason || a.promptLang === 'pt' ? h('p', { class: 'stem pt' }, a.prompt) : en(a.prompt, 'p', 'stem'),
+    a.reason || a.promptLang === 'pt' ? h('p', { class: 'stem pt' }, mixed(a.prompt)) : en(a.prompt, 'p', 'stem'),
     a.reason && h('p', { class: 'muted small' }, 'Responda em português ou em inglês, como se explicasse a um amigo. Depois você compara.'),
     a.checks.length > 0 && h('ul', { class: 'aim', 'aria-label': 'O que uma boa resposta tem' }, a.checks.map(c => h('li', {}, c))),
     a.voiceFirst && pen.mic && h('p', { class: 'muted small' }, 'Fale primeiro, sem planejar demais. Se preferir, escreva.'),
@@ -153,7 +153,7 @@ export function open(a, env) {
       env.extra(left.length === 0 ? '1' : left.length < c.errors.length ? '2' : '0');
       bring(answer);
       answer.replaceChildren(left.length === 0 ? verdict('right', 'Todos os pontos foram resolvidos')
-        : verdict('near', `Olhe de novo para ${left.length === 1 ? 'este trecho' : 'estes trechos'}`, h('ul', { class: 'lines-why' }, left.map(e => h('li', {}, en(e.mine), h('p', { class: 'muted' }, e.why)))),
+        : verdict('near', `Olhe de novo para ${left.length === 1 ? 'este trecho' : 'estes trechos'}`, h('ul', { class: 'lines-why' }, left.map(e => h('li', {}, en(e.mine), h('p', { class: 'muted' }, mixed(e.why))))),
           h('div', { class: 'row' }, button('Escrevi de outro jeito: conferir', { on: () => correct(env, answer, { task: a.prompt, text: p.text(), checks: a.checks }, again => answer.replaceChildren(correctionCard(again, p.text()))) }))));
     }
     const hide = button('Reescrever sem olhar', { icon: 'again', kind: 'main', on: () => { card.hidden = true; box.replaceChildren(h('h3', {}, 'Reescreva os trechos difíceis'), p.field, h('div', { class: 'row' }, button('Conferir a reescrita', { kind: 'main', on: go }), look), answer); p.field.fit(); bring(box); if (!coarse()) take(p.field); } });
@@ -162,15 +162,15 @@ export function open(a, env) {
   }
 
   async function compare(text) {
-    const model = fixList([[cmp.model, a.model, true]]);
-    const self = () => tell(verdict('', cmp.title, fixList([[cmp.mine, text, true], [cmp.model, a.model, true]]), h('p', {}, cmp.note),
+    const model = fixList([[cmp.model, mixed(a.model), true]]);
+    const self = () => tell(verdict('', cmp.title, fixList([[cmp.mine, text, true], [cmp.model, mixed(a.model), true]]), h('p', {}, cmp.note),
       h('div', { class: 'row' }, button(cmp.ok, { kind: 'main', on: () => selfDone('s') }), button(cmp.off, { on: () => selfDone('n') }))));
     if (!aiReady()) { self(); return; }
     const stopper = env.stopper();
     tell(waiting(cmp.wait, () => stopper.abort()));
     try {
       const j = await askFor(readJudge, cmp.prompt(a, env.unit, text), { signal: stopper.signal });
-      out.replaceChildren(verdict(j.accept ? 'right' : 'miss', j.accept ? cmp.yes : cmp.no, j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better, true]]), model));
+      out.replaceChildren(verdict(j.accept ? 'right' : 'miss', j.accept ? cmp.yes : cmp.no, j.why && h('p', {}, mixed(j.why)), j.better && fixList([['Mais natural', j.better, true]]), model));
       finish(j.accept ? '1' : '0');
     } catch (e) { if (e?.code !== 'cancelled') toast(explainAi(e)); self(); }
   }

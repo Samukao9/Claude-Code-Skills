@@ -1,12 +1,12 @@
 // Be, do, have, to and the modals: what each one does, why the sentence needs it, and a bench to try them on.
 import { h, icon, button, slideTo } from './dom.js';
-import { en, hearRow, noVoice, silent, formTable } from './parts.js';
+import { en, mixed, hearRow, noVoice, silent, formTable } from './parts.js';
 import { page, part, later, reach, unitLink } from './page.js';
 import { rootView, formed, lit } from './root.js';
 import { lift } from './lift.js';
 import { benchDrill } from '../core/helpers.js';
 import { helperDrill } from '../core/drills.js';
-import { bare } from '../core/markup.js';
+import { bare, capital } from '../core/markup.js';
 import { loadHelpers, isWord } from '../data.js';
 
 /** Lists of the course that go on from the page of a word. */
@@ -40,10 +40,10 @@ function doorPage(app, actions, spot) {
       goTo(why, spot);
       return [
         h('div', { class: 'row' }, onBench(app, actions, 'Auxiliares: a bancada'), onPages(app, actions, 'Treinar todas as palavras', 'Auxiliares: todas', words)),
-        part('Uma página para cada palavra', h('ul', { class: 'helper-words' }, words.map(w => h('li', {}, h('a', { href: `#guia/auxiliares/${w.key}` }, en(w.name, 'b'), h('span', {}, others(w) && h('span', { class: 'en muted', lang: 'en' }, others(w)), h('span', {}, w.job)), icon('next')))))),
+        part('Uma página para cada palavra', h('ul', { class: 'helper-words' }, words.map(w => h('li', {}, h('a', { href: `#guia/auxiliares/${w.key}` }, en(w.name, 'b'), h('span', {}, others(w) && h('span', { class: 'en muted', lang: 'en' }, others(w)), h('span', {}, mixed(w.job))), icon('next')))))),
         part('Por que o inglês precisa deles', why),
         part('Os quatro pares', h('p', { class: 'measure' }, 'O segundo de cada par nasceu como passado do primeiro. O passado, em inglês, também serve para dar um passo atrás: longe de agora, longe da realidade ou longe de quem ouve.'),
-          h('ul', { class: 'pairs' }, door.pairs.map(p => h('li', {}, h('div', { class: 'pair-ex' }, p.ex.map((x, i) => h('div', { class: i ? 'far-one' : 'near-one' }, en(i ? p.b : p.a, 'b'), h('div', { class: 'ex' }, hearRow(bare(x)), formed(x))))), h('p', {}, p.why))))),
+          h('ul', { class: 'pairs' }, door.pairs.map(p => h('li', {}, h('div', { class: 'pair-ex' }, p.ex.map((x, i) => h('div', { class: i ? 'far-one' : 'near-one' }, en(i ? p.b : p.a, 'b'), h('div', { class: 'ex' }, hearRow(bare(x)), formed(x))))), h('p', {}, mixed(p.why)))))),
         part('A mesma ideia nas duas línguas', h('p', { class: 'measure' }, 'O português guarda no fim do verbo o que o inglês põe na frente dele. Toque em uma linha para ver a frase na bancada.'),
           h('ul', { class: 'bridge' }, door.bridge.map(x => h('li', {}, h('button', { type: 'button', on: { click: () => try_(x.key) } }, h('span', { class: 'pt' }, lit(x.pt)), h('span', { class: 'en', lang: 'en' }, lit(x.en))))))),
       ];
@@ -58,17 +58,17 @@ const cell = text => [inEnglish(text) ? { lang: 'en' } : { class: 'pt' }, lit(te
 function wordPage(app, actions, key, spot) {
   const bench = lift({ page: key }), all = app.index.helpers, n = all.findIndex(x => x.key === key), { name, job, forms, pt } = all[n];
   const step = (x, i, cls) => x && h('a', { class: `btn ${cls}`, href: `#guia/auxiliares/${x.key}` }, i < 0 && icon('back'), en(x.name), i > 0 && icon('next'));
-  return page({ title: en(name), lead: job, back: ['#guia/auxiliares', app.index.door.title], sky: false }, h('div', { class: 'helper-who' }, h('p', { class: 'en forms-of', lang: 'en' }, forms.map(f => h('span', {}, f))), h('p', { class: 'muted' }, `Em português: ${pt}.`)), bench, later(loadHelpers, ({ words }) => {
+  return page({ title: en(name), lead: job, back: ['#guia/auxiliares', app.index.door.title], sky: false }, h('div', { class: 'helper-who' }, h('p', { class: 'en forms-of', lang: 'en' }, forms.map(f => h('span', {}, f))), h('p', { class: 'muted' }, mixed(`Em português: ${pt}.`))), bench, later(loadHelpers, ({ words }) => {
     const w = words[n], why = rootView(w.why), lists = (MORE[key] ?? []).map(k => app.index.lists.find(l => l.key === k)).filter(Boolean);
     goTo(why, spot);
     return [
       h('div', { class: 'row' }, onPages(app, actions, 'Treinar esta palavra', `Auxiliares: ${name}`, [w], 'main'), onBench(app, actions, `Bancada: ${name}`, key)),
       part('Quando usar, e por quê', why),
       part('As formas', formTable(w.form[0], w.form.slice(1), cell)),
-      part('Como soa na fala', noVoice() && silent('Leia o som escrito e tente em voz alta.'), h('ul', { class: 'weak' }, w.weak.map(x => h('li', {}, h('div', { class: 'ex' }, hearRow(bare(x.ex)), h('div', {}, h('p', {}, en(x.w, 'b'), ' ', h('span', { class: 'ipa' }, `/${x.ipa}/`)), formed(x.ex), h('p', { class: 'muted small' }, `${x.when[0].toUpperCase()}${x.when.slice(1)}.`))))))),
-      part('Tropeços comuns', h('ul', { class: 'errs' }, w.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, x.why))))),
-      w.usuk && part('Americano e britânico', h('p', { class: 'measure' }, w.usuk)),
-      lists.length > 0 && part('Listas que continuam o assunto', h('div', { class: 'row' }, lists.map(l => h('a', { class: 'btn', href: `#guia/listas/${l.key}` }, icon('list'), l.name)))),
+      part('Como soa na fala', noVoice() && silent('Leia o som escrito e tente em voz alta.'), h('ul', { class: 'weak' }, w.weak.map(x => h('li', {}, h('div', { class: 'ex' }, hearRow(bare(x.ex)), h('div', {}, h('p', {}, en(x.w, 'b'), ' ', h('span', { class: 'ipa' }, `/${x.ipa}/`)), formed(x.ex), h('p', { class: 'muted small' }, mixed(`${capital(x.when)}.`)))))))),
+      part('Tropeços comuns', h('ul', { class: 'errs' }, w.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, mixed(x.why)))))),
+      w.usuk && part('Americano e britânico', h('p', { class: 'measure' }, mixed(w.usuk))),
+      lists.length > 0 && part('Listas que continuam o assunto', h('div', { class: 'row' }, lists.map(l => h('a', { class: 'btn', href: `#guia/listas/${l.key}` }, icon('list'), mixed(l.name))))),
       part('Nas unidades', h('ul', { class: 'units ways' }, w.units.map(id => unitLink(app, id)))),
       h('nav', { class: 'row helper-steps', 'aria-label': 'Outras palavras' }, step(all[n - 1], -1, ''), step(all[n + 1], 1, 'on')),
     ];

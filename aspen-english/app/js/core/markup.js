@@ -22,3 +22,10 @@ export const unclued = s => s.replace(/\s*\([^()]*\)/g, '').trim();
 export const cluesIn = s => s.split(/\(([^()]*)\)/).map((p, i) => (i % 2 ? [p] : p)).filter(p => p !== '');
 /** The language of a clue: a list can say that its clues are in Portuguese, and a choice between English words stays in English. */
 export const tongueOf = (clue, lang) => (lang === 'pt' && !clue.includes(' / ') ? 'pt-BR' : null);
+
+/** English set apart inside Portuguese, with the marks that the build writes: "O *be* some." -> ["O ", ["be"], " some."] */
+export const tonguesIn = s => s.split(/\*([^*]+)\*/).map((p, i) => (i % 2 ? [p] : p)).filter(p => p !== '');
+/** The same text without the marks, for what is copied, compared or sent to Claude. */
+export const unmarked = s => s.replace(/\*([^*]+)\*/g, '$1');
+/** With a capital at the beginning, whether the text begins with a mark or not. */
+export const capital = s => s.replace(/^\*?\p{Ll}/u, c => c.toUpperCase());

@@ -9,6 +9,7 @@ import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from '
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
 import { parseFree, freeWords } from './free.mjs';
+import { parseTongues, marker, setApart } from './tongue.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
 import { toEntry } from '../app/js/core/phonetics.js';
 import { bare, unclued } from '../app/js/core/markup.js';
@@ -94,6 +95,18 @@ errors.push(...owned.errors);
 if (owned.loose.length) errors.push(`${owned.loose.length} sections of the books taught in no activity: ${owned.loose.join(', ')}`);
 if (noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(' ')}`);
 
+// The English inside the explanations in Portuguese. A word is English when the course says it in English, or when only the English dictionary has it
+// and no translation of the course uses it.
+const { errors: e6, ...tongues } = parseTongues(read('tongues.txt'));
+errors.push(...e6);
+const portuguese = new Set(units.flatMap(u => [...u.say.map(s => s.pt), ...(u.why?.uses ?? []).map(x => x.pt), ...u.words.map(w => w.pt)]).flatMap(s => s?.toLowerCase().match(/\p{L}+(?:-\p{L}+)*/gu) ?? []));
+const isEnglish = w => !!pron[w] || (w in dictionary && !portuguese.has(w));
+const told = setApart(marker({ isEnglish, ...tongues }));
+// A mark written by hand is only for a text that the pages draw with it.
+const plainly = setApart(s => s.replace(/\*([^*]+)\*/g, '$1'));
+const everything = f => ({ units: units.map(f.unit), segments: segments.map(f.segment), verbs: verbs.map(f.family), tenses: Object.fromEntries(Object.entries(tenses).map(([k, t]) => [k, f.tense(t)])), topics: topics.map(f.topic), lists: lists.map(f.list), sounds: Object.fromEntries(Object.entries(sounds).map(([k, s]) => [k, f.sound(s)])), door: helpers.door && f.helper(helpers.door), helpers: helpers.words.map(f.helper) });
+for (const stray of JSON.stringify([everything(plainly), places, free]).match(/"[^"]*\*[^"]*"/g) ?? []) errors.push(`an asterisk where the page does not draw it, or without its pair: ${stray.slice(0, 120)}`);
+
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
   console.error(errors.slice(0, 80).join('\n'));
@@ -101,37 +114,39 @@ if (errors.length) {
   process.exit(1);
 }
 
+/** What the pages show, with the English marked. */
+const set = everything(told);
 const rows = list => `[\n${list.map(x => JSON.stringify(x)).join(',\n')}\n]\n`;
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'units'), { recursive: true });
 const write = (f, text) => fs.writeFileSync(path.join(out, f), text);
-for (const s of segments) write(`units/${s.key}.json`, rows(units.filter(u => u.segment === s.key).map(({ at, run, segment, ...u }) => u)));
+for (const s of segments) write(`units/${s.key}.json`, rows(set.units.filter(u => u.segment === s.key).map(({ at, run, segment, ...u }) => u)));
 write('index.json', rows([
-  ...segments.map(s => ({ type: 'segment', ...s })),
-  ...units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
-  ...shelves.flatMap(s => s.lists.map(k => lists.find(l => l.key === k)).map(l => ({ type: 'list', shelf: s.name, key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length }))),
-  ...topics.map(t => ({ type: 'topic', ...t })),
-  { type: 'door', title: helpers.door.title, about: helpers.door.about },
-  ...helpers.words.map(w => ({ type: 'helper', key: w.key, name: w.name, job: w.job, pt: w.pt, forms: [...w.forms, ...w.short], units: w.units })),
+  ...set.segments.map(s => ({ type: 'segment', ...s })),
+  ...set.units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
+  ...shelves.flatMap(s => s.lists.map(k => set.lists.find(l => l.key === k)).map(l => ({ type: 'list', shelf: s.name, key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length }))),
+  ...set.topics.map(t => ({ type: 'topic', ...t })),
+  { type: 'door', title: set.door.title, about: set.door.about },
+  ...set.helpers.map(w => ({ type: 'helper', key: w.key, name: w.name, job: w.job, pt: w.pt, forms: [...w.forms, ...w.short], units: w.units })),
 ]));
 write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}:${JSON.stringify(pron[w])}`).join(',\n')}\n}\n`);
-write('sounds.json', rows(Object.values(sounds)));
+write('sounds.json', rows(Object.values(set.sounds)));
 fs.mkdirSync(path.join(out, 'lists'));
-for (const l of lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
-write('guide.json', `${JSON.stringify({ verbs, places, tenses })}\n`);
-write('helpers.json', `${JSON.stringify({ door: helpers.door, words: helpers.words })}\n`);
+for (const l of set.lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
+write('guide.json', `${JSON.stringify({ verbs: set.verbs, places, tenses: set.tenses })}\n`);
+write('helpers.json', `${JSON.stringify({ door: set.door, words: set.helpers })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
 write('free.json', `${JSON.stringify({ scenes: free.scenes, partners: free.partners })}\n`);
-write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
+write('shelf.json', rows(set.units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
 write('find.json', rows([
-  ...units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
-  ...helperRows(helpers),
-  ...units.flatMap(u => (u.why?.asks ?? []).map((a, i) => ({ k: 'ask', at: u.id, i, t: a.q }))),
-  ...units.flatMap(u => (u.why?.uses ?? []).map((x, i) => ({ k: 'use', at: u.id, i, t: x.form, s: x.when }))),
+  ...set.units.map(u => ({ k: 'unit', at: u.id, t: u.title, s: u.pt })),
+  ...helperRows({ door: set.door, words: set.helpers }),
+  ...set.units.flatMap(u => (u.why?.asks ?? []).map((a, i) => ({ k: 'ask', at: u.id, i, t: a.q }))),
+  ...set.units.flatMap(u => (u.why?.uses ?? []).map((x, i) => ({ k: 'use', at: u.id, i, t: x.form, s: x.when }))),
   ...units.flatMap(u => u.words.map(w => ({ k: 'word', at: u.id, t: w.w, s: w.pt }))),
   ...verbs.flatMap(g => g.verbs.map(v => ({ k: 'verb', at: v.b, t: `${v.b}, ${v.p}, ${v.pp}`, s: v.pt }))),
-  ...Object.entries(tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
-  ...Object.values(sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
+  ...Object.entries(set.tenses).map(([k, t]) => ({ k: 'tense', at: k, t: k.replaceAll('-', ' '), s: `${t.pt}: ${t.when}` })),
+  ...Object.values(set.sounds).map(x => ({ k: 'sound', at: x.id, t: x.name })),
   ...places.map(x => ({ k: 'place', at: x.w, t: x.w, s: x.pt })),
   ...lists.flatMap(l => itemsOf(l).map(x => ({ k: 'list', at: l.key, t: bare(x.en), s: x.pt }))),
   ...free.scenes.map(x => ({ k: 'free', at: x.key, t: x.name, s: x.about })),

@@ -106,7 +106,7 @@ ess 1B, bas 1B | afirmativa, negativa e contrações; idade, clima e horas; inte
 ess 1C, bas 1C | that's, there's, here's | t5
 
 ~why
-Be é o verbo que liga uma pessoa ou coisa a uma informação sobre ela: quem é, como está, onde está, quantos anos tem. Funciona como um sinal de igual: Rafael = cold, I = from Recife. Por isso um verbo só cobre o que o português divide entre "ser" e "estar". O inglês não marca se a informação é permanente ou passageira; quem mostra isso é o resto da frase.
+Be é o verbo que liga uma pessoa ou coisa a uma informação sobre ela: quem é, como está, onde está, quantos anos tem. Funciona como um sinal de igual: *Rafael = cold, I = from Recife*. Por isso um verbo só cobre o que o português divide entre "ser" e "estar". O inglês não marca se a informação é permanente ou passageira; quem mostra isso é o resto da frase.
 
 Já a escolha entre am, is e are não muda o sentido. Ela depende só do sujeito, como "sou", "é" e "são". Os outros verbos do inglês perderam quase todas essas terminações com o tempo. O be, de tanto ser usado, guardou as dele.
 = am | o sujeito é I | Am existe só para I. Nenhuma outra palavra pede am, então ver I já resolve a escolha. | {I'm} ready. | Estou pronto. | {I'm} from Recife, and this is my first winter.
@@ -346,7 +346,7 @@ draw: está nevando enquanto eu falo :: wave -3 3 it's snowing ; now
 = I'm working, she's working | a ação está no meio neste momento | O be sozinho só descreve (she's tired) e o -ing sozinho só dá nome à ação (working). A soma dos dois diz "no meio disso, agora". | Tyler {is fixing} a binding. | O Tyler está consertando uma fixação. | The phone {is ringing}!
 = I'm not working, it isn't snowing | digo que a ação não está acontecendo | O not entra depois do be, que é a peça gramatical da dupla. O -ing fica intacto. | It {isn't snowing} anymore. | Não está mais nevando. | {I'm not working} today.
 = I'm reading a book this week | a ação ocupa estes dias, mesmo que eu não a faça neste segundo | O agora do inglês é elástico. O livro começou e não acabou, então a ação está aberta, ainda que ele esteja na mochila. | {I'm reading} a great book this week. | Estou lendo um ótimo livro esta semana. | Lucia {is learning} to snowboard.
-= running, writing, lying | escrevo o -ing depois de run, write ou lie | A escrita protege o som. O n dobrado de running mantém a vogal curta. O e mudo de write já fez o trabalho dele e sai. Em lie, o ie vira y para não juntar três vogais. | She's {running} to the lift. | Ela está correndo para o teleférico. | He's {lying} on the snow, laughing.
+= running, writing, lying | escrevo o -ing depois de run, write ou lie | A escrita protege o som. O n dobrado de running mantém a vogal curta. O *e* mudo de write já fez o trabalho dele e sai. Em lie, o ie vira y para não juntar três vogais. | She's {running} to the lift. | Ela está correndo para o teleférico. | He's {lying} on the snow, laughing.
 ? Por que não posso dizer She working? || Working é só o nome da ação, sem tempo nem pessoa. Quem diz que é presente e que é ela é o is. Sem ele a frase fica como "ela trabalhando", à espera do verbo.
 ? Por que It's snowing tem it, se ninguém neva? || Toda frase inglesa precisa de um sujeito na cadeira. Nos verbos de clima ninguém age, e o it ocupa o lugar sem significar nada.
 ? Por que não dobro a letra em raining ou working? || A dobra só acontece quando há uma vogal só seguida de uma consoante só, no fim de uma sílaba forte: run, sit, stop. Em rain há duas vogais. Em work há duas consoantes. O som já está protegido.

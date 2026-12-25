@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseUnits } from '../tools/parse.mjs';
 import { STEPS } from '../app/js/core/plan.js';
+import { setApart } from '../tools/tongue.mjs';
 import { unclued, cluesIn, tongueOf } from '../app/js/core/markup.js';
 import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
@@ -238,4 +239,23 @@ test('the voice reads the finished sentence, without the clue in parentheses', (
   assert.deepEqual(cluesIn(' (wait / not) for me.'), [' ', ['wait / not'], ' for me.']);
   assert.deepEqual(cluesIn('No clue.'), ['No clue.']);
   assert.deepEqual([tongueOf('na verdade', 'pt'), tongueOf('do / make', 'pt'), tongueOf('wait / not')], ['pt-BR', null, null], 'a choice between English words is in English in every list');
+});
+
+test('the English that the build marks only goes to places that draw it', () => {
+  const DRAWN = ['info.label', 'info.sound.name', 'info.sound.mouth', 'info.sound.trap', 'open.prompt', 'open.model',
+    'question.label', 'question.ctx.idea.pt', 'question.after.word.more', 'question.q.instr', 'question.q.hint', 'question.q.why', 'question.q.options'];
+  const mark = setApart(s => `*${s}*`), seen = new Set();
+  const see = (v, at, a) => {
+    if (Array.isArray(v)) v.forEach(x => see(x, at, a));
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) see(x, `${at}.${k}`, a);
+    else if (typeof v === 'string' && v.includes('*')) {
+      seen.add(at);
+      assert.ok(DRAWN.includes(at), `${a.id}: ${at} has "${v}"`);
+      if (at.endsWith('.options')) assert.equal(a.q.optLang, 'pt', a.id);
+      if (at.startsWith('open.')) assert.ok(a.reason, a.id);
+    }
+  };
+  const marked = { ...env, sounds: Object.fromEntries(Object.entries(sounds).map(([k, x]) => [k, mark.sound(x)])), units: Object.fromEntries(units.map(u => [u.id, mark.unit(u)])) };
+  for (const u of Object.values(marked.units)) for (const { key } of STEPS) for (const a of buildStep(u, key, marked)) see(a, a.kind, a);
+  assert.deepEqual([...seen].sort(), [...DRAWN].sort());
 });

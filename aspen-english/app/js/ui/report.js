@@ -2,7 +2,7 @@
 import { h, icon, button } from './dom.js';
 import { s as svg, tree, dice } from './art.js';
 import { scenery, STEP_PLACE } from './vignettes.js';
-import { en, verdict, fixList } from './parts.js';
+import { en, mixed, verdict, fixList } from './parts.js';
 import { STEPS, stepOf } from '../core/plan.js';
 import { unitReport, mastery, pending } from '../core/progress.js';
 import { startAttempt, submit, solutionOf } from '../core/attempt.js';
@@ -27,8 +27,8 @@ const askedOf = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? '____'
 /** A question answered without hints, with what was right. An empty answer means "I do not know yet", and the mark 's' is the learner's own word. */
 export function answered({ act: { q, ctx, why }, answer, ok, mark }, ...more) {
   const own = Array.isArray(answer) ? answer.join(' / ') : answer, asked = askedOf(q);
-  return h('li', {}, h('p', {}, q.instr && `${q.instr}: `, q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, ctx.pt),
-    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', solutionOf(q)]]), (q.why ?? why?.pt) && h('p', {}, q.why ?? why.pt), more));
+  return h('li', {}, h('p', {}, q.instr && mixed(`${q.instr}: `), q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, ctx.pt),
+    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', solutionOf(q)]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
 }
 
 const testRows = (acts, answers) => acts.filter(a => a.kind === 'question' && answers[a.id] !== undefined)
@@ -64,7 +64,7 @@ export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce,
     rows.length > 0 && h('section', { class: 'part' }, h('h3', {}, 'O teste, item por item'), h('ul', { class: 'errs' }, rows)),
     h('div', { class: 'fb' }, h('p', {}, CLOSING[next ? (closed ? 'closed' : 'open') : closed ? 'lastClosed' : 'last']),
       h('div', { class: 'row' }, next && button(closed ? 'Ir para a próxima unidade' : 'Autorizar a próxima unidade', { kind: 'main', on: onNext }), !next && !closed && button('Encerrar a unidade', { kind: 'main', on: onClose }), button('Reforçar as dificuldades', { icon: 'again', on: onReinforce })),
-      next && h('p', { class: 'small' }, 'Depois desta: ', en(next.title), `, ${next.pt}.`)));
+      next && h('p', { class: 'small' }, 'Depois desta: ', en(next.title), mixed(`, ${next.pt}.`))));
 }
 
 /** How far from the edge a run passes by its stop number `i`. */

@@ -1,6 +1,6 @@
 // The diagnosis: a pole into the snow for each unit, to see how deep the learner already goes, and where to begin.
 import { h, icon, button, runSign } from './dom.js';
-import { en, waiting } from './parts.js';
+import { en, mixed, waiting } from './parts.js';
 import { page, part, later, reach } from './page.js';
 import { s } from './art.js';
 import { statusTag, answered } from './report.js';
@@ -45,7 +45,7 @@ function snowpack(app, ids, { step, snow, layer, foot, tip }, onPick) {
 const firstWeak = (app, ids) => ids.find(id => probeStatus(app.store.get(), id) === 'weak' && !app.store.get().closed.includes(id));
 function beginHere(app, actions, id) {
   const u = app.index.byId[id];
-  return h('div', { class: 'wood start-here' }, runSign(u.run), h('div', {}, h('p', {}, 'Pelas suas respostas, comece por'), en(u.title, 'strong'), h('p', {}, u.pt)),
+  return h('div', { class: 'wood start-here' }, runSign(u.run), h('div', {}, h('p', {}, 'Pelas suas respostas, comece por'), en(u.title, 'strong'), h('p', {}, mixed(u.pt))),
     h('div', { class: 'row' }, button('Estudar esta unidade', { kind: 'main', on: () => actions.study(id) }), h('a', { class: 'linkish', href: `#guia/gramatica/${id}` }, 'Ver o porquê')));
 }
 
@@ -58,7 +58,7 @@ export function probePart(app, actions, [key]) {
   const first = firstWeak(app, units.map(u => u.id)), state = app.store.get();
   return page({ title: 'Sondagem', lead: 'Escolha um assunto e veja o que você já usa sem ajuda e o que merece uma aula. Isso não encerra nenhuma unidade.', back: ['#guia', 'Guia'], seed: 71 },
     first && beginHere(app, actions, first),
-    h('ul', { class: 'catalog probes' }, topics.map(t => h('li', {}, h('a', { href: `#guia/sondagem/${t.key}` }, h('strong', {}, t.pt), h('span', { class: 'n' }, `${t.units.length} unidades`), h('span', { class: 'muted' }, t.about), snowpack(app, t.units, SMALL), h('span', { class: 'came-out' }, probeSum(state, t.units)))))),
+    h('ul', { class: 'catalog probes' }, topics.map(t => h('li', {}, h('a', { href: `#guia/sondagem/${t.key}` }, h('strong', {}, mixed(t.pt)), h('span', { class: 'n' }, `${t.units.length} unidades`), h('span', { class: 'muted' }, mixed(t.about)), snowpack(app, t.units, SMALL), h('span', { class: 'came-out' }, probeSum(state, t.units)))))),
     part('O guia de estudo dos livros', h('p', { class: 'measure' }, 'Dois dos seus livros também trazem perguntas para descobrir o que estudar, com o número da unidade ao lado de cada uma. Abra o gabarito só depois de responder.'),
       h('ul', { class: 'shelf-rows' }, Object.entries(app.books).filter(([, b]) => b.study).flatMap(([k, b]) => [['Guia de estudo', b.study[0].page, b.study[0].y], ['Gabarito do guia', b.sections.find(x => x.name === 'Gabarito do guia').from, 0]].map(([name, p, y]) => h('li', {}, h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, k, p, y) } }, `${b.short}, página ${printed(b, p)}`), h('span', {}, name)))))));
 }
@@ -83,7 +83,7 @@ function subjectPage(app, actions, t) {
       try {
         const j = await askFor(readJudge, judgePrompt({ q: act.q, answer: words, unit }), { signal: stopper.signal });
         if (!box.isConnected) return;
-        if (j.accept) accept('1'); else box.replaceChildren(h('p', {}, j.why));
+        if (j.accept) accept('1'); else box.replaceChildren(h('p', {}, mixed(j.why)));
       } catch (e) { box.replaceChildren(h('p', {}, explainAi(e)), again()); }
     }
     const again = () => button('Minha resposta também vale', { kind: 'quiet', on: plead });
@@ -93,7 +93,7 @@ function subjectPage(app, actions, t) {
 
   /** One line for each unit. The ones with answers open to show them. */
   function row(id) {
-    const u = byId[id], status = probeStatus(state, id), line = [h('span', {}, en(u.title), h('span', { class: 'pt' }, u.pt)), probeTag(status)], box = h('div', {});
+    const u = byId[id], status = probeStatus(state, id), line = [h('span', {}, en(u.title), h('span', { class: 'pt' }, mixed(u.pt))), probeTag(status)], box = h('div', {});
     if (status === 'none') return h('li', { id: `sonda-${id}` }, h('a', { class: 'probed', href: `#guia/gramatica/${id}` }, line));
     const ways = h('div', { class: 'row' }, status === 'weak' && button('Estudar esta unidade', { icon: 'lesson', on: () => actions.study(id) }), button('Perguntar de novo', { icon: 'again', on: () => ask([id], { again: true }) }), h('a', { class: 'btn quiet', href: `#guia/gramatica/${id}` }, icon('root'), 'Ver o porquê'));
     const fill = () => { if (!box.children.length) box.append(later(() => loadUnit(id), unit => [h('ul', { class: 'errs' }, probeAnswers(app.store.get(), unit).map(r => answered(r, !r.ok && r.answer !== '' && defend(unit, r)))), ways])); };

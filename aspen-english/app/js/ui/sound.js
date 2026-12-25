@@ -1,6 +1,6 @@
 // Pronunciation, shadowing, reading aloud, transcripts and short notes.
 import { h, button } from './dom.js';
-import { en, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords } from './parts.js';
+import { en, mixed, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords } from './parts.js';
 import { audioBar, readingBox } from './question.js';
 import { diffWords, tokens } from '../core/check.js';
 import { annotate, chunk, signs } from '../core/phonetics.js';
@@ -103,7 +103,7 @@ export function info(a, env) {
   if (!a.sound) return h('div', { class: 'act' }, h('div', { class: 'idea' }, h('p', { class: /[À-ú]/.test(a.text) ? '' : 'en', lang: /[À-ú]/.test(a.text) ? null : 'en' }, a.text)));
   const s = a.sound;
   return h('div', { class: 'act' },
-    h('div', { class: 'idea' }, h('p', { class: 'stem' }, h('span', { class: 'ipa' }, signs(s.ipa))), h('p', {}, s.mouth)),
-    h('p', {}, h('strong', {}, 'O tropeço comum: '), s.trap),
+    h('div', { class: 'idea' }, h('p', { class: 'stem' }, h('span', { class: 'ipa' }, signs(s.ipa))), h('p', {}, mixed(s.mouth))),
+    h('p', {}, h('strong', {}, 'O tropeço comum: '), mixed(s.trap)),
     h('ul', { class: 'soundwords' }, s.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))));
 }

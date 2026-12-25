@@ -1,6 +1,6 @@
 // The lists of the course: what no rule solves alone, in groups that share a reason.
 import { h, icon, button } from './dom.js';
-import { hearRow } from './parts.js';
+import { mixed, hearRow } from './parts.js';
 import { page, part, later, reach, families, unitLink } from './page.js';
 import { finder } from './finder.js';
 import { formed, lit } from './root.js';
@@ -8,12 +8,12 @@ import { place, PLACES } from './places.js';
 import { openChat } from './side.js';
 import { listDrill } from '../core/drills.js';
 import { plain, slug } from '../core/find.js';
-import { bare, unclued } from '../core/markup.js';
+import { bare, unclued, unmarked } from '../core/markup.js';
 import { loadList } from '../data.js';
 
 const LISTS = ['#guia/listas', 'Listas'];
 /** The picture of the preposition that names a group: "up, para cima". */
-const picture = name => { const [word] = name.split(/[ ,]/); return PLACES.includes(word) && place(word); };
+const picture = name => { const [word] = unmarked(name).split(/[ ,]/); return PLACES.includes(word) && place(word); };
 const isFirm = (mem, key, item) => mem[`list:${key}:${item}`]?.s >= 3;
 
 export function listsPart(app, actions, [key, item]) {
@@ -22,7 +22,7 @@ export function listsPart(app, actions, [key, item]) {
   const { mem } = app.store.get(), firm = l => Object.keys(mem).filter(k => k.startsWith(`list:${l.key}:`) && mem[k].s >= 3).length;
   return page({ title: 'Listas', lead: 'O que nenhuma regra resolve sozinha, em grupos com o mesmo porquê.', back: ['#guia', 'Guia'], seed: 101 },
     finder({ kinds: ['list'], label: 'Buscar em todas as listas', hint: 'Por exemplo: depend, dentes', tries: ['pretender', 'afraid', 'fazer', 'although', 'dentes'] }),
-    [...new Set(app.index.lists.map(l => l.shelf))].map(shelf => part(shelf, h('ul', { class: 'catalog' }, app.index.lists.filter(l => l.shelf === shelf).map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, l.name), h('span', { class: 'muted' }, l.lead), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))))));
+    [...new Set(app.index.lists.map(l => l.shelf))].map(shelf => part(shelf, h('ul', { class: 'catalog' }, app.index.lists.filter(l => l.shelf === shelf).map(l => h('li', {}, h('a', { href: `#guia/listas/${l.key}` }, h('strong', {}, mixed(l.name)), h('span', { class: 'muted' }, mixed(l.lead)), h('span', { class: 'n' }, `${l.count} itens`, firm(l) > 0 && `, ${firm(l)} firmes`))))))));
 }
 
 function listPage(app, actions, { key, name, lead }, item) {
@@ -39,6 +39,6 @@ function listPage(app, actions, { key, name, lead }, item) {
     if (item) requestAnimationFrame(() => reach(document.getElementById(`item-${item}`)));
     return [h('div', { class: 'row' }, button('Treinar a lista', { icon: 'again', kind: 'main', on: () => drill(name, list.groups) }), button('Perguntar', { icon: 'chat', on: () => openChat(where) }),
       h('span', { class: 'muted' }, `${all.length} itens em ${list.groups.length} grupos${firm ? `, ${firm} já firmes` : ''}.`), h('button', { type: 'button', class: 'linkish', on: { click: () => reach(lessons) } }, `Ver as ${list.units.length} unidades que ensinam isto`)),
-      families(groups, { label: `Filtrar: ${name}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.', at: item && `item-${item}` }), lessons];
+      families(groups, { label: `Filtrar: ${unmarked(name)}`, hint: 'Filtrar em inglês ou português', none: 'Nada nesta lista com essas letras. Tente uma parte menor da palavra.', at: item && `item-${item}` }), lessons];
   }));
 }

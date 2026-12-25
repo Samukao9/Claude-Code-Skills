@@ -6,9 +6,13 @@ import { lookup, ipaOf } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
 import { rich } from '../core/rich.js';
+import { tonguesIn } from '../core/markup.js';
 import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
+
+/** An explanation in Portuguese with its English set apart: the letter of the English, and its language for who listens to the page. */
+export const mixed = text => (text ? tonguesIn(text).map(p => (Array.isArray(p) ? en(p[0]) : p)) : text);
 
 /** Text with **no** markup inside, as lines for the voice. */
 const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]) => ({ who, text })));
@@ -104,7 +108,7 @@ export function verdict(kind, title, ...body) {
   const [name, word] = VERDICT[kind] ?? ['hint', ''];
   return h('div', { class: `fb ${VERDICT[kind] ? kind : ''}`.trim() }, h('p', { class: 'verdict' }, icon(name), h('span', {}, title ?? word)), body);
 }
-export const hintLine = text => h('p', { class: 'hint' }, icon('hint'), h('span', { class: /_/.test(text) ? 'mask' : '' }, text));
+export const hintLine = text => h('p', { class: 'hint' }, icon('hint'), h('span', { class: /_/.test(text) ? 'mask' : '' }, mixed(text)));
 
 export function fixList(rows) {
   return h('dl', { class: 'fix' }, rows.filter(r => r && r[1]).map(([label, value, pt]) => [h('dt', {}, label), h('dd', { class: pt ? 'pt' : '', lang: pt ? null : 'en' }, value)]));
@@ -114,14 +118,14 @@ export function fixList(rows) {
 export function correctionCard(c, text) {
   const same = c.ok && !c.errors.length;
   const card = verdict(same ? 'right' : c.errors.length > 1 ? 'miss' : 'near', same ? 'Está correto' : c.errors.length === 1 ? 'Um ponto para acertar' : `${c.errors.length} pontos para acertar`,
-    c.praise && h('p', {}, c.praise),
+    c.praise && h('p', {}, mixed(c.praise)),
     fixList([
       ['Seu texto', same ? text : marked(text, c.corrected, 'a')],
       !same && ['Correção', marked(c.corrected, text, 'b')],
       ['Mais natural', c.natural && c.natural !== c.corrected ? c.natural : ''],
     ]),
-    c.errors.length > 0 && h('ul', { class: 'lines-why' }, c.errors.map(e => h('li', {}, en(e.mine, 'del'), ' ', en(e.fix, 'strong'), h('p', {}, e.why)))),
-    c.style.length > 0 && h('div', { class: 'style-note' }, h('p', { class: 'small' }, h('strong', {}, 'Sugestão de estilo, não é erro')), h('ul', { class: 'lines-why' }, c.style.map(e => h('li', {}, en(e.fix, 'strong'), h('p', {}, e.why))))));
+    c.errors.length > 0 && h('ul', { class: 'lines-why' }, c.errors.map(e => h('li', {}, en(e.mine, 'del'), ' ', en(e.fix, 'strong'), h('p', {}, mixed(e.why))))),
+    c.style.length > 0 && h('div', { class: 'style-note' }, h('p', { class: 'small' }, h('strong', {}, 'Sugestão de estilo, não é erro')), h('ul', { class: 'lines-why' }, c.style.map(e => h('li', {}, en(e.fix, 'strong'), h('p', {}, mixed(e.why)))))));
   card.classList.add('sheet');
   return card;
 }
@@ -152,7 +156,7 @@ export function wordCard(w, { hearIt = true } = {}) {
     entry?.other && h('p', { class: 'small muted' }, `Também /${entry.other}/: ${entry.note}.`),
     en(w.def, 'p'), h('p', {}, w.pt),
     en(example, 'p'),
-    w.more && h('p', { class: 'small muted' }, w.more),
+    w.more && h('p', { class: 'small muted' }, mixed(w.more)),
     hearIt && h('div', { class: 'row' }, hear(w.w, { label: 'Ouvir a palavra' }), hear(example, { label: 'Ouvir o exemplo' })));
 }
 

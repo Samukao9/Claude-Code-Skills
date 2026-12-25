@@ -1,6 +1,6 @@
 // Search over everything the course teaches: units, reasons, words, verbs, lists, sounds.
 import { h, icon, dialog } from './dom.js';
-import { en, wordCard } from './parts.js';
+import { en, mixed, wordCard } from './parts.js';
 import { search, slug } from '../core/find.js';
 import { loadFind, loadUnit } from '../data.js';
 
@@ -37,7 +37,7 @@ export function finder({ onGo, kinds, label = 'Buscar no curso', hint = matchMed
     const found = search(rows, q, 40);
     say.textContent = found.length ? `${found.length === 40 ? 'Os 40 mais próximos' : found.length === 1 ? 'Um resultado' : `${found.length} resultados`}.` : 'Nada com essas palavras. Tente uma só, ou escreva em português.';
     list.replaceChildren(...found.map(r => {
-      const [i, name, to] = LOOK[r.k], body = [icon(i), h('span', { class: 'what' }, h('span', { class: inEnglish(r) ? 'en' : 'pt', lang: inEnglish(r) ? 'en' : null }, r.t), r.s && h('span', { class: 'muted small' }, r.s)), h('span', { class: 'kind small muted' }, name)];
+      const [i, name, to] = LOOK[r.k], body = [icon(i), h('span', { class: 'what' }, h('span', { class: inEnglish(r) ? 'en' : 'pt', lang: inEnglish(r) ? 'en' : null }, inEnglish(r) ? r.t : mixed(r.t)), r.s && h('span', { class: 'muted small' }, mixed(r.s))), h('span', { class: 'kind small muted' }, name)];
       return h('li', {}, to ? h('a', { href: to(r), on: { click: () => onGo?.() } }, body) : h('button', { type: 'button', on: { click: () => { onGo?.(); openWord(r); } } }, body));
     }));
   }

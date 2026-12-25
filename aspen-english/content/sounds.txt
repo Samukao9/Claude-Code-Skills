@@ -57,7 +57,7 @@ trap: Usar o "i" do português para os dois.
 words: fit, feet, live, leave, hit, heat
 pairs: ship/sheep, fit/feet, live/leave, hit/heat, slip/sleep, sit/seat
 line: These six kids still need to eat.
-# bed-bad | ɛ æ | E aberto e o som de "cat" (bed, bad)
+# bed-bad | ɛ æ | *E* aberto e o som de "cat" (bed, bad)
 mouth: ɛ parece o "é". Para æ, abra mais a boca e estique os lábios, entre "é" e "a".
 trap: Pronunciar "bad" como "bed" e "man" como "men".
 words: bad, bed, man, men, sand, send
@@ -71,7 +71,7 @@ pairs: full/fool, pull/pool, look/Luke, could/cooed, soot/suit
 line: Look, the good boots should be in the cool room.
 # cut-cot | ʌ ɑ | "Cup" e "cop" (ʌ e ɑ)
 mouth: ʌ é curto, boca meio fechada. ɑ pede a boca bem aberta, como no médico.
-trap: Ler a letra O como "ó": "lóck", "jób".
+trap: Ler a letra *O* como "ó": "lóck", "jób".
 words: cup, lunch, money, job, lock, body
 pairs: cut/cot, luck/lock, nut/not, duck/dock, bucks/box
 line: My boss got a hot lunch and lost some money.
@@ -117,7 +117,7 @@ trap: Trocar "chair" por "share".
 words: shop, chair, shoe, choose, wash, watch
 pairs: shop/chop, share/chair, wash/watch, ship/chip, shoes/choose
 line: She chose the cheap shoes at the church shop.
-# j-zh | dʒ ʒ | J de "job" e o som de "usual"
+# j-zh | dʒ ʒ | J de "job" e o som de "*usual*"
 mouth: dʒ começa preso, como em "djeans". ʒ é contínuo, como "já".
 trap: Dizer "jób" com o J do português.
 words: job, July, manage, usual, measure, decision

@@ -1,6 +1,6 @@
 // Three workbenches of the guide: tenses, irregular verbs and sounds.
 import { h, icon, button, slideTo } from './dom.js';
-import { en, hear, hearRow, noVoice } from './parts.js';
+import { en, mixed, hear, hearRow, noVoice } from './parts.js';
 import { page, part, later, reach, choice, fold, families } from './page.js';
 import { timeline } from './timeline.js';
 import { s } from './art.js';
@@ -9,6 +9,7 @@ import { VOWELS, GLIDES, ZONES, CONSONANTS } from '../core/ipa.js';
 import { verbDrill, tenseDrill, soundDrill } from '../core/drills.js';
 import { plain } from '../core/find.js';
 import { signs } from '../core/phonetics.js';
+import { capital, unmarked } from '../core/markup.js';
 import { loadGuide, ipaOf, isWord } from '../data.js';
 
 const HOME = ['#guia', 'Guia'];
@@ -19,7 +20,7 @@ const irregularOf = groups => Object.fromEntries(groups.flatMap(g => g.verbs.map
 /** What is on the bench. It stays there while the learner looks at other pages. */
 const bench = { subject: 'She', verb: 'work', form: '+', tense: 'present-perfect' };
 const ROWS = [['past', 'Passado'], ['present', 'Presente'], ['future', 'Futuro']];
-const COLS = [['simple', 'Simples', 'o fato inteiro'], ['continuous', 'Contínuo', 'a ação aberta: be + -ing'], ['perfect', 'Perfeito', 'o resultado: have + particípio'], ['both', 'Perfeito contínuo', 'a duração: have been + -ing']];
+const COLS = [['simple', 'Simples', 'o fato inteiro'], ['continuous', 'Contínuo', 'a ação aberta: *be + -ing*'], ['perfect', 'Perfeito', 'o resultado: *have* + particípio'], ['both', 'Perfeito contínuo', 'a duração: *have been + -ing*']];
 
 /** A sentence with each piece in its color: helper, not, verb and its ending. */
 const sentence = pieces => h('span', { class: 'said en', lang: 'en' }, pieces.map((p, i) => [i > 0 && p.k !== 'end' ? ' ' : '', p.end ? h('span', { class: `p-${p.k}` }, p.text.slice(0, -p.end), h('b', {}, p.text.slice(-p.end))) : h('span', { class: `p-${p.k}` }, p.text)]));
@@ -33,7 +34,7 @@ export function tensesPart(app, actions, [key]) {
 function bench3(app, actions, { verbs, tenses }) {
   const irregular = irregularOf(verbs), grid = h('div', { class: 'tenses' }), detail = h('section', { class: 'part tense-detail', 'aria-live': 'polite' });
   const make = tense => conjugate({ ...bench, tense, irregular });
-  const cell = tense => h('button', { type: 'button', class: 'tense', 'aria-pressed': String(tense === bench.tense), data: { tense }, on: { click: () => { pick(tense); slideTo(detail, 'nearest'); } } }, h('span', { class: 'small' }, tenses[tense].pt), sentence(make(tense)));
+  const cell = tense => h('button', { type: 'button', class: 'tense', 'aria-pressed': String(tense === bench.tense), data: { tense }, on: { click: () => { pick(tense); slideTo(detail, 'nearest'); } } }, h('span', { class: 'small' }, mixed(tenses[tense].pt)), sentence(make(tense)));
   function pick(tense) {
     bench.tense = tense;
     try { history.replaceState(null, '', `#guia/tempos/${tense}`); } catch { /* the address stays */ }
@@ -41,13 +42,13 @@ function bench3(app, actions, { verbs, tenses }) {
   }
   function draw() {
     const find = (time, look) => Object.keys(TENSES).find(k => TENSES[k].time === time && TENSES[k].look === look);
-    grid.replaceChildren(h('div', { class: 'corner' }), ...COLS.map(([, name, about]) => h('div', { class: 'col-name' }, h('strong', {}, name), h('small', {}, about))),
+    grid.replaceChildren(h('div', { class: 'corner' }), ...COLS.map(([, name, about]) => h('div', { class: 'col-name' }, h('strong', {}, name), h('small', {}, mixed(about)))),
       ...ROWS.flatMap(([time, name]) => [h('div', { class: 'row-name' }, h('strong', {}, name)), ...COLS.map(([look]) => cell(find(time, look)))]),
       h('div', { class: 'row-name' }, h('strong', {}, 'Fora da grade')), ...Object.keys(TENSES).filter(k => TENSES[k].time === 'other').map(cell));
     const t = tenses[bench.tense], pieces = make(bench.tense), short = contracted(pieces);
-    detail.replaceChildren(...[h('h2', {}, t.pt[0].toUpperCase() + t.pt.slice(1), ' ', TENSES[bench.tense].en !== t.pt && h('span', { class: 'en muted', lang: 'en' }, TENSES[bench.tense].en)),
+    detail.replaceChildren(...[h('h2', {}, mixed(capital(t.pt)), ' ', TENSES[bench.tense].en !== unmarked(t.pt) && h('span', { class: 'en muted', lang: 'en' }, TENSES[bench.tense].en)),
       h('div', { class: 'ex big' }, hearRow(short ?? spokenOf(pieces)), h('div', {}, h('p', { class: 'stem' }, sentence(pieces)), short && h('p', {}, h('span', { class: 'muted' }, 'Na fala: '), en(short)))),
-      h('p', { class: 'when' }, `Uso quando ${t.when}.`), h('p', { class: 'measure' }, t.why), timeline(t.draw),
+      h('p', { class: 'when' }, mixed(`Uso quando ${t.when}.`)), h('p', { class: 'measure' }, mixed(t.why)), timeline(t.draw),
       h('ul', { class: 'ex-list' }, t.ex.map(x => h('li', { class: 'ex' }, hearRow(x.en), h('div', {}, en(x.en, 'p', 'formed'), h('p', { class: 'muted small' }, x.pt))))),
       h('div', { class: 'row' }, button('Treinar este tempo', { icon: 'again', kind: 'main', on: () => drill([bench.tense], t.pt) }), ...t.units.map(u => h('a', { class: 'btn', href: `#guia/gramatica/${u}` }, icon('root'), en(app.index.byId[u].title))))].filter(Boolean));
   }
@@ -95,7 +96,7 @@ export function soundsPart(app, actions, [id]) {
     for (const x of document.querySelectorAll('.sound-btn')) x.setAttribute('aria-pressed', 'false');
     b.setAttribute('aria-pressed', 'true');
     const near = list.filter(x => x.ipa.split(' ').includes(symbol));
-    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, how), h('div', { class: 'row' }, !noVoice() && hear(word, { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, x.name)))].filter(Boolean));
+    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, how), h('div', { class: 'row' }, !noVoice() && hear(word, { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, mixed(x.name))))].filter(Boolean));
   };
   const touch = (v, style, ...kids) => { const b = h('button', { type: 'button', class: 'sound-btn', style, 'aria-pressed': 'false', on: { click: () => { tell(v, b); if (!noVoice()) told.querySelector('.btn')?.click(); } } }, h('span', { class: 'ipa' }, v[0]), h('span', { class: 'en small', lang: 'en' }, v[1]), kids); return b; };
   const pc = x => `${(x * 100).toFixed(1)}%`;
@@ -104,10 +105,10 @@ export function soundsPart(app, actions, [id]) {
     VOWELS.map(v => touch(v, `left:${pc(v[2])};top:${pc(v[3])}`)));
   const pairs = (name, some) => actions.practise(name, round => soundDrill(some, round));
   tell(VOWELS[1], chart.querySelectorAll('.sound-btn')[1]);
-  const card = x => fold([h('span', { class: 'ipa' }, signs(x.ipa)), ` ${x.name}`], '', () => [h('p', {}, x.mouth), h('p', {}, h('strong', {}, 'O tropeço comum: '), x.trap), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
+  const card = x => fold([h('span', { class: 'ipa' }, signs(x.ipa)), ` ${x.name}`], '', () => [h('p', {}, mixed(x.mouth)), h('p', {}, h('strong', {}, 'O tropeço comum: '), mixed(x.trap)), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
   if (id) setTimeout(() => reach(document.getElementById(`som-${id}`)), 60);
   return page({ title: 'Sons', lead: 'O português tem sete vogais. O inglês americano usa treze no mesmo espaço da boca.', back: HOME, seed: 91 },
-    part('Vogais', h('p', { class: 'measure' }, 'O desenho é a sua boca vista de lado: à esquerda, os dentes; em cima, a boca quase fechada. As manchas são as vogais do português. Quando duas vogais do inglês caem na mesma mancha, o ouvido brasileiro junta as duas, e é por isso que ship e sheep parecem iguais. Toque em uma para ouvir.'), h('div', { class: 'vowel-bench' }, chart, told),
+    part('Vogais', h('p', { class: 'measure' }, mixed('O desenho é a sua boca vista de lado: à esquerda, os dentes; em cima, a boca quase fechada. As manchas são as vogais do português. Quando duas vogais do inglês caem na mesma mancha, o ouvido brasileiro junta as duas, e é por isso que *ship* e *sheep* parecem iguais. Toque em uma para ouvir.')), h('div', { class: 'vowel-bench' }, chart, told),
       h('div', { class: 'row' }, h('span', { class: 'muted' }, 'As que deslizam:'), GLIDES.map(v => touch(v, '')))),
     part('Consoantes', h('p', { class: 'measure' }, 'Agrupadas pelo lugar onde o ar encontra barreira, dos lábios até a garganta.'), h('div', { class: 'mouth-row' }, CONSONANTS.map(c => h('div', {}, h('h3', {}, c.at), h('div', { class: 'row' }, c.items.map(v => touch(v, ''))))))),
     part('Os sons que mais atrapalham brasileiros', h('div', { class: 'row' }, button('Treinar o ouvido com todos os pares', { icon: 'ear', kind: 'main', on: () => pairs('Pares de sons', list.filter(x => x.pairs)) })), h('div', { class: 'groves' }, list.map(card))));
