@@ -244,7 +244,7 @@ Negative sentence: "any". "We don't have any eggs." || Nenhum, nada de: not any.
 Questions: usually "any". But for offers and requests, "some": "Would you like some tea?" "Can I have some water?" || Pergunta real: any. Oferecer ou pedir: some.
 ? Would you like __ soup? :: some | many | an || É uma oferta. || Would you like some...?
 "Any" in a positive sentence means "it doesn't matter which": "Come any day." || Any afirmativo = qualquer.
-? [Diga em inglês] Você pode pegar qualquer ônibus. => You can take any bus. || Qualquer, tanto faz. || any bus.
+? [Diga em inglês] Você pode pegar qualquer ônibus. => You can take any bus. | You can catch any bus. || Qualquer, tanto faz. || any bus.
 
 ~form
 sentence | word
@@ -326,7 +326,7 @@ What don't you have any patience for?
 
 ~test
 ? Do you have __ brothers or sisters? :: any | some | none
-? [Diga em inglês] Você gostaria de um pouco de água? => Would you like some water?
+? [Diga em inglês] Você gostaria de um pouco de água? => Would you like some water? | Would you like a little water?
 ? [Corrija] I have any friends in Chicago, but I don't have some in Milwaukee. => I have some friends in Chicago, but I don't have any in Milwaukee.
 ? It's easy. {Any} child can do it. (some / any)
 open: Your house has no power for three days. Say what you have, what you don't have, what you'd ask your neighbors for and what you'd offer them.
@@ -794,7 +794,7 @@ What did you do all day last Sunday? What do you do every Sunday?
 ~test
 ? There's food for __. :: everybody | every people | every
 ? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I spent all morning on the phone. | I spent the whole morning on the phone.
-? [Corrija] Every students have a card, and all have your name. => Every student has a card, and every card has your name. | Every student has a card. | All students have a card.
+? [Corrija] Every students have a card, and all the card have a number. => Every student has a card, and all the cards have a number. | Every student has a card, and every card has a number. | Every student has a card, and each card has a number. | All the students have a card, and all the cards have a number. | All students have a card, and all the cards have a number.
 ? Every seat {was} taken. (be, past)
 open: Describe your generation: what does everybody have, what does everybody want, what do they do every day and what makes every one of them different?
 
@@ -910,8 +910,8 @@ What do most Brazilians think about snow? And most Americans about Brazil?
 ~test
 ? __ of my neighbors has a dog. They have cats. :: None | No | Nobody
 ? {Most} people don't read the instructions. (the majority)
-? [Diga em inglês] A maioria deles trabalha à noite. => Most of them work at night.
-? [Corrija] Most of students like all the holidays, but some them work. => Most students like holidays, but some of them work. | Most students like the holidays, but some of them work. | Most students like all the holidays, but some of them work.
+? [Diga em inglês] A maioria deles trabalha à noite. => Most of them work at night. | Most of them work nights.
+? [Corrija] Most of students like all the holidays, but some them work. => Most students like all the holidays, but some of them work. | Most students like holidays, but some of them work. | Most students like the holidays, but some of them work. | Most of the students like all the holidays, but some of them work. | Most of the students like the holidays, but some of them work. | Most of the students like holidays, but some of them work.
 open: Describe your town, school or company as statistics and stories: what all, most, some and none of the people do. Then talk about one person who doesn't fit.
 
 ~covers

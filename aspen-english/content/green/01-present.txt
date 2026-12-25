@@ -215,7 +215,7 @@ Your guest looks unhappy. What are three possible reasons? Turn each one into a 
 ? [Faça a pergunta] Your parents are at home. => Are your parents at home?
 ? [Diga em inglês] Quantos anos tem a sua irmã? => How old is your sister? | How old's your sister?
 ? "Is the lift open?" "No, __." :: it isn't | isn't it | it doesn't
-? [Ponha em ordem] so / why / you / quiet / are / today => Why are you so quiet today?
+? [Ponha em ordem] so / why / you / quiet / are / today => Why are you so quiet today? | So why are you quiet today?
 open: A guest is sitting alone and looks worried. Start a conversation: ask about the person, the problem and the family.
 
 ~covers

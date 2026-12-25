@@ -148,3 +148,70 @@ test('the second hint keeps what is right and masks the rest', () => {
   assert.equal(maskHint('She work here', 'She works here.'), 'She w____ here');
   assert.equal(maskHint('', "It's cold."), "I_'_ c___");
 });
+
+test('the -one and -body words are the same answer', () => {
+  assert.equal(verdict('I need someone to help me', 'I need somebody to help me.'), 'right');
+  assert.equal(verdict('No one called', 'Nobody called.'), 'right');
+  assert.equal(verdict("There isn't anyone home", "There isn't anybody home."), 'right');
+  assert.equal(verdict("Everybody's here", "Everyone's here."), 'right');
+  assert.equal(verdict("Somebody's phone", "Someone's phone."), 'right');
+  assert.equal(verdict('None called', 'Nobody called.'), 'wrong');
+  assert.equal(verdict('Every one of us called', 'Everybody of us called.'), 'wrong');
+});
+
+test('a time expression can open or close a sentence, never split the verb from its object', () => {
+  assert.equal(verdict('Last night we ate pizza.', 'We ate pizza last night.'), 'right');
+  assert.equal(verdict('We ate pizza last night', 'Last night, we ate pizza.'), 'right');
+  assert.equal(verdict('On Friday they sold the goat at the market', 'They sold the goat at the market on Friday.'), 'right');
+  assert.equal(verdict('Every Sunday morning I wash the car', 'I wash the car every Sunday morning.'), 'right');
+  assert.equal(verdict('10 minutes ago Tyler left', 'Tyler left ten minutes ago.'), 'right');
+  assert.equal(verdict("Tonight I'll probably be late", "I'll probably be late tonight."), 'right');
+  assert.equal(verdict('We ate last night pizza', 'We ate pizza last night.'), 'wrong');
+  assert.equal(verdict('Last night we eat pizza', 'We ate pizza last night.'), 'wrong');
+});
+
+test('a clause with when, if or because can come first or last', () => {
+  assert.equal(verdict("I'd help you if I had time", "If I had time, I'd help you."), 'right');
+  assert.equal(verdict('When you called, I was sleeping', 'I was sleeping when you called.'), 'right');
+  assert.equal(verdict('We went to the beach despite the rain', 'Despite the rain, we went to the beach.'), 'right');
+  assert.equal(verdict("If I'd help you, I had time", "If I had time, I'd help you."), 'wrong');
+});
+
+test('two sentences keep their order', () => {
+  assert.equal(verdict('I was tired last night. We ate', 'Last night I was tired. We ate.'), 'wrong');
+  assert.equal(verdict('"Me too." "I am tired."', '"I am tired." "Me too."'), 'wrong');
+});
+
+test('a piece of a sentence is not rearranged', () => {
+  assert.equal(verdict('is today', 'today is'), 'wrong');
+});
+
+test('an extra please is courtesy, a missing one is a missing word', () => {
+  assert.equal(verdict('Could you lend me a pen, please?', 'Could you lend me a pen?'), 'right');
+  assert.equal(verdict('Please could you lend me a pen?', 'Could you lend me a pen?'), 'right');
+  assert.equal(verdict('Could you please lend me a pen?', 'Could you lend me a pen?'), 'right');
+  assert.equal(verdict("Please don't be late", "Don't be late, please."), 'right');
+  assert.equal(verdict('Two coffees', 'Two coffees, please.'), 'wrong');
+  assert.equal(verdict('Could you lend please me a pen?', 'Could you lend me a pen?'), 'wrong');
+});
+
+test('the difference is shown against the order the learner chose', () => {
+  const r = checkAnswer('Last night we eat pizza', ['We ate pizza last night.'], { isWord });
+  assert.equal(r.target, 'Last night we ate pizza.');
+  assert.equal(r.close, true);
+  assert.equal(checkAnswer('If I have time, I would help you', ["I would help you if I had time."], { isWord }).target, 'If I had time, I would help you.');
+});
+
+test('the reordered sentence is written as English writes it', () => {
+  const target = (answer, accepted) => checkAnswer(answer, [accepted], { isWord }).target;
+  assert.equal(target('In case it rains take the umbrella', 'Take an umbrella in case it rains.'), 'In case it rains, take an umbrella.');
+  assert.equal(target('We stayed at home as it rained', 'As it was raining, we stayed home.'), 'We stayed home as it was raining.');
+  assert.equal(target('When you called Tyler slept', 'Tyler was sleeping when you called.'), 'When you called, Tyler was sleeping.');
+  assert.equal(target('When you called I slept', 'I was sleeping when you called.'), 'When you called, I was sleeping.');
+});
+
+test('a preposition or a comparison never loses what it holds', () => {
+  assert.equal(verdict("Yesterday it's been snowing since", "It's been snowing since yesterday."), 'wrong');
+  assert.equal(verdict("If it's going to rain it looks as", "It looks as if it's going to rain."), 'wrong');
+  assert.equal(verdict("Since yesterday it's been snowing", "It's been snowing since yesterday."), 'right');
+});

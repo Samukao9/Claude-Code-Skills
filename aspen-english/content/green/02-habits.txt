@@ -664,7 +664,7 @@ What do you have in your bag or on your table right now? What does it say about 
 Describe somebody who has everything but isn't happy.
 
 ~test
-? [Diga em inglês] Você tem irmãos? => Do you have any brothers or sisters? | Do you have brothers and sisters? | Do you have brothers or sisters? | Do you have any siblings? | Do you have siblings?
+? [Diga em inglês] Você tem irmãos? => Do you have any brothers or sisters? | Do you have brothers and sisters? | Do you have brothers or sisters? | Do you have any siblings? | Do you have siblings? | Have you got any brothers or sisters?
 ? My phone __ a camera, but it's terrible. :: has | have | is
 ? [Passe para a negativa] He has a key. => He doesn't have a key. | He hasn't got a key.
 ? [Corrija] Does she has a plan? Yes, she have. => Does she have a plan? Yes, she does.

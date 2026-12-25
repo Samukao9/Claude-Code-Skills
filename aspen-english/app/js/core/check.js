@@ -89,8 +89,9 @@ function canonical(words) {
   return out.map(w => (w === '1' ? 'one' : w));
 }
 
-/** Times, abbreviations and decimals as they are said. */
+/** Times, abbreviations and decimals as they are said, and one form for "someone" and "somebody". */
 const spelled = s => straight(String(s ?? ''))
+  .replace(/\bno[ -]one\b/gi, 'nobody').replace(/\b(some|any|every)one\b/gi, '$1body')
   .replace(/\b(\p{L})((?:\.\p{L})+)\b\.?/gu, (_, a, rest) => a + rest.replaceAll('.', ''))
   .replace(/\b(\d{1,2}):00\b/g, '$1').replace(/\b(\d{1,2}):(\d\d)\b/g, '$1 $2')
   .replace(/(\d)([ap]m)\b/gi, '$1 $2').replace(/(\d)\.(\d)/g, '$1 point $2');
@@ -124,6 +125,39 @@ function readings(s, after = '') {
 }
 
 const plain = s => lowered(s).join(' ');
+
+const PART = '(?:morning|afternoon|evening|night)', DAY = '(?:mon|tues|wednes|thurs|fri|satur|sun)day', SEASON = '(?:summer|winter|spring|fall)';
+const COUNT = `(?:an?(?: few| couple of| long)?|several|many|\\d+|${[...ONES, ...TENS.slice(2)].join('|')})(?:[ -](?:hundred|thousand|${ONES.slice(1, 10).join('|')}))?`;
+const TIME = `(?:${[
+  `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'at (?:night|noon|midnight)', `all (?:day|week|${PART})`,
+  `(?:last|next|this|every|each) (?:${DAY}|${PART}|${SEASON}|day|week|weekend|month|year|semester)(?: ${PART})?`, `on ${DAY}s?(?: ${PART}s?)?`,
+  `${COUNT} (?:second|minute|hour|day|night|week|month|year|time)s? ago`, `in (?:${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}))`,
+].join('|')})`;
+const LINK = '(?:as soon as|as long as|even though|even if|every time|by the time|in case|in spite of|despite|whenever|when|while|unless|if|because|' +
+  'although|though|since|before|after|until|once|without)';
+const FIRST_LAST = [`(?:${LINK}|as|during|besides|the first time) [^,]+(?=, )`, `${TIME}(?=,? )`].map(x => new RegExp(`^(${x}),? ([^,]+)$`, 'i'));
+const LAST_FIRST = [`${LINK} [^,]+`, TIME].map(x => new RegExp(`^([^,]+?)(?<!\\b(?:as|and|or|but|than|that|of|to|from|for|by|since|until|before|after|only)),? (${x})$`, 'i'));
+/** First words that lose the capital when the sentence no longer starts with them. Names, "I" and nationalities keep it. */
+const OPENERS = new Set(('we you he she it they the a an my your his her our their this that these those there no some any every each all both most many much few ' +
+  'somebody someone anybody anyone nobody everybody everyone people children kids women men two three what where who why how which let do does did is are was were ' +
+  'has have had can could would should will must might may not maybe perhaps please call take bring leave help give put get go come wait stop keep turn look tell ' +
+  'ask write read send buy try make let').split(' '));
+const upper = s => s[0].toUpperCase() + s.slice(1), down = s => s[0].toLowerCase() + s.slice(1);
+const lower = s => (OPENERS.has(/^[a-z]+/i.exec(s)?.[0].toLowerCase()) ? down(s) : s);
+
+/** The same sentence in the other order English allows: the time expression, or the clause with when, if, because..., comes first or last. */
+function wordings(s) {
+  const [, body, end] = /^([^.!?"]+)([.!?]+)$/.exec(s.trim()) ?? [];
+  if (!body) return [s];
+  const last = FIRST_LAST.map(x => x.exec(body)).filter(Boolean).map(([, piece, rest]) => `${upper(rest)} ${down(piece)}${end}`);
+  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${upper(piece)}${new RegExp(`^${TIME}$`, 'i').test(piece) ? '' : ','} ${lower(rest)}${end}`);
+  return [s, ...last, ...first];
+}
+
+const PLEASE = /^please,? |,? please(?=[.!?]*$)|(?<=\b(?:you|we|i)) please(?= )/gi;
+const polite = s => /\bplease\b/i.test(s), unpleased = s => s.trim().replace(PLEASE, '');
+/** An extra "please" is courtesy, wherever English lets it stand; one that the answer needs has to be there. */
+const courteous = (answer, target) => (!polite(answer) ? [answer, target] : [unpleased(answer), polite(target) ? unpleased(target) : target]);
 
 function editDistance(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -189,12 +223,13 @@ function typosOnly(diff, isWord) {
  */
 export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true, after = '' } = {}) {
   if (!tokens(answer).length) return { verdict: 'empty', target: accepted[0], diff: [] };
-  const mine = strictContractions ? [plain(answer)] : readings(answer, after);
-  for (const target of accepted) {
-    const theirs = strictContractions ? [plain(target)] : readings(target, after);
+  const read = s => (strictContractions ? [plain(s)] : readings(s, after));
+  const targets = accepted.flatMap(wordings);
+  for (const target of targets) {
+    const [mine, theirs] = courteous(answer, target).map(read);
     if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target) };
   }
-  const { target, diff } = nearest(answer, accepted);
+  const { target, diff } = nearest(answer, targets);
   const typos = exactSpelling ? null : typosOnly(diff, isWord);
   if (typos) return { verdict: 'typo', target, diff, typos };
   return { verdict: 'wrong', target, diff, close: wrongCount(diff) === 1 && diff.length > 1 };

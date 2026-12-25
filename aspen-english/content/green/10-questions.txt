@@ -93,7 +93,7 @@ Which question do you hate? Why do people ask it?
 
 ~test
 ? [Faça a pergunta] They have finished the report. => Have they finished the report?
-? [Ponha em ordem] the / in / is / the / kitchen / man / your / uncle => Is the man in the kitchen your uncle?
+? [Ponha em ordem] the / in / is / the / kitchen / man / your / uncle => Is the man in the kitchen your uncle? | Is your uncle the man in the kitchen?
 ? [Diga em inglês] Por que você não me contou? => Why didn't you tell me?
 ? [Corrija] How much costs this jacket? => How much does this jacket cost? | How much is this jacket?
 open: You find a stranger sleeping on your couch. Ask everything you need to know, politely and in the right order.
