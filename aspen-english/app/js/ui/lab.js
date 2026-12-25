@@ -8,6 +8,7 @@ import { conjugate, contracted, TENSES } from '../core/tenses.js';
 import { VOWELS, GLIDES, ZONES, CONSONANTS } from '../core/ipa.js';
 import { verbDrill, tenseDrill, soundDrill } from '../core/drills.js';
 import { plain } from '../core/find.js';
+import { signs } from '../core/phonetics.js';
 import { loadGuide, ipaOf, isWord } from '../data.js';
 
 const HOME = ['#guia', 'Guia'];
@@ -103,7 +104,7 @@ export function soundsPart(app, actions, [id]) {
     VOWELS.map(v => touch(v, `left:${pc(v[2])};top:${pc(v[3])}`)));
   const pairs = (name, some) => actions.practise(name, round => soundDrill(some, round));
   tell(VOWELS[1], chart.querySelectorAll('.sound-btn')[1]);
-  const card = x => fold([h('span', { class: 'ipa' }, x.ipa.split(' ').map(i => `/${i}/`).join(' ')), ` ${x.name}`], '', () => [h('p', {}, x.mouth), h('p', {}, h('strong', {}, 'O tropeço comum: '), x.trap), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
+  const card = x => fold([h('span', { class: 'ipa' }, signs(x.ipa)), ` ${x.name}`], '', () => [h('p', {}, x.mouth), h('p', {}, h('strong', {}, 'O tropeço comum: '), x.trap), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
   if (id) setTimeout(() => reach(document.getElementById(`som-${id}`)), 60);
   return page({ title: 'Sons', lead: 'O português tem sete vogais. O inglês americano usa treze no mesmo espaço da boca.', back: HOME, seed: 91 },
     part('Vogais', h('p', { class: 'measure' }, 'O desenho é a sua boca vista de lado: à esquerda, os dentes; em cima, a boca quase fechada. As manchas são as vogais do português. Quando duas vogais do inglês caem na mesma mancha, o ouvido brasileiro junta as duas, e é por isso que ship e sheep parecem iguais. Toque em uma para ouvir.'), h('div', { class: 'vowel-bench' }, chart, told),

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { toEntry, annotate, chunk } from '../app/js/core/phonetics.js';
+import { toEntry, annotate, chunk, signs } from '../app/js/core/phonetics.js';
 
 test('converts ARPAbet to American IPA with the stress mark before the syllable', () => {
   assert.equal(toEntry('HH AH0 L OW1').ipa, 'həˈloʊ');
@@ -72,4 +72,13 @@ test('"there" is weak when it only opens the sentence and strong when it is a pl
   assert.equal(says('Is there a line?', 1), 'ðɚ');
   assert.equal(says('The boots over there with them are wet.', 3), 'ðɛr');
   assert.equal(says('It is there.', 2), 'ðɛr');
+});
+
+test('sounds stand between slashes, and signs for rhythm, tone and short forms stand alone', () => {
+  assert.equal(signs('ʊ u'), '/ʊ/ /u/');
+  assert.equal(signs('-ˈtin -ti'), '/-ˈtin/ /-ti/');
+  assert.equal(signs('/'), '/');
+  assert.equal(signs('ˈ'), 'ˈ');
+  assert.equal(signs('↗↘'), '↗↘');
+  assert.equal(signs("'m 're 's"), "'m 're 's");
 });

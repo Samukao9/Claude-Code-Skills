@@ -45,7 +45,7 @@ trap: Acrescentar vogal: "bigui", "booki", "Facebooki".
 words: big, book, help, stop, club, laptop
 pairs: big/biggie, dog/doggy, luck/lucky, rock/rocky, sleep/sleepy
 line: Stop at the club and pick up a big black bag.
-# s-cluster | s+ | S no começo sem "es" (ski, stop)
+# s-cluster | sk sp st | S no começo sem "es" (ski, stop)
 mouth: Comece direto no chiado do S, comprido, e emende a consoante.
 trap: Colocar um "i" antes: "iski", "istop", "ispeak".
 words: ski, stop, speak, slope, snow, student
@@ -174,7 +174,7 @@ trap: Esperar ouvir "did" e "you" separados.
 words: did, would, could, got, meet, you
 pairs: did he/did you, would he/would you, got it/got you
 line: Did you say you would meet your friend? Would you call me?
-# reductions | gonna wanna | Reduções da fala rápida
+# reductions | gʌnə wɑnə | Reduções da fala rápida
 mouth: "Going to" + verbo = gonna. "Want to" = wanna. "Have to" = hafta. Fala informal, não escrita formal.
 trap: Usar gonna antes de lugar: "I'm gonna the store" não existe.
 words: going, want, have, got, kind, out

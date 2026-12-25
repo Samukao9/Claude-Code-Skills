@@ -41,7 +41,7 @@ export function choice(label, options, now, onPick) {
 
 /** Lists that open: the content is only made when someone looks. */
 export function fold(title, extra, make, { open = false, id } = {}) {
-  const box = h('div', {}), fill = () => { if (!box.children.length) box.append(...[make()].flat(Infinity).filter(Boolean)); };
+  const box = h('div', { class: 'seg-body' }), fill = () => { if (!box.children.length) box.append(...[make()].flat(Infinity).filter(Boolean)); };
   const d = h('details', { class: 'seg', id, on: { toggle: () => { if (d.open) fill(); } } }, h('summary', {}, h('span', {}, title), extra && h('span', { class: 'count' }, extra), icon('down')), box);
   if (open) { fill(); d.open = true; }
   return d;

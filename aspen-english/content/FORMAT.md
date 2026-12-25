@@ -6,7 +6,7 @@ Cada arquivo `content/<pista>/NN-nome.txt` é um trecho do mapa, com as unidades
 
 1. Copie uma unidade de `content/green/01-present.txt` e troque o cabeçalho. O id tem a letra da pista (`g` verde, `b` azul, `k` diamante preto, `d` diamante duplo) e três algarismos.
 2. Escreva as seções com texto original e grafia americana. Toda a unidade usa a mesma cena, e as frases de `~say` alimentam ditado, shadowing, tradução e revisão.
-3. Para cada resposta, cadastre as variações que um falante aceitaria. Contrações, negativas curtas, números, pontuação e maiúsculas o corretor já resolve.
+3. Para cada resposta, cadastre as variações que um falante aceitaria. O corretor já resolve contrações, negativas curtas, números, pontuação, maiúsculas, a troca entre someone e somebody, um please a mais e a frase que muda de lugar a expressão de tempo ou a oração com when, if ou because.
 4. Feche com `~covers`, que diz qual atividade ensina cada seção do livro, e com `~why`, o porquê das formas.
 5. Rode `npm run build` e corrija até sair `N units in M segments`.
 6. Abra a unidade com `npm run serve` e responda como aluno: uma vez certo, uma vez com o erro mais provável.
@@ -45,7 +45,7 @@ Uma unidade sem livro fica sem `refs`. O build acusa exercício repetido, exerc�
 | `~words` | `palavra \| classe \| definição \| português \| exemplo com {palavra} \| extras` | 5 |
 | `~talk Título` | `Nome: fala` e depois as perguntas | 5 falas e 2 perguntas |
 | `~read Título` | o texto e depois as perguntas; linha em branco separa parágrafos | texto e 2 perguntas |
-| `~sound` | `use:` ids de `sounds.txt`, `words:` palavras, `line:` frase | `use` e `line` |
+| `~sound` | `use:` ids de `sounds.txt`, `words:` palavras, `line:` frase. Cada som de `use` precisa aparecer nas palavras ou na frase | `use` e `line` |
 | `~role` | `you:`, `they:`, `goal:`, `twist:` e, com `> `, as falas usadas quando não há Claude | os quatro campos e 3 falas |
 | `~write` | a tarefa e, com `- `, os critérios | tarefa e 2 critérios |
 | `~think` | um pedido por linha | 2 |
@@ -95,6 +95,8 @@ Toda pergunta começa com `? ` e pode terminar com ` || pista || por quê`.
 
 Outras instruções entre colchetes funcionam como frase inteira: `[Passe para a negativa]`, `[Faça a pergunta]`, `[Reescreva com anything]`.
 
+Uma tradução que aceita vários caminhos e quer um só leva a pista entre parênteses no fim: `Ela mora aqui há dez anos. (for)`. Sem a pista, cadastre todos os caminhos.
+
 ## O guia
 
 | Arquivo | O que vai em cada linha |
@@ -125,6 +127,19 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 ## O que costuma quebrar o build
 
 - Um `errado` de `~watch` ou de `[Corrija]` que só difere do certo por contração, número, pontuação ou grafia britânica. O corretor aceita os dois, então não há erro para ensinar.
+- Dois erros na mesma linha de `~watch`, separados por `|`. Cada linha ensina um erro.
+- Lacuna cuja resposta repete a palavra ao lado: `We {have to be} be there` ensina a escrever o verbo duas vezes.
 - `{lacuna}` e `__` na mesma pergunta, `{}` vazio ou célula vazia em `~form`.
 - Aspas curvas e travessões no inglês.
+- Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
 - Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês.
+
+## O que só a leitura pega
+
+O build confere a forma. Antes de fechar a unidade, leia o texto em voz alta com estas perguntas:
+
+- Um americano diria a opção errada da escolha, ou o lado errado de `~watch`? Se diria, a questão pune quem sabe inglês. Troque por um erro de verdade ou ponha o registro entre parênteses no fim: `The reason is because I was tired. (in careful writing)`.
+- O vocabulário é americano? `pants`, `faucet`, `mailman`, `close to the station`. O britânico mora em `~usuk` e em `lists/10-british.txt`.
+- O particípio de get é `gotten`. `Have got` fica para posse e obrigação.
+- Time, empresa, banco e governo levam verbo no singular: `The team is tired.`
+- O exemplo obedece à regra que a própria unidade ensina?

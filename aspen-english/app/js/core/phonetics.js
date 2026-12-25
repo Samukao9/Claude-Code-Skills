@@ -44,6 +44,9 @@ export function toEntry(arpabet) {
   return { phones, ipa: syl.map(s => mark(s) + s.map(phoneToIpa).join('')).join(''), syl: syl.length, strong, ...(hasFlap(phones) && { flap: true }) };
 }
 
+/** A sound goes between slashes. Signs for stress, tone and linking, and the written short forms, stand alone. */
+export const signs = ipa => ipa.split(' ').map(x => (/[a-zɐ-ʯæðŋθ]/i.test(x) && !x.includes("'") ? `/${x}/` : x)).join(' ');
+
 const WEAK = {
   a: 'ə', an: 'ən', the: 'ðə', and: 'ən', or: 'ɚ', but: 'bət', to: 'tə', of: 'əv', for: 'fɚ', from: 'frəm', at: 'ət', in: 'ɪn', on: 'ɑn', by: 'baɪ', with: 'wɪð', as: 'əz', than: 'ðən', that: 'ðət', if: 'ɪf',
   i: 'aɪ', you: 'jə', he: 'i', she: 'ʃi', it: 'ɪt', we: 'wi', they: 'ðeɪ', me: 'mi', him: 'ɪm', her: 'ɚ', us: 'əs', them: 'ðəm', my: 'maɪ', your: 'jɚ', his: 'ɪz', our: 'ɑr', their: 'ðɚ', its: 'ɪts', there: 'ðɚ',
