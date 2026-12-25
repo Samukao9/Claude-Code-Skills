@@ -1,7 +1,7 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
 import { h, icon, button, textbox, coarse, bring, take } from './dom.js';
-import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords } from './parts.js';
-import { startAttempt, submit, askHint, reveal, evidence, solutionOf } from '../core/attempt.js';
+import { en, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
+import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
 import { cluesIn, tongueOf } from '../core/markup.js';
@@ -55,22 +55,49 @@ const gapInput = (accepted, i, n) => h('input', {
   'aria-label': n > 1 ? `lacuna ${i + 1} de ${n}` : 'lacuna', style: `width:${Math.min(28, Math.max(5, ...accepted.map(s => s.length + 2)))}ch`,
 });
 
+/** What touches a gap, like the full stop after it or a dollar sign before it, goes to the next line with it. A longer piece may break. */
+const touching = (text, edge) => { const t = Array.isArray(text) ? '' : edge.exec(text ?? '')?.[0] ?? ''; return t.length <= 12 ? t : ''; };
+const hugged = (parts, gap, a) => parts.map((p, i) => {
+  if (Array.isArray(p)) { const [pre, post] = [touching(parts[i - 1], /\S+$/), touching(parts[i + 1], /^\S+/)], el = gap(p); return pre || post ? h('span', { class: 'hug' }, pre, el, post) : el; }
+  const from = Array.isArray(parts[i - 1]) ? touching(p, /^\S+/).length : 0, to = Array.isArray(parts[i + 1]) ? touching(p.slice(from), /\S+$/).length : 0;
+  return clued(p.slice(from, p.length - to), a);
+});
+
+let noted = 0;
 /** Each control: {el, read(), focus(), paint(attempt), lock()} */
 const CONTROL = {
   gap(a) {
-    const n = a.q.stem.filter(Array.isArray).length;
-    const inputs = [];
-    const put = part => { if (!Array.isArray(part)) return clued(part, a); const i = gapInput(part, inputs.length, n); inputs.push(i); return i; };
+    const answers = a.q.stem.filter(Array.isArray), n = answers.length;
+    const inputs = [], notes = [];
+    /** With more than one gap, the letters and the answer of each one are under it. */
+    const put = part => {
+      const i = gapInput(part, inputs.length, n);
+      inputs.push(i);
+      if (n === 1) return i;
+      notes.push(h('span', { class: 'under', id: `sob-${++noted}`, hidden: true }));
+      return h('span', { class: 'slot' }, i, notes.at(-1));
+    };
     const { table } = a.ctx;
     const el = table
-      ? h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, table.head.map(x => h('th', { scope: 'col', lang: 'en' }, x)))),
-        h('tbody', {}, table.cells.map(r => h('tr', {}, r.map(c => h('td', { lang: 'en' }, c.map(put))))))))
-      : h('p', { class: 'stem', lang: 'en' }, a.q.stem.map(put));
+      ? formTable(table.head, table.cells, c => [{ lang: 'en' }, hugged(c, put, a)], 'en')
+      : h('p', { class: 'stem', lang: 'en' }, hugged(a.q.stem, put, a));
     return {
-      el, inputs,
+      el, inputs, notes: n > 1,
       read: () => inputs.map(i => i.value),
-      focus: () => take(inputs.find(i => !i.classList.contains('right')) ?? inputs[0]),
-      paint: at => inputs.forEach((i, k) => { i.classList.toggle('right', at.gaps?.[k] === 'right'); i.classList.toggle('wrong', at.gaps?.[k] === 'wrong'); }),
+      focus: () => take(inputs.find(i => !i.value.trim()) ?? inputs.find(i => !i.classList.contains('right')) ?? inputs[0]),
+      paint(at) {
+        const over = at.status === 'revealed', masks = at.hints.find(x => x.masks)?.masks;
+        inputs.forEach((i, k) => {
+          const good = at.gaps?.[k] === 'right', note = notes[k], text = good || at.status === 'right' ? '' : over ? answers[k][0] : masks?.[k] ?? '';
+          i.classList.toggle('right', good);
+          i.classList.toggle('wrong', at.gaps?.[k] === 'wrong');
+          if (!note) return;
+          note.textContent = text;
+          note.hidden = !text;
+          note.classList.toggle('told', over);
+          if (text) i.setAttribute('aria-describedby', note.id); else i.removeAttribute('aria-describedby');
+        });
+      },
       lock: () => inputs.forEach(i => { i.readOnly = true; }),
     };
   },
@@ -167,7 +194,7 @@ export function question(a, env, { practice = false } = {}) {
     at = submit(at, answer);
     if (at.last.verdict === 'wrong' && !miss) miss = { answer, target: at.last.target };
     paint();
-    if (at.status === 'open' && at.last.verdict !== 'empty' && !coarse()) control.focus();
+    if (at.status === 'open' && !coarse()) control.focus();
   }
 
   function close(code) {
@@ -186,11 +213,10 @@ export function question(a, env, { practice = false } = {}) {
 
   function drawTools() {
     if (at.status !== 'open' || closed) { tools.replaceChildren(); return; }
-    const canHint = !test && (q.k !== 'pick' || q.hint) && at.hints.length < 2;
     tools.replaceChildren(...[
       !control.auto && button(at.tries ? 'Conferir de novo' : test ? 'Responder' : 'Conferir', { kind: 'main', on: () => check(control.read()) }),
       control.mic,
-      canHint && button('Pista', { icon: 'hint', on: () => { at = askHint(at); paint(); } }),
+      hintLeft(at) && button('Pista', { icon: 'hint', on: () => { at = askHint(at); paint(); } }),
       !test && at.tries > 0 && button('Ver a resposta', { on: () => { at = reveal(at); paint(); } }),
       !test && at.tries > 0 && q.k !== 'pick' && button('Minha resposta também vale', { kind: 'quiet', on: dispute }),
     ].filter(Boolean));
@@ -202,7 +228,7 @@ export function question(a, env, { practice = false } = {}) {
     const why = whyOf(a);
     return [
       at.status === 'revealed' && q.k !== 'pick' && !a.ctx.table && fixList([['Seu texto', miss && q.k === 'full' ? marked(own, last.target, 'a') : ''], ['Resposta', solution]]),
-      a.ctx.table && at.status === 'revealed' && fixList(q.stem.filter(Array.isArray).map((g, i) => [`Lacuna ${i + 1}`, g[0]])),
+      a.ctx.table && at.status === 'revealed' && h('p', {}, 'A resposta de cada lacuna está embaixo dela.'),
       other && fixList([['Também se diz', solution]]),
       a.ctx.item && h('p', {}, en(a.ctx.item.en, 'strong'), `: ${a.ctx.item.pt}${/[.?!]$/.test(a.ctx.item.pt) ? '' : '.'}`),
       whyNode(why),
@@ -213,22 +239,30 @@ export function question(a, env, { practice = false } = {}) {
     ];
   }
 
+  const lines = () => at.hints.filter(x => !x.masks);
+  /** How many gaps are right, and where the letters of the others are. */
+  function tally() {
+    const right = at.gaps?.filter(g => g === 'right').length ?? 0, letters = at.hints.some(x => x.masks);
+    if (!control.notes) return null;
+    return h('p', {}, right > 0 && (right === 1 ? '1 lacuna certa. ' : `${right} lacunas certas. `), letters && (right > 0 ? 'Embaixo das outras estão as primeiras letras.' : 'As primeiras letras estão embaixo de cada lacuna.'));
+  }
+
   function paint() {
     asking?.abort();
     asking = null;
     control.paint(at);
     drawTools();
     const { last } = at;
-    const hints = at.hints.map(hintLine);
+    const hints = lines().map(hintLine);
     if (at.status === 'open') {
-      if (last?.verdict === 'empty') { tell(verdict('', 'Escreva uma resposta antes de conferir.')); return; }
+      if (last?.verdict === 'empty') { tell(verdict('', last.left < control.inputs?.length ? (last.left === 1 ? 'Falta uma lacuna.' : `Faltam ${last.left} lacunas.`) : 'Escreva uma resposta antes de conferir.')); return; }
       if (last?.verdict === 'digits') { tell(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
-      if (!last) { tell(...(hints.length ? [verdict('', 'Pista', ...at.hints.map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)))] : [])); return; }
+      if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, t)), at.hints.some(x => x.masks) && tally())] : [])); return; }
       top.forEach(t => t.explain?.());
       const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target) >= 0.4;
       tell(verdict(last.close ? 'near' : 'miss', last.close ? 'Quase: falta um detalhe' : 'Ainda não',
         near && h('p', {}, marked(at.answer, last.target, 'a')),
-        near && h('p', { class: 'small muted' }, 'O sublinhado precisa mudar. O traço mostra onde falta uma palavra.'), hints));
+        near && h('p', { class: 'small muted' }, 'O sublinhado precisa mudar. O traço mostra onde falta uma palavra.'), tally(), hints));
       return;
     }
     if (test) { tell(verdict('', 'Resposta registrada. O resultado aparece no fim.')); close(evidence(at)); return; }
@@ -243,7 +277,7 @@ export function question(a, env, { practice = false } = {}) {
 
   async function dispute() {
     const answer = q.k === 'gap' ? solutionWith(control.read()) : at.answer;
-    const accept = (code, title, ...notes) => { at = { ...at, status: 'right' }; control.lock(); tools.replaceChildren(); tell(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };
+    const accept = (code, title, ...notes) => { at = { ...at, status: 'right', gaps: at.gaps?.map(() => 'right') }; control.paint(at); control.lock(); tools.replaceChildren(); tell(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };
     if (!aiReady()) {
       tell(verdict('', 'O app não reconheceu esta resposta',
         h('p', {}, 'Compare com a pista e com a regra. Se você tem certeza de que ela está certa, conte como certa: isso fica registrado como avaliação sua.'),
@@ -257,7 +291,7 @@ export function question(a, env, { practice = false } = {}) {
       const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit }), { signal: stopper.signal });
       if (asking !== stopper) return;
       if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, j.why), j.better && fixList([['Mais natural', j.better]]));
-      else tell(verdict('miss', 'Ainda não', h('p', {}, j.why), at.hints.map(hintLine)));
+      else tell(verdict('miss', 'Ainda não', h('p', {}, j.why), lines().map(hintLine)));
     } catch (e) { if (asking === stopper) tell(verdict('', explainAi(e))); }
   }
   const solutionWith = values => { let i = 0; return q.stem.map(p => (Array.isArray(p) ? values[i++] : p)).join(''); };

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { startAttempt, submit, askHint, reveal, evidence } from '../app/js/core/attempt.js';
+import { startAttempt, submit, askHint, hintLeft, reveal, evidence } from '../app/js/core/attempt.js';
 
 const full = { k: 'full', stem: 'She is late. (negative)', answers: ["She isn't late.", "She's not late."], hint: 'Use "not".', why: 'O "not" vem depois do be.' };
 const pick = { k: 'pick', stem: 'My boots __ wet.', options: ['are', 'is', 'am'], hint: 'Boots é plural.' };
@@ -83,6 +83,41 @@ test('each gap is checked on its own', () => {
   assert.equal(a.status, 'open');
   a = submit(a, ["I'm", 'is']);
   assert.equal(a.status, 'right');
+});
+
+test('with more than one gap, the letters of the hint belong to each gap that is not right yet', () => {
+  const q = { k: 'gap', stem: [['have to'], ' go, ', ['must not'], ' touch, ', ["can't"], ' go'] };
+  let a = submit(startAttempt(q), ['have to', 'no', 'no']);
+  assert.deepEqual(a.hints, [{ masks: [null, 'm___ n__', "c__'_"] }]);
+  a = submit(a, ['have to', 'must not', 'no']);
+  assert.deepEqual(a.hints, [{ masks: [null, null, "c__'_"] }], 'the letters of a gap leave when it is right');
+  assert.deepEqual(askHint(startAttempt({ ...q, stem: [['have to'], ' go'] })).hints, ['h___ t_'], 'a gap alone keeps its letters in the answer');
+});
+
+test('a hint is offered only while it has something new to say', () => {
+  const alone = { k: 'gap', stem: ['She ', ['is'], ' late.'] };
+  assert.equal(hintLeft(startAttempt(alone)), true);
+  assert.equal(hintLeft(askHint(startAttempt(alone))), false, 'the same letters again would be a button that does nothing');
+  assert.equal(hintLeft(askHint(startAttempt(pick))), false);
+  assert.equal(hintLeft(askHint(startAttempt(full))), true, 'after the hint of the author come the letters');
+  assert.equal(hintLeft(askHint(askHint(startAttempt(full)))), false);
+  assert.equal(hintLeft(startAttempt(full, { mode: 'test' })), false);
+});
+
+test('gaps still empty are counted, and nothing is said about the others', () => {
+  const a = submit(startAttempt(gap, { mode: 'test' }), ["I'm", '']);
+  assert.deepEqual([a.status, a.tries, a.last.verdict, a.last.left], ['open', 0, 'empty', 1]);
+  assert.equal(a.gaps, undefined, 'in a test this would tell which answers are right');
+  assert.deepEqual(submit(submit(startAttempt(gap), ["I'm", 'are']), ["I'm", '']).gaps, ['right', 'wrong'], 'what the last try showed is still there');
+});
+
+test('a hint asked for after an answer was sent back is about the question again', () => {
+  const a = askHint(submit(startAttempt(full), ''));
+  assert.equal(a.last, null);
+  assert.equal(a.hints.length, 1);
+  const b = submit(submit(startAttempt(full), 'no idea'), '');
+  assert.equal(b.answer, 'no idea', 'an empty field is not the answer that was tried');
+  assert.equal(reveal(b).answer, 'no idea');
 });
 
 test('in test mode there is one try, no hint and no solution yet', () => {

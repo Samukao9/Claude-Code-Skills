@@ -1,6 +1,6 @@
 // Be, do, have, to and the modals: what each one does, why the sentence needs it, and a bench to try them on.
 import { h, icon, button, slideTo } from './dom.js';
-import { en, hearRow, noVoice, silent } from './parts.js';
+import { en, hearRow, noVoice, silent, formTable } from './parts.js';
 import { page, part, later, reach, unitLink } from './page.js';
 import { rootView, formed, lit } from './root.js';
 import { lift } from './lift.js';
@@ -52,7 +52,7 @@ function doorPage(app, actions, spot) {
 
 /** A cell is in English when every word of it is, and then it is read and set as English. */
 const inEnglish = text => bare(text).split(/[\s/]+/).filter(w => /[a-z]/i.test(w)).every(w => isWord(w) && w !== 'com');
-const cell = text => (inEnglish(text) ? h('td', { lang: 'en' }, lit(text)) : h('td', { class: 'pt' }, lit(text)));
+const cell = text => [inEnglish(text) ? { lang: 'en' } : { class: 'pt' }, lit(text)];
 
 /** One word: what it does, when, why, how it changes and how it sounds. */
 function wordPage(app, actions, key, spot) {
@@ -64,7 +64,7 @@ function wordPage(app, actions, key, spot) {
     return [
       h('div', { class: 'row' }, onPages(app, actions, 'Treinar esta palavra', `Auxiliares: ${name}`, [w], 'main'), onBench(app, actions, `Bancada: ${name}`, key)),
       part('Quando usar, e por quê', why),
-      part('As formas', h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, w.form[0].map(c => h('th', { scope: 'col' }, c)))), h('tbody', {}, w.form.slice(1).map(r => h('tr', {}, r.map(cell))))))),
+      part('As formas', formTable(w.form[0], w.form.slice(1), cell)),
       part('Como soa na fala', noVoice() && silent('Leia o som escrito e tente em voz alta.'), h('ul', { class: 'weak' }, w.weak.map(x => h('li', {}, h('div', { class: 'ex' }, hearRow(bare(x.ex)), h('div', {}, h('p', {}, en(x.w, 'b'), ' ', h('span', { class: 'ipa' }, `/${x.ipa}/`)), formed(x.ex), h('p', { class: 'muted small' }, `${x.when[0].toUpperCase()}${x.when.slice(1)}.`))))))),
       part('Tropeços comuns', h('ul', { class: 'errs' }, w.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, x.why))))),
       w.usuk && part('Americano e britânico', h('p', { class: 'measure' }, w.usuk)),

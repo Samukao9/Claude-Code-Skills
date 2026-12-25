@@ -1,6 +1,6 @@
 // The guide: everything the lessons teach, to look up in any order.
 import { h, icon, button, runSign } from './dom.js';
-import { en, hearRow } from './parts.js';
+import { en, hearRow, formTable } from './parts.js';
 import { page, part, later, fold, reach, choice, unitLink } from './page.js';
 import { finder } from './finder.js';
 import { rootView, formed, lit, helperLinks } from './root.js';
@@ -74,7 +74,7 @@ function rootPage(app, actions, id, spot) {
         reach(el);
       });
       return [why,
-        unit.form.length > 1 && part('A forma', h('div', { class: 'tablewrap' }, h('table', { class: 'forms' }, h('thead', {}, h('tr', {}, unit.form[0].map(c => h('th', { scope: 'col' }, c)))), h('tbody', {}, unit.form.slice(1).map(r => h('tr', {}, r.map(c => h('td', { lang: 'en' }, lit(c))))))))),
+        unit.form.length > 1 && part('A forma', formTable(unit.form[0], unit.form.slice(1), c => [{ lang: 'en' }, lit(c)])),
         unit.watch.length > 0 && part('Tropeços comuns', h('ul', { class: 'errs' }, unit.watch.map(x => h('li', {}, h('p', {}, en(x.wrong, 'del')), h('p', {}, en(x.right[0], 'strong')), h('p', { class: 'muted' }, x.why))))),
         unit.usuk && part('Americano e britânico', en(unit.usuk, 'p')),
         shelf.length > 0 && part('Nos livros', h('ul', { class: 'shelf-rows' }, shelf)),

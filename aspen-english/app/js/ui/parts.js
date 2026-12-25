@@ -5,6 +5,7 @@ import { annotate } from '../core/phonetics.js';
 import { lookup, ipaOf } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
+import { rich } from '../core/rich.js';
 import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
@@ -15,27 +16,42 @@ const toLines = what => (typeof what === 'string' ? what : what.map(([who, text]
 /** On a phone the reading only begins at the platform's own button. */
 export const soundWaits = () => toast('Para ouvir, toque no botão de som que apareceu no canto da tela.');
 
+/** What a sound button does: it speaks, or it stops when it is the one that is speaking. `show` paints it. */
+function player(what, show, { rate = 1, onLine, onDone } = {}) {
+  let mine = false;
+  const set = on => { mine = on; show(on); };
+  return async () => {
+    if (mine && isPlaying()) { stop(); set(false); return; }
+    const p = speak(toLines(what), { rate, onLine, onWait: soundWaits });
+    set(true);
+    try { await p; onDone?.(); } catch (e) { toast(explainVoice(e)); } finally { set(false); onLine?.(-1); }
+  };
+}
+
 /**
  * A button that speaks. Clicking the one that is playing stops it. `only` leaves just the icon, for long lists.
  * @param {string | [string, string][]} what
  */
-export function hear(what, { label = 'Ouvir', rate = 1, icon: name = 'play', kind = '', only = false, onLine, onDone } = {}) {
+export function hear(what, { label = 'Ouvir', icon: name = 'play', kind = '', only = false, ...how } = {}) {
   const text = only ? null : h('span', {}, label), calling = `Ouvir: ${typeof what === 'string' ? what : what.map(l => l[1]).join(' ')}`;
-  let mine = false;
-  const b = h('button', { type: 'button', class: `btn ${only ? 'only' : ''} ${kind}`.replace(/\s+/g, ' ').trim(), 'aria-label': only ? calling : null, on: { click: run } }, icon(name), text);
-  const show = on => { mine = on; b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); if (only) b.setAttribute('aria-label', on ? 'Parar' : calling); else text.textContent = on ? 'Parar' : label; };
-  async function run() {
-    if (mine && isPlaying()) { stop(); show(false); return; }
-    const p = speak(toLines(what), { rate, onLine, onWait: soundWaits });
-    show(true);
-    try { await p; onDone?.(); } catch (e) { toast(explainVoice(e)); } finally { show(false); onLine?.(-1); }
-  }
+  const show = on => { b.classList.toggle('live', on); b.firstChild.replaceWith(icon(on ? 'stop' : name)); if (only) b.setAttribute('aria-label', on ? 'Parar' : calling); else text.textContent = on ? 'Parar' : label; };
+  const b = h('button', { type: 'button', class: `btn ${only ? 'only' : ''} ${kind}`.replace(/\s+/g, ' ').trim(), 'aria-label': only ? calling : null, on: { click: player(what, show, how) } }, icon(name), text);
   return b;
 }
 export const hearSlow = (what, opts = {}) => hear(what, { label: 'Devagar', rate: 0.75, icon: 'slow', ...opts });
 /** The sound button of a row in a list, or nothing where there is no voice. */
 export const hearRow = text => !noVoice() && hear(text, { only: true, kind: 'quiet' });
 export const noVoice = () => voiceSource() === 'none' || voiceSource() === 'denied';
+/** English in the middle of a message: a touch says it. */
+function sayIt(text) {
+  if (noVoice()) return en(text);
+  const b = h('button', { type: 'button', class: 'say-it en', lang: 'en', 'aria-label': `Ouvir: ${text}`, on: { click: player(text, on => b.classList.toggle('live', on)) } }, text);
+  return b;
+}
+const drawn = spans => spans.map(x => (typeof x === 'string' ? x : x.b ? h('strong', {}, x.b) : sayIt(x.en)));
+/** A message of Claude as paragraphs and lists, without its marks. */
+export const message = text => rich(text).map(b => (b.k === 'p' ? h('p', {}, drawn(b.of)) : h(b.k, {}, b.items.map(i => h('li', {}, drawn(i))))));
+
 /** The note that takes the place of the sound buttons, with what to do instead. */
 export const silent = instead => h('p', { class: 'muted small' }, `${explainSilence()} ${instead}`);
 
@@ -108,6 +124,23 @@ export function correctionCard(c, text) {
     c.style.length > 0 && h('div', { class: 'style-note' }, h('p', { class: 'small' }, h('strong', {}, 'Sugestão de estilo, não é erro')), h('ul', { class: 'lines-why' }, c.style.map(e => h('li', {}, en(e.fix, 'strong'), h('p', {}, e.why))))));
   card.classList.add('sheet');
   return card;
+}
+
+const fit = wrap => { wrap.classList.remove('stacked'); wrap.classList.toggle('stacked', wrap.scrollWidth > wrap.clientWidth + 1); };
+/** The width of the place says whether a table fits. The table itself changes height when it turns into blocks, so what is watched is a ruler. */
+const rulers = new ResizeObserver(seen => seen.forEach(({ target }) => fit(target.parentNode)));
+/**
+ * Forms in columns. Where they do not fit, each row becomes a block, with the name of the column beside each form.
+ * @param {(cell: any) => [object, ...any]} draw the attributes of a cell, then what is in it
+ */
+export function formTable(head, rows, draw, headLang = null) {
+  const ruler = h('span', { class: 'ruler' });
+  const wrap = h('div', { class: 'tablewrap' }, ruler, h('table', { class: 'forms', role: 'table' },
+    h('thead', { role: 'rowgroup' }, h('tr', { role: 'row' }, head.map(x => h('th', { scope: 'col', role: 'columnheader', lang: headLang }, x)))),
+    h('tbody', { role: 'rowgroup' }, rows.map(r => h('tr', { role: 'row' }, r.map((c, i) => { const [attrs, ...kids] = draw(c); return h('td', { role: 'cell', 'data-head': head[i], ...attrs }, h('span', {}, kids)); }))))));
+  rulers.observe(ruler);
+  document.fonts.ready.then(() => { if (wrap.isConnected) fit(wrap); });
+  return wrap;
 }
 
 export function wordCard(w, { hearIt = true } = {}) {

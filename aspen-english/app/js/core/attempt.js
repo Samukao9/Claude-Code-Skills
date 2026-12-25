@@ -10,6 +10,9 @@ export function solutionOf(q) {
   return q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('').trim() : accepted(q)[0];
 }
 
+/** What comes back without counting as a try: something is missing, or it is not in words. */
+const SENT_BACK = ['empty', 'digits'];
+
 export function startAttempt(q, { mode = 'learn', isWord } = {}) {
   return { q, mode, isWord, status: 'open', tries: 0, helped: false, hints: [], ruledOut: [], last: null };
 }
@@ -17,13 +20,15 @@ export function startAttempt(q, { mode = 'learn', isWord } = {}) {
 const nextHint = (a, answer) => {
   if (a.hints.length === 0 && a.q.hint) return a.q.hint;
   if (a.q.k === 'pick') return null;
-  if (a.q.k === 'gap') return gapsOf(a.q).filter((_, i) => a.gaps?.[i] !== 'right').map(g => maskHint('', g[0])).join('   ');
+  if (a.q.k === 'gap') { const masks = gapsOf(a.q).map((g, i) => (a.gaps?.[i] === 'right' ? null : maskHint('', g[0]))); return masks.length > 1 ? { masks } : masks[0]; }
   return maskHint(answer ?? '', a.q.answers[0]);
 };
 
+/** `masks` has the letters of each gap that is not right yet. The new ones take the place of the old ones. */
 const withHint = (a, answer) => {
   const hint = nextHint(a, answer);
-  return hint && !a.hints.includes(hint) ? { ...a, hints: [...a.hints, hint] } : a;
+  if (!hint || a.hints.some(h => String(h.masks ?? h) === String(hint.masks ?? hint))) return a;
+  return { ...a, hints: [...a.hints.filter(h => !(h.masks && hint.masks)), hint] };
 };
 
 const close = a => ({ ...a, status: 'revealed', solution: solutionOf(a.q) });
@@ -38,30 +43,36 @@ function judge(a, answer) {
   const all = v => results.every(r => r.verdict === v);
   const good = r => r.verdict === 'right' || r.verdict === 'typo';
   const typos = results.flatMap(r => r.typos ?? []);
-  const verdict = results.some(r => r.verdict === 'empty') ? 'empty' : all('right') ? 'right' : results.every(good) ? 'typo' : 'wrong';
+  const left = results.filter(r => r.verdict === 'empty').length;
+  if (left) return { last: { verdict: 'empty', left, diff: [] } };
+  const verdict = all('right') ? 'right' : results.every(good) ? 'typo' : 'wrong';
   return { gaps: results.map(r => (good(r) ? 'right' : r.verdict)), last: { verdict, diff: [], ...(typos.length && { typos }) } };
 }
 
 /** @param {string|string[]} answer an array when the question has gaps */
 export function submit(a, answer) {
   if (a.status !== 'open') return a;
-  const judged = { ...a, ...judge(a, answer), answer };
+  const judged = { ...a, ...judge(a, answer) };
   const { verdict } = judged.last;
-  if (verdict === 'empty' || verdict === 'digits') return judged;
-  const tried = { ...judged, tries: a.tries + 1 };
+  if (SENT_BACK.includes(verdict)) return judged;
+  const counted = { ...judged, answer, tries: a.tries + 1 };
   const ok = verdict === 'right' || verdict === 'typo';
-  if (a.mode === 'test') return { ...tried, status: 'answered', ok };
-  if (ok) return { ...tried, status: 'right', solution: solutionOf(a.q) };
+  if (a.mode === 'test') return { ...counted, status: 'answered', ok };
+  if (ok) return { ...counted, status: 'right', solution: solutionOf(a.q) };
   if (a.q.k === 'pick') {
     const ruledOut = [...a.ruledOut, answer];
-    return ruledOut.length >= a.q.options.length - 1 ? close({ ...tried, ruledOut }) : withHint({ ...tried, ruledOut }, answer);
+    return ruledOut.length >= a.q.options.length - 1 ? close({ ...counted, ruledOut }) : withHint({ ...counted, ruledOut }, answer);
   }
-  return tried.tries >= 3 ? close(tried) : withHint(tried, answer);
+  return counted.tries >= 3 ? close(counted) : withHint(counted, answer);
 }
+
+const tried = a => (typeof a.answer === 'string' ? a.answer : '');
+/** Whether asking for a hint would show something new. Two are enough: after that comes the answer. */
+export const hintLeft = a => a.mode !== 'test' && a.status === 'open' && a.hints.length < 2 && withHint(a, tried(a)) !== a;
 
 export function askHint(a) {
   if (a.mode === 'test') throw new Error('No teste não há pista.');
-  return { ...withHint(a, typeof a.answer === 'string' ? a.answer : ''), helped: true };
+  return { ...withHint(a, tried(a)), last: SENT_BACK.includes(a.last?.verdict) ? null : a.last, helped: true };
 }
 
 export function reveal(a) {

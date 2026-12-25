@@ -113,6 +113,8 @@ async function run() {
     } else if (['say', 'shadow', 'readaloud'].includes(a.kind)) await stage.getByRole('button', { name: /Saiu como eu queria|Sim, junto com o modelo|Li sem travar/ }).click();
   }
   const forward = page => page.locator('.stage .foot .btn.main:visible').click();
+  /** Leaves one activity after another without answering, until `there` finds something. */
+  const skipTo = async (page, there) => { for (let k = 0; k < 60 && !await page.evaluate(there); k++) await page.evaluate(() => { [...document.querySelectorAll('.stage .foot button')].find(b => b.offsetParent).click(); return new Promise(ok => setTimeout(ok, 20)); }); };
   /** Units open with the reasons. This goes past them, to the first question. */
   const pastRoot = async page => { if ((await current(page)).kind === 'root') { await forward(page); await page.waitForSelector('.stage .option, .stage .gap, .stage textarea'); } };
 
@@ -1247,6 +1249,71 @@ async function run() {
       await page.locator('.stage .gap').first().fill('zzz');
       for (let i = 0; i < 6 && !await page.locator('.stage .foot .btn.main:visible').count(); i++) { await page.evaluate(() => [...document.querySelectorAll('.stage button')].find(x => /^(Conferir|Ver a resposta)/.test(x.textContent.trim()) && x.offsetParent)?.click()); await page.waitForTimeout(80); }
       await seen('Continuar');
+    },
+    async 'a gap left empty is asked for by number, a hint still comes after that, and a test gives nothing away'() {
+      const gapped = () => document.querySelectorAll('.stage .gap').length > 1;
+      const page = await screen({ storage: await here({ pos: { unit: 'g002', step: 'grammar', i: 0 } }) });
+      await page.go('aula');
+      await skipTo(page, gapped);
+      const gaps = page.locator('.stage .gap'), n = await gaps.count(), box = page.locator('.stage [aria-live]').first();
+      await gaps.first().fill('zzz');
+      await press(page, 'Conferir');
+      assert.equal(await box.innerText(), `Faltam ${n - 1} lacunas.`);
+      assert.equal(await gaps.nth(1).evaluate(g => g === document.activeElement), true, 'the first one that is still empty');
+      assert.equal(await page.locator('.gap.wrong, .gap.right').count(), 0);
+      await press(page, 'Pista');
+      assert.match(await box.innerText(), /^Pista/);
+      const under = () => page.locator('.stage .gap').evaluateAll(all => all.map(g => document.getElementById(g.getAttribute('aria-describedby'))?.textContent ?? ''));
+      assert.match((await under())[0], /_/, 'the letters are under the gap they belong to');
+      for (let k = 0; k < n; k++) await gaps.nth(k).fill('zzz');
+      await press(page, 'Conferir');
+      await press(page, 'Ver a resposta');
+      const { q } = await current(page);
+      assert.deepEqual(await under(), q.stem.filter(Array.isArray).map(g => g[0]), 'and so is the answer');
+      const test = await screen({ storage: await here({ pos: { unit: 'k007', step: 'final', i: 0 } }) });
+      await test.go('aula');
+      await skipTo(test, gapped);
+      const a = await current(test);
+      await test.locator('.stage .gap').first().fill(a.q.stem.find(Array.isArray)[0]);
+      await press(test, 'Responder');
+      assert.match(await test.locator('.stage [aria-live]').first().innerText(), /^Falta/);
+      assert.equal(await test.locator('.gap.wrong, .gap.right').count(), 0, 'a test does not say which one is right');
+    },
+    async 'on a phone a table that does not fit turns into blocks, and a full stop stays with the gap it closes'() {
+      const table = async (width, unit) => {
+        const page = await screen({ width, height: 749, touch: width < 700, storage: await here({ pos: { unit, step: 'grammar', i: 0 } }) });
+        await page.go('aula');
+        await skipTo(page, () => !!document.querySelector('.stage .tablewrap'));
+        return page.evaluate(() => {
+          const wrap = document.querySelector('.stage .tablewrap'), gaps = [...wrap.querySelectorAll('.gap')];
+          const alone = gaps.filter(g => { const next = g.nextSibling; if (next?.nodeType !== 3 || !/^[.,?!]/.test(next.data)) return false; const r = document.createRange(); r.setStart(next, 0); r.setEnd(next, 1); return r.getBoundingClientRect().top > g.getBoundingClientRect().bottom - 2; });
+          return { over: wrap.scrollWidth - wrap.clientWidth, stacked: wrap.classList.contains('stacked'), out: gaps.filter(g => g.getBoundingClientRect().right > innerWidth).length, alone: alone.length, columns: wrap.querySelectorAll('[role=columnheader]').length, labels: [...wrap.querySelectorAll('tbody tr:first-child td')].map(d => d.dataset.head) };
+        });
+      };
+      const wide = await table(390, 'b030');
+      assert.deepEqual([wide.over, wide.stacked, wide.out], [0, true, 0]);
+      assert.equal(wide.labels.length, wide.columns);
+      assert.ok(wide.labels.every(Boolean), 'each form says the name of its column');
+      const short = await table(390, 'g002');
+      assert.deepEqual([short.over, short.alone], [0, 0]);
+      const desk = await table(1280, 'b030');
+      assert.deepEqual([desk.over, desk.stacked], [0, false]);
+    },
+    async 'what Aspen answers comes without marks, its English can be heard, and a long answer opens at its beginning'() {
+      const text = `Com **you**, o inglês usa *are*:\n\n- *You are late.*\n- *Are you ready?*\n\n${'O plural antigo de you virou singular, e o verbo ficou como estava. '.repeat(14)}`;
+      const page = await screen({ width: 390, height: 749, touch: true, claude: { reply: { text }, voice: { said: [] } } });
+      await page.go('aula');
+      await page.locator('.cmd textarea').fill('Por que are com you?');
+      await page.locator('.cmd button[type=submit]').click();
+      const bubble = page.locator('.side .bubble').last();
+      await bubble.locator('li').first().waitFor();
+      assert.doesNotMatch(await bubble.innerText(), /\*/);
+      assert.equal(await bubble.locator('strong').first().innerText(), 'you');
+      assert.equal(await bubble.locator('li').count(), 2);
+      const [top, pane] = await Promise.all([bubble.evaluate(b => b.getBoundingClientRect().top), page.locator('.side [role=log]').evaluate(l => l.getBoundingClientRect().top)]);
+      assert.ok(top >= pane && top < pane + 120, `the answer begins at ${top - pane} in the pane`);
+      await bubble.getByRole('button', { name: 'Ouvir: You are late.' }).click();
+      await page.waitForFunction(() => window.__voice.said.includes('You are late.'));
     },
     async 'a conversation left halfway goes on where it was, or starts again'() {
       const page = await screen(), begin = async () => { await page.go('guia/livre'); await page.locator('#assunto-telefone button').click(); await page.waitForSelector('.stage .act-head'); };

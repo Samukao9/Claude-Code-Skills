@@ -1,6 +1,6 @@
 // The pane beside the lesson: a question to Aspen, or a page of the book.
 import { h, icon, button, textbox, coarse, toast } from './dom.js';
-import { en, copyForClaude } from './parts.js';
+import { en, copyForClaude, message as drawn, noVoice } from './parts.js';
 import { rootView } from './root.js';
 import { dropzone, sheet } from './bookstep.js';
 import { isOpen } from '../book.js';
@@ -75,12 +75,18 @@ export function openChat(where, message) {
   const field = textbox({ 'aria-label': 'Sua pergunta para a Aspen', placeholder: 'Em português ou em inglês' });
   const form = h('form', { on: { submit: e => { e.preventDefault(); send(field.value.trim()); } } }, field, h('button', { type: 'submit', class: 'btn main', 'aria-label': 'Enviar' }, icon('send')));
   field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); } });
-  const bubble = (who, text) => { const b = h('div', { class: `bubble chat ${who === 'you' ? 'me' : ''}`.trim() }, text); log.append(b); b.scrollIntoView({ block: 'end' }); return b; };
-  const note = (...kids) => { const n = h('div', { class: 'fb' }, kids); log.append(n); n.scrollIntoView({ block: 'end' }); return n; };
-  if (!turns.length) log.append(h('p', { class: 'muted' }, 'Pergunte qualquer coisa sobre o que está na tela. A atividade espera por você no mesmo ponto.'));
+  let left = 0;
+  /** The end of the talk is in sight, up to the beginning of what was said last. Who moves the pane while an answer arrives stays where they went. */
+  const follow = el => { if (Math.abs(log.scrollTop - left) > 2) return; log.scrollTop = el.getBoundingClientRect().top - log.getBoundingClientRect().top + log.scrollTop - 14; left = log.scrollTop; };
+  const put = el => { left = log.scrollTop; log.append(el); follow(el); return el; };
+  const bubble = (who, text) => put(h('div', { class: `bubble chat ${who === 'you' ? 'me' : ''}`.trim() }, who === 'you' ? text : drawn(text)));
+  const note = (...kids) => put(h('div', { class: 'fb' }, kids));
+  /** The bubble that waits. While the answer comes, what is there of it is drawn again. */
+  const waitingFor = text => { const b = bubble('they', text); return { note, drop: () => b.remove(), show: t => { b.replaceChildren(...drawn(t)); follow(b); } }; };
+  if (!turns.length) log.append(h('p', { class: 'muted' }, `Pergunte qualquer coisa sobre o que está na tela. A atividade espera por você no mesmo ponto.${noVoice() ? '' : ' Toque no inglês de uma resposta para ouvir.'}`));
   openPane('Aspen', null, h('div', { class: 'talkbox' }, log, form));
   turns.forEach(([who, text]) => bubble(who, text));
-  if (asking) Object.assign(asking, { bubble: bubble('they', asking.text), note });
+  if (asking) Object.assign(asking, waitingFor(asking.text));
   if (!coarse() && !(message && beside.matches)) field.focus();
   const prompt = () => chatPrompt({ ...where(), turns });
 
@@ -98,13 +104,13 @@ export function openChat(where, message) {
       note(h('p', {}, 'O Claude não está disponível nesta página. Leve a pergunta com o contexto da aula para uma conversa.'), copyForClaude(() => ready));
       return;
     }
-    asking = { text: '…', bubble: bubble('they', '…'), note };
+    asking = { text: '…', ...waitingFor('…') };
     try {
-      const reply = await ask(prompt(), { onText: t => { const { bubble: b } = asking; b.textContent = asking.text = t; b.parentNode.scrollTop = b.parentNode.scrollHeight; } });
-      asking.bubble.textContent = reply;
+      const reply = await ask(prompt(), { onText: t => asking.show(asking.text = t) });
+      asking.show(reply);
       turns.push(['they', reply]);
     } catch (e) {
-      asking.bubble.remove();
+      asking.drop();
       turns.pop();
       asking.note(h('p', {}, explainAi(e)), button('Tentar de novo', { icon: 'again', on: ev => { ev.currentTarget.closest('.fb').remove(); mine.remove(); send(text); } }));
     } finally { asking = null; }

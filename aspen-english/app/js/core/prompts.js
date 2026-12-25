@@ -1,5 +1,6 @@
 // What Aspen asks Claude, and how the reply is checked before it reaches the screen.
 import { checkAnswer } from './check.js';
+import { plain } from './rich.js';
 
 const ASPEN = `You are Aspen, a private teacher of American English for Brazilians. You are warm, direct and precise.
 You write modern American English. Notes to the student are in Brazilian Portuguese: plain words, no jargon, no filler, no emoji.`;
@@ -51,9 +52,9 @@ export function readJson(text) {
 export function readCorrection(v) {
   if (!v || typeof v !== 'object' || !str(v.corrected) || !Array.isArray(v.fixes)) return null;
   const fixes = v.fixes.filter(f => f && str(f.mine) && str(f.fix) && f.mine.trim() !== f.fix.trim())
-    .map(f => ({ mine: f.mine.trim(), fix: f.fix.trim(), why: str(f.why) ? f.why : '', tag: str(f.tag) && f.tag ? f.tag : f.fix.toLowerCase().slice(0, 40), kind: f.kind === 'style' ? 'style' : 'error' }));
+    .map(f => ({ mine: plain(f.mine.trim()), fix: plain(f.fix.trim()), why: str(f.why) ? plain(f.why) : '', tag: str(f.tag) && f.tag ? f.tag : f.fix.toLowerCase().slice(0, 40), kind: f.kind === 'style' ? 'style' : 'error' }));
   const errors = fixes.filter(f => f.kind === 'error'), style = fixes.filter(f => f.kind === 'style');
-  const text = k => (str(v[k]) ? v[k].trim() : '');
+  const text = k => (str(v[k]) ? plain(v[k].trim()) : '');
   return { ok: errors.length === 0, praise: text('praise'), corrected: text('corrected'), natural: text('natural'), errors, style, retry: text('retry') };
 }
 
@@ -95,7 +96,7 @@ Reply with JSON only: {"accept":true,"why":"","better":""}`,
 
 export function readJudge(v) {
   if (!v || typeof v.accept !== 'boolean') return null;
-  return { accept: v.accept, why: str(v.why) ? v.why : '', better: str(v.better) ? v.better : '' };
+  return { accept: v.accept, why: str(v.why) ? plain(v.why) : '', better: str(v.better) ? plain(v.better) : '' };
 }
 
 /** Images: the exercise as printed, in `shots` pieces, then the answer key when the book has one. `to` is 0 when the exercise has no numbered items. */
@@ -160,7 +161,7 @@ export function chatPrompt({ unit, step, activity, open, turns, learner }) {
 - If the student's message is in English and has a mistake, start with one line: what they wrote, the correction and a brief reason in Portuguese. Then answer.
 - When a question would teach more than an explanation, ask it.
 - Do not suggest schedules, goals, other books, sites or apps.
-- Plain text only, no headings, no tables.`,
+- Plain text, no headings, no tables. Every English word or sentence you give as an example goes between asterisks, like *She's late.*: the page sets it apart and reads it aloud.`,
   );
   const [first, ...rest] = turns;
   const out = [{ role: 'user', content: `${setup}\n\nThe student's message:\n${first[1]}` }];
