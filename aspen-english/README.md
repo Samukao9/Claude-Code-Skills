@@ -1,12 +1,23 @@
 # Aspen: inglês do A1 ao C2
 
-App de navegador em que a professora Aspen leva um brasileiro do A1 ao C2 em inglês americano. O curso é um mapa de pistas de esqui com 330 unidades, e cada unidade tem 13 etapas, da gramática à avaliação final. O app mostra uma atividade por vez, dá pista antes da solução, corrige e retoma do ponto exato. Quem decide o ritmo é o aluno: não há horário, meta diária nem cronômetro.
+App de navegador em que a professora Aspen leva um brasileiro do A1 ao C2 em inglês americano. O curso é um mapa de pistas de esqui com 330 unidades, e cada unidade tem 13 etapas, da gramática à avaliação final. Toda unidade começa pela raiz, que explica por que a língua funciona daquele jeito e quando usar cada forma. O app mostra uma atividade por vez, dá pista antes da solução, corrige e retoma do ponto exato. Quem decide o ritmo é o aluno: não há horário, meta diária nem cronômetro.
 
 ## Usar
 
 O app foi feito para rodar como artifact privado no claude.ai, sem instalação. Ali o Claude corrige os textos, faz o outro personagem nas conversas e responde perguntas, e o progresso acompanha a conta em qualquer aparelho. Para criar o seu, rode o build e peça ao Claude Code um artifact com a pasta `aspen-english/app`.
 
 Na primeira vez, abra Ajustes, escreva o seu perfil e abra os seus PDFs. O app reconhece cada livro pelo número de páginas e guarda o arquivo só naquele aparelho. Depois disso, basta apertar Continuar.
+
+As outras telas servem para consultar e praticar sem sair do ponto da aula:
+
+| Tela | O que tem |
+|---|---|
+| Mapa | as pistas, as unidades e o ponto em que você está |
+| Guia | as 330 raízes por assunto, tempos verbais, verbos irregulares, listas, sons, preposições desenhadas, conversas, palavras e livros. Ali também fica a sondagem, que mostra o que você já usa e por onde começar |
+| Caderno | erros recorrentes, vocabulário encontrado, palavras guardadas e os textos que você escreveu |
+| Progresso | o que está dominado em cada etapa, as pendências e o registro para levar a outra conversa |
+
+A lupa procura no curso inteiro, em português ou inglês. O botão ao lado dela troca o modo claro pelo escuro, e o tamanho da letra fica em Ajustes.
 
 ## Rodar no computador
 
@@ -41,21 +52,21 @@ O segundo comando usa o app como um aluno usaria e precisa do Playwright com o C
 | Variável | Para quê |
 |---|---|
 | `AXE_DIR` | pasta com o `axe.min.js`; verifica a acessibilidade de cada tela |
-| `TERESA_BOOKS` | pasta com `essential.pdf` e `azar.pdf`; testa a etapa do livro com os arquivos reais |
+| `ASPEN_BOOKS` | pasta com `essential.pdf` e `azar.pdf`; testa a etapa do livro com os arquivos reais |
 | `PDFJS_DIR` | cópia do PDF.js 3.11.174; dispensa a internet |
 
 ## Onde está cada coisa
 
 | Pasta | O que tem |
 |---|---|
-| `content/` | unidades, sons, pronúncias e mapas dos livros. O formato está em [`content/FORMAT.md`](content/FORMAT.md) |
+| `content/` | unidades, listas de consulta, verbos, sons, pronúncias e mapas dos livros. O formato está em [`content/FORMAT.md`](content/FORMAT.md) |
 | `tools/` | valida `content/` e gera `app/data/` |
 | `app/js/core/` | as regras das aulas, sem tela, testadas no Node |
 | `app/js/ui/` | as telas |
 | `app/js/{ai,voice,book,data,platform}.js` | a porta única para Claude, voz, PDF, dados e recursos do claude.ai |
 | `tests/` | testes do Node e do navegador |
 
-[`PROMPT.md`](PROMPT.md) é o prompt para o Claude Code recriar ou evoluir o app. Ele traz o contrato pedagógico, o endereço de cada parte dos livros e as falhas das digitalizações. O porquê das decisões está na [spec](../docs/superpowers/specs/2026-12-24-aspen-english-design.md).
+[`PROMPT.md`](PROMPT.md) é o prompt para o Claude Code recriar ou evoluir o app. Ele traz o contrato pedagógico, o endereço de cada parte dos livros e as falhas das digitalizações. O porquê das decisões está em duas specs: a [da primeira versão](../docs/superpowers/specs/2026-12-24-teresa-english-design.md), quando a professora ainda se chamava Teresa, e a [da segunda](../docs/superpowers/specs/2026-12-24-aspen-v2-design.md).
 
 ## Livros
 

@@ -6,7 +6,7 @@ Preencha a seção "Aluno", anexe os PDFs da seção "Materiais" e cole tudo o q
 
 Crie um aplicativo web em que eu estudo inglês com a Aspen, do A1 à fluência avançada do C2. A Aspen é minha professora particular, especializada em ensinar brasileiros a se comunicar com naturalidade em inglês americano.
 
-O aplicativo está pronto quando eu abro um link no navegador, sem VPN e sem instalar nada, aperto um botão e estudo qualquer unidade pelas 13 etapas, com correção. Se eu fechar a aba no meio de uma atividade, volto exatamente a ela, inclusive em outro aparelho.
+O aplicativo está pronto quando eu abro um link no navegador, sem VPN e sem instalar nada, aperto um botão, entendo por que cada regra funciona daquele jeito e estudo qualquer unidade pelas 13 etapas, com correção. Se eu fechar a aba no meio de uma atividade, volto exatamente a ela, inclusive em outro aparelho.
 
 ## Aluno
 
@@ -32,12 +32,12 @@ O Superpowers é um plugin: `/plugin install superpowers@claude-plugins-official
 | 4 | `context7-mcp` | `upstash/context7` | documentação atual de cada biblioteca |
 | 5 | `ui-ux-pro-max` | `nextlevelbuilder/ui-ux-pro-max-skill` | sistema visual e regras de uso |
 | 5 | `frontend-design` | `anthropics/skills` | identidade própria |
-| 7 | `agent-browser` | `vercel-labs/agent-browser` | usar o app no navegador |
-| 7 | `accessibility-review` | `anthropics/knowledge-work-plugins` | auditoria WCAG 2.1 AA |
-| 7 | `code-review` | `mattpocock/skills` | código contra a spec |
-| 7 | `systematic-debugging` | Superpowers | achar a causa antes de consertar |
-| 8 | `humanizer` | `blader/humanizer` | textos em português que soam escritos por gente |
-| 8 | `verification-before-completion` | Superpowers | rodar antes de afirmar |
+| 8 | `agent-browser` | `vercel-labs/agent-browser` | usar o app no navegador |
+| 8 | `accessibility-review` | `anthropics/knowledge-work-plugins` | auditoria WCAG 2.1 AA |
+| 8 | `code-review` | `mattpocock/skills` | código contra a spec |
+| 8 | `systematic-debugging` | Superpowers | achar a causa antes de consertar |
+| 9 | `humanizer` | `blader/humanizer` | textos em português que soam escritos por gente |
+| 9 | `verification-before-completion` | Superpowers | rodar antes de afirmar |
 | todas | `caveman` | `juliusbrussee/caveman` | suas mensagens de status para mim; app, spec e README ficam em linguagem completa |
 
 ## Fases
@@ -52,13 +52,13 @@ Pronto quando cada skill da tabela está instalada ou foi recusada por mim.
 
 Leia os PDFs e procure você mesmo todo fato que dá para procurar. Depois use `brainstorming` e `grilling` para me trazer, numa rodada só, as decisões que mudam o que será construído, cada uma com a sua recomendação. Escreva a spec em `docs/superpowers/specs/` com o vocabulário do projeto: unidade, etapa, atividade, tentativa, registro, pendência.
 
-Pronto quando cada regra do contrato pedagógico aponta para um comportamento do app na spec e eu aprovei a spec. Daí até a fase 8, siga sem esperar por mim: o plano, o modo de execução e as escolhas reversíveis são seus, anotados na spec.
+Pronto quando cada regra do contrato pedagógico aponta para um comportamento do app na spec e eu aprovei a spec. Daí até a fase 9, siga sem esperar por mim: o plano, o modo de execução e as escolhas reversíveis são seus, anotados na spec.
 
 ### 3. Mapear os livros
 
-Para cada exercício dos quatro livros, registre a página, a faixa vertical na página, a quantidade de itens e o recorte do gabarito. Ligue cada apêndice e cada exercício adicional à unidade que prepara para ele. O mapa guarda só números. Desenhe os recortes por cima das páginas e confira olhando.
+Para cada exercício dos quatro livros, registre a página, a faixa vertical na página, a quantidade de itens e o recorte do gabarito. Para cada seção de teoria (as letras A, B, C dos três livros do Murphy e os quadros numerados do Azar), registre a página e a altura em que ela começa. Ligue cada apêndice e cada exercício adicional à unidade que prepara para ele. O mapa guarda só números. Desenhe os recortes por cima das páginas e confira olhando.
 
-Pronto quando 100% das unidades e dos exercícios estão no mapa, o build falha se uma parte de um livro ficar sem unidade no app, e cada página ausente ou ilegível está numa lista de pendências.
+Pronto quando 100% das unidades, das seções e dos exercícios estão no mapa, o build falha se uma parte de um livro ficar sem unidade no app, e cada página ausente ou ilegível está numa lista de pendências.
 
 ### 4. Motor e tracer bullet
 
@@ -68,23 +68,31 @@ Pronto quando um teste no navegador percorre as 13 etapas dessa unidade, fecha a
 
 ### 5. Interface
 
-Defina o sistema visual com `ui-ux-pro-max` e dê identidade a ele com `frontend-design`. A tela inicial mostra onde estou no curso e tem um botão principal, Continuar.
+Defina o sistema visual com `ui-ux-pro-max` e dê identidade a ele com `frontend-design`. A tela inicial mostra onde estou no curso e tem um botão principal, Continuar. Um botão sempre à vista troca o modo claro pelo escuro.
 
-Pronto quando toda tela funciona de 360 a 1440 px, no claro e no escuro, só com o teclado, e o axe não aponta nenhuma violação.
+Pronto quando toda tela funciona de 360 a 1440 px, no claro e no escuro, só com o teclado, o axe não aponta nenhuma violação e, numa janela de 610 px de altura, cada atividade nova começa logo abaixo da barra do topo.
 
 ### 6. Conteúdo
 
 Escreva as unidades com texto original, inglês americano e situações que ficam mais exigentes ao longo do curso: uma para cada unidade do Essential, com o Basic ao lado, uma para cada unidade do Intermediate e as que cobrirem os 20 capítulos do Azar. O C2 não tem livro. Ele trata de nuance e de uso: registro, ironia, ênfase, colocações, expressões, metáforas, humor, coesão, debate, negociação, entrevista e fala rápida.
 
-Pronto quando todas essas unidades existem e passam no validador, e o corretor aceita as variações válidas de cada resposta e recusa os erros que a própria unidade ensina a evitar.
+Para cada unidade, leia as páginas dela, ligue cada seção do livro à atividade que a ensina e escreva a raiz pedida no contrato. Depois releia o conteúdo por tipo, um de cada vez: todos os pares de erro, todas as traduções, todos os exemplos. O erro que se repete vira regra do validador.
 
-### 7. Verificar
+Pronto quando todas essas unidades existem e passam no validador, cada seção dos quatro livros tem uma atividade, e o corretor aceita as variações válidas de cada resposta e recusa os erros que a própria unidade ensina a evitar.
+
+### 7. Guia e sondagem
+
+Reúna num guia o que serve para consultar fora da ordem da aula: as raízes por assunto, os tempos verbais com a frase que se monta na tela, os verbos irregulares em famílias, as listas de referência dos livros em grupos com a mesma razão, os sons, as preposições desenhadas, as conversas e o vocabulário. Cada parte tem treino. A sondagem pergunta por assunto, sem pista, mostra o que já uso e aponta a primeira unidade que vale estudar.
+
+Pronto quando a busca acha uma dúvida em português ("por que are"), uma palavra, um verbo e um item de lista, e quando treinar ou sondar não muda o ponto da aula nem as unidades encerradas.
+
+### 8. Verificar
 
 Use o app como eu usaria, com `agent-browser`. Depois passe `accessibility-review` e `code-review`, e conserte com `systematic-debugging`. Provoque cada uma destas situações: resposta do Claude que chega depois que saí da atividade, dois aparelhos com progresso diferente, aparelho novo com o banco lento, falta de rede, microfone negado, PDF trocado, clique duplo em Continuar e documento corrompido no banco.
 
 Pronto quando cada situação tem um teste que falhou antes do conserto e a suíte inteira passa.
 
-### 8. Entregar
+### 9. Entregar
 
 Crie o artifact privado, ou atualize o que já existe. Se a sessão não puder criar artifacts, entregue o site estático e diga o que ele perde. Passe `humanizer` nos textos em português, escreva o README e rode tudo de novo com `verification-before-completion`.
 
@@ -107,6 +115,17 @@ Eu decido quando começar, parar e continuar. O app mostra a próxima atividade 
 - As etapas reaproveitam a gramática e o vocabulário da página: a frase do livro vira diálogo para escuta, o diálogo vira simulação e a simulação vira um texto meu.
 - A unidade seguinte abre quando eu autorizo.
 
+### O porquê
+
+Toda regra vem com a razão dela. Cada unidade abre com a raiz, em português e com exemplos em inglês:
+
+- A ideia central, de onde saem todas as formas da unidade.
+- Cada forma com a situação em que eu a uso, o motivo, um exemplo e a tradução. Em am/is/are: por que am com I, por que is com uma pessoa ou coisa só, por que are com you e com mais de um.
+- As dúvidas de um brasileiro ("Por que...?"), respondidas pela origem da forma, pela comparação com o português ou pelo que o ouvido exige.
+- A pergunta de bolso, que eu me faço na hora de falar.
+
+O porquê também é exercício: diante de uma frase nova, escolho a razão da forma, e explico uma dúvida com minhas palavras antes de ver a resposta. Depois de um erro, a correção leva à raiz.
+
 ### Material
 
 - Os quatro livros são todo o material de estudo, e nada de fora é indicado. O C2 é criado pela Aspen e marcado assim.
@@ -126,7 +145,7 @@ O app guarda unidade, página, etapa, exercício, itens concluídos, vocabulári
 
 | Etapa | O que ela precisa ter |
 |---|---|
-| 1. Grammar | Lógica da estrutura, significado, formação, usos, limites e exceções. Afirmativa, negativa, pergunta e contração quando existirem. Função das palavras, comparação com estruturas parecidas, erros comuns de brasileiros, diferenças entre inglês britânico e americano. Exemplos criados por mim. |
+| 1. Grammar | A raiz, como está em O porquê. Significado, formação, usos, limites e exceções. Afirmativa, negativa, pergunta e contração quando existirem. Função das palavras, comparação com estruturas parecidas, erros comuns de brasileiros, diferenças entre inglês britânico e americano. Exemplos criados por mim. |
 | 2. Vocabulary | Palavras da unidade, dos enunciados, dos exemplos e das ilustrações. Para cada termo novo: significado no contexto, definição simples em inglês, IPA americano, sílaba tônica, classe gramatical e exemplos. Quando couber: outros sentidos, família, sinônimos, antônimos, collocations, phrasal verbs, expressões e gírias. Grau de formalidade e uma frase minha com a palavra. |
 | 3. PDF exercises | Todos os exercícios originais, na ordem e na numeração do livro, em blocos pequenos. Cada resposta corrigida e explicada, alternativas válidas aceitas, gabarito só depois da tentativa, prática extra onde eu tiver dificuldade. |
 | 4. Listening | Frases, histórias e diálogos da unidade em voz. Áudio primeiro, sem transcrição: ideia geral, depois detalhes. Ditado, velocidades diferentes, contrações e palavras que se unem na fala. Depois da tentativa, a transcrição e a explicação do que não entendi. Sem voz, o app diz quando ativá-la. |
@@ -163,8 +182,8 @@ Na fórmula, N é o número da unidade e a página é a do PDF. A teoria fica na
 | Livro | PDF | Cobre | Unidades | Resto do livro |
 |---|---|---|---|---|
 | *Essential Grammar in Use*, Murphy, 2ª ed., britânico | 299 páginas | A1 e A2: 114 unidades, 451 exercícios | 9 + 2(N-1) | apêndices 237, exercícios adicionais 246, gabarito 263, gabarito dos adicionais 291 |
-| *Basic Grammar in Use*, Murphy, 4ª ed., americano | 319 páginas | A1 e A2: 113 unidades, 444 exercícios | 14 + 2(N-1) | apêndices 240, adicionais 249, gabarito 281, gabarito dos adicionais 308 |
-| *Grammar in Use Intermediate*, Murphy, 4ª ed., americano | 387 páginas | B1 e B2: 142 unidades, 551 exercícios | 14 + 2(N-1) | apêndices 298, adicionais 308, gabarito 343, gabarito dos adicionais 375 |
+| *Basic Grammar in Use*, Murphy, 4ª ed., americano | 319 páginas | A1 e A2: 113 unidades, 444 exercícios | 14 + 2(N-1) | apêndices 240, adicionais 249, guia de estudo 268, gabarito 281, gabarito dos adicionais 308 |
+| *Grammar in Use Intermediate*, Murphy, 4ª ed., americano | 387 páginas | B1 e B2: 142 unidades, 551 exercícios | 14 + 2(N-1) | apêndices 298, adicionais 308, guia de estudo 333, gabarito 343, gabarito dos adicionais 375 |
 | *Understanding and Using English Grammar*, Azar, 3ª ed., americano | 567 páginas | C1: 20 capítulos, 528 exercícios | página impressa + 14, até a 451 | apêndice A*n* na 451 + *n*, gabarito 482 a 558 |
 
 O Essential dá a ordem do A1 e do A2, e a unidade equivalente do Basic entra ao lado dele. As unidades 33 e 34 do Basic não têm par no Essential.
@@ -189,11 +208,16 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - O progresso é salvo no aparelho a cada resposta e sincronizado no banco privado, com um documento por unidade. Dois aparelhos se juntam sem apagar nada.
 - A revisão volta por necessidade, contada em atividades feitas. Nenhuma data entra na conta.
 - IPA e sílaba tônica saem do CMUdict no build.
-- O visual é um mapa de pistas de esqui: verde para A1 e A2, azul para B1 e B2, diamante preto para C1 e diamante duplo para C2.
+- O app e a professora se chamam Aspen: é cidade de esqui, nome de gente nos Estados Unidos e a árvore dourada das montanhas, em que um bosque inteiro nasce de uma raiz só.
+- O visual é uma estação de esqui no começo da neve. O curso é um mapa de pistas, verde para A1 e A2, azul para B1 e B2, diamante preto para C1 e diamante duplo para C2, e cada unidade é um aspen que fica dourado quando é encerrada.
+- As chaves de armazenamento começam com `teresa:`, o nome da primeira versão, para o progresso salvo continuar abrindo.
 
 ## Armadilhas conhecidas
 
 - `'d` é had ou would, `'s` é is ou has, e "Yes, it's." está errado onde "Yes, it is." está certo.
+- Recusar uma resposta certa é tão grave quanto aceitar uma errada. Passe pelo corretor todos os exemplos e traduções que a própria unidade dá como certos, e todos os erros que ela mostra.
+- Uma opção errada que um nativo diria numa conversa confunde em vez de ensinar. Troque a opção ou diga o registro: formal, informal, britânico.
+- O Essential é britânico, e o conteúdo do app é americano: `gotten`, `on the weekend`, `the team is`. A diferença entra como nota na unidade.
 - "22" e "twenty-two" valem o mesmo. Um algarismo trocado conta como erro, mesmo que pareça só um dedo no lugar errado.
 - Os recursos da página do artifact (`claude.use`) podem demorar ou não existir. Toda espera tem limite, e o app segue sem o recurso.
 - No celular, a voz pode ficar parada até eu tocar num botão de som que a plataforma desenha no canto da tela. Me avise quando isso acontecer.
@@ -207,3 +231,6 @@ Mude uma destas só se eu pedir ou se um fato mostrar que ela não funciona. Nes
 - O que é apagado num aparelho deixa uma marca, ou o outro aparelho traz de volta.
 - O reconhecimento de voz só diz o que entendeu. Mostre isso e a minha gravação ao lado do modelo, sem nota de sotaque.
 - O CMUdict traz palavras com duas sílabas tônicas principais. Escolha uma à mão.
+- O visualizador do claude.ai marca a página com o tema dele. A escolha que eu fizer no app precisa vencer.
+- Num telefone, a página do livro sai com letra pequena demais. A imagem precisa ampliar e se mover dentro do próprio espaço.
+- A rolagem suave pedida por script continua mesmo com `prefers-reduced-motion`. Troque por rolagem direta nesse caso.

@@ -176,13 +176,22 @@ function envOf(a, foot) {
   };
 }
 
-function settle() {
+/** Windows too low to hold the landscape and an activity. The style sheet has the same height. */
+const low = matchMedia('(max-height: 820px)');
+const narrow = () => innerWidth < 1000;
+
+/** Finds the place of what was just put on the stage. `opening` is the first look at a unit, with its landscape and its name. */
+function settle(opening) {
   arrived = performance.now();
   // Practice about something else: the tip and the steps of this unit step back.
   frame.classList.toggle('elsewhere', run.kind === 'extra' && !!run.back);
+  if (narrow()) rail.open = false;
   drawHead();
   drawRail();
-  if (frame.isConnected) scrollTo({ top: 0 });
+  if (!frame.isConnected) return;
+  if (opening || !low.matches) scrollTo({ top: 0 });
+  // A detour says its name before the first activity. On a phone, the name of the step stays in sight.
+  else ((run.i === 0 && stage.querySelector('.detour')) || (narrow() && !run.detour && rail) || stage.querySelector('.act')).scrollIntoView({ block: 'start' });
 }
 /** The second click of a double click belongs to what was on the stage before. */
 const stray = e => e.detail > 1 && e.timeStamp - arrived < 500;
@@ -220,7 +229,7 @@ function show() {
       a.kind === 'book' && bookChoice(), body,
       h('div', { class: 'row foot' }, next, skip, run.i > 0 && button('Voltar uma', { icon: 'back', kind: 'quiet', on: () => go(-1) }))),
   ].filter(Boolean));
-  settle();
+  settle(first);
   title.focus({ preventScroll: true });
   body.start?.();
 }
@@ -343,7 +352,7 @@ function drawRail() {
   const wasOpen = rail.open;
   rail.replaceChildren(h('summary', {}, icon('lesson'), `Etapa ${stepIndex(run.step) + 1} de ${STEPS.length}: ${stepOf(run.step).en}`, icon('down')),
     h('nav', { 'aria-label': 'Etapas da unidade' }, stepList(get(), run.unit.id, stepStatus, run.step, key => { rail.open = false; openStep(run.unit.id, key, { redo: stepStatus(get(), run.unit.id, key) === 'done' }); })));
-  rail.open = wasOpen || innerWidth >= 1000;
+  rail.open = wasOpen || !narrow();
 }
 
 /** Commands and questions share one field, always in reach. */

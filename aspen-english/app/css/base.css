@@ -49,7 +49,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding: 84px 0 120px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding: calc(var(--bar) + 12px) 0 120px; }
 html[data-size="large"] { font-size: 112.5%; } html[data-size="larger"] { font-size: 125%; }
 body { margin: 0; background: var(--snow); color: var(--ink); font: 400 1.0625rem/1.55 var(--pt); min-height: 100dvh; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
@@ -122,7 +122,7 @@ label.lab .small { font-weight: 400; }
 main { display: block; } main:focus { outline: none; }
 
 /* the horizon: every page stands on the same snow */
-.horizon { display: block; width: 100%; height: clamp(96px, 15vw, 168px); background: linear-gradient(var(--sky-a), var(--sky-b) 82%); }
+.horizon { display: block; width: 100%; height: clamp(96px, min(15vw, 20vh), 168px); background: linear-gradient(var(--sky-a), var(--sky-b) 82%); }
 .snow { fill: var(--snow); } .far { fill: var(--far); } .near { fill: var(--near); } .mass { fill: var(--mass); } .mass-shade { fill: var(--mass-shade); }
 .far-snow { fill: color-mix(in oklab, var(--near) 80%, var(--far)); }
 .sun { fill: var(--sun); } .sun-halo { fill: url(#sun-glow); } .sun-in, .sun-mid, .sun-out { stop-color: var(--halo); } .sun-in { stop-opacity: .75; } .sun-mid { stop-opacity: .3; } .sun-out { stop-opacity: 0; } .cloud { fill: light-dark(rgb(255 255 255 / .82), rgb(255 255 255 / .1)); }

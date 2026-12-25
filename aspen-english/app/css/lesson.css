@@ -1,6 +1,6 @@
 /* The lesson: a strip of landscape, the run with its 13 stops, one activity on a card, and the pocket at the side. */
 .lesson { --pad: clamp(18px, 3vw, 30px); display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
-.strip .horizon { height: clamp(60px, 9vw, 128px); }
+.strip .horizon { height: clamp(60px, min(9vw, 12vh), 128px); }
 .lesson-head { display: grid; gap: 4px; padding: 6px var(--gap) 12px; }
 .lesson-head .line { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; }
 .lesson-head h1 { font: 700 clamp(1.5rem, 3.4vw, 2.125rem)/1.15 var(--en); }
@@ -222,6 +222,8 @@
 }
 
 @media (max-width: 999px) { .lesson-head .small { display: none; } }
+/* a low window starts at the activity, however short it is */
+@media (max-height: 820px) { .stage { min-height: calc(100vh + 60px); } .stage:has(> .detour) { min-height: calc(100vh + 160px); } }
 @media (max-width: 560px) {
   .fix { grid-template-columns: 1fr; gap: 2px; } .fix dd { margin-bottom: 10px; }
   .stage { padding-inline: 10px; } .rail, .lesson-head { padding-inline: 16px; }

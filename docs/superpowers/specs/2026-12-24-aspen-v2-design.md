@@ -38,7 +38,11 @@ Onde aparece:
 
 A unidade de contagem é a seção de teoria: cada letra (A, B, C...) das unidades do Essential, do Basic e do Intermediate, e cada quadro numerado do Azar. As posições das letras saem da leitura das margens das páginas e ficam em `content/books/*.json`.
 
-Cada unidade do app declara em `~covers` quais seções ensina, com um rótulo meu e o ponto em que elas aparecem. O build recusa seção sem dono e ponto que não existe. Exercícios, apêndices e exercícios adicionais já tinham essa trava. Os guias de estudo do Basic e do Intermediate entram como diagnóstico, na tela dos livros.
+Cada unidade do app declara em `~covers` quais seções ensina, com um rótulo meu e o ponto em que elas aparecem. O build recusa seção sem dono e ponto que não existe. Exercícios, apêndices e exercícios adicionais já tinham essa trava, e um teste confere que cada um deles aparece na etapa do livro de alguma unidade.
+
+Os guias de estudo do Basic e do Intermediate são um diagnóstico impresso. A tela da sondagem abre a página certa de cada um e faz o mesmo papel com perguntas próprias.
+
+As listas de referência dos livros (preposições com verbo, substantivo e adjetivo, phrasal verbs, verbos seguidos de -ing ou to, plurais, incontáveis, grafia, britânico e americano) têm item demais para caber em lições. Elas ficam em "Listas", descritas abaixo.
 
 Na aula, cada ideia da etapa Grammar mostra de qual seção do livro ela vem e abre a página ali. A tela Livros lista tudo: livro, unidade, seção, rótulo e a unidade do app que a ensina.
 
@@ -47,15 +51,28 @@ Na aula, cada ideia da etapa Grammar mostra de qual seção do livro ela vem e a
 - Navegação: Mapa, Aula, Guia, Caderno e Progresso. No alto, busca, tema e ajustes.
 - Tema: Automático, Claro e Escuro, no alto e em Ajustes. A escolha vence a do sistema e a do visualizador, é aplicada antes da primeira pintura e viaja com o progresso.
 - Tamanho do texto em Ajustes: normal, grande e maior.
-- Guia: gramática (as raízes), tempos verbais, verbos irregulares, sons, preposições desenhadas, conversas e livros.
+- Guia: gramática (as raízes), tempos verbais, verbos irregulares, listas, sons, preposições desenhadas, conversas, palavras, sondagem e livros.
 - Tempos verbais: uma grade de tempo por aspecto. Escolhe-se pessoa, verbo e forma (afirmativa, negativa, pergunta) e a frase se monta com as peças coloridas, a linha do tempo e o porquê daquela construção.
 - Verbos irregulares: agrupados pelo som, com a razão de cada grupo, e treino.
 - Sons: vogais no mapa da boca comparadas com as do português, consoantes por ponto de articulação, palavras, pares para o ouvido.
+- Listas: 14 listas com cerca de 1.270 itens, cada uma dividida em grupos que têm a mesma razão. "Depend on" e "rely on" ficam juntos porque os dois se apoiam em algo. Cada grupo tem o porquê, exemplos e treino, e a busca acha qualquer item.
+- Sondagem: escolhe-se um dos 27 assuntos e respondem-se até três perguntas por unidade, sem pista. Um erro passa para a unidade seguinte, e dá para parar em qualquer ponto. O resultado mostra o que já está em uso e por onde começar. A sondagem não encerra nem pula unidade, não entra nas estatísticas da aula e não manda erro para o caderno.
 - Conversas: as 330 simulações por tema, para praticar qualquer uma sem mexer no ponto de retomada.
 - Treinos que não mudam o ponto de retomada: palavras, verbos, sons, porquês.
 - Busca geral (tecla `/`): unidades, perguntas "Por que...?", palavras ensinadas, verbos, sons, telas e comandos.
 - Passe: cada trecho de pista terminado vira um carimbo.
 - Atalhos: 1 a 4 escolhem a opção, `/` abre a busca, `?` mostra a lista.
+- Letra miúda do livro: onde a página ou o exercício sai pequeno, um botão ou um toque amplia, e a imagem se move sem levar a página junto.
+- Janela baixa: a unidade abre com a paisagem e o nome, e daí em diante cada atividade começa logo abaixo da barra, para a pergunta e as opções caberem na tela.
+
+## Correção e conteúdo
+
+Recusar uma resposta certa é um erro tão grave quanto aceitar uma errada.
+
+- O que vale sempre fica no corretor: contrações, algarismos e números por extenso, `someone` e `somebody`, um `please` a mais, a expressão de tempo e a oração com when, if ou because que mudam de lugar.
+- O que depende da frase fica no conteúdo, como resposta alternativa. Quando a unidade precisa de uma estrutura específica, o enunciado diz qual.
+- Uma opção errada, ou o lado errado de um par, precisa ser algo que nenhum falante diria naquele contexto. Se alguém diria, o texto traz o registro: formal, informal ou britânico.
+- O build recusa unidade sem raiz, seção de livro sem dono, par com dois erros misturados, exemplo errado que o corretor aceitaria, lacuna cuja resposta repete a palavra ao lado e som anunciado que não aparece nas palavras nem na frase da unidade.
 
 ## Visual
 
@@ -65,5 +82,5 @@ O lugar é uma estação de esqui americana no começo da neve, quando os aspens
 - Cor: neve `#f5f8fb`, tinta `#14283a`, ouro `#f2b233`, madeira `#5a3520`, vermelho de patrulha `#c0321f`, e as cores oficiais das pistas (verde, azul, preta). No escuro, noite `#0c1722` com janelas acesas e pistas iluminadas.
 - Cada pista tem sua hora do dia no cabeçalho da aula: manhã, meio-dia, pôr do sol e noite.
 - Placa de madeira só para o ponto atual no mapa e para o nome das pistas. O resto é quieto.
-- Movimento: só o teleférico anda sozinho. O resto responde a quem usa. Com movimento reduzido, tudo para.
+- Movimento: só o teleférico anda sozinho. O resto responde a quem usa. Com movimento reduzido tudo para, inclusive a rolagem que o app faz.
 - 360 a 1440 px, os dois temas, teclado, contraste AA e alvos de 44 px.

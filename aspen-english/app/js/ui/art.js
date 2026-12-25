@@ -83,17 +83,24 @@ function ridge(roll, w, top, deep, step, bottom, sharp = false) {
   return `${d}V${bottom}H0Z`;
 }
 
+/** The northern lights: ribbons that end in a point. Each pair is the distance from the middle and the part of the height. */
+const AURORA = [
+  'M-150,.5C-20,.02 90,.44 230,.14S430,.34 590,.04S820,.16 1000,-.02C850,.3 760,.24 640,.27S420,.58 260,.38S20,.52 -150,.5Z',
+  'M-900,.34C-800,.06 -720,.3 -610,.1S-440,.22 -330,.05C-420,.32 -520,.26 -610,.27S-800,.4 -900,.34Z',
+];
+
 /**
  * The horizon that opens every page: sky, far mountains, a line of trees, and snow that becomes the page.
+ * It is drawn long enough for a wide and low window to show it from the snow to the sky, and a narrow one shows the middle, where the sun is.
  * @param {{sky: string, seed?: number, w?: number, h?: number, gold?: number}} opts `gold`: how many of the aspens have leaves, 0 to 1
  */
-export function horizon({ sky, seed = 7, w = 1440, h = 170, gold = 1 }) {
+export function horizon({ sky, seed = 7, w = innerWidth < 700 ? 1440 : 2400, h = 170, gold = 1 }) {
   const roll = dice(seed), ground = x => h - 34 + Math.sin(x / 210 + seed) * 9 + Math.sin(x / 77) * 3;
   const el = s('svg', { class: 'horizon', viewBox: `0 0 ${w} ${h}`, preserveAspectRatio: 'xMidYMax slice', 'aria-hidden': 'true' });
-  const stars = Array.from({ length: 60 }, () => s('circle', { class: 'star', cx: n1(roll() * w), cy: n1(roll() * h * 0.55), r: n1(0.5 + roll() * 0.9) }));
+  const sun = { cx: w / 2 + 403, cy: h * 0.42 }, stars = Array.from({ length: Math.round(w / 24) }, () => s('circle', { class: 'star', cx: n1(roll() * w), cy: n1(roll() * h * 0.55), r: n1(0.5 + roll() * 0.9) }));
   el.append(...stars,
-    s('circle', { class: 'sun-halo', cx: w * 0.78, cy: h * 0.42, r: h * 0.9 }), s('circle', { class: 'sun', cx: w * 0.78, cy: h * 0.42, r: h * 0.12 }),
-    s('path', { class: 'aurora', d: `M${w * 0.42} ${h * 0.52}C${w * 0.52} ${-h * 0.1} ${w * 0.6} ${h * 0.5} ${w * 0.7} ${h * 0.05}S${w * 0.9} ${h * 0.36} ${w} ${-h * 0.05}V${h * 0.3}C${w * 0.9} ${h * 0.66} ${w * 0.82} ${h * 0.3} ${w * 0.7} ${h * 0.46}S${w * 0.52} ${h * 0.4} ${w * 0.42} ${h * 0.52}Z` }),
+    s('circle', { class: 'sun-halo', ...sun, r: h * 0.9 }), s('circle', { class: 'sun', ...sun, r: h * 0.12 }),
+    ...AURORA.map(ribbon => s('path', { class: 'aurora', d: ribbon.replace(/(-?\d+),(-?[\d.]+)/g, (_, x, y) => `${w / 2 + +x} ${n1(y * h)}`) })),
     s('path', { class: 'far', d: ridge(roll, w, h * 0.3, h * 0.26, 96, h, true) }),
     s('path', { class: 'near', d: ridge(roll, w, h * 0.52, h * 0.16, 180, h) }));
   const wood = [];
