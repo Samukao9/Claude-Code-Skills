@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
@@ -68,4 +69,14 @@ test('the name of a section leads to its place on the page', () => {
   assert.deepEqual(sectionAt(books, 'azar A-5'), { book: 'azar', page: 457, y: 0.1, name: 'Azar, quadro A-5' });
   assert.equal(sectionAt(books, 'ess 7C'), null);
   assert.equal(sectionAt(books, 'bas 7A'), null);
+});
+
+test('each part of a study guide of the books has a page and leads to a subject of the course', () => {
+  const read = f => fs.readFileSync(new URL(`../content/${f}`, import.meta.url), 'utf8');
+  const subjects = read('topics.txt').split('\n').map(l => l.split(' | ')[0]).filter(k => /^[a-z]+$/.test(k));
+  for (const key of ['bas', 'int']) {
+    const book = JSON.parse(read(`books/${key}.json`)), [from, to] = ['Guia de estudo', 'Gabarito'].map(name => book.sections.find(s => s.name === name).from);
+    assert.ok(book.study.length > 10);
+    for (const x of book.study) { assert.ok(x.page >= from && x.page < to && x.y > 0 && x.y < 1, x.name); for (const k of x.of) assert.ok(subjects.includes(k), `${x.name}: ${k}`); }
+  }
 });

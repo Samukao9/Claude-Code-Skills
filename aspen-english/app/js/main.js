@@ -47,15 +47,15 @@ async function study(what, step) {
   goTo('aula');
 }
 const paste = () => pasteDialog(app, () => { forget(); draw(); });
-/** Practice that a page asks for. It ends with a way back to that page. */
-async function practice(name, make) {
+/** Practice that a page asks for. It ends with a way back to that page, or on it when it shows the result. */
+async function practice(name, make, { report } = {}) {
   const back = location.hash;
   goTo('aula');
   await lessonReady;
-  await practise(name, make, { back });
+  await practise(name, make, { back, report });
 }
 const setPrefs = change => { store.update(x => ({ ...x, prefs: { ...x.prefs, ...change } })); applyLook(store.get().prefs); };
-const actions = { study, paste, setPrefs, practise: practice, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile };
+const actions = { study, paste, setPrefs, redraw: () => draw(), practise: practice, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile };
 
 function saveProfile(p) {
   app.learner = p;

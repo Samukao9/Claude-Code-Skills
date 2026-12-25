@@ -2,11 +2,13 @@
 import { h, icon, button, runSign, dialog } from './dom.js';
 import { en } from './parts.js';
 import { stepList } from './report.js';
+import { probeTag } from './probe.js';
 import { mountain } from './scene.js';
 import { s, dice, tree, SKY } from './art.js';
 import { printed, refPages, span, chapterName } from '../core/books.js';
 import { stepOf, stepIndex, STEPS, RUNS, numberIn, nameOf } from '../core/plan.js';
 import { place, stepStatus } from '../core/session.js';
+import { probeStatus } from '../core/probe.js';
 
 /** Where in the books a unit comes from, one line for each. */
 export const refLines = (app, u) => u.refs.map(r => {
@@ -24,6 +26,7 @@ export function openUnit(app, id, study) {
     h('div', { class: 'row' }, button(u.id === now.unit ? 'Continuar daqui' : 'Estudar esta unidade', { kind: 'main', on: () => begin() }),
       h('a', { class: 'btn', href: `#guia/gramatica/${id}`, on: { click: () => d.close() } }, icon('root'), 'Ver o porquê antes'),
       state.closed.includes(id) && h('span', { class: 'tag solid' }, icon('check'), 'Encerrada')),
+    probeStatus(state, id) !== 'none' && h('p', { class: 'row' }, h('span', { class: 'muted' }, 'Na sondagem:'), probeTag(probeStatus(state, id))),
     u.id !== now.unit && !now.fresh && h('p', { class: 'small muted' }, `Seu ponto de retomada passa para cá. O que você já fez em "${app.index.byId[now.unit].title}" continua guardado.`),
     h('details', { class: 'more' }, h('summary', {}, icon('down'), 'Ir direto para uma etapa'), h('div', { class: 'rail' }, stepList(state, id, stepStatus, null, begin))));
   d.dataset.run = u.run;
@@ -64,7 +67,7 @@ export function mapScreen(app, { study, paste }) {
     h('p', { class: 'where' }, runSign(u.run), here.fresh ? `Pista verde, unidade 1 de ${units.length} até o topo do C2` : `${nameOf(u)}, etapa ${stepIndex(here.step) + 1} de 13: ${stepOf(here.step).en}`),
     h('h1', { lang: 'en' }, u.title), en(u.goal, 'p'),
     button(here.fresh ? 'Começar a primeira aula' : 'Continuar', { kind: 'main', on: () => study() }),
-    here.fresh && h('p', {}, 'Já estudou com a Aspen antes? ', h('button', { type: 'button', class: 'linkish', on: { click: paste } }, 'Cole seu último registro'), '.')));
+    here.fresh && h('p', {}, 'Já estudou com a Aspen antes? ', h('button', { type: 'button', class: 'linkish', on: { click: paste } }, 'Cole seu último registro'), '. Já usa um pouco de inglês? ', h('a', { href: '#guia/sondagem' }, 'Faça uma sondagem'), '.')));
 
   const blocks = Object.entries(RUNS).map(([run, r], k) => {
     const mine = segments.filter(x => x.run === run), all = mine.flatMap(x => x.units);

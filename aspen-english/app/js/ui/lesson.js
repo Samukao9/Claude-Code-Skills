@@ -103,15 +103,15 @@ export const redoPending = p => load(() => bringUnit(p.unit, p.step), ({ unit, e
   show();
 });
 
-function startExtra(name, again, acts, back) {
+function startExtra(name, again, acts, { back, report } = {}) {
   if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
-  run = { kind: 'extra', name, again, back, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
+  run = { kind: 'extra', name, again, back, report, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
   show();
 }
 
-/** Practice asked for on another page. `make(round)` brings the activities, and each new block is another round. */
-export function practise(name, make, { back, round = (get().clock % 997) + 1 } = {}) {
-  return load(() => make(round), acts => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, back));
+/** Practice asked for on another page. `make(round)` brings the activities, and each new block is another round. With `report`, the page it came from shows how it went. */
+export function practise(name, make, { back, report, round = (get().clock % 997) + 1 } = {}) {
+  return load(() => make(round), acts => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, { back, report }));
 }
 const wayBack = () => run.back && h('a', { class: 'btn', href: run.back }, icon('back'), run.back.startsWith('#guia') ? 'Voltar para o guia' : 'Voltar para o caderno');
 
@@ -139,8 +139,11 @@ function envOf(a, foot) {
   return {
     unit, books: app.books, get learner() { return app.learner; },
     finish(code, { mine } = {}) {
-      if (!counted && mine !== undefined) keep(a.id, mine);
-      count(code);
+      // What only finds out where the learner is does not count as study.
+      if (a.keep) { if (!counted) update(s => a.keep(s, code, mine)); counted = true; } else {
+        if (!counted && mine !== undefined) keep(a.id, mine);
+        count(code);
+      }
       if (left) return;
       run.closed = true;
       foot.enable('Continuar', true);
@@ -196,7 +199,7 @@ function show() {
       if (focus) requestAnimationFrame(() => next.scrollIntoView({ block: 'nearest' }));
     },
   };
-  const skip = button('Pular por enquanto', { kind: 'quiet', on: () => {
+  const skip = a.keep ? button('Ainda não sei', { on: () => { update(s => a.keep(s, '0', '')); advance(); } }) : button('Pular por enquanto', { kind: 'quiet', on: () => {
     if (run.kind === 'step') update(s => record(s, { unit: run.unit.id, step: run.step, id: a.id, code: 'k', why: a.label }));
     toast(run.kind === 'step' ? 'Guardada nas pendências.' : 'Pulada.');
     advance();
@@ -228,6 +231,8 @@ function bookChoice() {
 const detourStrip = () => h('div', { class: 'detour' }, h('p', {}, h('strong', {}, run.kind === 'extra' ? run.name : stepOf(run.step).en), ': desvio da aula. O ponto de retomada está guardado.'), h('div', { class: 'row' }, wayBack(), button('Voltar para a aula', { on: resume })));
 
 function go(by) {
+  // The answers so far can leave an activity with nothing to add.
+  if (by > 0) run.acts = run.acts.filter((a, i) => i <= run.i || !a.over?.(get()));
   run.i += by;
   if (run.acts[run.i]) {
     if (run.kind === 'step') {
@@ -238,6 +243,7 @@ function go(by) {
     show();
     return;
   }
+  if (run.report) { const { back } = run; forget(); location.hash = back; return; }
   if (run.kind === 'extra') { showExtraEnd(); return; }
   update(s => finishStep(s, run.unit.id, run.step));
   if (run.step === 'final') { showUnitEnd(); return; }

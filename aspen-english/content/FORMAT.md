@@ -105,6 +105,7 @@ Outras instruções entre colchetes funcionam como frase inteira: `[Passe para a
 | `topics.txt` | `be \| Be \| ser e estar \| g001-g003 b001`. Toda unidade entra em um assunto, e só em um |
 | `sounds.txt` | os sons, com os pares que os brasileiros confundem |
 | `lists/*.txt` | as listas de consulta |
+| `books/*.json` | o que existe em cada livro e em que página, sem o texto dele. `study` lista as partes do guia de estudo impresso (nome, página, altura na página) e os assuntos de `topics.txt` a que cada uma leva |
 
 Uma lista junta itens que obedecem ao mesmo porquê:
 
@@ -118,6 +119,8 @@ oxygen | oxigênio
 ```
 
 A parte entre chaves vira a lacuna do treino. Sem frase, a lacuna sai do próprio item, e sem chaves o item fica só para leitura. Dentro das chaves, `|` sem espaços separa respostas válidas: `{to snow|snowing}`.
+
+A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergunta de `~teach` e um par de `~watch` de cada unidade do assunto.
 
 ## O que costuma quebrar o build
 

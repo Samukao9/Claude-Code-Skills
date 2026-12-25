@@ -48,7 +48,7 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
 };
 
 /** Every kind of page of the guide. */
-const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
+const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
 
 async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
@@ -295,7 +295,7 @@ async function run() {
       await page.waitForTimeout(150);
       assert.equal(await page.locator('.stage .btn.main', { hasText: 'Continuar' }).isVisible(), false, 'the question on screen is still open');
       let state = await saved(page);
-      assert.equal(state.g001.steps.grammar?.ev ?? '', '');
+      assert.equal(state.g001?.steps.grammar?.ev ?? '', '');
       await page.locator('.cmd textarea').fill('aprofundar');
       await page.locator('.cmd textarea').press('Enter');
       await page.waitForSelector('text=A Aspen está escrevendo exercícios novos');
@@ -749,6 +749,77 @@ async function run() {
       await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
       await page.waitForSelector('.listing');
     },
+    async 'a subject is probed without hints, shows what is in use and what deserves a lesson, and changes nothing in the course'() {
+      const page = await screen(), part = '#guia/sondagem/presente';
+      await page.go('guia/sondagem');
+      await page.locator(`main a[href="${part}"]`).click();
+      await page.getByRole('button', { name: 'Começar a sondagem' }).click();
+      await page.waitForSelector('.detour >> text=Sondagem');
+      /** The question the app has for this unit, with its answer. */
+      const asked = (unit, i) => page.evaluate(async ([unit, i]) => {
+        const [{ probeOf }, { loadUnit }, { solutionOf }] = await Promise.all(['core/probe', 'data', 'core/attempt'].map(m => import(`/js/${m}.js`)));
+        const { q, label } = probeOf(await loadUnit(unit), 1)[i];
+        return { kind: 'question', step: 'final', q, label, answer: solutionOf(q) };
+      }, [unit, i]);
+      const onStage = async a => assert.equal(await page.locator('.act-head h2').innerText(), a.label);
+      for (const i of [0, 1, 2]) {
+        const a = await asked('g003', i);
+        await onStage(a);
+        assert.equal(await page.locator('.stage').getByRole('button', { name: /Pista|Ver a resposta/ }).count(), 0);
+        await answer(page, a);
+        assert.equal(await page.locator('.stage .fb.right, .stage .fb.miss').count(), 0, 'the result waits for the end');
+        await forward(page);
+      }
+      await press(page, 'Ainda não sei');
+      const next = await asked('g005', 0);
+      await onStage(next);
+      assert.ok((await page.locator('.stage').innerText()).includes(next.q.stem.find(x => typeof x === 'string' && x.trim().length > 3).trim()), 'after a miss comes another unit');
+      await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
+      await page.waitForSelector('.probed');
+      const row = unit => page.locator(`#sonda-${unit}`);
+      assert.match(await row('g003').innerText(), /Já uso/);
+      assert.match(await row('g004').innerText(), /Vale uma aula/);
+      assert.match(await row('g005').innerText(), /Sem resposta ainda/);
+      await row('g004').locator('summary').click();
+      const first = await asked('g004', 0);
+      await row('g004').getByText(first.answer).waitFor();
+      let state = await saved(page);
+      assert.deepEqual([state.g003.mine['g003:probe'].c, state.g004.mine['g004:probe'].c], ['111', '0']);
+      assert.deepEqual([state.g003.steps, state.main.closed, state.main.clock], [{}, [], 0]);
+      assert.equal(state.main.pos?.unit ?? 'g001', 'g001');
+      await page.getByRole('button', { name: 'Continuar a sondagem' }).click();
+      await page.waitForSelector('.detour >> text=Sondagem');
+      await onStage(next);
+      // The block goes on to its end, and the page of the subject shows what came out.
+      for (let guard = 0; guard < 8 && await page.locator('.stage .detour').count(); guard++) { await press(page, 'Ainda não sei'); await page.waitForTimeout(40); }
+      await page.waitForSelector('.probed');
+      assert.equal(await page.evaluate(() => location.hash), part);
+      await page.locator('.start-here').getByRole('button', { name: 'Estudar esta unidade' }).click();
+      await page.waitForSelector('.stage .act');
+      state = await saved(page);
+      assert.equal(state.main.pos.unit, 'g004');
+    },
+    async 'an answer the diagnosis refused can be defended, and the unit is asked the rest'() {
+      const part = '#guia/sondagem/presente', reply = { text: JSON.stringify({ accept: false, why: 'Falta o verbo.', better: '' }) };
+      for (const claude of [undefined, { reply }]) {
+        const page = await screen({ claude });
+        await page.go(part.slice(1));
+        await page.getByRole('button', { name: 'Começar a sondagem' }).click();
+        await page.waitForSelector('.stage .act .gap, .stage .act textarea, .stage .act input');
+        for (const f of await page.locator('.stage .act input, .stage .act textarea').all()) await f.fill('zebra');
+        await press(page, 'Responder');
+        await forward(page);
+        await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
+        const row = page.locator('#sonda-g003');
+        await row.locator('summary').click();
+        await row.getByRole('button', { name: 'Minha resposta também vale' }).click();
+        if (claude) { await row.getByText('Falta o verbo.').waitFor(); assert.match(await row.innerText(), /Vale uma aula/); continue; }
+        await page.waitForFunction(() => /Pela metade/.test(document.querySelector('#sonda-g003').innerText));
+        await row.locator('summary').click();
+        await row.getByText('Contada como certa por você').waitFor();
+        assert.equal((await saved(page)).g003.mine['g003:probe'].c, 's');
+      }
+    },
     async 'a scene chosen in the guide is the one that opens, and the words of a stretch can be practised'() {
       const page = await screen();
       await page.go('guia/conversas/g001');
@@ -771,7 +842,7 @@ async function run() {
         const seen = await page.evaluate(async () => {
           for (const d of document.querySelectorAll('main details.seg')) d.open = true;
           await new Promise(ok => setTimeout(ok, 100));
-          const rows = [...document.querySelectorAll('.shelf-rows li')].filter(x => !x.querySelector('.muted'));
+          const rows = [...document.querySelectorAll('.shelf-rows li')].filter(x => !x.querySelector('.muted, [href^="#guia/sondagem/"]'));
           return [rows.length, rows.filter(x => !/^#guia\/gramatica\/[gbkd]\d{3}$/.test(x.querySelector('a')?.getAttribute('href') ?? '')).map(x => x.textContent)];
         });
         assert.equal(seen[0], all[k], name);
@@ -963,10 +1034,11 @@ async function run() {
   const only = process.argv[2];
   let failed = 0;
   for (let tries = 0; tries < 50; tries++) { try { await fetch(URL); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
-  await Promise.all(Object.entries(cases).filter(([n]) => !only || n.includes(only)).map(async ([name, fn]) => {
-    const t = Date.now();
+  // A few at a time: with all of them at once, the first pages take longer to load than a case waits.
+  const queue = Object.entries(cases).filter(([n]) => !only || n.includes(only));
+  await Promise.all(Array.from({ length: 6 }, async () => { for (let next; (next = queue.shift());) { const [name, fn] = next, t = Date.now();
     try { await fn(); console.log(`ok   ${name} (${((Date.now() - t) / 1000).toFixed(1)} s)`); } catch (e) { failed++; console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 14).join('\n     ')}\n     ${(e.stack ?? '').split('\n').filter(l => l.includes('e2e.cjs')).slice(0, 2).join(' ')}`); }
-  }));
+  } }));
   if (log.length) { failed++; console.log(`FAIL errors in the page\n     ${[...new Set(log)].slice(0, 12).join('\n     ')}`); }
   await browser.close();
   server.kill();

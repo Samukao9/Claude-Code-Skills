@@ -93,12 +93,13 @@ write('index.json', rows([
   ...segments.map(s => ({ type: 'segment', ...s })),
   ...units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
   ...lists.map(l => ({ type: 'list', key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length })),
+  ...topics.map(t => ({ type: 'topic', ...t })),
 ]));
 write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}:${JSON.stringify(pron[w])}`).join(',\n')}\n}\n`);
 write('sounds.json', rows(Object.values(sounds)));
 fs.mkdirSync(path.join(out, 'lists'));
 for (const l of lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
-write('guide.json', `${JSON.stringify({ verbs, places, tenses, topics })}\n`);
+write('guide.json', `${JSON.stringify({ verbs, places, tenses })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
 write('shelf.json', rows(units.flatMap(u => (u.covers ?? []).flatMap(c => c.at.map(at => ({ at, u: u.id, t: c.pt }))))));
 write('find.json', rows([

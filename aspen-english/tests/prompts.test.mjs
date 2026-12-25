@@ -107,3 +107,11 @@ test('Claude explains with the same logic the unit teaches', () => {
   assert.match(p, /Porque nasceu plural/);
   assert.equal(p.match(/<\/student_text>/g).length, 1);
 });
+
+test('a side question can come from a page that has no unit, or only the name of one', () => {
+  const ask = u => chatPrompt({ unit: u, step: 'Grammar', activity: 'Reading a list.', open: false, turns: [['you', 'Why?']], learner })[0].content;
+  assert.doesNotMatch(ask(null), /Unit in progress|undefined|null/);
+  const named = ask({ id: 'g001', title: unit.title, level: 'A1' });
+  assert.ok(named.includes(`"${unit.title}" (A1)`));
+  assert.doesNotMatch(named, /Key ideas|undefined/);
+});

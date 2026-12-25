@@ -12,12 +12,12 @@ const get = path => {
 };
 
 let index = null;
-/** @returns {Promise<{segments: object[], units: object[], byId: Record<string, object>, lists: object[]}>} */
+/** @returns {Promise<{segments: object[], units: object[], byId: Record<string, object>, lists: object[], topics: object[]}>} */
 export async function loadIndex() {
   if (!index) {
     const rows = await get('index.json');
     const units = rows.filter(r => r.type === 'unit');
-    index = { segments: rows.filter(r => r.type === 'segment'), units, byId: Object.fromEntries(units.map(u => [u.id, u])), lists: rows.filter(r => r.type === 'list') };
+    index = { segments: rows.filter(r => r.type === 'segment'), units, byId: Object.fromEntries(units.map(u => [u.id, u])), lists: rows.filter(r => r.type === 'list'), topics: rows.filter(r => r.type === 'topic') };
   }
   return index;
 }
@@ -30,7 +30,7 @@ export async function loadUnit(id) {
 
 export const loadSounds = async () => Object.fromEntries((await get('sounds.json')).map(s => [s.id, s]));
 export const loadBooks = () => get('books.json');
-/** Verbs, places, tenses and subjects. */
+/** Verbs, places and tenses. */
 export const loadGuide = () => get('guide.json');
 /** One list of the course, with its groups and their reasons. */
 export const loadList = key => get(`lists/${encodeURIComponent(key)}.json`);

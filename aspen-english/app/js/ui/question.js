@@ -39,6 +39,7 @@ function context(a, env) {
     const places = (c.idea.from ?? []).map(t => sectionAt(env.books, t)).filter(Boolean);
     out.push(Object.assign(h('div', { class: 'idea' }, en(c.idea.en, 'p'), pt, places.length > 0 && h('div', { class: 'row small' }, h('span', { class: 'muted' }, 'No livro:'), places.map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => env.openBook(x.book, x.page, x.y) } }, x.name)))), { explain: () => { pt.open = true; } }));
   }
+  if (c.pt) out.push(h('p', {}, h('span', { class: 'muted' }, 'Em português: '), c.pt));
   if (c.clue) out.push(h('p', {}, h('span', { class: 'muted' }, 'A palavra quer dizer: '), en(c.clue)));
   if (c.text) out.push(readingBox(c.text, env));
   if (c.audio) out.push(audioBar(c.audio));
@@ -223,7 +224,7 @@ export function question(a, env, { practice = false } = {}) {
         near && h('p', { class: 'small muted' }, 'O sublinhado precisa mudar. O traço mostra onde falta uma palavra.'), hints));
       return;
     }
-    if (test) { feedback.replaceChildren(verdict('', 'Resposta registrada. O resultado aparece no fim da avaliação.')); close(evidence(at)); return; }
+    if (test) { feedback.replaceChildren(verdict('', 'Resposta registrada. O resultado aparece no fim.')); close(evidence(at)); return; }
     if (at.status === 'right') {
       const typo = last.verdict === 'typo';
       feedback.replaceChildren(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],

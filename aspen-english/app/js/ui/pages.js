@@ -6,6 +6,7 @@ import { shortcuts } from './keys.js';
 import { LOOKS, SIZES } from './look.js';
 import { s, tree } from './art.js';
 import { STATUS, statusTag } from './report.js';
+import { probeSum } from './probe.js';
 import { dropzone } from './bookstep.js';
 import { openBook } from './side.js';
 import { whereIn } from '../core/books.js';
@@ -74,7 +75,7 @@ export function progressScreen(app, { study, redo, paste, next }) {
     const all = segments.filter(x => x.run === run).flatMap(x => x.units);
     return { run, all: all.length, closed: all.filter(id => state.closed.includes(id)).length };
   }).filter(x => x.all);
-  const open = state.errors.filter(e => e.open), owed = pending(state);
+  const open = state.errors.filter(e => e.open), owed = pending(state), probed = probeSum(state, units.map(x => x.id));
   return page({ title: 'Progresso', lead: here.fresh ? 'Ainda não há histórico aqui.' : `Você está na ${nameOf(u).toLowerCase()}, etapa ${stepIndex(here.step) + 1} de 13.`, seed: 101 },
     here.fresh && h('div', { class: 'empty' }, h('p', {}, 'Comece a primeira aula ou cole o último registro para retomar de onde parou.'), h('div', { class: 'row' }, button('Começar', { kind: 'main', on: () => study() }), button('Colar meu registro', { on: paste }))),
     skiPass(app, here),
@@ -85,6 +86,7 @@ export function progressScreen(app, { study, redo, paste, next }) {
       part('No curso inteiro', h('p', {}, 'Quanto do que você respondeu saiu certo. Com ajuda conta menos.'), skills(state))),
     part('Pendências', owed.length ? h('ul', { class: 'errs' }, owed.slice(-30).reverse().map(p => h('li', {}, h('p', {}, h('strong', {}, p.why), h('br'), h('span', { class: 'muted' }, `${byId[p.unit]?.title ?? p.unit}, ${stepOf(p.step)?.en ?? ''}`)), h('div', { class: 'row' }, button('Fazer agora', { on: () => redo(p) }), button('Tirar da lista', { kind: 'quiet', on: e => { app.store.update(x => dropPending(x, p.id)); e.currentTarget.closest('li').remove(); } }))))) : h('p', { class: 'muted' }, 'Nada pulado nem ilegível.')),
     part('Erros que voltam', open.length ? h('p', {}, `${open.length} ${open.length === 1 ? 'ponto aberto' : 'pontos abertos'}. O mais frequente: `, en(open.toSorted((a, b) => b.n - a.n)[0].fix)) : h('p', { class: 'muted' }, 'Nenhum erro em aberto.'), open.length > 0 && h('div', { class: 'row' }, button('Revisar agora', { icon: 'again', on: () => study('REVISAR') }), h('a', { class: 'btn', href: '#caderno' }, 'Ver no caderno'))),
+    part('Sondagem', h('p', {}, probed ? `Unidades sondadas: ${probed}.` : 'Escolha um assunto e descubra o que você já usa sem ajuda e o que merece uma aula.'), h('div', { class: 'row' }, h('a', { class: 'btn', href: '#guia/sondagem' }, icon('probe'), probed ? 'Ver e continuar' : 'Sondar um assunto'))),
     part('Registro', h('p', {}, 'Um texto curto com unidade, etapa, erros, vocabulário e próxima atividade.'), h('div', { class: 'row' }, button('Gerar registro', { icon: 'flag', kind: 'main', on: () => finishDialog(app, next()) }), button('Colar um registro', { on: paste }))));
 }
 
