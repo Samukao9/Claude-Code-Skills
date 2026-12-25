@@ -6,7 +6,7 @@ import { open, role } from './open.js';
 import { say, pair, shadow, readaloud, transcript, info } from './sound.js';
 import { book } from './bookstep.js';
 import { openBook, openChat, openRoot } from './side.js';
-import { rootView } from './root.js';
+import { rootView, helperLinks } from './root.js';
 import { horizon, SKY } from './art.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
 import { showWord, closeWord } from './word.js';
@@ -20,7 +20,7 @@ import { aiReady, askFor } from '../ai.js';
 import { loadUnit } from '../data.js';
 import { stop } from '../voice.js';
 
-const root = (a, env) => { env.enable('Entendi a lógica'); return rootView(env.unit.why); };
+const root = (a, env) => { env.enable('Entendi a lógica'); return rootView(env.unit.why, { links: helperLinks(app.index.helpers, env.unit.id) }); };
 const RENDER = { question, open, role, say, pair, shadow, readaloud, transcript, info, book, root };
 const ORIGIN = { aspen: ['leaf', 'da Aspen'], livro: ['book', 'do livro'] };
 
@@ -172,7 +172,7 @@ function envOf(a, foot) {
     siblings: x => run.acts.filter(y => y.ctx?.n === x.ctx.n && y.ctx.book === x.ctx.book),
     openBook: (key, page, y) => openBook(app.books, key, page, y),
     openRoot: away ? () => loadUnit(home).then(openRoot, () => toast('Esta parte não carregou. Verifique a conexão.')) : home === unit.id && unit.why && (() => openRoot(unit)),
-    word: (word, event, context) => showWord(word, event, context, { onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openChat(where, text) }),
+    word: (word, event, context) => showWord(word, event, context, { helpers: app.index.helpers, onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openChat(where, text) }),
   };
 }
 

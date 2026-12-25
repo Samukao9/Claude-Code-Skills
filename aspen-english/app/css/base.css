@@ -135,12 +135,12 @@ main { display: block; } main:focus { outline: none; }
 .twig { fill: none; stroke: var(--twig); stroke-width: .9; stroke-linecap: round; } .twig.heavy { stroke-width: 1.6; }
 
 /* pages */
-.page { max-width: 1040px; margin: 0 auto; padding: clamp(12px, 2vw, 24px) var(--gap) 112px; display: grid; gap: 44px; }
+.page { max-width: 1040px; margin: 0 auto; padding: clamp(12px, 2vw, 24px) var(--gap) 112px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 44px; }
 .page > header { display: grid; gap: 10px; }
 .page h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; }
 .page h2 { font-size: 1.5rem; }
 .page .lead { font-size: 1.1875rem; max-width: 62ch; }
-section.part, .shelf, .part { display: grid; gap: 16px; align-content: start; }
+section.part, .shelf, .part { display: grid; gap: 16px; align-content: start; } .part > section.part:not(:first-child) { margin-top: 22px; }
 .card { display: grid; gap: 10px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); }
 .card .word { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
 .card .word b { font: 700 1.625rem/1.2 var(--en); }

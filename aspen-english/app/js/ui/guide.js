@@ -3,11 +3,12 @@ import { h, icon, button, runSign } from './dom.js';
 import { en, hearRow } from './parts.js';
 import { page, part, later, fold, reach, choice, unitLink } from './page.js';
 import { finder } from './finder.js';
-import { rootView, formed, lit } from './root.js';
+import { rootView, formed, lit, helperLinks } from './root.js';
 import { place, PLACES } from './places.js';
 import { openBook, openChat } from './side.js';
 import { tensesPart, verbsPart, soundsPart } from './lab.js';
 import { listsPart } from './lists.js';
+import { helpersPart } from './helpers.js';
 import { probePart } from './probe.js';
 import { s, tree } from './art.js';
 import { isOpen } from '../book.js';
@@ -21,6 +22,7 @@ import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
 const PARTS = {
   gramatica: ['root', 'Gramática com o porquê', 'Quando usar cada forma, e a razão', grammarPart],
+  auxiliares: ['helpers', 'Verbos auxiliares', 'Be, do, have, will, can e o to: o trabalho de cada um', helpersPart],
   tempos: ['time', 'Tempos verbais', 'Monte qualquer frase e veja no desenho', tensesPart],
   verbos: ['verbs', 'Verbos irregulares', 'Em famílias, com o motivo de cada uma', verbsPart],
   listas: ['list', 'Listas', 'Preposições, phrasal verbs, plurais e outras, por grupo', listsPart],
@@ -61,7 +63,7 @@ function rootPage(app, actions, id, spot) {
   return page({ title: u.title, lead: `${u.pt[0].toUpperCase()}${u.pt.slice(1)}. ${nameOf(u)}, nível ${u.level}.`, back: ['#guia/gramatica', 'Gramática'], seed: u.n + 3 },
     h('div', { class: 'row' }, button('Estudar esta unidade', { icon: 'lesson', kind: 'main', on: () => actions.study(id) }), button('Treinar os porquês', { icon: 'again', on: () => drillCauses(app, actions, u.title, [id]) }), button('Perguntar', { icon: 'chat', on: () => openChat(where) })),
     later(() => loadUnit(id), unit => {
-      const topic = app.index.topics.find(t => t.units.includes(id)), why = unit.why && rootView(unit.why);
+      const topic = app.index.topics.find(t => t.units.includes(id)), why = unit.why && rootView(unit.why, { links: helperLinks(app.index.helpers, id) });
       const shelf = (unit.covers ?? []).map(c => h('li', {}, h('span', {}, c.pt), h('span', { class: 'row' }, c.at.map(at => sectionAt(app.books, at)).filter(Boolean).map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, x.book, x.page, x.y) } }, x.name)))));
       if (why && spot) requestAnimationFrame(() => {
         const [, k, i] = /^([pu])(\d+)$/.exec(spot) ?? [], el = k && why.querySelectorAll(k === 'p' ? '.ask' : '.branches > li')[i];

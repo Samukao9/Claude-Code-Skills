@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { VERBS, WHO, HELPERS, sentence, written, spoken, benchDrill, helpersOf } from '../app/js/core/helpers.js';
+import { VERBS, WHO, HELPERS, helpersFor, helpersOnPage, sentence, written, spoken, answering, benchDrill, helpersOf } from '../app/js/core/helpers.js';
 import { checkAnswer } from '../app/js/core/check.js';
 
 const make = (helper, form = '+', who = 'She', verb = 'work') => sentence({ helper, form, who, verb });
@@ -68,6 +68,30 @@ test('the answer is the helper alone, and the one who answers is the one who was
   assert.deepEqual(short('may', 'a', 'I', 'be'), ['Are you going to be here?', 'I may be.', 'I may not be.']);
   assert.deepEqual(short('must', 'a'), ['Does she work here?', 'She must.', 'She must not.'], 'a conclusion about somebody else');
   assert.deepEqual(short('must', 'a', 'I'), ['Do you have to work here?', 'Yes, I must.', "No, I don't have to."], 'about oneself it is a duty, and the way out of a duty is have to');
+});
+
+test('in a short answer the helper stands out, joined or not', () => {
+  const lit = (...x) => { const { yes, no } = make(...x); return [answering(yes), answering(no)]; };
+  assert.deepEqual(lit('present', 'a'), ['Yes, she {does}.', "No, she {doesn't}."]);
+  assert.deepEqual(lit('now', 'a', 'I'), ['Yes, I {am}.', "No, I{'m not}."]);
+  assert.deepEqual(lit('will', 'a'), ['Yes, she {will}.', "No, she {won't}."]);
+  assert.deepEqual(lit('can', 'a'), ['Yes, she {can}.', "No, she {can't}."]);
+  assert.deepEqual(lit('may', 'a', 'I', 'be'), ['I {may} be.', 'I {may not} be.']);
+  assert.deepEqual(lit('must', 'a', 'I'), ['Yes, I {must}.', "No, I {don't} have to."]);
+  for (const verb of Object.keys(VERBS)) for (const who of WHO) for (const { key } of helpersFor(verb)) for (const x of lit(key, 'a', who, verb)) assert.match(x, /^[^{}]*\{[^{}]+\}[^{}]*$/, x);
+});
+
+test('each page has its own chairs, and the ones that would be alone bring the one they are compared with', () => {
+  const on = (page, verb = 'work') => helpersOnPage(page, verb).map(x => x.name);
+  assert.deepEqual(on('do'), ['do, does', 'did']);
+  assert.deepEqual(on('be'), ['am, is, are', 'was, were']);
+  assert.deepEqual(on('be', 'be'), ['am, is, are', 'was, were']);
+  assert.deepEqual(on('to'), ['going to', 'used to']);
+  assert.deepEqual(on('will'), ['will', 'would']);
+  assert.deepEqual(on('could'), ['could', 'can']);
+  assert.deepEqual(on('must'), ['must', 'have to']);
+  assert.deepEqual(on('should'), ['should', 'must', 'have to']);
+  for (const { page } of HELPERS) assert.ok(on(page).length > 1, page);
 });
 
 test('to insist, the voice falls on the helper, and do comes in just for that', () => {
@@ -146,6 +170,16 @@ test('practice made from the bench: it goes both ways, and every natural answer 
   const pode = some(/^Ela pode trabalhar aqui\.$|^Eu posso comer aqui\.$/);
   if (pode) right(pode, /^Ela/.test(pode) ? ['She can work here.', 'She may work here.', "She's allowed to work here."] : ['I can eat here.', 'I may eat here.', "I'm allowed to eat here."]);
   assert.equal(new Set(benchDrill({}, 3).map(a => a.id)).size, benchDrill({}, 3).length);
+});
+
+test('the practice of a page stays with the helpers of that page, and be is practised with the verb be too', () => {
+  const of = page => Array.from({ length: 30 }, (_, r) => benchDrill({}, r, 8, page)).flat();
+  for (const a of of('be')) for (const s of a.q.answers) assert.match(s, /\b(am|is|are|was|were)\b/i);
+  assert.ok(of('be').some(a => a.q.answers.includes('She is not here.')) && of('be').some(a => a.q.answers.includes('Is she working here?')));
+  for (const a of of('do')) for (const s of a.q.answers) assert.doesNotMatch(s, /\b(am|is|are|was|were|be)\b/i);
+  assert.ok(of('must').every(a => /^bench:(must|have-to)$/.test(a.mem)));
+  assert.equal(benchDrill({}, 4, 8, 'do').length, 6, 'two helpers and three ways to ask');
+  assert.equal(new Set(benchDrill({}, 4, 8, 'be').map(a => a.id)).size, 8);
 });
 
 test('a unit knows which helpers it uses', () => {

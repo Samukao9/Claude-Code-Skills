@@ -5,12 +5,13 @@ import { search, slug } from '../core/find.js';
 import { loadFind, loadUnit } from '../data.js';
 
 const LOOK = {
+  aux: ['helpers', 'Auxiliar', r => `#guia/auxiliares${r.at && `/${r.at}`}`], auxq: ['root', 'Por quê', r => `#guia/auxiliares${r.at && `/${r.at}`}/p${r.i}`],
   unit: ['lesson', 'Unidade', r => `#guia/gramatica/${r.at}`], ask: ['root', 'Por quê', r => `#guia/gramatica/${r.at}/p${r.i}`], use: ['root', 'Quando usar', r => `#guia/gramatica/${r.at}/u${r.i}`],
   word: ['words', 'Palavra'], verb: ['verbs', 'Verbo irregular', r => `#guia/verbos/${r.at}`], tense: ['time', 'Tempo verbal', r => `#guia/tempos/${r.at}`],
   list: ['list', 'Lista', r => `#guia/listas/${r.at}/${encodeURIComponent(slug(r.t))}`],
   sound: ['ear', 'Som', r => `#guia/sons/${r.at}`], place: ['place', 'Lugar', r => `#guia/lugares/${encodeURIComponent(r.at)}`],
 };
-const inEnglish = r => !['ask', 'sound'].includes(r.k);
+const inEnglish = r => !['ask', 'auxq', 'sound'].includes(r.k) && !(r.k === 'aux' && !r.at);
 
 /** The card of a word of the course, with the unit that teaches it. */
 async function openWord({ at, t }) {

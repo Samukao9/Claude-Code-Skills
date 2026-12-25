@@ -48,7 +48,7 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
 };
 
 /** Every kind of page of the guide. */
-const GUIDE = ['guia', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
+const GUIDE = ['guia', 'guia/auxiliares', 'guia/auxiliares/do', 'guia/auxiliares/to', 'guia/gramatica', 'guia/gramatica/g001', 'guia/tempos', 'guia/verbos', 'guia/sons', 'guia/lugares', 'guia/listas', 'guia/listas/plurais', 'guia/sondagem', 'guia/sondagem/presente', 'guia/conversas/g001', 'guia/palavras', 'guia/livros'];
 
 async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
@@ -764,6 +764,86 @@ async function run() {
       await page.waitForFunction(() => document.querySelector('.rail [aria-current]').textContent.startsWith('Vocabulary'));
       const now = await current(page);
       assert.deepEqual([now.id, now.i], ['g002', 1]);
+    },
+    async 'the bench of the helper verbs: a chair changes the sentence, by touch or by the arrow keys, and nothing is lost on the way'() {
+      const page = await screen();
+      await page.go('guia');
+      await page.locator('.signpost').getByRole('link', { name: /Verbos auxiliares/ }).click();
+      await page.waitForSelector('.lift');
+      const chairs = page.getByRole('radiogroup', { name: 'Ajudante' }), told = page.locator('.lift [role=status]'), pick = name => page.locator('.lift').getByRole('button', { name, exact: true }).click();
+      const now = () => chairs.getByRole('radio', { checked: true }).innerText(), says = async re => assert.match((await told.allInnerTexts()).join('\n'), re);
+      assert.equal(await chairs.getByRole('radio').count(), 17);
+      await chairs.getByRole('radio', { name: 'do, does' }).click();
+      await pick('She');
+      await says(/She works here\.[\s\S]*Ela trabalha aqui\./);
+      await pick('nega');
+      await says(/She does not work here\.[\s\S]*Na fala: She doesn't work here\.[\s\S]*leva o -s/);
+      await chairs.getByRole('radio', { name: 'would' }).click();
+      await says(/She would not work here\.[\s\S]*Ela não trabalharia aqui\./);
+      await page.keyboard.press('ArrowRight');
+      assert.equal(await now(), 'can');
+      assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-checked')), 'true', 'the focus goes with the choice');
+      await page.keyboard.press('ArrowLeft');
+      await page.keyboard.press('End');
+      assert.equal(await now(), 'used to');
+      await page.keyboard.press('ArrowRight');
+      assert.equal(await now(), 'do, does', 'the cable goes around');
+      await pick('responde');
+      await says(/Does she work here\?[\s\S]*Yes, she does\.[\s\S]*No, she doesn't\./);
+      await chairs.getByRole('radio', { name: 'was, were' }).click();
+      await pick('be');
+      assert.deepEqual([await chairs.getByRole('radio').count(), await now()], [15, 'was, were'], 'be has no open action here, and the same words stay chosen');
+      await pick('insiste');
+      await says(/She was here!/);
+      await page.getByRole('button', { name: 'Treinar na bancada' }).click();
+      await page.waitForSelector('.detour >> text=Auxiliares');
+      const a = await page.evaluate(async () => { const { benchDrill } = await import('/js/core/helpers.js'); return benchDrill({}, 1)[0]; });
+      assert.equal(await page.locator('.act-head h2').innerText(), a.label);
+      await page.locator('.stage textarea').first().fill(a.q.answers[0]);
+      await press(page, 'Conferir');
+      await page.waitForSelector('.fb.right');
+      const state = await saved(page);
+      assert.equal(state.main.mem[a.mem].s > 0, true);
+      assert.equal(state.guia.steps.grammar.ev, '1');
+      await page.locator('.stage').getByRole('link', { name: 'Voltar para o guia' }).click();
+      await page.waitForSelector('.lift');
+      assert.equal(await now(), 'was, were', 'the bench is as it was left');
+    },
+    async 'each helper word has its page, with its own chairs, its reasons and a practice, and the search, the units and the cards lead to it'() {
+      const page = await screen(), title = () => page.locator('main h1').innerText();
+      await page.go('guia/auxiliares/zzz');
+      assert.equal(await title(), 'Verbos auxiliares');
+      await page.go('guia/auxiliares/constructor');
+      assert.equal(await title(), 'Verbos auxiliares');
+      await page.locator('.helper-words a[href$="/to"]').click();
+      await page.waitForSelector('.branches');
+      assert.equal(await title(), 'to');
+      assert.deepEqual(await page.getByRole('radio').allInnerTexts(), ['going to', 'used to']);
+      assert.match(await page.locator('.branches').innerText(), /Uso quando você diz o destino\./);
+      for (const name of ['As formas', 'Como soa na fala', 'Tropeços comuns', 'Americano e britânico', 'Nas unidades']) assert.equal(await page.getByRole('heading', { name, exact: true }).count(), 1, name);
+      await page.keyboard.press('/');
+      await page.locator('.dialog input').fill("didn't");
+      await page.locator('.dialog .found a').first().click();
+      await page.waitForFunction(() => location.hash === '#guia/auxiliares/do' && document.querySelector('main h1').textContent === 'do');
+      await page.keyboard.press('/');
+      const doubt = page.locator('.dialog .found a', { hasText: 'O português também tem ajudantes?' });
+      await page.locator('.dialog input').fill('português também tem ajudantes');
+      await doubt.first().click();
+      await page.waitForSelector('.ask.reached[open]');
+      assert.equal(await title(), 'Verbos auxiliares');
+      await page.go('guia/auxiliares/do');
+      await page.waitForSelector('.branches');
+      await page.getByRole('button', { name: 'Treinar esta palavra' }).click();
+      await page.waitForSelector('.detour >> text=do');
+      const drill = await page.evaluate(async () => { const [{ helperDrill }, d] = await Promise.all([import('/js/core/drills.js'), import('/js/data.js')]); return helperDrill((await d.loadHelpers()).words.filter(w => w.key === 'do'), {}, 0)[0]; });
+      assert.match(drill.mem, /^aux:do:/);
+      await page.locator('.detour').getByRole('button', { name: 'Voltar para a aula' }).click();
+      const [unit] = await page.evaluate(async () => (await (await import('/js/data.js')).loadHelpers()).words.find(w => w.key === 'do').units);
+      await page.go(`guia/gramatica/${unit}`);
+      await page.locator('.helper-links a[href="#guia/auxiliares/do"]').click();
+      await page.waitForFunction(() => location.hash === '#guia/auxiliares/do' && document.querySelector('main h1')?.textContent === 'do');
+      await openUnit(page, unit);
+      assert.equal(await page.locator('.stage .helper-links a[href="#guia/auxiliares/do"]').count(), 1, 'the lesson leads there too');
     },
     async 'an item of a list is found, shown in its place, filtered, practised and counted'() {
       const page = await screen();

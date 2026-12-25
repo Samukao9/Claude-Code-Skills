@@ -103,6 +103,8 @@ write('index.json', rows([
   ...units.map((u, i) => ({ type: 'unit', id: u.id, n: i + 1, level: u.level, title: u.title, pt: u.pt, goal: u.goal, run: u.run, segment: u.segment, refs: u.refs })),
   ...lists.map(l => ({ type: 'list', key: l.key, name: l.name, lead: l.lead, count: itemsOf(l).length })),
   ...topics.map(t => ({ type: 'topic', ...t })),
+  { type: 'door', title: helpers.door.title, about: helpers.door.about },
+  ...helpers.words.map(w => ({ type: 'helper', key: w.key, name: w.name, job: w.job, pt: w.pt, forms: [...w.forms, ...w.short], units: w.units })),
 ]));
 write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}:${JSON.stringify(pron[w])}`).join(',\n')}\n}\n`);
 write('sounds.json', rows(Object.values(sounds)));

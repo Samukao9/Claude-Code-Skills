@@ -6,14 +6,15 @@ import { lookup, ipaOf } from '../data.js';
 let card = null;
 export const closeWord = () => { card?.remove(); card = null; };
 
-/** `context` is the text around it, where the example comes from. */
-export function showWord(word, event, context, { onKeep, onAsk }) {
+/** `context` is the text around it, where the example comes from. `helpers` are the words with a page of their own in the guide. */
+export function showWord(word, event, context, { helpers, onKeep, onAsk }) {
   closeWord();
-  const entry = lookup(word);
+  const entry = lookup(word), said = word.toLowerCase().replace('\u2019', "'"), pages = helpers.filter(x => x.forms.some(f => f.toLowerCase() === said));
   const sentence = (context.match(/[^.!?]+[.!?]*/g) ?? []).find(s => s.includes(word))?.trim() ?? context.slice(0, 160);
   card = h('div', { class: 'lookup', role: 'dialog', 'aria-label': `Palavra ${word}` },
     h('div', { class: 'word' }, en(word, 'b', 'big'), entry && h('span', { class: 'ipa' }, `/${entry.ipa}/`)),
     entry?.syl > 1 && h('p', { class: 'small muted' }, `A sílaba forte é a ${entry.strong}ª de ${entry.syl}.`),
+    pages.length > 0 && h('p', { class: 'row small' }, h('span', { class: 'muted' }, 'Ajuda outras palavras:'), pages.map(x => h('a', { href: `#guia/auxiliares/${x.key}`, on: { click: closeWord } }, 'página de ', en(x.name)))),
     h('div', { class: 'row' }, !noVoice() && hear(word),
       button('Guardar', { icon: 'notebook', on: () => { onKeep({ w: word, ipa: ipaOf(word), ex: sentence }); toast(`"${word}" está no caderno.`); closeWord(); } }),
       button('Perguntar', { icon: 'chat', on: () => { closeWord(); onAsk(`What does "${word}" mean here? "${sentence}"`); } })));

@@ -24,6 +24,13 @@ export const HELPERS = [
 ];
 /** With be as the verb, the two simple tenses are be itself, and the open action does not apply. */
 export const helpersFor = verb => (verb === 'be' ? HELPERS.filter(x => !['now', 'then'].includes(x.key)).map(x => (x.key === 'present' ? { ...x, name: 'am, is, are', page: 'be' } : x.key === 'past' ? { ...x, name: 'was, were', page: 'be' } : x)) : HELPERS);
+/** A helper that would be alone on its page brings the ones it is compared with. */
+const BESIDE = { will: ['would'], would: ['will'], can: ['could'], could: ['can'], should: ['must', 'have-to'] };
+/** The helpers that go on the bench of a page. With be as the verb, the page of do has none. */
+export const helpersOnPage = (page, verb) => {
+  const all = helpersFor(verb), own = all.filter(x => x.page === page);
+  return own.length ? [...own, ...(BESIDE[page] ?? []).map(k => all.find(x => x.key === k))] : [];
+};
 
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const inner = who => (who === 'I' ? 'I' : who.toLowerCase());
@@ -74,6 +81,8 @@ const row = s => s.split(' ');
 const ESTA = row('estou está estamos estão'), ESTAVA = row('estava estava estávamos estavam'), VAI = row('vou vai vamos vão'), TINHA = row('tinha tinha tínhamos tinham');
 const TEM = row('tenho tem temos têm'), PRECISA = row('preciso precisa precisamos precisam'), PODE = row('posso pode podemos podem'), PODERIA = row('poderia poderia poderíamos poderiam');
 const DEVE = row('devo deve devemos devem'), DEVERIA = row('deveria deveria deveríamos deveriam'), COSTUMAVA = row('costumava costumava costumávamos costumavam');
+/** The helpers that have a helper in Portuguese too, which also answers alone. */
+const SAME = { now: ESTA, then: ESTAVA, will: VAI, going: VAI, can: PODE, could: PODERIA, should: DEVERIA };
 
 /** What goes between the person and "aqui". What stands out does the work of the English helper. */
 function middle(helper, form, p, verb) {
@@ -103,7 +112,7 @@ function answers(helper, who, verb) {
   // Must is a conclusion about somebody else. About oneself it is a duty, and the way out of a duty is "don't have to".
   const duty = helper === 'must' && ['I', 'We'].includes(who), asked = duty ? 'have-to' : helper === 'must' ? 'present' : guess ? 'going' : helper;
   const aux = whole(pieces(helper, who, verb, true)[0]), i = inner(who), tail = guess && be ? ' be' : '';
-  const same = { now: ESTA, then: ESTAVA, will: VAI, going: VAI, can: PODE, could: PODERIA, should: DEVERIA, 'have-to': TEM }[helper]?.[p];
+  const same = helper === 'have-to' ? TEM[p] : SAME[helper]?.[p];
   const again = { present: 'now', past: be ? 'then' : 'did', would: 'would', 'used-to': 'then' }[helper];
   const question = { ask: written(english(asked, '?', other, verb)), askPt: portuguese(asked, '?', other, verb, name, q).flat().join('') };
   if (duty) return { ...question, yes: `Yes, ${i} must.`, no: `No, ${i} don't have to.`, yesPt: `${cap(DEVE[p])}.`, noPt: `Não ${PRECISA[p]}.` };
@@ -114,6 +123,9 @@ function answers(helper, who, verb) {
     noPt: ['have', 'had'].includes(helper) ? 'Ainda não.' : helper === 'may' ? 'Talvez não.' : helper === 'might' ? 'Pode ser que não.' : helper === 'must' ? `Não ${DEVE[p]}.` : 'Não.',
   };
 }
+
+/** A short answer with its helper marked: "Yes, she {does}." */
+export const answering = text => text.replace(/'m not|\b(?:won't|can't|(?:am|is|are|was|were|do|does|did|have|has|had|will|would|can|could|may|might|must|should)(?:n't| not)?)\b/, '{$&}');
 
 /* What happened, and why */
 
@@ -170,7 +182,7 @@ function noteOf(helper, form, who, verb) {
   }
   if (form === 'a') {
     if (GUESS.includes(helper)) return `Quase ninguém pergunta com ${helper}. Ele aparece na resposta${be ? `, e o be fica com ele: ${i} ${helper} be` : ', sozinho'}.`;
-    const same = { now: ESTA, then: ESTAVA, will: VAI, going: VAI, can: PODE, could: PODERIA, should: DEVERIA }[helper]?.[p];
+    const same = SAME[helper]?.[p];
     return `Quem responde é o ajudante da pergunta, sozinho. O português ${same ? `faz igual: ${same}` : helper === 'would' ? `repete o verbo: ${v.stem}${row(v.would)[p]}` : 'responde com "já"'}.`;
   }
   return GUESS.slice(0, 2).includes(helper) ? `A voz sobe em ${helper} e reforça a dúvida: pode ser que sim, pode ser que não.` : `A voz sobe em ${aux}, e por isso ele não encolhe. É a resposta para quem duvidou.`;
@@ -206,16 +218,17 @@ const HINT = {
   may: 'O talvez vai dentro da frase, antes do verbo.', might: 'O talvez vai dentro da frase, antes do verbo.', must: 'Uma conclusão ou uma regra. O verbo vai puro.', should: 'O que seria certo. O verbo vai puro.', going: 'O plano já existia: be, going to e o verbo.', 'have-to': 'Have to se comporta como um verbo comum: quem ele chama?', 'used-to': 'O did leva o passado embora.',
 };
 
-/** Sentences made on the bench, one helper at a time, the weak and the unseen first. */
-export function benchDrill(mem, round, n = 8, only) {
-  const all = HELPERS.flatMap(({ key }) => (only && !only.includes(key) ? [] : ASKS.map(([to, instr]) => ({ key, to, instr }))));
+/** Sentences made on the bench, one helper at a time, the weak and the unseen first. `page` keeps to the helpers of one page of the guide. */
+export function benchDrill(mem, round, n = 8, page) {
+  const verbs = key => Object.keys(VERBS).filter(v => (page ? helpersOnPage(page, v) : helpersFor(v)).some(x => x.key === key));
+  const all = HELPERS.flatMap(({ key }) => (verbs(key).length ? ASKS.map(([to, instr]) => ({ key, to, instr })) : []));
   const chosen = [];
   for (const x of shuffle(all, `bench${round}`).map(x => [mem[`bench:${x.key}`]?.s ?? 0, x]).sort((a, b) => a[0] - b[0]).map(x => x[1])) {
     if (chosen.length >= n) break;
-    if (only || !chosen.some(y => y.key === x.key)) chosen.push(x);
+    if (page || !chosen.some(y => y.key === x.key)) chosen.push(x);
   }
   return chosen.map(({ key, to, instr }, i) => {
-    const pick = (list, of) => shuffle(list, `${of}${round}.${i}`)[0], verb = pick(Object.keys(VERBS).filter(v => helpersFor(v).some(x => x.key === key)), 'verb'), who = pick(WHO, 'who');
+    const pick = (list, of) => shuffle(list, `${of}${round}.${i}`)[0], verb = pick(verbs(key), 'verb'), who = pick(WHO, 'who');
     // Nobody asks these with may, might and must, so they stay out of the questions.
     const rare = GUESS.includes(key), form = to === 'pt' ? pick(rare ? ['+', '-'] : ['+', '-', '?'], 'form') : rare ? '-' : to, ask = to === 'pt' ? instr : form === '-' ? ASKS[1][1] : ASKS[2][1];
     const say = (k, w = who) => written(sentence({ helper: k, form, who: w, verb }).en), s = sentence({ helper: key, form, who, verb });
