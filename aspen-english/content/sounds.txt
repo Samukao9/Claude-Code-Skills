@@ -127,7 +127,7 @@ line: George usually manages large jobs in July.
 mouth: Lábios em bico fechado que se abrem rápido. Nada de V.
 trap: Dizer "voud" ou apagar o W antes de U: "ould".
 words: would, woman, wood, week, away, question
-pairs: wet/vet, west/vest, wine/vine, wool/ooze, while/vile
+pairs: wet/vet, west/vest, wine/vine, wait/eight, while/vile
 line: Would the woman want to wait one week?
 # y | j | Y (yes, year)
 mouth: Comece no "i" e escorregue para a vogal. Em "year" o deslize separa de "ear".
@@ -180,14 +180,14 @@ trap: Usar gonna antes de lugar: "I'm gonna the store" não existe.
 words: going, want, have, got, kind, out
 pairs: want to/wanted, going to/gone, have to/had to
 line: I'm going to leave early because I have to call my mom.
-# shifting-stress | ˈ | REcord e reCORD
-mouth: Muitos pares mudam a força: substantivo na primeira sílaba, verbo na segunda.
-trap: Manter a mesma sílaba forte nos dois.
+# shifting-stress | ˈ | A sílaba forte (paCIfic, REcord e reCORD)
+mouth: Uma sílaba leva quase toda a força, e as outras encolhem: paCIfic, hyPOthesis. Em muitos pares ela muda com o papel da palavra: substantivo na primeira, verbo na segunda.
+trap: Pôr a força onde o português poria, ou dizer o nome e o verbo do mesmo jeito.
 words: record, present, increase, export, contract, refund
 pairs: desert/dessert, contract/contact, present/percent
 line: They refund the deposit, and the refund takes a week.
 # compound-stress | ˈ | SKI boots, CREDIT card
-mouth: Em nomes compostos, a força fica na primeira palavra: SKI boots. Em adjetivo + nome, na segunda: new BOOTS.
+mouth: Em nomes compostos, a força fica na primeira palavra: SKI boots, STATE Street. Em adjetivo + nome, e em nomes com Avenue, Park ou Station, na última: new BOOTS, Fifth AVenue.
 trap: Acentuar sempre a última palavra, como em português.
 words: ski boots, credit card, parking lot, bus stop, snow pants, front desk
 line: Leave your credit card at the front desk by the parking lot.
@@ -229,15 +229,15 @@ trap: Ler tudo que está escrito.
 words: know, write, walk, climb, listen, hour
 line: I know you walk an hour to climb and listen to the birds.
 # tion | ʃən | Final -tion e -sion
-mouth: A sílaba forte vem logo antes: inforMAtion, deCIsion. O final é fraco: ʃən ou ʒən.
+mouth: A sílaba forte vem logo antes: inforMAtion, deCIsion. O final é fraco: ʃən ou ʒən. Em question, tʃən.
 trap: Ler "-tion" como "-cion".
-words: information, station, decision, vacation, question, television
+words: information, station, decision, vacation, question, attention
 pairs: vision/fission, action/auction, nation/notion
 line: The decision about the station needs more information.
-# glottal-t | ʔ | T preso antes de N (button, mountain)
-mouth: Prenda o ar na garganta e solte direto no N, pelo nariz: "moun-n".
-trap: Dizer "moun-tain" com T forte.
-words: mountain, button, written, forgotten, certain, cotton
+# glottal-t | ʔ | T preso antes de N e no fim (button, not)
+mouth: Prenda o ar na garganta e solte direto no N, pelo nariz: "moun-n". No fim da palavra, prenda e não solte: "not", "wait".
+trap: Dizer "moun-tain" com T forte, ou "noti" com uma vogal no fim.
+words: mountain, button, written, forgotten, not, wait
 pairs: written/rhythm, button/budding, certain/curtain
 line: It's written on the button of the mountain jacket.
 # thought-groups | / | Blocos de ideia

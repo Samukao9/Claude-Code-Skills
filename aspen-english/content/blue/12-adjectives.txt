@@ -562,7 +562,7 @@ Our town was so small that "Welcome" and "Come back soon" were on the same post.
 ? We had {such} a short street that the band marched around it twice.
 
 ~sound
-use: s-cluster, contrast-stress
+use: linking, contrast-stress
 words: so, such, such a, so many
 line: It was such a hot day, and there were so many people, and it was so, so loud.
 
@@ -683,7 +683,7 @@ My mother bought our shoes too big. "You'll grow," she said. We walked through o
 ? The coats were big {enough} for two.
 
 ~sound
-use: ship-sheep, full-fool
+use: full-fool, dark-l
 words: too, enough, too much, cool enough
 line: The pool's too cool to use, and there's not enough room for two.
 

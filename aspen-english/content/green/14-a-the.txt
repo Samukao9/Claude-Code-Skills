@@ -301,7 +301,7 @@ My grandmother never measured anything. "Some salt," she said. How much? "Some."
 ? How much salt did she use? => Some. | "Some." | Some salt. | A handful.
 
 ~sound
-use: schwa, final-consonants
+use: weak-forms, final-consonants
 words: some, bread, butter, salt
 line: I need some butter, some bread and a bottle of milk.
 
@@ -419,7 +419,7 @@ In my first apartment there was one piece of furniture: a door. It lay on four b
 ? What does the last sentence suggest? :: Life was clearer with less. | The furniture was bad. | The writer is poor now.
 
 ~sound
-use: tion, flap-t
+use: tion, j-zh
 words: information, furniture, luggage, traffic
 line: The news about the luggage is bad, but the advice is good.
 

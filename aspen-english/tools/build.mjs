@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
-import { pronounce, oneStress, parsePronunciation, parseSounds } from './pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists } from './lists.mjs';
 import { toEntry } from '../app/js/core/phonetics.js';
 import { bare } from '../app/js/core/markup.js';
@@ -45,6 +45,7 @@ for (const run of RUNS) {
       seen.set(u.id, u.at);
       errors.push(...validateUnit(u, { sounds: new Set(Object.keys(sounds)) }).map(e => `${u.at} ${e}`));
       for (const w of collectWords(u)) say(w, u.id);
+      for (const k of unheard(u.sound ?? {}, w => [].concat(pron[w] ?? '')[0])) errors.push(`${u.at} ${u.id} sound: "${k}" is not in its words nor in its line`);
       for (const w of u.words) { if (taught.has(w.w)) warnings.push(`"${w.w}" is taught in ${taught.get(w.w)} and ${u.id}`); else taught.set(w.w, u.id); }
       units.push({ ...u, run, segment: key });
     }

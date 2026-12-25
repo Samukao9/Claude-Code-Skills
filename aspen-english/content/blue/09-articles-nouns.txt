@@ -560,7 +560,7 @@ On the first night of the vacation the radio said that the moon was going to be 
 ? The ocean was on {the} left.
 
 ~sound
-use: th-voiced, sh-ch
+use: th-voiced, linking
 words: the sun, the end, the ocean, the same
 line: The sun, the sky and the end of the road were all the same color.
 

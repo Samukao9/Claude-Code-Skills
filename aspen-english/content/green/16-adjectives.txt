@@ -657,7 +657,7 @@ The smallest museum in the state is in a phone booth. It's open day and night, a
 ? It's the {least} crowded place in town. (opposite of most)
 
 ~sound
-use: s-cluster, ship-sheep
+use: final-consonants, ship-sheep
 words: best, coldest, biggest, easiest
 line: The oldest, the coldest and the quietest streets are the best.
 
@@ -774,7 +774,7 @@ There was a line on the wall by the roller coaster, and a wooden clown with a ha
 ? The son isn't {tall enough} yet. (tall)
 
 ~sound
-use: silent-letters, cut-cot
+use: final-consonants, cut-cot
 words: enough, rough, tough, money
 line: Is it tough enough? Do we have enough money to buy enough of them?
 

@@ -179,7 +179,7 @@ My father never says "I love you." He usually says, "Did you check the oil?" Whe
 ? He {usually|normally|generally} says, "Did you check the oil?" (most of the time)
 
 ~sound
-use: dark-l, tion
+use: dark-l, j-zh
 words: usually, always, probably, often
 line: I usually drive, but I've often walked, and I'll probably walk today.
 

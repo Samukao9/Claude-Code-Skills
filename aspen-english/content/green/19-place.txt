@@ -303,7 +303,7 @@ Lucia: Yes. She wrote "six". I'll go to the station twice.
 ? I arrived {at} a small hotel. (to / at / in)
 
 ~sound
-use: t-d-i, weak-forms
+use: weak-forms, linking
 words: get to, go to, to the, arrive at
 line: I got to the airport at two, and I got to the hotel at ten to two.
 
@@ -421,7 +421,7 @@ On long flights I ask for the seat between two strangers. The window has a view 
 ? The writer sat {between} a priest and a boxer. (position)
 
 ~sound
-use: compound-stress, linking
+use: shifting-stress, linking
 words: behind, under, between, across from
 line: It's under the box behind the door, between the wall and the window.
 

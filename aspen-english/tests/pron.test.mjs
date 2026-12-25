@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pronounce, oneStress, parsePronunciation, parseSounds } from '../tools/pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from '../tools/pron.mjs';
 
 const dict = { boot: 'B UW1 T', watch: 'W AA1 CH', rent: 'R EH1 N T', snow: 'S N OW1', pants: 'P AE1 N T S', board: 'B AO1 R D', live: 'L AY1 V', call: 'K AO1 L', walk: 'W AO1 K', make: 'M EY1 K', stop: 'S T AA1 P', happy: 'HH AE1 P IY0', slow: 'S L OW1' };
 
@@ -46,4 +46,25 @@ test('reads the sound library', () => {
   assert.deepEqual(parseSounds('# h | h | H aspirado\nmouth: Sopro leve.\ntrap: Deixar mudo.\nwords: house, help\npairs: hat/at, hold/old\nline: Help her.\n'), {
     h: { id: 'h', ipa: 'h', name: 'H aspirado', mouth: 'Sopro leve.', trap: 'Deixar mudo.', words: ['house', 'help'], pairs: [['hat', 'at'], ['hold', 'old']], line: 'Help her.' },
   });
+});
+
+test('a unit that announces a sound has to carry it in its words or in its line', () => {
+  const arpa = { usually: 'Y UW1 ZH AH0 W AH0 L IY0', nation: 'N EY1 SH AH0 N', the: 'DH AH0', other: 'AH1 DH ER0', a: 'AH0', lot: 'L AA1 T', of: 'AH1 V', it: 'IH1 T', attack: 'AH0 T AE1 K', water: 'W AO1 T ER0', did: 'D IH1 D', you: 'Y UW1', call: 'K AO1 L', like: 'L AY1 K', up: 'AH1 P', give: 'G IH1 V', best: 'B EH1 S T', street: 'S T R IY1 T' };
+  const missing = (use, words, line = '') => unheard({ use, words, line }, w => arpa[w]);
+  assert.deepEqual(missing(['tion', 'j-zh'], ['usually']), ['tion']);
+  assert.deepEqual(missing(['tion'], ['usually'], 'The nation.'), []);
+  assert.deepEqual(missing(['th-voiced', 'th-voiceless'], ['the other']), ['th-voiceless']);
+  // An American T is a flap between vowels, inside a word or across two, unless the next vowel is the strong one.
+  assert.deepEqual(missing(['flap-t'], ['water']), []);
+  assert.deepEqual(missing(['flap-t'], ['a lot of it']), []);
+  assert.deepEqual(missing(['flap-t'], ['attack']), ['flap-t']);
+  assert.deepEqual(missing(['palatal'], ['did you']), []);
+  assert.deepEqual(missing(['palatal'], ['did', 'you']), ['palatal']);
+  assert.deepEqual(missing(['dark-l'], ['call']), []);
+  assert.deepEqual(missing(['dark-l'], ['like']), ['dark-l']);
+  assert.deepEqual(missing(['s-cluster'], ['best']), ['s-cluster']);
+  assert.deepEqual(missing(['s-cluster'], ['best'], 'The best street.'), []);
+  assert.deepEqual(missing(['phrasal-stress'], ['give it up']), []);
+  assert.deepEqual(missing(['phrasal-stress'], ['the other']), ['phrasal-stress']);
+  assert.deepEqual(missing(['rising', 'thought-groups'], ['the']), []);
 });

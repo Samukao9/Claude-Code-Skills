@@ -305,7 +305,7 @@ I left the café with an umbrella that wasn't mine. Mine was black and old. This
 ? "This isn't my umbrella." In other words: It isn't {mine}. (one word)
 
 ~sound
-use: j-zh, s-endings
+use: r-final, s-endings
 words: hers, yours, ours, theirs
 line: Ours is here, hers is there, and whose is yours?
 

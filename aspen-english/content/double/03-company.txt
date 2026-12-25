@@ -78,7 +78,7 @@ Maya: Of course it is.
 ? "I stood there, {utterly} soaked." (completely: u...)
 
 ~sound
-use: phrasal-stress, t-d-i
+use: compound-stress, flap-t
 words: bitterly cold, heavy rain, staunch, utterly
 line: It was a bitterly cold day, with heavy rain, strong coffee and utterly useless shoes.
 
@@ -200,7 +200,7 @@ I was the only interpreter whom both sides hated equally, and so I got the job. 
 ? "Somebody's got to {break} the ice."
 
 ~sound
-use: linking, phrasal-stress
+use: linking, compound-stress
 words: spill the beans, red herring, cut corners, square one
 line: Let's not beat around the bush: the cat's out of the bag, and we're back to square one.
 
