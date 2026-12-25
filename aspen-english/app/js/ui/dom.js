@@ -53,6 +53,8 @@ const ICONS = {
   stamp: '<path d="M5 21h14M6 17h12v-2.500a2 2 0 0 0-2-2h-2.500c-.5-1.500 1.500-3.500 1.500-6a3 3 0 0 0-6 0c0 2.500 2 4.500 1.500 6H8a2 2 0 0 0-2 2z"/>',
   keys: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="m20.500 20.500-4.500-4.500"/>',
+  zoom: '<circle cx="11" cy="11" r="7"/><path d="m20.500 20.500-4.500-4.500M11 8v6M8 11h6"/>',
+  unzoom: '<circle cx="11" cy="11" r="7"/><path d="m20.500 20.500-4.500-4.500M8 11h6"/>',
   sun: '<circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/>',
   moon: '<path d="M20.500 14.200A8.700 8.700 0 0 1 9.800 3.500a8.700 8.700 0 1 0 10.700 10.700z"/>',
   guide: '<path d="M12 2v20M9 22h6"/><path d="M6 4h12l3 2.500L18 9H6zM18 11.500H7l-3 2.500 3 2.500h11z"/>',
@@ -90,6 +92,9 @@ export function button(text, { icon: name, kind = '', on, label, ...rest } = {})
 }
 
 export const coarse = () => matchMedia('(pointer: coarse)').matches;
+
+/** Brings something into view. The sweep of the page is only for those who accept motion. */
+export const slideTo = (el, block) => el.scrollIntoView({ block, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 
 /** A text box that grows with what is written. */
 export function textbox({ rows = 1, onInput, ...props } = {}) {

@@ -1,5 +1,5 @@
 // The learner's own book: opening it, its original exercises, and checking against its key.
-import { h, button, textbox, toast } from './dom.js';
+import { h, icon, button, textbox, toast } from './dom.js';
 import { verdict, waiting, copyForClaude } from './parts.js';
 import { isOpen, openFile, onBooks, draw, toImage, explainBook } from '../book.js';
 import { aiReady, askFor, imageLimit, explainAi } from '../ai.js';
@@ -28,19 +28,45 @@ export function dropzone(books, { title = 'Abra o PDF do livro', only, onOpen } 
   return box;
 }
 
-/** A piece of a page, drawn as wide as the space it has. `spot` marks how far down something starts. */
+/** The width, in CSS pixels, at which the print of a page is as large as the text around it, and the least that still reads without effort. */
+const READS = 820, ENOUGH = 570;
+/** Whether the learner asked for the large print. It goes from page to page, for this visit. */
+let large = false;
+
+/**
+ * A piece of a page, drawn as wide as the space it has. Where the print comes out too small it can be enlarged and moved around.
+ * `spot` marks how far down something starts.
+ */
 export function sheet(key, pieces, label, { spot, onDraw } = {}) {
-  const canvas = h('canvas', { role: 'img', 'aria-label': label });
-  const box = h('div', { class: 'sheet', 'aria-busy': 'true' }, canvas, spot !== undefined && h('i', { class: 'spot', style: `top:${spot * 100}%` }));
+  const canvas = h('canvas', { role: 'img', 'aria-label': label }), touched = h('i', { class: 'touched' });
+  const paper = h('div', { class: 'paper' }, canvas, touched, spot !== undefined && h('i', { class: 'spot', style: `top:${spot * 100}%` }));
+  const view = h('div', { class: 'sheet', 'aria-busy': 'true' }, paper);
+  const lens = button('Ampliar', { icon: 'zoom', kind: 'quiet lens', hidden: true, on: () => resize() });
   let width = 0;
   const paint = async () => {
-    const w = Math.round(box.clientWidth * Math.min(2, devicePixelRatio || 1));
-    if (!w || w === width || !isOpen(key)) return;
+    const room = view.clientWidth;
+    if (!room || !isOpen(key)) return;
+    const small = room < ENOUGH, grown = small && large;
+    lens.hidden = !small;
+    lens.replaceChildren(icon(grown ? 'unzoom' : 'zoom'), h('span', {}, grown ? 'Reduzir' : 'Ampliar'));
+    paper.style.width = grown ? `${READS}px` : '';
+    if (grown) view.tabIndex = 0; else view.removeAttribute('tabindex');
+    const w = Math.round((grown ? READS : room) * Math.min(2, devicePixelRatio || 1));
+    if (w === width) return;
     width = w;
-    try { await draw(key, pieces, canvas, w); box.removeAttribute('aria-busy'); onDraw?.(canvas); onDraw = null; } catch { box.replaceChildren(h('p', { class: 'dim' }, 'Não consegui desenhar esta página.')); }
+    try { if (!await draw(key, pieces, canvas, w)) return; view.removeAttribute('aria-busy'); onDraw?.(canvas); onDraw = null; } catch { lens.hidden = true; view.replaceChildren(h('p', { class: 'dim' }, 'Não consegui desenhar esta página.')); }
   };
-  new ResizeObserver(paint).observe(box);
-  return box;
+  /** What was touched stays in view; with the button, what is in the middle of the screen. */
+  function resize(x = 0, y) {
+    const { top, height } = paper.getBoundingClientRect();
+    touched.style.cssText = `left:${x * 100}%;top:${(y ?? Math.max(0, Math.min(1, (innerHeight / 2 - top) / height))) * 100}%`;
+    large = !large;
+    paint();
+    touched.scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  canvas.addEventListener('click', e => { if (lens.hidden) return; const r = canvas.getBoundingClientRect(); resize((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height); });
+  new ResizeObserver(paint).observe(view);
+  return h('div', { class: 'sheetbox' }, view, lens);
 }
 
 /** Books the learner has on paper, for this visit. */

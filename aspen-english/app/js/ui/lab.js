@@ -1,5 +1,5 @@
 // Three workbenches of the guide: tenses, irregular verbs and sounds.
-import { h, icon, button } from './dom.js';
+import { h, icon, button, slideTo } from './dom.js';
 import { en, hear, hearRow, noVoice } from './parts.js';
 import { page, part, later, reach, choice, fold, families } from './page.js';
 import { timeline } from './timeline.js';
@@ -33,7 +33,7 @@ export function tensesPart(app, actions, [key]) {
 function bench3(app, actions, { verbs, tenses }) {
   const irregular = irregularOf(verbs), grid = h('div', { class: 'tenses' }), detail = h('section', { class: 'part tense-detail', 'aria-live': 'polite' });
   const make = tense => conjugate({ ...bench, tense, irregular });
-  const cell = tense => h('button', { type: 'button', class: 'tense', 'aria-pressed': String(tense === bench.tense), data: { tense }, on: { click: () => { pick(tense); detail.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } } }, h('span', { class: 'small' }, tenses[tense].pt), sentence(make(tense)));
+  const cell = tense => h('button', { type: 'button', class: 'tense', 'aria-pressed': String(tense === bench.tense), data: { tense }, on: { click: () => { pick(tense); slideTo(detail, 'nearest'); } } }, h('span', { class: 'small' }, tenses[tense].pt), sentence(make(tense)));
   function pick(tense) {
     bench.tense = tense;
     try { history.replaceState(null, '', `#guia/tempos/${tense}`); } catch { /* the address stays */ }

@@ -1,5 +1,5 @@
 // The map: the mountain, the sign where the learner stands, and one grove of aspens for each stretch of the runs.
-import { h, icon, button, runSign, dialog } from './dom.js';
+import { h, icon, button, runSign, dialog, slideTo } from './dom.js';
 import { en } from './parts.js';
 import { stepList } from './report.js';
 import { probeTag } from './probe.js';
@@ -62,7 +62,7 @@ function grove(app, seg, here, onUnit, seed) {
 /** @param {{study: (id: string, step?: string) => void, paste: () => void}} act */
 export function mapScreen(app, { study, paste }) {
   const { segments, units, byId } = app.index, state = app.store.get(), here = place(state, units), u = byId[here.unit];
-  const show = key => { const d = document.getElementById(`seg-${key}`); d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'center' }); d.querySelector('summary').focus({ preventScroll: true }); };
+  const show = key => { const d = document.getElementById(`seg-${key}`); d.open = true; slideTo(d, 'center'); d.querySelector('summary').focus({ preventScroll: true }); };
   const sign = h('div', { class: 'here' }, h('div', { class: 'board wood' },
     h('p', { class: 'where' }, runSign(u.run), here.fresh ? `Pista verde, unidade 1 de ${units.length} até o topo do C2` : `${nameOf(u)}, etapa ${stepIndex(here.step) + 1} de 13: ${stepOf(here.step).en}`),
     h('h1', { lang: 'en' }, u.title), en(u.goal, 'p'),

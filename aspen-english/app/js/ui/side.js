@@ -59,7 +59,7 @@ export function openBook(books, key, page, y) {
     view.replaceChildren(sheet(key, [[page, 0, 0, 1, 1]], `Página ${printed(b, page)} do ${b.name}`, { spot, onDraw: c => { if (spot) view.scrollTop = c.clientHeight * spot - 24; } }), h('div', { class: 'row' }, jumps));
     view.scrollTop = 0;
   };
-  openPane(b.name, h('div', { class: 'row pager' }, button('', { icon: 'back', kind: 'quiet', label: 'Página anterior', on: () => go(page - 1) }), input, button('', { icon: 'next', kind: 'quiet', label: 'Próxima página', on: () => go(page + 1) })), view);
+  openPane(b.short, h('div', { class: 'row pager' }, button('', { icon: 'back', kind: 'quiet', label: 'Página anterior', on: () => go(page - 1) }), input, button('', { icon: 'next', kind: 'quiet', label: 'Próxima página', on: () => go(page + 1) })), view);
   go(page);
 }
 

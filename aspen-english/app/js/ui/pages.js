@@ -101,7 +101,7 @@ export function notebookScreen(app, { study, practise }) {
   async function drawWords(all) {
     const mine = ++turn;
     const list = met.filter(w => all || w.strength < 3).sort((a, b) => a.strength - b.strength || b.at - a.at);
-    if (!list.length) { words.replaceChildren(h('p', { class: 'muted' }, all ? 'As palavras aparecem aqui depois que você as encontra na etapa Vocabulary.' : 'Nenhuma palavra pedindo reforço.')); return; }
+    if (!list.length) { words.replaceChildren(h('p', { class: 'muted' }, all || !met.length ? 'As palavras aparecem aqui depois que você as encontra na etapa Vocabulary.' : 'Nenhuma palavra pedindo reforço.')); return; }
     const grid = h('div', { class: 'wordlist' }), left = h('p', { class: 'small muted', role: 'status' });
     let shown = 0;
     const next = button('Mostrar mais palavras', { on: async () => { const from = grid.children.length; await add(); grid.children[from]?.focus(); } });
@@ -129,6 +129,13 @@ export function notebookScreen(app, { study, practise }) {
 const AI = { on: 'Ligado: correção de textos, simulações e conversa com a Aspen.', off: 'Não disponível nesta página. A aula funciona com pistas, gabarito, listas de conferência e textos prontos para copiar.', checking: 'Procurando o Claude nesta página.' };
 const VOICE = { claude: 'Voz do Claude.', browser: 'Voz do navegador, em inglês americano.', maybe: 'Voz do navegador. Se não tocar, abra no Chrome ou no Edge.' };
 
+/** Where the progress is, as it is: a browser can refuse to keep anything while the private space works, and the other way around. */
+function keptIn({ local, status }) {
+  const far = status() !== 'local';
+  if (local) return `O progresso é salvo a cada resposta neste navegador${far ? ' e no seu espaço particular do artifact' : ''}.`;
+  return `Este navegador não guarda nada desta página. ${far ? 'O progresso fica só no seu espaço particular do artifact.' : 'Baixe a cópia ou gere o registro antes de sair.'}`;
+}
+
 export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
   const p = { ...app.learner }, live = [];
   const watch = (on, fn) => { const node = h('div', { class: 'shelf' }); const draw = () => node.replaceChildren(...[fn()].flat().filter(Boolean)); draw(); live.push(on(() => (node.isConnected ? draw() : null))); return node; };
@@ -138,12 +145,12 @@ export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
   const rate = h('div', { class: 'seg-ctl', role: 'group', 'aria-label': 'Velocidade da voz' }, [['Mais lenta', 0.85], ['Natural', 1], ['Mais rápida', 1.15]].map(([t, r]) => h('button', { type: 'button', 'aria-pressed': String(prefs.rate === r), on: { click: e => { prefs.rate = r; app.store.update(s => ({ ...s, prefs: { ...s.prefs, rate: r } })); [...e.currentTarget.parentNode.children].forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); } } }, t)));
   const shelf = () => [h('ul', { class: 'books' }, Object.entries(app.books).map(([k, b]) => h('li', {}, h('div', {}, h('strong', {}, b.name), h('br'), h('span', { class: 'muted small' }, `${b.by}. ${b.pages} páginas.`)), isOpen(k) ? h('div', { class: 'row' }, button('Abrir', { icon: 'book', on: () => openBook(app.books, k, Math.max(1, b.offset + 1)) }), button('Tirar deste aparelho', { kind: 'quiet', on: () => closeBook(k) })) : h('span', { class: 'muted small' }, 'Ainda não aberto aqui')))), dropzone(app.books, { title: 'Abrir um livro' })];
   const now = app.store.get().prefs ?? {};
-  return page({ title: 'Ajustes', lead: 'Tudo aqui fica no seu espaço particular.', seed: 121 },
+  return page({ title: 'Ajustes', lead: 'Só você vê o que escreve aqui.', seed: 121 },
     part('Aparência', h('div', { class: 'lab' }, h('span', {}, 'Modo'), choice('Modo claro ou escuro', LOOKS, now.look ?? 'auto', look => setPrefs({ look }))), h('div', { class: 'lab' }, h('span', {}, 'Tamanho das letras'), choice('Tamanho das letras', SIZES, now.size ?? '', size => setPrefs({ size })))),
     part('Sobre você', fields, h('div', { class: 'row' }, button('Salvar', { kind: 'main', on: () => { saveProfile(p); toast('Salvo. A Aspen passa a usar isto nas próximas atividades.'); } }))),
     part('Seus livros', h('p', {}, 'Abra cada PDF uma vez. O app reconhece o livro e mostra a página e o exercício certos na etapa PDF Exercises.'), watch(onBooks, shelf)),
     part('Claude e voz', watch(onAi, () => h('p', {}, h('strong', {}, 'Claude: '), AI[aiStatus()])), watch(onPlaying, () => h('p', {}, h('strong', {}, 'Voz: '), VOICE[voiceSource()] ?? explainSilence())), rate, h('div', { class: 'row' }, hear('The snow is perfect today, and the first chair is all yours.', { label: 'Testar a voz' }))),
     part('Atalhos do teclado', shortcuts()),
-    part('Cópia de segurança', h('p', {}, app.store.local ? 'O progresso é salvo a cada resposta neste navegador' : 'Este navegador não deixa guardar nada nesta página', app.store.status() === 'local' ? '.' : ' e no seu espaço particular do artifact.'),
+    part('Cópia de segurança', h('p', {}, keptIn(app.store)),
       h('div', { class: 'row' }, button('Baixar tudo', { icon: 'save', on: () => saveFile('aspen-copia.json', app.store.exportText()).catch(async () => toast((await copyText(app.store.exportText())) ? 'O download não está liberado: a cópia foi para a área de transferência.' : 'Não consegui salvar nem copiar.')) }), button('Restaurar de um texto', { icon: 'open', on: paste }), h('claude-share'))));
 }

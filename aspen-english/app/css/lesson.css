@@ -130,7 +130,11 @@
 .soundwords { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 .soundwords li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .soundwords .btn span { font-family: var(--en); font-size: 1.1875rem; font-weight: 400; }
-.sheet { position: relative; background: #fff; border-radius: 10px; border: 1px solid var(--line); overflow: hidden; }
+.sheetbox { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; min-width: 0; }
+.sheet { position: relative; background: #fff; border-radius: 10px; border: 1px solid var(--line); overflow: auto; overscroll-behavior-x: contain; }
+.paper { position: relative; } .touched { position: absolute; scroll-margin-block: 25vh; }
+.lens { justify-self: end; } .sheetbox:has(.lens:not([hidden])) canvas { cursor: zoom-in; } .sheetbox:has(.sheet[tabindex="0"]) canvas { cursor: zoom-out; }
+.side-body .lens { position: sticky; bottom: 12px; z-index: 1; margin: -62px 12px 12px 0; background: var(--surface); border-color: var(--edge); }
 .sheet canvas { display: block; width: 100%; height: auto; }
 .sheet[aria-busy]::before { content: "Abrindo a página"; display: block; padding: 20px; color: #33475c; }
 .sheet .dim { padding: 48px 20px; text-align: center; color: #33475c; }
@@ -201,7 +205,7 @@
 .cmd .btn { min-width: 46px; padding-inline: 12px; }
 
 /* side pane: the root, the book or Aspen */
-.side { position: fixed; z-index: 30; inset: 0; background: var(--surface); display: grid; grid-template-rows: auto 1fr; }
+.side { position: fixed; z-index: 30; inset: 0; background: var(--surface); display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); }
 .side-head { display: flex; align-items: center; gap: 4px; padding: 8px 12px 8px 18px; border-bottom: 1px solid var(--line); }
 .side-head h2 { font-size: 1.1875rem; margin-right: 8px; }
 .side-head > .btn:last-child { margin-left: auto; }
@@ -211,6 +215,11 @@
 .talkbox form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); }
 .pager { flex-wrap: nowrap; gap: 4px; }
 .pageno { width: 5.5rem; text-align: center; min-height: 44px; }
+@media (max-width: 479px) {
+  .side-head { padding: 8px 6px 8px 16px; } .side-head h2 { font-size: 1.0625rem; margin-right: auto; }
+  .pageno { width: 4.25rem; padding-inline: 6px; } .pager .btn, .pager + .btn { padding-inline: 12px; }
+  .pager + .btn > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 
 @media (max-width: 999px) { .lesson-head .small { display: none; } }
 @media (max-width: 560px) {

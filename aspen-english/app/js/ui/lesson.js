@@ -103,15 +103,20 @@ export const redoPending = p => load(() => bringUnit(p.unit, p.step), ({ unit, e
   show();
 });
 
-function startExtra(name, again, acts, { back, report } = {}) {
+/** `around` is the unit and the step that stay on screen around the practice: those of the lesson, unless it has not opened yet. */
+function startExtra(name, again, acts, { back, report, around = run } = {}) {
   if (!acts.length) { toast('Ainda não há nada acumulado para revisar. Responda algumas atividades primeiro.'); return; }
-  run = { kind: 'extra', name, again, back, report, unit: run.unit, step: run.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
+  run = { kind: 'extra', name, again, back, report, unit: around.unit, step: around.step, acts: acts.map(a => ({ ...a, step: a.step ?? 'review' })), i: 0, detour: true };
   show();
 }
 
 /** Practice asked for on another page. `make(round)` brings the activities, and each new block is another round. With `report`, the page it came from shows how it went. */
 export function practise(name, make, { back, report, round = (get().clock % 997) + 1 } = {}) {
-  return load(() => make(round), acts => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, { back, report }));
+  return load(async () => [await make(round), run ?? await resumePoint()], ([acts, around]) => startExtra(name, () => practise(name, make, { back, round: round + 1 }), acts, { back, report, around }));
+}
+async function resumePoint() {
+  const { unit, step } = place(get(), app.index.units);
+  return { unit: await loadUnit(unit), step };
 }
 const wayBack = () => run.back && h('a', { class: 'btn', href: run.back }, icon('back'), run.back.startsWith('#guia') ? 'Voltar para o guia' : 'Voltar para o caderno');
 

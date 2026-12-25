@@ -31,8 +31,10 @@ const store = createStore({ storage: box, bring: read => catchUp(read) });
 const app = { store, index: null, sounds: {}, books: {}, learner: {} };
 let remote = null, linked = null, at = '';
 
+/** An address cut in the middle of a letter stays as it came. */
+const decoded = x => { try { return decodeURIComponent(x); } catch { return x; } };
 /** "#guia/tempos" is the page "guia" with the path ["tempos"]. */
-const route = () => { const [r, ...path] = location.hash.slice(1).split('/').map(decodeURIComponent); return PAGES.some(p => p[0] === r) ? { r, path } : { r: 'mapa', path: [] }; };
+const route = () => { const [r, ...path] = location.hash.slice(1).split('/').map(decoded); return PAGES.some(p => p[0] === r) ? { r, path } : { r: 'mapa', path: [] }; };
 /** Draws at once, so that whoever asked can go on from there. */
 const goTo = r => { if (location.hash.slice(1) !== r) location.hash = r; draw(); };
 

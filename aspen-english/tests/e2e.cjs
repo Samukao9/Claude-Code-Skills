@@ -577,6 +577,50 @@ async function run() {
       await other.locator('.cmd textarea').fill('revisar');
       await other.locator('.cmd textarea').press('Enter');
       await other.waitForSelector('.detour >> text=Revisão');
+
+      // Practice asked for in the guide before any lesson could open: trying again brings the practice, not the lesson.
+      const early = await screen();
+      await early.route('**/data/units/*.json', r => r.abort());
+      await early.go('guia/verbos');
+      await early.getByRole('button', { name: 'Treinar todas' }).click();
+      await early.waitForSelector('text=A aula não carregou');
+      await early.unroute('**/data/units/*.json');
+      await early.getByRole('button', { name: 'Tentar de novo' }).click();
+      await early.waitForSelector('.detour >> text=Verbos irregulares');
+      assert.equal(await early.locator('.detour a').getAttribute('href'), '#guia/verbos');
+    },
+    async 'a browser that keeps nothing: the answers go to the private space, and the pages say where they are'() {
+      const block = page => page.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('blocked', 'SecurityError'); } }));
+      const page = await screen({ claude: {} });
+      await block(page);
+      await page.go('aula');
+      await pastRoot(page);
+      await answer(page, await current(page));
+      await page.waitForFunction(() => window.__docs.g001 && document.getElementById('sync').textContent === 'Salvo e sincronizado');
+      await page.go('ajustes');
+      assert.match(await page.locator('main').innerText(), /não guarda nada desta página\. O progresso fica só no seu espaço particular/);
+
+      const alone = await screen();
+      await block(alone);
+      await alone.go('ajustes');
+      assert.match(await alone.locator('main').innerText(), /não guarda nada desta página\. Baixe a cópia ou gere o registro antes de sair/);
+      assert.match(await alone.locator('#sync').textContent(), /Nada fica salvo/);
+    },
+    async 'with reduced motion the page does not sweep down to a stretch of the map: it is just there'() {
+      const page = await screen();
+      await page.go('mapa');
+      await page.locator('.stop').last().dispatchEvent('click');
+      const [at, then] = await page.evaluate(async () => { const y = scrollY; await new Promise(ok => setTimeout(ok, 250)); return [y, scrollY]; });
+      assert.ok(at > 1000, 'far down the page');
+      assert.equal(then, at);
+      assert.ok(await page.locator('.seg').last().evaluate(d => d.open && d.contains(document.activeElement)));
+    },
+    async 'an address that arrives cut in the middle opens the nearest page'() {
+      const page = await screen();
+      await page.go('guia/listas/%E0%A4%A');
+      assert.equal(await page.locator('main h1').textContent(), 'Listas');
+      await page.go('%');
+      assert.equal(await page.locator('.here').count(), 1, 'the map');
     },
     async 'two devices: answers from both survive'() {
       const one = await screen({ claude: {} });
@@ -614,6 +658,10 @@ async function run() {
       assert.equal(await desk.locator('.side').count(), 0);
     },
     async 'the notebook shows a few words at a time, in the colour of the run the learner is on'() {
+      const empty = await screen();
+      await empty.go('caderno');
+      await empty.waitForSelector('text=As palavras aparecem aqui depois que você as encontra');
+
       const met = JSON.parse(fs.readFileSync(path.join(__dirname, '../app/data/units/green-01.json'), 'utf8')).slice(0, 3), total = met.flatMap(u => u.words).length;
       const saved = { main: { v: 1, clock: 1, pos: { unit: 'b012', step: 'vocab', i: 0 } }, ...Object.fromEntries(met.map(u => [u.id, { steps: {}, mem: Object.fromEntries(u.words.map(w => [`${u.id}:w:${w.w}`, { s: 1, at: 1 }])), mine: {} }])) };
       const page = await screen({ storage: { 'teresa:parts': JSON.stringify(Object.keys(saved)), ...Object.fromEntries(Object.entries(saved).map(([k, v]) => [`teresa:${k}`, JSON.stringify(v)])) } });
@@ -905,6 +953,54 @@ async function run() {
     await choose(await pdf(299));
     await drawn(page);
     assert.equal(await page.locator('.drop').count(), 0);
+  };
+  if (PDFJS) cases['on the narrowest phone the pane fits: the reasons, a question, and a book whatever its name'] = async () => {
+    const page = await screen({ width: 360, height: 740, touch: true, claude: { reply: { text: 'Because the subject is I.' } } }), paper = await (await browser.newContext()).newPage();
+    const out = () => page.evaluate(() => { const pane = document.querySelector('.side'); return [...pane.querySelectorAll('*')].filter(x => !x.closest('svg, .visually-hidden')).filter(x => { const { left, right, width } = x.getBoundingClientRect(); return width > 1 && (left < 0 || right > innerWidth); }).map(x => `${x.tagName} ${x.className} ${Math.round(x.getBoundingClientRect().right)}`); });
+    await page.go('aula');
+    await page.locator('.lesson-head').getByRole('button', { name: 'A raiz' }).click();
+    assert.deepEqual(await out(), []);
+    await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+    await page.locator('.lesson-head').getByRole('button', { name: 'Perguntar' }).click();
+    assert.deepEqual(await out(), []);
+    await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+    await page.go('ajustes');
+    for (const pages of [387, 567]) {
+      await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`);
+      await page.locator('input[type=file]').setInputFiles({ name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() });
+      const row = page.locator('.books li', { hasText: `${pages} páginas` });
+      await row.getByRole('button', { name: 'Abrir' }).click();
+      await page.waitForSelector('.side .sheet:not([aria-busy]) canvas');
+      assert.deepEqual(await out(), [], `${pages} pages`);
+      await page.locator('.side').getByRole('button', { name: 'Fechar' }).click();
+    }
+  };
+  if (PDFJS) cases['where the print of the book comes out too small it can be enlarged and moved, and the page around it stays put'] = async () => {
+    const paper = await (await browser.newContext()).newPage();
+    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(299)}`);
+    const file = { name: 'book.pdf', mimeType: 'application/pdf', buffer: await paper.pdf() }, wide = c => c.clientWidth;
+    const atBook = async page => { await page.go('aula'); if (!await page.locator('.rail').evaluate(d => d.open)) await page.locator('.rail > summary').click(); await toStep(page, 'PDF Exercises'); await page.locator('input[type=file]').setInputFiles(file); await drawn(page); };
+    const phone = await screen({ width: 390, height: 844, touch: true });
+    await atBook(phone);
+    const sheet = phone.locator('.stage .sheet').first(), canvas = sheet.locator('canvas'), fit = await canvas.evaluate(wide);
+    await press(phone, 'Ampliar');
+    assert.equal(await canvas.evaluate(wide), 820);
+    await phone.waitForFunction(() => document.querySelector('.stage .sheet canvas').width >= 820, null, { timeout: 5000 });
+    assert.ok(await sheet.evaluate(x => x.scrollWidth > x.clientWidth && x.tabIndex === 0), 'it moves, with the keyboard too');
+    assert.ok(await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'only the drawing moves sideways');
+    await press(phone, 'Reduzir');
+    assert.equal(await canvas.evaluate(wide), fit);
+    await canvas.click({ position: { x: fit - 20, y: 8 } });
+    assert.ok(await sheet.evaluate(x => x.scrollLeft > x.clientWidth / 2), 'a touch brings what was touched');
+    await press(phone, 'Ver a página inteira');
+    for (const go of [null, 'Próxima página']) {
+      if (go) await phone.locator('.side').getByRole('button', { name: go }).click();
+      await phone.waitForSelector('.side .sheet:not([aria-busy]) canvas');
+      assert.equal(await phone.locator('.side .sheet canvas').evaluate(wide), 820, 'the size stays from page to page');
+    }
+    const desk = await screen();
+    await atBook(desk);
+    assert.equal(await desk.locator('.stage').getByRole('button', { name: 'Ampliar' }).count(), 0, 'on a desk the print is large enough');
   };
   if (process.env.ASPEN_BOOKS && PDFJS) cases['the real book: appendix and additional exercises come with the unit, and Claude gets the exercise and the key'] = async () => {
     const page = await screen({ claude: { reply: { images: 5, text: JSON.stringify({ items: [{ n: 3, ok: true, note: '' }, { n: 4, ok: false, note: 'Olhe o sujeito: é plural.' }], unreadable: [] }) } } });
