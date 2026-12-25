@@ -101,4 +101,4 @@ O progresso do Guia, das listas, da bancada e da prática livre fica em document
 
 ## Verificação
 
-Testes de unidade para o formato novo, as frases da bancada, as listas, a prática livre e a marca do inglês. Cada defeito da tabela tem um teste: os da correção, da voz e do ponto salvo são de unidade, os outros rodam no navegador. O axe passa em todas as telas, no claro e no escuro. As telas foram olhadas no motor do Safari, no tamanho do aparelho dele.
+Testes de unidade para o formato novo, as frases da bancada, as listas, a prática livre e a marca do inglês. Cada defeito da tabela tem um teste: os da correção, da voz e do ponto salvo são de unidade, os outros rodam no navegador. O axe passa em cada tipo de tela, no claro e no escuro, no celular e no computador. Uma passada à parte abriu 508 páginas uma por uma, com todas as dobras abertas: as 330 unidades do Guia, as 21 listas, as páginas dos auxiliares e as demais. Sobraram três avisos de alvo coberto, todos de botões rolados para baixo do topo. As telas foram olhadas no motor do Safari, no tamanho do aparelho dele.

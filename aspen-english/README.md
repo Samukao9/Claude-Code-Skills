@@ -56,7 +56,7 @@ O segundo comando usa o app como um aluno usaria e precisa do Playwright com o C
 | `AXE_DIR` | pasta com o `axe.min.js`; verifica a acessibilidade de cada tela |
 | `ASPEN_BOOKS` | pasta com `essential.pdf` e `azar.pdf`; testa a etapa do livro com os arquivos reais |
 | `PDFJS_DIR` | cópia do PDF.js 3.11.174; dispensa a internet |
-| `DELAY` | atraso, em milissegundos, de cada arquivo de dados; mostra a tela que não avisa que está abrindo |
+| `DELAY` | atraso, em milissegundos, de cada arquivo de dados, como numa conexão lenta |
 
 ## Onde está cada coisa
 
