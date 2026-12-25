@@ -20,12 +20,18 @@ export function verbDrill(groups, mem, round, n = 10) {
     { label: `Passado e particípio de *${v.b}*: ${v.pt}`, unit: GUIDE, step: 'grammar', mem: `verb:${v.b}`, say: `${v.b}, ${v.p.replace('/', ' ')}, ${v.pp.split('/')[0]}` }));
 }
 
+/** What an item asks: to choose how its sentence is written, when it brings the wrong ways, or to complete what is marked. */
+const asked = x => (x.not
+  ? { q: { k: 'pick', stem: x.tr, options: [bare(x.ex), ...x.not], hint: `${x.group.name}.`, why: x.group.why }, label: 'Qual frase está escrita do jeito certo?', stemLang: 'pt' }
+  : { q: { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why, ...(/\([^)]*\d/.test(x.ex) && { inWords: true }) }, label: 'Complete' });
+
 /** The items of these groups that have something marked to complete: in their sentence, or in themselves. */
 export function listDrill(list, groups, mem, round, n = 10) {
   const all = groups.flatMap(group => group.items.map(x => ({ ...x, group, name: bare(x.en), stem: gapsIn(x.ex ?? x.en) }))).filter(x => x.stem.some(Array.isArray));
-  return byNeed(all, x => `list:${list.key}:${x.name}`, mem, round).slice(0, n).map(x => loose(`list${round}:${x.name}`,
-    { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why, ...(/\([^)]*\d/.test(x.ex) && { inWords: true }) },
-    { label: 'Complete', unit: GUIDE, step: 'grammar', ctx: { item: { en: x.name, pt: x.pt } }, ...(list.clue && { clueLang: list.clue }), mem: `list:${list.key}:${x.name}`, say: bare(unclued(x.ex ?? x.en)) }));
+  return byNeed(all, x => `list:${list.key}:${x.name}`, mem, round).slice(0, n).map(x => {
+    const { q, ...about } = asked(x);
+    return loose(`list${round}:${x.name}`, q, { ...about, unit: GUIDE, step: 'grammar', ctx: { item: { en: x.name, pt: x.pt } }, ...(list.clue && { clueLang: list.clue }), mem: `list:${list.key}:${x.name}`, say: bare(unclued(x.ex ?? x.en)) });
+  });
 }
 
 /** The questions of the pages about be, do, have, to and the modals. */

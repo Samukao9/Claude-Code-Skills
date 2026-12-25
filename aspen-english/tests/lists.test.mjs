@@ -70,6 +70,17 @@ test('a list says when its clues are in Portuguese', () => {
   assert.match(parseLists(LIST.replace(head, `${head} | x`), 'plurals.txt', ['g065']).errors.join(), /plurals\.txt:1 .*pt/);
 });
 
+test('an item can bring the wrong ways to write its sentence: the same words, with other marks or capitals', () => {
+  const list = more => parseLists(`# pontuacao | Pontuação | Marcas | g065\n= Dia e mês | São nomes próprios.\nMonday | segunda-feira | We close on {Monday}. | Fechamos na segunda.${more}\n`, 'x.txt', ['g065']);
+  const { lists, errors } = list(' | We close on monday. / We close on, Monday.');
+  assert.deepEqual(errors, []);
+  assert.deepEqual(lists[0].groups[0].items, [{ en: 'Monday', pt: 'segunda-feira', ex: 'We close on {Monday}.', tr: 'Fechamos na segunda.', not: ['We close on monday.', 'We close on, Monday.'] }]);
+  assert.match(list(' | We close in monday.').errors.join(), /x\.txt:3 .*same words/);
+  assert.match(list(' | We close on Monday.').errors.join(), /x\.txt:3 .*right one/);
+  assert.match(list(' | We close on monday. / We close on monday.').errors.join(), /x\.txt:3 .*twice/);
+  assert.match(list(' | We close on monday. | and more').errors.join(), /x\.txt:3 .*expected/);
+});
+
 test('shelves say the order of the lists, and every list is on exactly one', () => {
   const keys = ['plurais', 'phrasal', 'frases'];
   const { shelves, errors } = parseShelves('// note\nFalando com as pessoas | frases\nO que anda junto | phrasal plurais\n', keys);

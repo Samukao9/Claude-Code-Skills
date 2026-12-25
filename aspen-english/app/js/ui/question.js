@@ -102,7 +102,7 @@ const CONTROL = {
     };
   },
   pick(a, check) {
-    const { q, ctx } = a;
+    const { q, ctx } = a, pt = a.stemLang === 'pt';
     const [before, after] = q.stem.split('__');
     const blank = h('span', { class: 'blank', role: 'img', 'aria-label': 'lacuna' });
     let stem = clued(q.stem, a);
@@ -110,7 +110,7 @@ const CONTROL = {
     else if (ctx.target && q.stem.includes(ctx.target)) { const i = q.stem.indexOf(ctx.target); stem = [q.stem.slice(0, i), h('mark', {}, ctx.target), q.stem.slice(i + ctx.target.length)]; }
     const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, q.optLang === 'pt' ? mixed(o) : o))]);
     return {
-      el: h('div', { class: 'act' }, h('p', { class: 'stem', lang: 'en' }, stem), h('div', { class: 'options' }, options.map(o => o[1]))),
+      el: h('div', { class: 'act' }, h('p', { class: pt ? 'stem pt' : 'stem', lang: pt ? 'pt-BR' : 'en' }, stem), h('div', { class: 'options' }, options.map(o => o[1]))),
       auto: true,
       read: () => '',
       focus: () => take(options[0][1]),
@@ -269,7 +269,7 @@ export function question(a, env, { practice = false } = {}) {
     if (at.status === 'right') {
       const typo = last.verdict === 'typo';
       tell(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],
-        typo && fixList(last.typos.map(t => [t.got, t.want])), after()));
+        typo && fixList(last.typos.map(t => [t.got, t.want])), last.caps && h('p', {}, mixed(`Com maiúscula em inglês: ${last.caps.map(w => `*${w}*`).join(', ')}.`)), after()));
     } else tell(verdict('miss', q.k === 'pick' ? 'A resposta era a outra' : 'Esta ainda não saiu', after()));
     if (evidence(at) === '1') leaffall(feedback.firstChild);
     close(evidence(at));

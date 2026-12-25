@@ -56,7 +56,7 @@ const leftOpen = new Set();
 /**
  * Groups that share a reason. Closed, each one shows its reason and the words it holds; a tap on the name opens the table. A field leaves only the
  * rows with what was typed, and opens them. Each row keeps its words in data-find.
- * @param {{name: string, why: string, mark?: Element, words: string[], label: string, drill?: () => void, table: HTMLElement}[]} groups
+ * @param {{name: string, why: string, mark?: Element, words: string[], apart?: boolean, label: string, drill?: () => void, table: HTMLElement}[]} groups
  * @param {{label: string, hint: string, none: string, at?: string}} texts `at` is the id of a row whose group starts open
  */
 export function families(groups, { label, hint, none, at }) {
@@ -65,7 +65,7 @@ export function families(groups, { label, hint, none, at }) {
     if (at && rows.some(r => r.id === at)) leftOpen.add(key);
     const name = h('button', { type: 'button', class: 'family-name', 'aria-controls': id, on: { click: () => { const open = !el.classList.contains('open'); show(open); leftOpen[open ? 'add' : 'delete'](key); if (!open && el.getBoundingClientRect().top < 0) el.scrollIntoView(); } } },
       h('span', {}, mixed(g.name)), h('span', { class: 'count' }, `${rows.length} ${rows.length === 1 ? 'item' : 'itens'}`), icon('down'));
-    const words = h('p', { class: 'family-words en', lang: 'en', 'aria-hidden': 'true' }, g.words.join(', ')), table = h('div', { class: 'tablewrap', id }, g.table);
+    const words = h('p', { class: 'family-words en', lang: 'en', 'aria-hidden': 'true' }, g.apart ? g.words.flatMap(w => [h('span', {}, w), ' ']) : g.words.join(', ')), table = h('div', { class: 'tablewrap', id }, g.table);
     const drill = g.drill && h('div', { class: 'row' }, button(g.label, { icon: 'again', on: g.drill }));
     const el = h('section', { class: 'family' }, h('div', { class: 'family-head' }, h('h2', {}, name), g.mark, h('p', { class: 'family-why' }, mixed(g.why)), drill), words, table);
     function show(open) {

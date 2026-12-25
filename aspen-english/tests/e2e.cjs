@@ -950,6 +950,38 @@ async function run() {
       await openUnit(page, unit);
       assert.equal(await page.locator('.stage .helper-links a[href="#guia/auxiliares/do"]').count(), 1, 'the lesson leads there too');
     },
+    async 'capitals and marks: the list is practised by choosing the sentence, and a right answer says which capitals are missing'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.go('guia/listas/pontuacao');
+      const group = page.locator('.family').first();
+      assert.deepEqual(await page.locator('.family').nth(3).locator('.family-words span').allInnerTexts(), ['late, so', 'knocked, but', 'late. We', 'old. However,'], 'a closed group keeps the marks of its items');
+      await group.locator('.family-name').click();
+      assert.equal(await group.locator('#item-monday strong, #item-monday .formed').first().innerText(), 'The English class is on Monday.');
+      assert.deepEqual(await group.locator('#item-monday .not .en').allInnerTexts(), ['The english class is on Monday.', 'The English class is on monday.'], 'the wrong ways are there');
+      assert.deepEqual(await group.locator('#item-monday .not u').allInnerTexts(), ['english', 'monday.'], 'with what is wrong in each one underlined');
+      await group.getByRole('button', { name: 'Treinar este grupo' }).click();
+      await page.waitForSelector('.stage .option');
+      const stem = page.locator('.stage .stem'), options = page.locator('.stage .option');
+      assert.equal(await stem.getAttribute('lang'), 'pt-BR', 'the question is the meaning, in Portuguese');
+      const right = await page.evaluate(async said => { const l = await (await import('/js/data.js')).loadList('pontuacao'); return l.groups[0].items.find(x => x.tr === said).ex.replace(/[{}]/g, ''); }, await stem.innerText());
+      const texts = await options.allInnerTexts(), at = texts.indexOf(right);
+      assert.ok(at >= 0 && texts.every((t, i) => i === at || t.toLowerCase() === right.toLowerCase()), 'only the letters change');
+      if (texts.length > 2) {
+        await options.nth(at ? 0 : 1).click();
+        assert.match(await page.locator('.stage .fb').innerText(), /Dia, mês, língua e povo levam maiúscula\./, 'the group is the hint');
+      }
+      await options.nth(at).click();
+      assert.match(await page.locator('.stage .fb.right').innerText(), /Para o inglês, essas palavras são nomes próprios/);
+
+      const lesson = await screen();
+      await openUnit(lesson, 'g001');
+      await toStep(lesson, 'Translation');
+      let a = await current(lesson);
+      for (let k = 0; k < 9 && !/\bI\b/.test(a.q?.answers?.[0] ?? ''); k++) { await lesson.evaluate(() => [...document.querySelectorAll('.stage .foot button')].find(b => b.offsetParent).click()); await lesson.waitForTimeout(40); a = await current(lesson); }
+      await lesson.locator('.stage textarea').fill(a.q.answers[0].toLowerCase());
+      await press(lesson, 'Conferir');
+      assert.match(await lesson.locator('.stage .fb.right').innerText(), /maiúscula em inglês: I\b/, 'accepted, and told');
+    },
     async 'the groups of a list open with a tap, show what they hold and stay open on the way back'() {
       const page = await screen({ width: 390, height: 749, touch: true });
       await page.go('guia/listas');

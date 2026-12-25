@@ -1,0 +1,82 @@
+// Capital letters and punctuation, American style. The fifth part of each line has the wrong ways to write the sentence. The name of a group is the hint of its practice.
+
+# pontuacao | Maiúsculas e pontuação | O inglês dá maiúscula a palavras que em português não têm, e usa a vírgula, as aspas e o apóstrofo do jeito dele. No treino, você escolhe a frase escrita do jeito certo. | g059 g063 g109 g110 k008 k020 k023 k028 k033 k034
+
+= Dia, mês, língua e povo levam maiúscula | Para o inglês, essas palavras são nomes próprios, e o que vem de um nome próprio continua próprio. O português só dá maiúscula ao lugar: escreve Brasil, mas brasileiro. As estações do ano ficaram de fora.
+Monday | segunda-feira, com maiúscula | The {English} class is on {Monday}. | A aula de inglês é na segunda. | The english class is on Monday. / The English class is on monday.
+December | dezembro, com maiúscula | It snows in {December} and {January}. | Neva em dezembro e janeiro. | It snows in december and january. / It Snows in December and January.
+Portuguese | português, a língua | They speak {Portuguese} and {English}. | Eles falam português e inglês. | They speak portuguese and english. / They speak Portuguese and english.
+Brazilian | brasileiro, brasileira | Lucia is {Peruvian}, and Rafael is {Brazilian}. | A Lucia é peruana, e o Rafael é brasileiro. | Lucia is peruvian, and Rafael is brazilian. / Lucia is Peruvian, and Rafael is brazilian.
+Italian food | comida italiana: só a nacionalidade leva maiúscula | I love {Italian} food. | Adoro comida italiana. | I love italian food. / I love Italian Food.
+Catholic | católico: a religião também leva | Her family is {Catholic}. | A família dela é católica. | Her family is catholic. / Her Family is Catholic.
+winter | inverno, com minúscula | The lake freezes in the {winter}. | O lago congela no inverno. | The lake freezes in the Winter. / The Lake freezes in the winter.
+
+= O I é sempre maiúsculo | Nos manuscritos, um i pequeno e sozinho sumia no meio da linha, então quem copiava passou a escrever essa letra bem alta. O costume virou regra e vale nas formas curtas. Já *my* e *me* nunca correram esse risco, e são minúsculos.
+I | eu | My brother and {I} ski together. | Meu irmão e eu esquiamos juntos. | My brother and i ski together. / My Brother and I ski together.
+I'm | eu estou, eu sou | Sorry {I'm} late. | Desculpe o atraso. | Sorry i'm late. / Sorry Im late.
+I'll | eu vou, na forma curta | Sit down and {I'll} help you. | Sente-se que eu ajudo você. | Sit down and i'll help you. / Sit down and Ill help you.
+me | me, mim, com minúscula | Come with {me}. | Venha comigo. | Come with Me.
+
+= A palavra que faz parte do nome também leva maiúscula | Lake, Street e Mr. entram no nome de quem ou do que vem com elas. O português costuma deixar essa parte com minúscula: lago Michigan, rua Principal, tio Harold. Sozinha, a palavra volta a ser comum. Em um título, todas as palavras principais entram.
+Lake Michigan | lago Michigan | We swam in {Lake Michigan}. | Nadamos no lago Michigan. | We swam in lake Michigan. / We swam in Lake michigan.
+the lake | o lago, palavra comum | We swam in {the lake}. | Nadamos no lago. | We swam in the Lake.
+Main Street | rua Principal | The bank is on {Main Street}. | O banco fica na rua Principal. | The bank is on Main street. / The bank is on main street.
+Mr. Lindgren | senhor Lindgren | I work for {Mr. Lindgren}. | Trabalho para o senhor Lindgren. | I work for mr. Lindgren. / I work for Mr. lindgren.
+Uncle Harold | tio Harold | Call {Uncle Harold}. | Ligue para o tio Harold. | Call uncle Harold. / Call Uncle harold.
+my uncle | meu tio, palavra comum | Call {my uncle}. | Ligue para o meu tio. | Call my Uncle.
+a title | título de livro, filme ou música | I loved {The Last Chair}. | Adorei "A última cadeira". | I loved The last chair. / I loved the last Chair.
+
+= A vírgula sozinha não junta duas frases | "Era tarde, fomos embora" passa em português. Para o inglês, a vírgula é fraca demais para segurar duas frases inteiras. Ou ela vem com and, but ou so logo depois, ou entra um ponto. However não junta nada: abre uma frase nova.
+late, so | vírgula antes de so, e nada depois | It was {late, so} we left. | Era tarde, então fomos embora. | It was late so, we left. / It was late, so, we left.
+knocked, but | vírgula antes de but, e nada depois | I {knocked, but} nobody came. | Bati na porta, mas ninguém veio. | I knocked but, nobody came. / I knocked, but, nobody came.
+late. We | ponto entre duas frases inteiras | It was {late. We} left. | Era tarde. Fomos embora. | It was late, we left. / It was late we left.
+old. However, | ponto antes de however, vírgula depois | It's {old. However,} it works. | É velho. No entanto, funciona. | It's old, however it works. / It's old, however, it works.
+
+= A vírgula mostra o que está fora da frase | Quando a parte com when ou if vem primeiro, ela é só o cenário, e a vírgula mostra onde a frase começa. Na ordem contrária, a vírgula sai. O sim, o não e o nome de quem você chama também ficam de fora. Sem a vírgula eles entram na frase, e o sentido muda.
+snows, we | o cenário vem primeiro: vírgula | When it {snows, we} ski. | Quando neva, a gente esquia. | When it snows we, ski. / When, it snows, we ski.
+ski when | o cenário vem depois: sem vírgula | We {ski when} it snows. | A gente esquia quando neva. | We ski, when it snows. / We ski when, it snows.
+tired, sit | o cenário com if vem primeiro: vírgula | If you're {tired, sit} down. | Se você estiver cansado, sente-se. | If you're tired sit, down. / If, you're tired, sit down.
+No, skiing | não, como resposta. Sem a vírgula, a frase proíbe esquiar | {No, skiing} is allowed. | Não, esquiar é permitido. | No skiing is allowed. / No skiing, is allowed.
+cook, Walt | o nome de quem escuta. Sem a vírgula, o Walt vai para a panela | It's time to {cook, Walt}. | É hora de cozinhar, Walt. | It's time to cook Walt. / It's time, to cook Walt.
+
+= Na lista, nada separa o and do que vem depois | And já faz a ligação, e uma vírgula depois dele desfaria o serviço. Em uma lista, a vírgula antes do and só cabe com três coisas ou mais, e é opcional: os livros americanos costumam pôr, os jornais costumam tirar.
+salt, oil, and rice | três coisas | We need {salt, oil, and rice}. | Precisamos de sal, óleo e arroz. | We need salt, oil, and, rice. / We need salt oil, and rice.
+salt and rice | duas coisas, sem vírgula | We need {salt and rice}. | Precisamos de sal e arroz. | We need salt, and rice. / We need salt and, rice.
+red, blue, or green | três opções | Is it {red, blue, or green}? | É vermelho, azul ou verde? | Is it red, blue or, green? / Is it red blue, or green?
+
+= O comentário vai entre duas vírgulas | Sem vírgulas, a parte com who diz de quem se fala. Com vírgulas ela só acrescenta, e a frase vive sem ela. Por isso são duas: uma abre e a outra fecha. O português faz igual.
+my mother, who skis, | mãe só há uma: é um comentário | {My mother, who skis,} is seventy. | Minha mãe, que esquia, tem setenta anos. | My mother who skis is seventy. / My mother, who skis is seventy.
+the guests who ski | só os que esquiam: sem vírgulas | {The guests who ski} get up early. | Os hóspedes que esquiam acordam cedo. | The guests, who ski, get up early. / The guests who ski, get up early.
+my boss, Maya, | o nome explica quem é: duas vírgulas | {My boss, Maya,} is from here. | Minha chefe, a Maya, é daqui. | My boss, Maya is from here. / My boss Maya, is from here.
+free, which | which comenta a frase toda: vírgula antes | It's {free, which} is nice. | É de graça, o que é bom. | It's free which is nice. / It's free which, is nice.
+
+= Antes do ponto e vírgula e dos dois-pontos, a frase está completa | O ponto e vírgula é um ponto mais fraco, e precisa de uma frase inteira de cada lado. Os dois-pontos vêm depois de uma frase inteira e apresentam a lista. Nenhum dos dois separa o verbo daquilo que ele pede.
+rained; therefore, | ponto e vírgula antes de therefore, vírgula depois | It {rained; therefore,} we stayed. | Choveu; portanto, ficamos. | It rained, therefore, we stayed. / It rained; therefore; we stayed.
+skis; her | duas frases sobre o mesmo assunto | Maya {skis; her} father snowboards. | A Maya esquia; o pai dela faz snowboard. | Maya skis, her father snowboards. / Maya; skis her father snowboards.
+things: gloves | frase completa, dois-pontos, lista | Bring three {things: gloves}, goggles, and water. | Traga três coisas: luvas, óculos e água. | Bring three things; gloves, goggles, and water. / Bring three things gloves, goggles, and water.
+bring gloves | o verbo vai direto para a lista | {Bring gloves}, goggles, and water. | Traga luvas, óculos e água. | Bring: gloves, goggles, and water. / Bring, gloves, goggles, and water.
+
+= O apóstrofo marca dono ou letra que caiu | Maya's phone tem um dono, e don't perdeu uma letra. Um plural comum não tem dono nem letra caída, e fica sem apóstrofo. Its, o "dele" de coisas e bichos, segue his e hers, que nunca tiveram apóstrofo.
+dogs | cachorros: é só plural | I have two {dogs}. | Tenho dois cachorros. | I have two dog's. / I have two dogs'.
+the Kowalskis | a família: é só plural | {The Kowalskis} are here. | Os Kowalski chegaram. | The Kowalski's are here. / The Kowalskis' are here.
+Maya's | da Maya | It's {Maya's} turn. | É a vez da Maya. | It's Mayas turn. / Its Maya's turn.
+my parents' | dos meus pais: o plural já tem s, e o apóstrofo vem depois dele | This is {my parents'} house. | Esta é a casa dos meus pais. | This is my parents house. / This is my parent's house.
+the children's | das crianças: plural sem s ganha 's | Where is {the children's} room? | Onde fica o quarto das crianças? | Where is the childrens' room? / Where is the childrens room?
+its | dele, dela: de coisa ou bicho | The dog lost {its} ball. | O cachorro perdeu a bola dele. | The dog lost it's ball. / The dog lost its' ball.
+it's | it is, na forma curta | {It's} cold today. | Está frio hoje. | Its cold today. / Its' cold today.
+don't | forma curta de *do not*: o apóstrofo fica no lugar da letra que caiu | I {don't} know. | Não sei. | I do'nt know. / I dont know.
+
+= A fala vai entre aspas, com o ponto dentro | O português abre a fala com travessão. O inglês americano usa aspas duplas, maiúscula na primeira palavra e uma vírgula entre a fala e quem falou, com o ponto e a vírgula dentro das aspas. A interrogação só entra quando a pergunta é da fala.
+said, "Come in." | quem fala vem antes | She {said, "Come in."} | Ela disse: "Entre." | She said, "Come in". / She said "come in."
+"I'm hungry," he said | quem fala vem depois | {"I'm hungry," he said}. | "Estou com fome", ele disse. | "I'm hungry", he said. / "I'm hungry." he said.
+"Sit down," Walt said | aspas no lugar do travessão | {"Sit down," Walt said}. | — Sente-se — disse Walt. | — Sit down — Walt said. / "Sit down, Walt said."
+asked, "Where's the key?" | a pergunta é da fala | He {asked, "Where's the key?"} | Ele perguntou: "Cadê a chave?" | He asked, "Where's the key"? / He asked, where's the key?
+say, "Come in"? | a pergunta é da frase toda | Did she {say, "Come in"?} | Ela disse "Entre"? | Did she say, "Come in?" / Did she say "come in."?
+
+= O hífen junta as palavras que descrevem juntas | Antes de um nome, duas ou três palavras que valem por um adjetivo ganham hífen, e quem lê sabe que elas andam juntas. Depois do verbo elas se soltam e o hífen sai. Por extenso, os números de duas palavras até 99 também levam.
+ten-minute | de dez minutos, antes do nome | It's a {ten-minute} walk. | É uma caminhada de dez minutos. | It's a ten minute walk. / It's a ten minute-walk.
+ten minutes | dez minutos, sem nome depois | The walk takes {ten minutes}. | A caminhada leva dez minutos. | The walk takes ten-minutes.
+five-year-old | de cinco anos: três palavras, dois hífens | She has a {five-year-old} son. | Ela tem um filho de cinco anos. | She has a five year old son. / She has a five-year old son.
+part-time | de meio período | I have a {part-time} job. | Tenho um emprego de meio período. | I have a part time job. / I have a parttime job.
+mother-in-law | sogra: dois hífens | My {mother-in-law} skis. | Minha sogra esquia. | My mother in law skis. / My mother in-law skis.
+twenty-one | vinte e um | She's {twenty-one}. | Ela tem vinte e um anos. | She's twenty one. / She's twentyone.

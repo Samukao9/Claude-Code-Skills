@@ -173,10 +173,8 @@ function editDistance(a, b) {
   return prev[b.length];
 }
 
-/** Word-by-word alignment. "changed" pairs one wrong word with the word expected there. */
-export function diffWords(answer, target) {
-  const a = tokens(answer), b = tokens(target);
-  const eq = (x, y) => x.toLowerCase() === y.toLowerCase();
+/** Two lists of words side by side. "changed" pairs one wrong word with the word expected there. */
+function aligned(a, b, eq) {
   const cost = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length; i >= 0; i--) for (let j = b.length; j >= 0; j--) {
     if (i === a.length) cost[i][j] = (b.length - j) * 2;
@@ -190,6 +188,19 @@ export function diffWords(answer, target) {
     else if (i < a.length && j < b.length && cost[i][j] === cost[i + 1][j + 1] + 3) out.push({ op: 'changed', a: a[i++], b: b[j++] });
     else if (j < b.length && cost[i][j] === cost[i][j + 1] + 2) out.push({ op: 'missing', b: b[j++] });
     else out.push({ op: 'extra', a: a[i++] });
+  }
+  return out;
+}
+/** Word by word, whatever the marks and the capitals. */
+export const diffWords = (answer, target) => aligned(tokens(answer), tokens(target), (x, y) => x.toLowerCase() === y.toLowerCase());
+
+/** A sentence with wrong marks or capitals, in pieces: [text, whether the right one has it in another way]. */
+export function diffMarks(wrong, right) {
+  const out = [];
+  for (const { op, a } of aligned(wrong.split(' '), right.split(' '), (x, y) => x === y)) {
+    if (op === 'missing') continue;
+    const off = op !== 'same';
+    if (out.at(-1)?.[1] === off) out.at(-1)[0] += ` ${a}`; else out.push([a, off]);
   }
   return out;
 }
@@ -241,23 +252,37 @@ function slipsOnly(diff, target, isWord) {
   return slips.length ? slips : null;
 }
 
+/** The capital that only opens a sentence or a quotation goes away: Portuguese writes that one too, so it teaches nothing. `inside`: the text starts in the middle of a sentence. */
+const settled = (s, inside) => s.replace(/(^\P{L}*|(?<!\b(?:Mrs?|Ms|Dr))[.!?:]["')]*\s+|["(])(\p{Lu})/gu, (all, before, c, at) => (inside && !at ? all : before + c.toLowerCase()));
+
+/** The words that English writes with a capital letter and the learner did not: { caps: ['I', 'English'] }, or nothing. */
+function capitals(answer, target, inside) {
+  const found = new Set(), small = w => w[0] !== w[0].toUpperCase();
+  for (const { op, a, b } of diffWords(answer, settled(target, inside))) {
+    if (!a || !small(a)) continue;
+    if (/^i(?:'|$)/.test(a)) found.add(upper(a));
+    else if (op === 'same' && b[0] !== b[0].toLowerCase() && !/^(?:Mrs?|Ms|Dr)$/.test(b)) found.add(b);
+  }
+  return found.size > 0 && { caps: [...found] };
+}
+
 /**
  * @param {string} answer what the learner typed
  * @param {string[]} accepted accepted answers, best one first
- * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string}} [opts] `after`: the words that follow, when the answer is a piece of a sentence
- * @returns {{verdict: 'right'|'typo'|'wrong'|'empty', target: string, diff: object[], typos?: object[], close?: boolean}}
+ * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string, inside?: boolean}} [opts] `after`: the words that follow, when the answer is a piece of a sentence. `inside`: that piece does not open it
+ * @returns {{verdict: 'right'|'typo'|'wrong'|'empty', target: string, diff: object[], typos?: object[], caps?: string[], close?: boolean}}
  */
-export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true, after = '' } = {}) {
+export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true, after = '', inside = false } = {}) {
   if (!tokens(answer).length) return { verdict: 'empty', target: accepted[0], diff: [] };
   const read = s => (strictContractions ? [plain(s)] : readings(s, after));
   const targets = accepted.flatMap(wordings);
   for (const target of targets) {
     const [mine, theirs] = courteous(answer, target).map(read);
-    if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target) };
+    if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target), ...capitals(answer, target, inside) };
   }
   const { target, diff } = nearest(answer, targets);
   const typos = exactSpelling ? null : slipsOnly(diff, target, isWord);
-  if (typos) return { verdict: 'typo', target, diff, typos };
+  if (typos) return { verdict: 'typo', target, diff, typos, ...capitals(answer, target, inside) };
   return { verdict: 'wrong', target, diff, close: wrongCount(diff) === 1 && diff.length > 1 };
 }
 

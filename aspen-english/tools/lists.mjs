@@ -100,7 +100,7 @@ export function parseTenses(text, ids) {
 
 /**
  * "# plurais | name | about | units" opens a list (and "| pt" at the end says that its clues are in Portuguese), "= group | reason" a group in it, and each line is one item:
- * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts.
+ * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts. A fifth part has the wrong ways to write the sentence, with " / " between them.
  */
 export function parseLists(text, file, ids) {
   const lists = [], errors = [];
@@ -123,14 +123,20 @@ export function parseLists(text, file, ids) {
       continue;
     }
     if (!group) { fail('item outside a group'); continue; }
-    const [en, pt, ex, tr, more] = parts, name = bare(en);
-    if (!pt || more) { fail('expected "item | meaning | sentence | translation"'); continue; }
+    const [en, pt, ex, tr, wrong, more] = parts, name = bare(en), not = wrong?.split(' / ').map(clean);
+    if (!pt || more) { fail('expected "item | meaning | sentence | translation | wrong ways"'); continue; }
     if (ex && !tr) { fail('sentence without translation'); continue; }
     if (ex && !gapsIn(ex).some(Array.isArray)) fail('no {mark} in the sentence');
     if (seen.has(name)) fail(`"${name}" is here twice`);
     seen.add(name);
     for (const s of [en, ex]) { const problem = textProblem(s); if (problem) fail(problem); }
-    group.items.push(ex ? { en, pt, ex, tr } : { en, pt });
+    if (not) {
+      const right = bare(ex), letters = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+      if (not.includes(right)) fail('a wrong way is the same as the right one');
+      if (new Set(not).size < not.length) fail('the same wrong way is here twice');
+      if (not.some(s => letters(s) !== letters(right))) fail('a wrong way has the same words, and only other marks or capitals');
+    }
+    group.items.push(ex ? { en, pt, ex, tr, ...(not && { not }) } : { en, pt });
   }
   for (const l of lists) for (const g of l.groups) if (!g.items.length) errors.push(`${file} ${l.key}, ${g.name}: empty group`);
   return { lists, errors };

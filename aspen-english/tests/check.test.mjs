@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkAnswer, diffWords, maskHint } from '../app/js/core/check.js';
+import { checkAnswer, diffWords, diffMarks, maskHint } from '../app/js/core/check.js';
 
 const words = new Set(('i you he she it we they am is are was were be been not work works worked working do does did don have has had ' +
   'go goes went gone cold tired boots boot there their here hear the a an at in on to too two from for my your this these those like likes liked ' +
@@ -152,6 +152,20 @@ test('an empty answer is its own verdict', () => {
   assert.equal(verdict('   ', 'Yes'), 'empty');
 });
 
+test('a right answer says which words English writes with a capital letter', () => {
+  const caps = (answer, target, opts = {}) => checkAnswer(answer, [target], { isWord, ...opts }).caps;
+  assert.deepEqual(caps('i speak english on mondays', 'I speak English on Mondays.'), ['I', 'English', 'Mondays']);
+  assert.equal(caps('I speak English on Mondays', 'I speak English on Mondays.'), undefined);
+  assert.equal(caps('the shop is open. come in!', 'The shop is open. Come in!'), undefined, 'the start of a sentence takes one in Portuguese too');
+  assert.equal(caps('she said, "come in."', 'She said, "Come in."'), undefined);
+  assert.deepEqual(caps("i'm ready and i'll go", 'I am ready and I will go.'), ["I'm", "I'll"], 'as the learner wrote it');
+  assert.deepEqual(caps('i know that i can', 'I know that I can.'), ['I'], 'once is enough');
+  assert.equal(caps('I SPEAK ENGLISH', 'I speak English.'), undefined);
+  assert.equal(caps('i speaks english', 'I speak English.'), undefined, 'a wrong answer has something else to look at');
+  assert.deepEqual(caps('english', 'English', { inside: true }), ['English'], 'the piece of a sentence that goes in a gap');
+  assert.equal(caps('are', 'Are'), undefined);
+});
+
 test('says "close" when only one word separates the answer from the target', () => {
   const r = checkAnswer('I am in work', ['I am at work.'], { isWord });
   assert.equal(r.verdict, 'wrong');
@@ -243,4 +257,11 @@ test('a preposition or a comparison never loses what it holds', () => {
   assert.equal(verdict("Yesterday it's been snowing since", "It's been snowing since yesterday."), 'wrong');
   assert.equal(verdict("If it's going to rain it looks as", "It looks as if it's going to rain."), 'wrong');
   assert.equal(verdict("Since yesterday it's been snowing", "It's been snowing since yesterday."), 'right');
+});
+
+test('two ways to write the same words show where they differ, marks and capitals included', () => {
+  assert.deepEqual(diffMarks('The english class is on Monday.', 'The English class is on Monday.'), [['The', false], ['english', true], ['class is on Monday.', false]]);
+  assert.deepEqual(diffMarks('It was late so, we left.', 'It was late, so we left.'), [['It was', false], ['late so,', true], ['we left.', false]], 'neighbors make one mark');
+  assert.deepEqual(diffMarks("It's a ten minute walk.", "It's a ten-minute walk."), [["It's a", false], ['ten minute', true], ['walk.', false]]);
+  assert.deepEqual(diffMarks("She's twentyone.", "She's twenty-one."), [["She's", false], ['twentyone.', true]]);
 });

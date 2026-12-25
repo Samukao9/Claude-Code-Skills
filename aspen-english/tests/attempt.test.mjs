@@ -77,6 +77,14 @@ test('a contraction typed in a gap counts like its full form, and the other way 
   assert.equal(typed('Is he ready? Yes, ', ['he is'], '.', "he's"), 'open');
 });
 
+test('a gap says which word takes a capital letter, unless it only opens the sentence', () => {
+  const last = (stem, answer) => submit(startAttempt({ k: 'gap', stem }), answer).last;
+  assert.deepEqual(last(['Do you speak ', ['English'], '?'], ['english']), { verdict: 'right', diff: [], caps: ['English'] });
+  assert.equal(last([['Are'], ' you ready?'], ['are']).caps, undefined);
+  assert.equal(last(['We are open. ', ['Come'], ' in!'], ['come']).caps, undefined);
+  assert.deepEqual(last(['My brother and ', ['I'], ' met in ', ['May'], '.'], ['i', 'may']).caps, ['I', 'May']);
+});
+
 test('each gap is checked on its own', () => {
   let a = submit(startAttempt(gap), ["I'm", 'are']);
   assert.deepEqual(a.gaps, ['right', 'wrong']);

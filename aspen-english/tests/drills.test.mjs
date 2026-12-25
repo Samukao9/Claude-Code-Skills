@@ -106,3 +106,18 @@ test('a list may have its clues in Portuguese, and asks in words for a number sh
   assert.equal(of('pretend').q.inWords, undefined);
   assert.equal(of('pretend').clueLang, 'pt');
 });
+
+test('an item with wrong ways to write its sentence is practised by choosing the right one', () => {
+  const list = { key: 'x', groups: [{ name: 'Dia e mês com maiúscula', why: 'São nomes próprios.', items: [
+    { en: 'Monday', pt: 'segunda-feira', ex: 'We close on {Monday}.', tr: 'Fechamos na segunda.', not: ['We close on monday.', 'We close on, Monday.'] }] }] };
+  const [a] = listDrill(list, list.groups, {}, 1);
+  assert.equal(a.q.k, 'pick');
+  assert.equal(a.q.stem, 'Fechamos na segunda.');
+  assert.equal(a.stemLang, 'pt');
+  assert.deepEqual(a.q.options, ['We close on Monday.', 'We close on monday.', 'We close on, Monday.'], 'the right one is the first in the data; the page shuffles them');
+  assert.equal(a.q.hint, 'Dia e mês com maiúscula.');
+  assert.equal(a.q.why, 'São nomes próprios.');
+  assert.equal(a.mem, 'list:x:Monday');
+  assert.equal(a.say, 'We close on Monday.');
+  assert.deepEqual(a.ctx.item, { en: 'Monday', pt: 'segunda-feira' });
+});

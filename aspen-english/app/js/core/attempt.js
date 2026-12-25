@@ -6,6 +6,9 @@ const gapsOf = q => q.stem.filter(Array.isArray);
 /** What a gap is read with: the words right after it, or nothing when a comma or the end of the sentence closes it. */
 const afterGaps = q => q.stem.flatMap((p, i) => (Array.isArray(p) ? [/^\s+[\p{L}\p{N}]/u.test(q.stem[i + 1] ?? '') ? q.stem[i + 1] : ''] : []));
 
+/** Whether each gap is in the middle of a sentence, and not at its start or at the start of a cell of a table. */
+const insideOf = q => q.stem.flatMap((p, i, all) => (Array.isArray(p) ? [typeof all[i - 1] === 'string' && /[^\s.!?:"]\s+$/.test(all[i - 1])] : []));
+
 export function solutionOf(q) {
   return q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('').trim() : accepted(q)[0];
 }
@@ -39,14 +42,15 @@ function judge(a, answer) {
   const opts = { strictContractions: q.strict, exactSpelling: q.spell, isWord: a.isWord };
   if (q.k === 'pick') return { last: { verdict: answer ? (answer === q.options[0] ? 'right' : 'wrong') : 'empty', target: q.options[0], diff: [] } };
   if (q.k !== 'gap') return { last: checkAnswer(answer, q.answers, opts) };
-  const after = afterGaps(q), results = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i] }));
+  const after = afterGaps(q), inside = insideOf(q), results = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i], inside: inside[i] }));
   const all = v => results.every(r => r.verdict === v);
   const good = r => r.verdict === 'right' || r.verdict === 'typo';
   const typos = results.flatMap(r => r.typos ?? []);
+  const caps = [...new Set(results.flatMap(r => r.caps ?? []))];
   const left = results.filter(r => r.verdict === 'empty').length;
   if (left) return { last: { verdict: 'empty', left, diff: [] } };
   const verdict = all('right') ? 'right' : results.every(good) ? 'typo' : 'wrong';
-  return { gaps: results.map(r => (good(r) ? 'right' : r.verdict)), last: { verdict, diff: [], ...(typos.length && { typos }) } };
+  return { gaps: results.map(r => (good(r) ? 'right' : r.verdict)), last: { verdict, diff: [], ...(typos.length && { typos }), ...(caps.length && verdict !== 'wrong' && { caps }) } };
 }
 
 /** @param {string|string[]} answer an array when the question has gaps */

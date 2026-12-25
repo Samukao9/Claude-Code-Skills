@@ -6,6 +6,7 @@ import { finder } from './finder.js';
 import { formed, lit } from './root.js';
 import { place, PLACES } from './places.js';
 import { openChat } from './side.js';
+import { diffMarks } from '../core/check.js';
 import { listDrill } from '../core/drills.js';
 import { plain, slug } from '../core/find.js';
 import { bare, unclued, unmarked } from '../core/markup.js';
@@ -14,6 +15,8 @@ import { loadList } from '../data.js';
 const LISTS = ['#guia/listas', 'Listas'];
 /** The picture of the preposition that names a group: "up, para cima". */
 const picture = name => { const [word] = unmarked(name).split(/[ ,]/); return PLACES.includes(word) && place(word); };
+/** A sentence written the wrong way, with the wrong words underlined. */
+const wrongWay = (wrong, right) => h('span', { class: 'en', lang: 'en' }, diffMarks(wrong, right).flatMap(([text, off], i) => [i > 0 && ' ', off ? h('u', {}, text) : text]));
 const isFirm = (mem, key, item) => mem[`list:${key}:${item}`]?.s >= 3;
 
 export function listsPart(app, actions, [key, item]) {
@@ -30,10 +33,10 @@ function listPage(app, actions, { key, name, lead }, item) {
     const { mem } = app.store.get(), all = list.groups.flatMap(g => g.items), firm = all.filter(x => isFirm(mem, key, bare(x.en))).length;
     const lessons = part('Nas aulas', h('ul', { class: 'units ways' }, list.units.map(id => unitLink(app, id))));
     const drill = (title, groups) => actions.practise(title, round => listDrill(list, groups, app.store.get().mem, round));
-    const row = x => h('tr', { id: `item-${slug(bare(x.en))}`, data: { find: plain([x.en, x.pt, x.ex, x.tr].join(' ')) } }, h('th', { scope: 'row' }, hearRow(bare(unclued(x.ex ?? x.en)))),
+    const row = x => h('tr', { id: `item-${slug(bare(x.en))}`, data: { find: plain([x.en, x.pt, x.ex, x.tr, ...(x.not ?? [])].join(' ')) } }, h('th', { scope: 'row' }, hearRow(bare(unclued(x.ex ?? x.en)))),
       h('td', {}, h('span', { class: 'en listed', lang: 'en' }, lit(x.en)), h('span', { class: 'pt' }, mixed(x.pt)), isFirm(mem, key, bare(x.en)) && h('span', { class: 'tag solid small' }, icon('check'), 'firme')),
-      h('td', {}, x.ex && [formed(unclued(x.ex)), h('p', { class: 'muted small' }, x.tr)]));
-    const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), words: g.items.map(x => bare(x.en).split(',')[0]), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
+      h('td', {}, x.ex && [formed(unclued(x.ex)), h('p', { class: 'muted small' }, x.tr)], x.not?.map(s => h('p', { class: 'not' }, icon('cross'), h('span', { class: 'visually-hidden' }, 'Errado: '), wrongWay(s, bare(x.ex))))));
+    const groups = list.groups.map(g => ({ name: g.name, why: g.why, mark: picture(g.name), words: g.items.map(x => (x.not ? bare(x.en) : bare(x.en).split(',')[0])), apart: g.items.some(x => x.not), label: 'Treinar este grupo', drill: g.items.some(x => /\{/.test(x.ex ?? x.en)) && (() => drill(`${name}: ${g.name}`, [g])),
       table: h('table', { class: 'verbs listing' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Item', 'Na frase'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.items.map(row))) }));
     const where = () => ({ unit: app.index.byId[list.units[0]], step: 'Grammar', activity: `Reading the reference list "${name}" in the guide. ${lead} Its groups: ${list.groups.map(g => g.name).join('; ')}.`, open: false, learner: app.learner });
     if (item) requestAnimationFrame(() => reach(document.getElementById(`item-${item}`)));
