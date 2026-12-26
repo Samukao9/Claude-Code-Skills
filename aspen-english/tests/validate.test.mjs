@@ -80,6 +80,8 @@ test('every exercise of a book by chapters belongs to exactly one unit', () => {
   assert.deepEqual(checkBooks([unit('k001', azar([1, 5]))], books), { errors: [], loose: [] });
   assert.deepEqual(checkBooks([unit('k001', azar([1, 2]))], books).loose, ['2.3', '2.5']);
   assert.match(checkBooks([unit('k001', azar([1, 3])), unit('k002', azar([3, 5]))], books).errors[0], /2\.3 is already in k001/);
+  const parts = { azar: { ...books.azar, ex: ['I', 'II'].map(part => ({ c: 2, n: 1, part, crop: [[30, 0, 1]] })) } };
+  assert.deepEqual(checkBooks([unit('k001', azar([1, 1]))], parts), { errors: [], loose: [] }, 'the two parts of an exercise go together');
   assert.match(checkBooks([unit('k001', azar([1, 6]))], books).errors[0], /no exercise 2\.6/);
   assert.match(checkBooks([unit('k001', azar([1, 2], [18, 20]))], books).errors[0], /2\.1 is on page 16/);
   assert.match(checkBooks([unit('g001', { book: 'ess', unit: 9 })], { ess: { units: { 1: {} } } }).errors[0], /ess has no unit 9/);

@@ -22,7 +22,7 @@ function brought(book) {
 for (const [k, b] of Object.entries(books)) test(`every exercise and appendix of ${b.short} is in a lesson, to its last item`, () => {
   const got = brought(k), all = [
     ...Object.entries(b.units ?? {}).flatMap(([n, u]) => (u.ex ?? []).map(e => [`${n}.${e.n}`, e.items])),
-    ...(b.ex ?? []).map(e => [`${e.c}.${e.n}`, e.items]),
+    ...(b.ex ?? []).map(e => [`${e.c}.${e.n}${e.part ?? ''}`, e.items]),
     ...(b.extra ?? []).map(e => [`+${e.n}`, e.items]),
     ...(b.appendix ?? []).map(a => [`a${a.pages[0]}`, 0]),
   ];

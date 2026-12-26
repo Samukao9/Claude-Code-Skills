@@ -181,8 +181,9 @@ const BUILD = {
       if (ref.pages) {
         const chapter = chapterName(book, ref.chapter);
         if (!ref.ex) return [reading(`c${ref.chapter}`, `${book.name}, ${chapter}`, pages, { chapter: ref.chapter })];
+        // An exercise whose second part counts from 1 again is there twice, once for each part.
         return (book.ex ?? []).filter(e => e.c === ref.chapter && e.n >= ref.ex[0] && e.n <= ref.ex[1])
-          .flatMap(e => blocks(e, `${e.c}.${e.n}`, { n: `${e.n} do ${chapter}`, no: `${e.n}`, at: `${chapter}, exercício ${e.n}`, read: e.chart ?? pages[0] }));
+          .flatMap(e => blocks(e, `${e.c}.${e.n}${e.part ?? ''}`, { n: `${e.n}${e.part ? `, parte ${e.part},` : ''} do ${chapter}`, no: `${e.n}${e.part ? `, part ${e.part}` : ''}`, at: `${chapter}, exercício ${e.n}`, read: e.chart ?? pages[0] }));
       }
       const unit = book.units[ref.unit];
       return [

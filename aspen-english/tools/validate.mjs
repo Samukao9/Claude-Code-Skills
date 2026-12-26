@@ -190,6 +190,7 @@ export function checkBooks(units, books) {
     if (!book.ex.some(e => e.c === r.chapter && e.n === r.ex[1])) say(`${r.book} has no exercise ${r.chapter}.${r.ex[1]}`);
     for (const e of book.ex.filter(e => e.c === r.chapter && e.n >= r.ex[0] && e.n <= r.ex[1])) {
       const n = `${e.c}.${e.n}`, page = e.crop[0][0];
+      if (e.part && e.part !== 'I') continue; // it goes with the first part
       if (owner.has(n)) say(`${n} is already in ${owner.get(n)}`);
       if (page < from || page > to) say(`${n} is on page ${printed(book, page)}, outside pages ${r.pages.join(' to ')}`);
       owner.set(n, u.id);

@@ -52,6 +52,9 @@ export function imagesOf(pieces, max) {
   return out;
 }
 
+/** How many exercises a book has. One in two parts is still one. */
+export const exercisesOf = book => (book.ex ? new Set(book.ex.map(e => `${e.c}.${e.n}`)).size : Object.values(book.units).reduce((n, u) => n + u.ex.length, 0));
+
 /** The numbers of pages that a PDF of this book can have. */
 export const lengths = book => [...new Set([book.pages, ...(book.copies ?? []).map(c => c.pages)])];
 

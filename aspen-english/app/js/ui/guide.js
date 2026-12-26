@@ -15,7 +15,7 @@ import { s, tree } from './art.js';
 import { glimpse, placeAt } from './vignettes.js';
 import { stateOf } from '../book.js';
 import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
-import { sectionAt, printed, chapterName } from '../core/books.js';
+import { sectionAt, printed, chapterName, exercisesOf } from '../core/books.js';
 import { causeDrill, wordDrill } from '../core/drills.js';
 import { fromItem, buildStep } from '../core/steps.js';
 import { bare, capital } from '../core/markup.js';
@@ -126,9 +126,9 @@ function booksPart(app, actions, [key]) {
   const box = h('div', { class: 'part' });
   const draw = shelf => {
     const k = shelfBook, b = app.books[k], topics = Object.fromEntries(shelf.filter(x => x.at.startsWith(`${k} `)).map(x => [x.at.slice(k.length + 1), x]));
-    const mine = app.index.units.filter(u => u.refs.some(r => r.book === k)), exercises = b.ex?.length ?? Object.values(b.units).reduce((n, u) => n + u.ex.length, 0);
+    const mine = app.index.units.filter(u => u.refs.some(r => r.book === k));
     const link = (at, page, y, name) => h('button', { type: 'button', class: 'linkish', on: { click: () => openBook(app.books, k, page, y) } }, name);
-    const facts = [b.chapters ? `${b.chapters} capítulos e o apêndice` : `${Object.keys(b.units).length} unidades`, b.charts ? `${b.charts.length} quadros` : `${Object.values(b.units).reduce((n, u) => n + u.s.length, 0)} seções de explicação`, `${exercises} exercícios`, b.extra?.length && `${b.extra.length} exercícios adicionais`, b.appendix?.length && `${b.appendix.length} apêndices`].filter(Boolean);
+    const facts = [b.chapters ? `${b.chapters} capítulos e o apêndice` : `${Object.keys(b.units).length} unidades`, b.charts ? `${b.charts.length} quadros` : `${Object.values(b.units).reduce((n, u) => n + u.s.length, 0)} seções de explicação`, `${exercisesOf(b)} exercícios`, b.extra?.length && `${b.extra.length} exercícios adicionais`, b.appendix?.length && `${b.appendix.length} apêndices`].filter(Boolean);
     const rows = b.charts
       ? Object.entries(Object.groupBy(b.charts, c => c[0].split('-')[0])).map(([c, charts]) => fold(chapterName(b, /^\d+$/.test(c) ? +c : 99) + (/^\d+$/.test(c) ? '' : `, unidade ${c}`), `${charts.length} quadros`, () => h('ul', { class: 'shelf-rows' }, charts.map(([id, p, y]) => { const t = topics[id]; return h('li', {}, link(id, p, y, `Quadro ${id}`), t && h('a', { href: `#guia/gramatica/${t.u}` }, mixed(t.t))); }))))
       : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map(i => Object.entries(b.units).slice(i * 10, i * 10 + 10)).filter(x => x.length).map(list => fold(`Unidades ${list[0][0]} a ${list.at(-1)[0]}`, '', () => h('ul', { class: 'shelf-rows' }, list.flatMap(([n, u]) => {

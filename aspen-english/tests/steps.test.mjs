@@ -106,6 +106,15 @@ test('a long exercise shows its directions and only the items of the block', () 
   assert.deepEqual(second.ctx.pieces, [[28, 0, 0.5, 1, 0.595], [28, 0, 0.845, 1, 0.95], [29, 0, 0.05, 1, 0.6]]);
 });
 
+test('an exercise whose second part counts from 1 again keeps its two parts apart', () => {
+  const part = (name, items, y0, y1) => ({ c: 2, n: 1, part: name, items, crop: [[27, y0, y1]], key: [[484, 0, 0.1, 1, 0.2]] });
+  const b = chapter({ ex: [1, 1] }, { ex: [part('I', 7, 0.4, 0.6), part('II', 3, 0.6, 0.9)] });
+  assert.deepEqual(b.map(a => [a.label, a.ctx.no, a.ctx.from, a.ctx.to]), [['Exercício 1, parte I, do capítulo 2', '1, part I', 1, 5], ['Exercício 1, parte I, do capítulo 2', '1, part I', 6, 7], ['Exercício 1, parte II, do capítulo 2', '1, part II', 1, 3]]);
+  assert.equal(new Set(b.map(a => a.id)).size, 3);
+  assert.notEqual(b[1].ctx.n, b[2].ctx.n, 'the key comes at the end of each part');
+  assert.equal(b[2].ctx.at, 'capítulo 2, exercício 1');
+});
+
 test('an exercise says where its explanation and its key are', () => {
   const b = chapter({ ex: [1, 3] });
   assert.deepEqual([b[0].ctx.n, b[0].ctx.no, b[0].ctx.at, b[0].ctx.read], ['1 do capítulo 2', '1', 'capítulo 2, exercício 1', 26]);

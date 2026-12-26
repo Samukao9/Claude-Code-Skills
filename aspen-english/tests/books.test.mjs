@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt, recognise, frameOf, lengths } from '../app/js/core/books.js';
+import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt, recognise, frameOf, lengths, exercisesOf } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
 const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }, { from: 482, offset: 481, prefix: 'AK' }, { from: 559, offset: 567 }] };
@@ -151,6 +151,38 @@ test('the exercises of a page come one under the other, from its top to its foot
       assert.ok(e.y0 < e.y1 && e.items > 0, `${k} ${u}.${e.n}`);
       if (i) assert.ok(Math.abs(e.y0 - x.ex[i - 1].y1) <= 0.006, `${k} ${u}.${e.n} starts at ${e.y0} and the one before it ends at ${x.ex[i - 1].y1}`);
       else assert.ok(e.y0 < 0.13, `${k} ${u}.1 starts at ${e.y0}`);
+    });
+  }
+});
+
+const mapOf = k => JSON.parse(fs.readFileSync(new URL(`../content/books/${k}.json`, import.meta.url), 'utf8'));
+
+test('the exercises of a book are counted by their numbers: one in two parts is still one', () => {
+  assert.deepEqual(['ess', 'bas', 'int', 'azar'].map(k => exercisesOf(mapOf(k))), [451, 444, 551, 528]);
+});
+
+test('no page of the key is left out: each one has the answers of some exercise', () => {
+  for (const k of ['ess', 'bas', 'int', 'azar']) {
+    const b = mapOf(k), all = [...Object.values(b.units).flatMap(x => x.ex), ...(b.ex ?? []), ...(b.extra ?? [])], used = new Set(all.flatMap(e => e.key.map(([page]) => page)));
+    b.sections.forEach((s, i) => {
+      if (!['Gabarito', 'Gabarito dos adicionais'].includes(s.name)) return;
+      for (let page = s.from; page < b.sections[i + 1].from; page++) assert.ok(used.has(page), `${k}: the answers of page ${page} belong to no exercise`);
+    });
+  }
+});
+
+test('a book by chapters shows every page of exercises: the ones no exercise takes are charts', () => {
+  const b = mapOf('azar'), taken = new Set(b.ex.flatMap(e => e.crop.map(([page]) => page))), charts = new Set(b.charts.map(([, page]) => page));
+  for (let page = b.ex[0].crop[0][0]; page < b.sections.find(s => s.name === 'Gabarito').from; page++) assert.ok(taken.has(page) || charts.has(page) || charts.has(page - 1), `page ${page} is in no exercise and has no chart`);
+});
+
+test('when the map says where the items are, it says it for each one, in order and inside the exercise', () => {
+  for (const e of mapOf('azar').ex.filter(x => x.at)) {
+    const name = `${e.c}.${e.n}`, down = ([page, y]) => page + y;
+    assert.equal(e.at.length, e.items, name);
+    e.at.forEach((at, i) => {
+      assert.ok(e.crop.some(([page, y0, y1]) => page === at[0] && at[1] >= y0 && at[1] <= y1), `${name}, item ${i + 1} is outside the exercise`);
+      assert.ok(!i || down(at) >= down(e.at[i - 1]), `${name}, item ${i + 1} comes before the one ahead of it`);
     });
   }
 });
