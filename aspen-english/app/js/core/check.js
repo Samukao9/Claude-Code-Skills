@@ -1,5 +1,5 @@
 // Compares a typed answer with the accepted answers. Pure functions, no DOM.
-import { alike, thatless, twin } from './alike.js';
+import { alike, thatless, headsFor, wordsFor } from './alike.js';
 
 const PARTICIPLES = new Set(('been gone done had got gotten made seen taken given come become begun broken brought built bought caught chosen cut driven eaten ' +
   'fallen felt found flown forgotten heard held hidden hit hurt kept known left lent let lost meant met paid put read ridden rung risen run said sold sent ' +
@@ -199,7 +199,7 @@ function aligned(a, b, eq) {
 }
 /** Word by word, whatever the marks and the capitals. `from`: the answer puts that sentence into English, and "kids" is no mistake for "children". */
 export function diffWords(answer, target, { from } = {}) {
-  const one = w => (from ? twin(BRITISH[w.toLowerCase()] ?? w.toLowerCase()) : w.toLowerCase());
+  const head = from && headsFor(target, from), one = w => (from ? head(BRITISH[w.toLowerCase()] ?? w.toLowerCase()) : w.toLowerCase());
   return aligned(tokens(answer), tokens(target), (x, y) => one(x) === one(y));
 }
 
@@ -221,7 +221,11 @@ function nearest(answer, accepted, opts) {
 }
 
 const stem = w => w.replace(/(ing|ed|es|s|d)$/, '');
-const sameVerb = (a, b) => a !== b && (stem(a) === stem(b) || stem(a) === b || a === stem(b));
+const plus = (word, ending) => new RegExp(`^${word.replace(/[^a-z]/g, '\\$&')}(?:${ending})$`);
+/** "Studys", "studyed": the y that should have changed is one slip. */
+const turned = w => w.replace(/(?<=[^aeiou])y(?=s$)/, 'ie').replace(/(?<=[^aeiou])y(?=(?:ed|er|est)$)/, 'i');
+/** One word with two endings: "climbs" for "climbed", "luggages" for "luggage", "haved" for "have". That is grammar, not spelling. */
+const inflected = (got, want) => got !== want && (stem(got) === stem(want) || plus(want, 'e?[sdnr]|e?st|ing|ly').test(got) || plus(got, 'e?[sd]|ing').test(want));
 
 /** Contractions that become another word without the apostrophe. "its" and "were" are left out: those two people do mix up with "it's" and "we're". */
 const UNMARKED = { im: "i'm", ill: "i'll", id: "i'd", well: "we'll", shell: "she'll", hell: "he'll", shed: "she'd", wed: "we'd", lets: "let's" };
@@ -267,7 +271,7 @@ function slipsOnly(diff, target, isWord) {
     }
     for (const [i, w] of b.entries()) {
       const unmarked = UNMARKED[a[i]] === w || (w.includes("'") && w.replace("'", '') === a[i] && !isWord(a[i]));
-      if (!unmarked && (w.length < 4 || /\d/.test(a[i] + w) || isWord(a[i]) || sameVerb(a[i], w) || editDistance(a[i], w) > (w.length > 7 ? 2 : 1) || ++typos > 2)) return null;
+      if (!unmarked && (w.length < 4 || /\d/.test(a[i] + w) || isWord(a[i]) || inflected(a[i], w) || editDistance(turned(a[i]), w) > (w.length > 7 ? 2 : 1) || ++typos > 2)) return null;
       slips.push({ got: got[i], want: want[i] });
     }
   }
@@ -275,8 +279,8 @@ function slipsOnly(diff, target, isWord) {
 }
 
 /** The answer with each misspelled word that some expected sentence has: { text, typos }. For a sentence that goes its own right way, where the words do not stand side by side. */
-function mended(answer, targets, isWord) {
-  const known = [...new Set(targets.flatMap(tokens))], typos = [];
+function mended(answer, targets, isWord, from) {
+  const known = [...new Set(targets.flatMap(t => [...tokens(t), ...wordsFor(t, from)]))], typos = [];
   const text = tokens(answer).map(got => {
     const a = got.toLowerCase();
     if (known.some(w => w.toLowerCase() === a)) return got;
@@ -324,7 +328,7 @@ export function checkAnswer(answer, accepted, opts = {}) {
   const { target, diff } = nearest(answer, from ? [...new Set(targets.flatMap(t => [t, thatless(t)]))] : targets, opts);
   const typos = exactSpelling ? null : slipsOnly(diff, target, isWord);
   if (typos) return { verdict: 'typo', target, diff, typos, ...capitals(answer, target, inside) };
-  const mend = from && mended(answer, targets, isWord);
+  const mend = from && mended(answer, targets, isWord, from);
   if (mend && mend.typos.length && mend.typos.length < 3) {
     const right = checkAnswer(mend.text, accepted, { ...opts, isWord: () => true });
     if (right.verdict === 'right') return { ...right, verdict: 'typo', typos: mend.typos };

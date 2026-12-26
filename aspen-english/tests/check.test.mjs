@@ -112,6 +112,13 @@ test('an inflection is grammar even when the word list does not know it', () => 
 const known = w => isWord(w) || ['ill', 'id', 'lets', 'well', 'shell', 'shed', 'its', 'every', 'day', 'wipe', 'out', 'may', 'maybe', 'some', 'time', 'note', 'book'].includes(w);
 const slips = (answer, target, opts = {}) => { const r = checkAnswer(answer, [target], { isWord: known, ...opts }); return [r.verdict, ...(r.typos ?? []).map(t => `${t.got} > ${t.want}`)]; };
 
+test('the wrong ending is a mistake of grammar, whatever happens to the letters before it', () => {
+  for (const [answer, right] of [["I didn't haved time.", "I didn't have time."], ["He didn't comed.", "He didn't come."], ["Happiness didn't writed.", "Happiness didn't write."], ['How much luggages do you have?', 'How much luggage do you have?'],
+    ['He studie at night.', 'He studies at night.'], ['three trie', 'three tries'], ['She is prettyer.', 'She is pretty.'], ['two wive', 'two wives'], ['two childrens', 'two children']]) assert.equal(verdict(answer, right), 'wrong', answer);
+  // The right ending with a letter too many or too few is still a slip, and so is a last letter that was not typed.
+  for (const [answer, right] of [['He stoped here.', 'He stopped here.'], ["I'm writting.", "I'm writing."], ['I am comeing.', 'I am coming.'], ['She studys at night.', 'She studies at night.'], ['two citys', 'two cities'], ['He studyed here.', 'He studied here.'], ['the prettyest girl', 'the prettiest girl'], ["I've forgoten.", "I've forgotten."], ['prettyer than you', 'prettier than you'], ['two childre', 'two children']]) assert.equal(verdict(answer, right), 'typo', answer);
+});
+
 test('a contraction without its apostrophe is a slip, even when the letters left make another word', () => {
   assert.deepEqual(slips('Im cold', "I'm cold."), ['typo', "Im > I'm"]);
   assert.deepEqual(slips('Ill go', "I'll go."), ['typo', "Ill > I'll"]);
