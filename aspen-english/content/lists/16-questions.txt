@@ -29,14 +29,14 @@ how tall | que altura, de pessoa ou prédio | How {tall} (tall / size) are you? 
 how much does it weigh | quanto pesa | How {much} (much / heavy) do you weigh? I need it for your skis. | Quanto você pesa? Preciso saber por causa dos esquis.
 how far | a que distância | How {far} (far / long) is the airport from here? | A que distância fica o aeroporto daqui?
 how long | quanto tempo | How {long} (long / time) does it take? | Quanto tempo leva?
-how often | com que frequência | "How {often} (often / much) do you ski?" "Every weekend." | "Com que frequência você esquia?" "Todo fim de semana."
+how often | com que frequência | "How {often} (often / frequent) do you ski?" "Every weekend." | "Com que frequência você esquia?" "Todo fim de semana."
 how much | quanto | How {much} (much / many) is this hat? | Quanto custa este chapéu?
 how many | quantos | How {many} (much / many) helmets do you need? | De quantos capacetes vocês precisam?
 how big | de que tamanho | How {big|large} (de que tamanho) is the room? | De que tamanho é o quarto?
-how deep | de que profundidade | How {deep} (deep / high) is the snow? | Que profundidade tem a neve?
+how deep | de que profundidade | How {deep} (deep / depth) is the snow? | Que profundidade tem a neve?
 how fast | a que velocidade | How {fast} (fast / speed) were you going? | A que velocidade você ia?
-how late | até que horas | How {late} (late / long) are you open tonight? | Até que horas vocês ficam abertos hoje?
-how soon | em quanto tempo, para quando | How {soon} (soon / early) do you need it? | Para quando você precisa disto?
+how late | até que horas | How {late} (late / hour) are you open tonight? | Até que horas vocês ficam abertos hoje?
+how soon | em quanto tempo, para quando | How {soon} (soon / when) do you need it? | Para quando você precisa disto?
 how hard | que dificuldade tem | How {hard|difficult} (difícil) is that trail? | Essa pista é muito difícil?
 how well | quão bem | How {well} (good / well) do you know him? | Você o conhece bem?
 
@@ -48,7 +48,7 @@ what kind of | que tipo de | What {kind|sort|type} (tipo) of music do you like? 
 what day | que dia da semana | "What {day} (day / date) is it today?" "Tuesday." | "Que dia é hoje?" "Terça."
 what's the date | qual é a data | "What's the {date} (day / date) today?" "The fifth." | "Que dia do mês é hoje?" "Dia cinco."
 what language | que língua | What {language} (língua) do they speak there? | Que língua falam lá?
-what else | o que mais | What {else} (else / more) do you need? | Do que mais você precisa?
+what else | o que mais | What {else} (else / other) do you need? | Do que mais você precisa?
 
 = What ... like | Like nestas perguntas quer dizer "parecido com quê". A resposta é uma descrição, e não um gosto. Com do e like de verbo, aí sim é gosto.
 what is it like | como é | What's the new boss {like} (like / as)? | Como é o chefe novo?

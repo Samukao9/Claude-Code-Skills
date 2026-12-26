@@ -159,7 +159,7 @@ louse, {lice} | piolho
 oxygen | oxigênio
 ```
 
-A parte entre chaves vira a lacuna do treino. Sem frase, a lacuna sai do próprio item, e sem chaves o item fica só para leitura. Dentro das chaves, `|` sem espaços separa respostas válidas: `{to snow|snowing}`.
+A parte entre chaves vira a lacuna do treino. Sem frase, a lacuna sai do próprio item, e sem chaves o item fica só para leitura. Dentro das chaves, `|` sem espaços separa respostas válidas: `{to snow|snowing}`. O treino mostra a tradução desde o começo, e com ela à vista cada palavra que também estaria certa na lacuna precisa estar entre as chaves. A primeira é a que o app ensina, em inglês americano; as outras podem ser britânicas.
 
 Quando a frase sozinha deixa dúvida sobre a palavra, a pista vai entre parênteses logo depois da lacuna. O app a mostra separada da frase, e a voz não a lê. Se as pistas estão em português, o cabeçalho da lista termina em `| pt`:
 
@@ -173,6 +173,8 @@ thirteen | treze | We need {thirteen} (13) helmets. | Precisamos de treze capace
 Um algarismo na pista pede a resposta por extenso. Quem escreve "13" recebe um aviso e tenta de novo sem perder a tentativa.
 
 A linha `~also`, logo abaixo do cabeçalho, dá os outros nomes da lista, separados por vírgula: `~also falsos cognatos, false friends, *false cognates*`. A busca responde por eles.
+
+A linha `~exact`, no mesmo lugar, diz que o assunto da lista é a grafia, como nos plurais. O treino dela recusa o deslize que os outros treinos aceitam com aviso, como *stoped* no lugar de *stopped*.
 
 O corretor ignora maiúscula e pontuação, para não recusar uma resposta certa por causa delas. Por isso um item que ensina a escrever leva, num quinto campo, os jeitos errados separados por ` / `, e o treino vira uma escolha entre as frases:
 

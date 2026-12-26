@@ -147,3 +147,11 @@ test('a number asked for in words and typed in digits is not a try: it is only s
   assert.equal(evidence(a), '1');
   assert.equal(submit(startAttempt({ ...q, inWords: undefined }), ['13']).status, 'right', 'anywhere else digits are fine');
 });
+
+test('the clue after a gap does not end the sentence: what comes after it still says how a contraction opens', () => {
+  const says = (stem, ...answer) => submit(startAttempt({ k: 'gap', stem }), answer).last.verdict;
+  assert.equal(says([["She's"], ' (she / be) ready.'], 'She is'), 'right');
+  assert.equal(says(['She ', ['is'], ' (be) ready.'], "'s"), 'right');
+  assert.equal(says([["He's"], ' (he / just / arrive) arrived.'], 'He has'), 'right');
+  assert.notEqual(says(['Yes, ', ['she is'], ' (she / be).'], "she's"), 'right', 'at the end of the sentence there is no short form');
+});

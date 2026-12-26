@@ -213,6 +213,13 @@ test('the book step uses one book at a time: the preferred one, or the only one 
   assert.deepEqual(used('int'), ['ess']);
 });
 
+test('a gap in a sentence comes with what the sentence means', () => {
+  const a = fromItem(u1, 's3', 1);
+  assert.equal(a.q.k, 'gap');
+  assert.equal(a.ctx.pt, u1.say[3].pt);
+  assert.equal(a.q.hint, undefined, 'the first hint is the letters of what is missing');
+});
+
 test('questions written during the lesson become activities with their own ids', () => {
   const acts = fromQuestions(u1, [{ k: 'full', instr: 'Diga em inglês', lang: 'pt', stem: 'Oi', answers: ['Hi.'] }], 'more1');
   assert.equal(acts[0].id, 'g001:more1:0');

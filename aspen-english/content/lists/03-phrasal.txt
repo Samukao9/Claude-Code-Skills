@@ -1,6 +1,6 @@
 // Phrasal verbs by the picture of the particle. "verb + particle | meaning | sentence with {the particle} | translation"
 
-# phrasal | Phrasal verbs pela partícula | O verbo diz o movimento e a partícula diz o desenho. Quem enxerga o desenho de up, out ou off adivinha metade dos significados. | g107 g108 b134 b135 b136 b137 b138 b139 b140 b141 b142 d013
+# phrasal | Phrasal verbs pela partícula | O verbo diz o movimento e a partícula diz o desenho. Quem enxerga o desenho de up, out ou off adivinha muitos dos significados. | g107 g108 b134 b135 b136 b137 b138 b139 b140 b141 b142 d013
 ~also verbos frasais
 
 = up, para cima | Up é subir. Daí vem levantar, crescer, aumentar e aparecer: o que estava embaixo ou escondido chega à altura dos olhos.
@@ -10,7 +10,7 @@ bring up a topic | puxar um assunto | Don't bring that {up} at dinner. | Não pu
 catch up | alcançar | Go ahead, I'll catch {up}. | Pode ir, eu alcanço vocês.
 cheer up | animar, animar-se | Cheer {up}! It's only a game. | Anime-se! É só um jogo.
 come up | surgir, ser mencionado | Something came {up} at work. | Surgiu um imprevisto no trabalho.
-come up to | aproximar-se de | A man came {up} to me and asked for help. | Um homem se aproximou de mim e pediu ajuda.
+come up to | aproximar-se de | A man came {up|over} to me and asked for help. | Um homem se aproximou de mim e pediu ajuda.
 get up | levantar-se | I get {up} at five. | Eu me levanto às cinco.
 grow up | crescer, virar adulto | He grew {up} on a farm. | Ele cresceu em uma fazenda.
 hang up | desligar (o telefone), pendurar | Don't hang {up}! | Não desligue!
@@ -49,15 +49,15 @@ tear up | rasgar em pedaços | She tore {up} the letter. | Ela rasgou a carta.
 use up | gastar até acabar | We used {up} all the milk. | Acabamos com todo o leite.
 
 = down | Down desce: o corpo, o volume, a velocidade e o ânimo. O que chega ao chão para, e por isso o carro "breaks down" e a loja "closes down".
-bend down | abaixar-se | I bent {down} to tie my boots. | Eu me abaixei para amarrar as botas.
-blow down | derrubar com o vento | The wind blew the sign {down}. | O vento derrubou a placa.
+bend down | abaixar-se | I bent {down|over} to tie my boots. | Eu me abaixei para amarrar as botas.
+blow down | derrubar com o vento | The wind blew the sign {down|over}. | O vento derrubou a placa.
 break down | quebrar (máquina, carro) | Our van broke {down} on the highway. | Nossa van quebrou na estrada.
 burn down | queimar até o chão | The old hotel burned {down}. | O hotel velho pegou fogo e veio abaixo.
 calm down | acalmar-se | Calm {down} and tell me again. | Acalme-se e me conte de novo.
 close down | fechar as portas (negócio) | Two shops closed {down} this year. | Duas lojas fecharam as portas este ano.
 cut down | derrubar (árvore), reduzir | They cut {down} six trees. | Eles derrubaram seis árvores.
-fall down | cair no chão | Be careful or you'll fall {down}. | Cuidado para não cair.
-knock down | derrubar | He knocked {down} the fence with his truck. | Ele derrubou a cerca com a caminhonete.
+fall down | cair no chão | Be careful or you'll fall {down|over}. | Cuidado para não cair.
+knock down | derrubar | He knocked {down|over} the fence with his truck. | Ele derrubou a cerca com a caminhonete.
 let down | decepcionar | I won't let you {down}. | Não vou decepcionar você.
 lie down | deitar-se | You should lie {down} for a while. | Você devia se deitar um pouco.
 put down | pôr no chão, largar | Put {down} your phone. | Largue o celular.
@@ -75,7 +75,7 @@ eat out | comer fora | We never eat {out}. | Nós nunca comemos fora.
 figure out | descobrir pensando, entender | I can't figure {out} this map. | Não consigo entender este mapa.
 find out | descobrir (uma informação) | How did you find {out}? | Como você descobriu?
 get out | sair | Get {out} of the car. | Saia do carro.
-give out | distribuir | They're giving {out} free tickets. | Estão distribuindo ingressos grátis.
+give out | distribuir | They're giving {out|away} free tickets. | Estão distribuindo ingressos grátis.
 go out | sair, apagar-se | Let's go {out} tonight. | Vamos sair hoje à noite.
 hand out | distribuir na mão | Can you hand {out} these forms? | Você pode distribuir estes formulários?
 leave out | deixar de fora | You left {out} the best part. | Você deixou de fora a melhor parte.
@@ -84,7 +84,7 @@ look out | ficar de olho no perigo | Look {out}! There's a car coming. | Cuidado
 point out | chamar a atenção para | She pointed {out} two mistakes. | Ela mostrou dois erros.
 stay out | ficar fora de casa | He stayed {out} all night. | Ele passou a noite toda fora.
 take out | tirar, levar para fora | Whose turn is it to take {out} the trash? | De quem é a vez de levar o lixo?
-throw out | jogar fora | I threw {out} my old gloves. | Joguei fora as minhas luvas velhas.
+throw out | jogar fora | I threw {out|away} my old gloves. | Joguei fora as minhas luvas velhas.
 try out | testar | Try {out} the skis before you buy them. | Teste os esquis antes de comprar.
 turn out | acabar sendo | The party turned {out} great. | A festa acabou sendo ótima.
 watch out | tomar cuidado | Watch {out} for the ice. | Cuidado com o gelo.
@@ -93,7 +93,7 @@ watch out | tomar cuidado | Watch {out} for the ice. | Cuidado com o gelo.
 carry out | realizar, executar | They carried {out} a survey. | Eles realizaram uma pesquisa.
 cross out | riscar | Cross {out} the wrong word. | Risque a palavra errada.
 cut out | recortar, cortar da dieta | I'm trying to cut {out} sugar. | Estou tentando cortar o açúcar.
-fill out | preencher | Please fill {out} this form. | Por favor, preencha este formulário.
+fill out | preencher | Please fill {out|in} this form. | Por favor, preencha este formulário.
 put out | apagar (fogo) | They put the fire {out} quickly. | Eles apagaram o fogo depressa.
 run out | acabar | The coffee ran {out}. | O café acabou.
 sell out | esgotar | The tickets sold {out} in an hour. | Os ingressos se esgotaram em uma hora.
@@ -103,12 +103,12 @@ work out | fazer exercício, dar certo | She works {out} three times a week. | E
 = in | In entra. Quem chega a um hotel, a uma conversa ou a uma turma passa de fora para dentro.
 break in | entrar à força, interromper | Someone broke {in} last night. | Alguém entrou à força ontem à noite.
 check in | fazer o registro no hotel | We checked {in} at three. | Fizemos o registro às três.
-come in | entrar | Come {in}, it's warm here. | Entre, aqui está quente.
-drop in | fazer uma visita rápida | Drop {in} any time. | Apareça quando quiser.
+come in | entrar | Come {in|inside}, it's warm here. | Entre, aqui está quente.
+drop in | fazer uma visita rápida | Drop {in|by} any time. | Apareça quando quiser.
 fill in | preencher (uma lacuna) | Fill {in} your name here. | Preencha o seu nome aqui.
 get in | entrar (no carro), chegar | Get {in}, I'll drive you home. | Entre, eu levo você para casa.
 join in | participar, entrar na brincadeira | Everybody was singing, so I joined {in}. | Todo mundo cantava, então eu entrei na roda.
-let in | deixar entrar | Let the dog {in}. | Deixe o cachorro entrar.
+let in | deixar entrar | Let the dog {in|inside}. | Deixe o cachorro entrar.
 move in | mudar-se para uma casa | My new roommate moved {in} yesterday. | Quem vai dividir a casa comigo se mudou ontem.
 plug in | ligar na tomada | Is it plugged {in}? | Está na tomada?
 take in | absorver, entender | It was too much to take {in}. | Era informação demais para absorver.
@@ -143,14 +143,14 @@ pay off | valer o esforço, quitar | All that practice paid {off}. | Todo aquele
 put off | adiar | Don't put it {off} again. | Não adie isso de novo.
 rip off | cobrar caro demais, enganar | That shop ripped us {off}. | Aquela loja nos passou a perna.
 see off | despedir-se na partida | We saw her {off} at the airport. | Fomos nos despedir dela no aeroporto.
-set off | partir | They set {off} at dawn. | Eles partiram de madrugada.
+set off | partir | They set {off|out} at dawn. | Eles partiram de madrugada.
 show off | exibir-se | He's just showing {off}. | Ele só quer se exibir.
 take off | decolar, tirar (roupa) | Take {off} your boots, please. | Tire as botas, por favor.
 tell off | dar uma bronca em | The teacher told him {off}. | A professora deu uma bronca nele.
 turn off | desligar | Turn {off} the engine. | Desligue o motor.
 
 = away e back | Away abre distância, e back desfaz o caminho até o ponto de partida. São duas setas opostas: go away, come back.
-blow away | levar com o vento | My hat blew {away}. | O vento levou o meu chapéu.
+blow away | levar com o vento | My hat blew {away|off}. | O vento levou o meu chapéu.
 call back | retornar a ligação | I'll call you {back} later. | Eu retorno a ligação mais tarde.
 come back | voltar | When are you coming {back}? | Quando você volta?
 get away | escapar | The thief got {away}. | O ladrão escapou.
@@ -158,42 +158,42 @@ get back | voltar, chegar de volta | We got {back} at midnight. | Voltamos à me
 give away | dar (de graça), doar | I gave {away} my old jacket. | Dei a minha jaqueta velha.
 give back | devolver | Give me {back} my keys. | Devolva as minhas chaves.
 go away | ir embora, viajar | We're going {away} for the weekend. | Vamos viajar no fim de semana.
-keep away | manter distância | Keep {away} from the edge. | Fique longe da beirada.
+keep away | manter distância | Keep {away|back} from the edge. | Fique longe da beirada.
 look back | relembrar | Looking {back}, it was a great year. | Olhando para trás, foi um ótimo ano.
 pay back | pagar de volta | I'll pay you {back} on Friday. | Eu pago você na sexta.
 put away | guardar no lugar | Put your toys {away}. | Guarde os brinquedos.
 put back | pôr de volta | Put the skis {back} on the rack. | Ponha os esquis de volta no suporte.
-run away | fugir | The dog ran {away}. | O cachorro fugiu.
+run away | fugir | The dog ran {away|off}. | O cachorro fugiu.
 take away | levar embora | They took {away} our chairs. | Levaram as nossas cadeiras.
 take back | devolver (à loja), retirar o que disse | I took the boots {back} to the store. | Devolvi as botas à loja.
-throw away | jogar no lixo | Don't throw {away} the box. | Não jogue a caixa fora.
+throw away | jogar no lixo | Don't throw {away|out} the box. | Não jogue a caixa fora.
 wave back | acenar de volta | I waved, and she waved {back}. | Acenei, e ela acenou de volta.
 
 = over, around, along e through | Over passa por cima ou vira de lado. Around dá a volta, along acompanha e through atravessa de uma ponta à outra.
-fall over | tombar | The bike fell {over}. | A bicicleta tombou.
-get along | dar-se bem | Do you get {along} with your roommates? | Você se dá bem com quem mora com você?
+fall over | tombar | The bike fell {over|down}. | A bicicleta tombou.
+get along | dar-se bem | Do you get {along|on} with your roommates? | Você se dá bem com quem mora com você?
 get over | superar, recuperar-se | He's getting {over} a cold. | Ele está se recuperando de um resfriado.
 get through | atravessar, conseguir passar | We got {through} the winter. | Atravessamos o inverno.
-go over | revisar | Let's go {over} the plan. | Vamos repassar o plano.
+go over | revisar | Let's go {over|through} the plan. | Vamos repassar o plano.
 go through | passar por | She went {through} a hard time. | Ela passou por um momento difícil.
 knock over | derrubar (o copo) | Don't knock your cup {over}. | Não derrube a sua xícara.
 look around | dar uma olhada | We're just looking {around}. | Só estamos dando uma olhada.
-look over | examinar | Could you look {over} my essay? | Você pode dar uma olhada na minha redação?
+look over | examinar | Could you look {over|at|through} my essay? | Você pode dar uma olhada na minha redação?
 run over | atropelar | The truck ran {over} my skis. | O caminhão passou por cima dos meus esquis.
 show around | mostrar o lugar | I'll show you {around}. | Vou mostrar o lugar a você.
-start over | recomeçar | Let's start {over}. | Vamos começar de novo.
-turn around | virar-se, dar meia-volta | Turn {around} and look at me. | Vire-se e olhe para mim.
+start over | recomeçar | Let's start {over|again}. | Vamos começar de novo.
+turn around | virar-se, dar meia-volta | Turn {around|round} and look at me. | Vire-se e olhe para mim.
 
 = Três partes | A partícula cola no verbo, e a preposição do fim apresenta o objeto. Os dois pedaços ficam sempre juntos, mesmo com pronome: put up with it.
-catch up with | alcançar (alguém) | I'll catch {up with} you later. | Alcanço você mais tarde.
+catch up with | alcançar (alguém) | I'll catch {up with|up to} you later. | Alcanço você mais tarde.
 come up with | ter (uma ideia) | Who came {up with} this idea? | Quem teve esta ideia?
-cut down on | diminuir o consumo de | I'm cutting {down on} coffee. | Estou diminuindo o café.
+cut down on | diminuir o consumo de | I'm cutting {down on|back on} coffee. | Estou diminuindo o café.
 drop out of | abandonar (um curso) | She dropped {out of} school. | Ela abandonou a escola.
-get along with | dar-se bem com | He gets {along with} everybody. | Ele se dá bem com todo mundo.
+get along with | dar-se bem com | He gets {along with|on with} everybody. | Ele se dá bem com todo mundo.
 get away with | escapar da punição | You won't get {away with} this. | Você não vai se safar desta.
 get back to | dar um retorno a | I'll get {back to} you tomorrow. | Dou um retorno amanhã.
 get out of | escapar de (uma obrigação) | He tried to get {out of} the meeting. | Ele tentou escapar da reunião.
-go on with | seguir com | Please go {on with} your story. | Por favor, siga com a sua história.
+go on with | seguir com | Please go {on with|ahead with} your story. | Por favor, siga com a sua história.
 keep up with | acompanhar o ritmo de | I can't keep {up with} the news. | Não consigo acompanhar as notícias.
 put up with | aguentar | I can't put {up with} this noise. | Não aguento este barulho.
 run out of | ficar sem | We ran {out of} hot water. | Ficamos sem água quente.

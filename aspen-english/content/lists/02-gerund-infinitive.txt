@@ -3,8 +3,8 @@
 # ing-ou-to | Verbo + -ing, to ou nada | O primeiro verbo decide a forma do segundo. O -ing olha para o que já existe, e o to aponta para o que ainda vem. | g050 g051 g052 b051 b052 b053 b054 b055 b056 b057 b064 b065 k025 k026 k027
 ~also gerúndio ou infinitivo, gerund or infinitive
 
-= Só -ing | O -ing trata a ação como uma coisa que já está aí: dá para gostar dela, parar com ela, evitá-la ou falar dela. Por isso estes verbos nunca pedem to.
-admit doing | admitir que fez | He admitted {taking} (take) the wrong skis. | Ele admitiu que pegou os esquis errados.
+= Só -ing | O -ing trata a ação como uma coisa que já está aí: dá para gostar dela, parar com ela, evitá-la ou falar dela. Por isso, sem uma pessoa no meio, estes verbos não pedem to.
+admit doing | admitir que fez | He admitted {taking|having taken|to taking} (take) the wrong skis. | Ele admitiu que pegou os esquis errados.
 advise doing | aconselhar a fazer | I'd advise {booking} (book) early. | Eu aconselharia reservar cedo.
 anticipate doing | prever que vai fazer | We don't anticipate {having} (have) any problems. | Não prevemos ter problemas.
 appreciate doing | gostar de, agradecer por | I appreciate {hearing} (hear) that. | É bom ouvir isso.
@@ -13,7 +13,7 @@ can't help doing | não conseguir deixar de | I can't help {laughing} (laugh). |
 complete doing | terminar de fazer | They completed {building} (build) the bridge in May. | Eles terminaram de construir a ponte em maio.
 consider doing | pensar em fazer | Have you considered {moving} (move) here? | Você já pensou em se mudar para cá?
 delay doing | adiar | They delayed {opening} (open) the lift. | Eles adiaram a abertura do teleférico.
-deny doing | negar que fez | She denied {breaking} (break) the lock. | Ela negou que quebrou o cadeado.
+deny doing | negar que fez | She denied {breaking|having broken} (break) the lock. | Ela negou que quebrou o cadeado.
 discuss doing | conversar sobre fazer | We discussed {hiring} (hire) two more people. | Conversamos sobre contratar mais duas pessoas.
 dislike doing | não gostar de | I dislike {driving} (drive) at night. | Não gosto de dirigir à noite.
 enjoy doing | gostar de, curtir | Do you enjoy {working} (work) outside? | Você gosta de trabalhar ao ar livre?
@@ -25,15 +25,15 @@ involve doing | envolver, exigir | The job involves {lifting} (lift) heavy boxes
 justify doing | justificar | How can you justify {charging} (charge) that much? | Como você justifica cobrar tanto?
 keep doing | continuar fazendo, fazer sem parar | Keep {going} (go)! | Continue!
 keep on doing | não parar de | He keeps on {calling} (call) me. | Ele não para de me ligar.
-mention doing | comentar que fez | She mentioned {seeing} (see) you there. | Ela comentou que viu você lá.
+mention doing | comentar que fez | She mentioned {seeing|having seen} (see) you there. | Ela comentou que viu você lá.
 mind doing | importar-se de | Would you mind {closing} (close) the door? | Você se importa de fechar a porta?
 miss doing | sentir falta de | I miss {eating} (eat) lunch with my family. | Sinto falta de almoçar com a minha família.
 postpone doing | adiar | They postponed {leaving} (leave) until noon. | Eles adiaram a saída para o meio-dia.
 practice doing | praticar | Practice {stopping} (stop) before you go up. | Pratique a parada antes de subir.
 put off doing | deixar para depois | Don't put off {fixing} (fix) it. | Não deixe o conserto para depois.
 quit doing | parar de | Quit {worrying} (worry). | Pare de se preocupar.
-recall doing | lembrar-se de ter feito | I don't recall {signing} (sign) this. | Não me lembro de ter assinado isto.
-recollect doing | recordar-se de ter feito | He doesn't recollect {meeting} (meet) her. | Ele não se recorda de tê-la conhecido.
+recall doing | lembrar-se de ter feito | I don't recall {signing|having signed} (sign) this. | Não me lembro de ter assinado isto.
+recollect doing | recordar-se de ter feito | He doesn't recollect {meeting|having met} (meet) her. | Ele não se recorda de tê-la conhecido.
 recommend doing | recomendar | I recommend {trying} (try) the soup. | Recomendo experimentar a sopa.
 resent doing | fazer com ressentimento | She resents {working} (work) every weekend. | Ela não se conforma em trabalhar todo fim de semana.
 resist doing | resistir a | I couldn't resist {buying} (buy) it. | Não resisti e comprei.
@@ -106,8 +106,7 @@ expect to | esperar, contar com | I expect {to be} (be) home by six. | Espero es
 fail to | deixar de, não conseguir | He failed {to return} (return) the helmet. | Ele não devolveu o capacete.
 hesitate to | hesitar em | Don't hesitate {to ask} (ask). | Não hesite em perguntar.
 hope to | esperar | I hope {to see} (see) you again. | Espero ver você de novo.
-intend to | pretender | She intends {to study} (study) nursing. | Ela pretende estudar enfermagem.
-learn to | aprender a | Where did you learn {to ski} (ski)? | Onde você aprendeu a esquiar?
+learn to | aprender a | Where did you learn {to ski|how to ski} (ski)? | Onde você aprendeu a esquiar?
 manage to | conseguir | We managed {to open} (open) the window. | Conseguimos abrir a janela.
 mean to | ter a intenção de | I didn't mean {to hurt} (hurt) you. | Não quis machucar você.
 offer to | oferecer-se para | She offered {to drive} (drive). | Ela se ofereceu para dirigir.
@@ -158,39 +157,40 @@ want someone to | querer que alguém | I want you {to be} (be) happy. | Quero qu
 warn someone to | alertar alguém para | They warned us not {to go} (go) alone. | Eles nos alertaram para não ir sem companhia.
 would like someone to | gostar que alguém (educado) | I'd like you {to meet} (meet) my sister. | Eu gostaria que você conhecesse a minha irmã.
 
-= Tanto faz | Começar e gostar combinam com as duas ideias: a ação que já corre e a ação que vem. A diferença é tão pequena que o ouvido aceita qualquer uma.
+= Tanto faz | Começar, gostar e pretender combinam com as duas ideias: a ação que já corre e a ação que vem. A diferença é tão pequena que o ouvido aceita qualquer uma. Com intend, o to é bem mais comum.
 begin to, begin doing | começar a | It began {to snow|snowing} (snow). | Começou a nevar.
 can't bear to, can't bear doing | não suportar | I can't bear {to watch|watching} (watch). | Não suporto olhar.
 can't stand to, can't stand doing | não aguentar | He can't stand {to lose|losing} (lose). | Ele não aguenta perder.
 continue to, continue doing | continuar | They continued {to work|working} (work) in the dark. | Continuaram trabalhando no escuro.
 hate to, hate doing | detestar | I hate {to wait|waiting} (wait). | Detesto esperar.
+intend to, intend doing | pretender | She intends {to study|studying} (study) nursing. | Ela pretende estudar enfermagem.
 like to, like doing | gostar de | She likes {to cook|cooking} (cook). | Ela gosta de cozinhar.
 love to, love doing | adorar | We love {to ski|skiing} (ski) at night. | Adoramos esquiar à noite.
 prefer to, prefer doing | preferir | I prefer {to walk|walking} (walk). | Prefiro ir a pé.
 start to, start doing | começar a | The engine started {to make|making} (make) a noise. | O motor começou a fazer barulho.
 
-= Muda o sentido | Aqui a direção do to e do -ing aparece inteira. O to é a tarefa que está à frente, e o -ing é a lembrança ou a experiência que já aconteceu.
+= Muda o sentido | Aqui a direção do to e do -ing aparece inteira. O to é a tarefa que está à frente, e o -ing é a ação que já existe: a lembrança, o que se para de fazer, o teste para ver no que dá. Depois de need, o -ing vale por uma passiva: need washing é o mesmo que need to be washed.
 remember to | lembrar-se de fazer | Remember {to lock} (lock) the door. | Lembre-se de trancar a porta.
-remember doing | lembrar-se de ter feito | I remember {seeing} (see) snow for the first time. | Lembro de ver neve pela primeira vez.
+remember doing | lembrar-se de ter feito | I remember {seeing|having seen} (see) snow for the first time. | Lembro de ver neve pela primeira vez.
 forget to | esquecer-se de fazer | Don't forget {to call} (call) home. | Não se esqueça de ligar para casa.
-forget doing | esquecer-se de ter feito | I'll never forget {meeting} (meet) you. | Nunca vou esquecer o dia em que conheci você.
+forget doing | esquecer-se de ter feito | I'll never forget {meeting|having met} (meet) you. | Nunca vou esquecer o dia em que conheci você.
 regret to | lamentar informar | We regret {to tell} (tell) you that the lift is closed. | Lamentamos informar que o teleférico está fechado.
-regret doing | arrepender-se de ter feito | He regrets {selling} (sell) his car. | Ele se arrepende de ter vendido o carro.
+regret doing | arrepender-se de ter feito | He regrets {selling|having sold} (sell) his car. | Ele se arrepende de ter vendido o carro.
 try to | esforçar-se para | I'm trying {to sleep} (sleep). | Estou tentando dormir.
 try doing | experimentar para ver se resolve | Try {turning} (turn) it off and on again. | Tente desligar e ligar de novo.
 stop to | parar para fazer outra coisa | We stopped {to take} (take) a picture. | Paramos para tirar uma foto.
 stop doing | parar de | Stop {pushing} (push)! | Pare de empurrar!
 need to | precisar fazer | You need {to rest} (rest). | Você precisa descansar.
-need doing | precisar de (conserto, limpeza) | These windows need {washing} (wash). | Estas janelas precisam ser lavadas.
+need doing | precisar de (conserto, limpeza) | These windows need {washing|to be washed} (wash). | Estas janelas precisam ser lavadas.
 
 = Sem to | Estes verbos se comportam como ajudantes: deixam o segundo verbo nu, do jeito que can e will fazem. Com ver e ouvir, a forma nua mostra a ação inteira.
 let someone do | deixar alguém fazer | Let me {help} (help) you. | Deixe eu ajudar você.
 make someone do | obrigar alguém a, fazer alguém | That movie made me {cry} (cry). | Aquele filme me fez chorar.
 have someone do | pedir a alguém que faça (serviço) | I'll have Walt {check} (check) the brakes. | Vou pedir para o Walt verificar os freios.
 help someone do | ajudar alguém a | She helped me {carry|to carry} (carry) the bags. | Ela me ajudou a carregar as malas.
-see someone do | ver alguém fazer | I saw him {fall} (fall). | Eu o vi cair.
-hear someone do | ouvir alguém fazer | We heard the door {close} (close). | Ouvimos a porta se fechar.
-watch someone do | observar alguém fazer | Watch me {turn} (turn). | Olhe como eu viro.
+see someone do | ver alguém fazer | I saw him {fall|falling} (fall). | Eu o vi cair.
+hear someone do | ouvir alguém fazer | We heard the door {close|closing} (close). | Ouvimos a porta se fechar.
+watch someone do | observar alguém fazer | Watch me {turn|turning} (turn). | Olhe como eu viro.
 had better do | é melhor que | We'd better {go} (go) now. | É melhor a gente ir agora.
 would rather do | preferir | I'd rather {stay} (stay) in. | Prefiro ficar em casa.
 

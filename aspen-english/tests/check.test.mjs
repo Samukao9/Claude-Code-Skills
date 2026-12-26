@@ -265,3 +265,14 @@ test('two ways to write the same words show where they differ, marks and capital
   assert.deepEqual(diffMarks("It's a ten minute walk.", "It's a ten-minute walk."), [["It's a", false], ['ten minute', true], ['walk.', false]]);
   assert.deepEqual(diffMarks("She's twentyone.", "She's twenty-one."), [["She's", false], ['twentyone.', true]]);
 });
+
+test('the British way to write a word is the same answer', () => {
+  const pairs = `apologises>apologizes apologising>apologizing cancelling>canceling cosy>cozy criticise>criticize favour>favor honoured>honored humour>humor marvellous>marvelous
+    moustache>mustache neighbourhood>neighborhood offence>offense practising>practicing recognise>recognize rumour>rumor snowploughs>snowplows specialises>specializes yoghurt>yogurt
+    burnt>burned dreamt>dreamed spelt>spelled spoilt>spoiled leapt>leaped leant>leaned smelt>smelled towards>toward afterwards>afterward backwards>backward whilst>while amongst>among
+    kerb>curb pyjamas>pajamas flavour>flavor harbour>harbor woollen>woolen skilful>skillful storeys>stories plough>plow mould>mold defence>defense analyse>analyze jeweller>jeweler maths>math`.split(/\s+/).map(p => p.split('>'));
+  for (const [british, american] of pairs) {
+    assert.equal(checkAnswer(`I said ${british} twice.`, [`I said ${american} twice.`]).verdict, 'right', british);
+    assert.equal(checkAnswer(`I said ${american} twice.`, [`I said ${british} twice.`]).verdict, 'right', american);
+  }
+});

@@ -27,7 +27,7 @@ const askedOf = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? '____'
 /** A question answered without hints, with what was right. An empty answer means "I do not know yet", and the mark 's' is the learner's own word. */
 export function answered({ act: { q, ctx, why }, answer, ok, mark }, ...more) {
   const own = Array.isArray(answer) ? answer.join(' / ') : answer, asked = askedOf(q);
-  return h('li', {}, h('p', {}, q.instr && mixed(`${q.instr}: `), q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, ctx.pt),
+  return h('li', {}, h('p', {}, q.instr && mixed(`${q.instr}: `), q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, mixed(ctx.pt)),
     verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', solutionOf(q)]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
 }
 

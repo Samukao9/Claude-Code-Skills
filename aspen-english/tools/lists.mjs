@@ -1,7 +1,7 @@
 // Reads what the guide has besides the units: irregular verbs by family, prepositions of place, what each tense is for, and the lists.
 import { bare, gapsIn } from '../app/js/core/markup.js';
 import { parseDrawing } from './parse.mjs';
-import { textProblem } from './validate.mjs';
+import { textProblem, markProblem, questionProblems } from './validate.mjs';
 
 const clean = s => s.trim().replace(/\s+/g, ' ');
 /** Every line that is not empty nor a note, with its number. */
@@ -101,7 +101,7 @@ export function parseTenses(text, ids) {
 /**
  * "# plurais | name | about | units" opens a list (and "| pt" at the end says that its clues are in Portuguese), "= group | reason" a group in it, and each line is one item:
  * "foot, {feet} | pé | My {feet} hurt. | Meus pés doem.", or only the first two parts. A fifth part has the wrong ways to write the sentence, with " / " between them.
- * "~also", under the name of the list, has the names that books and classes give it.
+ * "~also", under the name of the list, has the names that books and classes give it, and "~exact" says that its matter is the spelling.
  */
 export function parseLists(text, file, ids) {
   const lists = [], errors = [];
@@ -118,6 +118,7 @@ export function parseLists(text, file, ids) {
       continue;
     }
     if (line.startsWith('~also ')) { if (list) list.also = line.slice(6); else fail('the other names go under the name of a list'); continue; }
+    if (line === '~exact') { if (list) list.exact = true; else fail('"~exact" goes under the name of a list'); continue; }
     if (line.startsWith('= ')) {
       const [name, why] = parts;
       if (!list || !why) { fail('expected "= group | reason" inside a list'); continue; }
@@ -131,7 +132,9 @@ export function parseLists(text, file, ids) {
     if (ex && !gapsIn(ex).some(Array.isArray)) fail('no {mark} in the sentence');
     if (seen.has(name)) fail(`"${name}" is here twice`);
     seen.add(name);
-    for (const s of [en, ex]) { const problem = textProblem(s); if (problem) fail(problem); }
+    // What is taught is American. Another accepted answer may be British.
+    for (const s of [en, ex]) { const problem = textProblem(s && bare(s)) || markProblem(s); if (problem) fail(problem); }
+    if (ex) questionProblems({ k: 'gap', stem: gapsIn(ex) }).forEach(fail);
     if (not) {
       const right = bare(ex), letters = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
       if (not.includes(right)) fail('a wrong way is the same as the right one');

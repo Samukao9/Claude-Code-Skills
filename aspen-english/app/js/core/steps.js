@@ -44,7 +44,7 @@ const orderQ = (s, seed) => {
 
 const sentenceForms = {
   toEn: (u, i, id) => question(id, { k: 'full', stem: u.say[i].pt, answers: answersOf(u.say[i]) }, { label: 'Traduza para o inglês', stemLang: 'pt', skill: 'translation' }),
-  gap: (u, i, id) => question(id, { k: 'gap', stem: gaps(u.say[i].target), hint: u.say[i].pt }, { label: 'Complete a frase' }),
+  gap: (u, i, id) => question(id, { k: 'gap', stem: gaps(u.say[i].target) }, { label: 'Complete a frase', ctx: { pt: u.say[i].pt } }),
   order: (u, i, id) => question(id, orderQ(u.say[i], id), { label: 'Monte a frase' }),
   dictation: (u, i, id) => question(id, { k: 'full', stem: '', answers: answersOf(u.say[i]).slice(0, 1) }, { label: 'Ditado', ctx: { audio: { lines: [['', u.say[i].en]], hidden: true } }, skill: 'listening' }),
 };

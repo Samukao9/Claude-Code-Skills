@@ -129,7 +129,7 @@ const wayBack = () => run.back && h('a', { class: 'btn', href: run.back }, icon(
 function describe(a) {
   const q = a.q;
   const text = q ? [q.instr, Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem, q.options && `Options: ${q.options.join(' / ')}`, q.pieces && `Words: ${q.pieces.join(' / ')}`].filter(Boolean).join(' ') : a.prompt ?? a.text ?? a.role?.goal ?? (a.ctx.n ? `Book exercise ${a.ctx.no}${a.ctx.to ? `, items ${a.ctx.from} to ${a.ctx.to}` : ''}` : '');
-  return `${a.label}. ${text} ${a.ctx.idea ? `Idea being taught: ${a.ctx.idea.en}` : ''}`.trim();
+  return `${a.label}. ${text} ${a.ctx.pt ? `Meaning, in Portuguese: ${a.ctx.pt}` : ''} ${a.ctx.idea ? `Idea being taught: ${a.ctx.idea.en}` : ''}`.trim();
 }
 const where = () => ({ unit: run.unit, step: stepOf(run.step).en, activity: run.acts[run.i] ? describe(run.acts[run.i]) : 'End of the step.', open: !!run.acts[run.i] && !run.closed, learner: app.learner });
 

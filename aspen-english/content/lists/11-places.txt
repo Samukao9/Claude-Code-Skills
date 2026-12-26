@@ -9,7 +9,7 @@ Peru, Canada | países | They live in {Canada}. | Eles moram no Canadá.
 Texas, California | estados | He was born in {Texas}. | Ele nasceu no Texas.
 Denver, Chicago | cidades | {Chicago} is windy. | Chicago tem muito vento.
 Lake Michigan | lagos | We swam in {Lake Michigan}. | Nadamos no lago Michigan.
-Mount Everest | montanhas, uma só | Who first climbed {Mount Everest}? | Quem escalou o monte Everest primeiro?
+Mount Everest | montanhas, uma só | Who first climbed {Mount Everest|Everest}? | Quem escalou o monte Everest primeiro?
 Main Street, Fifth Avenue | ruas e avenidas | The bank is on {Main Street}. | O banco fica na Main Street.
 Central Park | parques e praças | Let's meet in {Central Park}. | Vamos nos encontrar no Central Park.
 Saint Mary's Hospital | nome de pessoa ou lugar mais o tipo de prédio
@@ -41,7 +41,7 @@ the Middle East | regiões | He worked in {the} Middle East. | Ele trabalhou no 
 = Lugares que são atividades | School e work sem the são a rotina: ir estudar, ir trabalhar. Com the, vira o prédio. A mesma troca acontece em português com "em casa" e "na casa".
 go to work | ir trabalhar | I go to {work} by bus. | Vou trabalhar de ônibus.
 go to school | ir estudar | The kids are at {school}. | As crianças estão na escola.
-go to bed | ir dormir | It's time to go to {bed}. | Está na hora de dormir.
+go to bed | ir dormir | It's time to go to {bed|sleep}. | Está na hora de dormir.
 go home | ir para casa, sem to | Let's go {home}. | Vamos para casa.
-in prison, in jail | preso | He spent two years in {prison}. | Ele passou dois anos preso.
+in prison, in jail | preso | He spent two years in {prison|jail}. | Ele passou dois anos preso.
 at church | na missa, no culto | She's at {church}. | Ela está na igreja.

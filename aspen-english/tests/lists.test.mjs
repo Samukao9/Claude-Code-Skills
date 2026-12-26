@@ -93,6 +93,25 @@ test('shelves say the order of the lists, and every list is on exactly one', () 
   assert.match(parseShelves('frases phrasal plurais', keys).errors.join(), /expected/);
 });
 
+test('a list whose matter is the spelling says so', () => {
+  const { lists, errors } = parseLists('# escrita | Escrita | Letras. | g001\n~exact\n= Um | Porque sim.\nstop | stopped | It {stopped}. | Parou.', 'x.txt', ['g001']);
+  assert.deepEqual([errors, lists[0].exact], [[], true]);
+  assert.match(parseLists('~exact', 'x.txt', []).errors.join(), /x\.txt:1 .*list/);
+});
+
+test('a British word can be one more answer, and never the one that is taught', () => {
+  const list = ex => parseLists(`# casa | Casa | Palavras. | g001\n= Um | Porque sim.\nroommate | quem divide a casa | ${ex} | Quem mora comigo.`, 'x.txt', ['g001']).errors.join();
+  assert.equal(list('My {roommate|flatmate}.'), '');
+  assert.match(list('My {flatmate|roommate}.'), /flatmate/);
+  assert.match(list('My favourite {roommate}.'), /favourite/);
+});
+
+test('the gaps of a list follow the rules of the other gaps', () => {
+  const list = ex => parseLists(`# casa | Casa | Palavras. | g001\n= Um | Porque sim.\nlook at | olhar | ${ex} | Olhe.`, 'x.txt', ['g001']).errors.join();
+  assert.match(list('Look {at|at the} the door.'), /repeats "the"/);
+  assert.match(list('Look {at|} the door.'), /empty gap/);
+});
+
 test('a list says the other names that it has in books and classes', () => {
   const { lists, errors } = parseLists('# falsos | Falsos amigos | Cara de português. | g001\n~also falsos cognatos, false friends\n\n= Um | Porque sim.\npretend | fingir | I {pretend}. | Eu finjo.', 'x.txt', ['g001']);
   assert.deepEqual([errors, lists[0].also, lists[0].groups.length], [[], 'falsos cognatos, false friends', 1]);

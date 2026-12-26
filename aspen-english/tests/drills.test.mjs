@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { verbDrill, wordDrill, soundDrill, tenseDrill, causeDrill, listDrill } from '../app/js/core/drills.js';
 import { checkAnswer } from '../app/js/core/check.js';
+import { startAttempt, submit } from '../app/js/core/attempt.js';
 import { parseUnits } from '../tools/parse.mjs';
 
 const groups = [{ name: 'Nada muda', why: 'Já terminava em t.', verbs: [{ b: 'put', p: 'put', pp: 'put', pt: 'pôr' }] }, { name: 'Pedaços', why: 'Vêm de verbos diferentes.', verbs: [{ b: 'go', p: 'went', pp: 'gone', pt: 'ir' }, { b: 'get', p: 'got', pp: 'gotten/got', pt: 'conseguir' }, { b: 'be', p: 'was/were', pp: 'been', pt: 'ser' }] }];
@@ -73,9 +74,10 @@ test('a list asks for the marked part of the sentence, or of the item when it ha
   assert.equal(acts.length, 2, 'what has nothing marked is only to read');
   assert.deepEqual(of('foot, feet').q.stem, ['My ', ['feet'], ' hurt.']);
   assert.equal(of('foot, feet').say, 'My feet hurt.');
-  assert.equal(of('foot, feet').q.hint, 'Meus pés doem.');
+  assert.equal(of('foot, feet').ctx.pt, 'Meus pés doem.', 'the meaning is there from the start: a sentence with a hole can take several words');
+  assert.equal(of('foot, feet').q.hint, undefined, 'and the first hint is the letters');
   assert.deepEqual(of('tooth, teeth').q.stem, ['tooth, ', ['teeth']]);
-  assert.match(of('tooth, teeth').q.hint, /dente/);
+  assert.equal(of('tooth, teeth').ctx.pt, 'dente');
   for (const a of acts) { assert.equal(a.q.why, 'O plural antigo mexia na vogal.'); assert.equal(a.unit, 'guia'); }
 });
 
@@ -92,9 +94,29 @@ test('a sentence of a list is read without its clue', () => {
   assert.deepEqual(a.q.stem, ['Come with ', ['me'], ' (I).'], 'and shown with it');
 });
 
+test('where the clue is the long form, only the short one is the answer', () => {
+  const group = { name: 'a', why: 'b', items: [{ en: "I'm", pt: 'I am', ex: "{I'm} (I am) from Recife.", tr: 'Sou de Recife.' }, { en: 'go', pt: 'ir', ex: "They {didn't go} (not / go) home.", tr: 'Eles não foram para casa.' }] };
+  const acts = listDrill({ key: 'x', groups: [group] }, [group], {}, 1), of = en => acts.find(a => a.mem === `list:x:${en}`);
+  const says = (en, answer) => submit(startAttempt(of(en).q), [answer]).last.verdict;
+  assert.equal(says("I'm", "I'm"), 'right');
+  assert.notEqual(says("I'm", 'I am'), 'right');
+  assert.equal(says('go', 'did not go'), 'right', 'in the others both forms are the same answer');
+  assert.deepEqual([of("I'm").label, of('go').label], ['Complete com a forma curta', 'Complete'], 'and the page says so before the answer');
+});
+
+test('where the spelling is the matter, a slip is not an answer', () => {
+  const group = { name: 'a', why: 'b', items: [{ en: 'wife, {wives}', pt: 'esposa', ex: 'Two {wives}.', tr: 'Duas esposas.' }] };
+  const [exact] = listDrill({ key: 'x', exact: true, groups: [group] }, [group], {}, 1), [other] = listDrill({ key: 'x', groups: [group] }, [group], {}, 1);
+  const says = a => submit(startAttempt(a.q, { isWord: () => false }), ['wifes']).last.verdict;
+  assert.deepEqual([says(exact), says(other)], ['wrong', 'typo']);
+  assert.equal(exact.label, 'Complete com a grafia certa');
+});
+
 test('after the answer a list says what its item means', () => {
   const acts = listDrill(list, list.groups, {}, 1);
   assert.deepEqual(acts.find(a => a.mem.endsWith('foot, feet')).ctx.item, { en: 'foot, feet', pt: 'pé' });
+  const [pick] = listDrill({ key: 'x', groups: [{ name: 'a', why: 'b', items: [{ en: 'Monday', pt: 'segunda', ex: 'On {Monday}.', tr: 'Na segunda.', not: ['On monday.'] }] }] }, [{ name: 'a', why: 'b', items: [{ en: 'Monday', pt: 'segunda', ex: 'On {Monday}.', tr: 'Na segunda.', not: ['On monday.'] }] }], {}, 1);
+  assert.equal(pick.ctx.pt, undefined, 'where the translation is the question, it is not there twice');
 });
 
 test('a list may have its clues in Portuguese, and asks in words for a number shown in digits', () => {

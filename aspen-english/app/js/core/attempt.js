@@ -3,8 +3,12 @@ import { checkAnswer, maskHint } from './check.js';
 
 const accepted = q => (q.k === 'pick' ? [q.options[0]] : q.k === 'gap' ? null : q.answers);
 const gapsOf = q => q.stem.filter(Array.isArray);
-/** What a gap is read with: the words right after it, or nothing when a comma or the end of the sentence closes it. */
-const afterGaps = q => q.stem.flatMap((p, i) => (Array.isArray(p) ? [/^\s+[\p{L}\p{N}]/u.test(q.stem[i + 1] ?? '') ? q.stem[i + 1] : ''] : []));
+/** What a gap is read with: the words right after it and after its clue, or nothing when a comma or the end of the sentence closes it. */
+const afterGaps = q => q.stem.flatMap((p, i, all) => {
+  if (!Array.isArray(p)) return [];
+  const rest = typeof all[i + 1] === 'string' ? all[i + 1].replace(/^(?:\s*\([^()]*\))+/, '') : '';
+  return [/^\s+[\p{L}\p{N}]/u.test(rest) ? rest : ''];
+});
 
 /** Whether each gap is in the middle of a sentence, and not at its start or at the start of a cell of a table. */
 const insideOf = q => q.stem.flatMap((p, i, all) => (Array.isArray(p) ? [typeof all[i - 1] === 'string' && /[^\s.!?:"]\s+$/.test(all[i - 1])] : []));

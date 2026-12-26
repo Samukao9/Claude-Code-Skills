@@ -1,11 +1,11 @@
 // Nouns that English does not count. "noun | meaning | sentence that shows it | translation"
 
-# incontaveis | Substantivos que o inglês não conta | Dinheiro, conselho e móveis: o português conta, o inglês mede. Sem a, sem -s, com verbo no singular. | g066 g067 b067 b068 k008
+# incontaveis | Substantivos que o inglês não conta | Conselhos, móveis e notícias: o português conta, o inglês mede. Sem a, sem -s, com verbo no singular. | g066 g067 b067 b068 k008
 ~also incontáveis, *uncountable nouns*
 
 = O nome do grupo inteiro | Furniture é o nome do conjunto, e o conjunto é um só. As peças de dentro você conta: a chair, two tables, three pieces of furniture.
 baggage | bagagem | How {much} baggage do you have? | Quanta bagagem você tem?
-cash | dinheiro vivo | I don't have {much} cash. | Não tenho muito dinheiro vivo.
+cash | dinheiro vivo | I don't have {much|a lot of|lots of} cash. | Não tenho muito dinheiro vivo.
 change | troco | Here {is} your change. | Aqui está o seu troco.
 clothing | vestuário | Warm clothing {is} a must here. | Roupa quente é obrigatória aqui.
 equipment | equipamento | The equipment {is} new. | Os equipamentos são novos.
@@ -18,8 +18,8 @@ jewelry | joias | Her jewelry {is} beautiful. | As joias dela são lindas.
 junk | tralha | There's too {much} junk in the garage. | Tem tralha demais na garagem.
 luggage | bagagem | {Is} this your luggage? | Estas malas são suas?
 machinery | maquinário | The machinery {is} loud. | As máquinas são barulhentas.
-mail | correspondência | {Is} there any mail for me? | Chegou alguma correspondência para mim?
-makeup | maquiagem | She doesn't wear {much} makeup. | Ela não usa muita maquiagem.
+mail | correspondência | {Is} there any mail for me? | Tem alguma correspondência para mim?
+makeup | maquiagem | She doesn't wear {much|a lot of|lots of} makeup. | Ela não usa muita maquiagem.
 money | dinheiro | The money {is} in the safe. | O dinheiro está no cofre.
 postage | selos, porte do correio
 scenery | paisagem | The scenery {is} amazing. | A paisagem é impressionante.
@@ -33,7 +33,7 @@ gasoline | gasolina | Gasoline {is} cheaper across the border. | A gasolina é m
 milk | leite | How {much} milk do we need? | De quanto leite a gente precisa?
 oil | óleo, petróleo
 soup | sopa | The soup {is} hot. | A sopa está quente.
-tea | chá | Would you like {some} tea? | Você quer chá?
+tea | chá | Would you like {some|any} tea? | Você quer chá?
 water | água | There {is} water on the floor. | Tem água no chão.
 
 = Sólidos que se cortam | Um pedaço de pão continua sendo pão. Como qualquer parte leva o mesmo nome, conta-se a fatia, a barra ou a folha: a slice of bread.
@@ -45,11 +45,11 @@ glass | vidro | There {is} broken glass on the road. | Tem vidro quebrado na rua
 gold | ouro
 ice | gelo | The ice {is} thin. | O gelo está fino.
 iron | ferro
-meat | carne | I don't eat {much} meat. | Não como muita carne.
+meat | carne | I don't eat {much|a lot of|lots of} meat. | Não como muita carne.
 paper | papel | I need {some} paper. | Preciso de papel.
 silver | prata
 wood | madeira | {This} wood is wet. | Esta madeira está molhada.
-wool | lã | Wool {keeps} you warm. | Lã aquece.
+wool | lã | Wool {keeps|makes} you warm. | Lã aquece.
 
 = Gases | Ninguém conta o ar. Vale a ideia dos líquidos, levada mais longe.
 air | ar | The air {is} dry up here. | O ar é seco aqui em cima.
@@ -77,11 +77,11 @@ wheat | trigo
 
 = Ideias e sentimentos | Coragem e paciência existem em quantidade, como a água. A pessoa tem muita ou pouca, sem unidade para contar.
 beauty | beleza
-confidence | confiança | He has a lot of {confidence}. | Ele tem muita confiança.
-courage | coragem | It takes {courage}. | É preciso coragem.
+confidence | confiança | He has a lot of {confidence|self-confidence}. | Ele tem muita confiança.
+courage | coragem | It takes {courage|bravery|guts}. | É preciso coragem.
 education | educação, estudo | Education {is} expensive here. | Estudar é caro aqui.
 enjoyment | prazer
-fun | diversão | It was {much|a lot of} fun. | Foi muito divertido.
+fun | diversão | It was {a lot of|lots of|so much|great|good|such} fun. | Foi muito divertido.
 happiness | felicidade | Money can't buy {happiness}. | Dinheiro não compra felicidade.
 health | saúde | Your health {is} important. | A sua saúde é importante.
 help | ajuda | I need {some} help. | Preciso de ajuda.
@@ -97,7 +97,7 @@ music | música | The music {is} too loud. | A música está alta demais.
 patience | paciência | You need {patience}. | É preciso paciência.
 peace | paz
 pride | orgulho
-progress | progresso | You've made {a lot of|much} progress. | Você progrediu muito.
+progress | progresso | You've made {a lot of|lots of|so much|good|great|much} progress. | Você progrediu muito.
 recreation | lazer
 significance | significado, importância
 sleep | sono | I need {some} sleep. | Preciso dormir um pouco.
@@ -105,14 +105,14 @@ truth | verdade
 violence | violência
 wealth | riqueza
 
-= Informação e trabalho | Aqui mora o tropeço maior: em português são coisas contáveis. Em inglês, conselho e notícia são matéria, e você serve um pedaço: a piece of advice.
-advice | conselho | Can I give you {some} advice? | Posso dar um conselho a você?
-energy | energia | I don't have {much} energy today. | Não tenho muita energia hoje.
+= Informação e trabalho | Aqui mora o tropeço maior: em português, conselho, notícia e pesquisa se contam. Em inglês são matéria, e você serve um pedaço: a piece of advice.
+advice | conselho | Can I give you {some|a piece of|a bit of|a little|a word of} advice? | Posso dar um conselho a você?
+energy | energia | I don't have {much|a lot of|lots of} energy today. | Não tenho muita energia hoje.
 evidence | provas, indícios | There {is} no evidence. | Não há provas.
-homework | lição de casa | Do we have {any} homework? | Tem lição de casa?
+homework | lição de casa | Do we have {any|some} homework? | Tem lição de casa?
 information | informação | This information {is} wrong. | Estas informações estão erradas.
 news | notícias | The news {is} good. | As notícias são boas.
-proof | prova | Do you have {any} proof? | Você tem alguma prova?
+proof | prova | Do you have {any|some} proof? | Você tem alguma prova?
 research | pesquisa | More research {is} needed. | São necessárias mais pesquisas.
 space | espaço | There {isn't} much space. | Não há muito espaço.
 time | tempo | How {much} time do we have? | Quanto tempo a gente tem?

@@ -1,6 +1,7 @@
 // Practice that crosses units: verbs, words, lists, sounds, tenses and reasons. It asks first for what is weak or was never seen.
 import { fromItem, loose, shuffle, causesOf } from './steps.js';
-import { bare, gapsIn, unclued } from './markup.js';
+import { bare, gapsIn, unclued, cluesIn } from './markup.js';
+import { checkAnswer } from './check.js';
 import { conjugate } from './tenses.js';
 
 /** Where the answers of what belongs to no unit are counted. */
@@ -20,17 +21,27 @@ export function verbDrill(groups, mem, round, n = 10) {
     { label: `Passado e particípio de *${v.b}*: ${v.pt}`, unit: GUIDE, step: 'grammar', mem: `verb:${v.b}`, say: `${v.b}, ${v.p.replace('/', ' ')}, ${v.pp.split('/')[0]}` }));
 }
 
-/** What an item asks: to choose how its sentence is written, when it brings the wrong ways, or to complete what is marked. */
-const asked = x => (x.not
-  ? { q: { k: 'pick', stem: x.tr, options: [bare(x.ex), ...x.not], hint: `${x.group.name}.`, why: x.group.why }, label: 'Qual frase está escrita do jeito certo?', stemLang: 'pt' }
-  : { q: { k: 'gap', stem: x.stem, hint: x.tr ?? `Em português: ${x.pt}.`, why: x.group.why, ...(/\([^)]*\d/.test(x.ex) && { inWords: true }) }, label: 'Complete' });
+/** Whether the clue after a hole is the long form of what goes in it, so that writing it again is no answer. */
+const shortens = stem => stem.some((p, i) => {
+  if (!Array.isArray(p) || typeof stem[i + 1] !== 'string') return false;
+  const after = unclued(stem[i + 1]), same = (clue, strictContractions) => checkAnswer(clue, p, { after, strictContractions }).verdict === 'right';
+  return cluesIn(stem[i + 1]).some(c => Array.isArray(c) && same(c[0], false) && !same(c[0], true));
+});
+
+/** What an item asks: to choose how its sentence is written, when it brings the wrong ways, or to complete what is marked. Several words can fit a hole, so what the sentence means is there from the start. In an `exact` list the matter is the spelling. */
+function asked(x, exact) {
+  const { why, name } = x.group;
+  if (x.not) return { q: { k: 'pick', stem: x.tr, options: [bare(x.ex), ...x.not], hint: `${name}.`, why }, label: 'Qual frase está escrita do jeito certo?', stemLang: 'pt' };
+  const strict = shortens(x.stem);
+  return { q: { k: 'gap', stem: x.stem, why, ...(/\([^)]*\d/.test(x.ex) && { inWords: true }), ...(strict && { strict }), ...(exact && { spell: true }) }, label: strict ? 'Complete com a forma curta' : exact ? 'Complete com a grafia certa' : 'Complete', ctx: { pt: x.tr ?? x.pt } };
+}
 
 /** The items of these groups that have something marked to complete: in their sentence, or in themselves. */
 export function listDrill(list, groups, mem, round, n = 10) {
   const all = groups.flatMap(group => group.items.map(x => ({ ...x, group, name: bare(x.en), stem: gapsIn(x.ex ?? x.en) }))).filter(x => x.stem.some(Array.isArray));
   return byNeed(all, x => `list:${list.key}:${x.name}`, mem, round).slice(0, n).map(x => {
-    const { q, ...about } = asked(x);
-    return loose(`list${round}:${x.name}`, q, { ...about, unit: GUIDE, step: 'grammar', ctx: { item: { en: x.name, pt: x.pt } }, ...(list.clue && { clueLang: list.clue }), mem: `list:${list.key}:${x.name}`, say: bare(unclued(x.ex ?? x.en)) });
+    const { q, ctx, ...about } = asked(x, list.exact);
+    return loose(`list${round}:${x.name}`, q, { ...about, unit: GUIDE, step: 'grammar', ctx: { ...ctx, item: { en: x.name, pt: x.pt } }, ...(list.clue && { clueLang: list.clue }), mem: `list:${list.key}:${x.name}`, say: bare(unclued(x.ex ?? x.en)) });
   });
 }
 

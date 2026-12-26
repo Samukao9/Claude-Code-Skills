@@ -10,13 +10,18 @@ const ONE_FORM = new Set('put let cut hit hurt shut set read run come become ove
 const ADVERBS = new Set('not never always already just ever also probably really still only often usually recently finally'.split(' '));
 
 const IRREGULAR_NEGATIVES = { "can't": 'can not', cannot: 'can not', "won't": 'will not', "shan't": 'shall not' };
-const BRITISH = {
-  colour: 'color', colours: 'colors', favourite: 'favorite', favourites: 'favorites', neighbour: 'neighbor', neighbours: 'neighbors',
-  centre: 'center', theatre: 'theater', travelling: 'traveling', travelled: 'traveled', cancelled: 'canceled', grey: 'gray', practise: 'practice',
-  organise: 'organize', organised: 'organized', realise: 'realize', realised: 'realized', apologise: 'apologize', apologised: 'apologized',
-  licence: 'license', programme: 'program', cheque: 'check', tyre: 'tire', mum: 'mom', learnt: 'learned', behaviour: 'behavior',
-  labour: 'labor', honour: 'honor', jewellery: 'jewelry', metre: 'meter', metres: 'meters', litre: 'liter', litres: 'liters', okay: 'ok', till: 'until',
-};
+/** British word, American word. The endings -our, -ise and -ll- come in many words, so these go by family and with their other forms. */
+const BRITISH = Object.fromEntries([
+  ...'color favor flavor harbor honor humor labor neighbor rumor'.split(' ').flatMap(w => ['', 's', 'ed', 'ing', 'hood', 'hoods', 'ful'].map(end => [w.replace(/or$/, 'our') + end, w + end])),
+  ...'apologize criticize emphasize memorize organize prioritize realize recognize specialize summarize'.split(' ').flatMap(w => ['e', 'es', 'ed', 'ing', 'er', 'ers', 'ation', 'ations'].map(end => [w.replace(/ze$/, 's') + end, w.replace(/e$/, '') + end])),
+  ...'cancel label level model signal travel'.split(' ').flatMap(w => ['ed', 'ing', 'er', 'ers'].map(end => [`${w}l${end}`, w + end])),
+  ...('behaviour>behavior favourite>favorite favourites>favorites centre>center centres>centers theatre>theater theatres>theaters metre>meter metres>meters litre>liter litres>liters ' +
+    'grey>gray practise>practice practised>practiced practising>practicing licence>license offence>offense defence>defense programme>program programmes>programs cheque>check cheques>checks ' +
+    'tyre>tire tyres>tires mum>mom kerb>curb cosy>cozy storey>story storeys>stories plough>plow snowplough>snowplow snowploughs>snowplows mould>mold moustache>mustache yoghurt>yogurt ' +
+    'pyjamas>pajamas jewellery>jewelry jeweller>jeweler marvellous>marvelous woollen>woolen skilful>skillful analyse>analyze analysed>analyzed maths>math ' +
+    'learnt>learned burnt>burned dreamt>dreamed spelt>spelled spoilt>spoiled leapt>leaped leant>leaned smelt>smelled ' +
+    'towards>toward afterwards>afterward backwards>backward forwards>forward upwards>upward downwards>downward whilst>while amongst>among till>until okay>ok').split(' ').map(p => p.split('>')),
+]);
 const MONTHS = 'january february march april may june july august september october november december'.split(' ');
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];

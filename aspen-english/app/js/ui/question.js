@@ -40,7 +40,7 @@ function context(a, env) {
     const places = (c.idea.from ?? []).map(t => sectionAt(env.books, t)).filter(Boolean);
     out.push(Object.assign(h('div', { class: 'idea' }, en(c.idea.en, 'p'), pt, places.length > 0 && h('div', { class: 'row small' }, h('span', { class: 'muted' }, 'No livro:'), places.map(x => h('button', { type: 'button', class: 'linkish', on: { click: () => env.openBook(x.book, x.page, x.y) } }, x.name)))), { explain: () => { pt.open = true; } }));
   }
-  if (c.pt) out.push(h('p', {}, h('span', { class: 'muted' }, 'Em português: '), c.pt));
+  if (c.pt) out.push(h('p', {}, h('span', { class: 'muted' }, 'Em português: '), mixed(c.pt)));
   if (c.clue) out.push(h('p', {}, h('span', { class: 'muted' }, 'A palavra quer dizer: '), en(c.clue)));
   if (c.text) out.push(readingBox(c.text, env));
   if (c.audio) out.push(audioBar(c.audio));
@@ -288,7 +288,7 @@ export function question(a, env, { practice = false } = {}) {
     const stopper = asking = env.stopper();
     tell(waiting('A Aspen está avaliando a sua resposta', () => stopper.abort()));
     try {
-      const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit }), { signal: stopper.signal });
+      const j = await askFor(readJudge, judgePrompt({ q, answer, unit: env.unit, shown: a.ctx }), { signal: stopper.signal });
       if (asking !== stopper) return;
       if (j.accept) accept(at.tries === 1 && !at.helped ? '1' : '2', 'Aceita: também está certa', j.why && h('p', {}, mixed(j.why)), j.better && fixList([['Mais natural', j.better]]));
       else tell(verdict('miss', 'Ainda não', h('p', {}, mixed(j.why)), lines().map(hintLine)));

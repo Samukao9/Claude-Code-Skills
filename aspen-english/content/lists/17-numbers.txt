@@ -21,9 +21,9 @@ twenty-one | vinte e um, com hífen e sem and | You have to be {twenty-one} (21)
 a hundred | cem | The lodge has {a hundred|one hundred} (100) beds. | O alojamento tem cem camas.
 two hundred | duzentos, sem -s | More than {two hundred} (200) people came. | Vieram mais de duzentas pessoas.
 hundreds of | centenas de | There were {hundreds} (hundred) of birds on the lake. | Havia centenas de pássaros no lago.
-a hundred five | cento e cinco; no dia a dia americano, sem and | My grandmother lived to be {a hundred five|a hundred and five} (105). | Minha avó viveu até os cento e cinco anos.
+a hundred five | cento e cinco; os americanos costumam dispensar o and | My grandmother lived to be {a hundred five|a hundred and five|one hundred five|one hundred and five} (105). | Minha avó viveu até os cento e cinco anos.
 a thousand | mil | It costs about {a thousand|one thousand} (1,000) dollars. | Custa mais ou menos mil dólares.
-fifteen hundred | mil e quinhentos, contado em centenas | I paid {fifteen hundred|one thousand five hundred} (1,500) dollars for the car. | Paguei mil e quinhentos dólares pelo carro.
+fifteen hundred | mil e quinhentos, contado em centenas | I paid {fifteen hundred|one thousand five hundred|a thousand five hundred} (1,500) dollars for the car. | Paguei mil e quinhentos dólares pelo carro.
 ten thousand | dez mil, sem -s | The town has {ten thousand} (10,000) people. | A cidade tem dez mil habitantes.
 thousands of | milhares de | {Thousands} (thousand) of people watched the race. | Milhares de pessoas assistiram à corrida.
 a million | um milhão | The repair cost {a million|one million} (1,000,000) dollars. | O conserto custou um milhão de dólares.
@@ -33,10 +33,10 @@ two billion | dois bilhões, sem -s e sem of | The company is worth two {billion
 first | primeiro | This is my {first} (1st) winter here. | Este é o meu primeiro inverno aqui.
 second | segundo | Take the {second} (2nd) street on the left. | Pegue a segunda rua à esquerda.
 third | terceiro | She came in {third} (3rd). | Ela chegou em terceiro.
-fifth | quinto | His office is on the {fifth} (5th) floor. | O escritório dele fica no quinto andar.
+fifth | quinto | This is her {fifth} (5th) season here. | Esta é a quinta temporada dela aqui.
 eighth | oitavo, com um t só | Today is her {eighth} (8th) birthday. | Hoje ela faz oito anos.
 ninth | nono, sem e | We open on the {ninth} (9th). | Abrimos no dia nove.
-twelfth | décimo segundo | He lives on the {twelfth} (12th) floor. | Ele mora no décimo segundo andar.
+twelfth | décimo segundo | Today is the {twelfth} (12th). | Hoje é dia doze.
 twentieth | vigésimo | It's their {twentieth} (20th) anniversary. | É o vigésimo aniversário de casamento deles.
 twenty-first | vigésimo primeiro; só o último muda | My birthday is on the {twenty-first} (21st). | Meu aniversário é no dia vinte e um.
 
@@ -46,7 +46,7 @@ July fourth | quatro de julho, o feriado | We have a picnic every July {fourth} 
 May first | primeiro de maio | The lift closes on May {first} (1). | O teleférico fecha em primeiro de maio.
 nineteen ninety-eight | 1998 | He was born in {nineteen ninety-eight} (1998). | Ele nasceu em 1998.
 two thousand five | 2005 | They got married in {two thousand five|two thousand and five|twenty oh five} (2005). | Eles se casaram em 2005.
-twenty twenty-six | 2026 | The new lift opened in {twenty twenty-six|two thousand twenty-six} (2026). | O teleférico novo abriu em 2026.
+twenty twenty-six | 2026 | The new lift opened in {twenty twenty-six|two thousand twenty-six|two thousand and twenty-six} (2026). | O teleférico novo abriu em 2026.
 the nineties | os anos noventa | My parents met in the {nineties} (90s). | Meus pais se conheceram nos anos noventa.
 in her twenties | na casa dos vinte anos | She's in her {twenties} (20 e poucos anos). | Ela tem vinte e poucos anos.
 on the third | no dia três | The rent is due on the {third} (3rd). | O aluguel vence no dia três.
@@ -61,7 +61,7 @@ five after | e cinco | The train leaves at five {after|past} (e cinco) three. | 
 noon | meio-dia | We eat at {noon|midday|twelve|twelve o'clock} (12 p.m.). | Almoçamos ao meio-dia.
 midnight | meia-noite | The bar closes at {midnight|twelve|twelve o'clock} (12 a.m.). | O bar fecha à meia-noite.
 a.m. | da manhã | The snowplow comes at four {a.m.|in the morning} (da manhã). | O limpa-neve passa às quatro da manhã.
-p.m. | da tarde, da noite | We close at nine {p.m.|at night} (da noite). | Fechamos às nove da noite.
+p.m. | da tarde, da noite | We close at nine {p.m.|at night|in the evening} (da noite). | Fechamos às nove da noite.
 half an hour | meia hora | I'll be there in {half an hour|a half hour|thirty minutes} (meia hora). | Chego aí em meia hora.
 an hour and a half | uma hora e meia | The lesson is an hour and a {half} (1/2). | A aula tem uma hora e meia.
 
@@ -117,7 +117,7 @@ above freezing | acima de zero, dos nossos | It's finally above {freezing} (pont
 ten below | dez abaixo de zero, 23 negativos dos nossos | It's {ten below|ten below zero|minus ten|negative ten} (-10) out there. | Está fazendo dez abaixo de zero lá fora.
 in the teens | entre 13 e 19 graus, uns 9 negativos | The high today will be in the {teens} (13 a 19). | A máxima hoje vai ficar entre 13 e 19 graus Fahrenheit.
 in the seventies | na casa dos 70, uns 23 dos nossos | In June it's in the {seventies} (70 e poucos). | Em junho faz setenta e poucos graus Fahrenheit.
-wind chill | sensação térmica com vento | With the {wind chill} (sensação térmica), it feels like zero. | Com a sensação térmica, parece zero.
+wind chill | sensação térmica com vento | With the {wind chill} (sensação térmica), it feels like zero. | Com a sensação térmica, parece zero grau Fahrenheit.
 
 = Contas em voz alta | Conta se lê da esquerda para a direita, e o sinal de igual vira is ou equals.
 plus | mais | Two {plus} (+) three is five. | Dois mais três são cinco.

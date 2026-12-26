@@ -43,6 +43,13 @@ test('judging an unexpected answer sends the question, the known answers and the
   assert.deepEqual(readJudge({ accept: true, why: 'Também é natural.', better: '' }), { accept: true, why: 'Também é natural.', better: '' });
 });
 
+test('the meaning that was on the screen goes along: an answer is right or wrong for it', () => {
+  const gap = { k: 'gap', stem: ["I'm short ", ['of', 'on'], ' cash.'] };
+  assert.match(judgePrompt({ q: gap, answer: "I'm short in cash.", unit, shown: { pt: 'Estou com pouco dinheiro (*cash*).' } }), /in Portuguese, on the screen: Estou com pouco dinheiro \(cash\)\./);
+  assert.match(judgePrompt({ q: gap, answer: 'x', unit, shown: { clue: 'not enough' } }), /definition on the screen: not enough/);
+  assert.doesNotMatch(judgePrompt({ q: gap, answer: 'x', unit, shown: {} }), /on the screen/);
+});
+
 test('book checking asks for hints and never for the answers', () => {
   const p = bookPrompt({ n: '1.2', from: 1, to: 5, answers: ['1 are', '2 is'], tries: 0 });
   assert.match(p, /do not reveal/i);
