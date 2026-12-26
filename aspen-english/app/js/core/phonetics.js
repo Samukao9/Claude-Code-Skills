@@ -1,4 +1,5 @@
 // American pronunciation: ARPAbet to IPA, and what happens to words in connected speech.
+import { weakForms, otherReading, TITLE } from './weak.js';
 
 const VOWELS = {
   AA: 'ɑ', AE: 'æ', AO: 'ɔ', AW: 'aʊ', AY: 'aɪ', EH: 'ɛ', EY: 'eɪ', IH: 'ɪ', IY: 'i', OW: 'oʊ', OY: 'ɔɪ', UH: 'ʊ', UW: 'u',
@@ -47,18 +48,6 @@ export function toEntry(arpabet) {
 /** A sound goes between slashes. Signs for stress, tone and linking, and the written short forms, stand alone. */
 export const signs = ipa => ipa.split(' ').map(x => (/[a-zɐ-ʯæðŋθ]/i.test(x) && !x.includes("'") ? `/${x}/` : x)).join(' ');
 
-const WEAK = {
-  a: 'ə', an: 'ən', the: 'ðə', and: 'ən', or: 'ɚ', but: 'bət', to: 'tə', of: 'əv', for: 'fɚ', from: 'frəm', at: 'ət', in: 'ɪn', on: 'ɑn', by: 'baɪ', with: 'wɪð', as: 'əz', than: 'ðən', that: 'ðət', if: 'ɪf',
-  i: 'aɪ', you: 'jə', he: 'i', she: 'ʃi', it: 'ɪt', we: 'wi', they: 'ðeɪ', me: 'mi', him: 'ɪm', her: 'ɚ', us: 'əs', them: 'ðəm', my: 'maɪ', your: 'jɚ', his: 'ɪz', our: 'ɑr', their: 'ðɚ', its: 'ɪts', there: 'ðɚ',
-  am: 'əm', is: 'ɪz', are: 'ɚ', was: 'wəz', were: 'wɚ', be: 'bi', been: 'bɪn', do: 'də', does: 'dəz', did: 'dɪd', have: 'əv', has: 'əz', had: 'əd',
-  can: 'kən', could: 'kəd', will: 'əl', would: 'wəd', should: 'ʃəd', must: 'məst', might: 'maɪt', may: 'meɪ', some: 'səm', so: 'soʊ',
-  "i'm": 'aɪm', "it's": 'ɪts', "you're": 'jɚ', "we're": 'wɪr', "they're": 'ðɚ', "he's": 'iz', "she's": 'ʃiz', "that's": 'ðæts', "there's": 'ðɚz',
-  "i'll": 'aɪl', "you'll": 'jəl', "we'll": 'wɪl', "he'll": 'il', "she'll": 'ʃil', "they'll": 'ðeɪl', "it'll": 'ɪɾəl', "i've": 'aɪv', "you've": 'juv', "we've": 'wiv', "they've": 'ðeɪv',
-  "i'd": 'aɪd', "you'd": 'jud', "he'd": 'id', "she'd": 'ʃid', "we'd": 'wid', "they'd": 'ðeɪd', let: 'lɛt', "let's": 'lɛts',
-};
-// These are strong when they close a phrase: "Yes, I am." "Who is it for?"
-const STRONG_AT_END = new Set('am is are was were be do does did have has had can could will would should must might may to of for from at in on by with there'.split(' '));
-
 const REDUCTIONS = [
   ['what do you', 'whaddaya'], ['what are you', 'whaddaya'], ['a lot of', 'a lotta'], ['going to', 'gonna', 'verb'], ['want to', 'wanna', 'verb'], ['got to', 'gotta', 'verb'],
   ['have to', 'hafta', 'verb'], ['has to', 'hasta', 'verb'], ['used to', 'useta'], ['supposed to', 'sposta', 'verb'], ['did you', 'didja'], ['would you', 'wouldja'], ['could you', 'couldja'],
@@ -87,15 +76,14 @@ function split(sentence) {
  */
 export function annotate(sentence, lookup) {
   const words = split(sentence).map(x => ({ ...x, entry: lookup(x.low) }));
-  const pauses = i => i === words.length - 1 || /[^'\s]/.test(words[i].post) || /[^'\s]/.test(words[i + 1]?.pre ?? '');
+  const pauses = i => i === words.length - 1 || (/[^'\s]/.test(words[i].post) && !TITLE.test(words[i].low)) || /[^'\s]/.test(words[i + 1]?.pre ?? '');
+  const weakOf = weakForms(words.map(x => ({ ...x, vowel: !!isVowelStart(x.entry) })), pauses);
   const notes = [];
   const used = new Set();
-  // "There is a line" is weak; "over there" is a place and stays strong.
-  const opens = i => (!pauses(i) && /^(is|are|was|were|has|have|had|will|would|could|can|might|may|must|should|used|isn't|aren't|wasn't|weren't|won't)$/.test(words[i + 1].low)) || (i > 0 && !pauses(i) && /^(is|are|was|were|isn't|aren't|wasn't|weren't|will|has|have)$/.test(words[i - 1].low));
   words.forEach((x, i) => {
-    const weak = x.low === 'there' && !opens(i) ? null : WEAK[x.low];
-    x.strong = !weak || (STRONG_AT_END.has(x.low) && pauses(i) && i > 0);
-    x.ipa = weak && !x.strong ? weak : x.entry?.ipa;
+    const weak = weakOf(i);
+    x.strong = !weak;
+    x.ipa = weak || otherReading(words, i, pauses) || x.entry?.ipa;
     x.link = !pauses(i) && x.entry && !isVowel(lastPhone(x.entry)) && isVowelStart(words[i + 1].entry) ? '‿' : '';
   });
   const at = (i, phrase) => {
@@ -121,23 +109,44 @@ export function annotate(sentence, lookup) {
     if (PALATAL[end] && /^(you|your|you're|yet|year|years)$/.test(y.low)) notes.push({ span: spanOf(i, 2), says: PALATAL[end], kind: 'palatal' });
     else if ((end === 'T' || end === 'D') && (isVowel(before) || before === 'R') && isVowelStart(y.entry)) {
       notes.push({ span: spanOf(i, 2), says: `${x.ipa.slice(0, -1)}ɾ‿${y.ipa}`.replace(/[ˈˌ]/g, ''), kind: 'flap' });
-    } else if (/^(he|him|his|her)$/.test(y.low) && !isVowel(end) && !y.strong) notes.push({ span: spanOf(i, 2), says: `${x.ipa}‿${WEAK[y.low]}`.replace(/[ˈˌ]/g, ''), kind: 'h-drop' });
+    } else if (/^(he|him|his|her)$/.test(y.low) && !isVowel(end) && !y.strong) notes.push({ span: spanOf(i, 2), says: `${x.ipa}‿${y.ipa}`.replace(/[ˈˌ]/g, ''), kind: 'h-drop' });
   });
   return { words: words.map(({ pre, w, post, strong, link, ipa }) => ({ pre, w, post, strong, link, ...(ipa && { ipa }) })), notes };
 }
 
-const CLAUSE = /^(and|but|or|so|because|when|if|before|after|that|who|which|where|while|until|than|although|unless|since|as)$/i;
-const PREPOSITION = /^(in|at|on|for|with|to|from|by|about|into|of)$/i;
+const set = s => new Set(s.split(' '));
+const CLAUSE = set('and but or so because when if before after that who whom which where while until than although unless since as');
+const PREPOSITION = set('in at on for with to from by about into');
+/** The voice never stops after these: "out of", "as if", "in that drawer". */
+const HOLDS = set('as so such in on at of for with to from by into about than and but or not even just only out');
+const TAKES_TO = set('going used supposed had have has got want wants wanted how what where ought able need needs try tries tried trying');
+const AFTER_SO = set('i you he she it we they the a my your his her our their that then there this people nobody everybody');
 
-function cut(words) {
-  if (words.length <= 6) return [words];
-  const middle = words.length / 2;
-  const nearest = test => words.map((w, i) => [i, w]).filter(([i, w]) => i >= 2 && i <= words.length - 2 && test.test(w)).sort((a, b) => Math.abs(a[0] - middle) - Math.abs(b[0] - middle))[0]?.[0];
-  const i = nearest(CLAUSE) ?? (words.length > 8 ? nearest(PREPOSITION) : undefined);
-  return i ? [...cut(words.slice(0, i)), ...cut(words.slice(i))] : [words];
+/** Whether a clause opens at word i, so that a breath can come before it. */
+function opensClause(words, i, weakOf) {
+  const [z, a, w, b, c] = [-2, -1, 0, 1, 2].map(k => words[i + k]?.low ?? '');
+  if (/^(?:and|but|or)$/.test(w)) return true; // "came in | and ate"
+  if (!CLAUSE.has(w) || HOLDS.has(a)) return false;
+  if (w === 'that') return !!weakOf(i);
+  if (w === 'as') return /^(?:if|though|long|soon|far)$/.test(b) || (b !== 'well' && z !== 'as' && c !== 'as');
+  if (w === 'so') return AFTER_SO.has(b) && !/^(?:says?|said|think|hope|do|does|did|is|was|been?)$/.test(a);
+  return true;
+}
+const opensPlace = (words, i) => PREPOSITION.has(words[i].low) && !HOLDS.has(words[i - 1].low) && !CLAUSE.has(words[i + 1]?.low) && !(words[i].low === 'to' && TAKES_TO.has(words[i - 1].low));
+
+function breathe(words) {
+  const weakOf = weakForms(words, i => i === words.length - 1);
+  const cut = (from, to) => {
+    const size = to - from, middle = from + size / 2;
+    if (size <= 6) return [[from, to]];
+    const nearest = (test, room) => words.map((_, i) => i).filter(i => i >= from + room && i <= to - room && test(words, i, weakOf)).sort((a, b) => Math.abs(a - middle) - Math.abs(b - middle))[0];
+    const i = nearest(opensClause, 2) ?? (size > 8 ? nearest(opensPlace, 3) : undefined);
+    return i ? [...cut(from, i), ...cut(i, to)] : [[from, to]];
+  };
+  return cut(0, words.length).map(([a, b]) => words.slice(a, b).map(x => x.pre + x.w + x.post).join(' '));
 }
 
 /** Breath groups for shadowing. */
 export function chunk(sentence) {
-  return sentence.split(/(?<=[,;:.!?])\s+/).flatMap(part => cut(part.split(/\s+/))).map(w => w.join(' '));
+  return sentence.split(/(?<=[,;:.!?])(?<!\b(?:Mr|Mrs|Ms|Dr|St)\.)(?!(?<=\b[ap]\.m\.)\s+\p{Ll})\s+/u).flatMap(part => breathe(split(part)));
 }

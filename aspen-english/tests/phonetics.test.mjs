@@ -82,3 +82,101 @@ test('sounds stand between slashes, and signs for rhythm, tone and short forms s
   assert.equal(signs('↗↘'), '↗↘');
   assert.equal(signs("'m 're 's"), "'m 're 's");
 });
+
+/** The dictionary of these sentences: ARPAbet by word, or [one reading, the other, when]. */
+const MORE = {
+  ...DICT, have: 'HH AE1 V', has: 'HH AE1 Z', had: 'HH AE1 D', do: 'D UW1', does: 'D AH1 Z', that: 'DH AE1 T', some: 'S AH1 M', let: 'L EH1 T', used: 'Y UW1 Z D', supposed: 'S AH0 P OW1 Z D', are: 'AA1 R', so: 'S OW1',
+  he: 'HH IY1', his: 'HH IH1 Z', her: 'HH ER1', she: 'SH IY1', they: 'DH EY1', we: 'W IY1', how: 'HH AW1', who: 'HH UW1', apple: 'AE1 P AH0 L', car: 'K AA1 R', by: 'B AY1', me: 'M IY1', them: 'DH EH1 M', will: 'W IH1 L',
+  read: ['R IY1 D', 'R EH1 D', 'passado, mesma escrita'], use: ['Y UW1 Z', 'Y UW1 S', 'substantivo: "no use"'], refund: ['R IY1 F AH2 N D', 'R IH0 F AH1 N D', 'verbo: reembolsar'],
+};
+const lookMore = w => { const p = [].concat(MORE[w] ?? []); return p[0] ? { ...toEntry(p[0]), ...(p[1] && { other: toEntry(p[1]).ipa, note: p[2] }) } : null; };
+/** "I >have< a car": the sound of the words between the signs, with ! when they are strong. */
+const sound = s => { const text = s.replace(/[<>]/g, ''), marks = s.split(' ').map(w => w.includes('>')); return annotate(text, lookMore).words.filter((_, i) => marks[i]).map(w => w.ipa + (w.strong ? '!' : '')).join(' '); };
+
+test('"have" is strong as the main verb and weak as the helper of a participle', () => {
+  assert.equal(sound('I >have< a car.'), 'hæv!');
+  assert.equal(sound('He >had< it cut.'), 'hæd!');
+  assert.equal(sound('I should >have< gone.'), 'əv');
+  assert.equal(sound('They >have< never seen it.'), 'əv');
+  assert.equal(sound('How long >have< you >had< it?'), 'əv hæd!');
+  assert.equal(sound('>Have< you eaten?'), 'həv');
+  assert.equal(sound('>Had< I known, I would >have< gone.'), 'həd əv');
+  assert.equal(sound('Prices rose, and so >have< wages.'), 'əv');
+  assert.equal(sound('You >had< better leave.'), 'əd');
+  assert.equal(sound('I only >had< a coffee, and never >had< the time.'), 'hæd! hæd!');
+  assert.equal(sound('I >have< to leave, and she >has< to swim.'), 'hæf hæs');
+});
+
+test('"do" is weak only when it opens a question or trades places with the subject', () => {
+  assert.equal(sound('>Do< you want it?'), 'də');
+  assert.equal(sound('What time >does< it leave?'), 'dəz');
+  assert.equal(sound('Who >did< the bank call?'), 'dɪd');
+  assert.equal(sound('Neither >do< they.'), 'də');
+  assert.equal(sound('Rarely >does< a car leave.'), 'dəz');
+  assert.equal(sound('Never >did< she leave.'), 'dɪd');
+  assert.equal(sound('It >does< not leave.'), 'dəz');
+  for (const s of ['She >does< the dishes.', 'Who >does< the dishes?', 'I know he >does< it.', 'My mother >does< it.', 'She will >do< it now.', 'What do you >do?<', 'You swim, >do< you?', '>Do< the dishes.']) assert.match(sound(s), /^d(u|ʌz)!$/, s);
+});
+
+test('"that" is weak when it joins two parts and strong when it points', () => {
+  for (const s of ['The man >that< I saw left.', 'I know >that< he left.', 'She said >that< the car left.', 'The bank >that< owns it left.', 'The same storm >that< closed the roads left.', 'Banks >that< lend money leave.', 'He says >that< uncles leave.', 'A deal >that< can\'t fail.', 'I know >that< Maya left.']) assert.equal(sound(s), 'ðət', s);
+  for (const s of ['Who told you >that?<', '>That< is my car.', 'I know, and >that< was it.', 'He will buy >that< car.', 'You say >that< in English?', 'She had heard >that< before.', 'Not >that< one.', 'Listen to >that!<']) assert.equal(sound(s), 'ðæt!', s);
+});
+
+test('an H lost in the middle of a phrase comes back at its start', () => {
+  assert.equal(sound('>He< is here.'), 'hi');
+  assert.equal(sound('Is >he< here?'), 'i');
+  assert.equal(sound('>His< car left, and >his< boots are out.'), 'hɪz ɪz');
+});
+
+test('"the", "to", "do" and "you" change before a vowel', () => {
+  assert.equal(sound('>the< apple in >the< store'), 'ði ðə');
+  assert.equal(sound('I want >to< eat, not >to< leave.'), 'tu tə');
+  assert.equal(sound('>Do< I swim?'), 'du');
+  assert.equal(sound('>You< eat when >you< want, thank >you.<'), 'ju jə ju');
+});
+
+test('the helper is strong in a short question, and so is the person in "so do I"', () => {
+  assert.equal(sound('You are out, >are< you?'), 'ɑr!');
+  assert.equal(sound('How >are< you?'), 'ɑr!');
+  assert.equal(sound('So >do< >I,< and so >does< >she.<'), 'du aɪ! dəz ʃi!');
+});
+
+test('"some" and "let" are weak only beside what they serve', () => {
+  assert.equal(sound('I want >some< coffee.'), 'səm');
+  assert.equal(sound('>Some< of them want >some.<'), 'sʌm! sʌm!');
+  assert.equal(sound('>Let< me out, or >let< them out.'), 'lɛt lɛt!');
+});
+
+test('a word with two readings follows its place in the sentence', () => {
+  assert.equal(sound('I >read< it, and it was >read< again, and I have only >read< it now.'), 'rid! rɛd! rɛd!');
+  assert.equal(sound('They >refund< it, and the >refund< is out.'), 'rɪˈfʌnd! ˈriˌfʌnd!');
+  assert.equal(sound("I >use< it, but it's no >use< now."), 'juz! jus!');
+  assert.equal(sound('I >used< to swim. It was >used< to leave. I am >used< to eating.'), 'just! juzd! just!');
+  assert.equal(sound('You are >supposed< to leave.'), 'səˈpoʊst!');
+});
+
+test('a title is part of the name, with no pause after it', () => {
+  assert.equal(sound('>Did< Mrs. Novak leave?'), 'dɪd');
+  assert.deepEqual(chunk('Mrs. Novak, do you know Dr. Reyes?'), ['Mrs. Novak,', 'do you know Dr. Reyes?']);
+  assert.deepEqual(chunk('It leaves at 7 a.m. on Monday.'), ['It leaves at 7 a.m. on Monday.']);
+  assert.deepEqual(chunk('It leaves at 7 a.m. We walk.'), ['It leaves at 7 a.m.', 'We walk.']);
+});
+
+test('a breath never falls inside a fixed group of words', () => {
+  const whole = [
+    ['The number of people out of work has fallen again.', 'out of work'], ['The rest of us will pay for the correction.', 'The rest of us'], ['She sat on that bench with her book every day.', 'on that bench'],
+    ['The money in that drawer bought a very small ring.', 'in that drawer'], ['Your mother is going to be very interested in it.', 'going to be'], ['In 1987 many banks had to explain why they closed.', 'had to explain'],
+    ['We might as well wait for them before we sign.', 'as well'], ['The people who say so will probably leave before you.', 'say so'], ['He told me last winter that he knew how to ski.', 'how to ski'],
+    ['They will run out of cash by the end of June.', 'run out of cash'], ['Nobody here is used to paying for it on Fridays.', 'used to paying'],
+  ];
+  for (const [s, part] of whole) assert.ok(chunk(s).some(c => c.includes(part)), chunk(s).join(' | '));
+});
+
+test('a joining word goes with what follows it, and "as if", "so that" and "as long as" stay whole', () => {
+  assert.deepEqual(chunk("People spend money as if it were somebody else's."), ['People spend money', "as if it were somebody else's."]);
+  assert.deepEqual(chunk('Nobody will buy that house as long as rates stay high.'), ['Nobody will buy that house', 'as long as rates stay high.']);
+  assert.deepEqual(chunk('A raccoon came in and ate forty granola bars.'), ['A raccoon came in', 'and ate forty granola bars.']);
+  assert.deepEqual(chunk("Who will pay for this if the plan doesn't work?"), ['Who will pay for this', "if the plan doesn't work?"]);
+  assert.deepEqual(chunk('Speak a little louder so that they can hear you.'), ['Speak a little louder', 'so that they can hear you.']);
+});

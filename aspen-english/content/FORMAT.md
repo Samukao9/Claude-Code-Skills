@@ -231,7 +231,8 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 - Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
 - Um pedido com o relógio correndo, como `Give a two-minute speech` ou `You have ten minutes to...`. Nada no curso tem tempo marcado.
 - Asterisco sem par ou num campo que a página não desenha, como uma frase em inglês. Em `tongues.txt`, palavra repetida ou lista que não existe.
-- Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês.
+- Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês. Uma linha resolve a palavra e as formas regulares dela (`record, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar`): as formas tiram o final da primeira.
+- Par de `sounds.txt` que não ensina nada: as duas palavras soam iguais ou, em um som de tonicidade, têm a força na mesma sílaba.
 
 ## O que só a leitura pega
 
