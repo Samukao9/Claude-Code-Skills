@@ -1,5 +1,5 @@
 // Loads the compiled content once, when it is first needed.
-import { toEntry } from './core/phonetics.js';
+import { readings, ipaOf as soundOf, aloud as inCompany } from './core/phonetics.js';
 
 const cache = new Map();
 const get = path => {
@@ -47,20 +47,15 @@ const entries = new Map();
 export const loadPron = async () => { pron = await get('pron.json'); };
 
 const clean = w => w.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
-/** Pronunciation of one word, or null. `other` carries a second reading and when it is used. */
-export function lookup(word) {
-  const w = clean(word);
+/** Pronunciation of one word, or null. `other` carries a second reading, `note` when it is used, and `own` when this one is. */
+export function lookup(word, pos = '') {
+  const w = clean(word), key = `${w} ${pos}`;
   if (!pron || !w) return null;
-  if (!entries.has(w)) {
-    const p = pron[w];
-    const main = p && toEntry(Array.isArray(p) ? p[0] : p);
-    entries.set(w, main ? { ...main, ...(Array.isArray(p) && { other: toEntry(p[1]).ipa, note: p[2] }) } : null);
-  }
-  return entries.get(w);
+  if (!entries.has(key)) entries.set(key, pron[w] ? readings(pron[w], pos) : null);
+  return entries.get(key);
 }
 export const isWord = w => !!pron?.[clean(w)];
 /** IPA of a word or a short expression, or '' when any part is unknown. */
-export function ipaOf(text) {
-  const parts = text.split(/[\s-]+/).filter(Boolean).map(lookup);
-  return parts.every(Boolean) ? parts.map(p => p.ipa).join(' ') : '';
-}
+export const ipaOf = text => soundOf(text, w => lookup(w));
+/** What to give to the voice for a word alone, so that it says the reading on the screen. */
+export const aloud = (word, pos) => inCompany(word, lookup(word, pos), pos);

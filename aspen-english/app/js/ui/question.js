@@ -4,7 +4,7 @@ import { en, mixed, hear, hearSlow, noVoice, silent, micButton, verdict, hintLin
 import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
-import { cluesIn, tongueOf } from '../core/markup.js';
+import { cluesIn, tongueOf, partsOf, shownOption, NOTHING } from '../core/markup.js';
 import { judgePrompt, readJudge } from '../core/prompts.js';
 import { aiReady, askFor, explainAi } from '../ai.js';
 import { isWord } from '../data.js';
@@ -63,6 +63,10 @@ const hugged = (parts, gap, a) => parts.map((p, i) => {
   return clued(p.slice(from, p.length - to), a);
 });
 
+/** An option in English. A part of it that takes no word says so in Portuguese. */
+const optionText = o => shownOption(o).split(NOTHING).flatMap((p, i) => [i > 0 && nothing(), p]);
+const nothing = () => h('span', { class: 'clue', lang: 'pt-BR' }, NOTHING);
+
 let noted = 0;
 /** Each control: {el, read(), focus(), paint(attempt), lock()} */
 const CONTROL = {
@@ -103,12 +107,12 @@ const CONTROL = {
   },
   pick(a, check) {
     const { q, ctx } = a, pt = a.stemLang === 'pt';
-    const [before, after] = q.stem.split('__');
-    const blank = h('span', { class: 'blank', role: 'img', 'aria-label': 'lacuna' });
+    const pieces = q.stem.split('__'), n = pieces.length - 1;
+    const blanks = Array.from({ length: n }, (_, i) => h('span', { class: 'blank', role: 'img', 'aria-label': n > 1 ? `lacuna ${i + 1} de ${n}` : 'lacuna' }));
     let stem = clued(q.stem, a);
-    if (after !== undefined) stem = [clued(before, a), blank, clued(after, a)];
+    if (n) stem = pieces.flatMap((p, i) => [i > 0 && blanks[i - 1], clued(p, a)]);
     else if (ctx.target && q.stem.includes(ctx.target)) { const i = q.stem.indexOf(ctx.target); stem = [q.stem.slice(0, i), h('mark', {}, ctx.target), q.stem.slice(i + ctx.target.length)]; }
-    const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, q.optLang === 'pt' ? mixed(o) : o))]);
+    const options = optionsOf(a).map(o => [o, h('button', { type: 'button', class: `option ${q.optLang === 'pt' ? 'pt' : ''}`.trim(), lang: q.optLang === 'pt' ? 'pt-BR' : 'en', on: { click: () => check(o) } }, h('span', {}, q.optLang === 'pt' ? mixed(o) : optionText(o)))]);
     return {
       el: h('div', { class: 'act' }, h('p', { class: pt ? 'stem pt' : 'stem', lang: pt ? 'pt-BR' : 'en' }, stem), h('div', { class: 'options' }, options.map(o => o[1]))),
       auto: true,
@@ -125,7 +129,7 @@ const CONTROL = {
           b.lastChild.className === 'mark' && b.lastChild.remove();
           if (good || out || picked) b.append(h('span', { class: 'mark' }, icon(out ? 'cross' : 'check'), h('span', { class: 'visually-hidden' }, out ? 'descartada' : good ? 'certa' : 'escolhida')));
         }
-        if (over && at.mode === 'learn') { blank.textContent = q.options[0]; blank.removeAttribute('role'); blank.removeAttribute('aria-label'); }
+        if (over && at.mode === 'learn') partsOf(q.options[0], n).slice(0, n).forEach((word, i) => { blanks[i].replaceChildren(word || nothing()); blanks[i].removeAttribute('role'); blanks[i].removeAttribute('aria-label'); });
       },
       lock() {},
     };

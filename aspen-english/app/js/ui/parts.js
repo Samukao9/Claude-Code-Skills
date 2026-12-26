@@ -2,7 +2,7 @@
 import { h, icon, button, toast, copyText } from './dom.js';
 import { speak, stop, isPlaying, voiceSource, explainVoice, explainSilence, canListen, listen, explainListen, canRecord, record, playBack } from '../voice.js';
 import { annotate } from '../core/phonetics.js';
-import { lookup, ipaOf } from '../data.js';
+import { lookup, ipaOf, aloud } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
 import { rich } from '../core/rich.js';
@@ -151,17 +151,23 @@ export function formTable(head, rows, draw, headLang = null) {
   return wrap;
 }
 
+/** The other reading of a word, and when it is used. */
+export const alsoSaid = entry => entry?.other && h('p', { class: 'small muted' }, `Também /${entry.other}/, ${entry.note}.`);
+
+/** The words that carry a sound, one button for each. */
+export const soundWords = words => h('ul', { class: 'soundwords' }, words.map(w => h('li', {}, hear(aloud(w), { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`))));
+
 export function wordCard(w, { hearIt = true } = {}) {
-  const ipa = ipaOf(w.w), entry = w.w.includes(' ') ? null : lookup(w.w);
+  const entry = w.w.includes(' ') ? null : lookup(w.w, w.pos), ipa = entry?.ipa ?? ipaOf(w.w);
   const example = w.ex.replace(/[{}]/g, '');
   return h('div', { class: 'card' },
     h('div', { class: 'word' }, en(w.w, 'b'), ipa && h('span', { class: 'ipa' }, `/${ipa}/`), h('span', { class: 'muted small' }, POS[w.pos] ?? w.pos)),
     entry?.syl > 1 && h('p', { class: 'small muted' }, `${entry.syl} sílabas, a forte é a ${entry.strong}ª.`),
-    entry?.other && h('p', { class: 'small muted' }, `Também /${entry.other}/: ${entry.note}.`),
+    alsoSaid(entry),
     en(w.def, 'p'), h('p', {}, w.pt),
     en(example, 'p'),
     w.more && h('p', { class: 'small muted' }, mixed(w.more)),
-    hearIt && h('div', { class: 'row' }, hear(w.w, { label: 'Ouvir a palavra' }), hear(example, { label: 'Ouvir o exemplo' })));
+    hearIt && h('div', { class: 'row' }, hear(aloud(w.w, w.pos), { label: 'Ouvir a palavra' }), hear(example, { label: 'Ouvir o exemplo' })));
 }
 
 /** Strong words in bold, linked words joined, and the sound of each word under it. */

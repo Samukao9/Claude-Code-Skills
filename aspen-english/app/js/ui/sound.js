@@ -1,10 +1,10 @@
 // Pronunciation, shadowing, reading aloud, transcripts and short notes.
 import { h, button } from './dom.js';
-import { en, mixed, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords } from './parts.js';
+import { en, mixed, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords, alsoSaid, soundWords } from './parts.js';
 import { audioBar, readingBox } from './question.js';
 import { diffWords, tokens } from '../core/check.js';
 import { annotate, chunk, signs } from '../core/phonetics.js';
-import { lookup, ipaOf } from '../data.js';
+import { lookup, ipaOf, aloud } from '../data.js';
 import { stop, canListen, canRecord } from '../voice.js';
 
 /** The learner decides how it went. The app never grades an accent. */
@@ -33,16 +33,17 @@ function speakAndCheck(target) {
   const look = () => { note.hidden = canListen() || canRecord(); };
   const mic = micButton({ label: 'Falar e ver o que ele entendeu', onText() {}, onEnd: (heard, code) => { look(); if (!code) out.replaceChildren(heardAs(target, heard)); } });
   look();
-  return [h('div', { class: 'row' }, mic, compare(target, { onRefused: look })), note, out];
+  return [h('div', { class: 'row' }, mic, compare(aloud(target), { onRefused: look })), note, out];
 }
 
 export function say(a, env) {
-  const entry = a.single ? lookup(a.text) : null;
+  const entry = a.single ? lookup(a.text) : null, said = aloud(a.text);
   return h('div', { class: 'act' },
     a.single ? h('div', { class: 'word' }, en(a.text, 'p', 'stem'), h('span', { class: 'ipa' }, `/${ipaOf(a.text)}/`)) : sounded(a.text),
     entry?.syl > 1 && h('p', { class: 'muted' }, `${entry.syl} sílabas, a forte é a ${entry.strong}ª.`),
+    alsoSaid(entry),
     !a.single && speechNotes(a.text),
-    noVoice() ? silent('Use a transcrição fonética como guia.') : h('div', { class: 'row' }, hear(a.text, { kind: 'main' }), hearSlow(a.text)),
+    noVoice() ? silent('Use a transcrição fonética como guia.') : h('div', { class: 'row' }, hear(said, { kind: 'main' }), hearSlow(said)),
     speakAndCheck(a.text), selfMark(env));
 }
 
@@ -105,5 +106,5 @@ export function info(a, env) {
   return h('div', { class: 'act' },
     h('div', { class: 'idea' }, h('p', { class: 'stem' }, h('span', { class: 'ipa' }, signs(s.ipa))), h('p', {}, mixed(s.mouth))),
     h('p', {}, h('strong', {}, 'O tropeço comum: '), mixed(s.trap)),
-    h('ul', { class: 'soundwords' }, s.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))));
+    soundWords(s.words));
 }

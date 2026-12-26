@@ -106,17 +106,38 @@ export function weakForms(words, pauses) {
 }
 
 const VERB_AFTER = set("i you we they to will would can could should must may might don't didn't doesn't won't can't i'll you'll we'll they'll let's please");
-const NOUN_AFTER = set('a an the no any some much my your his her its our their this that of in');
+const NOUN_AFTER = set('a an the no any some much my your his her its our their this that of in into with without for from');
+/** What says how a thing is: "it was close", "so close", "a live show". */
+const STATE_AFTER = set('am is are was were be been being so too very how really pretty quite get gets got come comes came stay stand sit live a an some any');
+const HAPPENED = set('yesterday last ago');
 
 /** The other reading of a word that has two, when its place asks for it: "it was read", "no use", "they refund it". */
 export function otherReading(words, i, pauses) {
   const low = k => words[k]?.low ?? '', x = words[i], a = i > 0 && !pauses(i - 1) ? low(i - 1) : '';
   if (low(i + 1) === 'to' && !pauses(i)) {
+    if (x.low === 'use' && (words.length === 2 || /^did(?:n't)?$/.test(a) || /^did(?:n't)?$/.test(low(i - 2)))) return 'jus';
     if (x.low === 'used') return BE.has(a) && a !== 'am' && !/ing$/.test(low(i + 2)) && VERBS.has(low(i + 2)) ? '' : 'just';
     if (x.low === 'supposed') return 'səˈpoʊst';
   }
   const { other, note = '' } = x.entry ?? {};
   if (!other) return '';
-  if (x.low === 'read') { let k = i - 1; while (BETWEEN.test(low(k)) && !pauses(k)) k--; return /^(?:have|has|had|was|were|been|be|is|are|.+'ve)$/.test(low(k)) && !pauses(k) ? other : ''; }
-  return (note.startsWith('verbo') && VERB_AFTER.has(a)) || (note.startsWith('substantivo') && NOUN_AFTER.has(a)) ? other : '';
+  if (x.low === 'read') return isPast(words, i, pauses) ? other : '';
+  const state = STATE_AFTER.has(a) || /'(?:s|re|m)$/.test(a) || (x.low === 'close' && !pauses(i) && /^(?:to|by|call|friends?)$/.test(low(i + 1))) || (x.low === 'live' && low(i + 1) === 'music');
+  return (note.startsWith('verbo') && VERB_AFTER.has(a)) || (note.startsWith('substantivo') && NOUN_AFTER.has(a)) || (note.startsWith('adjetivo') && state) ? other : '';
+}
+
+/** Whether "read" is the past, which is written like the present. "She read it": the present would have an -s. */
+function isPast(words, i, pauses) {
+  const low = k => words[k]?.low ?? '';
+  let k = i - 1;
+  while (BETWEEN.test(low(k)) && !pauses(k)) k--;
+  if (k < 0 || pauses(k)) return false;
+  if (/^(?:have|has|had|was|were|been|be|is|are|.+'ve)$/.test(low(k))) return true;
+  if (LEADS.has(low(k)) || !PRONOUN.has(low(k)) || (HELPER.has(low(k - 1)) && !pauses(k - 1))) return false;
+  if (/^(?:he|she|it)$/.test(low(k))) return true;
+  const ends = j => /[.?!]/.test(words[j]?.post ?? '.');
+  let from = i, to = i;
+  while (!ends(from - 1)) from--;
+  while (!ends(to)) to++;
+  return words.slice(from, to + 1).some(x => HAPPENED.has(x.low));
 }

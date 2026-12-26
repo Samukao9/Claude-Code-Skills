@@ -46,6 +46,14 @@ test('repeated options, British spelling, unknown sounds and stray marks are rep
   assert.match(problems(u => { u.test.qs[0] = { k: 'gap', stem: ['My phone __ old, but the photos ', ['are'], ' good.'] }; }), /stray blank/);
 });
 
+test('a choice with two blanks needs two parts in each option', () => {
+  const two = options => problems(u => { u.test.qs[0] = { k: 'pick', stem: 'I need __ information and __ map.', options }; });
+  assert.match(two(['some, a', 'some']), /"some" does not fill the 2 blanks/);
+  assert.match(two(['some ... a', 'an, a']), /does not fill the 2 blanks/);
+  assert.doesNotMatch(two(['some, a', '-, a']), /blanks/);
+  assert.match(problems(u => { u.test.qs[0] = { k: 'pick', stem: 'I like __ music.', options: ['no article', 'the'] }; }), /write "-" for a blank that takes no word/);
+});
+
 test('an idea or a question that the unit has twice is reported', () => {
   assert.match(problems(u => { u.teach.push(structuredClone(u.teach[0])); }), /teach 1 and \d+: same idea/);
   assert.match(problems(u => { u.teach[1].qs.push(structuredClone(u.teach[0].qs[0])); }), /teach \d+: the unit already asks/);

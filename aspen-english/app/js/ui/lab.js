@@ -1,6 +1,6 @@
 // Three workbenches of the guide: tenses, irregular verbs and sounds.
 import { h, icon, button, slideTo } from './dom.js';
-import { en, mixed, hear, hearRow, noVoice } from './parts.js';
+import { en, mixed, hear, hearRow, noVoice, soundWords } from './parts.js';
 import { page, part, later, reach, choice, fold, families } from './page.js';
 import { timeline } from './timeline.js';
 import { s } from './art.js';
@@ -10,7 +10,7 @@ import { verbDrill, tenseDrill, soundDrill } from '../core/drills.js';
 import { plain } from '../core/find.js';
 import { signs } from '../core/phonetics.js';
 import { capital, unmarked } from '../core/markup.js';
-import { loadGuide, ipaOf, isWord, lookup } from '../data.js';
+import { loadGuide, ipaOf, isWord, lookup, aloud } from '../data.js';
 
 const HOME = ['#guia', 'Guia'];
 const irregularOf = groups => Object.fromEntries(groups.flatMap(g => g.verbs.map(v => [v.b, [v.p, v.pp]])));
@@ -98,7 +98,7 @@ export function soundsPart(app, actions, [id]) {
     for (const x of document.querySelectorAll('.sound-btn')) x.setAttribute('aria-pressed', 'false');
     b.setAttribute('aria-pressed', 'true');
     const near = list.filter(x => x.ipa.split(' ').includes(symbol));
-    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, how), h('div', { class: 'row' }, !noVoice() && hear(word, { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, mixed(x.name))))].filter(Boolean));
+    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, how), h('div', { class: 'row' }, !noVoice() && hear(aloud(word), { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, mixed(x.name))))].filter(Boolean));
   };
   const touch = (v, style, ...kids) => { const b = h('button', { type: 'button', class: 'sound-btn', style, 'aria-pressed': 'false', on: { click: () => { tell(v, b); if (!noVoice()) told.querySelector('.btn')?.click(); } } }, h('span', { class: 'ipa' }, v[0]), h('span', { class: 'en small', lang: 'en' }, v[1]), kids); return b; };
   const pc = x => `${(x * 100).toFixed(1)}%`;
@@ -107,7 +107,7 @@ export function soundsPart(app, actions, [id]) {
     VOWELS.map(v => touch(v, `left:${pc(v[2])};top:${pc(v[3])}`)));
   const pairs = (name, some) => actions.practise(name, round => soundDrill(some, round));
   tell(VOWELS[1], chart.querySelectorAll('.sound-btn')[1]);
-  const card = x => fold([h('span', { class: 'ipa' }, signs(x.ipa)), ` ${x.name}`], '', () => [h('p', {}, mixed(x.mouth)), h('p', {}, h('strong', {}, 'O tropeço comum: '), mixed(x.trap)), h('ul', { class: 'soundwords' }, x.words.map(w => h('li', {}, hear(w, { label: w }), h('span', { class: 'ipa' }, ipaOf(w) && `/${ipaOf(w)}/`)))), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
+  const card = x => fold([h('span', { class: 'ipa' }, signs(x.ipa)), ` ${x.name}`], '', () => [h('p', {}, mixed(x.mouth)), h('p', {}, h('strong', {}, 'O tropeço comum: '), mixed(x.trap)), soundWords(x.words), h('p', { class: 'ex' }, hearRow(x.line), en(x.line)), x.pairs && h('div', { class: 'row' }, button('Qual das duas você ouviu?', { icon: 'ear', on: () => pairs(x.name, [x]) }))], { open: x.id === id, id: `som-${x.id}` });
   if (id) setTimeout(() => reach(document.getElementById(`som-${id}`)), 60);
   return page({ title: 'Sons', lead: 'O português tem sete vogais. O inglês americano usa treze no mesmo espaço da boca.', back: HOME, seed: 91 },
     part('Vogais', h('p', { class: 'measure' }, mixed('O desenho é a sua boca vista de lado: à esquerda, os dentes; em cima, a boca quase fechada. As manchas são as vogais do português. Quando duas vogais do inglês caem na mesma mancha, o ouvido brasileiro junta as duas, e é por isso que *ship* e *sheep* parecem iguais. Toque em uma para ouvir.')), h('div', { class: 'vowel-bench' }, chart, told),

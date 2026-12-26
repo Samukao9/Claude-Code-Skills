@@ -580,6 +580,34 @@ async function run() {
       await page.keyboard.press('Escape');
       assert.deepEqual(await page.evaluate(() => window.__left), [false, false, true]);
     },
+    async 'a word with two readings shows the one of its class, and the voice says it in company'() {
+      const page = await screen({ claude: { voice: { said: [] } } });
+      await page.go('guia');
+      const seen = async q => {
+        await page.getByRole('button', { name: 'Buscar no curso' }).click();
+        await page.locator('.dialog input').fill(q);
+        await page.locator('.dialog .found button', { has: page.locator('.what .en', { hasText: new RegExp(`^${q}$`) }) }).first().click();
+        const card = page.locator('.dialog', { hasText: 'Palavra do curso' }).locator('.card');
+        await card.getByRole('button', { name: 'Ouvir a palavra' }).click();
+        const out = [await card.locator('.ipa').first().innerText(), await card.locator('.muted').filter({ hasText: 'Também' }).innerText(), await page.evaluate(() => window.__voice.said.at(-1))];
+        await page.keyboard.press('Escape');
+        return out;
+      };
+      assert.deepEqual(await seen('excuse'), ['/ɪkˈskjus/', 'Também /ɪkˈskjuz/, verbo: desculpar.', 'the excuse']);
+      assert.deepEqual(await seen('tear'), ['/tɪr/', 'Também /tɛr/, verbo: rasgar.', 'the tear']);
+      assert.deepEqual(await seen('increase'), ['/ɪnˈkris/', 'Também /ˈɪnˌkris/, substantivo: aumento.', 'to increase']);
+      // A touch on the word inside a text has no class to go by, so it says when each one is used.
+      await page.evaluate(async () => { const { showWord } = await import('/js/ui/word.js'); showWord('use', { pageX: 200, pageY: 200 }, 'It is no use.', { helpers: [], onKeep() {}, onAsk() {} }); });
+      assert.match(await page.locator('.lookup').innerText(), /\/juz\/[\s\S]*verbo: usar[\s\S]*Também \/jus\/, substantivo: "no use"\./);
+      await page.locator('.lookup').getByRole('button', { name: 'Ouvir' }).click();
+      assert.equal(await page.evaluate(() => window.__voice.said.at(-1)), 'to use');
+      // The words of a sound show and say the same thing.
+      await page.go('guia/sons/shifting-stress');
+      const row = page.locator('#som-shifting-stress .soundwords li').nth(1);
+      assert.match(await row.innerText(), /to record\s*\/tu rɪˈkɔrd\//);
+      await row.getByRole('button').click();
+      assert.equal(await page.evaluate(() => window.__voice.said.at(-1)), 'to record');
+    },
     async 'a damaged document in the database does not keep the app from opening'() {
       const page = await screen({ claude: { docs: { main: { json: '{"errors":5,"pos":7}' } } } });
       await page.go('aula');
@@ -1415,6 +1443,22 @@ async function run() {
       for (let i = 0; i < 6 && !await page.locator('.stage .foot .btn.main:visible').count(); i++) { await page.evaluate(() => [...document.querySelectorAll('.stage button')].find(x => /^(Conferir|Ver a resposta)/.test(x.textContent.trim()) && x.offsetParent)?.click()); await page.waitForTimeout(80); }
       await seen('Continuar');
     },
+    async 'a sentence with two blanks is shown whole, each blank gets its word, and one of them can take no word'() {
+      const page = await screen({ storage: await here({ clock: 1, pos: { unit: 'k009', step: 'grammar', i: 0 } }) });
+      await page.go('aula');
+      const stem = async () => (await page.locator('.stage .stem').first().innerText()).replace(/\s+/g, ' ').trim();
+      await skipTo(page, () => /cow in/.test(document.querySelector('.stage .stem')?.textContent ?? ''));
+      assert.equal(await stem(), "There's cow in elevator. Yes, our elevator.");
+      assert.deepEqual(await page.locator('.stage .blank').evaluateAll(all => all.map(x => x.getAttribute('aria-label'))), ['lacuna 1 de 2', 'lacuna 2 de 2']);
+      await answer(page, await current(page));
+      assert.equal(await stem(), "There's a cow in the elevator. Yes, our elevator.");
+      await skipTo(page, () => /are patient/.test(document.querySelector('.stage .stem')?.textContent ?? ''));
+      assert.deepEqual((await page.locator('.stage .option').allInnerTexts()).map(x => x.trim()).sort(), ['(nada), (nada)', 'A, the', 'The, the']);
+      await answer(page, await current(page));
+      assert.equal(await stem(), '(nada) cows are patient, but (nada) patience has limits.');
+      assert.equal(await page.locator('.stage .blank [lang="pt-BR"]').count(), 2, 'the sign is in Portuguese, inside an English sentence');
+    },
+
     async 'a gap left empty is asked for by number, a hint still comes after that, and a test gives nothing away'() {
       const gapped = () => document.querySelectorAll('.stage .gap').length > 1;
       const page = await screen({ storage: await here({ pos: { unit: 'g002', step: 'grammar', i: 0 } }) });
@@ -1554,7 +1598,7 @@ async function run() {
       await pieces('the bench', 'precisa de um ajudante para se apoiar', ['not', 'does', '-s', 'works', 'work']);
       await pieces('a sign of the bench', 'Com to', ['to']);
       await page.go('guia/verbos');
-      await pieces('a family of verbs', 'O verbo já terminava em', ['t', 'd', 't', 'd', 'I put it here yesterday']);
+      await pieces('a family of verbs', 'O verbo já terminava em', ['t', 'd', 't', 'd', 'let', 'burst', 'I put it here yesterday']);
       await page.go('guia/tempos/present-perfect');
       await pieces('a tense', 'quer dizer "ter"', ['Have', 'I have finished', 'have']);
       await page.go('guia/sons/th-voiced');

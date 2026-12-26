@@ -18,6 +18,18 @@ export const bare = s => s.replace(/\{([^}|]+)(?:\|[^}]*)?\}/g, '$1');
 /** Without what is in parentheses, which is a clue for the gap and not a part of the sentence: "Come with {me} (I)." -> "Come with {me}." */
 export const unclued = s => s.replace(/\s*\([^()]*\)/g, '').trim();
 
+/** What goes in each blank of a choice: one part for each, "a, the". A blank that takes no word is written "-", and here it is ''. */
+export const partsOf = (option, blanks) => (blanks > 1 ? option.split(', ') : [option]).map(p => (p === '-' ? '' : p));
+/** The sentence of a choice with its blanks filled, the way it is said. */
+export function filled(stem, option) {
+  const pieces = stem.split('__'), parts = partsOf(option, pieces.length - 1);
+  const s = pieces.reduce((done, p, i) => (parts[i - 1] ? done + parts[i - 1] : done.trimEnd()) + p).trim();
+  return stem.startsWith('__') ? capital(s) : s;
+}
+export const NOTHING = '(nada)';
+/** An option the way the learner reads it. */
+export const shownOption = o => o.split(', ').map(p => (p === '-' ? NOTHING : p)).join(', ');
+
 /** The clues apart from the sentence: " (wait / not) for me." -> [" ", ["wait / not"], " for me."] */
 export const cluesIn = s => s.split(/\(([^()]*)\)/).map((p, i) => (i % 2 ? [p] : p)).filter(p => p !== '');
 /** The language of a clue: a list can say that its clues are in Portuguese, and a choice between English words stays in English. */

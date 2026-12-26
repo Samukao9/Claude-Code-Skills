@@ -84,6 +84,9 @@ export function questionProblems(q) {
   if (q.k === 'pick') {
     if (q.options.length < 2) out.push('a choice needs two options');
     if (new Set(q.options.map(o => o.toLowerCase())).size < q.options.length) out.push(`repeated option in "${q.stem}"`);
+    const blanks = q.stem.split('__').length - 1;
+    if (blanks > 1) q.options.filter(o => o.split(', ').length !== blanks).forEach(o => out.push(`"${o}" does not fill the ${blanks} blanks of "${q.stem}"`));
+    if (blanks && q.options.some(o => /\bno (?:article|word|preposition)\b|\(nothing\)/i.test(o))) out.push(`write "-" for a blank that takes no word, in "${q.stem}"`);
   } else if (q.k === 'full' && q.lang !== 'pt' && checkAnswer(q.stem, q.answers).verdict === 'right') out.push(`answer is the same as the prompt: "${q.stem}"`);
   else if (q.k === 'order') {
     const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');

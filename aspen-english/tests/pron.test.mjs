@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pronounce, tidy, oneStress, parsePronunciation, parseSounds, unheard, alike } from '../tools/pron.mjs';
+import { pronounce, tidy, oneStress, parsePronunciation, parseJoins, joined, unsettled, parseSounds, unheard, alike } from '../tools/pron.mjs';
 
 const dict = { boot: 'B UW1 T', watch: 'W AA1 CH', rent: 'R EH1 N T', snow: 'S N OW1', pants: 'P AE1 N T S', board: 'B AO1 R D', live: 'L AY1 V', call: 'K AO1 L', walk: 'W AO1 K', make: 'M EY1 K', stop: 'S T AA1 P', happy: 'HH AE1 P IY0', slow: 'S L OW1' };
 
@@ -42,11 +42,19 @@ test('reads the override file', () => {
   });
 });
 
+test('a card whose class none of the two readings explains stops the build', () => {
+  const excuse = ['A', 'B', 'substantivo: desculpa', 'verbo: desculpar'], upset = ['A', 'B', 'substantivo: surpresa', 'verbo e adjetivo: chatear'], data = ['A', 'B', 'as duas são comuns'];
+  assert.deepEqual(['noun', 'verb', 'adjective', 'phrase'].map(p => unsettled(excuse, p)), [false, false, true, false]);
+  assert.equal(unsettled(upset, 'adjective'), false);
+  assert.equal(unsettled(data, 'noun'), false);
+  assert.equal(unsettled('B UW1 T', 'noun'), false);
+});
+
 test('one line settles a word and its regular forms', () => {
-  assert.deepEqual(parsePronunciation('skier, skiers | S K IY1 ER0\ndecide, decided, deciding | D IH0 S AY1 D\nrecord, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar\n'), {
+  assert.deepEqual(parsePronunciation('skier, skiers | S K IY1 ER0\ndecide, decided, deciding | D IH0 S AY1 D\nrecord, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar | substantivo: disco\n'), {
     skier: { arpa: 'S K IY1 ER0' }, skiers: { arpa: 'S K IY1 ER0 Z' },
     decide: { arpa: 'D IH0 S AY1 D' }, decided: { arpa: 'D IH0 S AY1 D IH0 D' }, deciding: { arpa: 'D IH0 S AY1 D IH0 NG' },
-    record: { arpa: 'R EH1 K ER0 D', other: 'R IH0 K AO1 R D', note: 'verbo: gravar' }, records: { arpa: 'R EH1 K ER0 D Z', other: 'R IH0 K AO1 R D Z', note: 'verbo: gravar' },
+    record: { arpa: 'R EH1 K ER0 D', other: 'R IH0 K AO1 R D', note: 'verbo: gravar', own: 'substantivo: disco' }, records: { arpa: 'R EH1 K ER0 D Z', other: 'R IH0 K AO1 R D Z', note: 'verbo: gravar', own: 'substantivo: disco' },
   });
   assert.throws(() => parsePronunciation('skier, houses | S K IY1 ER0\n'), /houses/);
 });
@@ -78,12 +86,49 @@ test('the dictionary writes the same sound in several ways, and the learner read
   assert.equal(tidy('retired', 'R IH0 T AY1 R D'), 'R IH0 T AY1 ER0 D');
   assert.equal(tidy('hourly', 'AW1 R L IY0'), 'AW1 ER0 L IY0');
   same('tiring', 'T AY1 R IH0 NG');
+  // The endings that the lesson on sounds teaches: -ed and -es with their own syllable, and the weak -age and -ness.
+  assert.equal(tidy('needed', 'N IY1 D AH0 D'), 'N IY1 D IH0 D');
+  same('hundred', 'HH AH1 N D R AH0 D');
+  assert.equal(tidy('watches', 'W AA1 CH AH0 Z'), 'W AA1 CH IH0 Z');
+  same('sofas', 'S OW1 F AH0 Z');
+  assert.equal(tidy('message', 'M EH1 S AH0 JH'), 'M EH1 S IH0 JH');
+  assert.equal(tidy('managers', 'M AE1 N AH0 JH ER0 Z'), 'M AE1 N IH0 JH ER0 Z');
+  same('teenager', 'T IY1 N EY2 JH ER0');
+  assert.equal(tidy('longest', 'L AO1 NG G AH0 S T'), 'L AO1 NG G IH0 S T');
+  same('forest', 'F AO1 R AH0 S T');
+  assert.equal(tidy('tiredness', 'T AY1 ER0 D N IH0 S'), 'T AY1 ER0 D N AH0 S');
+  assert.equal(tidy('refuse', 'R AH0 F Y UW1 Z'), 'R IH0 F Y UW1 Z');
+  assert.equal(tidy('prescription', 'P R AH0 S K R IH1 P SH AH0 N'), 'P R IH0 S K R IH1 P SH AH0 N');
   assert.equal(tidy('casual', 'K AE1 ZH AH0 W AH0 L'), 'K AE1 ZH UW0 AH0 L');
   same('runaway', 'R AH1 N AH0 W EY2');
   same('iowa', 'AY1 AH0 W AH0');
   assert.equal(tidy('carry', 'K AE1 R IY0'), 'K EH1 R IY0');
   assert.equal(pronounce('unhappy', { unhappy: 'AH0 N HH AE1 P IY0' }, {}), 'AH2 N HH AE1 P IY0');
   assert.equal(pronounce('until', {}, { until: { arpa: 'AH0 N T IH1 L' } }), 'AH0 N T IH1 L');
+});
+
+test('a regular form says its word the way the word is said alone', () => {
+  const book = { jacket: 'JH AE1 K AH0 T', jackets: 'JH AE1 K IH0 T S', office: 'AO1 F IH0 S', offices: 'AO1 F AH0 S AH0 Z', officer: 'AO1 F AH0 S ER0', officers: 'AO1 F AH0 S ER0 Z', microphone: 'M AY1 K R AH0 F OW2 N', microphones: 'M AY1 K R OW0 F OW2 N Z', big: 'B IH1 G', biggest: 'B IH1 G AH0 S T', house: 'HH AW1 S', houses: 'HH AW1 Z IH0 Z', hat: 'HH AE1 T', hated: 'HH EY1 T AH0 D', long: 'L AO1 NG', longer: 'L AO1 NG G ER0' };
+  const says = w => pronounce(w, book, {});
+  assert.equal(says('jackets'), 'JH AE1 K AH0 T S');
+  assert.equal(says('offices'), 'AO1 F IH0 S IH0 Z');
+  assert.equal(says('biggest'), 'B IH1 G IH0 S T');
+  assert.deepEqual([says('officer'), says('officers')], ['AO1 F IH0 S ER0', 'AO1 F IH0 S ER0 Z']);
+  assert.equal(says('microphones'), 'M AY1 K R AH0 F OW2 N Z');
+  // Another sound is another word, or a form with a sound of its own.
+  assert.equal(says('houses'), 'HH AW1 Z IH0 Z');
+  assert.equal(says('hated'), 'HH EY1 T IH0 D');
+  assert.equal(says('longer'), 'L AO1 NG G ER0');
+});
+
+test('the course says where a word made of two is joined', () => {
+  const joins = parseJoins('// note\nbuffet | B AH0 F EY1\n+ week|end, week|ends\n+ head|ache\n');
+  assert.deepEqual(joins, { weekend: 'week', weekends: 'week', headache: 'head' });
+  assert.deepEqual(Object.keys(parsePronunciation('buffet | B AH0 F EY1\n+ week|end\n')), ['buffet']);
+  const say = { week: 'W IY1 K', head: 'HH EH1 D' };
+  assert.equal(joined('weekend', 'W IY1 K EH2 N D', joins, w => say[w]), 'W IY1 K . EH2 N D');
+  assert.equal(joined('window', 'W IH1 N D OW0', joins, w => say[w]), 'W IH1 N D OW0');
+  assert.throws(() => joined('headache', 'HH AE1 D EY2 K', joins, w => say[w]), /headache/);
 });
 
 test('reads the sound library', () => {

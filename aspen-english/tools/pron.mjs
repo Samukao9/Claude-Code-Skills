@@ -1,5 +1,5 @@
 // Pronunciations for the build: course overrides, then CMUdict, then regular endings and compounds.
-import { toEntry } from '../app/js/core/phonetics.js';
+import { toEntry, CLASS } from '../app/js/core/phonetics.js';
 
 const VOICELESS = new Set(['P', 'T', 'K', 'F', 'TH']);
 const HISSING = new Set(['S', 'Z', 'SH', 'ZH', 'CH', 'JH']);
@@ -23,20 +23,31 @@ const HABITS = [
   ['IY2(?=(?: [ZD])?$)', 'IY0', /(?:y|y'|ie|ied|ies)(?:'?s'?)?$/], ['OW2(?=(?: [ZD])?$)', 'OW0', /(?:o|ow|owed)(?:e?'?s)?$/],
   ['D IY0(?=(?: Z)?$)', 'D EY2', /day(?:'?s)?$/], ['(A[YW]\\d) R(?! [A-Z]{2}\\d)', '$1 ER0'],
   ['AH0 W(?= (?:AH0|EH2) )', 'UW0', /u[aei]/], [`AE([12]) R${VOWEL_NEXT}`, 'EH$1 R'],
+  ['(?<=[TD] )AH0 D$', 'IH0 D', /ed$/], ['(?<=(?:[SZ]|SH|ZH|CH|JH) )AH0 Z$', 'IH0 Z', /s'?$/], ['N IH0 S$', 'N AH0 S', /ness$/], ['AH0 S T$', 'IH0 S T', /(?:ng|[bpgdt]l)est$/],
+  ['AH0 JH', 'IH0 JH', /[aei]d?g(?:e|er|es|ed|ing)(?:'?s'?)?$/], ['^(P R|R|D|B) AH0 (?![LR] )', '$1 IH0 ', /^(?:pre|re|de|be)/],
 ].map(([from, to, words]) => [new RegExp(from), to, words]);
 
 /** One way of writing for each sound of a reading that comes from the dictionary. What the course settles by hand stays as it is. */
 export const tidy = (word, arpa) => HABITS.reduce((a, [from, to, words]) => (!words || words.test(word) ? a.replace(from, to) : a), arpa);
 
+/** Two readings of the same sounds, written with different signs where the voice is weak. */
+const sameSounds = (a, b) => { const [x, y] = [a, b].map(s => s.replace(/2/g, '0').replace(/(?:AH|IH|EH|UH|UW|OW)0/g, '@')); return x === y; };
+
+/** What a regular form would be, from each word that it can come from. */
+const grown = (word, known) => ENDINGS.flatMap(([ending, build]) => {
+  const stem = ending.test(word) ? word.replace(ending, '') : '';
+  return stem.length > 1 ? bases(stem).map(known).filter(Boolean).map(build) : [];
+});
+
+/** The course first, then the dictionary. A regular form follows its word: "jackets" and "jacket" do not change their vowels. */
 export function pronounce(word, dict, overrides) {
-  const known = w => overrides[w]?.arpa ?? (dict[w] && tidy(w, dict[w]));
+  const known = w => {
+    const alone = overrides[w]?.arpa ?? (dict[w] && tidy(w, dict[w]));
+    return !alone || overrides[w] ? alone : grown(w, known).find(f => sameSounds(f, alone)) ?? alone;
+  };
   if (known(word)) return known(word);
-  for (const [ending, build] of ENDINGS) {
-    if (!ending.test(word)) continue;
-    const stem = word.replace(ending, '');
-    const base = stem.length > 1 && bases(stem).map(known).find(Boolean);
-    if (base) return build(base);
-  }
+  const [form] = grown(word, known);
+  if (form) return form;
   for (const [prefix, sound] of PREFIXES) if (prefix.test(word) && known(word.replace(prefix, ''))) return `${sound} ${known(word.replace(prefix, ''))}`;
   for (let i = 3; i <= word.length - 3; i++) {
     const a = known(word.slice(0, i)), b = known(word.slice(i));
@@ -50,17 +61,31 @@ export const oneStress = arpa => (arpa.match(/1/g) ?? []).length <= 1;
 
 const lines = text => text.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('//'));
 
-/** "record, records | first reading | other reading | when": the forms after the first word take their endings from it. */
+/** "+ week|end, head|ache": words made of two, by the first of them. */
+export const parseJoins = text => Object.fromEntries(lines(text).filter(l => l.startsWith('+ ')).flatMap(l => l.slice(2).split(',').map(w => { const [a, b] = w.trim().split('|'); return [a + b, a]; })));
+
+/** The reading of a word made of two, with a point where the second one begins. @param {(word: string) => string} say */
+export function joined(word, arpa, joins, say) {
+  if (!joins[word]) return arpa;
+  const plain = a => a.replace(/\d/g, ''), first = say(joins[word]), all = arpa.split(' '), n = first.split(' ').length;
+  if (plain(all.slice(0, n).join(' ')) !== plain(first)) throw new Error(`pronunciation.txt: "${word}" does not begin like "${joins[word]}"`);
+  return [...all.slice(0, n), '.', ...all.slice(n)].join(' ');
+}
+
+/** Two readings that the class of the word tells apart, and none of them said to be the one of this class. */
+export const unsettled = (raw, pos) => Array.isArray(raw) && !!CLASS[pos] && Object.values(CLASS).some(c => raw.slice(2).join(' ').includes(c)) && !raw.slice(2).join(' ').includes(CLASS[pos]);
+
+/** "record, records | first reading | other reading | when the other | when the first": the forms after the first word take their endings from it. */
 export function parsePronunciation(text) {
-  return Object.fromEntries(lines(text).flatMap(l => {
-    const [words, arpa, other, note] = l.split('|').map(s => s.trim());
+  return Object.fromEntries(lines(text).filter(l => !l.startsWith('+ ')).flatMap(l => {
+    const [words, arpa, other, note, own] = l.split('|').map(s => s.trim());
     const [word, ...forms] = words.split(',').map(s => s.trim());
     const of = (form, reading) => {
       const said = pronounce(form, {}, { [word]: { arpa: reading } });
       if (!said) throw new Error(`pronunciation.txt: "${form}" is not a regular form of "${word}"`);
       return said;
     };
-    const entry = (a, o) => ({ arpa: a, ...(o && { other: o }), ...(note && { note }) });
+    const entry = (a, o) => ({ arpa: a, ...(o && { other: o }), ...(note && { note }), ...(own && { own }) });
     return [[word, entry(arpa, other)], ...forms.map(f => [f, entry(of(f, arpa), other && of(f, other))])];
   }));
 }

@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { parseUnits } from '../tools/parse.mjs';
 import { STEPS } from '../app/js/core/plan.js';
 import { setApart } from '../tools/tongue.mjs';
-import { unclued, cluesIn, tongueOf } from '../app/js/core/markup.js';
+import { unclued, cluesIn, tongueOf, filled, partsOf, shownOption } from '../app/js/core/markup.js';
 import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
 const { units } = parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8'));
@@ -255,6 +255,16 @@ test('the voice reads the finished sentence, without the clue in parentheses', (
   assert.deepEqual(cluesIn(' (wait / not) for me.'), [' ', ['wait / not'], ' for me.']);
   assert.deepEqual(cluesIn('No clue.'), ['No clue.']);
   assert.deepEqual([tongueOf('na verdade', 'pt'), tongueOf('do / make', 'pt'), tongueOf('wait / not')], ['pt-BR', null, null], 'a choice between English words is in English in every list');
+});
+
+test('a choice with two blanks fills both, and a blank that takes no word stays empty', () => {
+  assert.equal(filled("There's __ cow in __ elevator. Yes, ours.", 'a, the'), "There's a cow in the elevator. Yes, ours.");
+  assert.equal(filled("I heard it on __ radio, but I didn't see it on __ TV.", 'the, -'), "I heard it on the radio, but I didn't see it on TV.");
+  assert.equal(filled('__ cows are patient, but __ patience has limits.', '-, -'), 'Cows are patient, but patience has limits.');
+  assert.equal(filled('What did you have for __ breakfast?', '-'), 'What did you have for breakfast?');
+  assert.equal(filled('"__," he said.', 'Of course, sir'), '"Of course, sir," he said.', 'with one blank the comma belongs to the answer');
+  assert.deepEqual(partsOf('the, -', 2), ['the', '']);
+  assert.deepEqual(['-', 'the, -', 'a well-known man'].map(shownOption), ['(nada)', 'the, (nada)', 'a well-known man']);
 });
 
 test('the English that the build marks only goes to places that draw it', () => {

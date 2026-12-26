@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { toEntry, annotate, chunk, signs } from '../app/js/core/phonetics.js';
+import { toEntry, readings, ipaOf, aloud, annotate, chunk, signs } from '../app/js/core/phonetics.js';
 
 test('converts ARPAbet to American IPA with the stress mark before the syllable', () => {
   assert.equal(toEntry('HH AH0 L OW1').ipa, 'həˈloʊ');
@@ -8,6 +8,29 @@ test('converts ARPAbet to American IPA with the stress mark before the syllable'
   assert.equal(toEntry('IH0 K S P IH1 R IY0 AH0 N S').ipa, 'ɪkˈspɪriəns');
   assert.equal(toEntry('IH2 N F ER0 M EY1 SH AH0 N').ipa, 'ˌɪnfɚˈmeɪʃən');
   assert.equal(toEntry('W ER1 K').ipa, 'wɝk');
+});
+
+test('the R that comes before a strong vowel begins its syllable, and the vowel before an R is written in one way', () => {
+  const ipa = a => toEntry(a).ipa;
+  assert.equal(ipa('ER0 AY1 V'), 'əˈraɪv');
+  assert.equal(ipa('JH EH1 N ER0 EY2 T'), 'ˈdʒɛnəˌreɪt');
+  assert.equal(ipa('K AE1 M ER0 AH0'), 'ˈkæmɚə');
+  assert.deepEqual([ipa('HH IY1 R'), ipa('HH IH1 R Z')], ['hɪr', 'hɪrz']);
+  assert.equal(ipa('Y UW1 R OW0'), 'ˈjʊroʊ');
+  assert.equal(ipa('R IY0 AE1 K T'), 'riˈækt');
+});
+
+test('in a word made of two, the second one keeps its beginning', () => {
+  assert.equal(toEntry('W IY1 K EH2 N D').ipa, 'ˈwiˌkɛnd');
+  assert.equal(toEntry('W IY1 K . EH2 N D').ipa, 'ˈwikˌɛnd');
+  assert.equal(toEntry('B AE1 TH . R UW2 M').ipa, 'ˈbæθˌrum');
+  assert.equal(toEntry('S T AH1 M AH0 K . EY2 K').ipa, 'ˈstʌməkˌeɪk');
+  assert.deepEqual(toEntry('W IY1 K . EH2 N D').phones, ['W', 'IY1', 'K', 'EH2', 'N', 'D']);
+  assert.deepEqual([toEntry('W IY1 K . EH2 N D').syl, toEntry('W IY1 K . EH2 N D').strong], [2, 1]);
+});
+
+test('a sound without a vowel still has its sign', () => {
+  assert.deepEqual([toEntry('SH').ipa, toEntry('V Z').ipa, toEntry('Z').ipa], ['ʃ', 'vz', 'z']);
 });
 
 test('leaves words of one syllable without a stress mark', () => {
@@ -87,9 +110,12 @@ test('sounds stand between slashes, and signs for rhythm, tone and short forms s
 const MORE = {
   ...DICT, have: 'HH AE1 V', has: 'HH AE1 Z', had: 'HH AE1 D', do: 'D UW1', does: 'D AH1 Z', that: 'DH AE1 T', some: 'S AH1 M', let: 'L EH1 T', used: 'Y UW1 Z D', supposed: 'S AH0 P OW1 Z D', are: 'AA1 R', so: 'S OW1',
   he: 'HH IY1', his: 'HH IH1 Z', her: 'HH ER1', she: 'SH IY1', they: 'DH EY1', we: 'W IY1', how: 'HH AW1', who: 'HH UW1', apple: 'AE1 P AH0 L', car: 'K AA1 R', by: 'B AY1', me: 'M IY1', them: 'DH EH1 M', will: 'W IH1 L',
-  read: ['R IY1 D', 'R EH1 D', 'passado, mesma escrita'], use: ['Y UW1 Z', 'Y UW1 S', 'substantivo: "no use"'], refund: ['R IY1 F AH2 N D', 'R IH0 F AH1 N D', 'verbo: reembolsar'],
+  read: ['R IY1 D', 'R EH1 D', 'passado, com a mesma escrita', 'verbo no presente'], use: ['Y UW1 Z', 'Y UW1 S', 'substantivo: "no use"', 'verbo: usar'], refund: ['R IY1 F AH2 N D', 'R IH0 F AH1 N D', 'verbo: reembolsar', 'substantivo: reembolso'],
+  tears: ['T EH1 R Z', 'T IH1 R Z', 'substantivo: lágrimas', 'verbo: rasga'], live: ['L IH1 V', 'L AY1 V', 'adjetivo: "live music"', 'verbo: morar'], close: ['K L OW1 Z', 'K L OW1 S', 'adjetivo: perto', 'verbo: fechar'],
+  excuse: ['IH0 K S K Y UW1 Z', 'IH0 K S K Y UW1 S', 'substantivo: desculpa', 'verbo: desculpar'], record: ['R EH1 K ER0 D', 'R IH0 K AO1 R D', 'verbo: gravar', 'substantivo: registro'], upset: ['AH2 P S EH1 T', 'AH1 P S EH2 T', 'substantivo: surpresa', 'verbo e adjetivo: chatear'],
+  data: ['D EY1 T AH0', 'D AE1 T AH0', 'as duas são comuns'], burst: 'B ER1 S T', into: 'IH1 N T UW0', call: 'K AO1 L', music: 'M Y UW1 Z IH0 K', "it's": 'IH1 T S', "we're": 'W IH1 R',
 };
-const lookMore = w => { const p = [].concat(MORE[w] ?? []); return p[0] ? { ...toEntry(p[0]), ...(p[1] && { other: toEntry(p[1]).ipa, note: p[2] }) } : null; };
+const lookMore = (w, pos) => (MORE[w] ? readings(MORE[w], pos) : null);
 /** "I >have< a car": the sound of the words between the signs, with ! when they are strong. */
 const sound = s => { const text = s.replace(/[<>]/g, ''), marks = s.split(' ').map(w => w.includes('>')); return annotate(text, lookMore).words.filter((_, i) => marks[i]).map(w => w.ipa + (w.strong ? '!' : '')).join(' '); };
 
@@ -154,6 +180,59 @@ test('a word with two readings follows its place in the sentence', () => {
   assert.equal(sound("I >use< it, but it's no >use< now."), 'juz! jus!');
   assert.equal(sound('I >used< to swim. It was >used< to leave. I am >used< to eating.'), 'just! juzd! just!');
   assert.equal(sound('You are >supposed< to leave.'), 'səˈpoʊst!');
+});
+
+test('"read" is in the past after he, she and it, and where the sentence says when', () => {
+  assert.equal(sound('She >read< it and left.'), 'rɛd!');
+  assert.equal(sound('Yesterday I >read< it to them.'), 'rɛd!');
+  assert.equal(sound('I >read< it last year.'), 'rɛd!');
+  assert.equal(sound('Does she >read< it? She can >read.<'), 'rid! rid!');
+  assert.equal(sound('I like to >read.< Yesterday I left.'), 'rid!');
+  assert.equal(sound('They want to >read< it. I had them >read< it.'), 'rid! rid!');
+});
+
+test('"close" and "live" change where they say how a thing is', () => {
+  assert.equal(sound("That was >close,< and it's >close< to the store."), 'kloʊs! kloʊs!');
+  assert.equal(sound('We >close< at six. Did he >close< it? >Close< the car.'), 'kloʊz! kloʊz! kloʊz!');
+  assert.equal(sound("We're >live< now. I like >live< music."), 'laɪv! laɪv!');
+  assert.equal(sound('The people who >live< here say they >live< well.'), 'lɪv! lɪv!');
+  assert.equal(sound('I can live >close< to them.'), 'kloʊs!');
+});
+
+test('"use to" with "did" has the S of "used to"', () => {
+  assert.equal(sound("Did you >use< to swim? I didn't >use< to."), 'jus! jus!');
+  assert.equal(sound('The car I >use< to leave is out.'), 'juz!');
+});
+
+test('a card shows the reading of its class first, and explains the other one', () => {
+  const shown = (w, pos) => { const { ipa, syl, strong, other, note } = lookMore(w, pos); return [ipa, syl, strong, other, note]; };
+  assert.deepEqual(shown('excuse', 'noun'), ['ɪkˈskjus', 2, 2, 'ɪkˈskjuz', 'verbo: desculpar']);
+  assert.deepEqual(shown('excuse', 'verb'), ['ɪkˈskjuz', 2, 2, 'ɪkˈskjus', 'substantivo: desculpa']);
+  assert.deepEqual(shown('record', 'verb'), ['rɪˈkɔrd', 2, 2, 'ˈrɛkɚd', 'substantivo: registro']);
+  assert.deepEqual(shown('upset', 'adjective'), ['ˌʌpˈsɛt', 2, 2, 'ˈʌpˌsɛt', 'substantivo: surpresa']);
+  assert.deepEqual(shown('data', 'noun'), ['ˈdeɪtə', 2, 1, 'ˈdætə', 'as duas são comuns']);
+  assert.equal(lookMore('car', 'noun').other, undefined);
+});
+
+test('an expression takes, for each word, the reading that its place asks for', () => {
+  assert.equal(ipaOf('burst into tears', lookMore), 'bɝst ˈɪntu tɪrz');
+  assert.equal(ipaOf('close call', lookMore), 'kloʊs kɔl');
+  assert.equal(ipaOf('to record', lookMore), 'tu rɪˈkɔrd');
+  assert.equal(ipaOf('the record', lookMore), 'ðə ˈrɛkɚd');
+  assert.equal(ipaOf('car-store', lookMore), 'kɑr stɔr');
+  assert.equal(ipaOf('a zzyzx', lookMore), '');
+});
+
+test('a word with two readings goes to the voice in company, and the other words go alone', () => {
+  const said = (w, pos) => aloud(w, lookMore(w, pos), pos);
+  assert.equal(said('excuse', 'noun'), 'the excuse');
+  assert.equal(said('excuse', 'verb'), 'to excuse');
+  assert.equal(said('record'), 'the record');
+  assert.equal(said('use'), 'to use');
+  assert.equal(said('upset', 'adjective'), 'upset');
+  assert.equal(said('data', 'noun'), 'data');
+  assert.equal(said('car', 'noun'), 'car');
+  assert.equal(aloud('zzyzx', null), 'zzyzx');
 });
 
 test('a title is part of the name, with no pause after it', () => {

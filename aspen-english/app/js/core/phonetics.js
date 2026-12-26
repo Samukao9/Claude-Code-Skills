@@ -24,6 +24,7 @@ function phoneToIpa(p) {
 
 function syllables(phones) {
   const nuclei = phones.flatMap((p, i) => (isVowel(p) ? [i] : []));
+  if (!nuclei.length) return [phones];
   const starts = nuclei.map((n, k) => {
     if (k === 0) return 0;
     let s = nuclei[k - 1] + 1;
@@ -35,14 +36,45 @@ function syllables(phones) {
 
 const hasFlap = phones => phones.some((p, i) => p === 'T' && i > 0 && (isVowel(phones[i - 1]) || phones[i - 1] === 'R') && /^[A-Z]+0$/.test(phones[i + 1] ?? ''));
 
-/** @returns {{phones: string[], ipa: string, syl: number, strong: number, flap?: true}} */
+/** The dictionary leans the R on the vowel before it. A learner needs it where it is said: "a-rrive". And "here" and "here's" have one vowel. */
+const heard = arpabet => arpabet.replace(/ER0(?= [A-Z]{2}[12])/g, 'AH0 R').replace(/IY1 R(?! [A-Z]{2}[12])/g, 'IH1 R').replace(/UW1 R(?! [A-Z]{2}[12])/g, 'UH1 R');
+
+/**
+ * @param {string} arpabet a point marks where the second part of a word made of two begins: "W IY1 K . EH2 N D"
+ * @returns {{phones: string[], ipa: string, syl: number, strong: number, flap?: true}}
+ */
 export function toEntry(arpabet) {
-  const phones = arpabet.trim().split(/\s+/);
-  const syl = syllables(phones);
+  const parts = heard(arpabet.trim()).split(' . ').map(p => p.split(/\s+/));
+  const phones = parts.flat(), syl = parts.flatMap(syllables);
   const stressOf = s => s.find(isVowel)?.at(-1);
   const mark = s => (syl.length < 2 ? '' : { 1: 'ˈ', 2: 'ˌ' }[stressOf(s)] ?? '');
   const strong = Math.max(syl.findIndex(s => stressOf(s) === '1'), 0) + 1;
   return { phones, ipa: syl.map(s => mark(s) + s.map(phoneToIpa).join('')).join(''), syl: syl.length, strong, ...(hasFlap(phones) && { flap: true }) };
+}
+
+/** How the notes of the dictionary of the course name the classes that change a reading. */
+export const CLASS = { noun: 'substantivo', verb: 'verbo', adjective: 'adjetivo' };
+/**
+ * The sounds of a word from its entry in the dictionary of the course: a reading, or [one, other, when the other, when the one].
+ * @param {string} [pos] the class on a card: the reading of that class comes first
+ */
+export function readings(raw, pos) {
+  if (!Array.isArray(raw)) return toEntry(raw);
+  const [one, two, when, own] = raw, turned = !!CLASS[pos] && when.startsWith(CLASS[pos]);
+  return { ...toEntry(turned ? two : one), other: toEntry(turned ? one : two).ipa, note: turned ? own : when, own: turned ? when : own };
+}
+
+/** What the voice says for a word alone. One with two readings goes in company, or the voice chooses by itself. */
+export function aloud(word, entry, pos) {
+  if (!entry?.other || !entry.own) return word;
+  const w = word.toLowerCase();
+  return { verbo: `to ${w}`, substantivo: `the ${w}` }[CLASS[pos] ?? entry.own.split(' ')[0].replace(':', '')] ?? word;
+}
+
+/** The sound of an expression, each word with the reading that its place asks for, or '' when a word is unknown. */
+export function ipaOf(text, lookup) {
+  const words = split(text.replace(/-/g, ' ')).map(x => ({ ...x, entry: lookup(x.low) }));
+  return words.every(x => x.entry) ? words.map((x, i) => otherReading(words, i, k => k === words.length - 1) || x.entry.ipa).join(' ') : '';
 }
 
 /** A sound goes between slashes. Signs for stress, tone and linking, and the written short forms, stand alone. */

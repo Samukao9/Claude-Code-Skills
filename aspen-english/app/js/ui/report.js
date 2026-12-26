@@ -6,6 +6,7 @@ import { en, mixed, verdict, fixList } from './parts.js';
 import { STEPS, stepOf } from '../core/plan.js';
 import { unitReport, mastery, pending } from '../core/progress.js';
 import { startAttempt, submit, solutionOf } from '../core/attempt.js';
+import { shownOption } from '../core/markup.js';
 import { isWord } from '../data.js';
 
 export const STATUS = { solid: ['check', 'Domino'], weak: ['again', 'Preciso reforçar'], none: ['', 'Sem avaliação'] };
@@ -26,9 +27,9 @@ const askedOf = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? '____'
 
 /** A question answered without hints, with what was right. An empty answer means "I do not know yet", and the mark 's' is the learner's own word. */
 export function answered({ act: { q, ctx, why }, answer, ok, mark }, ...more) {
-  const own = Array.isArray(answer) ? answer.join(' / ') : answer, asked = askedOf(q);
+  const shown = s => (q.k === 'pick' && s ? shownOption(s) : s), own = shown(Array.isArray(answer) ? answer.join(' / ') : answer), asked = askedOf(q);
   return h('li', {}, h('p', {}, q.instr && mixed(`${q.instr}: `), q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, mixed(ctx.pt)),
-    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', solutionOf(q)]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
+    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', shown(solutionOf(q))]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
 }
 
 const testRows = (acts, answers) => acts.filter(a => a.kind === 'question' && answers[a.id] !== undefined)

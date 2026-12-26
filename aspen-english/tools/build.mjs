@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
-import { pronounce, oneStress, parsePronunciation, parseSounds, unheard, alike } from './pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseJoins, joined, unsettled, parseSounds, unheard, alike } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
 import { pageRows, topicRows, listRows } from '../app/js/core/pages.js';
@@ -20,7 +20,7 @@ const read = f => fs.readFileSync(path.join(content, f), 'utf8');
 const RUNS = ['green', 'blue', 'black', 'double'];
 
 const errors = [], warnings = [];
-const overrides = parsePronunciation(read('pronunciation.txt'));
+const overrides = parsePronunciation(read('pronunciation.txt')), joins = parseJoins(read('pronunciation.txt'));
 const sounds = parseSounds(read('sounds.txt'));
 const pron = {};
 const say = (word, where) => {
@@ -29,9 +29,11 @@ const say = (word, where) => {
   const arpa = pronounce(w, dictionary, overrides);
   if (!arpa) { errors.push(`${where}: no pronunciation for "${w}" (add it to content/pronunciation.txt)`); pron[w] = ''; return; }
   if (!oneStress(arpa)) errors.push(`${where}: "${w}" has two main stresses in the dictionary, ${arpa} (choose one in content/pronunciation.txt)`);
-  const o = overrides[w];
-  pron[w] = o?.other ? [arpa, o.other, o.note] : arpa;
+  const o = overrides[w], whole = joined(w, arpa, joins, x => pronounce(x, dictionary, overrides));
+  pron[w] = o?.other ? [whole, o.other, ...[o.note, o.own].filter(Boolean)] : whole;
 };
+/** The first reading of a word, without the mark of where the second part of it begins. */
+const saidAs = w => [].concat(pron[w] ?? '')[0].replace(' . ', ' ');
 
 const segments = [], units = [], seen = new Map(), taught = new Map();
 for (const run of RUNS) {
@@ -49,7 +51,8 @@ for (const run of RUNS) {
       seen.set(u.id, u.at);
       errors.push(...validateUnit(u, { sounds: new Set(Object.keys(sounds)) }).map(e => `${u.at} ${e}`));
       for (const w of collectWords(u)) say(w, u.id);
-      for (const k of unheard(u.sound ?? {}, w => [].concat(pron[w] ?? '')[0])) errors.push(`${u.at} ${u.id} sound: "${k}" is not in its words nor in its line`);
+      for (const k of unheard(u.sound ?? {}, saidAs)) errors.push(`${u.at} ${u.id} sound: "${k}" is not in its words nor in its line`);
+      for (const w of u.words) if (unsettled(pron[w.w.toLowerCase()], w.pos)) errors.push(`${u.at} ${u.id}: "${w.w}" is a ${w.pos} here, and content/pronunciation.txt does not say which of its two readings that is`);
       for (const w of u.words) { if (taught.has(w.w)) warnings.push(`"${w.w}" is taught in ${taught.get(w.w)} and ${u.id}`); else taught.set(w.w, u.id); }
       units.push({ ...u, run, segment: key });
     }
@@ -57,7 +60,7 @@ for (const run of RUNS) {
 }
 for (const s of Object.values(sounds)) {
   for (const w of [...s.words, ...(s.pairs ?? []).flat(), s.line]) for (const x of w.toLowerCase().match(/[a-z']+/g)) say(x, `sound ${s.id}`);
-  for (const p of alike(s, w => [].concat(pron[w])[0])) errors.push(`sound ${s.id}: nothing to hear between "${p.join('" and "')}"`);
+  for (const p of alike(s, saidAs)) errors.push(`sound ${s.id}: nothing to hear between "${p.join('" and "')}"`);
 }
 // The guide: verbs, places, tenses, and every unit under a subject.
 const ids = units.map(u => u.id), { groups: verbs, errors: e1 } = parseVerbs(read('verbs.txt')), { places, errors: e2 } = parsePlaces(read('places.txt')), { tenses, errors: e3 } = parseTenses(read('tenses.txt'), ids), { topics, errors: e4 } = parseTopics(read('topics.txt'), ids);

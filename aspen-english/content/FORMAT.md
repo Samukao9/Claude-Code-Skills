@@ -107,7 +107,7 @@ Toda pergunta começa com `? ` e pode terminar com ` || pista || por quê`.
 | Tipo | Como escrever |
 |---|---|
 | Lacuna | `? {It's\|It is} really cold this morning.` Aceita várias lacunas. |
-| Escolha | `? These boots __ wet. :: are \| is \| am` A primeira opção é a certa; o app embaralha. |
+| Escolha | `? These boots __ wet. :: are \| is \| am` A primeira opção é a certa; o app embaralha. Com duas lacunas, cada opção traz as duas palavras separadas por vírgula e espaço: `? __ sun warms __ snow. :: the, the \| a, the \| -, a`. O hífen é a lacuna que não leva palavra nenhuma, e a página o mostra como "(nada)". |
 | Frase inteira | `? [Corrija] She have 30 years. => She's 30. \| She's 30 years old.` |
 | Tradução | `? [Diga em inglês] Ele tem 22 anos. => He's 22.` Só esta instrução aceita português antes de `=>`. |
 | Ordem | `? [Ponha em ordem] are / the boots / wet => The boots are wet.` As partes precisam formar a primeira resposta. |
@@ -247,7 +247,7 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 - Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
 - Um pedido com o relógio correndo, como `Give a two-minute speech` ou `You have ten minutes to...`. Nada no curso tem tempo marcado.
 - Asterisco sem par ou num campo que a página não desenha, como uma frase em inglês. Em `tongues.txt`, palavra repetida ou lista que não existe.
-- Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês. Uma linha resolve a palavra e as formas regulares dela (`record, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar`): as formas tiram o final da primeira.
+- Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês. Uma linha resolve a palavra e as formas regulares dela (`record, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar | substantivo: registro, recorde`): as formas tiram o final da primeira. Quem tem duas leituras diz quando se usa cada uma, e a nota começa pela classe (`verbo`, `substantivo`, `adjetivo`) quando é ela que decide: o cartão de vocabulário mostra a leitura da classe dele. `+ week|end` marca onde uma palavra composta se divide, para o sinal da sílaba forte cair no começo da segunda parte.
 - Par de `sounds.txt` que não ensina nada: as duas palavras soam iguais ou, em um som de tonicidade, têm a força na mesma sílaba.
 
 ## O que só a leitura pega
