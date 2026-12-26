@@ -90,11 +90,17 @@ async function run() {
     return page;
   };
 
-  /** A PDF with that many pages, which is how the app knows which book it is. */
-  const pdfOf = async pages => {
-    const context = await browser.newContext(), paper = await context.newPage();
-    await paper.setContent(`<style>p { break-after: page } p:last-child { break-after: auto }</style>${'<p>x</p>'.repeat(pages)}`);
-    const buffer = await paper.pdf();
+  const A4 = [595.28, 841.89], LETTER = [612, 792], PAPER = { 299: [516, 728.16], 319: A4, 387: A4, 567: [548.9, 710.9] };
+  /**
+   * A PDF with that many pages, on the paper of the book that has them: that is how the app knows which book it is.
+   * `scan(page)` puts on each page pictures that get darker from their top to their foot, and says where: [left, top, width, height] in points.
+   */
+  const pdfOf = async (pages, { paper = PAPER[pages] ?? LETTER, scan } = {}) => {
+    const context = await browser.newContext(), page = await context.newPage(), [w, h] = paper;
+    const ladder = scan && await page.evaluate(() => { const c = Object.assign(document.createElement('canvas'), { width: 20, height: 500 }), g = c.getContext('2d'); for (let y = 0; y < 500; y++) { g.fillStyle = `rgb(${[0, 0, 0].fill(250 - y / 2)})`; g.fillRect(0, y, 20, 1); } return c.toDataURL(); });
+    const inside = n => (scan ? scan(n).map(([x, y, sw, sh]) => `<img src="${ladder}" style="left:${x}pt;top:${y}pt;width:${sw}pt;height:${sh}pt">`).join('') : 'x');
+    await page.setContent(`<style>@page { size: ${w}pt ${h}pt; margin: 0 } body { margin: 0 } p { margin: 0; position: relative; overflow: hidden; height: ${h - 1}pt; break-after: page } p:last-child { break-after: auto } img { position: absolute }</style>${Array.from({ length: pages }, (_, i) => `<p>${inside(i + 1)}</p>`).join('')}`);
+    const buffer = await page.pdf({ preferCSSPageSize: true, printBackground: true });
     await context.close();
     return { name: 'book.pdf', mimeType: 'application/pdf', buffer };
   };
@@ -817,7 +823,7 @@ async function run() {
       await field.fill('por que are');
       await page.locator('.dialog .found a').first().click();
       await page.waitForSelector('.ask[open]');
-      assert.equal(await page.locator('.dialog').count(), 0);
+      assert.equal(await page.locator('dialog[open]').count(), 0);
       assert.match(await page.locator('.ask[open]').innerText(), /are/);
       await page.keyboard.press('/');
       await field.fill('went');
@@ -827,13 +833,13 @@ async function run() {
       await field.fill('zzzz');
       await page.waitForSelector('text=Nada com essas palavras');
       await page.keyboard.press('Escape');
-      assert.equal(await page.locator('.dialog').count(), 0, 'one Escape leaves the search, even with something written');
+      assert.equal(await page.locator('dialog[open]').count(), 0, 'one Escape leaves the search, even with something written');
       await page.keyboard.press('/');
       await field.fill('atrasado');
       await page.locator('.dialog .found button').first().click();
       await page.waitForSelector('.dialog .word');
       await page.keyboard.press('Escape');
-      assert.equal(await page.locator('.dialog').count(), 0);
+      assert.equal(await page.locator('dialog[open]').count(), 0);
     },
     async 'the search knows the pages, the subjects, the lists and their groups by the names a learner would type'() {
       const page = await screen({ width: 390, height: 749, touch: true });
@@ -907,7 +913,7 @@ async function run() {
       assert.equal(await page.evaluate(() => document.activeElement === document.querySelector('.dialog .found a')), true, 'Enter leaves the field for the first answer');
       await box.getByRole('button', { name: /Perguntar à Aspen/ }).click();
       await page.waitForSelector('.side .bubble:not(.me) >> text=creating something');
-      assert.equal(await page.locator('.dialog').count(), 0);
+      assert.equal(await page.locator('dialog[open]').count(), 0);
       let asked = await page.evaluate(() => JSON.stringify(window.__asked.at(-1)));
       assert.match(asked, /qual a diferença entre do e make\?/);
       assert.match(asked, /Verbos irregulares/, 'she knows the page');
@@ -1624,11 +1630,36 @@ async function run() {
     await told('Este PDF tem 1 página e não corresponde a nenhum dos livros da pista');
     await choose({ name: 'photo.pdf', mimeType: 'application/pdf', buffer: Buffer.from('not a book') });
     await told('Não consegui ler este arquivo.');
+    await choose(await pdfOf(299, { paper: LETTER }));
+    await told('Este PDF tem as 299 páginas do Essential Grammar in Use, mas em outro formato de papel');
     await choose(await pdfOf(319));
     await told('Este é o Basic Grammar in Use, que ficou guardado para as atividades dele. Aqui é o Essential Grammar in Use.');
     await choose(await pdfOf(299));
     await drawn(page);
     assert.equal(await page.locator('.drop').count(), 0);
+  };
+  if (PDFJS) cases['another copy of a book, on other paper, shows the same cuts, even the ones its margins hide'] = async () => {
+    /** The grays of a cut from its top to its foot, which tell what part of the scan it took. */
+    const grays = async (file, key, cuts) => {
+      const page = await screen();
+      await page.go('ajustes');
+      await page.locator('input[type=file]').first().setInputFiles(file);
+      await page.locator('.books').getByText('Aberto neste aparelho').first().waitFor({ timeout: 20000 });
+      return page.evaluate(async ([key, cuts]) => {
+        const { draw } = await import('/js/book.js'), c = document.createElement('canvas'), all = [];
+        for (const cut of cuts) { await draw(key, [cut], c, 300); all.push([0.02, 0.5, 0.98].map(y => c.getContext('2d').getImageData(150, Math.floor(c.height * y), 1, 1).data[0])); }
+        return all;
+      }, [key, cuts]);
+    };
+    const books = JSON.parse(fs.readFileSync(path.join(__dirname, '../app/data/books.json'), 'utf8'));
+    /** Where the scan lies on the measured page: as large as it fits, in the middle. */
+    const measured = (b, wide, tall) => { const [w, h] = b.page, s = Math.min(w / wide, h / tall); return [[(w - wide * s) / 2, (h - tall * s) / 2, wide * s, tall * s]]; };
+    for (const [key, cuts] of [['int', [[43, 0, 0.01, 1, 0.09], [43, 0, 0.052, 1, 0.292], [387, 0, 0.9, 1, 0.99]]], ['bas', [[2, 0, 0.02, 1, 0.3], [100, 0, 0.1, 1, 0.9], [319, 0, 0.5, 1, 0.98]]]]) {
+      const b = books[key], [copy] = b.copies, [left, y, width, height] = copy.image, top = up => copy.page[1] - up - height;
+      const onA4 = await grays(await pdfOf(b.pages, { scan: n => measured(b, copy.wide[n - 1] ?? copy.wide, copy.tall) }), key, cuts);
+      const other = await grays(await pdfOf(copy.pages, { paper: copy.page, scan: n => (copy.at ? copy.at.filter(([page]) => page === n).map(([, up]) => [left, top(up), width, height]) : [[left, top(y), width, height]]) }), key, cuts);
+      onA4.forEach((cut, i) => cut.forEach((v, k) => assert.ok(v < 252 && Math.abs(v - other[i][k]) <= 3, `${b.name}, cut ${cuts[i]}: ${cut} on the measured file and ${other[i]} on the other`)));
+    }
   };
   cases['on a short window every activity starts right under the bar, and a tall one keeps the landscape'] = async () => {
     const at = page => page.evaluate(() => { const top = q => document.querySelector(q)?.getBoundingClientRect().top; return { card: top('.stage .act'), rail: top('.rail'), detour: top('.detour'), under: document.querySelector('.top').getBoundingClientRect().bottom, scrolled: scrollY }; });

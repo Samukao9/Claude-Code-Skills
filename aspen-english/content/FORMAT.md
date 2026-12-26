@@ -130,7 +130,21 @@ Uma tradução que aceita vários caminhos e quer um só leva a pista entre par�
 | `shelves.txt` | `Verbos \| estado subjuntivo formas-curtas`. Cada linha é uma prateleira do catálogo, na ordem em que aparece. Toda lista fica em uma prateleira, e só em uma |
 | `helpers.txt` | as páginas de be, do, have, to e dos modais |
 | `free.txt` | as conversas da prática livre |
-| `books/*.json` | o que existe em cada livro e em que página, sem o texto dele. `study` lista as partes do guia de estudo impresso (nome, página, altura na página) e os assuntos de `topics.txt` a que cada uma leva |
+| `books/*.json` | o que existe em cada livro e em que página, sem o texto dele. `study` lista as partes do guia de estudo impresso (nome, página, altura na página) e os assuntos de `topics.txt` a que cada uma leva. As outras chaves estão em [Livros](#livros) |
+
+### Livros
+
+O PDF fica no aparelho do aluno. O mapa diz onde cada coisa está nele, em frações da largura e da altura da página medida.
+
+| Chave | O que diz |
+|---|---|
+| `pages`, `page` | quantas páginas o PDF tem e o tamanho delas em pontos. É por essas duas medidas que o app reconhece o livro |
+| `copies` | outros PDFs do mesmo livro: quantas páginas, o tamanho do papel e onde a página medida cai nele. `at` diz em que página e altura começa cada uma, quando não é uma por folha |
+| `units` | por unidade: `p` são as páginas da explicação e dos exercícios, `s` as alturas das seções e `ex` os exercícios, com o número de itens (`items`), a faixa da página (`y0`, `y1`) e os pedaços do gabarito (`key`, cada um `[página, x0, y0, x1, y1]`) |
+| `ex`, `extra` | os exercícios de um livro sem unidades e os adicionais. `crop` traz as faixas de página e `at`, quando existe, o lugar de cada item. `after` é a unidade em que o adicional aparece |
+| `appendix` | os apêndices, com as páginas e as unidades que os citam |
+
+`items: 0` é um exercício de resposta aberta: o aluno recebe um campo só. Os pedaços do gabarito seguem a ordem do livro, e dois exercícios vizinhos dividem a mesma borda, que passa entre duas linhas. Os testes de `books.test.mjs` recusam o contrário.
 
 ### Listas
 

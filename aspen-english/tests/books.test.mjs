@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt } from '../app/js/core/books.js';
+import { printed, pageOf, refPages, span, whereIn, imagesOf, sectionAt, recognise, frameOf, lengths } from '../app/js/core/books.js';
 
 const ess = { offset: -1, pages: 299, shift: [{ from: 237, offset: -2 }] };
 const azar = { offset: 14, pages: 567, shift: [{ from: 452, offset: 451, prefix: 'A' }, { from: 482, offset: 481, prefix: 'AK' }, { from: 559, offset: 567 }] };
@@ -78,5 +78,79 @@ test('each part of a study guide of the books has a page and leads to a subject 
     const book = JSON.parse(read(`books/${key}.json`)), [from, to] = ['Guia de estudo', 'Gabarito'].map(name => book.sections.find(s => s.name === name).from);
     assert.ok(book.study.length > 10);
     for (const x of book.study) { assert.ok(x.page >= from && x.page < to && x.y > 0 && x.y < 1, x.name); for (const k of x.of) assert.ok(subjects.includes(k), `${x.name}: ${k}`); }
+  }
+});
+
+/** The Intermediate as it was measured, on A4, and printed again on letter paper, where the margins cut the scan. */
+const inter = { pages: 387, page: [595.28, 841.89], copies: [{ pages: 387, page: [612, 792], image: [8, -14, 595.28, 841.81], wide: [1147, 1150], tall: 1600 }] };
+const basic = { pages: 319, page: [595.28, 841.89], copies: [{ pages: 306, page: [612, 792], image: [23.44, 0, 468.86, 663.4], wide: 1272, tall: 1800, at: [[1, 83.6], [1, -580]] }] };
+
+test('a PDF is known by its pages and by their shape, and the other copies of a book count too', () => {
+  const books = { bas: basic, int: inter }, of = (pages, width, height) => recognise(books, { pages, width, height });
+  assert.deepEqual(of(387, 595.28, 841.89), { key: 'int', copy: null });
+  assert.equal(of(387, 612, 792).copy, inter.copies[0]);
+  assert.equal(of(306, 612, 792).key, 'bas');
+  assert.deepEqual(of(319, 612, 792), { key: 'bas', copy: null, shape: false }, 'the right number of pages on another paper: every cut would be wrong');
+  assert.equal(of(300, 595.28, 841.89), null);
+  assert.deepEqual(lengths(basic), [319, 306]);
+  assert.deepEqual(lengths(inter), [387]);
+});
+
+test('a cut measured on one copy falls on the same part of the scan in another', () => {
+  const near = (a, b) => assert.ok(Math.abs(a - b) < 0.05, `${a} is not ${b}`);
+  // On A4 the scan of page 1 (1147 x 1600) is as wide as the page and stops 5.757 points before its top and its bottom.
+  const f = frameOf(inter, inter.copies[0], 1);
+  assert.equal(f.page, 1);
+  near(f.top + (5.757 / 841.89) * f.height, 792 - (841.81 - 14)); // the top of the scan, above the letter page
+  near(f.top + (1 - 5.757 / 841.89) * f.height, 792 + 14); // and its foot, below it
+  near(f.left, 8);
+  near(f.width, 595.28);
+  near(f.stretch, 830.376 / 841.81); // the letter copy is a little taller
+  // On the copy printed from the browser, two scans share a page.
+  const g = frameOf(basic, basic.copies[0], 2);
+  assert.equal(g.page, 1);
+  near(g.top, 792 - (663.4 - 580));
+  near(g.height, 663.4);
+  assert.deepEqual(frameOf(inter, null, 40), { page: 40, left: 0, top: 0, width: 595.28, height: 841.89, stretch: 1 });
+});
+
+test('every page of a book has its place in each copy of it', () => {
+  for (const k of ['ess', 'bas', 'int', 'azar']) {
+    const b = JSON.parse(fs.readFileSync(new URL(`../content/books/${k}.json`, import.meta.url), 'utf8'));
+    assert.equal(b.page.length, 2, k);
+    for (const c of b.copies ?? []) for (let n = 1; n <= b.pages; n++) {
+      const f = frameOf(b, c, n);
+      assert.ok(f.page >= 1 && f.page <= c.pages && Math.abs(f.stretch - 1) < 0.04 && f.width > 400, `${k}, copy with ${c.pages} pages, page ${n}: ${JSON.stringify(f)}`);
+      if (n > 1) assert.ok(f.page >= frameOf(b, c, n - 1).page, `${k}: page ${n} comes before the one ahead of it`);
+    }
+  }
+});
+
+test('the answers of the exercises follow one another in the key, and no two exercises take the same lines', () => {
+  for (const k of ['ess', 'bas', 'int', 'azar']) {
+    const b = JSON.parse(fs.readFileSync(new URL(`../content/books/${k}.json`, import.meta.url), 'utf8'));
+    const all = [...Object.entries(b.units).flatMap(([u, x]) => x.ex.map(e => [`${u}.${e.n}`, e.key])), ...(b.ex ?? []).map(e => [`${e.c}.${e.n}`, e.key])];
+    const lists = [all, (b.extra ?? []).map(e => [`+${e.n}`, e.key])];
+    for (const list of lists) {
+      const alone = list.filter(([, key], i) => JSON.stringify(key) !== JSON.stringify(list[i - 1]?.[1])); // one answer can serve a group of exercises
+      const pieces = alone.flatMap(([name, key]) => key.map(([page, x0, y0, x1, y1]) => ({ name, page, x0, y0, x1, y1 })));
+      for (const p of pieces) assert.ok(p.x0 < p.x1 && p.y0 < p.y1 && p.x0 >= 0 && p.x1 <= 1 && p.y1 <= 1, `${k} ${p.name}: ${JSON.stringify(p)}`);
+      for (let i = 1; i < pieces.length; i++) {
+        const [a, z] = [pieces[i - 1], pieces[i]], column = p => p.page * 10 + Math.round(p.x0 * 3);
+        assert.ok(column(z) > column(a) || (column(z) === column(a) && z.y0 > a.y1 - 0.008), `${k}: ${z.name} (page ${z.page}, ${z.x0}, ${z.y0}) starts before the end of ${a.name} (page ${a.page}, ${a.x0}, ${a.y1})`);
+      }
+    }
+  }
+});
+
+test('the exercises of a page come one under the other, from its top to its foot, with nothing between them', () => {
+  for (const k of ['ess', 'bas', 'int']) {
+    const b = JSON.parse(fs.readFileSync(new URL(`../content/books/${k}.json`, import.meta.url), 'utf8'));
+    for (const [u, x] of Object.entries(b.units)) x.ex.forEach((e, i) => {
+      assert.equal(e.n, i + 1, `${k} ${u}`);
+      assert.ok(e.y0 < e.y1 && e.items > 0, `${k} ${u}.${e.n}`);
+      if (i) assert.ok(Math.abs(e.y0 - x.ex[i - 1].y1) <= 0.006, `${k} ${u}.${e.n} starts at ${e.y0} and the one before it ends at ${x.ex[i - 1].y1}`);
+      else assert.ok(e.y0 < 0.13, `${k} ${u}.1 starts at ${e.y0}`);
+    });
   }
 });

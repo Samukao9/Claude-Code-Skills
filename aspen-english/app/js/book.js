@@ -1,9 +1,11 @@
 // The learner's own PDF, opened in the browser. Nothing here is uploaded.
 import { loadBooks } from './data.js';
 import { keepFile, keptFile, keptKeys, dropFile } from './shelf.js';
+import { recognise, frameOf, lengths } from './core/books.js';
 
 const CDN = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
 const CHUNK = 262144;
+/** Open books: the PDF, and in which copy of the book it shows the pages. */
 const docs = new Map(), listeners = new Set();
 /** Open books that this browser could not keep: they last for this visit. */
 const brief = new Set();
@@ -46,25 +48,26 @@ async function read(file) {
   return lib.getDocument({ range: transport, length: file.size, rangeChunkSize: CHUNK, disableAutoFetch: true, disableStream: true, isEvalSupported: false }).promise;
 }
 
-/** Opens a PDF and finds out which book it is by its number of pages. `kept` tells, a moment later, whether it will open by itself next time. `keep` is false for one that comes from this device. */
+/** Opens a PDF and finds out which book it is by its number of pages and their shape. `kept` tells, a moment later, whether it will open by itself next time. `keep` is false for one that comes from this device. */
 export async function openFile(file, { keep = true } = {}) {
   let doc;
   try { doc = await read(file); } catch (e) { throw e?.code ? e : { code: 'not_pdf' }; }
   const books = await loadBooks();
-  const key = Object.keys(books).find(k => books[k].pages === doc.numPages);
-  if (!key) { const pages = doc.numPages; doc.destroy(); throw { code: 'unknown', pages }; }
+  const pages = doc.numPages, [, , width, height] = (await doc.getPage(1)).view, { key, copy, shape } = recognise(books, { pages, width, height }) ?? {};
+  if (!key || shape === false) { doc.destroy(); throw { code: key ? 'shape' : 'unknown', pages, key }; }
   if (!keep && !away.has(key)) { doc.destroy(); return null; } // taken away, or opened by hand, on the way here
-  docs.get(key)?.destroy();
-  docs.set(key, doc);
+  docs.get(key)?.doc.destroy();
+  docs.set(key, { doc, copy, book: books[key] });
   away.delete(key);
   brief.delete(key);
-  const kept = keep ? keepFile(key, file).then(ok => { if (!ok && docs.get(key) === doc) { brief.add(key); tell(); } return ok; }) : Promise.resolve(true);
+  const kept = keep ? keepFile(key, file).then(ok => { if (!ok && docs.get(key)?.doc === doc) { brief.add(key); tell(); } return ok; }) : Promise.resolve(true);
   tell();
   return { key, name: books[key].name, kept };
 }
 
 export function explainBook(e, books) {
-  if (e?.code === 'unknown') return `Este PDF tem ${e.pages} ${e.pages === 1 ? 'página' : 'páginas'} e não corresponde a nenhum dos livros da pista: ${Object.values(books).map(b => `${b.name} (${b.pages} páginas)`).join(', ')}.`;
+  if (e?.code === 'unknown') return `Este PDF tem ${e.pages} ${e.pages === 1 ? 'página' : 'páginas'} e não corresponde a nenhum dos livros da pista: ${Object.values(books).map(b => `${b.name} (${lengths(b).join(' ou ')} páginas)`).join(', ')}.`;
+  if (e?.code === 'shape') return `Este PDF tem as ${e.pages} páginas do ${books[e.key].name}, mas em outro formato de papel, e os exercícios sairiam cortados no lugar errado. Abra o arquivo original, sem reimprimir.`;
   if (e?.code === 'not_pdf') return 'Não consegui ler este arquivo. Confira se é um PDF e se ele abre em outro programa.';
   return 'O leitor de PDF não carregou. Verifique a conexão e tente de novo.';
 }
@@ -83,7 +86,7 @@ export async function restoreBooks() {
   }));
 }
 export async function closeBook(key) {
-  docs.get(key)?.destroy();
+  docs.get(key)?.doc.destroy();
   docs.delete(key);
   away.delete(key);
   brief.delete(key);
@@ -96,15 +99,18 @@ export async function closeBook(key) {
  * @param {[number, number, number, number, number][]} pieces [page, x0, y0, x1, y1] in fractions of the page
  */
 export async function draw(key, pieces, canvas, width) {
-  const doc = docs.get(key);
+  const { doc, copy, book } = docs.get(key) ?? {};
   if (!doc) throw { code: 'closed' };
   const turn = (canvas.turn = (canvas.turn ?? 0) + 1);
   const parts = [];
   for (const [n, x0, y0, x1, y1] of pieces) {
-    const page = await doc.getPage(n), base = page.getViewport({ scale: 1 });
-    const scale = width / (base.width * (x1 - x0));
-    const c = Object.assign(document.createElement('canvas'), { width: Math.round(width), height: Math.max(1, Math.round(base.height * (y1 - y0) * scale)) });
-    await page.render({ canvasContext: c.getContext('2d'), viewport: page.getViewport({ scale, offsetX: -x0 * base.width * scale, offsetY: -y0 * base.height * scale }) }).promise;
+    const f = frameOf(book, copy, n), page = await doc.getPage(f.page);
+    if (!copy) { const base = page.getViewport({ scale: 1 }); f.width = base.width; f.height = base.height; } // a scan can change its size from page to page
+    const scale = width / (f.width * (x1 - x0));
+    const c = Object.assign(document.createElement('canvas'), { width: Math.round(width), height: Math.max(1, Math.round(f.height * (y1 - y0) * scale * f.stretch)) });
+    const canvasContext = c.getContext('2d');
+    if (copy) canvasContext.clip = () => {}; // the margins of the other paper hide the edges of the scan, which are in the file
+    await page.render({ canvasContext, transform: [1, 0, 0, f.stretch, 0, 0], viewport: page.getViewport({ scale, offsetX: -(f.left + x0 * f.width) * scale, offsetY: -(f.top + y0 * f.height) * scale }) }).promise;
     if (turn !== canvas.turn) return false;
     parts.push(c);
   }

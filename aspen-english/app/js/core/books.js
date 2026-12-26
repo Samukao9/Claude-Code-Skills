@@ -51,3 +51,35 @@ export function imagesOf(pieces, max) {
   }
   return out;
 }
+
+/** The numbers of pages that a PDF of this book can have. */
+export const lengths = book => [...new Set([book.pages, ...(book.copies ?? []).map(c => c.pages)])];
+
+const sameShape = ([w, h], [x, y]) => Math.abs((w / h) / (x / y) - 1) < 0.02;
+
+/**
+ * Which book a PDF is. `copy` is null for the PDF where the cuts were measured, or the way in which another PDF shows the same scans.
+ * `shape: false`: the right number of pages on another paper, where every cut would be wrong.
+ */
+export function recognise(books, { pages, width, height }) {
+  const all = Object.entries(books), fits = x => x.pages === pages && sameShape(x.page, [width, height]);
+  for (const [key, b] of all) {
+    const copy = fits(b) ? null : b.copies?.find(fits);
+    if (copy !== undefined) return { key, copy };
+  }
+  const near = all.find(([, b]) => b.pages === pages)?.[0];
+  return near ? { key: near, copy: null, shape: false } : null;
+}
+
+/**
+ * Where page `n` of the book lies in an open PDF, in points from the top left of the PDF's page. Another copy holds the same scan in another place,
+ * perhaps stretched, and what surrounds it on the measured page is worked out from the size of the scan.
+ */
+export function frameOf(book, copy, n) {
+  const [W, H] = book.page;
+  if (!copy) return { page: n, left: 0, top: 0, width: W, height: H, stretch: 1 };
+  const wide = Array.isArray(copy.wide) ? copy.wide[n - 1] : copy.wide, s = Math.min(W / wide, H / copy.tall);
+  const [page, y] = copy.at?.[n - 1] ?? [n, copy.image[1]], [x, , w, h] = copy.image;
+  const kx = w / (wide * s), ky = h / (copy.tall * s);
+  return { page, left: x - ((W - wide * s) / 2) * kx, top: copy.page[1] - y - h - ((H - copy.tall * s) / 2) * ky, width: W * kx, height: H * ky, stretch: kx / ky };
+}
