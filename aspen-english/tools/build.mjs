@@ -5,14 +5,13 @@ import { fileURLToPath } from 'node:url';
 import { dictionary } from 'cmu-pronouncing-dictionary';
 import { parseUnits } from './parse.mjs';
 import { validateUnit, collectWords, checkBooks, checkCovers } from './validate.mjs';
-import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from './pron.mjs';
+import { pronounce, oneStress, parsePronunciation, parseSounds, unheard, alike } from './pron.mjs';
 import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShelves } from './lists.mjs';
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
 import { pageRows, topicRows, listRows } from '../app/js/core/pages.js';
 import { parseFree, freeWords } from './free.mjs';
 import { parseTongues, marker, setApart } from './tongue.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
-import { toEntry } from '../app/js/core/phonetics.js';
 import { bare, unclued } from '../app/js/core/markup.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -58,8 +57,7 @@ for (const run of RUNS) {
 }
 for (const s of Object.values(sounds)) {
   for (const w of [...s.words, ...(s.pairs ?? []).flat(), s.line]) for (const x of w.toLowerCase().match(/[a-z']+/g)) say(x, `sound ${s.id}`);
-  const ipa = w => w.split(' ').map(x => toEntry([].concat(pron[x.toLowerCase()])[0]).ipa).join(' ');
-  for (const [a, b] of s.pairs ?? []) if (ipa(a).replace(/[ˈˌ]/g, '') === ipa(b).replace(/[ˈˌ]/g, '')) errors.push(`sound ${s.id}: "${a}" and "${b}" sound the same`);
+  for (const p of alike(s, w => [].concat(pron[w])[0])) errors.push(`sound ${s.id}: nothing to hear between "${p.join('" and "')}"`);
 }
 // The guide: verbs, places, tenses, and every unit under a subject.
 const ids = units.map(u => u.id), { groups: verbs, errors: e1 } = parseVerbs(read('verbs.txt')), { places, errors: e2 } = parsePlaces(read('places.txt')), { tenses, errors: e3 } = parseTenses(read('tenses.txt'), ids), { topics, errors: e4 } = parseTopics(read('topics.txt'), ids);

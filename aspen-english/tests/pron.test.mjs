@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pronounce, oneStress, parsePronunciation, parseSounds, unheard } from '../tools/pron.mjs';
+import { pronounce, tidy, oneStress, parsePronunciation, parseSounds, unheard, alike } from '../tools/pron.mjs';
 
 const dict = { boot: 'B UW1 T', watch: 'W AA1 CH', rent: 'R EH1 N T', snow: 'S N OW1', pants: 'P AE1 N T S', board: 'B AO1 R D', live: 'L AY1 V', call: 'K AO1 L', walk: 'W AO1 K', make: 'M EY1 K', stop: 'S T AA1 P', happy: 'HH AE1 P IY0', slow: 'S L OW1' };
 
@@ -42,6 +42,50 @@ test('reads the override file', () => {
   });
 });
 
+test('one line settles a word and its regular forms', () => {
+  assert.deepEqual(parsePronunciation('skier, skiers | S K IY1 ER0\ndecide, decided, deciding | D IH0 S AY1 D\nrecord, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar\n'), {
+    skier: { arpa: 'S K IY1 ER0' }, skiers: { arpa: 'S K IY1 ER0 Z' },
+    decide: { arpa: 'D IH0 S AY1 D' }, decided: { arpa: 'D IH0 S AY1 D IH0 D' }, deciding: { arpa: 'D IH0 S AY1 D IH0 NG' },
+    record: { arpa: 'R EH1 K ER0 D', other: 'R IH0 K AO1 R D', note: 'verbo: gravar' }, records: { arpa: 'R EH1 K ER0 D Z', other: 'R IH0 K AO1 R D Z', note: 'verbo: gravar' },
+  });
+  assert.throws(() => parsePronunciation('skier, houses | S K IY1 ER0\n'), /houses/);
+});
+
+test('the dictionary writes the same sound in several ways, and the learner reads only one', () => {
+  const same = (word, arpa) => assert.equal(tidy(word, arpa), arpa);
+  // A weak first syllable carries no stress mark of its own.
+  assert.equal(tidy('important', 'IH2 M P AO1 R T AH0 N T'), 'IH0 M P AO1 R T AH0 N T');
+  assert.equal(tidy('imagination', 'IH2 M AE2 JH AH0 N EY1 SH AH0 N'), 'IH0 M AE2 JH AH0 N EY1 SH AH0 N');
+  assert.equal(tidy('enjoy', 'EH2 N JH OY1'), 'IH0 N JH OY1');
+  assert.equal(tidy('extreme', 'EH0 K S T R IY1 M'), 'IH0 K S T R IY1 M');
+  same('implementation', 'IH2 M P L AH0 M EH0 N T EY1 SH AH0 N');
+  same('entry', 'EH1 N T R IY0');
+  // The prefix un- keeps the vowel of "cup", and so does up-.
+  assert.equal(tidy('unhappy', 'AH0 N HH AE1 P IY0'), 'AH2 N HH AE1 P IY0');
+  assert.equal(tidy('upset', 'AH0 P S EH1 T'), 'AH2 P S EH1 T');
+  same('until', 'AH0 N T IH1 L');
+  same('unless', 'AH0 N L EH1 S');
+  same('upon', 'AH0 P AA1 N');
+  // The end of "library" and of "radio" is weak.
+  assert.equal(tidy('library', 'L AY1 B R EH2 R IY2'), 'L AY1 B R EH2 R IY0');
+  assert.equal(tidy('companies', 'K AH1 M P AH0 N IY2 Z'), 'K AH1 M P AH0 N IY0 Z');
+  assert.equal(tidy('borrowed', 'B AA1 R OW2 D'), 'B AA1 R OW0 D');
+  assert.equal(tidy('tomato', 'T AH0 M EY1 T OW2'), 'T AH0 M EY1 T OW0');
+  same('hypotheses', 'HH AY0 P AA1 TH AH0 S IY2 Z');
+  same('increase', 'IH1 N K R IY2 S');
+  same('truckload', 'T R AH1 K L OW2 D');
+  assert.equal(tidy('fridays', 'F R AY1 D IY0 Z'), 'F R AY1 D EY2 Z');
+  assert.equal(tidy('retired', 'R IH0 T AY1 R D'), 'R IH0 T AY1 ER0 D');
+  assert.equal(tidy('hourly', 'AW1 R L IY0'), 'AW1 ER0 L IY0');
+  same('tiring', 'T AY1 R IH0 NG');
+  assert.equal(tidy('casual', 'K AE1 ZH AH0 W AH0 L'), 'K AE1 ZH UW0 AH0 L');
+  same('runaway', 'R AH1 N AH0 W EY2');
+  same('iowa', 'AY1 AH0 W AH0');
+  assert.equal(tidy('carry', 'K AE1 R IY0'), 'K EH1 R IY0');
+  assert.equal(pronounce('unhappy', { unhappy: 'AH0 N HH AE1 P IY0' }, {}), 'AH2 N HH AE1 P IY0');
+  assert.equal(pronounce('until', {}, { until: { arpa: 'AH0 N T IH1 L' } }), 'AH0 N T IH1 L');
+});
+
 test('reads the sound library', () => {
   assert.deepEqual(parseSounds('# h | h | H aspirado\nmouth: Sopro leve.\ntrap: Deixar mudo.\nwords: house, help\npairs: hat/at, hold/old\nline: Help her.\n'), {
     h: { id: 'h', ipa: 'h', name: 'H aspirado', mouth: 'Sopro leve.', trap: 'Deixar mudo.', words: ['house', 'help'], pairs: [['hat', 'at'], ['hold', 'old']], line: 'Help her.' },
@@ -67,4 +111,14 @@ test('a unit that announces a sound has to carry it in its words or in its line'
   assert.deepEqual(missing(['phrasal-stress'], ['give it up']), []);
   assert.deepEqual(missing(['phrasal-stress'], ['the other']), ['phrasal-stress']);
   assert.deepEqual(missing(['rising', 'thought-groups'], ['the']), []);
+});
+
+test('the two words of a pair have to differ, and in a lesson about stress they differ in the strong syllable', () => {
+  const says = { insight: 'IH1 N S AY2 T', incite: 'IH0 N S AY1 T', contract: 'K AA1 N T R AE2 K T', contact: 'K AA1 N T AE2 K T', sea: 'S IY1', see: 'S IY1', off: 'AO1 F', of: 'AH1 V' };
+  const of = (ipa, ...pairs) => alike({ ipa, pairs }, w => says[w]);
+  assert.deepEqual(of('i', ['sea', 'see']), [['sea', 'see']]);
+  assert.deepEqual(of('ɪ i', ['insight', 'incite']), [['insight', 'incite']]);
+  assert.deepEqual(of('ˈ', ['insight', 'incite'], ['off', 'of']), []);
+  assert.deepEqual(of('ˈ', ['contract', 'contact']), [['contract', 'contact']]);
+  assert.deepEqual(alike({ ipa: 'ə' }, w => says[w]), []);
 });

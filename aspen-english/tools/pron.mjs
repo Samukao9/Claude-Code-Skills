@@ -1,4 +1,5 @@
 // Pronunciations for the build: course overrides, then CMUdict, then regular endings and compounds.
+import { toEntry } from '../app/js/core/phonetics.js';
 
 const VOICELESS = new Set(['P', 'T', 'K', 'F', 'TH']);
 const HISSING = new Set(['S', 'Z', 'SH', 'ZH', 'CH', 'JH']);
@@ -14,8 +15,21 @@ const ENDINGS = [
 ];
 const PREFIXES = [[/^un/, 'AH2 N'], [/^re/, 'R IY2'], [/^non/, 'N AA2 N'], [/^over/, 'OW2 V ER0'], [/^mis/, 'M IH2 S'], [/^pre/, 'P R IY2']];
 
+const WEAK_START = '(?= (?:[A-Z]+ )*[A-Z]{2}[12])', VOWEL_NEXT = '(?= [A-Z]{2}\\d)';
+/** Habits of the dictionary that would teach a wrong rhythm or two symbols for one sound: [reading, written instead, only for words like this]. */
+const HABITS = [
+  [`^IH2${WEAK_START}`, 'IH0'], [`^EH[02](?= (?:N|M|K S)${WEAK_START.slice(3)}`, 'IH0', /^(?:en|ex|em[bp])/],
+  ['^AH0(?= N )', 'AH2', /^un(?!til$|less$)/], ['^AH0(?= P )', 'AH2', /^up(?!on$)/],
+  ['IY2(?=(?: [ZD])?$)', 'IY0', /(?:y|y'|ie|ied|ies)(?:'?s'?)?$/], ['OW2(?=(?: [ZD])?$)', 'OW0', /(?:o|ow|owed)(?:e?'?s)?$/],
+  ['D IY0(?=(?: Z)?$)', 'D EY2', /day(?:'?s)?$/], ['(A[YW]\\d) R(?! [A-Z]{2}\\d)', '$1 ER0'],
+  ['AH0 W(?= (?:AH0|EH2) )', 'UW0', /u[aei]/], [`AE([12]) R${VOWEL_NEXT}`, 'EH$1 R'],
+].map(([from, to, words]) => [new RegExp(from), to, words]);
+
+/** One way of writing for each sound of a reading that comes from the dictionary. What the course settles by hand stays as it is. */
+export const tidy = (word, arpa) => HABITS.reduce((a, [from, to, words]) => (!words || words.test(word) ? a.replace(from, to) : a), arpa);
+
 export function pronounce(word, dict, overrides) {
-  const known = w => overrides[w]?.arpa ?? dict[w];
+  const known = w => overrides[w]?.arpa ?? (dict[w] && tidy(w, dict[w]));
   if (known(word)) return known(word);
   for (const [ending, build] of ENDINGS) {
     if (!ending.test(word)) continue;
@@ -36,10 +50,18 @@ export const oneStress = arpa => (arpa.match(/1/g) ?? []).length <= 1;
 
 const lines = text => text.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('//'));
 
+/** "record, records | first reading | other reading | when": the forms after the first word take their endings from it. */
 export function parsePronunciation(text) {
-  return Object.fromEntries(lines(text).map(l => {
-    const [word, arpa, other, note] = l.split('|').map(s => s.trim());
-    return [word, { arpa, ...(other && { other }), ...(note && { note }) }];
+  return Object.fromEntries(lines(text).flatMap(l => {
+    const [words, arpa, other, note] = l.split('|').map(s => s.trim());
+    const [word, ...forms] = words.split(',').map(s => s.trim());
+    const of = (form, reading) => {
+      const said = pronounce(form, {}, { [word]: { arpa: reading } });
+      if (!said) throw new Error(`pronunciation.txt: "${form}" is not a regular form of "${word}"`);
+      return said;
+    };
+    const entry = (a, o) => ({ arpa: a, ...(o && { other: o }), ...(note && { note }) });
+    return [[word, entry(arpa, other)], ...forms.map(f => [f, entry(of(f, arpa), other && of(f, other))])];
   }));
 }
 
@@ -57,6 +79,16 @@ export function parseSounds(text) {
     s[key] = key === 'words' ? value.split(',').map(x => x.trim()) : key === 'pairs' ? value.split(',').map(p => p.trim().split('/')) : value;
   }
   return out;
+}
+
+/** Pairs that teach nothing: they sound the same or, in a lesson about stress, they are strong in the same place. */
+export function alike({ ipa, pairs = [] }, arpaOf) {
+  const said = w => w.split(' ').map(x => toEntry(arpaOf(x.toLowerCase())));
+  const plain = es => es.map(e => e.ipa.replace(/[ˈˌ]/g, '')).join(' ');
+  return pairs.filter(p => {
+    const [a, b] = p.map(said), long = [a, b].every(es => es.length === 1 && es[0].syl > 1);
+    return ipa === 'ˈ' && long ? a[0].strong === b[0].strong : plain(a) === plain(b);
+  });
 }
 
 const V = '(?:AA|AE|AH|AO|AW|AY|EH|ER|EY|IH|IY|OW|OY|UH|UW)[012]', END = '(?= #| [B-DF-HJ-NP-TV-Z]|$)';

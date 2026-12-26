@@ -22,8 +22,8 @@ also: r caipira, r retroflexo
 mouth: Chegue na vogal e puxe a língua para trás no fim. O R americano é sempre pronunciado.
 trap: Engolir o R ou usar o R do interior curto demais.
 words: car, winter, order, four, weather, counter
-pairs: four/foe, here/he, car/cop, burn/bun, heart/hot
-line: Four workers were here before the car park filled up.
+pairs: four/foe, here/he, sharp/shop, burn/bun, heart/hot
+line: Four workers were here before the parking lot filled up.
 # h | h | H aspirado (house, help)
 mouth: Só um sopro leve, como embaçar um vidro. A língua fica parada.
 trap: Deixar mudo ("ouse") ou carregar como R de "rato".
@@ -53,14 +53,14 @@ also: encontro de consoantes
 mouth: Comece direto no chiado do S, comprido, e emende a consoante.
 trap: Colocar um "i" antes: "iski", "istop", "ispeak".
 words: ski, stop, speak, slope, snow, student
-pairs: state/estate, steam/esteem, sleep/asleep, spire/aspire, scent/ascent
+pairs: state/estate, steam/esteem, sleep/asleep, spire/aspire, stray/astray
 line: Strong students still speak slowly at the start of a ski season.
 # ship-sheep | ɪ i | I curto e I longo (ship, sheep)
 also: vogal curta e vogal longa
 mouth: ɪ é curto, língua relaxada, boca um pouco mais aberta. i é longo, com sorriso.
 trap: Usar o "i" do português para os dois.
-words: fit, feet, live, leave, hit, heat
-pairs: ship/sheep, fit/feet, live/leave, hit/heat, slip/sleep, sit/seat
+words: fit, feet, fill, feel, hit, heat
+pairs: ship/sheep, fit/feet, fill/feel, hit/heat, slip/sleep, sit/seat
 line: These six kids still need to eat.
 # bed-bad | ɛ æ | *E* aberto e o som de "cat" (bed, bad)
 mouth: ɛ parece o "é". Para æ, abra mais a boca e estique os lábios, entre "é" e "a".
@@ -79,13 +79,13 @@ mouth: ʌ é curto, boca meio fechada. ɑ pede a boca bem aberta, como no médic
 trap: Ler a letra *O* como "ó": "lóck", "jób".
 words: cup, lunch, money, job, lock, body
 pairs: cut/cot, luck/lock, nut/not, duck/dock, bucks/box
-line: My boss got a hot lunch and lost some money.
+line: My mom got a hot lunch and lots of money.
 # law-low | ɔ oʊ | "Law" e "low" (ɔ e oʊ)
 mouth: ɔ é um som só, parado. oʊ desliza e termina com os lábios fechando em "u".
 trap: Cortar o fim de "go", "no", "cold".
 words: call, coat, talk, toast, cold, hold
 pairs: call/coal, bought/boat, saw/so, law/low, caught/coat
-line: Joe wrote a note at the cold hotel.
+line: I called Joe, and we talked about the cold coast.
 # ed-endings | t d ɪd | Final -ed (worked, called, wanted)
 also: pronúncia do passado regular
 mouth: Depois de som sem voz, T. Depois de som com voz, D. Só depois de T ou D nasce uma sílaba nova: ɪd.
@@ -95,7 +95,7 @@ pairs: work/worked, rent/rented, call/called, need/needed, watch/watched
 line: She worked, cleaned, waited and finally relaxed.
 # s-endings | s z ɪz | Final -s (works, calls, watches)
 also: pronúncia do plural e da terceira pessoa
-mouth: Depois de som sem voz, S. Depois de som com voz, Z. Depois de s, z, sh, ch, x, a sílaba extra ɪz.
+mouth: Depois de som sem voz, S. Depois de som com voz, Z. Depois de s, z, sh, ch, x e do som final de *change*, a sílaba extra ɪz.
 trap: Esquecer o -s ou chiar todos iguais.
 words: works, calls, watches, boots, gloves, boxes
 pairs: work/works, call/calls, watch/watches, glove/gloves, price/prices
@@ -139,8 +139,8 @@ line: Would the woman want to wait one week?
 # y | j | Y (yes, year)
 mouth: Comece no "i" e escorregue para a vogal. Em "year" o deslize separa de "ear".
 trap: Dizer "jes" ou engolir o som em "year".
-words: yes, year, young, yellow, use, beyond
-pairs: year/ear, yes/jess, yet/jet, yell/jell, use/ooze
+words: yes, year, young, yellow, yesterday, beyond
+pairs: year/ear, yes/Jess, yet/jet, yell/jell, yeast/east
 line: Yes, your younger cousins were here last year.
 # s-z | s z | S e Z (price, prize)
 mouth: Mesma posição. No Z a garganta vibra e a vogal antes fica mais longa.
@@ -195,14 +195,14 @@ also: sílaba tônica, tonicidade, *word stress*
 mouth: Uma sílaba leva quase toda a força, e as outras encolhem: paCIfic, hyPOthesis. Em muitos pares ela muda com o papel da palavra: substantivo na primeira, verbo na segunda.
 trap: Pôr a força onde o português poria, ou dizer o nome e o verbo do mesmo jeito.
 words: record, present, increase, export, contract, refund
-pairs: desert/dessert, contract/contact, present/percent
+pairs: desert/dessert, insight/incite, present/percent
 line: They refund the deposit, and the refund takes a week.
 # compound-stress | ˈ | SKI boots, CREDIT card
 also: tonicidade dos nomes compostos
-mouth: Em nomes compostos, a força fica na primeira palavra: SKI boots, STATE Street. Em adjetivo + nome, e em nomes com Avenue, Park ou Station, na última: new BOOTS, Fifth AVenue.
+mouth: Em nomes compostos, a força fica na primeira palavra: SKI boots, STATE Street. Em adjetivo + nome, e em nomes próprios com Avenue, Park ou Station, na última: new BOOTS, Fifth AVenue.
 trap: Acentuar sempre a última palavra, como em português.
-words: ski boots, credit card, parking lot, bus stop, snow pants, front desk
-line: Leave your credit card at the front desk by the parking lot.
+words: ski boots, credit card, parking lot, bus stop, snow pants, rental shop
+line: You left your credit card at the bus stop by the parking lot.
 # rising | ↗ | Entonação que sobe
 also: pergunta de sim ou não, *intonation*
 mouth: Em pergunta de sim ou não, a voz sobe na última palavra forte.
@@ -228,7 +228,7 @@ words: left, right, mine, yours, this, that
 line: This one isn't mine. Mine is the blue one.
 # teen-ty | -ˈtin -ti | Thirteen e thirty
 also: treze ou trinta
-mouth: -teen é forte e longo, com T de verdade. -ty é fraco, e o T vira o R de "caro".
+mouth: -teen é forte e longo, com T de verdade. -ty é fraco. Em thirty, forty e eighty, o T vira o R de "caro"; em fifty e sixty, continua T.
 trap: Dizer os dois iguais e errar preço, idade e horário.
 words: thirteen, thirty, fifteen, fifty, eighteen, eighty
 pairs: thirteen/thirty, fourteen/forty, fifteen/fifty, sixteen/sixty, eighteen/eighty
@@ -249,7 +249,7 @@ line: I know you walk an hour to climb and listen to the birds.
 mouth: A sílaba forte vem logo antes: inforMAtion, deCIsion. O final é fraco: ʃən ou ʒən. Em question, tʃən.
 trap: Ler "-tion" como "-cion".
 words: information, station, decision, vacation, question, attention
-pairs: vision/fission, action/auction, nation/notion
+pairs: vision/mission, action/auction, nation/notion
 line: The decision about the station needs more information.
 # glottal-t | ʔ | T preso antes de N e no fim (button, not)
 also: *glottal stop*
