@@ -35,7 +35,7 @@ I work at the night. => I work at night. | I work nights. :: At night, sem the.
 Americans say "on the weekend" and often drop "on": "See you Friday." The British say "at the weekend". Americans write the month first: 4/7 is April 7th.
 
 ~say
-See you {on} Thursday {at} noon. | Até quinta ao meio-dia. == See you {Thursday|on Thursday} at {noon|midday}. == I'll see you {Thursday|on Thursday} at noon.
+See you {on} Thursday {at} noon. | Até quinta ao meio-dia. == See you {Thursday|on Thursday} at {noon|midday}. == I'll see you {Thursday|on Thursday} at noon. == {See you|I'll see you} at {noon|midday} {Thursday|on Thursday}.
 It gets dark {at} four {in} December. | Escurece às quatro em dezembro.
 I'll be ready {in} ten minutes. | Fico pronto em dez minutos.
 Where were you {on} the night of the storm? | Onde você estava na noite da tempestade? == Where were you the night of the storm?

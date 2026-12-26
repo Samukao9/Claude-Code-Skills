@@ -9,9 +9,22 @@ const ONE = 'i|you|he|she|it|we|they', HELPER = 'am|is|are|was|were|can|could|wi
 const PLURAL = "(?!(?:news|\\w+ics)\\b)(?:[a-z']+[^sui']s|people|children|men|women|feet|teeth|mice|geese|police)\\b", GAP = "(?:(?!(?:of|for|in|on|at|to|with|from|and|or|that)\\b)[a-z']+ )?";
 /** The words left in the clause. */
 const SPAN = "((?:(?!(?:and|but|or|because|so|if|when|while|that|who)\\b)[\\w'-]+(?: |$))+)";
+/** The words left in the clause, with no other subject in them. */
+const TAIL = SPAN.replace('that|who', `that|who|what|i|he|she|we|they`);
 /** Where a clause ends. */
 const END = '(?=$| (?:and|but|or|before|after|when|because|if|then|please)\\b)';
 
+/** Who does it, with the noun at the end: "she", "the store". */
+const WHO = `(?:${ONE}|nobody|somebody|everybody|people|children|(?:${HAS}) (?:(?!(?:and|or|but)\\b)\\w+ )??(?!(?:and|or|but)\\b)\\w+)`, AUX = 'do|does|did|am|is|are|was|were|can|could|will|would|should|have|has|had';
+const last = who => who.split(' ').at(-1);
+/** Does it begin with a helper? "Had lunch" does not, and "had had lunch" does. */
+const helps = rest => /^(?:am|is|are|was|were) /.test(rest) || (/^(?:have|has|had) /.test(rest) && fromParticiple(rest.split(' ')[1]).length > 0);
+/** "Ten minutes", "a year". */
+const SPELL = '((?:(?:about|almost|exactly) )?(?:an?|one|\\d+|half an|a few|a couple of) (?:second|minute|hour|day|week|month|year|decade)s?)';
+const fromNow = (all, n) => [`in ${n}`, `${n} from now`, `in ${n}${/s$/.test(n) ? "'" : "'s"} time`];
+/** What "was" and "got" say alike: something happens to somebody. A house that was built did not get built. */
+const GOT = 'stolen|robbed|broken|lost|hurt|injured|fired|caught|hit|arrested|killed|damaged|invited|paid|hired|promoted|canceled|delayed|burned|bitten|fixed|painted|stuck|kicked out|eaten|elected|rejected';
+const PLACED = '(?=(?:at|in|on|here|there|outside|inside|home|behind|under|upstairs|downstairs|around|next|(?!interesting\\b)\\w+ing)\\b)';
 const beFor = who => (who === 'i' ? 'am' : third(who) ? 'is' : 'are'), wasFor = who => (who === 'i' || third(who) ? 'was' : 'were');
 const doFor = who => (third(who) ? 'does' : 'do'), withS = (who, verb) => (third(who) ? sOf(verb) : verb);
 const baseOf = verb => [verb.slice(0, -1), verb.slice(0, -2), verb.replace(/ies$/, 'y')].find(b => sOf(b) === verb);
@@ -85,19 +98,21 @@ const changed = (x, y) => { const found = new RegExp(x); return t => { if (typeo
 const ROWS = [
   ['também', simple,
     ['^(.*) also (.+)$', '$1 $2 too'],
-    [`^(${ONE}) (?:(${HELPER}) )?(.+) too$`, (all, who, helper, rest) => (helper ? `${who} ${helper} also ${rest}` : /^(?:have|has|had|do|does|did) (?:not|been|\w+e[dn])\b/.test(rest) ? all : `${who} also ${rest}`)]],
+    ['^(.+) too$', '$1 also'], [`^(${ONE}) (?:(${HELPER}) )?(.+) too$`, (all, who, helper, rest) => (helper ? `${who} ${helper} also ${rest}` : /^(?:have|has|had|do|does|did) (?:not|been|\w+e[dn])\b/.test(rest) ? all : `${who} also ${rest}`)]],
   ['não', whole,
     [`\\b(do|does) not (\\w+)(?: ${SPAN}| )anymore$`, (all, helper, verb, rest = '') => `no longer ${helper === 'does' ? sOf(verb) : verb} ${rest}`.trim()],
     [`\\b(am|is|are|was|were|can|could|will) not ${SPAN}anymore$`, (all, helper, rest) => `${helper} no longer ${rest.trim()}`],
     [`\\b(am|is|are|was|were|can|could|will) no longer ${SPAN}$`, '$1 not $2 anymore'],
     [`(?<!\\b(?:am|is|are|was|were|can|could|will) )\\b(?!(?:am|is|are|was|were|can|could|will)\\b)(\\w+) no longer (\\w+)( ${SPAN})?$`, (all, who, verb, rest = '') => { const base = third(who) ? baseOf(verb) : verb; return base ? `${who} ${doFor(who)} not ${base}${rest} anymore` : all; }],
     [`^(\\w+(?: \\w+)?) (have|has|am|is|are) not ${SPAN}yet$`, (all, who, helper, rest) => `${who} still ${helper} not ${rest.trim()}`],
-    [`^(\\w+(?: \\w+)?) still (have|has|am|is|are) not ${SPAN}$`, '$1 $2 not $3 yet'],
+    [`^(\\w+(?: \\w+)?) still (have|has|am|is|are) not ${SPAN}$`, '$1 $2 not $3 yet'], [`\\bnot (?!yet\\b)${SPAN}yet$`, (all, rest) => `not yet ${rest.trim()}`], [`\\bnot yet ${SPAN}$`, 'not $1 yet'],
     ['\\b(do|does|did) not have an? (?!(?:lot|few|little|bit)\\b)(?=\\w)', (all, helper) => `${{ do: 'have', does: 'has', did: 'had' }[helper]} no `]],
   ['talvez|quem sabe', always,
-    [`^maybe (${ONE}) will (?!have\\b)(.+)$`, '$1 might $2'], [`^(${ONE}) (?:might|may) (?!have\\b)(.+)$`, 'maybe $1 will $2'],
-    [`^maybe (${ONE}) (?:am|is|are) (?!not\\b)(.+)$`, '$1 might be $2'], [`^maybe (${ONE}) (?:am|is|are) not (.+)$`, '$1 might not be $2'],
-    [`^(${ONE}) (?:might|may) (${STATE})\\b(.*)$`, (all, who, verb, rest) => `maybe ${who} ${withS(who, verb)}${rest}`]],
+    [`^maybe (${WHO}) will (?!have\\b)(.+)$`, '$1 might $2'], [`^(${WHO}) (?:might|may) (?!(?:not )?have\\b)(.+)$`, 'maybe $1 will $2'],
+    [`^maybe (${WHO}) (?:am|is|are) (?!not\\b)(.+)$`, '$1 might be $2'], [`^maybe (${WHO}) (?:am|is|are) not (.+)$`, '$1 might not be $2'],
+    [`^maybe (${WHO}) (?:do|does) not (.+)$`, '$1 might not $2'],
+    [`^(${WHO}) (?:might|may) (${STATE})\\b(.*)$`, (all, who, verb, rest) => `maybe ${who} ${withS(last(who), verb)}${rest}`],
+    [`^(${WHO}) (?:might|may) not (${STATE}|have)\\b(?: (\\w+)(.*))?$`, (all, who, verb, next = '', rest = '') => (verb === 'have' && fromParticiple(next).length ? all : `maybe ${who} ${doFor(last(who))} not ${verb} ${next}${rest}`.trim())]],
   // "Talvez ela esteja doente" is now. "Talvez você se surpreenda", with no "estar" or "ser", is later.
   ['(?:talvez|quem sabe)(?= .+(?<!\\p{L})(?:est[eá]*|sej*|é|são)(?!\\p{L}))', always, [`^(${ONE}) (?:might|may) be (.+)$`, (all, who, rest) => `maybe ${who} ${beFor(who)} ${rest}`]],
   ['às vezes', simple,
@@ -121,9 +136,42 @@ const ROWS = [
   ['queria*', always, ['\\b(i|we) want\\b', '$1 would like']],
   ['precis*|(?:ter|tenho|tem|têm|temos) (?:que|de)', t => !ASKED.test(t) && !/\b(?:do|does|did|will|would) (?:\w+ )?have to\b|\bnobody\b/.test(t),
     ['(\\w+) must (?!not\\b|have\\b|be \\w+ing\\b)(?=\\w)', (all, who) => `${who} ${withS(who, 'have')} to `], ['(?<!\\b(?:might|may|could|should|to) )(?:has|have) to (?=\\w)', 'must ']],
+  // "Já" is "already" for what is done and "before" for what somebody has lived: "I have already eaten", "I have seen this movie before".
+  ['já', whole,
+    [`^(${WHO}) (have|has) (?!(?:not|never|already|ever)\\b)((?:\\w+ )+?)before$`, (all, who, have, rest) => [`${who} ${have} already ${rest}`.trim(), `${who} ${have} ${rest}already`, `${who} ${have} ${rest}`.trim()]],
+    [`^(have|has) (${WHO}) ever (.+)$`, (all, have, who, rest) => [`${have} ${who} ${rest} before`, `${have} ${who} ever ${rest} before`]], [`^(have|has) (${WHO}) (?!(?:already|ever)\\b)(.+) before$`, '$1 $2 ever $3'],
+    [`^(${WHO} (?:have|has) (?!(?:not|never|already|ever)\\b).+ (?:once|twice|(?:\\d+|many|several|a few) times))$`, '$1 before'], [`^(${WHO} (?:have|has) (?:been to|seen|met|heard|tried|visited) (?!.*\\b(?:once|twice|times|before|already|since|for|a lot)\\b).+)$`, '$1 before']],
   ['já', t => !/\b(?:ever|already|yet|not|never)\b/.test(t), ['^((?:\\w+ )?\\w+) (have|has|had) (?=(?:been|done|gone|seen|had|made|read|met|lost|bought|left|\\w+e[dn])\\b)', '$1 $2 already ']],
   ['já', always, ['(?<!\\b(?:will|would|could|should|might|may|must|to|not) )(?:have|has) already (?!been\\b)(\\w+)', (all, pp) => `already ${toPast(pp)}`],
     ['(?<!\\b(?:am|is|are|was|were|have|has|had|be|been|not) )\\b(?!(?:am|is|are|was|were|have|has|had|be|been|not)\\b)(\\w+) already (\\w+)', (all, who, past) => (toParticiple(past) ? `${who} ${withS(who, 'have')} already ${toParticiple(past)}` : all)]],
+  ['já', always,
+    [`\\balready ${TAIL}$`, '$1 already'], [`^((?:am|is|are|was|were|have|has|had) ${WHO}) ${TAIL}already$`, (all, who, rest) => `${who} already ${rest.trim()}`],
+    [`(?<!^(?:am|is|are|was|were|have|has|had|do|does|did) )\\b(${WHO}) (?!(?:not|never|already)\\b)${TAIL}already$`, (all, who, rest) => [`${who} already ${rest.trim()}`, ...(helps(rest) ? [`${who} ${rest.trim().replace(' ', ' already ')}`] : [])]],
+    // "We have sold them" already says that it is done, and "we sold them" does not.
+    ['\\b(have|has|had) already (?=\\w)', '$1 ']],
+  // "I only found one" and "I found only one".
+  ['só|apenas|somente', always,
+    [`(?<!^|\\b(?:the|an|my|your|his|her|our|their|if|not|${HELPER}|have|has|had) )\\bonly (?!(?:${HELPER}|${ONE}|have|has|had|do|does|did|if|when|then|after|because|until|just|an?|one|the|\\d+|for|in|on|at|to|with|by|from|about)\\b)(\\w+) (?=\\w)`, '$1 only '],
+    [`(${WHO}) (?!(?:${HELPER}|have|has|had|do|does|did|not|and|or|but)\\b)(\\w+) only (?=\\w)`, '$1 only $2 ']],
+  ['tod[oa]s?', always, ['\\b(we|you|they) (are|were|have|had|can|could|will|would|should|must|might|may|do|did) all\\b', '$1 all $2'], ['\\b(we|you|they) all (are|were|have|had|can|could|will|would|should|must|might|may|do|did)\\b', '$1 $2 all']],
+  ['ainda', always, ['\\b(would|could|can|will|might|may) still (?!not\\b)(?=\\w)', 'still $1 '], ['\\bstill (would|could|can|will|might|may) (?!not\\b)(?=\\w)', '$1 still ']],
+  ['daqui a', always, [`\\bin ${SPELL}(?!'|\\w| (?:from now|ago))`, fromNow], [`\\b${SPELL} from now\\b`, fromNow], [`\\bin ${SPELL}'s? time\\b`, fromNow]],
+  ['^aí', always, ['^(?:and )?(?:then|so) (?!(?:much|many|far)\\b)(?=\\w)', () => ['then ', 'and then ', 'so ']]],
+  ['assim(?! que)', simple, ['^it is (.+) (?:(?:this|that) way|like (?:this|that))$', 'this way is $1'], ['^(?:this|that) way is (.+)$', 'it is $1 this way']],
+  ['dev*', always,
+    ['(\\w+) should not (?!have\\b)(?=\\w)', (all, who) => `${who} ${beFor(who)} not supposed to `], ['\\b(?:am|is|are) not supposed to (?!have\\b)(?=\\w)', 'should not '],
+    [`^((?:(?:what|which|who|where|when|why|how)\\b(?: \\w+)? )?)should (${ONE}) (?!(?:not|have)\\b)(?=\\w)`, (all, wh, who) => `${wh}${beFor(who)} ${who} supposed to `],
+    [`^((?:(?:what|which|who|where|when|why|how)\\b(?: \\w+)? )?)(?:am|is|are) (${ONE}) supposed to (?!have\\b)(?=\\w)`, '$1should $2 ']],
+  ['(?:tem|há|tinha|havia) (?:alguém|ninguém)', whole,
+    [`^there (is|was) (somebody|nobody) ${PLACED}`, '$2 $1 '], [`^(somebody|nobody) (is|was) ${PLACED}`, 'there $2 $1 '],
+    [`^(is|was) there (anybody|somebody) ${PLACED}`, '$1 $2 '], [`^(is|was) (anybody|somebody) ${PLACED}`, '$1 there $2 ']],
+  // "And neither does she", "nor does she", "and she doesn't either". "And so do I", "and I do too".
+  ['também|nem', always,
+    [`\\b(?:and neither|and nor|nor|neither) (${AUX}) (${WHO}|\\w+)$`, (all, aux, who) => [`and ${who} ${aux} not either`, `and neither ${aux} ${who}`, `nor ${aux} ${who}`, `neither ${aux} ${who}`]],
+    [`(?<=\\w )(?:and|but) (${WHO}|\\w+) (${AUX}) not either$`, (all, who, aux) => [`and neither ${aux} ${who}`, `nor ${aux} ${who}`]], [`^(${WHO}|\\w+) (${AUX}) not either$`, 'neither $2 $1'], [`^neither (${AUX}) (${WHO}|\\w+)$`, '$2 $1 not either'],
+    [`\\bso (${AUX}) (${WHO}|\\w+)$`, '$2 $1 too'], [`(?<=^|\\band )(${WHO}|\\w+) (${AUX}) too$`, 'so $2 $1'],
+    [`^(?:neither (?:${AUX}) i|i (?:${AUX}) not either)$`, 'me neither'], [`^(?:so (?:${AUX}) i|i (?:${AUX}) too)$`, 'me too'],
+    ['^me neither$', () => ['neither do i', 'i do not either', 'neither am i', 'i am not either']], ['^me too$', () => ['so do i', 'i do too', 'so am i', 'i am too']]],
   ['muito', whole, [`^(${ONE}) really (${FOND})(s|es|d|ed)? ((?:(?!(?:in|on|at|with|from|for|when|and|but)\\b)[\\w']+(?: |$)){1,4})$`, '$1 $2$3 $4 a lot'], [`^(${ONE}) ((?:${FOND})(?:s|es|d|ed)?) (.+) a lot$`, '$1 really $2 $3']],
   ['muito|muita|bem|realmente', always, ['(?<!\\b(?:not|never|neither)\\b.*)\\bvery (?!(?:much|best|first|last|end|same|few|little|well|own|possible|likely)\\b)(?=\\w)', 'really '],
     ['\\b(am|is|are|was|were|be|been|looks?|looked|feels?|felt|seems?|seemed|sounds?|sounded|gets?|got|getting|an?)( not)? really (?=(?:good|bad|nice|funny|tired|cold|hot|big|small|hard|easy|happy|sad|old|important|interesting|expensive|cheap|busy|late|early|fast|slow|loud|quiet|strange|simple|kind|polite|smart|pretty|close|far|long|short|high|low|strong|weak|rich|poor|sick|hungry|angry|nervous|worried|proud|careful|useful|different|difficult|dangerous|beautiful|popular|rude|scared|excited|surprised|bored|boring|exciting|surprising|disappointed|thirsty|sleepy|warm|dark|heavy|light|young|sure|afraid|sorry|glad|well)\\b)', '$1$2 very ']],
@@ -148,6 +196,11 @@ const ROWS = [
     // "He's said to know" and "she's gone" are not "he said" and "she went".
     [`${MODAL}(\\w+) (?:have|has) (${HOW})?(?!not\\b|been\\b|said (?:to|that)\\b|(?:gone|done)$)(\\w+)`, (all, who, how = '', pp) => (fromParticiple(pp).length ? `${who} ${how}${toPast(pp)}` : all)],
     [`${MODAL}(\\w+) (?:have|has) not (?!been\\b)(\\w+)`, (all, who, pp) => fromParticiple(pp).map(v => `${who} did not ${v}`)], askedPast],
+  ['foi|fui|fomos|foram', always,
+    [`\\b(?:was|were) (${GOT})\\b`, 'got $1'], [`\\b(?!(?:have|has|had|not)\\b)(\\w+) got (${GOT})\\b`, (all, who, pp) => `${who} ${wasFor(who)} ${pp}`],
+    [`\\b(?:was|were) not (${GOT})\\b`, 'did not get $1'], [`(\\w+) did not get (${GOT})\\b`, (all, who, pp) => `${who} ${wasFor(who)} not ${pp}`],
+    [`^(?:was|were) (${WHO}|\\w+) (${GOT})\\b`, 'did $1 get $2'], [`^did (${WHO}|\\w+) get (${GOT})\\b`, (all, who, pp) => `${wasFor(last(who))} ${who} ${pp}`]],
+  ['tod[oa]|inteir[oa]', always, ['(?<!\\bfor )\\b(?:all|the whole|the entire) (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)\\b(?: long\\b)?', 'for the whole $1']],
   ['', always, [`\\b(there|\\w+) used to be\\b`, (all, who) => (who === 'there' ? ['there was', 'there were'] : `${who} ${wasFor(who)}`)],
     [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!be\\b)(\\w+)`, (all, verb) => pastOf(verb)], [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!(?:be|have|${STATE})\\b)(?=\\w)`, 'would '],
     ['\\bdid (\\w+(?: \\w+)?) use to\\b', 'did $1']],
@@ -190,7 +243,8 @@ const ROWS = [
   ['(?<!muito )bem', t => !NOT.test(t), ['\\b(?:very|really|pretty|quite) (?!much\\b)(?=\\w)', () => ['very ', 'pretty ', 'quite ']]],
   ['sum*|desaparec*', always, ['(\\w+) (?:is|are) gone\\b', (all, who) => [`${who} disappeared`, `${who} ${withS(who, 'have')} disappeared`]], ['(\\w+) (?:have |has )?(?:disappeared|vanished)\\b', (all, who) => `${who} ${beFor(who)} gone`]],
   // "The bear took the sandwich and it left": Portuguese has no "ele" there.
-  [from => !HE_SHE.test(from), always, [`^((?:${HAS}|an?) (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) (?:he|she|it|they) (?=\\w)`, '$1 ']],
+  [from => !HE_SHE.test(from), always, [`^((?:${HAS}|an?) (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) (?:he|she|it|they) (?=\\w)`, '$1 '],
+    [`^(${PLURAL} (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) they (?=\\w)`, '$1 ']],
   ['', always, [`\\b(if|wish|wishes|wished|as if|as though|like) (i|he|she|it|(?:${HAS}) \\w+) were\\b`, (all, link, who) => (who === 'i' || third(who.split(' ').at(-1)) ? `${link} ${who} was` : all)]],
   ['sem', always, ['\\bwithout (?:an?|any) (?=\\w)', 'with no '], ['\\bwith no (?=\\w)', 'without any '], [`\\bwith no (?=${BARE})`, 'without '], [`\\bwithout (?!(?:${HAS}|an?|any|me|you|him|her|it|us|them|nothing|anything|anybody|even|what|\\w+ing)\\b)(?=\\w)`, 'with no ']],
   ['import*', always, ['^would you mind if (i|we) (\\w+)', (all, who, verb) => (fromPast(verb).length ? fromPast(verb).map(v => `do you mind if ${who} ${v}`) : all)], ['^do you mind if (i|we) (\\w+)', (all, who, verb) => `would you mind if ${who} ${pastOf(verb)}`], ['^would you mind (?=\\w+ing\\b|not\\b)', 'do you mind '], ['^do you mind (?=\\w+ing\\b)', 'would you mind ']],

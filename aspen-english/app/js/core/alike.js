@@ -44,8 +44,10 @@ const ALSO = [
   ['\\bthe beginning\\b', 'the start'], ['\\bbeginning\\b', 'starting'], ['\\bbegin(s?)\\b', 'start$1'], ['\\bbeg[au]n\\b', 'started'], ['\\blend(s|ing)?\\b', 'loan$1'], ['\\blent\\b', 'loaned'], ['\\bquickly$', 'fast'],
   ['(?<!\\b(?:almost|not) )every (?!\\d|two\\b|other\\b|single\\b|now\\b|once\\b|few\\b)', 'each '], ['(?<!\\b(?:grocery|convenience|department|hardware|app) )store(s?)\\b', 'shop$1'],
   ['\\bshould (?=(?:i|we)\\b)', 'shall '], ['^never (?!(?:again|mind|have|has|had|been|in|before|an?|the|did|do|does|was|were|is|will|would|could)\\b)(?=[a-z])', 'do not ever '], ['\\bnowhere\\b', 'no place'],
+  // "To be loved, not to be understood" sets two things side by side: there the "not" stays where it is.
+  ['(?<!\\bto (?!try\\b)\\w+ (?:\\w+ )?)\\bnot to (?=[a-z])', 'to not '], ['\\b(not have|if \\w+ had) time\\b(?! of\\b)', '$1 the time'],
   // Speech lets the first word go: "Looks like rain."
-  ['^it (looks|sounds) (?=(?:like|as if|as though)\\b)', '$1 '],
+  ['^it (looks|sounds) (?=(?:like|as if|as though)\\b)', '$1 '], ['^it is (nice|good|great|lovely) to (?=(?:see|meet|hear|have)\\b)', '$1 to '],
 ].map(([x, y]) => [new RegExp(x, 'g'), y]);
 
 /** Portuguese has one word where English has two, unless the sentence sets one thing against another. */
@@ -87,7 +89,7 @@ const WHEN = [
   ['feliz*|contente*|bom que|alegr*', [`\\bglad (?=(?:to|${ONE}|the|my|your)\\b)`, 'happy ']],
   ['tod[oa]s?|inteir[oa]s?', ['\\ball (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)( long)?\\b', 'the whole $1']],
   ['tod[oa]s? (?:[oa]s? )?(?:segunda|terça|quarta|quinta|sexta|sábado|domingo)*|(?:às|nas) (?:segunda|terça|quarta|quinta|sexta)*|(?:aos|nos) (?:sábado|domingo)*', [`\\b(?:(?:on )?every|each) ${DAY}\\b|\\b(?:on )?${DAY}s\\b`, (all, a, b) => `every ${a ?? b}`]],
-  ['mais|outr[oa]s?', ['\\bone more (?!time\\b)(?=\\w)', 'another '], ['\\b(\\d+) more (?!than\\b)(\\w+)', 'another $1 $2']],
+  ['mais|outr[oa]s?', ['\\bone more (?!time\\b)(?=\\w)', 'another '], ['\\b(\\d+) more (?!than\\b)(\\w+)', 'another $1 $2'], ['\\b(\\d+ (?:second|minute|hour|day|night|week|month|year|dollar)s) more\\b(?! than\\b)', 'another $1']],
   ['muito|muita|bem|realmente', ['\\b(like|love|enjoy|miss|hurt|thank|want|help|appreciate)(s|d|ed|e?s)?((?: [\\w\']+){0,4}) (?:very|so) much$', '$1$2$3 a lot']],
   ['precis*|(?:ter|tenho|tem|têm|temos|tinha|tinham|teve|tive|tiver|tivemos|tiveram|teria|terá|terei|tendo) (?:que|de)', ['\\bneed(s|ed)? to (?=\\w)', (all, end) => ({ s: 'has to ', ed: 'had to ' })[end] ?? 'have to '], ['\\bneeding to (?=\\w)', 'having to ']],
   ['posso|podemos|poderia*|poderíamos', ['^(?:may|could) (?=(?:i|we)\\b)', 'can ']],
@@ -107,6 +109,8 @@ const WHEN = [
   ['medo|assustad*', [`\\b((?:${LOOKS}|so|too|very|really) )(?:scared|frightened)${STOP}`, '$1afraid']],
   ['sobre', ['\\b(book|report|article|lecture|speech|talk|advice|class|course|information|documentary|paper|study|essay|joke|question)(s?) on (?=\\w)', '$1$2 about ']],
   ['(?:lut*|brig*) com', [`\\b(fight|fights|fighting|fought) with (?=(?:${HAS}|an?|\\d+|each)\\b)`, '$1 ']],
+  ['assim(?! que)', ['\\b(?:(?:in )?(?:this|that) way|like that)\\b(?! (?:is|was)\\b)', 'like this']],
+  ['ajud*', [`\\b(help(?:s|ed|ing)? (?:me|you|him|her|it|us|them|somebody|${HAS} \\w+)) out\\b(?! of\\b)`, '$1']],
   ['esque[cç]*', ['\\b(forget|forgets|forgot|forgotten|forgetting) about (it|that|this|you|him|her|them)$', '$1 $2']],
   ['menos|exceto|não ser', ['\\b((?:every|no|any)(?:body|thing)) (?:but|other than|apart from|aside from|besides) ', '$1 except ']],
 ].map(([said, ...rules]) => [says(said), rules.map(([x, y]) => [new RegExp(x, 'g'), y])]);
@@ -131,14 +135,14 @@ const OPENING = new RegExp(`^(?:(?:yesterday|today|tomorrow|now|then|sometimes|w
 const resumed = s => { const who = OPENING.exec(s)?.[1]; return who ? s.replace(new RegExp(`\\b(and|but|or)( then)? ${who} (?=\\w)`, 'g'), (all, link, then = '') => `${link}${then} `) : s; };
 
 /** "By myself", "on my own" and "alone", when the person is the one of the sentence. For "a friend of mine", the Portuguese says whether it is "sozinha". */
-const alone = from => s => s.replace(/\b(?:by (my|your|him|her|it|our|them)sel(?:f|ves)|on (my|your|his|her|its|our|their) own(?=$| (?:and|but|or|in|at|on|for|because|when|since|last|this|yesterday|today|tonight|every|now|again|after|before|until|with|here|there)\b))\b/g, (all, a, b) => (new RegExp(`\\b${SELF[a ?? b]}\\b`).test(s) || ((SELF[a ?? b] === 'she' ? /sozinha/i : /sozinho/i).test(from) && /^(?:him|her|his)$/.test(a ?? b) && !new RegExp(`\\b(?:${ONE})\\b`).test(s)) ? 'alone' : all));
+const alone = from => s => s.replace(/\b(?:(?:all )?by (my|your|him|her|it|our|them)sel(?:f|ves)|on (my|your|his|her|its|our|their) own(?=$| (?:and|but|or|in|at|on|for|because|when|since|last|this|yesterday|today|tonight|every|now|again|after|before|until|with|here|there)\b))\b/g, (all, a, b) => (new RegExp(`\\b${SELF[a ?? b]}\\b`).test(s) || ((SELF[a ?? b] === 'she' ? /sozinha/i : /sozinho/i).test(from) && /^(?:him|her|his)$/.test(a ?? b) && !new RegExp(`\\b(?:${ONE})\\b`).test(s)) ? 'alone' : all));
 
 /** "Like dancing" and "like to dance" say the same. "Would like" only takes the second. */
 const DOING = /\b(like|love|hate|prefer|start|begin|beg[au]n|continue)(s|d|r?ed)? to (?!(?:the|an?|my|your|his|her|our|their|some|this|that|me|you|him|us|them|it)\b)([a-z]+)\b/g;
 const doing = s => s.replace(DOING, (all, verb, end = '', next, at) => (/\bwould\b(?!.*\b(?:and|but|because|so|if|when)\b)/.test(s.slice(0, at)) ? all : `${verb}${end} ${ingOf(next)}`));
 
 /** "Any" with "not" is "no": "do not have any" -> "have no". */
-const none = s => s.replace(/\b(do|does|did) not have any (?=\w)/g, (all, helper) => `${HAVING[helper]} no `).replace(/\b(there (?:is|are|was|were)) not any (?=\w)/g, '$1 no ')
+const none = s => s.replace(/\b(do|does|did) not have any (?=\w)/g, (all, helper) => `${HAVING[helper]} no `).replace(/\b(there (?:is|are|was|were)) not any (?=\w)/g, '$1 no ').replace(/\b(there (?:is|was)) not any(body|thing)\b/g, '$1 no$2')
   .replace(/\b(will|fut|would|could|should|might|can|must) not (\w+) any (?=\w)/g, '$1 $2 no ').replace(/\bdo not (know|want|need|see|like|say|do|have) any(body|thing|where)\b/g, '$1 no$2');
 const HAVING = { do: 'have', does: 'has', did: 'had' };
 
@@ -146,7 +150,10 @@ const HAVING = { do: 'have', does: 'has', did: 'had' };
 const portuguese = from => (typeof from === 'string' ? from : '');
 
 const names = text => (text.match(/(?<=[^.!?"] )\p{Lu}[\p{L}]+/gu) ?? []).map(w => w.toLowerCase());
-const subjects = text => `(?:${[SUBJECT, ...names(text)].join('|')})\\b`;
+/** Who does it in what is said or thought: "money" in "he said that money can't swim". */
+const REPORTED = new RegExp("\\b(?:says?|said|thinks?|thought|knows?|knew|hopes?|hoped|believes?|believed|means?|meant|hears?|heard|guess|feels?|felt|sees?|saw|finds?|found|notice[sd]?|realize[sd]?|forgets?|forgot|remembers?|remembered|swears?|swore|promised?|sure|glad|sorry|afraid|told \\w+) (?:that )?(\\w+) (?=(?:can|could|will|would|should|might|may|must|is|are|was|were|has|have|had|do|does|did)(?:n?'t)?\\b|won't)", 'g');
+const reported = text => [...text.toLowerCase().matchAll(REPORTED)].map(([, who]) => who);
+const subjects = text => `(?:${[SUBJECT, ...names(text), ...reported(text)].join('|')})\\b`;
 const loose = text => new RegExp(`(?<=\\w)(?<!\\b(?:${POINTS})) that (?=${subjects(text)})`, 'gi');
 /** "I think that he's right" -> "I think he's right". */
 export const thatless = text => text.replace(loose(text), ' ');

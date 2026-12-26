@@ -617,7 +617,7 @@ Americans often say "someplace" and "anyplace" for "somewhere" and "anywhere" in
 Is there {anybody} home? | Tem alguém em casa? == {Is there anyone|Is anyone} {home|at home}?
 Say {something} nice or say {nothing}. | Diga algo gentil ou não diga nada. == Say something {nice|kind} or {don't say anything|say nothing}.
 There's {nowhere} to hide. | Não há onde se esconder.
-Can I get you {anything|something} else? | Posso trazer mais alguma coisa? == {Can|Could|May} I {bring|get} you {anything else|something else}?
+Can I get you {anything|something} else? | Posso trazer mais alguma coisa? == {Can|Could|May} I {bring|get} you {anything else|something else}? == {Is there anything|Anything} else I can {get|bring} you?
 {Somebody} has to say {something} about the smell. | Alguém tem que dizer alguma coisa sobre o cheiro.
 Money always goes {somewhere}. Your job is to find out where. | O dinheiro sempre vai para algum lugar. Seu trabalho é descobrir para onde. == Money always goes somewhere. Your job is to {find out|figure out|discover} where.
 
@@ -967,7 +967,7 @@ Same in both. "Either way" (in both cases) is very common in speech: "Either way
 {Neither} answer is correct. | Nenhuma das duas respostas está certa. == {Neither of the answers|Neither of the two answers} is {correct|right}.
 You can park on {either} side. | Pode estacionar de qualquer lado. == You can park on any side.
 We {both} know that isn't true. | Nós dois sabemos que isso não é verdade. == We both know {it isn't|this isn't|that that isn't|that this isn't} true.
-I asked two doctors, and {neither of} them agreed with the other. | Perguntei a dois médicos, e nenhum concordou com o outro. == I asked two doctors, and {neither agreed|neither one agreed|neither of them agreed} with the other.
+I asked two doctors, and {neither of} them agreed with the other. | Perguntei a dois médicos, e nenhum concordou com o outro. == I asked two doctors, and {neither agreed|neither one agreed|neither of them agreed} with the other. == I asked two doctors, and {neither agreed|neither one agreed|neither of them agreed} with the other one.
 In a good deal {both} sides win. In a bad one, {neither} does. | Num bom negócio, os dois lados ganham. Num ruim, nenhum.
 
 ~words

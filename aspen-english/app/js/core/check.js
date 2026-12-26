@@ -137,7 +137,8 @@ const COUNT = `(?:an?(?: few| couple of| long)?|several|many|\\d+|${[...ONES, ..
 const TIME = `(?:${[
   `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'at (?:night|noon|midnight)', `all (?:day|week|${PART})`,
   `(?:last|next|this|every|each) (?:${DAY}|${PART}|${SEASON}|day|week|weekend|month|year|semester)(?: ${PART})?`, `on ${DAY}s?(?: ${PART}s?)?`,
-  `${COUNT} (?:second|minute|hour|day|night|week|month|year|time)s? ago`, `in (?:${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}))`,
+  `${COUNT} (?:second|minute|hour|day|night|week|month|year|time)s? (?:ago|from now)`, `in (?:${COUNT} (?:second|minute|hour|day|night|week|month|year)s?|${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}|end))`,
+  `by (?:${DAY}|${MONTHS.join('|')}|noon|midnight|tomorrow|tonight|then|\\d{4})`, 'some ?day', 'one day', 'now(?! that)',
 ].join('|')})`;
 const LINK = '(?:as soon as|as long as|even though|even if|every time|by the time|in case|in spite of|despite|whenever|when|while|unless|if|because|' +
   'although|though|since|before|after|until|once|without)';
@@ -249,15 +250,17 @@ const SPOKEN = { gonna: ['going to'], wanna: ['want to', 'want a'], gotta: ['got
 /** "Gonna" only stands before a verb: nobody says it before a place. */
 const PLACE = new Set('the a an my your his her its our their this that bed school church town college jail class'.split(' '));
 
-/** Little words that speech lets go when a sentence begins: "You better go", "Want some soup?". */
-const DROPPED = [[/^(i|you|he|she|we|they) better(?= \w)/i, "$1'd better"], [/^want(?= (?:to|an?|some|any|me|the|another|more)\b.*\?$)/i, 'Do you want']];
+/** Little words that speech lets go when a sentence begins, and what may have been there: "You better go", "Want some soup?", "Can't find my glove". */
+const DROPPED = [[/^(i|you|he|she|we|they) better(?= \w)/i, "$1'd better"], [/^want(?= (?:to|an?|some|any|me|the|another|more)\b.*\?$)/i, 'Do you want'],
+  [/^(?:can't|couldn't|haven't|won't|shouldn't|wouldn't)(?= \w)(?!.*\?$)/i, all => `I ${all.toLowerCase()}`, all => `It ${all.toLowerCase()}`], [/^took(?= (?:me|us|him|her|them|you)\b)/i, 'It took'], [/^hope(?= (?:to|he|she|it|they|you|the|my|your|this|that)\b)/i, 'I hope'], [/^glad(?= (?:to|he|she|it|they|you|i|we)\b)/i, "I'm glad"],
+  [/^depends(?= on\b)/i, 'It depends'], [/^doesn't(?= (?:matter|make (?:any )?sense)\b)/i, "It doesn't"]];
 
 /** The sentence as it goes on paper, in each way its spoken words can be read: { text, typos }. Nothing when it has none. */
 function onPaper(answer) {
-  const said = answer.trim(), dropped = DROPPED.find(([piece]) => piece.test(said));
-  if (dropped) {
-    const text = said.replace(...dropped), got = dropped[0].exec(said)[0];
-    return [{ text, typos: [{ got, want: text.slice(0, text.length - said.length + got.length), spoken: true }] }];
+  const said = answer.trim(), [piece, ...starts] = DROPPED.find(([start]) => start.test(said)) ?? [];
+  if (piece) {
+    const got = piece.exec(said)[0];
+    return starts.map(there => { const text = said.replace(piece, there); return { text, typos: [{ got, want: text.slice(0, text.length - said.length + got.length), spoken: true }] }; });
   }
   const words = tokens(answer), full = words.map((w, i) => (w.toLowerCase() === 'gonna' && PLACE.has(words[i + 1]?.toLowerCase()) ? null : Object.hasOwn(SPOKEN, w.toLowerCase()) && SPOKEN[w.toLowerCase()]));
   if (!full.some(Boolean)) return [];

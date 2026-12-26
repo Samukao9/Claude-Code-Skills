@@ -38,7 +38,7 @@ The comma before the last and has a name: the Oxford comma. The funny thing is t
 ~say
 He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties. == He {neither smoked nor danced|didn't smoke or dance}, and nobody missed him at the parties.
 You can {either} open the letter {or} live with it. | Você pode ou abrir a carta ou conviver com ela.
-She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré. == She was both the lawyer and the defendant. == She was the lawyer and the {accused|defendant} at the same time.
+She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré. == She was both the lawyer and the defendant. == She was the lawyer and the {accused|defendant} at the same time. == She was, at the same time, the lawyer and the {accused|defendant}.
 I came to see the sea, {to eat|eat} a fish and {to forget|forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome. == I've come to see the sea, {eat|to eat} a fish and {forget|to forget} a name.
 The storm took {not only|~not just} the roof {but also|~but} the argument. | A tempestade levou não só o telhado, mas também a discussão.
 Investors want {neither} surprises {nor} poetry, {but|~yet} they pay for both. | Os investidores não querem surpresas nem poesia, mas pagam pelas duas. == Investors don't want surprises or poetry, but they pay for both.

@@ -145,7 +145,18 @@ trein(?:ar|ei|ou|a|am|aram|ava|avam|ando|e|em); practice~|train~; _ my|your|his|
 machu[cq]*; injure~|hurt~hurt~hurt
 observ*; watch~|observe~
 reform*; renovate~|remodel~
-analis*; analyze~|examine~
+analis*; analyze~|examine~|review~
+resolv*; solve~|resolve~|fix~|sort~ out|work~ out
+pens*; think~thought~thought about|think~thought~thought of; _ it|that|this|what|how|whether
+assassin*; murderer+|killer+
+centavo*; cent+|penny+
+gorro*; hat+|beanie+|cap+
+copos?; glass/glasses|cup+
+avó|vovó; grandmother+|grandma+
+avô|vovô; grandfather+|grandpa+
+motor*; engine+|motor+
+lá fora; outside|outdoors|out there
+aqui fora; outside|outdoors|out here
 perceb*; notice~|realize~
 respond*; answer~|reply~|respond~; _ to|the|an?|my|your|his|her|its|our|their|this|that|these|those|it|me|you|him|us|them|no|some|any|all|every|each|for|questions?|\\d+
 suport*|aguent*|atur*|toler*; stand~stood~stood|bear~bore~borne|handle~|tolerate~|put~put~put up with

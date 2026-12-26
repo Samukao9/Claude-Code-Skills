@@ -34,7 +34,7 @@ Americans say "a slice of cheese" and "two coffees, please" (two cups). The noun
 ~say
 {Money} isn't everything, but {a sandwich} is something. | Dinheiro não é tudo, mas um sanduíche já é alguma coisa.
 There{'s sand} in my shoes, my ears and my opinions. | Tem areia nos meus sapatos, nos meus ouvidos e nas minhas opiniões. == {There's|I have} sand in my shoes, {my ears|in my ears} and {my opinions|in my opinions}.
-How {much} {luggage|baggage} do you have for one night? | Quanta bagagem você tem para uma noite só? == How much {luggage|baggage} do you have for {just|only} one night?
+How {much} {luggage|baggage} do you have for one night? | Quanta bagagem você tem para uma noite só? == How much {luggage|baggage} do you have for {just|only} one night? == How much {luggage|baggage} do you have for one night only?
 I have {good news|some good news} and {some information|information} about the goat. | Tenho uma boa notícia e umas informações sobre o bode.
 She packed {two loaves of bread}, {a piece of} rope and no explanation. | Ela pôs na mala dois pães, um pedaço de corda e nenhuma explicação. == She put two loaves of bread, a piece of rope and no explanation in {her|the} {suitcase|bag}.
 {Knowledge} is power, but {information} is only {a lot of|lots of|a pile of|a bunch of} {paper}. | Conhecimento é poder, mas informação é só um monte de papel. == Knowledge is power, but information is just {a lot of|a pile of|a bunch of} paper.
@@ -400,7 +400,7 @@ There's {a} man at {the} door. He says {the|~this} house is his. | Tem um homem 
 I met {a} girl in {a} bookstore. {The} bookstore closed. {The} girl stayed. | Conheci uma moça numa livraria. A livraria fechou. A moça ficou. == I met a girl {at|in} a bookstore. The bookstore closed. The girl stayed. == I met a {young woman|woman} {at|in} a bookstore. The bookstore closed. The {young woman|woman} stayed.
 He eats {an} onion {a|~every|~per} day. Nobody sees {the} doctor, or him. | Ele come uma cebola por dia. Ninguém vê o médico, nem a ele.
 Could you pass {the} salt and {the} secret? | Pode me passar o sal e o segredo? == {Could|Can|Would} you pass {me the|the} salt and the secret?
-We took {a|~the} wrong turn at {the} right moment. | Pegamos um caminho errado na hora certa. == We took {a wrong turn|the wrong turn|the wrong road|the wrong way} at the right {moment|time}. == We took the wrong path at the right {time|moment}.
+We took {a|~the} wrong turn at {the} right moment. | Pegamos um caminho errado na hora certa. == We took {a wrong turn|the wrong turn|the wrong road|the wrong way} at the right {moment|time}. == We took the wrong path at the right {time|moment}. == We took a wrong {turn|road|path} at the right {time|moment}.
 {A} rumor started {the|~a} run on {the} bank, and {the} run made {the} rumor true. | Um boato começou a corrida ao banco, e a corrida tornou o boato verdadeiro.
 
 ~words

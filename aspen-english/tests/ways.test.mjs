@@ -377,3 +377,253 @@ test('a rule stops where the sentence would change', () => {
     ['A longo prazo, vale a pena.', "In the long term, it's worth it.", "In the long run, it's worth it."],
   ]);
 });
+
+test('"já" goes before the verb and at the end', () => {
+  right([
+    ['Já tomei quatro cafés.', "I've already had four coffees.", "I've had four coffees already."],
+    ['Já esgotamos as luvas.', "We've sold out of gloves already.", "We've already sold out of gloves."],
+    ['Já são nove horas.', "It's already nine o'clock.", "It's nine o'clock already."],
+    ['Ela já saiu?', 'Has she already left?', 'Has she left already?'],
+    ['Você já esteve no Canadá?', 'Have you ever been to Canada?', 'Have you been to Canada before?'],
+    ['Vocês já se conhecem?', 'Have you met before?', 'Have you ever met?'],
+    ['Eu já vi esse filme.', "I've seen this movie before.", "I've already seen this movie."],
+    ['Eu já vi esse filme.', "I've seen this movie before.", "I've seen this movie already."],
+    ['Já estive em Chicago três vezes.', "I've been to Chicago three times.", "I've been to Chicago three times before."],
+    ['Já fiz isso uma vez.', "I've done this once.", "I've done this once before."],
+    ['Já vendemos todas as luvas.', "We've already sold all the gloves.", "We've sold all the gloves."],
+    ['Ela já saiu.', "She's already left.", "She's left."],
+    ['Quando eu cheguei, ela já tinha saído.', 'When I got there, she had already left.', 'When I got there, she had left.'],
+  ]);
+  wrong([
+    ['Já vendemos todas as luvas.', "We've already sold all the gloves.", 'We sold all the gloves.'],
+    ['São sete da manhã, e a loja já está cheia.', "It's seven in the morning, and the shop is already full.", "It's seven in the morning, and the shop is full."],
+    ['A loja já está cheia.', 'The shop is already full.', 'The shop is full.'],
+    ['Você já sabe a resposta.', 'You already know the answer.', 'You know the answer.'],
+    ['Eu não estava com fome porque já tinha almoçado.', "I wasn't hungry because I already had lunch.", "I wasn't hungry because I had lunch."],
+    ['Eu não estava com fome porque já tinha almoçado.', "I wasn't hungry because I already had lunch.", "I wasn't hungry because I had already lunch."],
+    ['Já tive que trocar de número duas vezes.', "I've had to switch numbers twice.", 'I had to switch numbers twice.'],
+    ['Eu já terminei.', "I've already finished.", "I've finished before."],
+    ['Eu já terminei.', "I've already finished.", "I've finished yet."],
+    ['Você já comeu?', 'Have you eaten yet?', 'Have you eaten before?'],
+    ['Já tomei quatro cafés.', "I've already had four coffees.", "I've had already four coffees."],
+    ['Já faz dois anos que ela saiu.', "It's been two years since she left.", "It's been two years before she left."],
+  ]);
+});
+
+test('how long from now', () => {
+  right([
+    ['Daqui a um ano, eu vou ter economizado o bastante.', "In a year, I'll have saved enough.", "A year from now, I'll have saved enough."],
+    ['Daqui a um ano, eu vou ter economizado o bastante.', "In a year, I'll have saved enough.", "In a year's time, I'll have saved enough."],
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be back ten minutes from now."],
+    ['Onde você vai estar daqui a dez anos?', 'Where will you be ten years from now?', 'Where will you be in ten years?'],
+    ['Onde você vai estar daqui a dez anos?', 'Where will you be in ten years?', "Where will you be in ten years' time?"],
+  ]);
+  wrong([
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be back from here to ten minutes."],
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be back after ten minutes from now."],
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be back in ten minutes ago."],
+    ['Daqui a pouco eu volto.', "I'll be back soon.", "I'll be back in soon."],
+  ]);
+});
+
+test('"aí" and "assim"', () => {
+  right([
+    ['Aí o lustre caiu.', 'Then the chandelier fell.', 'And then the chandelier fell.'],
+    ['Aí o lustre caiu.', 'And then the chandelier fell.', 'So the chandelier fell.'],
+    ['Aí ele pediu a conta.', 'So he asked for the check.', 'Then he asked for the check.'],
+    ['Não fale assim comigo.', "Don't talk to me like that.", "Don't talk to me like this."],
+    ['Não fale assim comigo.', "Don't talk to me like that.", "Don't talk to me that way."],
+    ['Assim é mais fácil.', "It's easier this way.", "It's easier like this."],
+    ['Assim é mais fácil.', "It's easier this way.", 'This way is easier.'],
+  ]);
+  wrong([
+    ['Aí o lustre caiu.', 'Then the chandelier fell.', 'There the chandelier fell.'],
+    ['Não fale assim comigo.', "Don't talk to me like that.", "Don't talk to me so."],
+    ['Não fale assim comigo.', "Don't talk to me like that.", "Don't talk to me that."],
+    ['Assim que ela chegar, eu saio.', "As soon as she gets here, I'll leave.", "Like this she gets here, I'll leave."],
+  ]);
+});
+
+test('one subject for two verbs', () => {
+  right([
+    ['As pessoas compram menos, mas reclamam mais.', 'People buy less, but they complain more.', 'People buy less, but complain more.'],
+    ['Os clientes compram menos e reclamam mais.', 'Customers buy less and they complain more.', 'Customers buy less and complain more.'],
+    ['Eu costumo levantar às seis, mas nunca me sinto pronto.', 'I usually get up at six, but I never feel ready.', 'I usually get up at six, but never feel ready.'],
+    ['O meu irmão ligou, mas não deixou recado.', "My brother called, but he didn't leave a message.", "My brother called, but didn't leave a message."],
+  ]);
+  wrong([
+    ['Choveu, e nós ficamos em casa.', 'It rained, and we stayed home.', 'It rained, and stayed home.'],
+    ['As pessoas compram menos, mas eles reclamam mais.', 'People buy less, but they complain more.', 'People buy less, but complains more.'],
+    ['A minha irmã ligou, mas eu não atendi.', "My sister called, but I didn't answer.", "My sister called, but didn't answer."],
+  ]);
+});
+
+test('"foi roubado": was stolen, got stolen', () => {
+  right([
+    ['A minha bicicleta foi roubada.', 'My bike was stolen.', 'My bike got stolen.'],
+    ['A minha bicicleta foi roubada.', 'My bike has been stolen.', 'My bike got stolen.'],
+    ['Três janelas foram quebradas.', 'Three windows got broken.', 'Three windows were broken.'],
+    ['Ele foi demitido ontem.', 'He was fired yesterday.', 'He got fired yesterday.'],
+    ['Ninguém foi preso.', 'Nobody was arrested.', 'Nobody got arrested.'],
+    ['Eu fui convidado para o casamento.', 'I was invited to the wedding.', 'I got invited to the wedding.'],
+  ]);
+  wrong([
+    ['A minha bicicleta foi roubada.', 'My bike was stolen.', 'My bike got stole.'],
+    ['A minha bicicleta foi roubada.', 'My bike was stolen.', 'My bike was got stolen.'],
+    ['A casa foi construída em 1920.', 'The house was built in 1920.', 'The house got built in 1920.'],
+    ['Três janelas foram quebradas.', 'Three windows got broken.', 'Three windows was broken.'],
+  ]);
+});
+
+test('the whole week', () => {
+  right([
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained the whole week.'],
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained all week long.'],
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained the entire week.'],
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained for the whole week.'],
+    ['Eu trabalhei o dia todo.', 'I worked the whole day.', 'I worked all day long.'],
+    ['Você passou a noite inteira acordado?', 'Were you up all night?', 'Were you up the whole night?'],
+  ]);
+  wrong([
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained all the week.'],
+    ['Choveu a semana inteira.', 'It rained all week.', 'It rained the all week.'],
+    ['Choveu toda semana.', 'It rained every week.', 'It rained all week.'],
+  ]);
+});
+
+test('"talvez" with a negative', () => {
+  right([
+    ['Talvez ela não venha.', 'She might not come.', "Maybe she won't come."],
+    ['Talvez ela não venha.', "Maybe she won't come.", 'She may not come.'],
+    ['Talvez ele não saiba.', 'He might not know.', "Maybe he doesn't know."],
+    ['Talvez ele não tenha dinheiro.', "Maybe he doesn't have any money.", 'He might not have any money.'],
+    ['Talvez a loja não abra amanhã.', 'The store might not open tomorrow.', "Maybe the store won't open tomorrow."],
+  ]);
+  wrong([
+    ['Talvez ela não venha.', 'She might not come.', "Maybe she don't come."],
+    ['Talvez ela não venha.', 'She might not come.', "She mightn't to come."],
+    ['Talvez ela não tenha vindo.', 'She might not have come.', "Maybe she won't have come."],
+  ]);
+});
+
+test('"não deve", "o que eu devo": supposed to', () => {
+  right([
+    ['Você não deveria estar aqui.', "You shouldn't be here.", "You're not supposed to be here."],
+    ['Você não deve tocar nisso.', "You're not supposed to touch that.", "You shouldn't touch that."],
+    ['O que eu devo fazer?', 'What should I do?', 'What am I supposed to do?'],
+    ['Devo esperar aqui?', 'Should I wait here?', 'Am I supposed to wait here?'],
+  ]);
+  wrong([
+    ['Você deveria comer mais.', 'You should eat more.', "You're supposed to eat more."],
+    ['Você não deveria ter vindo.', "You shouldn't have come.", "You're not supposed to have come."],
+    ['O que eu devo fazer?', 'What should I do?', 'What I am supposed to do?'],
+    ['O que eu devo fazer?', 'What should I do?', 'What am I suppose to do?'],
+  ]);
+});
+
+test('"tem alguém": there is somebody, somebody is', () => {
+  right([
+    ['Tem alguém na porta.', "There's somebody at the door.", "Somebody's at the door."],
+    ['Tem alguém na porta.', 'Someone is at the door.', "There's someone at the door."],
+    ['Não tem ninguém em casa.', "Nobody's home.", "There's nobody home."],
+    ['Tem alguém em casa?', 'Is anybody home?', 'Is there anybody home?'],
+    ['Tem alguém aí?', 'Is there anybody there?', 'Is anybody there?'],
+    ['Tem alguém te esperando.', "There's somebody waiting for you.", 'Somebody is waiting for you.'],
+  ]);
+  wrong([
+    ['Tem alguém na porta.', "There's somebody at the door.", 'Have somebody at the door.'],
+    ['Tem alguém na porta.', "There's somebody at the door.", 'Is somebody at the door.'],
+    ['Tem alguém que fala grego.', "There's somebody who speaks Greek.", 'Somebody is who speaks Greek.'],
+  ]);
+});
+
+test('neither do I, I do not either; so do I, I do too', () => {
+  right([
+    ['Eu não esquio, e ela também não.', "I don't ski, and neither does she.", "I don't ski, and she doesn't either."],
+    ['Eu não esquio, e ela também não.', "I don't ski, and she doesn't either.", "I don't ski, and neither does she."],
+    ['Eu não esquio, e ela também não.', "I don't ski, and she doesn't either.", "I don't ski, nor does she."],
+    ['Ele esquia, e eu também.', 'He skis, and so do I.', 'He skis, and I do too.'],
+    ['Ele esquia, e eu também.', 'He skis, and I do too.', 'He skis, and so do I.'],
+    ['Ela está cansada, e o irmão dela também.', 'She is tired, and so is her brother.', 'She is tired, and her brother is too.'],
+  ]);
+  wrong([
+    ['Eu não esquio, e ela também não.', "I don't ski, and neither does she.", "I don't ski, and she doesn't too."],
+    ['Eu não esquio, e ela também não.', "I don't ski, and neither does she.", "I don't ski, and neither doesn't she."],
+    ['Eu não esquio, e ela também não.', "I don't ski, and neither does she.", "I don't ski, and neither she does."],
+    ['Ele esquia, e eu também.', 'He skis, and so do I.', 'He skis, and so I do.'],
+  ]);
+});
+
+test('spoken English drops the subject that opens the sentence', () => {
+  const said = ([pt, target, answer]) => { const { verdict: v, typos = [] } = checkAnswer(answer, [target], { from: pt }); return [v, typos.some(t => t.spoken)]; };
+  for (const row of [
+    ['Não consigo achar a outra luva.', "I can't find the other glove.", "Can't find the other glove."],
+    ['Não consegui dormir ontem à noite.', "I couldn't sleep last night.", "Couldn't sleep last night."],
+    ['Levei uma semana para ler.', 'It took me a week to read it.', 'Took me a week to read it.'],
+    ['Não te vejo há anos.', "I haven't seen you in years.", "Haven't seen you in years."],
+    ['Não deve levar mais de dez minutos.', "It shouldn't take more than ten minutes.", "Shouldn't take more than ten minutes."],
+    ['Não pode ser verdade.', "It can't be true.", "Can't be true."],
+    ['Espero que ela goste do presente.', 'I hope she likes the gift.', 'Hope she likes the gift.'],
+  ]) assert.deepEqual(said(row), ['typo', true], row[2]);
+  assert.equal(verdict(['Ela gosta de neve.', 'She likes snow.', 'Likes snow.']), 'wrong');
+  assert.equal(verdict(['Está chovendo.', "It's raining.", 'Is raining.']), 'wrong');
+  assert.equal(verdict(['É importante.', "It's important.", 'Is important.']), 'wrong');
+  assert.equal(verdict(['Ela não consegue achar a luva.', "She can't find the glove.", "Can't find the glove."]), 'wrong');
+});
+
+test('more words that go in pairs', () => {
+  right([
+    ['O assassino usava um gorro.', 'The murderer wore a hat.', 'The killer wore a beanie.'],
+    ['Não tenho um centavo.', "I don't have a cent.", "I don't have a penny."],
+    ['Eles analisaram o contrato.', 'They analyzed the contract.', 'They reviewed the contract.'],
+    ['Ela resolveu o problema.', 'She solved the problem.', 'She resolved the problem.'],
+    ['Quebrei um copo.', 'I broke a glass.', 'I broke a cup.'],
+    ['A minha avó esquia.', 'My grandmother skis.', 'My grandma skis.'],
+    ['O meu avô esquia.', 'My grandfather skis.', 'My grandpa skis.'],
+    ['Estou pensando em você.', "I'm thinking about you.", "I'm thinking of you."],
+    ['Está frio lá fora.', "It's cold outside.", "It's cold outdoors."],
+    ['O motor parou.', 'The engine stopped.', 'The motor stopped.'],
+    ['Você pode me ajudar com isso?', 'Can you help me with this?', 'Can you help me out with this?'],
+  ]);
+  wrong([
+    ['Você pode me ajudar com isso?', 'Can you help me with this?', 'Can you help out me with this?'],
+    ['Pense nisso.', 'Think about it.', 'Think of it.'],
+    ['Um copo de leite, por favor.', 'A glass of milk, please.', 'A milk glass, please.'],
+  ]);
+});
+
+test('little words that English puts in more than one place', () => {
+  right([
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "In ten minutes, I'll be back."],
+    ['Daqui a dez anos, ninguém vai lembrar.', 'In ten years, nobody will remember.', 'Nobody will remember in ten years.'],
+    ['Até sexta eu termino.', "By Friday, I'll be done.", "I'll be done by Friday."],
+    ['Um dia você vai conseguir perdoá-lo.', "Someday you'll be able to forgive him.", "You'll be able to forgive him someday."],
+    ['Eu só encontrei uma colher.', 'I only found one spoon.', 'I found only one spoon.'],
+    ['No fim, o dragão só queria fogo.', 'In the end, the dragon wanted only fire.', 'In the end, the dragon only wanted fire.'],
+    ['Todos nós já passamos por isso.', "We've all been through this.", 'We all have been through this.'],
+    ['Eles são todos loucos.', "They're all crazy.", 'They all are crazy.'],
+    ['Ele também fala grego.', 'He speaks Greek too.', 'He speaks Greek also.'],
+    ['Eu ainda assim me atrasaria.', "I'd still be late.", 'I still would be late.'],
+    ['Ele ainda não sabe.', "He doesn't know yet.", "He doesn't yet know."],
+    ['Eu preciso de mais duas semanas.', 'I need two more weeks.', 'I need two weeks more.'],
+    ['Eu não estava com fome porque já tinha almoçado.', "I wasn't hungry because I'd already had lunch.", "I wasn't hungry because I'd had lunch already."],
+    ['A esta altura, até o bolo já sabe.', 'At this point, even the cake already knows.', 'At this point, even the cake knows already.'],
+    ['Ela fingiu que não me conhecia.', 'She pretended not to know me.', 'She pretended to not know me.'],
+    ['Meu pai dizia que dinheiro não sabe nadar.', "My father said that money can't swim.", "My father said money can't swim."],
+    ['Dizem que os gatos são orgulhosos.', 'They say cats are proud.', 'They say that cats are proud.'],
+    ['Eu não tinha tempo.', "I didn't have time.", "I didn't have the time."],
+  ]);
+  wrong([
+    ['Eu só encontrei uma colher.', 'I only found one spoon.', 'I found one only spoon.'],
+    ['Ele quer ser amado, não ser compreendido.', 'He wants to be loved, not to be understood.', 'He wants to be loved, to not be understood.'],
+    ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be in ten minutes back."],
+    ['Até sexta eu termino.', "By Friday, I'll be done.", "I'll be by Friday done."],
+    ['Ele disse isso ontem.', 'He said that yesterday.', 'He said yesterday.'],
+    ['Eu conheço aquele homem.', 'I know that man.', 'I know man.'],
+    ['Eu ainda não consigo achar.', "I still can't find it.", "I can't still find it."],
+    ['Você tem tempo?', 'Do you have time?', 'Do you have the time?'],
+    ['Ela só trabalha aos domingos.', 'She only works on Sundays.', 'She works on only Sundays.'],
+  ]);
+  const said = checkAnswer('Depends on the weather.', ['It depends on the weather.'], { from: 'Depende do tempo.' });
+  assert.deepEqual([said.verdict, said.typos[0]], ['typo', { got: 'Depends', want: 'It depends', spoken: true }]);
+});

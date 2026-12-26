@@ -151,8 +151,8 @@ Americans are "in the hospital"; the British are "in hospital". For streets, Ame
 Is Maya {at} home? | A Maya está em casa? == Is Maya {home|in}?
 I met my wife {on} a bus. | Conheci minha esposa num ônibus.
 They're {at|in} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
-There's something about you {in} the paper. | Tem algo sobre você no jornal.
-He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz.
+There's something about you {in} the paper. | Tem algo sobre você no jornal. == There's something {in|~on} the {paper|newspaper} about you.
+He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz. == He was in bed {on a Tuesday at noon|at noon on a Tuesday}, happy.
 He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV. == He was at a conference in Miami when the news {came out|aired|came on} on TV. == He was at a conference in Miami when the news came on TV.
 
 ~words

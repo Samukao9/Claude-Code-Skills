@@ -42,7 +42,7 @@ He proposed {in} the spring and apologized {in} the fall. | Ele fez o pedido de 
 I'll be ready {in} five minutes. I said that {at} six. | Fico pronto em cinco minutos. Eu disse isso às seis.
 We only argue {on} Sundays, {at|~over|~during} lunch, {in} Italian. | Só brigamos aos domingos, no almoço, em italiano. == We only fight on Sundays, {at|over|during} lunch, in Italian.
 She read the whole contract {in} one night, {at} the kitchen table. | Ela leu o contrato inteiro numa noite, na mesa da cozinha. == She read the {whole|entire} contract in {one|a|a single} night, at the kitchen table.
-The bank opened {in} March, {on} a Friday, and closed {at} noon. | O banco abriu em março, numa sexta-feira, e fechou ao meio-dia.
+The bank opened {in} March, {on} a Friday, and closed {at} noon. | O banco abriu em março, numa sexta-feira, e fechou ao meio-dia. == The bank opened on a Friday in March and closed at noon.
 
 ~words
 bride | noun | a woman on her wedding day | noiva | The {bride} drives a truck. | bride = no dia do casamento; antes: fiancée
@@ -162,7 +162,7 @@ The ambulance arrived on time to save him. => The ambulance arrived in time to s
 Same in both. American bosses like "on time and on budget", and coaches like "If you're on time, you're late", which means: come early.
 
 ~say
-He was born {on time} and hasn't been {on time} since. | Ele nasceu na hora certa e nunca mais foi pontual. == He was born on time and {has never been|was never} {on time|punctual} {again|since}. == He was born at the right time and {has never been|was never} {on time|punctual} {again|since}.
+He was born {on time} and hasn't been {on time} since. | Ele nasceu na hora certa e nunca mais foi pontual. == He was born on time and {has never been|was never} {on time|punctual} {again|since}. == He was born at the right time and {has never been|was never} {on time|punctual} {again|since}. == He was born at the right time and never was {on time|punctual} again.
 We arrived {just in time} to see them leave. | Chegamos bem a tempo de vê-los partir. == We {arrived|got there|got here} just in time to see them {leave|go}. == We {arrived|got there} just in time to watch them {leave|go}.
 {At the end of} the speech, one person clapped, and it was a mosquito. | No fim do discurso, uma pessoa bateu palmas, e era por causa de um mosquito. == At the end of the speech, one person clapped, and it was because of a mosquito.
 {In the end}, the murderer was the piano. | No fim das contas, o assassino era o piano. == In the end, the killer was the piano.
@@ -513,7 +513,7 @@ A building: at when you think of what happens there, in when you think of the wa
 ? It was cold __ the station, so we waited in the café. :: in | on | to || Dentro do prédio. || It was cold in the station.
 On a bus, on a train, on a plane, on a ship; but in a car, in a taxi. || On the bus, on the train, on the plane; in a car, in a taxi.
 ? We talked about it {on} the plane and {in} the taxi. || Transporte grande: on. || on the plane, in the taxi.
-? [Diga em inglês] Eles estão em casa ou no trabalho? => Are they at home or at work? | Are they home or at work? || At home, at work. || Are they at home or at work?
+? [Diga em inglês] Eles estão em casa ou no trabalho? => Are they at home or at work? | Are they home or at work? | Are they at home or work? || At home, at work. || Are they at home or at work?
 
 ~form
 word | where | example
@@ -659,7 +659,7 @@ Same in both. "Have you been to ... ?" is how both countries start talking about
 
 ~say
 She walked {into} the room as if it owed her money. | Ela entrou na sala como se a sala lhe devesse dinheiro. == She {walked into|came into|went into|entered} the room {as if|as though|like} {it|the room} owed her money.
-By the time we got {to} the beach, the summer had gone {home}. | Quando chegamos à praia, o verão já tinha ido para casa. == {When|By the time} we {got to|arrived at|reached} the beach, {summer|the summer} had already gone home.
+By the time we got {to} the beach, the summer had gone {home}. | Quando chegamos à praia, o verão já tinha ido para casa. == {When|By the time} we {got to|arrived at|reached} the beach, {summer|the summer} had already gone home. == {When|By the time} we {got to|arrived at|reached} the beach, {summer|the summer} had gone home.
 He arrived {at} the party {in|on} a boat. We live in the mountains. | Ele chegou à festa num barco. Nós moramos nas montanhas. == He {got to|came to} the party {in|on} a boat. We live in the mountains.
 I've been {to} Paris twice, both times by accident. | Já fui a Paris duas vezes, as duas por acidente. == I've been to Paris twice, both by accident. == I've been to Paris twice, both by accident.
 Get {out of} the car, take a breath, and get back {into|in} it. | Saia do carro, respire e entre de novo. == Get out of the car, {breathe|take a breath|take a deep breath}, and get {back in|in again|back into it}.
@@ -1683,7 +1683,7 @@ This place remembers me my childhood. => This place reminds me of my childhood. 
 Same in both. "I've heard so much about you" is the most polite sentence at an American door. The answer is "All good things, I hope."
 
 ~say
-I dreamed {about|~of} you, and you were late there, too. | Sonhei com você, e lá também você estava atrasado. == I {dreamed about|dreamed of|dreamt about|had a dream about} you, and you were late there, too.
+I dreamed {about|~of} you, and you were late there, too. | Sonhei com você, e lá também você estava atrasado. == I {dreamed about|dreamed of|dreamt about|had a dream about} you, and you were late there, too. == I {dreamed about|dreamed of|dreamt about|dreamt of} you, and {there|even there}, you were late {too|as well}.
 You remind me {of} somebody I've never met. | Você me lembra alguém que eu nunca conheci. == You remind me of somebody I never met.
 I've heard {of|~about} love, but I've never heard {from} it. | Já ouvi falar do amor, mas nunca tive notícias dele.
 She complained {to} the sea {about} the noise. | Ela reclamou com o mar do barulho.
