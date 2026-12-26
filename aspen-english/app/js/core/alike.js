@@ -22,12 +22,19 @@ const PERSON = 'people|person|man|men|woman|women|guys?|girls?|boys?|kids?|child
 const ASKS = `${BE}|${PREPOSITION}|and|or|but|than|not|knows?|knew|known|asks?|asked|wonders?|wondered|tells?|told|says?|said|me|you|him|her|us|them|remembers?|remembered|forgets?|forgot|forgotten|guess|sure|` +
   'matters?|cares?|understands?|understood|shows?|showed|finds?|found|out|sees?|saw|discovers?|discovered|decides?|decided|idea|exactly|explains?|explained|learns?|learned|chooses?|chose|mind';
 
+const INSTRUMENT = 'drums?|piano|guitar|violin|cello|bass|trumpet|trombone|tuba|flute|clarinet|saxophone|sax|harmonica|accordion|organ', MUSIC = 'play(?:s|ed|ing)?|learn(?:s|ed|ing)?|practic(?:e|es|ed|ing)|teach(?:es|ing)?|taught|stud(?:y|ies|ied|ying)';
+
 const SAME = [
-  [`\\b(all|both|half) of (?=${HAS}\\b)`, '$1 '], ['\\bthank you\\b', 'thanks'], ['\\blots of\\b', 'a lot of'], ['\\bone another\\b', 'each other'], ['\\b(?:scared|frightened) (?=(?:of|to)\\b)', 'afraid '],
+  [`(?<!\\b(?:${HAS}|other|an?) )\\b(all|both|half) of (?=${HAS}\\b)`, '$1 '], ['\\bthank you\\b', 'thanks'], ['\\blots of\\b', 'a lot of'], ['\\bone another\\b', 'each other'], ['\\b(?:scared|frightened) (?=(?:of|to)\\b)', 'afraid '],
   ['\\bhave (i|you|we|they) got\\b', 'do $1 have'], ['\\bhas (he|she|it) got\\b', 'does $1 have'], ['\\bhave not got\\b', 'do not have'], ['\\bhas not got\\b', 'does not have'], ['\\b(have|has) got\\b', '$1'],
   ['\\b(do|does|did|will|would|fut) not need to\\b', '$1 not have to'], [`\\b(help(?:s|ed|ing)? (?:me|you|him|her|it|us|them)) to (?!${HAS}\\b)`, '$1 '], ['\\bgoing to go to\\b', 'going to'], ['\\bin order to\\b', 'to'],
   ['\\bcell (?=phones?\\b)', ''], ['\\baround (?=\\d|one\\b|noon\\b|midnight\\b)', 'about '], ['(?<!\\b(?:might|may|just|could) )as well\\b(?! as\\b)', 'too'], ['\\bclose to\\b', 'near'],
   ['\\ban entire\\b', 'a whole'], ['(?<!\\ba )\\bentire\\b', 'whole'], ['\\bone hour\\b', 'an hour'], ['\\ba half hour\\b', 'half an hour'], ['\\bone (second|minute|week|month|year)\\b', 'a $1'], ['\\ba (?:little )?bit\\b(?! of\\b)', 'a little'],
+  ['\\bin the (spring|summer|fall|autumn|winter)\\b(?! of\\b)', 'in $1'], [`\\b(${MUSIC}) the (${INSTRUMENT})\\b`, '$1 $2'], ['\\b(learn(?:s|ed|ing)?|(?:teach(?:es|ing)?|taught)(?: [\\w\']+){1,2}) how to\\b', '$1 to'],
+  ['\\b(think(?:s|ing)?|thought) of (?=\\w+ing\\b)', '$1 about '], ['(?<!\\b(?:best|worst|most|least) )\\bon (?=(?:mon|tues|wednes|thurs|fri|satur|sun)day\\b)', ''], ['\\bover (?=half\\b|an? (?:hundred|thousand|million|billion|dozen|minute|hour|day|week|month|year|decade|century)\\b)', 'more than '],
+  ['\\bthan to (?=[a-z])', 'than '], [`\\b(news|thing|problem|truth|fact|point|reason|idea|trouble|secret|catch|know|knows) (is|was) that (?=(?:${SUBJECT})\\b)`, '$1 $2 '], ['\\bwhich one (?=(?:do|does|did|is|are|was|were|would|should|will|can|has|have)\\b)', 'which '],
+  [`\\b(is|are|was|were) (${HAS} )?(\\w+) at home\\b`, '$1 $2$3 home'], ['\\b(keep|keeps|kept|keeping) on (?=\\w+ing\\b)', '$1 '], ['\\b(outside|inside|off) of\\b', '$1'], ['\\bexcept for\\b', 'except'], ['\\bthe (\\d+th|last|next) one to\\b', 'the $1 to'],
+  ['\\bthe people that\\b', 'people that'], [`(?<=\\w )(?<!\\b(?:${BE}|${PREPOSITION}|and|or) )whether (?!(?:or not|to)\\b|.*\\bor\\b)`, 'if '], [`\\bon the day (?=(?:that )?(?:${SUBJECT})\\b)`, 'the day '],
   ['\\bought to\\b', 'should'], ['\\b(?:approximately|roughly) (?=\\d)', 'about '], ['\\bover (?=\\d)', 'more than '], ['\\b(?:under|fewer than) (?=\\d)', 'less than '], ['^at what time\\b', 'what time'],
   [`\\b(${BE}|stay(?:s|ed|ing)?) at home\\b`, '$1 home'], ['\\bgive (me|him|her|us|them) a (?:call|ring)\\b', 'call $1'], ['\\bsome day\\b', 'someday'], ['\\b(talk(?:s|ed|ing)?|speak(?:s|ing)?|spoke|spoken) with\\b', '$1 to'], ['(?<!\\b(?:about|at|by|for|from|in|of|on|to|with) )whom\\b', 'who'],
 ].map(([x, y]) => [new RegExp(x, 'g'), y]);
@@ -36,6 +43,9 @@ const SAME = [
 const ALSO = [
   ['\\bthe beginning\\b', 'the start'], ['\\bbeginning\\b', 'starting'], ['\\bbegin(s?)\\b', 'start$1'], ['\\bbeg[au]n\\b', 'started'], ['\\blend(s|ing)?\\b', 'loan$1'], ['\\blent\\b', 'loaned'], ['\\bquickly$', 'fast'],
   ['(?<!\\b(?:almost|not) )every (?!\\d|two\\b|other\\b|single\\b|now\\b|once\\b|few\\b)', 'each '], ['(?<!\\b(?:grocery|convenience|department|hardware|app) )store(s?)\\b', 'shop$1'],
+  ['\\bshould (?=(?:i|we)\\b)', 'shall '], ['^never (?!(?:again|mind|have|has|had|been|in|before|an?|the|did|do|does|was|were|is|will|would|could)\\b)(?=[a-z])', 'do not ever '], ['\\bnowhere\\b', 'no place'],
+  // Speech lets the first word go: "Looks like rain."
+  ['^it (looks|sounds) (?=(?:like|as if|as though)\\b)', '$1 '],
 ].map(([x, y]) => [new RegExp(x, 'g'), y]);
 
 /** Portuguese has one word where English has two, unless the sentence sets one thing against another. */
@@ -73,7 +83,7 @@ const WHEN = [
   ['cert[oa]s?|corret*|razão', [`\\b(${BE}|being)( \\w+)? correct\\b`, '$1$2 right']],
   ['uma vez', ['\\bone time(?=$| (?:and|but|before|after)\\b)', 'once']],
   ['(?<!um pouco .+)pequen*', [`(?<!\\b(?:${BE}|too|so|as|how|very) )little (?!(?:amounts?|bit|more|less|to|and|but|enough|of|by|if|when)\\b)(?=\\w)`, 'small ']],
-  ['brav[oa]s?|zangad*|irritad*', ['\\b(?:mad|angry|upset) (?:at|with)\\b', 'angry with'], ['\\bmad\\b', 'angry']],
+  ['brav[oa]s?|zangad*|irritad*', ['\\bmad(der|dest)\\b', 'angri$1'], ['\\b(?:mad|angry|upset) (?:at|with)\\b', 'angry with'], ['\\bmad\\b', 'angry']],
   ['feliz*|contente*|bom que|alegr*', [`\\bglad (?=(?:to|${ONE}|the|my|your)\\b)`, 'happy ']],
   ['tod[oa]s?|inteir[oa]s?', ['\\ball (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)( long)?\\b', 'the whole $1']],
   ['tod[oa]s? (?:[oa]s? )?(?:segunda|terça|quarta|quinta|sexta|sábado|domingo)*|(?:às|nas) (?:segunda|terça|quarta|quinta|sexta)*|(?:aos|nos) (?:sábado|domingo)*', [`\\b(?:(?:on )?every|each) ${DAY}\\b|\\b(?:on )?${DAY}s\\b`, (all, a, b) => `every ${a ?? b}`]],
@@ -86,6 +96,19 @@ const WHEN = [
   ['claro|com certeza|certamente', ['^(?:sure|certainly|absolutely|definitely)(?= |$)', 'of course']],
   ['esper*', ['^(?:hold|hang) on\\b', 'wait']],
   ['tom*|com[aeio]*|beb*', ['^(?:here you go|here you are)$', 'here you are']],
+  ['praia*', ['\\bon the beach\\b', 'at the beach']],
+  ['terra', ['\\bthe earth\\b', 'earth']],
+  // "The banks" and "the markets" are something everybody knows, like "the news". "The prices rise fast" are the prices of one shop.
+  ['os (?:bancos|mercados)', ['\\bthe (banks|markets)\\b', '$1']],
+  ['sent*', ['\\b(sit|sits|sat|sitting) down\\b', '$1']],
+  ['lado', ['\\b(?:by|at) (my|your|his|her|our|their) side\\b', (all, of) => `next to ${{ my: 'me', your: 'you', his: 'him', her: 'her', our: 'us', their: 'them' }[of]}`]],
+  ['(?:os|as|nós|vocês) (?:dois|duas)', ['\\bthe 2 of (us|you|them)\\b', 'both of $1']],
+  ['cobert*', ['\\bcovered in\\b', 'covered with']],
+  ['medo|assustad*', [`\\b((?:${LOOKS}|so|too|very|really) )(?:scared|frightened)${STOP}`, '$1afraid']],
+  ['sobre', ['\\b(book|report|article|lecture|speech|talk|advice|class|course|information|documentary|paper|study|essay|joke|question)(s?) on (?=\\w)', '$1$2 about ']],
+  ['(?:lut*|brig*) com', [`\\b(fight|fights|fighting|fought) with (?=(?:${HAS}|an?|\\d+|each)\\b)`, '$1 ']],
+  ['esque[cç]*', ['\\b(forget|forgets|forgot|forgotten|forgetting) about (it|that|this|you|him|her|them)$', '$1 $2']],
+  ['menos|exceto|não ser', ['\\b((?:every|no|any)(?:body|thing)) (?:but|other than|apart from|aside from|besides) ', '$1 except ']],
 ].map(([said, ...rules]) => [says(said), rules.map(([x, y]) => [new RegExp(x, 'g'), y])]);
 
 /** "Já" in a question is "yet", "ever", "already" or nothing, one of them at a time. */
@@ -105,7 +128,7 @@ const HOURS = says('às|à uma|são|é uma|horas?|meia|para as');
 
 /** The subject that opens the sentence may come back after "and", "but" and "or": "she opened the door and she saw the snow". */
 const OPENING = new RegExp(`^(?:(?:yesterday|today|tomorrow|now|then|sometimes|when|if|because|maybe|so|no|yes|well|(?:every|last|this|in|on|at) \\w+) )*(${ONE})\\b`);
-const resumed = s => { const who = OPENING.exec(s)?.[1]; return who ? s.replace(new RegExp(`\\b(and|but|or) ${who} (?=\\w)`, 'g'), '$1 ') : s; };
+const resumed = s => { const who = OPENING.exec(s)?.[1]; return who ? s.replace(new RegExp(`\\b(and|but|or)( then)? ${who} (?=\\w)`, 'g'), (all, link, then = '') => `${link}${then} `) : s; };
 
 /** "By myself", "on my own" and "alone", when the person is the one of the sentence. For "a friend of mine", the Portuguese says whether it is "sozinha". */
 const alone = from => s => s.replace(/\b(?:by (my|your|him|her|it|our|them)sel(?:f|ves)|on (my|your|his|her|its|our|their) own(?=$| (?:and|but|or|in|at|on|for|because|when|since|last|this|yesterday|today|tonight|every|now|again|after|before|until|with|here|there)\b))\b/g, (all, a, b) => (new RegExp(`\\b${SELF[a ?? b]}\\b`).test(s) || ((SELF[a ?? b] === 'she' ? /sozinha/i : /sozinho/i).test(from) && /^(?:him|her|his)$/.test(a ?? b) && !new RegExp(`\\b(?:${ONE})\\b`).test(s)) ? 'alone' : all));
@@ -153,10 +176,10 @@ export function alike(mine, theirs, target, from) {
   const pt = portuguese(from), rules = rulesFor(target, pt), later = FUTURE.test(pt), looks = pt ? whole(pt) : [];
   const plain = s => looks.reduce((t, look) => look(t), rules.reduce((t, [x, y]) => t.replace(x, y), later ? future(s) : s));
   const also = t => ALSO.reduce((list, [x, y]) => list.concat(list.map(s => s.replace(x, y)).filter(s => !list.includes(s))), [t]);
-  const all = theirs.flatMap(t => (pt ? rewrites(t, pt, target) : [t])).flatMap(also);
+  const said = new Set(mine.flatMap(m => m.split(' '))), all = theirs.flatMap(t => (pt ? rewrites(t, pt, target, said) : [t])).flatMap(also);
   return all.some(t => {
     const families = pt ? familiesOf(pt, t) : [], one = s => plain(unified(s, families)), right = one(t);
-    return mine.some(m => { const said = one(m); return said === right || (later && said === one(arranged(future(t), said))); });
+    return mine.some(m => { const mine = one(m); return mine === right || (later && mine === one(arranged(future(t), mine))); });
   });
 }
 

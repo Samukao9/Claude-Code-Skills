@@ -1,0 +1,379 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { checkAnswer } from '../app/js/core/check.js';
+
+/** What the learner writes for a sentence in Portuguese whose expected English is another one. */
+const verdict = ([pt, target, answer]) => checkAnswer(answer, [target], { from: pt }).verdict;
+/** Every row that goes the other way, at once: a table tells more than its first line. */
+const all = (want, rows) => assert.deepEqual(rows.filter(r => verdict(r) !== want).map(([pt, target, answer]) => `${verdict([pt, target, answer])}: ${answer}  (${target})`), []);
+const right = rows => all('right', rows), wrong = rows => all('wrong', rows);
+
+test('things and places that English calls by more than one name', () => {
+  right([
+    ['A loja fecha às seis.', 'The store closes at six.', 'The shop closes at six.'],
+    ['A loja fecha às seis.', 'The shop closes at six.', 'The store closes at six.'],
+    ['O mar está calmo.', 'The sea is calm.', 'The ocean is calm.'],
+    ['Esta pista é azul.', 'This run is blue.', 'This trail is blue.'],
+    ['A minha bolsa sumiu.', 'My purse is gone.', 'My bag is gone.'],
+    ['Eu quebrei a cafeteira.', 'I broke the coffee maker.', 'I broke the coffee machine.'],
+    ['Ele vendeu as ações.', 'He sold the shares.', 'He sold the stocks.'],
+    ['Eu moro nos Estados Unidos.', 'I live in the United States.', 'I live in the U.S.'],
+    ['Eu moro nos Estados Unidos.', 'I live in the United States.', 'I live in the US.'],
+    ['A gasolina está cara.', 'Gas is expensive.', 'Petrol is expensive.'],
+    ['Tem um peixe na banheira.', "There's a fish in the bathtub.", "There's a fish in the tub."],
+    ['Enterramos o tesouro no quintal.', 'We buried the treasure in the yard.', 'We buried the treasure in the backyard.'],
+    ['Ela tinha um relógio antigo.', 'She had an old clock.', 'She had an old watch.'],
+    ['Achei uma vaga.', 'I found a parking space.', 'I found a parking spot.'],
+    ['O sapo pediu um advogado.', 'The frog asked for a lawyer.', 'The toad asked for a lawyer.'],
+    ['Eles fecharam a fábrica.', 'They closed the factory.', 'They closed the plant.'],
+    ['Foi um enterro alegre.', 'It was a happy funeral.', 'It was a happy burial.'],
+    ['Meus colegas riram.', 'My coworkers laughed.', 'My colleagues laughed.'],
+    ['Um especialista falou.', 'An expert talked.', 'A specialist talked.'],
+    ['Tivemos uma discussão.', 'We had an argument.', 'We had a discussion.'],
+    ['Fui à faculdade.', 'I went to college.', 'I went to university.'],
+    ['Vamos ao cinema.', "Let's go to the movies.", "Let's go to the movie theater."],
+    ['Quero um café, por favor.', "I'd like a coffee, please.", "I'd like a cup of coffee, please."],
+    ['Eles moram na praia.', 'They live at the beach.', 'They live on the beach.'],
+    ['Ele disse que a Terra é redonda.', 'He said the Earth is round.', 'He said Earth is round.'],
+    ['Os bancos têm que guardar registros.', 'Banks have to keep records.', 'The banks have to keep records.'],
+  ]);
+  wrong([
+    ['Ela corre rápido na pista.', 'She runs fast on the trail.', 'She trails fast on the trail.'],
+    ['Ele comprou duas ações.', 'He bought two shares.', 'He bought two actions.'],
+    ['A minha família é parte da empresa.', 'My family is part of the company.', 'My family is some of the company.'],
+    ['Quero um café, por favor.', "I'd like a coffee, please.", "I'd like a cup of a coffee, please."],
+    ['Ela nos deu um conselho.', 'She gave us some advice.', 'She gave us some council.'],
+  ]);
+});
+
+test('verbs with a twin', () => {
+  right([
+    ['Eu preciso treinar.', 'I need to practice.', 'I need to train.'],
+    ['Ele se machucou.', 'He hurt himself.', 'He injured himself.'],
+    ['Eles reformaram a casa.', 'They renovated the house.', 'They remodeled the house.'],
+    ['Eu não percebi.', "I didn't notice.", "I didn't realize."],
+    ['Não aguento esse barulho.', "I can't stand this noise.", "I can't put up with this noise."],
+    ['Ninguém aguentou.', 'Nobody could stand it.', 'Nobody could handle it.'],
+    ['Apague a luz.', 'Turn off the light.', 'Switch off the light.'],
+    ['Apague a luz.', 'Turn off the light.', 'Switch the light off.'],
+    ['Começa às oito.', 'It starts at eight.', 'It begins at eight.'],
+    ['Feche a janela.', 'Close the window.', 'Shut the window.'],
+    ['O que aconteceu?', 'What happened?', 'What occurred?'],
+    ['Ela ganha muito dinheiro.', 'She makes a lot of money.', 'She earns a lot of money.'],
+    ['Quem lavou a louça?', 'Who washed the dishes?', 'Who did the dishes?'],
+    ['O banco nos convenceu a esperar.', 'The bank persuaded us to wait.', 'The bank convinced us to wait.'],
+    ['Ele conseguiu irritar todo mundo.', 'He managed to annoy everyone.', 'He managed to irritate everyone.'],
+    ['Pare de gritar comigo!', 'Stop yelling at me!', 'Stop shouting at me!'],
+    ['O tio apareceu.', 'The uncle turned up.', 'The uncle showed up.'],
+    ['Ele inventou um tio.', 'He made up an uncle.', 'He invented an uncle.'],
+    ['Devolvi a aliança.', 'I gave back the ring.', 'I returned the ring.'],
+    ['Devolvi a aliança.', 'I gave the ring back.', 'I returned the ring.'],
+    ['Ele recusou a coroa.', 'He turned down the crown.', 'He refused the crown.'],
+    ['Aperte este botão.', 'Press this button.', 'Push this button.'],
+    ['Eu chorei.', 'I cried.', 'I wept.'],
+    ['Recebi a sua carta.', 'I got your letter.', 'I received your letter.'],
+    ['Escolha um número.', 'Choose a number.', 'Pick a number.'],
+    ['O mercado despencou.', 'The market plunged.', 'The market crashed.'],
+    ['O preço disparou.', 'The price soared.', 'The price skyrocketed.'],
+    ['Muitos bancos quebraram.', 'Many banks failed.', 'Many banks went bankrupt.'],
+    ['Fico me perguntando quem ele é.', 'I keep wondering who he is.', 'I keep asking myself who he is.'],
+    ['Nada impede uma avó.', 'Nothing prevents a grandmother.', 'Nothing stops a grandmother.'],
+    ['Quem respondeu?', 'Who answered?', 'Who replied?'],
+    ['Ele respondeu à carta.', 'He answered the letter.', 'He replied to the letter.'],
+    ['Eles brigam com um pato.', 'They fight with a duck.', 'They fight a duck.'],
+    ['Nos divertimos muito.', 'We had a great time.', 'We had a lot of fun.'],
+    ['Divirta-se!', 'Have fun!', 'Enjoy yourself!'],
+    ['Ela ficou nervosa.', 'She got nervous.', 'She became nervous.'],
+  ]);
+  wrong([
+    ['Preciso treinar o meu inglês.', 'I need to practice my English.', 'I need to train my English.'],
+    ['Responda à pergunta.', 'Answer the question.', 'Reply the question.'],
+    ['Ele se recusou a levantar.', 'He refused to get up.', 'He turned down to get up.'],
+    ['O preço disparou.', 'The price soared.', 'The price shot.'],
+    ['Eles brigam muito.', 'They fight a lot.', 'They fight with a lot.'],
+    ['Ela ficou em casa.', 'She stayed home.', 'She became home.'],
+    ['Eu chorei.', 'I cried.', 'I weeped.'],
+  ]);
+});
+
+test('prices go up and down, and people raise them', () => {
+  right([
+    ['Os preços caíram.', 'Prices fell.', 'Prices dropped.'],
+    ['Os preços caíram.', 'Prices dropped.', 'Prices went down.'],
+    ['Os juros vão subir.', 'Interest rates are going to rise.', 'Interest rates are going to go up.'],
+    ['Os preços subiram.', 'Prices rose.', 'Prices increased.'],
+    ['Os preços têm subido.', 'Prices have been rising.', 'Prices have been going up.'],
+    ['A empresa aumentou os preços.', 'The company raised its prices.', 'The company increased its prices.'],
+  ]);
+  wrong([
+    ['Os preços subiram.', 'Prices rose.', 'Prices raised.'],
+    ['Os preços subiram.', 'Prices increased.', 'Prices raised.'],
+    ['A empresa aumentou os preços.', 'The company raised its prices.', 'The company rose its prices.'],
+    ['Os preços caíram.', 'Prices fell.', 'Prices felt.'],
+    ['O preço caiu na caixa.', 'The price fell into the box.', 'The price fell into the drop.'],
+  ]);
+});
+
+test('to come in, to leave', () => {
+  right([
+    ['Ele entrou na sala.', 'He entered the room.', 'He came into the room.'],
+    ['Ele entrou na sala.', 'He walked into the room.', 'He went into the room.'],
+    ['Entre!', 'Come in!', 'Get in!'],
+    ['Ela foi embora.', 'She left.', 'She went away.'],
+    ['Preciso ir embora.', 'I have to leave.', 'I have to go.'],
+    ['É melhor a gente ir embora.', "We'd better leave.", "We'd better get going."],
+  ]);
+  wrong([
+    ['Ele entrou na sala.', 'He entered the room.', 'He entered in the room.'],
+    ['Ele entrou na sala.', 'He entered the room.', 'He came the room.'],
+    ['Ela foi embora.', 'She left.', 'She went.'],
+    ['Ela foi embora.', 'She left.', 'She has go away.'],
+    ['Ele fica entre os dois rios.', "It's between the two rivers.", "It's in the two rivers."],
+  ]);
+});
+
+test('time, manner and little words', () => {
+  right([
+    ['Me ligue quando chegar mais tarde.', 'Call me later.', 'Call me later.'],
+    ['A gente se fala depois.', "We'll talk later.", "We'll talk afterward."],
+    ['Fale mais devagar.', 'Speak more slowly.', 'Speak slower.'],
+    ['Assim que eu chegar, eu te ligo.', "As soon as I get there, I'll call you.", "The minute I get there, I'll call you."],
+    ['Eu te liguei sem querer.', 'I called you by mistake.', 'I called you by accident.'],
+    ['Tem um banco aqui perto?', 'Is there a bank near here?', 'Is there a bank nearby?'],
+    ['Um dia eu vou te contar.', "Someday I'll tell you.", "One day I'll tell you."],
+    ['Um dia eu vou te contar.', "One day I'll tell you.", "Someday I'll tell you."],
+    ['O crédito cresce rápido.', 'Credit grows fast.', 'Credit grows quickly.'],
+    ['Estou ocupado agora.', "I'm busy now.", "I'm busy right now."],
+    ['Ele se veste mal.', 'He dresses badly.', 'He dresses poorly.'],
+    ['Em teoria, funciona.', 'In theory, it works.', 'Theoretically, it works.'],
+    ['Fale baixo.', 'Speak quietly.', 'Speak softly.'],
+    ['Não respire tão alto.', "Don't breathe so loud.", "Don't breathe so loudly."],
+    ['Você está acordado?', 'Are you awake?', 'Are you up?'],
+    ['Quase não há açúcar.', "There's hardly any sugar.", "There's hardly any sugar."],
+    ['Não há quase nenhum açúcar.', "There's hardly any sugar.", "There's almost no sugar."],
+    ['Eu vou, desde que você vá.', "I'll go as long as you go.", "I'll go provided you go."],
+    ['É cedo demais para rir.', "It's too early to laugh.", "It's too soon to laugh."],
+    ['Todos vieram, menos ela.', 'Everyone came except for her.', 'Everyone came except her.'],
+    ['A caixa está cheia de luz.', 'The box is full of light.', 'The box is filled with light.'],
+    ['Leia a última página.', 'Read the last page.', 'Read the final page.'],
+    ['Isso é provavelmente verdade.', "That's probably true.", "That's likely true."],
+    ['Eu fico em casa porque está frio.', "I'm staying home because it's cold.", "I'm staying home since it's cold."],
+    ['Como estava chovendo, ficamos em casa.', 'Since it was raining, we stayed home.', 'As it was raining, we stayed home.'],
+    ['Fora desta sala, ninguém sabe.', 'Outside this room, nobody knows.', 'Outside of this room, nobody knows.'],
+  ]);
+  wrong([
+    ['Um dia eu vi um urso.', 'One day I saw a bear.', 'Someday I saw a bear.'],
+    ['Uma vez por dia.', 'Once a day.', 'As soon as a day.'],
+    ['Isso é tarde.', 'It was late last night.', 'It was late final night.'],
+    ['Ele é um carro rápido.', "It's a fast car.", "It's a quickly car."],
+    ['O volume está alto.', 'The volume is loud.', 'The volume is loudly.'],
+    ['Ela é alta demais.', "She's too loud.", "She's too loudly."],
+    ['Ele chegou há pouco.', 'He arrived just now.', 'He arrived just right now.'],
+  ]);
+});
+
+test('small pieces that come and go', () => {
+  right([
+    ['Eu esquio no inverno.', 'I ski in the winter.', 'I ski in winter.'],
+    ['Ela toca bateria.', 'She plays the drums.', 'She plays drums.'],
+    ['Quero aprender a tocar violão.', 'I want to learn how to play the guitar.', 'I want to learn to play guitar.'],
+    ['Estou pensando em viajar.', "I'm thinking of traveling.", "I'm thinking about traveling."],
+    ['Eu te vejo no sábado.', "I'll see you on Saturday.", "I'll see you Saturday."],
+    ['Mais da metade saiu.', 'Over half left.', 'More than half left.'],
+    ['É melhor perder do que ganhar.', "It's better to lose than to win.", "It's better to lose than win."],
+    ['O problema é que ninguém sabe.', 'The problem is that nobody knows.', 'The problem is nobody knows.'],
+    ['Só sei que a porta estava aberta.', 'All I know is that the door was open.', 'All I know is the door was open.'],
+    ['Qual você quer?', 'Which one do you want?', 'Which do you want?'],
+    ['A Maya está em casa?', 'Is Maya at home?', 'Is Maya home?'],
+    ['Ela vive reclamando.', 'She keeps on complaining.', 'She keeps complaining.'],
+    ['Ele foi o primeiro a rir.', 'He was the first one to laugh.', 'He was the first to laugh.'],
+    ['As pessoas que saíram cedo perderam tudo.', 'The people who left early missed everything.', 'People who left early missed everything.'],
+    ['Ela me perguntou se eu estava bem.', 'She asked me whether I was okay.', 'She asked me if I was okay.'],
+    ['Não sei se ele vem.', "I don't know if he's coming.", "I don't know whether he's coming."],
+    ['Você se lembra do dia em que nos conhecemos?', 'Do you remember the day we met?', 'Do you remember the day that we met?'],
+    ['No dia em que nos conhecemos, choveu.', 'The day we met, it rained.', 'On the day we met, it rained.'],
+    ['Sente aqui.', 'Sit down here.', 'Sit here.'],
+    ['Um homem se senta do meu lado.', 'A man sits next to me.', 'A man sits by my side.'],
+    ['Eles vieram se despedir, e aí foram embora.', 'They came to say goodbye, and then they left.', 'They came to say goodbye, and then left.'],
+    ['Os dois vieram.', 'Both of them came.', 'The two of them came.'],
+    ['Nunca abra a caixa.', 'Never open the box.', "Don't ever open the box."],
+    ['Parece que vai chover.', "It looks like it's going to rain.", "Looks like it's going to rain."],
+    ['Ainda não vi tanta neve.', "I've never seen so much snow.", "I've never seen this much snow."],
+    ['Algumas delas ainda têm dez dedos.', 'A few of them still have ten fingers.', 'Some of them still have ten fingers.'],
+    ['Todos os ingressos foram vendidos.', 'All the tickets were sold.', 'All tickets were sold.'],
+  ]);
+  wrong([
+    ['Ela toca bateria.', 'She plays the drums.', 'She plays a drums.'],
+    ['Quero aprender a esquiar.', 'I want to learn how to ski.', 'I want to learn ski.'],
+    ['Eu te vejo no sábado.', "I'll see you on Saturday.", "I'll see you in Saturday."],
+    ['Eu te vejo no sábado que vem.', "I'll see you next Saturday.", "I'll see you on next Saturday."],
+    ['Ele foi o único a rir.', 'He was the only one to laugh.', 'He was the only to laugh.'],
+    ['Eu falei sobre se devemos ir.', 'I talked about whether we should go.', 'I talked about if we should go.'],
+    ['Não me lembro se era azul ou não.', "I don't remember whether or not it was blue.", "I don't remember if or not it was blue."],
+    ['No inverno de 1961, nevou.', 'In the winter of 1961, it snowed.', 'In winter of 1961, it snowed.'],
+    ['Ela é tão alta que bate na porta.', "She's so tall that she hits the door.", "She's this tall that she hits the door."],
+  ]);
+});
+
+test('a form that is now and then goes by the Portuguese', () => {
+  right([
+    ['Ele fechou a porta.', 'He shut the door.', 'He closed the door.'],
+    ['Eu me machuquei.', 'I hurt myself.', 'I injured myself.'],
+    ['Ele voltou.', 'He has come back.', 'He has returned.'],
+    ['O homem fechou a porta?', 'Did the man shut the door?', 'Did the man close the door?'],
+    ['Ele deve ter voltado.', 'He must have come back.', 'He must have returned.'],
+    ['Ele vai voltar amanhã.', "He's going to come back tomorrow.", "He's going to return tomorrow."],
+    ['Eu fecho a loja às seis.', 'I shut the store at six.', 'I close the store at six.'],
+  ]);
+  wrong([
+    ['Ele fechou a porta.', 'He shut the door.', 'He close the door.'],
+    ['Eu me machuquei.', 'I hurt myself.', 'I injure myself.'],
+    ['Ele voltou.', 'He has come back.', 'He has return.'],
+    ['O homem fechou a porta?', 'Did the man shut the door?', 'Did the man closed the door?'],
+    ['Ele vai voltar amanhã.', "He's going to come back tomorrow.", "He's going to returned tomorrow."],
+  ]);
+});
+
+test('one past of Portuguese, two of English', () => {
+  right([
+    ['Eu perdi as minhas chaves.', "I've lost my keys.", 'I lost my keys.'],
+    ['Foi um dia longo.', "It's been a long day.", 'It was a long day.'],
+    ['Todos os ingressos foram vendidos.', 'All the tickets have been sold.', 'All the tickets were sold.'],
+    ['Você viu a minha mala?', 'Have you seen my suitcase?', 'Did you see my suitcase?'],
+    ['O que você fez?', 'What have you done?', 'What did you do?'],
+    ['Ela comprou um carro.', 'She has bought a car.', 'She bought a car.'],
+    ['Quem roubou a minha sopa?', 'Who has stolen my soup?', 'Who stole my soup?'],
+    ['Ela não ligou.', "She hasn't called.", "She didn't call."],
+    ['A empresa fechou três lojas.', 'The company has closed three stores.', 'The company closed three stores.'],
+    ['Eu morava em Lima.', 'I used to live in Lima.', 'I lived in Lima.'],
+    ['Eu ia à escola a pé.', 'I used to walk to school.', 'I would walk to school.'],
+    ['Você fumava?', 'Did you use to smoke?', 'Did you smoke?'],
+    ['Ela trabalhava num banco.', 'She worked at a bank.', 'She used to work at a bank.'],
+    ['Ele disse que ia ligar.', 'He said he would call.', 'He said he was going to call.'],
+    ['Eles disseram que iam ajudar.', 'They said they were going to help.', 'They said they would help.'],
+    ['Não tomei café da manhã.', "I haven't had breakfast.", "I didn't have breakfast."],
+  ]);
+  wrong([
+    ['Eu moro aqui há dez anos.', "I've lived here for ten years.", 'I lived here for ten years.'],
+    ['Ela nunca viu neve.', "She's never seen snow.", 'She never saw snow.'],
+    ['Eu ainda não terminei.', "I haven't finished yet.", "I didn't finish yet."],
+    ['Tem nevado muito ultimamente.', "It's been snowing a lot lately.", 'It was snowing a lot lately.'],
+    ['Eu perdi as minhas chaves ontem.', 'I lost my keys yesterday.', "I've lost my keys yesterday."],
+    ['Você viu a minha mala?', 'Have you seen my suitcase?', 'Did you saw my suitcase?'],
+    ['Quem roubou a minha sopa?', 'Who has stolen my soup?', 'Who did steal my soup?'],
+    ['Eu morava em Lima.', 'I used to live in Lima.', 'I would live in Lima.'],
+    ['Ela trabalhava num banco quando me conheceu.', 'She worked at a bank when she met me.', 'She used to work at a bank when she met me.'],
+    ['Eu tinha fome.', 'I was hungry.', 'I used to be hungry.'],
+    ['Ele disse que ia ligar.', 'He said he would call.', 'He said he will call.'],
+  ]);
+});
+
+test('sentences that English turns around', () => {
+  right([
+    ['Eu não tenho dinheiro.', "I don't have money.", 'I have no money.'],
+    ['Ele não tem amigos.', 'He has no friends.', "He doesn't have friends."],
+    ['Ele não tem amigos.', 'He has no friends.', "He doesn't have any friends."],
+    ['Ela não tinha casaco.', "She didn't have a coat.", 'She had no coat.'],
+    ['Quanto custa este chapéu?', 'How much is this hat?', 'How much does this hat cost?'],
+    ['Quanto custam os ingressos?', 'How much do the tickets cost?', 'How much are the tickets?'],
+    ['Eu não o vejo há dez anos.', "I haven't seen him for ten years.", "I haven't seen him in ten years."],
+    ['Eu não como há dois dias.', "I haven't eaten in two days.", "I haven't eaten for two days."],
+    ['Nós esperamos três horas.', 'We waited for three hours.', 'We waited three hours.'],
+    ['É difícil dizer não.', "It's hard to say no.", 'Saying no is hard.'],
+    ['É bom ver você.', "It's nice to see you.", "It's nice seeing you."],
+    ['Escove os dentes antes de dormir.', 'Brush your teeth before you go to bed.', 'Brush your teeth before going to bed.'],
+    ['Depois de comer, ela saiu.', 'After eating, she left.', 'After she ate, she left.'],
+    ['Lave as mãos antes de comer.', 'Wash your hands before eating.', 'Wash your hands before you eat.'],
+    ['Ela canta enquanto cozinha.', "She sings while she's cooking.", 'She sings while cooking.'],
+    ['Eu caí enquanto esquiava.', 'I fell while I was skiing.', 'I fell while skiing.'],
+    ['Com quem você falou?', 'Who did you talk to?', 'To whom did you talk?'],
+    ['Que cor você prefere?', 'Which color do you prefer?', 'What color do you prefer?'],
+    ['Ela vive reclamando.', "She's always complaining.", 'She keeps complaining.'],
+    ['Tudo o que ela diz é verdade.', 'Everything she says is true.', 'All she says is true.'],
+    ['Cadê as chaves?', 'Where are my keys?', 'Where are the keys?'],
+    ['Ela disse que estava cansada.', 'She said she was tired.', 'She told me she was tired.'],
+    ['A sopa está bem quente.', 'The soup is very hot.', 'The soup is pretty hot.'],
+    ['O meu gato sumiu.', 'My cat is gone.', 'My cat disappeared.'],
+    ['O meu gato sumiu.', 'My cat has disappeared.', 'My cat is gone.'],
+    ['O urso pegou o sanduíche e foi embora.', 'The bear took the sandwich and it left.', 'The bear took the sandwich and left.'],
+    ['Se eu fosse você, eu iria.', 'If I were you, I would go.', 'If I was you, I would go.'],
+    ['Ela saiu sem casaco.', 'She left without a coat.', 'She left with no coat.'],
+    ['Deve ser um engano.', 'It must be a mistake.', 'It has to be a mistake.'],
+    ['Você deve ligar para ela.', 'You should call her.', 'You must call her.'],
+    ['Você se importa se eu abrir a janela?', 'Would you mind if I opened the window?', 'Do you mind if I open the window?'],
+    ['Eu ficaria grato se você respondesse.', "I'd be grateful if you replied.", "I'd appreciate it if you replied."],
+    ['O final do filme é triste.', 'The ending of the movie is sad.', 'The end of the movie is sad.'],
+  ]);
+  wrong([
+    ['Eu não tenho que ir.', "I don't have to go.", 'I have no to go.'],
+    ['Eu não tenho o seu número.', "I don't have your number.", 'I have no your number.'],
+    ['Quanto custa este chapéu?', 'How much is this hat?', 'How much costs this hat?'],
+    ['Quanto custa este chapéu?', 'How much is this hat?', 'How much does this hat is?'],
+    ['Eu moro aqui há dez anos.', "I've lived here for ten years.", "I've lived here in ten years."],
+    ['Eu não o vejo há dez anos.', "I haven't seen him for ten years.", "I haven't seen him ten years."],
+    ['Escove os dentes antes de dormir.', 'Brush your teeth before you go to bed.', 'Brush your teeth before to go to bed.'],
+    ['Depois de comer, ela saiu.', 'After eating, she left.', 'After she eat, she left.'],
+    ['Que horas são?', 'What time is it?', 'Which time is it?'],
+    ['Com quem você falou?', 'Who did you talk to?', 'Who did you talk?'],
+    ['Ele quebrou o braço.', 'He broke his arm.', 'He broke the arm.'],
+    ['Eu perdi a minha chave.', 'I lost my key.', 'I lost the key.'],
+    ['Ela disse que estava cansada.', 'She said she was tired.', 'She said me she was tired.'],
+    ['Ela disse que estava cansada.', 'She said she was tired.', 'She told she was tired.'],
+    ['A sopa não está quente.', "The soup isn't very hot.", "The soup isn't pretty hot."],
+    ['Ela saiu sem dizer nada.', 'She left without saying anything.', 'She left with no saying anything.'],
+    ['Você se importa se eu abrir a janela?', 'Do you mind if I open the window?', 'Do you mind if I opening the window?'],
+  ]);
+});
+
+test('what people say and do not write in full', () => {
+  const said = ([pt, target, answer]) => { const { verdict: v, typos = [] } = checkAnswer(answer, [target], { from: pt }); return [v, typos.some(t => t.spoken)]; };
+  assert.deepEqual(said(['É melhor você ir.', "You'd better go.", 'You better go.']), ['typo', true]);
+  assert.deepEqual(said(['Quer uma sopa?', 'Do you want some soup?', 'Want some soup?']), ['typo', true]);
+  assert.deepEqual(said(['Você quer dançar?', 'Do you want to dance?', 'Want to dance?']), ['typo', true]);
+  assert.equal(verdict(['O que você quer?', 'What do you want?', 'What you want?']), 'wrong');
+});
+
+test('a rule stops where the sentence would change', () => {
+  wrong([
+    ['Alguém comeu a minha metade da pizza.', 'Somebody ate my half of the pizza.', 'Somebody ate my half the pizza.'],
+    ['Eram algumas das piores na segunda-feira.', 'They were some of the worst on Monday.', 'They were some of the worst Monday.'],
+    ['Eu a conheço muito bem.', 'I know her very well.', 'I know her pretty well.'],
+    ['Saia do carro e entre de novo.', 'Get out of the car and get in again.', 'Get out of the car and come in again.'],
+    ['Você deve ser o famoso tio.', 'You must be the famous uncle.', 'You should be the famous uncle.'],
+    ['Você deve estar cansada.', 'You must be tired.', 'You should be tired.'],
+    ['Agora investimos a longo prazo.', 'We now invest for the long term.', 'We now invest in the long run.'],
+    ['Não tenho a menor ideia.', "I don't have a clue.", "I don't have clue."],
+    ['Este quarto não tem janela.', "This room doesn't have a window.", "This room doesn't have window."],
+    ['Pessoas sem senso de humor.', 'People without a sense of humor.', 'People without sense of humor.'],
+    ['Os preços sobem depressa.', 'Prices rise fast.', 'The prices rise fast.'],
+    ['Era como se a sala lhe devesse dinheiro.', 'It was as if the room owed her money.', 'It was as if the room owed the money.'],
+    ['Ele comeu o próprio chapéu.', 'He ate his own hat.', 'He ate the own hat.'],
+    ['Ele comeu o próprio chapéu.', 'He ate his hat.', 'He ate the hat.'],
+    ['Dizem que ele comeu nove ovos.', "He's said to have eaten nine eggs.", 'He said to have eaten nine eggs.'],
+    ['Dizem que ele comeu nove ovos.', "It's said that he ate nine eggs.", 'It said that he ate nine eggs.'],
+    ['Ela se foi.', "She's gone.", 'She went.'],
+    ['Ninguém poderia ter previsto isso, mas ela previu.', 'Nobody could have predicted it, but she did.', 'Nobody could predicted it, but she did.'],
+    ['Foi assim que começou.', "That's how it started.", "That's how it begun."],
+    ['A verdade é que ele falou grego.', 'The truth is he spoke Greek.', 'The truth is he spoken Greek.'],
+    ['Fale mais alto.', 'Speak more loudly.', 'Speak more loud.'],
+    ['Ele disse isso de casaco.', 'He said it with his coat on.', 'He said it with the coat on.'],
+    ['Parece que ele está atrasado.', 'It seems that he is late.', 'It looks that he is late.'],
+    ['Eles parecem saber.', 'They seem to know.', 'They look to know.'],
+    ['Parece que você está cansado.', 'It looks like you are tired.', 'It looks you are tired.'],
+    ['Ele parece um médico.', 'He looks like a doctor.', 'He seems a like doctor.'],
+  ]);
+  right([
+    ['Metade da pizza sumiu.', 'Half of the pizza is gone.', 'Half the pizza is gone.'],
+    ['A sopa está bem quente.', 'The soup is very hot.', 'The soup is quite hot.'],
+    ['A luva deve ser devolvida.', 'The glove must be returned.', 'The glove should be returned.'],
+    ['A resposta deve estar na última página.', 'The answer should be on the last page.', 'The answer must be on the last page.'],
+    ['Não tenho amigos aqui.', 'I have no friends here.', "I don't have friends here."],
+    ['Não temos tempo.', 'We have no time.', "We don't have time."],
+    ['Ela saiu sem dinheiro.', 'She left with no money.', 'She left without money.'],
+    ['Os mercados costumam se recuperar.', 'Markets usually recover.', 'The markets usually recover.'],
+    ['Ela teve o coração partido.', 'She had her heart broken.', 'She had her heart broken.'],
+    ['Quem já falou com ele?', 'Who has spoken to him?', 'Who has talked to him?'],
+    ['Você já falou com ele?', 'Have you talked to him yet?', 'Have you spoken to him yet?'],
+    ['A longo prazo, vale a pena.', "In the long term, it's worth it.", "In the long run, it's worth it."],
+  ]);
+});

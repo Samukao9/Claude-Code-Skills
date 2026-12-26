@@ -2,7 +2,8 @@
 // Only the expected sentence is rewritten, never the answer, so that a rule cannot make a wrong sentence right. Works on readings of core/check.js. Pure functions, no DOM.
 import { sOf, ingOf } from './tenses.js';
 import { says, formsOf } from './families.js';
-import { third } from './agree.js';
+import { third, agrees } from './agree.js';
+import { pastOf, participleOf, fromPast, fromParticiple, fromIng } from './irregular.js';
 
 const ONE = 'i|you|he|she|it|we|they', HELPER = 'am|is|are|was|were|can|could|will|would|should|must|might|may', HAS = 'the|my|your|his|her|its|our|their|this|that|these|those';
 const PLURAL = "(?!(?:news|\\w+ics)\\b)(?:[a-z']+[^sui']s|people|children|men|women|feet|teeth|mice|geese|police)\\b", GAP = "(?:(?!(?:of|for|in|on|at|to|with|from|and|or|that)\\b)[a-z']+ )?";
@@ -14,22 +15,16 @@ const END = '(?=$| (?:and|but|or|before|after|when|because|if|then|please)\\b)';
 const beFor = who => (who === 'i' ? 'am' : third(who) ? 'is' : 'are'), wasFor = who => (who === 'i' || third(who) ? 'was' : 'were');
 const doFor = who => (third(who) ? 'does' : 'do'), withS = (who, verb) => (third(who) ? sOf(verb) : verb);
 const baseOf = verb => [verb.slice(0, -1), verb.slice(0, -2), verb.replace(/ies$/, 'y')].find(b => sOf(b) === verb);
-
-/** Participles that are not the past: "she has already eaten", "she already ate". */
-const PAST = Object.fromEntries(('eaten ate gone went seen saw done did written wrote spoken spoke taken took begun began forgotten forgot chosen chose broken broke fallen fell given gave known knew driven drove become became come came ' +
-  'run ran drunk drank sung sang stolen stole woken woke worn wore torn tore frozen froze shown showed grown grew thrown threw flown flew drawn drew hidden hid ridden rode risen rose ' +
-  'gotten got bitten bit blown blew shaken shook mistaken mistook undertaken undertook forgiven forgave forbidden forbade beaten beat overcome overcame sworn swore rung rang swum swam arisen arose withdrawn withdrew undone undid proven proved lain lay').match(/\w+ \w+/g).map(p => p.split(' ')));
-const PARTICIPLE = Object.fromEntries(Object.entries(PAST).map(([pp, p]) => [p, pp]));
+/** "Eaten" is "ate", and "ate" is "eaten". What is no verb stays. */
+const toPast = pp => { const [verb] = fromParticiple(pp); return verb ? pastOf(verb) : pp; }, toParticiple = past => { const [verb] = fromPast(past); return verb ? participleOf(verb) : ''; };
 
 /** Verbs whose piece goes before or after the object: "turn on the light", "turn the light on". */
-const IRREGULAR = Object.fromEntries('take~took~taken throw~threw~thrown give~gave~given bring~brought~brought hang~hung~hung write~wrote~written tear~tore~torn wake~woke~woken wear~wore~worn blow~blew~blown break~broke~broken make~made~made eat~ate~eaten drink~drank~drunk send~sent~sent hold~held~held leave~left~left pay~paid~paid find~found~found sell~sold~sold win~won~won think~thought~thought lay~laid~laid light~lit~lit beat~beat~beaten put~put~put cut~cut~cut set~set~set shut~shut~shut let~let~let'
-  .split(' ').map(v => [v.split('~')[0], v]));
 const SEPARABLE = {
   on: 'turn switch put try', in: 'turn hand fill let plug bring trade', over: 'take hand knock', off: 'turn switch put take call cross cut drop pay send shut show wipe wash kick lay rip write finish',
   up: 'turn pick give bring clean fill hang look set tear cut use wake blow break make eat drink lock mix hold warm heat tie back sum mess light open pull roll call wrap', down: 'turn put take write tear cut shut blow knock close break let burn calm pull track slow',
   out: 'put take pick throw bring clean fill try cut cross figure hand point wear work blow knock let send sort leave kick burn carry check find rule sell spell write print', away: 'put take throw give blow wash send scare file clear', back: 'put take give bring call pay send hold win',
 };
-const PAIRS = new Set(Object.entries(SEPARABLE).flatMap(([piece, verbs]) => verbs.split(' ').flatMap(v => formsOf(IRREGULAR[v] ?? `${v}~`)).map(form => `${form} ${piece}`)));
+const PAIRS = new Set(Object.entries(SEPARABLE).flatMap(([piece, verbs]) => verbs.split(' ').flatMap(v => formsOf(`${v}~${pastOf(v)}~${participleOf(v)}`)).map(form => `${form} ${piece}`)));
 const PIECE = `(${Object.keys(SEPARABLE).join('|')})`;
 /** "The light", "his old coat", "a hat": no word that opens something else, as in "take off an hour late" and "put on my glasses to read". */
 const OBJECT = `((?:${HAS}|an?|some)(?: (?!(?:${Object.keys(SEPARABLE).join('|')}|${HAS}|an?|some|to|for|of|at|with|from|by|and|or|but|as|yet|too|late|early|again|now|today|tomorrow|tonight|yesterday|before|after|who|when|lot|little|bit|(?:hour|minute|day|week|month|year)s?)\\b)[\\w'-]+){1,3})`;
@@ -37,7 +32,54 @@ const OBJECT = `((?:${HAS}|an?|some)(?: (?!(?:${Object.keys(SEPARABLE).join('|')
 const always = () => true, whole = (t, one) => one, simple = (t, one) => one && !/\b(?:and|but|or|because|when|if|who|that|while|before|after|until)\b/.test(t);
 const MAIN = '(?!(?:not|have|be)\\b)', STATE = 'know|want|like|need|think|believe|understand|remember|love|hate|agree|feel|live|work|see|hear|prefer|mean', FOND = 'like|love|enjoy|miss|need|want|hate';
 const NEGATED = "((?:\\b(?:not|never|nobody)|^(?:is|are|was|were|do|does|did|have|has|can|will|would)) (?:(?!(?:and|but|or|so|because|how|too|as|very)\\b)[\\w']+ ){0,6}?)";
+const NOT = /\b(?:not|never|nobody|no|without|hardly)\b/;
 const ASKED = /^(?:am|is|are|was|were|do|does|did|have|has|had|can|could|will|would|should)\b/;
+
+/** Portuguese has one form where English has "I lost" and "I have lost". With "há", "desde", "já" and "nunca", English does not choose. */
+const PRETERITE = says('(?!(?:eu|meu|seu|teu|sou|vou|dou|estou|ou|sei|rei|lei|europeu|museu|judeu|ateu|pneu)(?!\\p{L}))*(?:ei|ou|eu|iu)|\\p{L}+[aeií]ram|\\p{L}+[aeií]ste|foram|(?!(?:aqui|ali|daqui|dali|esqui|táxi|abacaxi|si|ti|oi)(?!\\p{L}))*[^aeou\\P{L}]i|\\p{L}+í|disse|fiz|fez|fomos|trouxe|teve|tive|esteve|estive|veio|vim|quis|pôs|pus|soube|pôde|pude|houve|fui|foi');
+const SINCE = says('há|faz|desde|nunca|jamais|já|ainda|ultimamente|(?:tenho|tem|têm|temos) \\p{L}+d[oa]s?');
+const lost = from => PRETERITE.test(from) && !SINCE.test(from);
+/** What used to happen: "morava", "vivia". */
+const IMPERFECT = says('(?!(?:brava|lava|grava|trava|cava|escrava|estavam?)(?!\\p{L}))\\p{L}{2,}avam?|(?:com|beb|corr|dorm|viv|escrev|l|sa|ca|abr|sent|conhec|faz|diz|traz|perd|vend|receb|v|r|ment|ped|sub|ouv|cobr|part|fug|serv|bat|aprend|respond|escolh|esquec|parec|cresc|desc|mex|entend|depend|exist)iam?|iam?(?! \\p{L}+r(?!\\p{L}))');
+const TIME = /\b(?:yesterday|last|ago|once|today|tonight|when|while|if|before|after|until|(?:one|that|this) (?:day|night|morning|time|year)|\d{4})\b/;
+const MODAL = '\\b(?!(?:will|would|could|should|might|may|must|to|can|not|did|do|does|what|where|when|why|how|and|but|or)\\b)';
+const HOW = '(?:just|also|really|finally|always|only|both|all|probably|never|even) ';
+const REPORTS = /\b(?:said|told|knew|thought|promised|heard|swore|hoped|believed|warned|announced|decided|explained)\b/;
+/** "Have you seen her?" -> "did you see her". */
+const askedPast = t => {
+  const [, wh = '', have, rest = ''] = /^((?:(?:what|which|who|where|when|why|how)\b(?: \w+){0,3}? )?)(have|has) (.+)$/.exec(t) ?? [], list = rest.split(' ');
+  const at = list.findIndex((w, i) => i > 0 && i < 5 && (w === 'been' || fromParticiple(w).length)), who = list.slice(0, at).filter(w => !/^(?:ever|already|just)$/.test(w)).join(' '), end = list.slice(at + 1);
+  if (at < 1 || /^not\b/.test(rest)) return [];
+  const was = have === 'has' || who === 'i' ? 'was' : 'were';
+  return (list[at] !== 'been' ? fromParticiple(list[at]).map(v => ['did', who, v]) : /ing$/.test(end[0]) ? [] : end[0] === 'to' ? [['did', who, 'go']] : [[was, who]]).map(piece => wh + piece.concat(end).join(' '));
+};
+/** "She worked at a bank" -> "she used to work at a bank". */
+const usedTo = t => {
+  const list = t.split(' '), at = list.findIndex((w, i) => i > 0 && i < 4 && fromPast(w).length);
+  return at < 0 || /^(?:not|did|had|was|were|been)$/.test(list[at - 1]) || /^(?:had|did|heard|met|died)$/.test(list[at]) ? [] : fromPast(list[at]).map(v => [...list.slice(0, at), 'used to', v, ...list.slice(at + 1)].join(' '));
+};
+const LONG = '(?:(?:about|almost|over|more than|less than|at least) )?(?:\\d+|an?|half an|many|several|a few) (?:\\w+ )?(?:seconds?|minutes?|hours?|days?|nights?|weeks?|months?|years?|decades?|while|time)\\b';
+const LASTS = 'wait|waited|waiting|sleep|slept|sleeping|work|worked|working|stay|stayed|staying|last|lasted|lasts|walk|walked|walking|talk|talked|talking|ski|skied|drive|drove|rest|rested|stood|sat|lived|studied|practiced|gone|been|home|here|there';
+const EASY = 'easy|easier|hard|harder|difficult|nice|good|great|fun|impossible|dangerous|important|better|boring|expensive|cheap|lovely|wonderful';
+/** The verb behind any form: "goes" and "went" are "go". */
+const verbsOf = form => { const past = [...new Set([...fromPast(form), ...fromParticiple(form)])]; return past.length ? past : [(/s$/.test(form) && baseOf(form)) || form]; };
+/** The person of the main clause: "after eating, she left" is about her, and an order about you. */
+const doer = t => new RegExp(`\\b(${ONE})\\b`).exec(t)?.[1] ?? (new RegExp(`^(?:(?:please|always|never|do not) )?(?!(?:${HAS}|an?|no|some|every|there|nobody|everybody|somebody|people|children|before|after|while|i|what|who|where|when|why|how|which|is|are|was|were|do|does|did|have|has|can|could|will|would)\\b)\\w+`).test(t) ? 'you' : undefined);
+const past = t => /\b(?:was|were|did|had|could|would)\b/.test(t) || t.split(' ').some(w => fromPast(w).length && !fromPast(w).includes(w));
+/** "After eating, she left" -> "after she ate, she left". `made`: what goes after the link word. */
+const clause = (links, made) => t => { const m = new RegExp(`\\b(${links}) (\\w+ing)\\b`).exec(t); if (!m) return []; const rest = t.slice(0, m.index) + t.slice(m.index + m[0].length).trimStart(), who = doer(rest); return who ? made(who, m[2], past(rest)).map(x => `${t.slice(0, m.index)}${m[1]} ${x}${t.slice(m.index + m[0].length)}`) : []; };
+const POSSESSIVE = says('própri[oa]s?|meus?|minhas?|teus?|tuas?|seus?|suas?|nossos?|nossas?|del[ea]s?|vocês?');
+const THINGS = 'keys?|phone|car|coat|bag|suitcase|house|dog|cat|money|tickets?|umbrella|boots?|skis?|jacket|hat|wallet|purse|plants?|lawyer|boss|results?|computer|door|window|passport|glasses|gloves?|helmet|bike|coffee|soup|homework|order|bill|change|medicine|luggage|baggage';
+/** What goes without an article: more than one, or what nobody counts. */
+const BARE = `${GAP}(?:${PLURAL}|(?:money|time|luck|hope|work|sugar|water|milk|bread|food|snow|power|experience|proof|permission|trust|confidence|energy|space|room|traffic|internet|electricity|gas|homework|advice|information|news|furniture|luggage|baggage|help|patience|shame|fear|faith|love|care|doubt)\\b)`;
+const HE_SHE = says('[nd]?el[ea]s?');
+const MYSELF = { i: 'myself', you: 'yourself', he: 'himself', she: 'herself', it: 'itself', we: 'ourselves', they: 'themselves' };
+const REPLY = { answer: '', answers: 's', answered: 'ed', answering: 'ing' };
+const replied = (verb, end) => ({ '': verb, s: sOf(verb), ed: pastOf(verb), ing: ingOf(verb) })[end];
+const FUTURE = /\b(?:will|going to|can|could|would|want|wants|hope|hopes|may|might|should)\b/, WHOLE = `(?:${ONE}|${HAS}|an?|there|nobody|everybody|somebody|people|everything|nothing)\\b`;
+
+/** A change as a function of the sentence. What it puts in the place of the piece it found may be a list: each one makes a sentence. */
+const changed = (x, y) => { const found = new RegExp(x); return t => { if (typeof y === 'string') return [t.replace(found, y)]; const m = found.exec(t); return m ? [y(...m)].flat().map(piece => t.slice(0, m.index) + piece + t.slice(m.index + m[0].length)) : []; }; };
 
 /** What the Portuguese has; in which sentences ("whole": the expected answer is one sentence, "simple": of one clause); what is said, and what else it may be. */
 const ROWS = [
@@ -80,8 +122,8 @@ const ROWS = [
   ['precis*|(?:ter|tenho|tem|têm|temos) (?:que|de)', t => !ASKED.test(t) && !/\b(?:do|does|did|will|would) (?:\w+ )?have to\b|\bnobody\b/.test(t),
     ['(\\w+) must (?!not\\b|have\\b|be \\w+ing\\b)(?=\\w)', (all, who) => `${who} ${withS(who, 'have')} to `], ['(?<!\\b(?:might|may|could|should|to) )(?:has|have) to (?=\\w)', 'must ']],
   ['já', t => !/\b(?:ever|already|yet|not|never)\b/.test(t), ['^((?:\\w+ )?\\w+) (have|has|had) (?=(?:been|done|gone|seen|had|made|read|met|lost|bought|left|\\w+e[dn])\\b)', '$1 $2 already ']],
-  ['já', always, ['(?<!\\b(?:will|would|could|should|might|may|must|to|not) )(?:have|has) already (?!been\\b)(\\w+)', (all, pp) => `already ${PAST[pp] ?? pp}`],
-    ['(?<!\\b(?:am|is|are|was|were|have|has|had|be|been|not) )\\b(?!(?:am|is|are|was|were|have|has|had|be|been|not)\\b)(\\w+) already (?=(\\w+))(?:\\w+ed\\b|(?:left|told|met|bought|made|lost|had|said|paid|read|found|sent|sold|heard|put|got)\\b|\\w+\\b)', (all, who, past) => (/ed$/.test(past) || /^(?:left|told|met|bought|made|lost|had|said|paid|read|found|sent|sold|heard|put)$/.test(past) || PARTICIPLE[past] ? `${who} ${withS(who, 'have')} already ${PARTICIPLE[past] ?? past}` : all)]],
+  ['já', always, ['(?<!\\b(?:will|would|could|should|might|may|must|to|not) )(?:have|has) already (?!been\\b)(\\w+)', (all, pp) => `already ${toPast(pp)}`],
+    ['(?<!\\b(?:am|is|are|was|were|have|has|had|be|been|not) )\\b(?!(?:am|is|are|was|were|have|has|had|be|been|not)\\b)(\\w+) already (\\w+)', (all, who, past) => (toParticiple(past) ? `${who} ${withS(who, 'have')} already ${toParticiple(past)}` : all)]],
   ['muito', whole, [`^(${ONE}) really (${FOND})(s|es|d|ed)? ((?:(?!(?:in|on|at|with|from|for|when|and|but)\\b)[\\w']+(?: |$)){1,4})$`, '$1 $2$3 $4 a lot'], [`^(${ONE}) ((?:${FOND})(?:s|es|d|ed)?) (.+) a lot$`, '$1 really $2 $3']],
   ['muito|muita|bem|realmente', always, ['(?<!\\b(?:not|never|neither)\\b.*)\\bvery (?!(?:much|best|first|last|end|same|few|little|well|own|possible|likely)\\b)(?=\\w)', 'really '],
     ['\\b(am|is|are|was|were|be|been|looks?|looked|feels?|felt|seems?|seemed|sounds?|sounded|gets?|got|getting|an?)( not)? really (?=(?:good|bad|nice|funny|tired|cold|hot|big|small|hard|easy|happy|sad|old|important|interesting|expensive|cheap|busy|late|early|fast|slow|loud|quiet|strange|simple|kind|polite|smart|pretty|close|far|long|short|high|low|strong|weak|rich|poor|sick|hungry|angry|nervous|worried|proud|careful|useful|different|difficult|dangerous|beautiful|popular|rude|scared|excited|surprised|bored|boring|exciting|surprising|disappointed|thirsty|sleepy|warm|dark|heavy|light|young|sure|afraid|sorry|glad|well)\\b)', '$1$2 very ']],
@@ -99,12 +141,85 @@ const ROWS = [
     // "He's 22 and he's hungry": the second "he's" may go. After "not" the sentence would change: "you can't park here, but you can park there".
     [`^((?:\\w+ )??(${ONE}) (${HELPER}) (?:(?!(?:no|not|never|nobody|nothing|and|but|or)\\b)[\\w'-]+ )+)(and|but|or) \\2 \\3 (?=\\w)`, '$1$4 '],
     [`^((${ONE}) (have|has|had) (?=(?:an?|the|\\d+)\\b)(?:(?!(?:no|not|never|nobody|nothing|and|but|or)\\b)[\\w'-]+ )+)(and|but|or) \\2 \\3 (?=(?:an?|the|\\d+)\\b)`, '$1$4 ']],
-].map(([said, when, ...changes]) => ({ said: said ? says(said) : /^/, when, changes: changes.map(([x, y]) => [new RegExp(x), y]) }));
+  // One past in Portuguese, two in English.
+  [lost, t => !/\b(?:yet|ever|since|lately|so far)\b/.test(t),
+    [`${MODAL}(\\w+) (?:have|has) (${HOW})?been to (?=\\w)`, '$1 $2went to '],
+    [`${MODAL}(\\w+) (have|has) (not )?(${HOW})?been (?!to\\b|\\w+ing\\b)(?=\\w)`, (all, who, have, not = '', how = '') => `${who} ${have === 'has' || who === 'i' ? 'was' : 'were'} ${not}${how}`],
+    // "He's said to know" and "she's gone" are not "he said" and "she went".
+    [`${MODAL}(\\w+) (?:have|has) (${HOW})?(?!not\\b|been\\b|said (?:to|that)\\b|(?:gone|done)$)(\\w+)`, (all, who, how = '', pp) => (fromParticiple(pp).length ? `${who} ${how}${toPast(pp)}` : all)],
+    [`${MODAL}(\\w+) (?:have|has) not (?!been\\b)(\\w+)`, (all, who, pp) => fromParticiple(pp).map(v => `${who} did not ${v}`)], askedPast],
+  ['', always, [`\\b(there|\\w+) used to be\\b`, (all, who) => (who === 'there' ? ['there was', 'there were'] : `${who} ${wasFor(who)}`)],
+    [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!be\\b)(\\w+)`, (all, verb) => pastOf(verb)], [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!(?:be|have|${STATE})\\b)(?=\\w)`, 'would '],
+    ['\\bdid (\\w+(?: \\w+)?) use to\\b', 'did $1']],
+  [IMPERFECT, t => !TIME.test(t) && simple(t, true), usedTo],
+  ['era|eram', t => !TIME.test(t) && simple(t, true), ['^(i|you|he|she|we|they) (?:was|were) (?!not\\b|\\w+ing\\b|born\\b|\\d)(?=\\w)', '$1 used to be ']],
+  ['(?:ia|iam|íamos|iria|iriam|iríamos) \\p{L}+r|\\p{L}{2,}ri(?:a|am|amos)', t => REPORTS.test(t) && !/\bif\b/.test(t),
+    ['(\\w+) would (not )?(?!(?:like|have|rather|mind|be able|not)\\b)(?=\\w)', (all, who, not = '') => `${who} ${wasFor(who)} ${not}going to `], [`(\\w+) (?:was|were) (not )?going to (?!(?:${HAS}|an?)\\b)(?=\\w)`, '$1 would $2']],
+  // "I have no money", "he does not have friends"; "to have breakfast" is another "have".
+  ['(?:não|nem) (?:\\p{L}+ )?(?:tenho|tem|têm|temos|tinha|tinham|tínhamos|tive|teve|tiveram)(?! (?:que|de)(?!\\p{L}))|sem|nenhum*', always,
+    [`\\b(do|does|did) not have (?!(?:to|${HAS}|me|you|him|us|them|much|many|enough|any|an?|some|more|one|anything|anybody|it|lunch|dinner|breakfast|\\d+)\\b)(?=\\w)`, (all, helper) => `${{ do: 'have', does: 'has', did: 'had' }[helper]} no `],
+    [`(\\w+) (have|has|had) no (?=${BARE})`, (all, who, helper) => `${who} ${{ have: 'do', has: 'does', had: 'did' }[helper]} not have `]],
+  ['quanto*', whole, ['^how much (is|are|was|were) (?!(?:left|there|of)\\b)(.+)$', (all, be, rest) => `how much ${{ is: 'does', are: 'do' }[be] ?? 'did'} ${rest} cost`],
+    ['^how much (do|does|did) (.+) cost$', (all, helper, rest) => `how much ${helper === 'did' ? (agrees('are', rest.split(' ').at(-1)) ? 'were' : 'was') : helper === 'do' ? 'are' : 'is'} ${rest}`]],
+  // "I haven't seen him for ten years" and "in ten years". Without the "not", "in ten years" is the future.
+  ['há|faz', t => /\b(?:have|has|had) not\b|\b(?:nobody|never)\b/.test(t), [`\\bfor (?=${LONG}|(?:ages|days|weeks|months|years)$)`, 'in '], [`\\bin (?=${LONG}|(?:ages|days|weeks|months|years)$)`, 'for ']],
+  ['', t => !NOT.test(t), [`(?<=\\w )for (?=${LONG})`, ''], [`(?<=\\b(?:${LASTS}) )(?=${LONG})`, 'for ']],
+  ['', simple, [`^it is (not |never |always )?((?:so|very|really|much|pretty|quite) )?(${EASY})( for \\w+)? to (?!(?:be|meet|have)\\b)(\\w+)( .+)?$`, (all, not = '', very = '', adj, whom = '', verb, rest = '') => [`${ingOf(verb)}${rest} is ${not}${very}${adj}${whom}`, `it is ${not}${very}${adj} ${ingOf(verb)}${rest}`]],
+    [`^(\\w+ing)( .+)? is (not |never |always )?((?:so|very|really|much|pretty|quite) )?(${EASY})$`, (all, ing, rest = '', not = '', very = '', adj) => (fromIng(ing).length ? fromIng(ing).map(v => `it is ${not}${very}${adj} to ${v}${rest}`) : all)]],
+  ['(?:antes|depois) de (?:se )?\\p{L}+[aeio]r(?:-se)?', always,
+    [`\\b(before|after) (?:${ONE}) (?:(?:have|has|had) )?(?!(?:am|is|are|was|were|do|does|did|can|could|will|would|not|have|has|had)\\b)(\\w+)`, (all, link, verb) => verbsOf(verb).map(v => `${link} ${ingOf(v)}`)],
+    clause('before|after', (who, ing, then) => fromIng(ing).map(v => `${who} ${then ? pastOf(v) : withS(who, v)}`))],
+  ['enquanto|ao', always,
+    [`\\bwhile (?:${ONE}) (?:am|is|are|was|were) (?=\\w+ing\\b)`, 'while '], [`\\bwhile (${ONE}) (am|is|are|was|were) (\\w+ing)\\b`, (all, who, be, ing) => (fromIng(ing).length ? fromIng(ing).map(v => `while ${who} ${/^was|^were/.test(be) ? pastOf(v) : withS(who, v)}`) : all)],
+    [`\\bwhile (${ONE}) (?!(?:am|is|are|was|were|have|has|had|can|could|will|would|do|does|did)\\b)(\\w+)`, (all, who, verb) => verbsOf(verb).map(v => `while ${who} ${fromPast(verb).length ? wasFor(who) : beFor(who)} ${ingOf(v)}`)],
+    clause('while', (who, ing, then) => [`${who} ${then ? wasFor(who) : beFor(who)} ${ing}`]), [`\\bwhile (?=${WHOLE})`, 'as ']],
+  ['(?:a|com|para|pra|de|por|em) quem', whole, ['^who (do|does|did|is|are|was|were|can|could|should|will|would|have|has|had) (.+) (to|with|for|from|about|at)$', (all, helper, rest, word) => (word === 'to' ? ['to', 'with'] : [word]).map(w => `${w} whom ${helper} ${rest}`)]],
+  ['qual|quais|que', always, ['^((?:in|on|at|from|to|for|with) )?which (?!(?:one|ones|of|way|is|are|was|were|do|does|did|should|would|can|will)\\b)(?=\\w)', '$1what '],
+    ['\\bwhat (?=(?:color|size|day|page|door|room|team|movie|film|book|trail|run|country|state|city|language|bus|train|station|floor|song|word|month|year|side|street|school|class|unit|number)\\b)', 'which ']],
+  ['viv[eoia]* *ndo|fic[ao]* *ndo|sempre', always, ['(\\w+) (?:am|is|are) (?:always|constantly|forever) (\\w+ing)\\b', (all, who, ing) => `${who} ${withS(who, 'keep')} ${ing}`]],
+  ['viv[eoia]* *ndo', always, ['(\\w+) keeps? (?:on )?(\\w+ing)\\b', (all, who, ing) => `${who} ${beFor(who)} always ${ing}`]],
+  ['tudo (?:o )?que', always, [`\\beverything (?:that )?(?=(?:${ONE}|${HAS})\\b)`, 'all '], [`^all (?:that )?(?=(?:${ONE})\\b)`, 'everything ']],
+  [from => !POSSESSIVE.test(from), always, [`(?<!\\b(?:ow|giv|lend|bring|send|buy|show|pay|offer)(?:e|es|ed|s|ing)? |\\b(?:gave|lent|brought|sent|bought|paid|got) )\\b(?!(?<=with )\\w+ \\w+ on\\b)(?:my|your|his|her|its|our|their) (?=(?:(?!own\\b)\\w+ )?(?:${THINGS})\\b)`, 'the ']],
+  ['consig*|consegu*', always, ['(\\w+) will not (?!(?:be|have)\\b)(?=\\w)', all => [all.replace('will not', 'can not'), all.replace('will not', 'will not be able to')]]],
+  ['deve|devem|devo|devemos', always, ['\\bshould (?!(?:not|have|be able)\\b)(?=\\w)', 'must ']],
+  // "Deve ser o tio" is a guess, and "should" gives advice.
+  ['(?:deve|devem|devo|devemos)(?! (?:estar|ser (?:[oa]s?|uma?|meu|minha|seu|sua))(?!\\p{L}))', always, ['\\bmust (?!(?:not|have)\\b)(?=\\w)', 'should ']],
+  ['deve* (?:ser|estar|ter)|só pode*', always, ['(\\w+) must (?=(?:be|have)\\b)', (all, who) => `${who} ${withS(who, 'have')} to `]],
+  ['(?<!(?:me|te|lhe|nos|lhes) )(?:diss*|diz|dizem|dizia*) que', always, [`\\bsaid (?=(?:that )?${WHOLE})`, 'told me '], [`\\bsays (?=(?:that )?${WHOLE})`, 'tells me ']],
+  ['alguns|algumas', always, ...['some', 'a few', 'several'].map(x => [`(?<!\\b(?:only|in|just) )\\b(?:some|a few|several) of (?=(?:us|you|them|${HAS})\\b)`, `${x} of `])],
+  ['(?<!muito )bem', t => !NOT.test(t), ['\\b(?:very|really|pretty|quite) (?!much\\b)(?=\\w)', () => ['very ', 'pretty ', 'quite ']]],
+  ['sum*|desaparec*', always, ['(\\w+) (?:is|are) gone\\b', (all, who) => [`${who} disappeared`, `${who} ${withS(who, 'have')} disappeared`]], ['(\\w+) (?:have |has )?(?:disappeared|vanished)\\b', (all, who) => `${who} ${beFor(who)} gone`]],
+  // "The bear took the sandwich and it left": Portuguese has no "ele" there.
+  [from => !HE_SHE.test(from), always, [`^((?:${HAS}|an?) (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) (?:he|she|it|they) (?=\\w)`, '$1 ']],
+  ['', always, [`\\b(if|wish|wishes|wished|as if|as though|like) (i|he|she|it|(?:${HAS}) \\w+) were\\b`, (all, link, who) => (who === 'i' || third(who.split(' ').at(-1)) ? `${link} ${who} was` : all)]],
+  ['sem', always, ['\\bwithout (?:an?|any) (?=\\w)', 'with no '], ['\\bwith no (?=\\w)', 'without any '], [`\\bwith no (?=${BARE})`, 'without '], [`\\bwithout (?!(?:${HAS}|an?|any|me|you|him|her|it|us|them|nothing|anything|anybody|even|what|\\w+ing)\\b)(?=\\w)`, 'with no ']],
+  ['import*', always, ['^would you mind if (i|we) (\\w+)', (all, who, verb) => (fromPast(verb).length ? fromPast(verb).map(v => `do you mind if ${who} ${v}`) : all)], ['^do you mind if (i|we) (\\w+)', (all, who, verb) => `would you mind if ${who} ${pastOf(verb)}`], ['^would you mind (?=\\w+ing\\b|not\\b)', 'do you mind '], ['^do you mind (?=\\w+ing\\b)', 'would you mind ']],
+  ['grat[oa]*|agradec*', always, ['\\bbe (?:very |so )?grateful if\\b', 'appreciate it if'], ['\\bappreciate it if\\b', 'be grateful if']],
+  ['final', always, ['\\bthe ending\\b', 'the end']],
+  ['professor*', always, ['\\bprofessor(s?)\\b', 'teacher$1']],
+  ['respond*', always, [`\\b(answer|answers|answered|answering) (?=(?:${HAS}|me|you|him|us|them|it|an?|nobody|no|every)\\b)(?!(?:the|my|your) (?:phone|door|call|telephone)\\b)`, (all, verb) => ['reply', 'respond'].map(v => `${replied(v, REPLY[verb])} to `)],
+    ['\\b(reply|replies|replied|replying|respond|responds|responded|responding) to (?=\\w)', (all, verb) => `${replied('answer', /ing$/.test(verb) ? 'ing' : /ed$/.test(verb) ? 'ed' : /s$/.test(verb) ? 's' : '')} `]],
+  ['divert*|divirt*', always, ['^have fun\\b', 'enjoy yourself'], [`\\b(${ONE}) (have|has|had) fun\\b`, (all, who, have) => `${who} ${have === 'had' ? 'enjoyed' : withS(who, 'enjoy')} ${MYSELF[who]}`]],
+  ['embora', always, [`\\b(better|must|to|us|can|will|should|could|may) leave\\b(?! (?:${HAS}|an?|it|home|work|town|here|me|you|him|her|us|them)\\b)`, '$1 go'], ['\\b(am|is|are) leaving$', '$1 going']],
+  ['um dia|algum dia', always, ['\\bsomeday\\b', 'one day']],
+  ['um dia|algum dia', t => FUTURE.test(t), ['\\bone day\\b', 'someday']],
+  ['alto', always, ["\\b((?:breath|talk|speak|spoke|sing|sang|snor|laugh|yell|cr[iy]|play|shout|sneez|scream|read)\\w*(?: [\\w']+){0,3}?) loud(?=$| (?:and|but|that|when|in|at)\\b)", '$1 loudly'], ['(?<!\\b(?:more|most) )\\bloudly(?=$| (?:and|but|that|when|in|at)\\b)', 'loud']],
+  ['acordad*', always, [`\\b(am|is|are|was|were|be|been|still|already|${ONE}) awake\\b`, '$1 up']],
+  ['porque|já que|visto que', always, [`(?<=\\w )(because|since|as) (?=${WHOLE})`, () => ['because ', 'since ', 'as ']]],
+  ['como', always, [`^(because|since|as) (?=${WHOLE})`, () => ['because ', 'since ', 'as ']]],
+  ['tant*', t => !/\bso (?:much|many)\b.*\bthat\b/.test(t), ['\\bso (much|many)\\b(?! as\\b)', (all, much) => [`this ${much}`, `that ${much}`]]],
+  ['tod[oa]s [oa]s', always, [`\\ball the (?=${GAP}${PLURAL})`, 'all '], [`\\ball (?!(?:${HAS}|of|right)\\b)(?=${GAP}${PLURAL})`, 'all the ']],
+  ['caf(?:é|és|ezinho*)', always, ['\\ba coffee\\b(?! (?:maker|machine|shop|cup|mug|table|break|pot)\\b)', () => ['a cup of coffee', 'some coffee']], ['\\b(?:a cup of|some) coffee\\b(?! (?:maker|machine|shop|cup|mug|table|break|pot)\\b)', 'a coffee'], ['\\b(\\d+) coffees\\b', '$1 cups of coffee'], ['\\b(\\d+) cups of coffee\\b', '$1 coffees']],
+].map(([said, when, ...changes]) => ({ said: typeof said === 'function' ? { test: said } : said instanceof RegExp ? said : said ? says(said) : /^/, when, changes: changes.map(c => (typeof c === 'function' ? c : changed(...c))) }));
 
-const MOST = 48;
-/** Every sentence that the expected one gives, itself first. @param {string} t one of its readings @param {string} from the Portuguese @param {string} target the way it is written */
-export function rewrites(t, from, target) {
+/** How many sentences are worth the look, besides those whose new words are all in the answer. */
+const MOST = 64;
+/** Every sentence that the expected one gives, itself first. @param {string} t one of its readings @param {string} from the Portuguese @param {string} target the way it is written @param {Set<string>} mine the words of the answer */
+export function rewrites(t, from, target, mine = new Set()) {
   const one = !/[.!?;:]["”]?\s+\S/.test(target), all = new Set([t]);
-  for (const { when, changes } of ROWS.filter(row => row.said.test(from))) for (const [x, y] of changes) for (const s of [...all]) if (all.size < MOST && when(s, one)) all.add(s.replace(x, y));
+  for (const { when, changes } of ROWS.filter(row => row.said.test(from))) for (const change of changes) for (const s of [...all]) {
+    if (!when(s, one)) continue;
+    for (const next of change(s)) if (all.size < MOST || (all.size < 4 * MOST && next.split(' ').every(w => mine.has(w) || t.includes(w)))) all.add(next);
+  }
   return [...all];
 }

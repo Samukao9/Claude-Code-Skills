@@ -249,8 +249,16 @@ const SPOKEN = { gonna: ['going to'], wanna: ['want to', 'want a'], gotta: ['got
 /** "Gonna" only stands before a verb: nobody says it before a place. */
 const PLACE = new Set('the a an my your his her its our their this that bed school church town college jail class'.split(' '));
 
+/** Little words that speech lets go when a sentence begins: "You better go", "Want some soup?". */
+const DROPPED = [[/^(i|you|he|she|we|they) better(?= \w)/i, "$1'd better"], [/^want(?= (?:to|an?|some|any|me|the|another|more)\b.*\?$)/i, 'Do you want']];
+
 /** The sentence as it goes on paper, in each way its spoken words can be read: { text, typos }. Nothing when it has none. */
 function onPaper(answer) {
+  const said = answer.trim(), dropped = DROPPED.find(([piece]) => piece.test(said));
+  if (dropped) {
+    const text = said.replace(...dropped), got = dropped[0].exec(said)[0];
+    return [{ text, typos: [{ got, want: text.slice(0, text.length - said.length + got.length), spoken: true }] }];
+  }
   const words = tokens(answer), full = words.map((w, i) => (w.toLowerCase() === 'gonna' && PLACE.has(words[i + 1]?.toLowerCase()) ? null : Object.hasOwn(SPOKEN, w.toLowerCase()) && SPOKEN[w.toLowerCase()]));
   if (!full.some(Boolean)) return [];
   return words.reduce((all, got, i) => (full[i] ? all.flatMap(o => full[i].map(want => ({ text: `${o.text} ${want}`, typos: [...o.typos, { got, want, spoken: true }] }))) : all.map(o => ({ ...o, text: `${o.text} ${got}` }))), [{ text: '', typos: [] }]);

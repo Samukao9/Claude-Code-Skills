@@ -184,7 +184,7 @@ test('the letters of the hint come from the right answer nearest to what the lea
 
 test('a sentence of the learner is never closed for them: there is more than one right way to say it', () => {
   const q = { k: 'full', lang: 'pt', stem: 'Ela sentou ao meu lado.', answers: ['She sat next to me.'] };
-  const four = q => ['She took the seat by mine.', 'She was sitting with me.', 'She sat at my side.', 'She sat on my side.'].reduce(submit, startAttempt(q));
+  const four = q => ['She took the seat by mine.', 'She was sitting with me.', 'She sat in my side.', 'She sat on my side.'].reduce(submit, startAttempt(q));
   assert.deepEqual([four(q).status, four(q).tries], ['open', 4]);
   assert.equal(reveal(four(q)).solution, 'She sat next to me.');
   assert.equal(four({ ...q, lang: undefined, stem: 'Where did she sit?' }).status, 'open', 'an answer to a question');
