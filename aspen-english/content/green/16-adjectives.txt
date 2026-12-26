@@ -36,8 +36,8 @@ You look {amazing|incredible|awesome|great} in that hat. | Você fica incrível 
 It's a {long} story. | É uma longa história.
 That sounds {like} a terrible idea. | Isso parece uma péssima ideia.
 I feel {sick|bad|ill|unwell} after that soup. It tasted {strange|weird|odd|funny}. | Estou me sentindo mal depois daquela sopa. O gosto era estranho.
-She's a {kind|gentle|nice}, {funny}, {impossible} woman. | Ela é uma mulher gentil, engraçada e impossível.
-The numbers look {good}, but something smells {bad|fishy}. | Os números parecem bons, mas alguma coisa cheira mal.
+She's a {kind|gentle|nice}, {funny}, {impossible} woman. | Ela é uma mulher gentil, engraçada e impossível. == She's a {kind|nice}, funny and impossible woman.
+The numbers look {good}, but something smells {bad|fishy}. | Os números parecem bons, mas alguma coisa cheira mal. == The numbers look good, but something {smells off|smells fishy|smells funny|stinks}.
 
 ~words
 review | noun | an opinion about a product or place | avaliação | It got a bad {review}. | write a review; review (verb) = revisar
@@ -148,12 +148,12 @@ Drive careful! The road is slowly. => Drive carefully! The road is slow. | Drive
 In casual American speech people say "I'm doing good" and "drive slow". In writing and in interviews, use "I'm doing well" and "drive slowly".
 
 ~say
-Can you speak more {slowly}, please? | Você pode falar mais devagar, por favor?
-He dances {badly} but {happily}. | Ele dança mal, mas feliz da vida.
+Can you speak more {slowly}, please? | Você pode falar mais devagar, por favor? == {Can|Could} you {speak|talk} {more slowly|slower|a little slower|a little more slowly|a bit slower|a bit more slowly}, please?
+He dances {badly} but {happily}. | Ele dança mal, mas feliz da vida. == He dances badly, but {he's happy|he's very happy|very happily}.
 I know her very {well}. | Eu a conheço muito bem.
 It's snowing {heavily|hard}. Drive {carefully}. | Está nevando forte. Dirija com cuidado.
-She answered {honestly|sincerely|frankly|truthfully}, and the room went {quiet|silent}. | Ela respondeu com sinceridade, e a sala ficou em silêncio.
-The economy is growing {slowly}, but debt is growing {fast|quickly|rapidly}. | A economia está crescendo devagar, mas a dívida cresce depressa.
+She answered {honestly|sincerely|frankly|truthfully}, and the room went {quiet|silent}. | Ela respondeu com sinceridade, e a sala ficou em silêncio. == She answered {honestly|sincerely|truthfully}, and the room {went|fell|got|became|was} {quiet|silent}. == She answered with {sincerity|honesty}, and the room {went|fell|got|became|was} {quiet|silent}.
+The economy is growing {slowly}, but debt is growing {fast|quickly|rapidly}. | A economia está crescendo devagar, mas a dívida cresce depressa. == The economy is growing slowly, but {debt|the debt} {is growing|grows} {fast|quickly|rapidly}.
 
 ~words
 jury | noun | a group of people who decide something | júri | The {jury} listened carefully. | também o júri de tribunal
@@ -268,10 +268,10 @@ Americans usually say "farther" for distance ("two miles farther") and "further"
 ~say
 It's getting {colder}. | Está ficando mais frio.
 Life was {simpler|more simple}, not {better}. | A vida era mais simples, não melhor.
-Do you have anything {cheaper}? | Você tem algo mais barato?
+Do you have anything {cheaper}? | Você tem algo mais barato? == Do you have something cheaper?
 The {older} I get, the {better} I sleep. | Quanto mais velho fico, melhor eu durmo.
-Things got {worse} before they got {better}. | As coisas pioraram antes de melhorar.
-A {higher|bigger|larger} salary means {higher|bigger} taxes and {more expensive} friends. | Um salário maior significa impostos maiores e amigos mais caros.
+Things got {worse} before they got {better}. | As coisas pioraram antes de melhorar. == Things got worse before things got better.
+A {higher|bigger|larger} salary means {higher|bigger} taxes and {more expensive} friends. | Um salário maior significa impostos maiores e amigos mais caros. == A {higher|bigger|larger} salary means {higher|bigger|more} taxes and more expensive friends. == A higher wage means {higher|bigger|more} taxes and more expensive friends.
 
 ~words
 heavy | adjective | that weighs a lot | pesado | These are {heavier} than mine. | heavy rain = chuva forte
@@ -328,7 +328,7 @@ Which is worse: being too early or too late? Being too quiet or too loud?
 ~test
 ? This winter is {worse} than the last one. (bad)
 ? I need something __. :: more comfortable | comfortabler | more comfort
-? [Diga em inglês] Este é mais pesado, mas é mais barato. => This one is heavier, but it's cheaper. | This is heavier, but it's cheaper. | This one's heavier, but it's cheaper.
+? [Diga em inglês] Este é mais pesado, mas é mais barato. => This one is heavier, but it's cheaper. | This is heavier, but it's cheaper. | This one's heavier, but it's cheaper. | This one is heavier but cheaper.
 ? [Corrija] Your room is more big and more better. => Your room is bigger and better.
 open: Convince a friend to move from a big city to a small town, or the opposite. Compare prices, people, noise, safety, food and dreams.
 
@@ -383,12 +383,12 @@ She has more of thirty years. => She's more than thirty years old. | She's over 
 Same in both. "Way" is a very common American word for "much": "It's way better", "way more expensive".
 
 ~say
-You know him {better than} I do. | Você o conhece melhor do que eu.
-It was {much easier than|a lot easier than|way easier than|far easier than} I thought. | Foi muito mais fácil do que eu pensava.
+You know him {better than} I do. | Você o conhece melhor do que eu. == You know him better than {me|I}.
+It was {much easier than|a lot easier than|way easier than|far easier than} I thought. | Foi muito mais fácil do que eu pensava. == It was {so much|a lot|way|far} easier than I {thought|expected}.
 {More than|Over} half of the students work. | Mais da metade dos alunos trabalha.
 My dog is {smarter than|more intelligent than|cleverer than} your boyfriend. | Meu cachorro é mais esperto que o seu namorado.
 He's {a little shorter than|a bit shorter than|slightly shorter than} his photo. | Ele é um pouco mais baixo que a foto dele.
-It's {cheaper|less expensive} to keep a customer {than} to find a new one. | É mais barato manter um cliente do que encontrar um novo.
+It's {cheaper|less expensive} to keep a customer {than} to find a new one. | É mais barato manter um cliente do que encontrar um novo. == It's cheaper to keep a customer than find a new one. == Keeping a customer is cheaper than finding a new one.
 
 ~words
 than | conjunction | used to compare | do que | It's bigger {than} mine. | then = então, depois
@@ -504,9 +504,9 @@ Same in both. Americans often say "different than" in speech; "different from" i
 It's {not as|not so} easy {as} it looks. | Não é tão fácil quanto parece.
 Call me {as soon as} you can. | Me ligue assim que puder.
 I love you {as much as} chocolate. Almost. | Eu te amo tanto quanto chocolate. Quase.
-She eats {as many} tacos {as} her dad. | Ela come tantos tacos quanto o pai.
+She eats {as many} tacos {as} her dad. | Ela come tantos tacos quanto o pai. == She eats as many tacos as her {dad|father} does.
 My room is {the same} size {as} your car. | Meu quarto é do mesmo tamanho que o seu carro.
-Prices don't fall {as fast as|as quickly as} they rise. | Os preços não caem tão rápido quanto sobem.
+Prices don't fall {as fast as|as quickly as} they rise. | Os preços não caem tão rápido quanto sobem. == Prices don't {fall|drop|go down} as fast as they {rise|go up}.
 
 ~words
 freezer | noun | a very cold box for frozen food | congelador | It's as cold as a {freezer}. | freeze, froze, frozen
@@ -563,7 +563,7 @@ Finish these: "as brave as...", "as slow as...", "as Brazilian as..."
 ~test
 ? I can't run as {fast} as you. (fast)
 ? He doesn't earn as __ as his sister. :: much | many | more
-? [Diga em inglês] Não é tão caro quanto eu pensava. => It's not as expensive as I thought. | It isn't as expensive as I thought.
+? [Diga em inglês] Não é tão caro quanto eu pensava. => It's not as expensive as I thought. | It isn't as expensive as I thought. | It's not as expensive as I thought {it would be|it was}.
 ? [Corrija] Your problem is the same than mine, but not as bigger as his. => Your problem is the same as mine, but not as big as his.
 open: You changed schools, jobs or countries. Compare the two in detail without using -er or more: only as... as, not as... as, the same as and different from.
 
@@ -599,7 +599,7 @@ Short adjectives: "the" + -est. "The oldest", "the biggest", "the easiest". || O
 Long adjectives: "the most" + adjective: "the most expensive". || Longos: the most.
 ? It was __ day of my life. :: the most beautiful | the beautifulest | most beautiful || Adjetivo longo, com the. || the most beautiful.
 Irregular: the best, the worst, the farthest. || O melhor, o pior, o mais longe.
-? [Diga em inglês] Este é o pior café do mundo. => This is the worst coffee in the world. || Irregular; e "do mundo" = in the world. || the worst coffee in the world.
+? [Diga em inglês] Este é o pior café do mundo. => This is the worst coffee in the world. | This is the world's worst coffee. || Irregular; e "do mundo" = in the world. || the worst coffee in the world.
 Use "in" with places ("in the world", "in my family"), and add "I've ever" + participle for your life. || Do mundo, da família: in, não of. "O melhor que já comi": the best I've ever eaten.
 ? It's the best movie I've {ever} seen. (in my whole life, one word) || Que já vi na vida. || I've ever seen.
 
@@ -620,12 +620,12 @@ It was most difficult day. => It was the most difficult day. :: The é obrigató
 Same in both. American advertising loves superlatives: "the world's best cup of coffee" is on a thousand windows.
 
 ~say
-You're {the best}. | Você é o máximo.
+You're {the best}. | Você é o máximo. == You're the greatest.
 What's {the longest} you've ever worked? | Qual foi o máximo de tempo que você já trabalhou?
 She's {the youngest} of five. | Ela é a mais nova de cinco.
 That's {the most ridiculous} hat I've ever seen. | Esse é o chapéu mais ridículo que já vi.
 {The nicest|The coolest|The kindest} people in town live in {the ugliest} house. | As pessoas mais legais da cidade moram na casa mais feia.
-{The cheapest} option is often {the most expensive} one in the end. | A opção mais barata costuma ser a mais cara no fim.
+{The cheapest} option is often {the most expensive} one in the end. | A opção mais barata costuma ser a mais cara no fim. == The cheapest option {is usually|is often|usually is|often is|tends to be|usually turns out to be|often turns out to be} {the most expensive one|the most expensive} in the end. == The cheapest option {is usually|is often|usually is|often is|tends to be} the most expensive option in the end.
 
 ~words
 record | noun | the best result ever; a written list of facts | recorde; registro | It's a new {record}! | break a record; tônica: RE-cord (noun), re-CORD (verb)
@@ -683,7 +683,7 @@ Tell the story of the best meal, the longest day or the biggest lie of your life
 ~test
 ? It's {the easiest} question on the test. (easy)
 ? What's __ thing you've ever eaten? :: the strangest | the most strange of | stranger
-? [Diga em inglês] Ele é o jogador mais rápido do time. => He's the fastest player on the team. | He's the fastest player in the team.
+? [Diga em inglês] Ele é o jogador mais rápido do time. => He's the fastest player on the team. | He's the fastest player in the team. | He's the quickest player on the team.
 ? [Corrija] She's the more intelligent person of the world. => She's the most intelligent person in the world. | She's the smartest person in the world.
 open: Give the "Oscars" of your life: the best friend, the funniest moment, the worst decision, the most important teacher. Explain each prize.
 
@@ -738,12 +738,12 @@ It's enough! Stop! => That's enough! Stop! :: "Chega!" é That's enough!
 Same in both. "Fair enough" means "I accept your argument".
 
 ~say
-That's {enough}! | Chega!
-Is it warm {enough} for you? | Está quente o bastante para você?
+That's {enough}! | Chega! == {Enough|Enough already}!
+Is it warm {enough} for you? | Está quente o bastante para você? == Is it hot enough for you?
 I didn't study {enough}. | Eu não estudei o suficiente.
 She's smart {enough} to know when to stop. | Ela é esperta o bastante para saber quando parar.
 There aren't {enough} hours in the day. | O dia não tem horas suficientes.
-He was rich {enough} to retire and bored {enough} to go back. | Ele era rico o bastante para se aposentar e estava entediado o bastante para voltar.
+He was rich {enough} to retire and bored {enough} to go back. | Ele era rico o bastante para se aposentar e estava entediado o bastante para voltar. == He was rich enough to retire and bored enough to {come back|return}.
 
 ~words
 enough | adverb | as much as you need | suficiente, o bastante | Is it big {enough}? | GH soa como F: i-NUF
@@ -855,11 +855,11 @@ This box is too heavy for carry. => This box is too heavy to carry. :: Too... to
 Same in both. In friendly American English "too good" and "too funny" can be compliments: "That's too funny!"
 
 ~say
-It's {too} good to be true. | É bom demais para ser verdade.
+It's {too} good to be true. | É bom demais para ser verdade. == {That's|This is} too good to be true.
 You think {too much}. | Você pensa demais.
 I'm {too old} for this. | Estou velho demais para isso.
 There were {too many} people and {not enough|too little} air. | Havia gente demais e ar de menos.
-It's never {too late} to say you're sorry. | Nunca é tarde demais para pedir desculpas.
+It's never {too late} to say you're sorry. | Nunca é tarde demais para pedir desculpas. == It's never too late to {apologize|say sorry}.
 {Too much} money chasing {too few|not enough} goods: that's inflation in one line. | Dinheiro demais atrás de produtos de menos: isso é a inflação em uma frase.
 
 ~words

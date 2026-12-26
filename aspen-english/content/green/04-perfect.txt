@@ -145,11 +145,11 @@ British: "I've already eaten." American: "I've already eaten" or "I already ate.
 
 ~say
 {I've just|~I just} talked to Maya. She's not happy. | Acabei de falar com a Maya. Ela não está contente.
-We've {already} sold out of gloves. | Já vendemos todas as luvas.
+We've {already} sold out of gloves. | Já vendemos todas as luvas. == {We've already|We already} sold {all the gloves|all of the gloves|all our gloves|out of gloves}.
 The helmets haven't arrived {yet}. | Os capacetes ainda não chegaram.
 Have you eaten {yet|~already}? I'm starving. | Você já comeu? Estou morrendo de fome.
 It's only nine, and I've {already} had four coffees. | São só nove horas, e eu já tomei quatro cafés.
-They {haven't} signed the contract {yet}, but the news has {already} moved the price. | Eles ainda não assinaram o contrato, mas a notícia já mexeu no preço.
+They {haven't} signed the contract {yet}, but the news has {already} moved the price. | Eles ainda não assinaram o contrato, mas a notícia já mexeu no preço. == They haven't signed the contract yet, but the news has already {affected|changed} the price.
 
 ~words
 sign | verb | to write your name on a paper | assinar | Have you {signed} the form yet? | a signature = assinatura; a sign (noun) = placa
@@ -205,7 +205,7 @@ Explain "just", "already" and "yet" to a friend, using a pizza.
 ~test
 ? Wait for me! I haven't found my shoes __. :: yet | already | just
 ? [Ponha em ordem] just / called / has / your / mother => Your mother has just called. | Has your mother just called? | Has your mother just called?
-? [Diga em inglês] Ele já pagou, mas ainda não recebeu o recibo. => He's already paid, but he hasn't gotten the receipt yet. | He already paid, but he hasn't gotten the receipt yet. | He's already paid, but he hasn't received the receipt yet. | He already paid, but he didn't get the receipt yet. | He already paid, but he hasn't received the receipt yet.
+? [Diga em inglês] Ele já pagou, mas ainda não recebeu o recibo. => He's already paid, but he hasn't gotten the receipt yet. | He already paid, but he hasn't gotten the receipt yet. | He's already paid, but he hasn't received the receipt yet. | He already paid, but he didn't get the receipt yet. | He already paid, but he hasn't received the receipt yet. | He's already paid, but he hasn't got the receipt yet.
 ? [Corrija] Did you finished yet? => Did you finish yet? | Have you finished yet?
 open: You are moving to another country tomorrow. Tell a friend what you've already done, what you haven't done yet and what you've just remembered.
 
@@ -258,7 +258,7 @@ I have been in Paris last year. => I was in Paris last year. | I went to Paris l
 Americans often ask "Did you ever...?" with the same meaning: "Did you ever try snowboarding?"
 
 ~say
-{Have you ever} fallen asleep on a bus and woken up in another city? | Você já dormiu num ônibus e acordou em outra cidade?
+{Have you ever} fallen asleep on a bus and woken up in another city? | Você já dormiu num ônibus e acordou em outra cidade? == Have you ever slept on a bus and woken up in another city?
 {I've never seen|~I never saw} so much snow in my life. | Nunca vi tanta neve na minha vida.
 {She's met|~She met} a president and two murderers. | Ela já conheceu um presidente e dois assassinos.
 {Have you ever} worked with somebody you couldn't stand? | Você já trabalhou com alguém que não suportava?
@@ -317,7 +317,7 @@ Imagine you are ninety. What have you done with your life?
 
 ~test
 ? She {has written|'s written|~wrote} six books, and I've read all of them. (write)
-? [Diga em inglês] Você já andou de trenó? => Have you ever ridden a sled? | Have you ever ridden on a sled? | Have you ever gone sledding? | Have you ever been sledding? | Have you ever been on a sled?
+? [Diga em inglês] Você já andou de trenó? => Have you ever ridden a sled? | Have you ever ridden on a sled? | Have you ever gone sledding? | Have you ever been sledding? | Have you ever been on a sled? | Have you ever {gone sledding|been sledding|been on a sled|ridden on a sled|sledded}?
 ? [Corrija] I have never saw a bear. => I have never seen a bear. | I've never seen a bear. | I never saw a bear.
 ? "Have you ever been to Peru?" "Yes, I __ there in 2021." :: went | have gone | have been
 open: Interview yourself for a podcast about ordinary people with extraordinary experiences. Ask and answer four "Have you ever" questions with details.
@@ -375,10 +375,10 @@ Same rule in both. This is one place where Americans always use the present perf
 ~say
 How long {have you been} in the States? | Há quanto tempo você está nos Estados Unidos?
 I{'ve been} here since November. | Estou aqui desde novembro.
-We{'ve been standing|'ve been waiting|'ve been} in this line for forty minutes. | Estamos nesta fila há quarenta minutos.
+We{'ve been standing|'ve been waiting|'ve been} in this line for forty minutes. | Estamos nesta fila há quarenta minutos. == We've been {standing|waiting} in line for forty minutes.
 She{'s had} the same phone for eight years. | Ela tem o mesmo celular há oito anos.
 Tyler {has been talking} about that woman all week. | O Tyler está falando daquela mulher a semana inteira.
-Economists {have been arguing|have argued} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove.
+Economists {have been arguing|have argued} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove. == Economists {have been discussing|have been debating|have discussed|have debated} this since the nineteenth century.
 
 ~words
 married | adjective | having a husband or wife | casado | They've been {married} for thirty years. | get married = casar-se; married to (não "with")
@@ -487,8 +487,8 @@ It's three years that I don't see him. => I haven't seen him for three years. | 
 In negatives Americans often say "in": "I haven't seen her in years." British speakers say "for years".
 
 ~say
-We've been best friends {since} first grade. | Somos melhores amigos desde a primeira série.
-I haven't eaten meat {for} two years. | Não como carne há dois anos.
+We've been best friends {since} first grade. | Somos melhores amigos desde a primeira série. == We've been best friends since {the first|1st|the 1st} grade.
+I haven't eaten meat {for} two years. | Não como carne há dois anos. == I haven't {eaten|had} meat {for|in} two years.
 The bus left five minutes {ago}. | O ônibus saiu há cinco minutos.
 {Since|Ever since} I moved here, I've learned to love soup. | Desde que me mudei para cá, aprendi a amar sopa.
 How long {ago} did you two break up? | Há quanto tempo vocês terminaram?
@@ -602,10 +602,10 @@ In the US, the past simple is common for recent news: "Did you hear? They closed
 ~say
 {I've lost|~I lost} my badge. I {had} it this morning. | Perdi o meu crachá. Eu estava com ele hoje de manhã.
 {Have you ever managed|~Did you ever manage} people? How many {did you manage}? | Você já chefiou pessoas? Quantas você chefiou?
-We {sold} ninety passes yesterday, and we{'ve sold} forty so far today. | Vendemos noventa passes ontem, e hoje já vendemos quarenta até agora.
-She {lived} in Lima for twenty years. Now she{'s been} here for two. | Ela morou em Lima por vinte anos. Agora está aqui há dois.
-I {didn't like} him when I {met} him, but {he's changed|~he changed}. | Não gostei dele quando o conheci, mas ele mudou.
-The fund {has lost|~lost} money three times this year. It {didn't lose} a cent last year. | O fundo já perdeu dinheiro três vezes este ano. No ano passado não perdeu um centavo.
+We {sold} ninety passes yesterday, and we{'ve sold} forty so far today. | Vendemos noventa passes ontem, e hoje já vendemos quarenta até agora. == We sold ninety passes yesterday, and {today we've sold forty so far|so far today we've sold forty|today we've already sold forty|we've already sold forty today}.
+She {lived} in Lima for twenty years. Now she{'s been} here for two. | Ela morou em Lima por vinte anos. Agora está aqui há dois. == She lived in Lima for twenty years. Now she's been here for two years.
+I {didn't like} him when I {met} him, but {he's changed|~he changed}. | Não gostei dele quando o conheci, mas ele mudou. == I didn't like him when I first met him, but he's changed.
+The fund {has lost|~lost} money three times this year. It {didn't lose} a cent last year. | O fundo já perdeu dinheiro três vezes este ano. No ano passado não perdeu um centavo. == The fund has {lost|already lost} money three times this year. {It didn't lose a penny last year|Last year it didn't lose a cent|Last year it didn't lose a penny}.
 
 ~words
 so far | phrase | until now | até agora | It's been a good season {so far}. | So far, so good = até aqui, tudo bem

@@ -279,7 +279,7 @@ What {a} mess! What {nice|good|great|~lovely|~wonderful|~kind} people! | Que bag
 {Some} doors are walls with {manners}. | Algumas portas são paredes com educação.
 She's {a} surgeon, he's {a} baker, and they're both {early risers|early birds|~morning people}. | Ela é cirurgiã, ele é padeiro, e os dois são madrugadores.
 He was {an} honest man in {a} dishonest hat. | Era um homem honesto com um chapéu desonesto. == He was an honest man {with|wearing} a dishonest hat.
-{Economists} are {people} who explain tomorrow why yesterday's forecast was {a} surprise. | Economistas são pessoas que explicam amanhã por que a previsão de ontem foi uma surpresa.
+{Economists} are {people} who explain tomorrow why yesterday's forecast was {a} surprise. | Economistas são pessoas que explicam amanhã por que a previsão de ontem foi uma surpresa. == Economists are people who will explain tomorrow why yesterday's forecast was a surprise.
 
 ~words
 conductor | noun | a person who checks tickets on a train; who leads an orchestra | cobrador do trem; maestro | The {conductor} looked at me. | falso amigo: condutor de carro = driver
@@ -400,7 +400,7 @@ There's {a} man at {the} door. He says {the|~this} house is his. | Tem um homem 
 I met {a} girl in {a} bookstore. {The} bookstore closed. {The} girl stayed. | Conheci uma moça numa livraria. A livraria fechou. A moça ficou. == I met a girl {at|in} a bookstore. The bookstore closed. The girl stayed. == I met a {young woman|woman} {at|in} a bookstore. The bookstore closed. The {young woman|woman} stayed.
 He eats {an} onion {a|~every|~per} day. Nobody sees {the} doctor, or him. | Ele come uma cebola por dia. Ninguém vê o médico, nem a ele.
 Could you pass {the} salt and {the} secret? | Pode me passar o sal e o segredo? == {Could|Can|Would} you pass {me the|the} salt and the secret?
-We took {a|~the} wrong turn at {the} right moment. | Pegamos um caminho errado na hora certa. == We took {a wrong turn|the wrong turn|the wrong road|the wrong way} at the right {moment|time}.
+We took {a|~the} wrong turn at {the} right moment. | Pegamos um caminho errado na hora certa. == We took {a wrong turn|the wrong turn|the wrong road|the wrong way} at the right {moment|time}. == We took the wrong path at the right {time|moment}.
 {A} rumor started {the|~a} run on {the} bank, and {the} run made {the} rumor true. | Um boato começou a corrida ao banco, e a corrida tornou o boato verdadeiro.
 
 ~words
@@ -522,7 +522,7 @@ I'm in the room 12. => I'm in room 12. :: Room 12, sem the.
 "The first floor" in the US is the ground floor. In Britain the first floor is one flight up. Know this before you get into an elevator.
 
 ~say
-We don't live on {the} same planet, but we share {a} bathroom. | Não vivemos no mesmo planeta, mas dividimos um banheiro.
+We don't live on {the} same planet, but we share {a} bathroom. | Não vivemos no mesmo planeta, mas dividimos um banheiro. == We don't live on the same planet, but we do share a bathroom.
 {Dinner} is at seven, and {the} dinner is {the} dog's fault. | O jantar é às sete, e o jantar é culpa do cachorro.
 At {the} end of {the} day, it's {the} end of {the} day. | No fim das contas, é o fim do dia. == In the end, it's the end of the day.
 She read {the} last page first, and {the} first page never. | Ela leu a última página primeiro, e a primeira página nunca. == She read the last page first, and {never read|never|she never read} the first {page|one}.
@@ -650,9 +650,9 @@ American: "in the hospital", "at the university" and, for studies, most often "i
 
 ~say
 I met my wife in {jail|prison}. We were both {visiting}. | Conheci minha esposa na cadeia. Nós dois estávamos visitando.
-Go to {bed|~sleep}, but don't sit on {the bed} with those pants. | Vá dormir, mas não sente na cama com essa calça. == Go to {bed|sleep}, but don't sit on the bed {in|wearing} those pants.
-She works at {the hospital}, and he lives {at work}. | Ela trabalha no hospital, e ele mora no trabalho.
-We were in {church} when the roof went {home|~away}. | Estávamos na igreja quando o telhado foi embora. == We were {in|at} church when the roof {left|went home|went away}.
+Go to {bed|~sleep}, but don't sit on {the bed} in those pants. | Vá dormir, mas não sente na cama com essa calça. == Go to {bed|sleep}, but don't sit on the bed {in|wearing} those pants. == Go to {bed|sleep}, but don't sit on the bed with those pants on.
+She works at {the hospital}, and he lives {at work}. | Ela trabalha no hospital, e ele mora no trabalho. == She works in the hospital, and he lives at work.
+We were in {church} when the roof went {home|~away}. | Estávamos na igreja quando o telhado foi embora. == We were {in|at} church when the roof {left|went home|went away}. == We were {in|at} the church when the roof {left|went home|went away}.
 {School} ended years ago, but {the school} is still there, smaller. | A escola terminou anos atrás, mas a escola ainda está lá, menor.
 He went to {college} to study risk, and to {prison|jail} for understanding it too well. | Ele foi para a faculdade estudar risco, e para a prisão por entender bem demais.
 
@@ -752,7 +752,7 @@ Compare: "I like to work with people" and "I like the people I work with." || Pe
 ? I like __ I work with. :: the people | people | some people of || Específicas. || I like the people I work with.
 Most people, most of the people here: with "most" in general there's no the and no of. || A maioria das pessoas (em geral): most people. Nunca "the most people".
 ? {Most} people like music. (more than half) || Sem the, sem of. || Most people like music.
-? [Diga em inglês] As mulheres vivem mais do que os homens. => Women live longer than men. || Em geral: sem the. || Women live longer than men.
+? [Diga em inglês] As mulheres vivem mais do que os homens. => Women live longer than men. | Women live longer than men do. || Em geral: sem the. || Women live longer than men.
 
 ~form
 general | particular
@@ -893,9 +893,9 @@ Americans often drop the with instruments: "She plays piano." Both are fine in s
 ~say
 {The} cat has nine lives, and {the} dog has one good one. | O gato tem sete vidas (em inglês, nove), e o cachorro tem uma boa. == The cat has nine lives, and the dog has a good one. == Cats have nine lives, and dogs have {one good one|a good one}.
 {The} young want to be right, and {the} old want to be asked. | Os jovens querem ter razão, e os velhos querem ser consultados. == {The young|Young people} want to be right, and {the old|the elderly|old people} want to be {asked|consulted}.
-She plays {the} drums like an apology. | Ela toca bateria como quem pede desculpas. == She plays {the drums|drums} like {someone apologizing|someone who's apologizing|she's apologizing}.
+She plays {the} drums like an apology. | Ela toca bateria como quem pede desculpas. == She plays {the drums|drums} like {someone apologizing|someone who's apologizing|she's apologizing}. == She plays the drums like {someone who apologizes|someone saying sorry|a person apologizing}.
 {The} wheel was a good idea. {The} meeting wasn't. | A roda foi uma boa ideia. A reunião, não.
-{The} French say it better, and {the} English say sorry. | Os franceses dizem melhor, e os ingleses pedem desculpas. == {The French|French people} say it better, and {the English|English people} {say sorry|apologize}.
+{The} French say it better, and {the} English say sorry. | Os franceses dizem melhor, e os ingleses pedem desculpas. == {The French|French people} say it better, and {the English|English people} {say sorry|apologize}. == The French say it better, and the English say they're sorry.
 {The} dollar fell, {the} rich moved, and {the} unemployed heard about it. | O dólar caiu, os ricos se mexeram, e os desempregados ficaram sabendo. == The dollar fell, the rich {moved|made their moves}, and the unemployed {found out|heard about it|learned about it}.
 
 ~words
@@ -1013,11 +1013,11 @@ Americans say "the Mississippi River"; the British say "the River Thames". The n
 
 ~say
 {Lake Superior} doesn't give back its dead. {Lake Michigan} sends a bill. | O Lago Superior não devolve seus mortos. O Lago Michigan manda a conta. == Lake Superior doesn't {give back|return} its dead. Lake Michigan sends {the|a} bill.
-She sailed across {the Pacific|the Pacific Ocean} to avoid a phone call. | Ela atravessou o Pacífico a vela para evitar um telefonema. == She crossed {the Pacific|the Pacific Ocean} {in|on} a sailboat to avoid a phone call.
+She sailed across {the Pacific|the Pacific Ocean} to avoid a phone call. | Ela atravessou o Pacífico a vela para evitar um telefonema. == She crossed {the Pacific|the Pacific Ocean} {in|on} a sailboat to avoid a phone call. == She sailed the Pacific to avoid a phone call.
 {The Netherlands|~Holland} is flat, and so is my singing. | A Holanda é plana, e o meu canto também.
 He was born in {northern Italy|the north of Italy} and complains like {the south}. | Ele nasceu no norte da Itália e reclama como o sul.
 {The Andes} were here before the word. | Os Andes estavam aqui antes da palavra.
-When {the Suez Canal} was blocked, a store in {Ohio} ran out of chairs. | Quando o Canal de Suez ficou bloqueado, uma loja em Ohio ficou sem cadeiras.
+When {the Suez Canal} was blocked, a store in {Ohio} ran out of chairs. | Quando o Canal de Suez ficou bloqueado, uma loja em Ohio ficou sem cadeiras. == When the Suez Canal {got|became} blocked, a store in Ohio ran out of chairs.
 
 ~words
 desert | noun | a hot dry place with sand | deserto | The {desert} is cold at night. | DE-sert; dessert (sobremesa): de-SSERT
@@ -1116,7 +1116,7 @@ Hotels, museums, theaters, restaurants with a noun: the Hilton Hotel, the Art In
 Names with of: the Bank of England, the University of Chicago, the Museum of Modern Art. || Nome com of: the.
 ? She studies at {the} University of Chicago. || Com of. || the University of Chicago.
 Newspapers and organizations: the New York Times, the FBI. Companies: no the. Boeing, Apple. || Jornais e órgãos: the. Empresas: sem the.
-? [Diga em inglês] Eu li isso no New York Times. => I read {it|that|this} in the New York Times. || Jornal: the. || I read it in the New York Times.
+? [Diga em inglês] Eu li isso no New York Times. => I read {it|that|this} in the New York Times. | I read about it in the New York Times. || Jornal: the. || I read it in the New York Times.
 
 ~form
 no article | the
@@ -1136,7 +1136,7 @@ Americans live "on" a street; the British live "in" a street. Nobody lives "at t
 ~say
 Meet me at {the} corner of {Clark Street|Clark} and regret. | Me encontre na esquina da Rua Clark com o arrependimento. == Meet me on the corner of {Clark Street|Clark} and regret.
 He got lost between {the Art Institute} and {Millennium Park}, which are neighbors. | Ele se perdeu entre o Art Institute e o Millennium Park, que são vizinhos.
-We slept at {Union Station} and washed at {the Hilton}. | Dormimos na Union Station e nos lavamos no Hilton. == We slept {at|in} Union Station and {washed|washed up|washed ourselves} {at|in} the Hilton.
+We slept at {Union Station} and washed at {the Hilton}. | Dormimos na Union Station e nos lavamos no Hilton. == We slept {at|in} Union Station and {washed|washed up|washed ourselves} {at|in} the Hilton. == We {sleep|slept} at Union Station and {wash|washed} at the Hilton.
 She was on the front page of {the Tribune} and the last page of my diary. | Ela estava na capa do Tribune e na última página do meu diário. == She was on the {front page|cover} of the Tribune and {on the|the} last page of my {diary|journal}.
 Everybody at {Joe's} knows your name and your blood pressure. | Todo mundo no Joe's sabe o seu nome e a sua pressão.
 {The Bank of England} moved one word, and {Wall Street} didn't sleep. | O Banco da Inglaterra mudou uma palavra, e Wall Street não dormiu. == The Bank of England changed {one|a} word, and Wall Street didn't sleep.
@@ -1240,7 +1240,7 @@ Means, series, species: the same in singular and plural. || A means, two means; 
 Police is always plural: "The police are looking for him." Also people. || Police é plural: The police are. Um policial: a police officer.
 ? The police {haven't|have not} found the goose yet. (not / have) || Plural. || The police haven't found it.
 A quantity taken as one thing is singular: "Ten dollars isn't enough." "Three years is a long time." || Quantia ou período visto como um bloco: singular.
-? [Diga em inglês] Vinte mil dólares é muito dinheiro. => Twenty thousand dollars is a lot of money. | 20,000 dollars is a lot of money. | $20,000 is a lot of money. || Bloco: is. || Twenty thousand dollars is a lot of money.
+? [Diga em inglês] Vinte mil dólares é muito dinheiro. => Twenty thousand dollars is a lot of money. | 20,000 dollars is a lot of money. | $20,000 is a lot of money. | Twenty grand is a lot of money. || Bloco: is. || Twenty thousand dollars is a lot of money.
 
 ~form
 word | verb | say one

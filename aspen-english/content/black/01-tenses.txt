@@ -46,7 +46,7 @@ Americans happily use the simple past for fresh news: "I just ate", "Did you cal
 
 ~say
 We {had been waiting} for an hour when the guard {told} us that it was Sunday. | Fazia uma hora que esperávamos quando o guarda nos disse que era domingo.
-It's the first time that I {have been} early for anything. | É a primeira vez que chego cedo para alguma coisa. == It's the first time {I've arrived|I've ever arrived|I've ever been|I've been} early for {anything|something}.
+It's the first time that I {have been} early for anything. | É a primeira vez que chego cedo para alguma coisa. == It's the first time {I've arrived|I've ever arrived|I've ever been|I've been} early for {anything|something}. == It's the first time I've come early for {anything|something}.
 She {has been promising|~has promised} to retire since 1998. | Ela promete se aposentar desde 1998.
 By lunchtime they {will have eaten} everything in the bag. | Até a hora do almoço, eles já terão comido tudo o que há na sacola. == By {lunchtime|lunch|noon}, they {will have eaten|will already have eaten|will have already eaten} everything {in the bag|that's in the bag}.
 At this time tomorrow you {will be wearing} somebody else's tie. | Amanhã a esta hora você vai estar usando a gravata de outra pessoa. == {This time tomorrow|Tomorrow at this time}, you {will be wearing|are going to be wearing} {somebody else's|another person's} tie.
@@ -318,11 +318,11 @@ Millions of Americans say "I'm going to lay down", and even good songs do it. In
 
 ~say
 He {lay|~was lying} awake, listening to the printer breathe. | Ele ficou deitado, acordado, ouvindo a impressora respirar. == He {lay|lay there|was lying there|stayed in bed}, awake, listening to the printer {breathe|breathing}.
-She {laid|~put} the baby in the suitcase and {rose|~got up|~stood up} to give her speech. | Ela deitou o bebê na mala e se levantou para fazer o discurso. == She {laid|laid down|put} the baby in the suitcase and {got up|stood up|rose} to {give|make} {the|her} speech.
-We {were looking} for a pen when the lights {went} out. | Estávamos procurando uma caneta quando as luzes se apagaram.
+She {laid|~put} the baby in the suitcase and {rose|~got up|~stood up} to give her speech. | Ela deitou o bebê na mala e se levantou para fazer o discurso. == She {laid|laid down|put} the baby in the suitcase and {got up|stood up|rose} to {give|make} {the|her} speech. == She {laid|laid down|put} the baby in her suitcase and {got up|stood up|rose} to {give|make} {the|her} speech.
+We {were looking} for a pen when the lights {went} out. | Estávamos procurando uma caneta quando as luzes se apagaram. == We were looking for a pen when the lights went off.
 The hens {fled|~ran away|~escaped}, the farmer {wept|~cried}, and the fox {slept} like a child. | As galinhas fugiram, o fazendeiro chorou, e a raposa dormiu como uma criança. == The {chickens|hens} {fled|ran away|escaped}, the farmer {wept|cried}, and the fox slept like a {child|baby}.
 He {clung|~held on|~hung on} to the lamp and {sought|~looked for|~searched for} the right word. | Ele se agarrou ao abajur e procurou a palavra certa.
-When interest rates {rose|~went up|~increased}, the company {raised|~increased} its prices. | Quando os juros subiram, a empresa aumentou os preços.
+When interest rates {rose|~went up|~increased}, the company {raised|~increased} its prices. | Quando os juros subiram, a empresa aumentou os preços. == When interest rates {rose|went up|increased}, the company {raised|increased} {the prices|prices}.
 
 ~words
 lay | verb | to put something down flat | pôr, colocar deitado | {Lay} your cards on the table. | laid, laid; lay off = demitir por corte
@@ -578,12 +578,12 @@ In June I complete two years of company. => In June I'll have been with the comp
 "Will you be needing a receipt?" is everyday courtesy on both sides. The British also ask "Shall I open a window?", and Americans keep shall for contracts, where it means that somebody must.
 
 ~say
-By the time you {read} this, I {will have left} the country. | Quando você ler isto, eu já terei saído do país. == {By the time|When} you read this, I'll {have left|already have left|have already left} the country.
+By the time you {read} this, I {will have left} the country. | Quando você ler isto, eu já terei saído do país. == {By the time|When} you read this, I'll {have left|already have left|have already left} the country. == {By the time|When} you read this, I'll be out of the country.
 This time next year we {will be living} in a house with too many doors. | No ano que vem, nesta época, vamos estar morando numa casa com portas demais. == {At this time next year|Next year at this time|Next year, around this time}, we {will be living|are going to be living} in a house with too many doors.
 {Will} you {be needing|~need} this ladder tonight? | Você vai precisar desta escada hoje à noite?
 In June they {will have been arguing} for fifty years, and there {will be} cake. | Em junho vai fazer cinquenta anos que eles discutem, e vai ter bolo. == In June they'll have been {arguing|fighting} for fifty years, and there'll be cake.
 The orchestra won't begin until the baby {stops|~has stopped}. | A orquestra não vai começar enquanto o bebê não parar.
-By 2040 the population {will have aged|~will have gotten older}, and somebody {will be paying} for it. | Até 2040 a população terá envelhecido, e alguém vai estar pagando por isso.
+By 2040 the population {will have aged|~will have gotten older}, and somebody {will be paying} for it. | Até 2040 a população terá envelhecido, e alguém vai estar pagando por isso. == By 2040 the population will have {aged|gotten older|grown older|grown old}, and somebody will be paying for {it|that}.
 
 ~words
 projection | noun | a calculation of how something will probably develop | projeção | Our {projection} includes rain. | to project; previsão do tempo = forecast
@@ -644,7 +644,7 @@ What's about to happen in your city that nobody has noticed?
 ~test
 ? Go to sleep. When you wake up, all this __ a bad dream. :: will have been | was being | will being || Visto de depois. || all this will have been a bad dream.
 ? As soon as the snow {melts|~has melted}, we'll find the car. (melt) || As soon as + presente. || As soon as the snow melts.
-? [Diga em inglês] Até sexta eu já terei terminado. => By Friday I'll {have finished|already have finished|have already finished}. | I'll {have finished|already have finished|have already finished} by Friday.
+? [Diga em inglês] Até sexta eu já terei terminado. => By Friday I'll {have finished|already have finished|have already finished}. | I'll {have finished|already have finished|have already finished} by Friday. | By Friday, I'll {be finished|be done|already be finished|already be done}.
 ? [Corrija] When you will come back, we'll have been moving to another office. => When you come back, we'll have moved to another office. | When you come back, we will have moved to another office.
 open: Describe an ordinary Tuesday in your life ten years from now. What will you be doing at ten in the morning, what will you have stopped doing, and who'll be about to call?
 
@@ -689,7 +689,7 @@ By the time = when that happened, something else was already over. || By the tim
 Since + a finished moment; the rest of the sentence is in the perfect. || Since + passado; o resto no perfect.
 ? I haven't trusted that elevator since it {stopped} between two floors. (stop) || O marco no passado simples. || since it stopped.
 The first time, the last time, the next time and every time work alone. No in, no on. || Da primeira vez que = The first time, sem in.
-? [Diga em inglês] Da primeira vez que eu vi neve, eu chorei. => The first time I saw snow, I cried. | I cried the first time I saw snow. || Sem in no começo. || The first time I saw snow, I cried.
+? [Diga em inglês] Da primeira vez que eu vi neve, eu chorei. => The first time I saw snow, I cried. | I cried the first time I saw snow. | When I first saw snow, I cried. | When I saw snow for the first time, I cried. || Sem in no começo. || The first time I saw snow, I cried.
 As long as = during all that time. Until = up to that point, and then it changes. || As long as = enquanto durar; until = até o ponto em que muda.
 ? I'll remember that sandwich __ I live. :: as long as | as soon as | until || Durante todo o tempo. || as long as I live.
 Time clause first: comma. Time clause second: no comma. || Oração de tempo na frente: vírgula. Atrás: sem vírgula.

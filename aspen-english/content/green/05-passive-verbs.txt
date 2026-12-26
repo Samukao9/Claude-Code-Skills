@@ -31,11 +31,11 @@ Same form in both. In casual American speech people often use "get": "He got fir
 
 ~say
 Helmets {are included} in the price. | Os capacetes estão incluídos no preço.
-Every ski {is checked} before it goes out. | Todo esqui é verificado antes de sair.
-The road {was closed} because of the storm. | A estrada foi fechada por causa da tempestade.
+Every ski {is checked} before it goes out. | Todo esqui é verificado antes de sair. == {All skis|All the skis} are checked before {they go out|going out|they leave}. == {Every|Each} ski {is|gets} checked before {going out|it goes out|it leaves}.
+The road {was closed} because of the storm. | A estrada foi fechada por causa da tempestade. == The road was {closed down|shut down|closed off} because of the storm.
 How many people {were invited}? | Quantas pessoas foram convidadas?
 My bag {was found} on a bus in Minneapolis. | Minha bolsa foi encontrada num ônibus em Minneapolis.
-Half of the coffee in this country {is grown} in places nobody here can find on a map. | Metade do café deste país é cultivada em lugares que ninguém aqui acha no mapa.
+Half of the coffee in this country {is grown} in places nobody here can find on a map. | Metade do café deste país é cultivada em lugares que ninguém aqui acha no mapa. == {Half of the coffee|Half the coffee} in this country is {grown|cultivated} in places {nobody|that nobody} here can find on {a|the} map. == Half of this country's coffee is grown in places {nobody|that nobody} here can find on {a|the} map.
 
 ~words
 include | verb | to have something as a part | incluir | Is breakfast {included}? | including = inclusive, incluindo
@@ -128,7 +128,7 @@ Result until now: have/has + been + participle. "The lift has been repaired." ||
 Compare the four: is done (always), is being done (now), was done (then), has been done (by now). || Sempre, agora, naquele momento, até agora. O particípio é sempre o mesmo.
 ? "Is the room ready?" "Not yet. It __." :: is being painted | is painted | was painted || Está acontecendo neste momento. || is being painted.
 In negatives: "It isn't being used." "They haven't been told." || Not entra no primeiro ajudante.
-? [Diga em inglês] A piscina ainda não foi aberta. => The pool hasn't been opened yet. | The pool still hasn't been opened. | The swimming pool hasn't been opened yet. || Has + not + been + particípio. E "ainda" no fim? || hasn't been opened yet.
+? [Diga em inglês] A piscina ainda não foi aberta. => The pool hasn't been opened yet. | The pool still hasn't been opened. | The swimming pool hasn't been opened yet. | The pool hasn't opened yet. || Has + not + been + particípio. E "ainda" no fim? || hasn't been opened yet.
 
 ~form
 idea | form
@@ -147,10 +147,10 @@ Same forms in both. Signs are short on both sides of the ocean: "Sold", "Closed 
 
 ~say
 We{'re being watched}. | Estamos sendo observados.
-The kitchen {is being renovated}, so there's no soup today. | A cozinha está sendo reformada, então hoje não tem sopa.
-Your order {has been shipped}. | O seu pedido foi enviado.
+The kitchen {is being renovated}, so there's no soup today. | A cozinha está sendo reformada, então hoje não tem sopa. == The kitchen is being {renovated|remodeled}, so today there's no soup.
+Your order {has been shipped}. | O seu pedido foi enviado. == Your order {has been|was} {sent|shipped}. == Your order has shipped. == Your request {has been|was} sent.
 {Have} you {been paid} yet? | Você já foi pago?
-My name {has been spelled} wrong on everything since I arrived. | Meu nome é escrito errado em tudo desde que cheguei.
+My name {has been spelled} wrong on everything since I arrived. | Meu nome é escrito errado em tudo desde que cheguei. == My name has been {written wrong|written incorrectly|misspelled|spelled incorrectly|spelled wrong} on everything since I {arrived|got here}.
 The report {is being reviewed}, and nothing {has been decided}. | O relatório está sendo analisado, e nada foi decidido.
 
 ~words
@@ -208,7 +208,7 @@ Think of a mistake that has been made many times in history. Explain it.
 
 ~test
 ? You can't use this computer. It __ right now. :: is being updated | is updating by us | has updated
-? [Diga em inglês] As luzes foram trocadas, mas a parede ainda está sendo pintada. => The lights {have been|were} {changed|replaced}, but the wall is still being painted.
+? [Diga em inglês] As luzes foram trocadas, mas a parede ainda está sendo pintada. => The lights {have been|were} {changed|replaced}, but the wall is still being painted. | The lights got {changed|replaced}, but the wall is still being painted.
 ? [Corrija] All the cookies has been ate. => All the cookies have been eaten.
 ? Nobody {has been told|'s been told} the truth yet. (tell)
 open: You manage a hotel, a store or a school that is full of problems. A journalist calls. Explain what has been done, what is being done and what hasn't been decided.
@@ -264,10 +264,10 @@ In questions with "have" as a normal verb, Americans always use "do": "Do you ha
 
 ~say
 {Are} you sure he {isn't} joking? | Você tem certeza de que ele não está brincando?
-The heater {has} died, and nobody {has} noticed. | O aquecedor pifou, e ninguém percebeu.
+The heater {has} died, and nobody {has} noticed. | O aquecedor pifou, e ninguém percebeu. == The heater has {broken down|broken|stopped working|died}, and nobody has noticed. == The heater {broke down|broke|stopped working|died}, and nobody noticed.
 {Does} anyone here speak Portuguese? | Alguém aqui fala português?
 They {were} married by a pilot. | Eles foram casados por um piloto.
-{Did} you know that she {has} never seen the ocean? | Você sabia que ela nunca viu o mar?
+{Did} you know that she {has} never seen the ocean? | Você sabia que ela nunca viu o mar? == Did you know {she'd never seen|that she'd never seen} the {ocean|sea}?
 What {have} we learned, and what {are} we going to do about it? | O que aprendemos, e o que vamos fazer a respeito?
 
 ~words
@@ -325,7 +325,7 @@ Describe a photo from three angles: what is happening, what has happened, what p
 ? __ the kids eaten lunch yet? :: Have | Did | Are
 ? What time {does} the last bus leave on Sundays? (helper verb)
 ? [Corrija] Are you know this guy? => Do you know this guy?
-? [Diga em inglês] Você está esperando alguém? Já pediu? => Are you waiting for someone? Have you ordered yet? | Are you waiting for someone? Did you order yet? | Are you waiting for someone? Have you ordered? | Are you waiting for anyone? Have you ordered yet? | Are you waiting for someone? Have you already ordered?
+? [Diga em inglês] Você está esperando alguém? Já pediu? => Are you waiting for someone? Have you ordered yet? | Are you waiting for someone? Did you order yet? | Are you waiting for someone? Have you ordered? | Are you waiting for anyone? Have you ordered yet? | Are you waiting for someone? Have you already ordered? | Are you expecting {someone|somebody|anyone}? Have you ordered yet?
 open: Interview a very old tree or a very old building. Ask eight questions using be, have and do, and answer some of them.
 
 ~covers
@@ -381,9 +381,9 @@ He has fell asleep. => He has fallen asleep. | He's fallen asleep. | He fell asl
 ~say
 I {thought} I {knew} him. | Eu achava que o conhecia.
 Who {taught} you to drive like that? | Quem te ensinou a dirigir assim?
-The kids have {eaten}, {drunk} and {broken} everything. | As crianças comeram, beberam e quebraram tudo.
-It's {gotten} dark, and we still haven't {found} the car. | Escureceu, e ainda não achamos o carro.
-She {sent} the money, but it never {came}. | Ela mandou o dinheiro, mas ele nunca chegou.
+The kids have {eaten}, {drunk} and {broken} everything. | As crianças comeram, beberam e quebraram tudo. == The {kids|children} ate, drank and broke everything.
+It's {gotten} dark, and we still haven't {found} the car. | Escureceu, e ainda não achamos o carro. == {It got dark|It's gotten dark|It's dark}, and {we still haven't found the car|we haven't found the car yet|we still can't find the car}.
+She {sent} the money, but it never {came}. | Ela mandou o dinheiro, mas nunca chegou. == She sent the money, but it never {arrived|got here|got there|showed up}.
 He {sold} his house, {bought} gold, and {spent} the next ten years explaining why. | Ele vendeu a casa, comprou ouro e passou os dez anos seguintes explicando por quê.
 
 ~words
@@ -495,9 +495,9 @@ Same in both. In fast speech "used to" sounds like one word: "yoosta".
 I {used to be} afraid of the dark. | Eu tinha medo do escuro.
 We {used to write} letters. Now we send hearts. | A gente escrevia cartas. Agora manda corações.
 {Did} you {use to} have long hair? | Você tinha cabelo comprido?
-There {didn't use to be} so many cars here. | Antes não havia tantos carros aqui.
+There {didn't use to be} so many cars here. | Antes não havia tantos carros aqui. == There weren't {so many|as many|that many} cars here before. == Before, there weren't {so many|as many|that many} cars here.
 He {used to tell} me everything. | Ele me contava tudo.
-A family {used to be} able to buy a house on one salary. | Uma família conseguia comprar uma casa com um só salário.
+A family {used to be} able to buy a house on one salary. | Uma família conseguia comprar uma casa com um só salário. == A family {used to be able to|could} buy a house {on|with} {one|a single|just one} salary.
 
 ~words
 habit | noun | something you do often without thinking | hábito | It's a bad {habit}. | get into the habit of; Old habits die hard

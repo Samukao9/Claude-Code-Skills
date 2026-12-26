@@ -40,8 +40,8 @@ If I was a bird, I will fly to you. => If I were a bird, I would fly to you. | I
 {If} I {were|~was} the sea, I{'d be} tired of poets. | Se eu fosse o mar, estaria cansado dos poetas. == If I were the ocean, I'd be {tired|sick} of poets.
 {If} you {press|push} that button, a man {comes} out and {shouts|yells|screams}. | Se você aperta aquele botão, sai um homem e grita.
 {If} they {had looked} up, they {would have seen} the piano. | Se tivessem olhado para cima, teriam visto o piano.
-What {would} you {do} {if} your shadow {left} you? | O que você faria se a sua sombra te deixasse?
-{If} she {hadn't laughed}, he {might have left|~could have left|~may have left}. | Se ela não tivesse rido, talvez ele tivesse ido embora. == If she hadn't laughed, {he might have gone away|he might have gone|maybe he would have left|maybe he would have gone away|perhaps he would have left}.
+What {would} you {do} {if} your shadow {left} you? | O que você faria se a sua sombra te deixasse? == What would you do if your shadow were to leave you?
+{If} she {hadn't laughed}, he {might have left|~could have left|~may have left}. | Se ela não tivesse rido, talvez ele tivesse ido embora. == If she hadn't laughed, {he might have gone away|he might have gone|maybe he would have left|maybe he would have gone away|perhaps he would have left}. == If she hadn't laughed, maybe he would have gone.
 {If} everybody {sold} at once, nobody {would buy}, and that's a crash. | Se todos vendessem ao mesmo tempo, ninguém compraria, e isso é um crash. == If everybody sold at the same time, nobody would buy, and that's a crash.
 
 ~words
@@ -300,7 +300,7 @@ I {wish} my dog {could read|~knew how to read}. He'd love this. | Queria que o m
 He ran {as though|as if|~like} the ground {were|~was} hot. | Ele corria como se o chão estivesse quente. == He {was running|used to run|ran} {as if|as though} the {ground|floor} were hot.
 {If only|~I wish} I {hadn't said} yes. {If only|~I wish} I {had said} it louder. | Quem dera eu não tivesse dito sim. Quem dera eu tivesse dito mais alto.
 I {wish} it {would snow} on the wedding, and only on the wedding. | Queria que nevasse no casamento, e só no casamento. == I wish it would snow {at|during} the wedding, and only {at|during} the wedding.
-People spend {as if|as though|~like} the money {were|~was} somebody else's, and often it is. | As pessoas gastam como se o dinheiro fosse dos outros, e muitas vezes é. == People spend {as if|as though} the money were {other people's|someone else's}, and {it often is|often it is}.
+People spend {as if|as though|~like} the money {were|~was} somebody else's, and often it is. | As pessoas gastam como se o dinheiro fosse dos outros, e muitas vezes é. == People spend {as if|as though} the money were {other people's|someone else's}, and {it often is|often it is}. == People spend money {as if|as though|like} it {were|was} somebody else's, and {it often is|often it is}.
 
 ~words
 smug | adjective | too pleased with yourself | presunçoso, cheio de si | He gave a {smug} smile. | smugly

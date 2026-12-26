@@ -36,10 +36,10 @@ Same in both. "I got to" is an American way to say "I had the chance to": "I got
 ~say
 {Can} you {keep} a secret? | Você consegue guardar um segredo?
 I {couldn't stop|~wasn't able to stop|~couldn't help} laughing. | Eu não conseguia parar de rir.
-We {managed to|were able to} finish without killing each other. | Conseguimos terminar sem nos matar.
+We {managed to|were able to} finish without killing each other. | Conseguimos terminar sem nos matar. == We {managed to|were able to} finish without killing {ourselves|one another}.
 Someday you{'ll be able to} forgive him. | Um dia você vai conseguir perdoá-lo. == Someday you'll manage to forgive him.
 She {could} sing before she {could} talk. | Ela sabia cantar antes de saber falar. == She {could|was able to} sing before she {could|was able to} {talk|speak}. == She knew how to sing before she {could|knew how to} {talk|speak}.
-The company {was able to|managed to} pay its debts, but it {couldn't|wasn't able to} pay for the coffee. | A empresa conseguiu pagar as dívidas, mas não conseguiu pagar o café. == The company {was able to|managed to} pay {its|the} debts, but {it couldn't|couldn't|it wasn't able to|wasn't able to} pay for the coffee.
+The company {was able to|managed to} pay its debts, but it {couldn't|wasn't able to} pay for the coffee. | A empresa conseguiu pagar as dívidas, mas não conseguiu pagar o café. == The company {was able to|managed to} pay {its|the} debts, but {it couldn't|couldn't|it wasn't able to|wasn't able to} pay for the coffee. == The company {was able to|managed to} pay off {its|the} debts, but {it couldn't|couldn't|it wasn't able to|wasn't able to} pay for the coffee.
 
 ~words
 manage to | phrase | to succeed in doing something difficult | conseguir | How did you {manage to} do that? | manage (verb) = administrar; manager
@@ -137,7 +137,7 @@ Could is weaker and more open than can; it's also for things you don't really me
 Could have + participle = it was possible, but it didn't happen. "You could have called!" || Podia ter ligado (e não ligou): could have called.
 ? Why did you walk? You {could have taken|~should have taken} a taxi. (take) || Chance perdida. || could have taken.
 Couldn't have done = it wasn't possible: "I couldn't have done it without you." || Eu não teria conseguido: couldn't have done.
-? [Diga em inglês] Eu não teria conseguido sem você. => I couldn't have done it without you. | I wouldn't have been able to do it without you. | I couldn't have made it without you. | I wouldn't have made it without you. || Couldn't have + particípio. || I couldn't have done it without you.
+? [Diga em inglês] Eu não teria conseguido sem você. => I couldn't have done it without you. | I wouldn't have been able to do it without you. | I couldn't have made it without you. | I wouldn't have made it without you. | I couldn't have done this without you. || Couldn't have + particípio. || I couldn't have done it without you.
 ? He was lucky. He __ himself. :: could have hurt | can have hurt | could hurt || Foi possível, mas não aconteceu. || could have hurt himself.
 
 ~form
@@ -154,7 +154,7 @@ I could have went with you. => I could have gone with you. | I could've gone wit
 In American speech "could have" becomes "coulda" or "could've". Many natives write "could of". It's always wrong.
 
 ~say
-We {could} order a pizza and {pretend} we cooked it. | Podíamos pedir uma pizza e fingir que cozinhamos. == We could order a pizza and pretend that we {cooked|made} it. == We could order a pizza and pretend we made it.
+We {could} order a pizza and {pretend} we cooked it. | Podíamos pedir uma pizza e fingir que cozinhamos. == We could order a pizza and pretend that we {cooked|made} it. == We could order a pizza and pretend we made it. == We could order a pizza and pretend {we|that we} cooked.
 It {could be} worse. It {could be} Monday. | Podia ser pior. Podia ser segunda-feira.
 You {could have warned|could have told} me about your mother! | Você podia ter me avisado sobre a sua mãe!
 I {could have been} a dancer. I had the shoes. | Eu podia ter sido dançarino. Tinha os sapatos.
@@ -277,9 +277,9 @@ The street is wet. It must rained. => The street is wet. It must have rained. | 
 For the past negative, Americans say "He must not have heard." The British prefer "He can't have heard."
 
 ~say
-You {must be} joking. | Você só pode estar brincando. == You {must|have to|'ve got to} be {joking|kidding}.
-There {must be} some mistake. | Deve haver algum engano. == There must be {a|some kind of} mistake.
-That {can't be} your real hair. | Esse não pode ser o seu cabelo de verdade.
+You {must be} joking. | Você só pode estar brincando. == You {must|have to|'ve got to} be {joking|kidding}. == You {must|have to|'ve got to} be kidding me.
+There {must be} some mistake. | Deve haver algum engano. == There must be {a|some kind of} mistake. == There has to be {some mistake|a mistake|some kind of mistake|some sort of mistake}. == There's got to be {some mistake|a mistake|some kind of mistake|some sort of mistake}.
+That {can't be} your real hair. | Esse não pode ser o seu cabelo de verdade. == That can't be your actual hair.
 I {must have fallen} asleep. | Devo ter pegado no sono.
 You {must have been} a quiet child, because you never stop talking now. | Você deve ter sido uma criança calada, porque agora não para de falar. == You must have been a quiet {child|kid}, because now you {never|don't} stop talking.
 If everyone is selling and he's buying, he {must know} something, or he {must have lost} his mind. | Se todo mundo está vendendo e ele está comprando, ele deve saber de algo, ou deve ter perdido o juízo. == If everyone is selling and he's buying, he must know something or he must have lost his mind.
@@ -397,8 +397,8 @@ Same in both. In American speech "might" is much more common than "may" for poss
 
 ~say
 You {might be|may be|~could be} right, but don't tell anyone I said so. | Pode ser que você tenha razão, mas não conte a ninguém que eu disse isso. == {You might be|You may be|You could be|Maybe you're} right, but don't tell anyone I said {so|that|it}.
-He {may not know|might not know} it yet. | Talvez ele ainda não saiba. == {He may not|He might not|Maybe he doesn't} know yet. == Maybe he {doesn't know it yet|still doesn't know}.
-I {might have eaten|may have eaten} your yogurt. | Talvez eu tenha comido o seu iogurte. == Maybe I ate your yogurt.
+He {may not know|might not know} it yet. | Talvez ele ainda não saiba. == {He may not|He might not|Maybe he doesn't} know yet. == Maybe he {doesn't know it yet|still doesn't know}. == Maybe he doesn't know about it yet.
+I {might have eaten|may have eaten} your yogurt. | Talvez eu tenha comido o seu iogurte. == Maybe I ate your yogurt. == Maybe I've eaten your yogurt.
 They {might be listening|may be listening|could be listening}. | Eles podem estar ouvindo. == Maybe they're listening.
 {Maybe|Perhaps} she{'s} shy, or {maybe|perhaps} she {doesn't like} us. | Talvez ela seja tímida, ou talvez não goste de nós. == She {might|may} be shy, or {she might not|she may not|maybe she doesn't} like us.
 The buyer {may have seen|might have seen} something in the numbers that we {haven't seen|~didn't see|~haven't}. | Pode ser que o comprador tenha visto nos números algo que nós não vimos.
@@ -463,7 +463,7 @@ Look at a stranger. Who might they be going to meet? What may have just happened
 ~test
 ? "Why isn't she answering?" "She __ her phone with her." :: might not have | mightn't has | can't to have
 ? They {might have gone|may have gone|~must have gone|~could have gone} out. The car isn't here. (go)
-? [Diga em inglês] Pode ser que ele esteja dizendo a verdade. => He might be telling the truth. | He may be telling the truth. | Maybe he's telling the truth. | He could be telling the truth.
+? [Diga em inglês] Pode ser que ele esteja dizendo a verdade. => He might be telling the truth. | He may be telling the truth. | Maybe he's telling the truth. | He could be telling the truth. | It {might|may|could} be that he's telling the truth. | It's possible that he's telling the truth.
 ? [Corrija] Maybe she can have got lost. She may to be waiting for us. => She might have gotten lost. She may be waiting for us. | Maybe she got lost. She may be waiting for us. | She may have gotten lost. She may be waiting for us. | She might have gotten lost. She might be waiting for us.
 open: A letter arrives for someone who has never lived in your house. Before you open it, tell us everything it might be.
 
@@ -519,9 +519,9 @@ Americans say "might as well" all the time. "May as well" is also correct and a 
 ~say
 I {might have|may have|might eat|may eat} one more cookie. | Talvez eu coma mais um biscoito. == {I might|I may|Maybe I'll} {have|eat} {one more|another} cookie.
 {Don't wait} for me. I {might be|may be|could be} late, or in jail. | Não me espere. Posso me atrasar, ou ser preso. == Don't wait for me. I {might|may|could} be late, or {get arrested|be arrested}.
-We{'re} already wet. We {might as well|may as well} swim. | Já estamos molhados. Então vamos nadar de uma vez.
+We{'re} already wet. We {might as well|may as well} swim. | Já estamos molhados. Então vamos nadar de uma vez. == We're already wet. {So let's|Let's} {just swim|go swimming|just go swimming|go for a swim}. == We're already wet. We might as well {go swimming|go for a swim|just swim}.
 She {might not want|may not want} to see me. | Talvez ela não queira me ver. == Maybe she doesn't want to see me.
-You {might be|may be|could be} surprised. | Talvez você se surpreenda. == Maybe you'll be surprised.
+You {might be|may be|could be} surprised. | Talvez você se surpreenda. == Maybe you'll be surprised. == You {might|may|could} {be|get} surprised. == Maybe you'd be surprised.
 Rates {might fall|may fall|could fall} in June, so we {might as well wait|may as well wait|~should wait} before we sign. | Os juros podem cair em junho, então é melhor esperar para assinar. == {Interest rates|Rates} {might|may|could} {fall|drop|go down} in June, so {we might as well|we should|we'd better|it's better to} wait {before we sign|before signing|to sign}.
 
 ~words
@@ -640,10 +640,10 @@ Have you to go now? => Do you have to go now? :: Do you have to.
 ~say
 {Do} I {have to|~need to} answer that? | Tenho que responder a isso?
 You {must not|~can't|~shouldn't} feed the bears, and you {don't have to|don't need to} feed Tyler. | Não se pode alimentar os ursos, e não é preciso alimentar o Tyler. == {You must not|You can't|You're not allowed to} feed the bears, and {you don't have to|you don't need to|there's no need to} feed Tyler.
-I{'ve had to|'ve already had to|~had to} change my number twice. | Já tive que trocar de número duas vezes.
+I{'ve had to|'ve already had to|~had to} change my number twice. | Já tive que trocar de número duas vezes. == I've {had to|already had to} {change|switch} {numbers|my number|my phone number} twice. == I've had to {change|switch} {numbers|my number|my phone number} twice already.
 We{'ll have to|~'ll need to} tell her sooner or later. | Vamos ter que contar para ela mais cedo ou mais tarde.
-You {don't have to|don't need to} be crazy to work here, but you {have to|~need to|~must} start somewhere. | Você não precisa ser louco para trabalhar aqui, mas tem que começar de algum jeito.
-Banks {have to|~must|~need to} keep part of the money, and in 2008 many {had to} explain why they didn't. | Os bancos têm que guardar parte do dinheiro, e em 2008 muitos tiveram que explicar por que não guardaram.
+You {don't have to|don't need to} be crazy to work here, but you {have to|~need to|~must} start somewhere. | Você não precisa ser louco para trabalhar aqui, mas tem que começar por algum lugar.
+Banks {have to|~must|~need to} keep part of the money, and in 2008 many {had to} explain why they didn't. | Os bancos têm que guardar parte do dinheiro, e em 2008 muitos tiveram que explicar por que não guardaram. == Banks have to keep {part|some} of the money, and in 2008 many had to explain why they {didn't|hadn't}.
 
 ~words
 contract | noun | a legal agreement on paper | contrato | You have to sign the {contract}. | noun: CON-tract; verb: con-TRACT (contrair)
@@ -761,8 +761,8 @@ I think you don't should buy it. => I don't think you should buy it. | I think y
 
 ~say
 You {should be|ought to be} proud of yourself. | Você deveria se orgulhar de si mesmo.
-{Should} I {be} worried? | Devo me preocupar? == Should I worry? == Do I {need|have} to {worry|be worried}?
-There {shouldn't be|~isn't supposed to be} a fish in the bathtub. | Não era para ter um peixe na banheira. == {There isn't|There wasn't} supposed to be a fish in the bathtub.
+{Should} I {be} worried? | Devo me preocupar? == Should I worry? == Do I {need|have} to {worry|be worried}? == Am I supposed to {be worried|worry}?
+There {shouldn't be|~isn't supposed to be} a fish in the bathtub. | Não era para ter um peixe na banheira. == {There isn't|There wasn't} supposed to be a fish in the bathtub. == There's not supposed to be a fish in the {bathtub|tub}.
 I {should have listened} to my mother, but she was talking. | Eu devia ter escutado minha mãe, mas ela estava falando.
 You {shouldn't have}! It's exactly what I wanted. | Não precisava! É exatamente o que eu queria. == You {shouldn't have|didn't have to|didn't need to}! {It's|That's|This is} {exactly|just} what I wanted.
 They {should have sold} in May. Everybody {should always have sold|should have always sold} in May, says everybody in June. | Eles deviam ter vendido em maio. Todo mundo sempre devia ter vendido em maio, diz todo mundo em junho.
@@ -882,12 +882,12 @@ The lawyer suggested us to wait. => The lawyer suggested that we wait. | The law
 This is more American than British. The British often say "I suggested that he should go."
 
 ~say
-I {suggest} you {read} the last page first. | Sugiro que você leia a última página primeiro.
+I {suggest} you {read} the last page first. | Sugiro que você leia a última página primeiro. == I'd suggest {you|that you} read the last page first.
 She {insisted} that I {eat}. Twice. | Ela insistiu que eu comesse. Duas vezes.
-What do you {suggest} I {do}? | O que você sugere que eu faça?
+What do you {suggest} I {do}? | O que você sugere que eu faça? == What would you suggest {I do|that I do}?
 It's {essential} that nobody {see} us. | É essencial que ninguém nos veja.
 My doctor {recommends} that I {avoid} stress, stairs and my brother. | Meu médico recomenda que eu evite estresse, escadas e meu irmão.
-The board {demanded} that he {resign}, and he {asked} that they {put} it in writing. | O conselho exigiu que ele renunciasse, e ele pediu que pusessem por escrito. == The board demanded {that he resign|his resignation}, and he asked {that they put it|them to put it|for it} in writing.
+The board {demanded} that he {resign}, and he {asked} that they {put} it in writing. | O conselho exigiu que ele renunciasse, e ele pediu que pusessem por escrito. == The board demanded {that he resign|his resignation}, and he asked {that they put it|them to put it|for it} in writing. == The {council|board} demanded {that he resign|his resignation}, and he {asked|requested} that they put it in writing.
 
 ~words
 recommend | verb | to say that something is good to do or use | recomendar | What do you {recommend}? | recommendation
@@ -1069,7 +1069,7 @@ What is it time your country, your family or your best friend did?
 ~test
 ? You'd better __ late for the interview. :: not be | not to be | don't be
 ? It's midnight. It's time you {went} home. (go)
-? [Diga em inglês] É melhor você levar um casaco. => You'd better {take|bring|wear} a {coat|jacket}. | You should {take|bring|wear} a {coat|jacket}.
+? [Diga em inglês] É melhor você levar um casaco. => You'd better {take|bring|wear} a {coat|jacket}. | You should {take|bring|wear} a {coat|jacket}. | You'd better {grab|get} a {coat|jacket}.
 ? [Corrija] We'd better to go now, or we lose the train. It's time you will buy a watch. => We'd better go now, or we'll miss the train. It's time {you bought|for you to buy} a watch.
 open: You're in a cab with a friend, on the way to the most important dinner of their life. Tell them what they'd better do, had better not mention, and what it's time they admitted.
 
@@ -1125,9 +1125,9 @@ Same in both. Older British English used "I should" for "I would": "I should lov
 
 ~say
 What {would} you {do} without me? | O que você faria sem mim?
-I {wouldn't say} that he's ugly. I{'d say} he's brave to go out. | Eu não diria que ele é feio. Diria que é corajoso por sair de casa. == I wouldn't say he's ugly. I'd say he's brave {to go out|for going out|to leave the house|for leaving the house}.
+I {wouldn't say} that he's ugly. I{'d say} he's brave to go out. | Eu não diria que ele é feio. Diria que é corajoso por sair de casa. == I wouldn't say he's ugly. I'd say he's brave {to go out|for going out|to leave the house|for leaving the house}. == I wouldn't say he's ugly. I'd say he's brave {to leave home|for leaving home}.
 She {said} she{'d be} five minutes. That was in 2019. | Ela disse que demoraria cinco minutos. Isso foi em 2019. == She said {she'd take|it would take|it would take her} five minutes. That was in 2019.
-I{'d have helped} you, but you {wouldn't ask|~didn't ask|~refused to ask}. | Eu teria te ajudado, mas você não pedia de jeito nenhum.
+I{'d have helped} you, but you {wouldn't ask|~didn't ask|~refused to ask}. | Eu teria te ajudado, mas você não pedia de jeito nenhum. == I would've helped you, but you just wouldn't ask.
 It {would be} a shame to waste it. | Seria uma pena desperdiçar.
 They {promised} the price {would} never {fall|drop|go down}, and nobody {wrote} the promise down. | Prometeram que o preço nunca cairia, e ninguém anotou a promessa. == They promised the price would never {fall|drop|go down}, and nobody {wrote down the promise|wrote it down}.
 

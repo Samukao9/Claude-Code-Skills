@@ -51,7 +51,7 @@ He stopped to talk when she came in, and the silence was terrible. => He stopped
 ~say
 He gave up {smoking} and took up {complaining}. | Ele parou de fumar e começou a reclamar. == He {stopped|quit|gave up} smoking and {started|began} {complaining|to complain}.
 Remember {to forget} everything I've told you. | Lembre-se de esquecer tudo o que eu te disse. == Remember to forget everything I {told you|said to you|have said to you}.
-She denied {being|~that she was|~she was} a queen, and refused {to stand} up. | Ela negou ser rainha e se recusou a se levantar. == She denied being a queen, and refused to {get up|stand}.
+She denied {being|~that she was|~she was} a queen, and refused {to stand} up. | Ela negou ser rainha e se recusou a se levantar. == She denied being a queen, and refused to {get up|stand}. == She denied being {queen|the queen} and refused to {stand up|get up|stand}.
 I regret {to inform|~to tell} you that your parrot has written a book. | Lamento informar que o seu papagaio escreveu um livro. == I'm sorry to {inform|tell} you that your parrot {has written|wrote} a book. == I regret to {inform|tell} you that your parrot wrote a book.
 We spent the whole night {trying to teach} a horse {to whisper|how to whisper}. | Passamos a noite inteira tentando ensinar um cavalo a sussurrar. == We spent {all night|the whole night} trying to teach a horse {to|how to} whisper.
 They can't afford {to raise|~to increase} wages, and they risk {losing} everybody. | Eles não podem se dar ao luxo de aumentar os salários, e se arriscam a perder todo mundo. == They can't afford to {raise|increase} {wages|salaries|pay}, and {they risk|they're risking|they run the risk of} losing {everybody|everyone}.
@@ -322,10 +322,10 @@ Americans "have the plumber come", and the British "get the plumber to come", an
 ~say
 I heard the whole street {hold|~holding} its breath. | Ouvi a rua inteira prender a respiração. == I heard the {whole|entire} street {hold|holding} its breath.
 They {had|got} the piano {tuned} and the uncle {removed}. | Mandaram afinar o piano e retirar o tio. == They {had|got} the piano tuned and the uncle {removed|taken away}.
-You can't {make} a cat {love} you, but you can {get|~persuade|~convince} it {to stay}. | Você não consegue fazer um gato te amar, mas consegue convencê-lo a ficar. == You can't make a cat love you, but you can {get|persuade|convince} {it|him|her} to stay.
+You can't {make} a cat {love} you, but you can {get|~persuade|~convince} it {to stay}. | Você não consegue fazer um gato te amar, mas consegue convencê-lo a ficar. == You can't make a cat love you, but you can {get|persuade|convince} {it|him|her} to stay. == You can't make a cat love you, but you can talk {it|him|her} into staying.
 {Let} the boy {speak|talk}. He's been standing there since Easter. | Deixe o menino falar. Ele está parado ali desde a Páscoa.
 We caught the mayor {feeding} the lions his speeches. | Pegamos o prefeito dando os seus discursos de comer aos leões. == We caught the mayor feeding his speeches to the lions.
-Low rates {make} people {borrow}, and high rates {make} them {pray}. | Juros baixos fazem as pessoas tomar empréstimo, e juros altos as fazem rezar. == Low {rates|interest rates} make people {borrow|borrow money|take out loans|get loans}, and high {rates|interest rates|ones} make them pray.
+Low rates {make} people {borrow}, and high rates {make} them {pray}. | Juros baixos fazem as pessoas tomar empréstimo, e juros altos as fazem rezar. == Low {rates|interest rates} make people {borrow|borrow money|take out loans|get loans}, and high {rates|interest rates|ones} make them pray. == Low interest makes people {borrow|borrow money|take out loans}, and high interest makes them pray.
 
 ~words
 glimpse | verb | to see something for only a second | vislumbrar, ver de relance | We {glimpsed} a light under the door. | substantivo: catch a glimpse of

@@ -35,10 +35,10 @@ I work at the night. => I work at night. | I work nights. :: At night, sem the.
 Americans say "on the weekend" and often drop "on": "See you Friday." The British say "at the weekend". Americans write the month first: 4/7 is April 7th.
 
 ~say
-See you {on} Thursday {at} noon. | Até quinta ao meio-dia.
+See you {on} Thursday {at} noon. | Até quinta ao meio-dia. == See you {Thursday|on Thursday} at {noon|midday}. == I'll see you {Thursday|on Thursday} at noon.
 It gets dark {at} four {in} December. | Escurece às quatro em dezembro.
 I'll be ready {in} ten minutes. | Fico pronto em dez minutos.
-Where were you {on} the night of the storm? | Onde você estava na noite da tempestade?
+Where were you {on} the night of the storm? | Onde você estava na noite da tempestade? == Where were you the night of the storm?
 We only see each other {at|on} Christmas. | A gente só se vê no Natal.
 The markets in New York open {at} 9:30 {in} the morning {on} weekdays. | Os mercados de Nova York abrem às 9h30 da manhã nos dias úteis.
 
@@ -156,11 +156,11 @@ We walked until the station. => We walked to the station. | We walked as far as 
 Americans also say "Monday through Friday", including Friday. The British say "Monday to Friday".
 
 ~say
-I'm awake {from} midnight {to|until|till} five. | Fico acordado da meia-noite às cinco.
+I'm awake {from} midnight {to|until|till} five. | Fico acordado da meia-noite às cinco. == I {stay up|stay awake|'m up|'m awake} from midnight {to|until} five.
 {Until|Till} when? | Até quando?
 I haven't seen him {since} the wedding. | Não o vejo desde o casamento.
 We talked {for} hours. | Conversamos por horas.
-Don't open it {until|till|before} I get there. | Não abra até eu chegar.
+Don't open it {until|till|before} I get there. | Não abra até eu chegar. == Don't open it until I {get here|arrive|come}.
 Rates were near zero {for} years, and nobody has slept well {since} they rose. | Os juros ficaram perto de zero por anos, e ninguém dorme bem desde que subiram.
 
 ~words
@@ -277,7 +277,7 @@ Same in both. "Whilst" for "while" is British and formal. Americans almost never
 Look both ways {before crossing|before you cross}. | Olhe para os dois lados antes de atravessar.
 Somebody laughed {during} the funeral. | Alguém riu durante o velório.
 Hold this {while} I look for the key. | Segure isto enquanto eu procuro a chave.
-{After saying|After she said} goodbye, she stayed for another hour. | Depois de se despedir, ela ficou mais uma hora.
+{After saying|After she said} goodbye, she stayed for another hour. | Depois de se despedir, ela ficou mais uma hora. == After saying goodbye, she stayed {another hour|for another hour|one more hour|for one more hour|an hour longer}.
 Think {before} you speak, and listen {while} you wait. | Pense antes de falar e escute enquanto espera.
 {Before} the crash everyone was an expert; {after} it, everyone was a victim. | Antes da quebra todos eram especialistas; depois dela, todos eram vítimas.
 

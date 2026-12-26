@@ -36,10 +36,10 @@ Or you eat it, or I will. => Either you eat it, or I will. :: "Ou... ou" = eithe
 The comma before the last and has a name: the Oxford comma. The funny thing is that in Oxford's own country the newspapers leave it out, and in America people will defend it at dinner, at weddings, and in court.
 
 ~say
-He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties.
+He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties. == He {neither smoked nor danced|didn't smoke or dance}, and nobody missed him at the parties.
 You can {either} open the letter {or} live with it. | Você pode ou abrir a carta ou conviver com ela.
 She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré. == She was both the lawyer and the defendant. == She was the lawyer and the {accused|defendant} at the same time.
-I came to see the sea, {to eat|eat} a fish and {to forget|forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome.
+I came to see the sea, {to eat|eat} a fish and {to forget|forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome. == I've come to see the sea, {eat|to eat} a fish and {forget|to forget} a name.
 The storm took {not only|~not just} the roof {but also|~but} the argument. | A tempestade levou não só o telhado, mas também a discussão.
 Investors want {neither} surprises {nor} poetry, {but|~yet} they pay for both. | Os investidores não querem surpresas nem poesia, mas pagam pelas duas. == Investors don't want surprises or poetry, but they pay for both.
 
@@ -423,7 +423,7 @@ Teachers on both sides collect dangling sentences the way others collect stamps:
 
 ~say
 {While looking|Looking|~While I was looking|~While searching} for my glasses, I found my youth. | Enquanto procurava os óculos, achei a minha juventude. == While {searching|I was searching} for my glasses, I found my youth.
-{Not having} a horse, the king took the bus. | Não tendo cavalo, o rei pegou o ônibus. == {Having no horse|Without a horse|As he didn't have a horse|Since he didn't have a horse|Because he didn't have a horse}, the king took the bus.
+{Not having} a horse, the king took the bus. | Não tendo cavalo, o rei pegou o ônibus. == {Having no horse|Without a horse|As he didn't have a horse|Since he didn't have a horse|Because he didn't have a horse}, the king took the bus. == With no horse, the king took the bus.
 {Having eaten|~After eating|~After having eaten} the evidence, the dog looked innocent. | Tendo comido a prova, o cachorro parecia inocente. == {Having eaten|After eating} the evidence, the dog {seemed|appeared} innocent.
 {Before lending|~Before she lends|~Before loaning} a book, my aunt kisses it. | Antes de emprestar um livro, minha tia lhe dá um beijo. == Before {lending|she lends} {a book|someone a book}, my aunt {kisses it|gives it a kiss}.
 {Raised|Brought up|~Having been raised} by three sisters, he never finished a sentence. | Criado por três irmãs, ele nunca terminou uma frase.
@@ -552,8 +552,8 @@ In arriving, call me. => When you arrive, call me. | Call me when you arrive. | 
 {Upon learning|On learning|Upon finding out|On finding out|Upon hearing|On hearing|~When he learned|~When he found out} that he was a prince, the frog asked for a lawyer. | Ao saber que era um príncipe, o sapo pediu um advogado.
 {On waking|Upon waking|On waking up|Upon waking up|~When she woke up}, she couldn't remember which life was hers. | Ao acordar, ela não conseguia lembrar qual vida era a sua.
 Umbrellas are available {upon request|on request} and apologies {upon departure|on departure}. | Guarda-chuvas mediante solicitação, e desculpas na partida. == Umbrellas {upon|on} request, and apologies {upon|on} departure.
-{Upon entering|On entering|~When he entered|~Entering|~As he entered} the room, he forgot why he'd been angry for ten years. | Ao entrar na sala, ele esqueceu por que tinha passado dez anos com raiva. == {Upon|On} entering the room, he forgot why he had spent ten years {angry|being angry}.
-{On his return|Upon his return|On returning|Upon returning|~When he returned|~When he came back} from the moon, he complained about the food. | Na volta da Lua, ele reclamou da comida.
+{Upon entering|On entering|~When he entered|~Entering|~As he entered} the room, he forgot why he'd been angry for ten years. | Ao entrar na sala, ele esqueceu por que tinha passado dez anos com raiva. == {Upon|On} entering the room, he forgot why he had spent ten years {angry|being angry}. == When he {entered|walked into|came into|went into} the room, he forgot why he'd been angry for ten years.
+{On his return|Upon his return|On returning|Upon returning|~When he returned|~When he came back} from the moon, he complained about the food. | Na volta da Lua, ele reclamou da comida. == On {the|his} way back from the moon, he complained about the food.
 The full amount is due {upon receipt|on receipt}, and regret is due {upon signing|on signing|upon signature|on signature}. | O valor integral vence no recebimento, e o arrependimento, na assinatura. == The full amount is due {upon|on} receipt, and regret, {upon|on} {signing|signature}.
 
 ~words
@@ -674,8 +674,8 @@ I speak slowly for you understand. => I speak slowly so that you can understand.
 ~say
 He loved her {so} much {that} he learned to like her mother. | Ele a amava tanto que aprendeu a gostar da mãe dela.
 It was {such a} small town {that} the river had to wait its turn. | Era uma cidade tão pequena que o rio tinha que esperar a vez. == The town was so small that the river had to wait its turn.
-{Owing to|Because of|Due to|~On account of|~Thanks to} the fog, two strangers got married. | Por causa da neblina, dois desconhecidos se casaram. == Two strangers got married {owing to|because of|due to} the fog.
-She left the window open {so that|~so|~in order that} the music {could|~would|~might} find its way back. | Ela deixou a janela aberta para que a música pudesse achar o caminho de volta.
+{Owing to|Because of|Due to|~On account of|~Thanks to} the fog, two strangers got married. | Por causa da neblina, dois desconhecidos se casaram. == Two strangers got married {owing to|because of|due to} the fog. == Because of the fog, two strangers married.
+She left the window open {so that|~so|~in order that} the music {could|~would|~might} find its way back. | Ela deixou a janela aberta para que a música pudesse achar o caminho de volta. == She left the window open {so that|so} the music could find the way back.
 Nobody had read the sign; {consequently|therefore|as a result|~thus|~so}, everybody was in the lake. | Ninguém tinha lido a placa; consequentemente, estava todo mundo no lago.
 Everybody expected prices to rise. {As a result|Consequently|Therefore|~So|~Thus}, everybody bought, and prices rose. | Todos esperavam que os preços subissem. Como resultado, todos compraram, e os preços subiram. == Everybody expected prices to {rise|go up}. As a result, everybody bought, and prices {rose|went up}.
 
@@ -800,7 +800,7 @@ On the other side, it's very cheap. => On the other hand, it's very cheap. :: Po
 
 ~say
 {Despite|In spite of} everything he'd read about love, he fell off his bicycle. | Apesar de tudo o que tinha lido sobre o amor, ele caiu da bicicleta. == Despite everything he had read about love, he fell off {his bike|the bicycle|the bike}.
-The house is haunted; {nevertheless|nonetheless|however|~even so|~still}, it's close to the station. | A casa é mal-assombrada; ainda assim, fica perto da estação.
+The house is haunted; {nevertheless|nonetheless|however|~even so|~still}, it's close to the station. | A casa é mal-assombrada; ainda assim, fica perto da estação. == The house is haunted, {and yet|yet|but even so} it's close to the station.
 Say something, {or else|otherwise|or} I'll have to sing. | Diga alguma coisa, senão eu vou ter que cantar.
 He's a good man, {albeit|~though|~although|~even if|~but} in the wrong century. | Ele é um bom homem, ainda que no século errado.
 I'd like to stay. My shoes, {however|~though}, have made other plans. | Eu gostaria de ficar. Os meus sapatos, porém, fizeram outros planos. == I'd like to stay. My shoes, however, made other plans. == I'd like to stay. However, my shoes {have made|made} other plans.

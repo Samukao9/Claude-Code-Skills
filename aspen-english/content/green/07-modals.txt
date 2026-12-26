@@ -12,7 +12,7 @@ scene: Ski school needs one more helper. Grace asks Rafael what he can do.
 "Can't" is the negative. In speech the vowel is the clue: "can" is short and weak, "can't" is strong. || O T de can't quase some. Quem fala americano ouve a vogal: can fraco, can't forte.
 ? I'm sorry, I __ hear you. It's too loud here. :: can't | don't can | can not to || Can não usa do. || I can't hear you.
 "Could" is the past: "When I was six, I could read." "I couldn't sleep last night." || Could = sabia, conseguia. Couldn't = não consegui.
-? [Diga em inglês] Não consegui dormir ontem à noite. => I couldn't sleep last night. | I wasn't able to sleep last night. || Conseguir, no passado e na negativa. || I couldn't sleep.
+? [Diga em inglês] Não consegui dormir ontem à noite. => I couldn't sleep last night. | I wasn't able to sleep last night. | I couldn't {get to sleep|fall asleep|get any sleep} last night. || Conseguir, no passado e na negativa. || I couldn't sleep.
 To ask politely: "Can you help me?" is friendly. "Could you help me, please?" is softer. || Could aqui não é passado: é gentileza.
 ? Which one is best for a customer? :: Could you fill out this form, please? | You can fill this. | Fill this form. || Pedido educado a um cliente. || Could you..., please?
 
@@ -30,11 +30,11 @@ I don't can open this. => I can't open this. :: Can dispensa o do.
 Listen to "can't": Americans say it with the vowel of "cat"; most British speakers say it with a long "ah". That's one of the easiest ways to tell the accents apart.
 
 ~say
-{Can} you {hear} that? | Você está ouvindo isso?
+{Can} you {hear} that? | Você está ouvindo isso? == Do you hear {this|that}? == Are you {hearing|listening to} this?
 I {can't find} my other glove. | Não consigo achar a outra luva.
-{Could|Can|~Would} you {say} that again, please? | Você poderia repetir, por favor?
+{Could|Can|~Would} you {say} that again, please? | Você poderia repetir, por favor? == {Could|Can} you repeat {that|it|that again}, please? == {Could|Can|Would} you please {repeat that|repeat it|say that again}?
 When she was five, she {could} already {ski} backwards. | Aos cinco anos, ela já conseguia esquiar de costas.
-You {can't park} here, but you {can park} behind the lodge. | Você não pode estacionar aqui, mas pode atrás do lodge.
+You {can't park} here, but you {can park} behind the lodge. | Você não pode estacionar aqui, mas pode atrás do lodge. == You can't park here, but you can behind the lodge.
 Money {can't buy} happiness, but it {can pay} the heating bill. | O dinheiro não pode comprar a felicidade, mas pode pagar a conta do aquecimento.
 
 ~words
@@ -145,11 +145,11 @@ It must have something wrong with the car. => There must be something wrong with
 British speakers use "must" and "mustn't" much more in everyday speech: "I must go." An American says "I have to go" or "I gotta go."
 
 ~say
-You {must be} Lucia. I've heard a lot about you. | Você deve ser a Lucia. Já ouvi muito falar de você.
+You {must be} Lucia. I've heard a lot about you. | Você deve ser a Lucia. Já ouvi muito falar de você. == You must be Lucia. I've {heard so much|already heard a lot|already heard so much|heard all} about you.
 All equipment {must be returned|~has to be returned|~should be returned} by four o'clock. | Todo o equipamento deve ser devolvido até as quatro.
-There {must be|~has to be} a mistake. I didn't order a pony. | Deve haver um engano. Eu não pedi um pônei.
+There {must be|~has to be} a mistake. I didn't order a pony. | Deve haver um engano. Eu não pedi um pônei. == There must be {a|some} mistake. I didn't ask for a pony.
 She drives that car? She {must have|~probably has} a lot of money. | Ela dirige aquele carro? Deve ter muito dinheiro.
-You {must not feed|~can't feed|~may not feed} the bears. | É proibido alimentar os ursos.
+You {must not feed|~can't feed|~may not feed} the bears. | É proibido alimentar os ursos. == {It's forbidden|It's prohibited} to feed the bears. == {Feeding the bears|Feeding bears} is {forbidden|prohibited|not allowed}. == You're not allowed to feed the bears.
 If everyone is selling, somebody {must know|~has to know} something. | Se todo mundo está vendendo, alguém deve saber de alguma coisa.
 
 ~words
@@ -258,7 +258,7 @@ I'll give you an advice: you should rest. => I'll give you some advice: you shou
 "Ought to" means the same as "should". You'll read it in British books; in the US it's rare, and in speech it sounds like "oughta".
 
 ~say
-{Should} I {bring} anything? | Devo levar alguma coisa?
+{Should} I {bring} anything? | Devo levar alguma coisa? == Should I {bring|take} {something|anything}?
 You {shouldn't believe} everything he says. | Você não devia acreditar em tudo o que ele diz.
 What {should} we {do} with all this cheese? | O que devemos fazer com todo este queijo?
 I think you {should tell} her the truth. | Acho que você devia contar a verdade para ela.
@@ -378,11 +378,11 @@ She haves to study. => She has to study. :: He, she, it: has to.
 "I've got to go" (I gotta go) means "I have to go". You'll hear it everywhere in the US. Write "have to".
 
 ~say
-I {have to} be at the airport by six. | Tenho que estar no aeroporto às seis.
+I {have to} be at the airport by six. | Tenho que estar no aeroporto às seis. == I have to be at the airport at six.
 You {don't have to} explain. I understand. | Você não precisa explicar. Eu entendo.
 {Do} we {have to} tell her? | A gente tem que contar para ela?
-Last winter they {had to} close for a week. | No inverno passado eles tiveram que fechar por uma semana.
-He {doesn't have to} work, but he likes it. | Ele não precisa trabalhar, mas gosta.
+Last winter they {had to} close for a week. | No inverno passado eles tiveram que fechar por uma semana. == Last winter they had to shut down for a week.
+He {doesn't have to} work, but he likes it. | Ele não precisa trabalhar, mas gosta. == He doesn't have to work, but he {likes to|enjoys it|likes working}.
 Every company {has to} choose: grow fast or sleep at night. | Toda empresa tem que escolher: crescer rápido ou dormir à noite.
 
 ~words
@@ -493,7 +493,7 @@ In a US restaurant, "Can I get...?" and "I'll have..." are as common and polite 
 
 ~say
 {Would you like|~Do you want} a bag? | Você quer uma sacola?
-{I'd like} to try these on, please. | Eu queria experimentar estes, por favor.
+{I'd like} to try these on, please. | Eu queria experimentar estes, por favor. == I'd like to try {these|these ones on}, please.
 {Would you like to|~Do you want to} join us? | Quer se juntar a nós?
 What {would} your daughter {like} to drink? | O que a sua filha gostaria de beber?
 {I'd like|~I want} to thank everybody who stayed late. | Eu gostaria de agradecer a todos que ficaram até tarde.

@@ -32,11 +32,11 @@ I rather tea than coffee. => I'd rather have tea than coffee. | I prefer tea to 
 Same in both. As a short answer, "I'd rather not" is a very polite way to say no without explaining.
 
 ~say
-I{'d rather} be here than anywhere else. | Prefiro estar aqui a estar em qualquer outro lugar.
+I{'d rather} be here than anywhere else. | Prefiro estar aqui a estar em qualquer outro lugar. == I'd rather be here than {be anywhere else|in any other place}. == I prefer being here to being anywhere else.
 {Would you rather|~Do you prefer to|~Would you prefer to} be right or be happy? | Você prefere ter razão ou ser feliz?
-I{'d rather not} know. | Prefiro não saber.
+I{'d rather not} know. | Prefiro não saber. == {I prefer|I'd prefer} not to know.
 She{'d rather} fix it {than} buy a new one. | Ela prefere consertar a comprar um novo.
-I{'d rather} you {told|tell} me the truth. | Prefiro que você me diga a verdade. == I'd prefer {you to|that you} tell me the truth.
+I{'d rather} you {told|tell} me the truth. | Prefiro que você me diga a verdade. == I'd prefer {you to|that you} tell me the truth. == I'd prefer it if you told me the truth. == I prefer {you to|that you} tell me the truth.
 I{'d rather} own a small part of something good {than} all of something bad. | Prefiro ter uma parte pequena de algo bom a ter tudo de algo ruim.
 
 ~words
@@ -150,9 +150,9 @@ The British also ask "Shall we go?" Americans usually say "Should we go?", "Want
 ~say
 {Come} in! {Don't stand|Don't stay|Don't stand there|Don't stay there} in the cold. | Entre! Não fique aí no frio.
 {Be} yourself. | Seja você mesmo.
-{Let's not} tell anyone. | Não vamos contar a ninguém.
-{Take} a deep breath and {count} to ten. | Respire fundo e conte até dez.
-{Listen} first, {think} second, {speak|talk} third. | Primeiro ouça, depois pense, por último fale.
+{Let's not} tell anyone. | Não vamos contar a ninguém. == We {aren't going to|won't} tell anyone.
+{Take} a deep breath and {count} to ten. | Respire fundo e conte até dez. == Breathe {deeply|deep} and count to ten.
+{Listen} first, {think} second, {speak|talk} third. | Primeiro ouça, depois pense, por último fale. == {First listen|First you listen|First, listen}, then {think|you think}, {finally|and finally|lastly|and lastly} {speak|talk|you speak|you talk}.
 {Buy} when others are afraid, they say. {Don't forget|~Remember} that you are one of the others. | Compre quando os outros têm medo, dizem. Não esqueça que você é um dos outros.
 
 ~words
@@ -210,7 +210,7 @@ What orders did you hear every day as a child? Which ones will you give?
 ~test
 ? __ worry. Everything is fine. :: Don't | Not | Doesn't
 ? It's a beautiful day. {Let's} go outside! (you and me)
-? [Diga em inglês] Não vamos esperar mais. => Let's not wait anymore. | Let's not wait any longer. | Let's not wait any more.
+? [Diga em inglês] Não vamos esperar mais. => Let's not wait anymore. | Let's not wait any longer. | Let's not wait any more. | We {aren't going to|won't} wait {anymore|any longer}.
 ? [Corrija] To be careful! Not jump! => Be careful! Don't jump! | Be careful. Don't jump.
 open: Every phone in the world goes silent, and everybody can hear you. Tell people what to do, what not to do and what we should do together.
 

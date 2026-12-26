@@ -32,11 +32,11 @@ Is coming your sister? => Is your sister coming? :: Is + sujeito + coming.
 In both countries, friends drop words in fast speech: "You coming?" "Want some?" Understand them. In an interview, use the full question.
 
 ~say
-{Have you} always {been} this fast? | Você sempre foi tão rápida assim?
+{Have you} always {been} this fast? | Você sempre foi tão rápida assim? == Have you always been {so|that} fast?
 {Isn't it} dangerous to train alone? | Não é perigoso treinar sozinha?
-{What would you} tell a beginner? | O que você diria a um iniciante?
-{Are the people} on your team your friends too? | As pessoas do seu time também são suas amigas?
-{When did you} last {cry}? | Quando foi a última vez que você chorou?
+{What would you} tell a beginner? | O que você diria a um iniciante? == What would you say to a beginner?
+{Are the people} on your team your friends too? | As pessoas do seu time também são suas amigas? == Are the people on your team also your friends?
+{When did you} last {cry}? | Quando foi a última vez que você chorou? == When {was|is} the last time you {cried|wept}?
 {Who will} pay for this if the plan {doesn't work}? | Quem vai pagar por isso se o plano não funcionar?
 
 ~words
@@ -146,11 +146,11 @@ What did happen after that? => What happened after that? :: What como sujeito: w
 "Whom" is very formal in both countries: "Whom did you see?" In real life everybody says "Who did you see?"
 
 ~say
-{Who told} you that? | Quem te disse isso?
+{Who told} you that? | Quem te disse isso? == Who said {that|this} to you?
 {Who did you tell}? | Para quem você contou?
-{Who wants} the last piece? | Quem quer o último pedaço?
+{Who wants} the last piece? | Quem quer o último pedaço? == Who wants the last {slice|bit}?
 {What made} you change your mind? | O que fez você mudar de ideia?
-{How many people know} about this? | Quantas pessoas sabem disso?
+{How many people know} about this? | Quantas pessoas sabem disso? == How many people know {this|that|it}?
 {Who pays} when a bank fails, and {who does} the government {protect}? | Quem paga quando um banco quebra, e quem o governo protege?
 
 ~words
@@ -262,8 +262,8 @@ At school some people learned that a sentence can't end in a preposition. It isn
 ~say
 Who's this gift {for}? | Para quem é este presente?
 What are you so afraid {of}? | Do que você tem tanto medo?
-What's it {like} to live there? | Como é morar lá?
-Which team do you play {for}? | Em que time você joga?
+What's it {like} to live there? | Como é morar lá? == What's it like living there?
+Which team do you play {for}? | Em que time você joga? == {Which|What} team do you play on?
 What does this button {do}, and what's that noise {like}? | O que este botão faz, e como é esse barulho?
 Who does this company really belong {to}? | A quem esta empresa pertence de verdade?
 
@@ -325,7 +325,7 @@ Describe your city to somebody who has never seen a city.
 ~test
 ? [Faça a pergunta] He's afraid of something. (what) => What is he afraid of?
 ? "What's the weather __ in Lima in July?" "Gray." :: like | how | as
-? [Diga em inglês] Com quem você mora? => Who do you live with? | With whom do you live?
+? [Diga em inglês] Com quem você mora? => Who do you live with? | With whom do you live? | Who are you living with?
 ? [Corrija] What are you listening? => What are you listening to?
 open: A friend has just moved to another planet. Call and ask what everything is like there, who lives there, what people talk about and what they're afraid of.
 
@@ -382,8 +382,8 @@ Americans give height in feet and inches ("I'm five ten") and weight in pounds. 
 {Which way} is the parking lot? | Para que lado fica o estacionamento?
 {How often} does the bus run? | De quanto em quanto tempo passa o ônibus?
 {What size} do you wear? | Que tamanho você usa?
-{How long} is the green run? | Que comprimento tem a pista verde?
-{How well} do you know this person, and {how much} did you lend him? | Até que ponto você conhece essa pessoa, e quanto emprestou para ela?
+{How long} is the green run? | Que comprimento tem a pista verde? == What's the length of the green run?
+{How well} do you know this person, and {how much} did you lend him? | Até que ponto você conhece essa pessoa, e quanto emprestou para ela? == How well do you know this person, and {how much|how much money} {did you lend|have you lent} {him|her|them|to him|to her|to them}?
 
 ~words
 weigh | verb | to have a weight | pesar | How much do you {weigh}? | weight (noun); GH mudo; rima com way
@@ -496,9 +496,9 @@ Took me ten years to learn. => It took me ten years to learn. :: Falta o it. Na 
 Same in both. Americans often measure distance in time: "How far is it?" "About twenty minutes."
 
 ~say
-How long does {it take} to learn a language? | Quanto tempo leva para aprender uma língua?
+How long does {it take} to learn a language? | Quanto tempo leva para aprender uma língua? == {How long|How much time} does it take {to|you to} learn a language?
 {It took} us an hour to find the car. | Levamos uma hora para achar o carro.
-{It won't take} long. | Não vai demorar.
+{It won't take} long. | Não vai demorar. == It won't be long.
 {It takes} two seconds to say thank you. | Leva dois segundos para dizer obrigado.
 {Take} your time. There's no hurry. | Vá no seu tempo. Não há pressa.
 {It took} the company ten years to make a profit and a week to lose it. | A empresa levou dez anos para dar lucro e uma semana para perdê-lo.
@@ -612,12 +612,12 @@ I don't know if is open. => I don't know if it's open. | I don't know if it is o
 Same in both. "I was wondering if..." is one of the softest ways to ask for something in American offices.
 
 ~say
-Do you know {how much it costs|how much it is}? | Você sabe quanto custa?
-I have no idea {what he's talking about}. | Não faço ideia do que ele está falando.
+Do you know {how much it costs|how much it is}? | Você sabe quanto custa? == Do you know {what it costs|how much it is}?
+I have no idea {what he's talking about}. | Não faço ideia do que ele está falando. == {I have no clue|I don't have a clue|I don't have any idea} what he's talking about.
 Can you tell me {if there's|whether there's} a pharmacy near here? | Você pode me dizer se tem uma farmácia aqui perto?
 I wonder {why she left}. | Eu me pergunto por que ela foi embora.
 Nobody remembers {who had} the key. | Ninguém se lembra de quem estava com a chave.
-Before you invest, ask {how they make} money and {who checks} the numbers. | Antes de investir, pergunte como eles ganham dinheiro e quem confere os números.
+Before you invest, ask {how they make} money and {who checks} the numbers. | Antes de investir, pergunte como eles ganham dinheiro e quem confere os números. == {Before you invest|Before investing}, ask how they {earn money|make money|earn their money|make their money} and who checks the numbers.
 
 ~words
 wonder | verb | to want to know something | perguntar-se | I {wonder} if it's open. | no wonder = não é à toa; wonderful

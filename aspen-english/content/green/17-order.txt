@@ -32,10 +32,10 @@ Same in both. Newspapers and stories sometimes break the rule for style. First l
 ~say
 I read {the news} {in bed} {every morning|each morning}. | Leio as notícias na cama toda manhã.
 He knows {this town|this city} {very well}. | Ele conhece esta cidade muito bem.
-We don't see {our neighbors} {very often|often|that often}. | Não vemos nossos vizinhos com muita frequência.
+We don't see {our neighbors} {very often|often|that often}. | Não vemos nossos vizinhos com muita frequência. == We don't often see our neighbors. == We don't see our neighbors {too|that} often.
 She left {her keys|the keys} {in the car|in her car} {again}. | Ela deixou as chaves no carro de novo.
-I've lived {here} {all my life|my whole life|since I was born}. | Moro aqui desde que nasci.
-They moved {the money} {to another country|to a different country|abroad} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia.
+I've lived {here} {all my life|my whole life|since I was born}. | Moro aqui desde que nasci. == I've {lived|been living} here {since I was born|since birth|all my life|my whole life}. == I've {lived|been living} here ever since I was born.
+They moved {the money} {to another country|to a different country|abroad} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia. == They {sent|moved|transferred} the money to another country {overnight|from one day to the next}.
 
 ~words
 sentence | noun | a group of words with a verb | frase | Read the {sentence} again. | também = pena de prisão; "phrase" é só um pedaço
@@ -147,7 +147,7 @@ Same in both. Americans put the adverb before the helper more often for emphasis
 I {never} eat breakfast, and I {always} regret it. | Nunca tomo café da manhã e sempre me arrependo.
 You're {always} welcome here. | Você é sempre bem-vindo aqui.
 He {also} speaks Greek. | Ele também fala grego.
-We've {all} been there. | Todos nós já passamos por isso.
+We've {all} been there. | Todos nós já passamos por isso. == {We've all|We have all|All of us have} {been|gone} through {this|that|it}. == We've all been {there|through this} before.
 I'll {probably} change my mind. | Provavelmente vou mudar de ideia.
 Markets {usually|generally|normally} recover, but people {rarely|seldom} remember that in time. | Os mercados geralmente se recuperam, mas as pessoas raramente se lembram disso a tempo.
 
@@ -261,9 +261,9 @@ Americans often use the simple past here: "I already ate." "Did you call her yet
 Are we there {yet|already}? | Já chegamos?
 Is it {still} snowing? | Ainda está nevando?
 It's {already} dark, and it isn't even five. | Já está escuro, e nem são cinco horas.
-I {still} don't get it. | Eu ainda não entendi.
+I {still} don't get it. | Eu ainda não entendi. == I still don't {understand|understand it}. == I {still haven't gotten it|still haven't understood|still haven't understood it|haven't understood yet|haven't understood it yet}. == I don't {get it|understand} yet.
 Don't thank me {yet}. | Não me agradeça ainda.
-The crisis is over, they say, but people are {still} paying and haven't recovered {yet}. | A crise acabou, dizem, mas as pessoas ainda estão pagando e não se recuperaram.
+The crisis is over, they say, but people are {still} paying and haven't recovered {yet}. | A crise acabou, dizem, mas as pessoas ainda estão pagando e não se recuperaram. == The crisis is over, they say, but people are still paying and {haven't recovered|they haven't recovered|still haven't recovered}.
 
 ~words
 awake | adjective | not sleeping | acordado | Are you {awake} yet? | opposite: asleep; wake up = acordar
@@ -375,12 +375,12 @@ I'll send you it tomorrow. (American English) => I'll send it to you tomorrow. :
 Americans also say "Write me" for "write to me". Some British speakers say "Give it me"; Americans don't.
 
 ~say
-Can you {lend me|loan me} ten dollars? | Você pode me emprestar dez dólares?
+Can you {lend me|loan me} ten dollars? | Você pode me emprestar dez dólares? == Can you lend me ten bucks?
 {Show it to|Show this to|Show that to} your teacher. | Mostre isso ao seu professor.
 My grandmother {taught me} everything. | Minha avó me ensinou tudo.
-I {made you|cooked you} some soup. | Fiz uma sopa para você.
-She {sent him} a letter, and he {sent it back to|returned it to|gave it back to} her. | Ela mandou uma carta para ele, e ele a devolveu.
-The bank {offered them} a loan and then {sold it to} someone else. | O banco ofereceu um empréstimo a eles e depois o vendeu para outra pessoa.
+I {made you|cooked you} some soup. | Fiz uma sopa para você. == I made {you a soup|you soup|a soup for you|some soup for you|soup for you}.
+She {sent him} a letter, and he {sent it back to|returned it to|gave it back to} her. | Ela mandou uma carta para ele, e ele a devolveu. == She sent {him a letter|a letter to him}, and he {sent it back|sent it back to her|returned it|returned it to her|gave it back|gave it back to her}.
+The bank {offered them} a loan and then {sold it to} someone else. | O banco ofereceu um empréstimo a eles e depois o vendeu para outra pessoa. == The bank offered a loan to them and then sold it to {someone else|another person}.
 
 ~words
 gift | noun | something you give someone | presente | Who gave you this {gift}? | a present; gifted = talentoso

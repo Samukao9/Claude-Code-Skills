@@ -36,10 +36,10 @@ In American conversation people report with "be like": "And she was like, 'No wa
 ~say
 She {said} she {was} fine. She {was} not fine. | Ela disse que estava bem. Ela não estava bem.
 He {said} he{'d} call, and he {said} it with his coat on. | Ele disse que ligaria, e disse isso já de casaco.
-You {said} it {was} easy! | Você disse que era fácil!
+You {said} it {was} easy! | Você disse que era fácil! == You said {that|this} was easy!
 My father always {said} that money {can't} swim. | Meu pai sempre dizia que dinheiro não sabe nadar.
-They {told} us they {had} never {seen} a crowd like that. | Eles nos disseram que nunca tinham visto uma multidão assim.
-In March he {said} prices {would} fall, and in April he {said} he {had never said|~never said} it. | Em março ele disse que os preços cairiam, e em abril disse que nunca tinha dito isso.
+They {told} us they {had} never {seen} a crowd like that. | Eles nos disseram que nunca tinham visto uma multidão assim. == They told us they'd never seen a crowd like {that|this} before. == They told us they'd never seen a crowd like {this|it}.
+In March he {said} prices {would} fall, and in April he {said} he {had never said|~never said} it. | Em março ele disse que os preços cairiam, e em abril disse que nunca tinha dito isso. == In March he said {prices|the prices} would {fall|drop|go down}, and in April he said he'd never said {it|that|so|any such thing}.
 
 ~words
 claim | verb | to say something is true without proof | alegar, afirmar | He {claims} he saw it. | a claim; falso amigo: reclamar = complain
@@ -99,7 +99,7 @@ Report the last conversation you had, as if you were explaining it to the police
 ~test
 ? "I can't find my glasses," said Walt. = Walt said he __ his glasses. :: couldn't find | can't found | didn't could find
 ? You said you {were} hungry, but you haven't eaten anything. (be)
-? [Diga em inglês] Ela disse que já tinha visto o filme. => She said she had already seen the movie. | She said she'd already seen the movie. | She said that she had already seen the movie. | She said she'd already seen the film.
+? [Diga em inglês] Ela disse que já tinha visto o filme. => She said she had already seen the movie. | She said she'd already seen the movie. | She said that she had already seen the movie. | She said she'd already seen the film. | She said she had seen the movie {already|before}.
 ? [Corrija] He said me that he will help, but he didn't came. => He told me that he would help, but he didn't come. | He told me he would help, but he didn't come. | He said that he would help, but he didn't come.
 open: Pass a message through seven people: a child, a lawyer, someone half asleep, someone in love, a liar, a parrot and you. Tell us what each one said that the last one had said.
 
@@ -156,11 +156,11 @@ Same in both. In American speech "said to" is common for instructions: "The sign
 
 ~say
 I {told} you {not to} press that. | Eu te disse para não apertar isso. == I told you not to push that.
-She {asked} me {to} be honest, and then she {told} me {to} leave. | Ela me pediu para ser sincero, e depois me mandou embora. == She asked me to be honest, and then she {sent me away|kicked me out|told me to go away}.
-Nobody {told} me anything. | Ninguém me disse nada.
-The sign {says to} push. The door {says to} think again. | A placa diz para empurrar. A porta diz para pensar melhor.
+She {asked} me {to} be honest, and then she {told} me {to} leave. | Ela me pediu para ser sincero, e depois me mandou embora. == She asked me to be honest, and then she {sent me away|kicked me out|told me to go away}. == She asked me to be honest, then {she told me to leave|sent me away|told me to leave}.
+Nobody {told} me anything. | Ninguém me disse nada. == Nobody said anything to me.
+The sign {says to} push. The door {says to} think again. | A placa diz para empurrar. A porta diz para pensar melhor. == The sign says to push. The door says to {think twice|think better of it|think harder}.
 He {begged} us {not to} open the letter. | Ele implorou que não abríssemos a carta.
-My professor {advised} us {to} read the footnotes, because that's where they {tell} you the truth. | Meu professor nos aconselhou a ler as notas de rodapé, porque é lá que eles contam a verdade.
+My professor {advised} us {to} read the footnotes, because that's where they {tell} you the truth. | Meu professor nos aconselhou a ler as notas de rodapé, porque é lá que eles contam a verdade. == My professor advised us to read the footnotes, because that's where they tell the truth. == My {teacher|professor} advised us to read the footnotes, because that's where they tell {the truth|you the truth}.
 
 ~words
 beg | verb | to ask with strong emotion | implorar | I'm {begging} you. | beggar; I beg your pardon
@@ -284,7 +284,7 @@ How long you are waiting? => How long have you been waiting? :: Have you been.
 {Who does} she {think} she is? | Quem ela pensa que é?
 {What are} you so afraid {of}? | Do que você tem tanto medo?
 {Didn't} I {tell} you it was hot? | Eu não te disse que estava quente?
-{Who pays} when a bank fails, and {who did} the bank {pay} the year before? | Quem paga quando um banco quebra, e a quem o banco pagou no ano anterior?
+{Who pays} when a bank fails, and {who did} the bank {pay} the year before? | Quem paga quando um banco quebra, e a quem o banco pagou no ano anterior? == Who pays when a bank {fails|goes under|goes bankrupt|collapses}, and who did the bank pay the {previous year|year before}?
 
 ~words
 broadcast | noun | a program on radio or television | transmissão | It's a live {broadcast}. | broadcast (verb, sem -ed)
@@ -401,9 +401,9 @@ Same in both. Polite American questions love this: "Could you tell me where the 
 
 ~say
 {Do you have any idea} how late {it is}? | Você tem ideia de como é tarde? == Do you {know|realize} how late it is?
-I {wonder} who {they are}. | Fico me perguntando quem eles são. == {I keep|I'm} wondering who they are.
+I {wonder} who {they are}. | Fico me perguntando quem eles são. == {I keep|I'm} wondering who they are. == {I keep|I'm} asking myself who they are.
 Nobody knows what {she does} all day. | Ninguém sabe o que ela faz o dia todo.
-He {asked} me {if|whether} I{'d ever been} in love, and I {asked} him {if|whether} he {wanted} fries. | Ele me perguntou se eu já tinha me apaixonado, e eu perguntei se ele queria batata frita.
+He {asked} me {if|whether} I{'d ever been} in love, and I {asked} him {if|whether} he {wanted} fries. | Ele me perguntou se eu já tinha me apaixonado, e eu perguntei se ele queria batata frita. == He asked me {if|whether} {I'd|I had} ever {been|fallen} in love, and I asked him {if|whether} he wanted {fries|french fries|some fries}.
 {Can you tell me|Could you tell me} why there{'s} a goat in the elevator? | Pode me dizer por que há um bode no elevador?
 Investors always ask how much they{'ll make}, and never {whether|if} they {can|~'ll be able to} sleep. | Investidores sempre perguntam quanto vão ganhar, e nunca se vão conseguir dormir. == Investors always ask how much they'll {make|earn}, and never {whether|if} they'll be able to sleep.
 
@@ -523,8 +523,8 @@ I think that yes. => I think so. :: Acho que sim: I think so.
 "I love you." "{So does} my dentist." | "Eu te amo." "Meu dentista também." == "I love you." "My dentist does too."
 You don't believe me, {do} you? Nobody {does}. | Você não acredita em mim, acredita? Ninguém acredita.
 I {hope not}, but I {think so}. | Espero que não, mas acho que sim.
-He can't cook. {Neither can|~Nor can} I. We eat a lot of apples. | Ele não sabe cozinhar. Nem eu. Comemos muita maçã. == He {can't|doesn't know how to} cook. {Me neither|Neither do I|I can't either}. We eat a lot of apples.
-"I've never told anyone this." "{Haven't} you?" | "Nunca contei isso a ninguém." "Não contou?"
+He can't cook. {Neither can|~Nor can} I. We eat a lot of apples. | Ele não sabe cozinhar. Nem eu. Comemos muita maçã. == He {can't|doesn't know how to} cook. {Me neither|Neither do I|I can't either}. We eat a lot of apples. == He {can't|doesn't know how to} cook. {Neither can I|Neither do I|Me neither|I can't either}. We ate a lot of apples.
+"I've never told anyone this." "{Haven't} you?" | "Nunca contei isso a ninguém." "Não contou?" == "I've never told anyone {this|that}." "{Haven't you|You haven't}?" == "I never told anyone {this|that}." "{Didn't you|You didn't}?"
 "Will rates go up?" "I{'m afraid so}." "{So is} everybody. That's why they will." | "Os juros vão subir?" "Receio que sim." "Todo mundo receia. É por isso que vão."
 
 ~words
@@ -651,7 +651,7 @@ That {was} close, {wasn't it}? | Essa foi por pouco, não foi? == That was {clos
 You {didn't} tell her, {did you}? | Você não contou para ela, contou? == You haven't told her, have you?
 We{'ve} met before, {haven't we}? | A gente já se conhece, não é? == We already know each other, {don't we|right|huh}? == We've met before, {right|huh}?
 Nobody {saw} us, {did they}? | Ninguém nos viu, viu?
-If everyone at the bank {knew}, then it {wasn't} really a secret, {was it}? | Se todo mundo no banco sabia, então não era bem um segredo, era?
+If everyone at the bank {knew}, then it {wasn't} really a secret, {was it}? | Se todo mundo no banco sabia, então não era bem um segredo, era? == If everyone at the bank knew, then it wasn't {exactly|quite} a secret, was it?
 
 ~words
 close call | idiom | a dangerous thing that almost happened | foi por pouco | That was a {close call}. | também: That was close!

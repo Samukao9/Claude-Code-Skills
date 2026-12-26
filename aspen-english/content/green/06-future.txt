@@ -32,7 +32,7 @@ Same in both. Americans say "on the weekend" or "this weekend"; British speakers
 
 ~say
 What {are you doing} on Saturday? | O que você vai fazer no sábado?
-{I'm seeing} the dentist at three, so {I'm leaving} early. | Vou ao dentista às três, então vou sair cedo.
+{I'm seeing} the dentist at three, so {I'm leaving} early. | Vou ao dentista às três, então vou sair cedo. == {I'm going to|I'm seeing} {the dentist|the dentist's} at three, so {I'm leaving|I'm going to leave|I'll leave|I'll be leaving} early. == I have a {dentist|dentist's} appointment at three, so {I'm leaving|I'm going to leave|I'll leave} early.
 My parents {are coming} in March. | Meus pais vêm em março.
 {We're not having} a party. {We're having} "a few people over". | Não vamos dar uma festa. Vamos "receber umas pessoas".
 What time {does} your flight {land}? | A que horas o seu voo pousa?
@@ -261,10 +261,10 @@ Will you coming to the party? => Will you come to the party? | Are you coming to
 ~say
 You{'ll} love her. She's just like you. | Você vai adorar ela. Ela é igualzinha a você.
 {Will} it hurt? | Vai doer?
-I {won't} tell anyone, I promise. | Não vou contar para ninguém, prometo.
+I {won't} tell anyone, I promise. | Não vou contar para ninguém, prometo. == I'm not telling anyone, I promise.
 There {will probably be|'ll probably be|~is probably going to be} a line, so bring a book. | Provavelmente vai ter fila, então traga um livro.
 In ten years, nobody {will} remember this. | Daqui a dez anos, ninguém vai se lembrar disso.
-Robots {will} do our jobs, but who {will} buy the things they make? | Os robôs vão fazer o nosso trabalho, mas quem vai comprar as coisas que eles fazem?
+Robots {will} do our jobs, but who {will} buy the things they make? | Os robôs vão fazer o nosso trabalho, mas quem vai comprar as coisas que eles fazem? == Robots will do our {jobs|job|work}, but who will buy the {things|stuff} they make?
 
 ~words
 probably | adverb | almost sure | provavelmente | She'll {probably} be late. | fica depois de will e antes de won't: She'll probably come; she probably won't come
@@ -378,11 +378,11 @@ For offers, British speakers often say "Shall I open it?" Americans say "Do you 
 
 ~say
 {I'll get} it! | Deixa que eu atendo!
-{I'll have} the same as her, please. | Vou querer o mesmo que ela, por favor.
+{I'll have} the same as her, please. | Vou querer o mesmo que ela, por favor. == I'll have {the same thing as her|the same as she's having|what she's having}, please.
 Go home. {We'll finish} this. | Vai para casa. A gente termina isto.
-The zipper {won't close}. | O zíper não fecha.
-{I'll pay} you back on Friday, I promise. | Eu te pago na sexta, prometo.
-The bank {won't lend} them any more money, so somebody else {will have} to. | O banco não vai mais emprestar dinheiro para eles, então outra pessoa vai ter que emprestar.
+The zipper {won't close}. | O zíper não fecha. == The zipper {doesn't close|won't zip|won't zip up|doesn't want to close}. == The zipper isn't closing.
+{I'll pay} you back on Friday, I promise. | Eu te pago na sexta, prometo. == I'll pay you {on Friday|Friday|back Friday}, I promise.
+The bank {won't lend} them any more money, so somebody else {will have} to. | O banco não vai mais emprestar dinheiro para eles, então outra pessoa vai ter que emprestar. == The bank {won't lend them money anymore|won't lend money to them anymore|won't lend them any more money|will no longer lend them money|will no longer lend money to them}, so somebody else will have to {lend it|lend it to them|do it}.
 
 ~words
 carry | verb | to hold something and take it somewhere | carregar | I'll {carry} your skis. | carry on = continuar; carry-on (noun) = mala de mão
@@ -438,7 +438,7 @@ What will you never do again? Tell the story.
 
 ~test
 ? "These boxes are heavy." "Wait, I __ you." :: 'll help | help | 'm helping
-? [Diga em inglês] A janela não quer fechar. => The window won't close. | The window won't shut.
+? [Diga em inglês] A janela não quer fechar. => The window won't close. | The window won't shut. | The window doesn't want to {close|shut}.
 ? [Corrija] Don't worry, I don't tell her. => Don't worry, I won't tell her. | Don't worry, I'm not going to tell her.
 ? "What would you like?" "I {will have|'ll have} the chicken, please." (have)
 open: You and three friends are planning a trip at the last minute. Everyone has a problem. Offer, promise and decide until everything is solved.
@@ -496,7 +496,7 @@ Same in both. "May" for permission ("May I sit here?") is polite everywhere and 
 I {might|may|could} be wrong. | Posso estar errado.
 We {might not|may not} have enough boots. | Talvez a gente não tenha botas suficientes.
 Don't touch that. It {might|may|could} be hot. | Não toque nisso. Pode estar quente.
-I {might|may} go to grad school, or I {might|may} open a food truck. | Talvez eu faça uma pós, ou talvez abra um food truck.
+I {might|may} go to grad school, or I {might|may} open a food truck. | Talvez eu faça uma pós, ou talvez abra um food truck. == Maybe I'll go to grad school, or maybe {I'll open|open} a food truck.
 Call her. She {might|may|could} say yes. | Liga para ela. Ela pode dizer sim.
 The Fed {may|might|could} cut rates in June, but it {might not|may not} help. | O Fed pode cortar os juros em junho, mas talvez não ajude.
 

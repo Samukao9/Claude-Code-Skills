@@ -143,9 +143,9 @@ Will have a test on Monday. => There will be a test on Monday. | There's going t
 Same in both. News in the US often begins with "There's been...": "There's been a shooting", "There's been a change of plans".
 
 ~say
-{There was} a line around the block. | Tinha uma fila que dava a volta no quarteirão.
-{There were} only two eggs left. | Só tinham sobrado dois ovos.
-{There's been|~There was} a change of plans. | Houve uma mudança de planos.
+{There was} a line around the block. | Tinha uma fila que dava a volta no quarteirão. == There was a line {going|running|wrapping|wrapped|that went|that ran|that wrapped} around the block.
+{There were} only two eggs left. | Só tinham sobrado dois ovos. == Only two eggs {were left|remained}.
+{There's been|~There was} a change of plans. | Houve uma mudança de planos. == {There's been|There was} a change in plans.
 {Will there be|~Is there going to be} food at this thing? | Vai ter comida nesse negócio?
 {There used to be|~There was} a river where that parking lot is. | Antes havia um rio onde fica aquele estacionamento.
 {There has never been} a year without a crisis, and {there will always be} people selling umbrellas. | Nunca houve um ano sem crise, e sempre vai haver gente vendendo guarda-chuva.
@@ -259,12 +259,12 @@ Are two hours to Chicago. => It's two hours to Chicago. | It is two hours to Chi
 Americans use miles and Fahrenheit: thirty-two degrees is freezing, seventy is a nice day. Your book uses kilometers and Celsius.
 
 ~say
-{It's} ten below, and {it's} only October. | Está dez abaixo de zero, e é só outubro.
+{It's} ten below, and {it's} only October. | Está dez abaixo de zero, e é só outubro. == It's ten {below zero|degrees below zero}, and it's only October.
 {Is it} always like this? | É sempre assim?
 {It} never {snows} in Recife. | Nunca neva em Recife.
 {It's} been a long day. | Foi um dia longo.
 {It's} not easy {to} make friends in a new country. | Não é fácil fazer amigos num país novo.
-{It's} hard {to} save money when {it's} this expensive {to} live. | É difícil economizar quando viver custa tão caro.
+{It's} hard {to} save money when {it's} this expensive {to} live. | É difícil economizar quando viver custa tão caro. == It's hard to {save|save money} when {it's so expensive to live|it's this expensive to live|living is so expensive|living is this expensive|living costs so much|it costs so much to live|life is so expensive}.
 
 ~words
 freezing | adjective | very, very cold | congelante | It's {freezing} in here! | freeze, froze, frozen; frozen food
@@ -290,7 +290,7 @@ Stranger: It's Wisconsin. It's thirty degrees. That's summer for my brother.
 At first I thought Americans talked about the weather because they had nothing to say. It's cold, it's windy, it's going to snow. Then it snowed for three days, and I understood. It's dangerous to drive. It's impossible to find bread. It's four in the afternoon and it's dark, and it's nice to hear a neighbor's voice say, "Some weather, huh?" It isn't small talk. It's a way of saying: I see you, you're cold, me too, and it's good that you're here.
 ? What did the writer think at first? :: that weather talk was empty | that Americans loved snow | that it was a joke
 ? What does weather talk really mean, according to the writer? :: We are in this together. | The bread is finished. | Please go home.
-? [Diga em inglês] É bom ouvir a sua voz. => It's nice to hear your voice. | It's good to hear your voice. | It's great to hear your voice.
+? [Diga em inglês] É bom ouvir a sua voz. => It's nice to hear your voice. | It's good to hear your voice. | It's great to hear your voice. | {Good|Nice|Great} to hear your voice.
 
 ~sound
 use: ship-sheep, linking

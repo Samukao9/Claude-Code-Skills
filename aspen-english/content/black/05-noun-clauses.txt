@@ -46,7 +46,7 @@ You're from Porto, isn't it? => You're from Porto, aren't you? :: "Né?" vira a 
 
 ~say
 Nobody remembers {who invited} him, and he's been here since May. | Ninguém se lembra de quem o convidou, e ele está aqui desde maio.
-{What she whispered} to the horse is still a secret. | O que ela sussurrou ao cavalo continua sendo segredo. == What she whispered to the horse {remains|continues to be} a secret.
+{What she whispered} to the horse is still a secret. | O que ela sussurrou ao cavalo continua sendo segredo. == What she whispered to the horse {remains|continues to be} a secret. == What she whispered to the horse {is still|remains} secret.
 Could you tell me {whether this bus goes|if this bus goes} to the sea, or {whether it only looks|if it only looks} at it? | Você poderia me dizer se este ônibus vai até o mar ou se só olha para ele?
 You wouldn't happen to know {how to get} blood out of a flag, {would you}? | Você por acaso não sabe como tirar sangue de uma bandeira, sabe? == You wouldn't happen to know how to {remove blood from|get blood off|take blood out of} a flag, would you? == You don't happen to know how to {get blood out of|remove blood from|get blood off|take blood out of} a flag, do you?
 {Isn't} that your wife on the roof? | Aquela no telhado não é a sua mulher? == Isn't that woman on the roof your wife?
@@ -183,7 +183,7 @@ He {said that|~said|~told me that|~told me} he {loved} me, and he {told|~ordered
 She {asked me whether I had seen|asked me if I had seen|~asked whether I had seen|~asked if I had seen} her other face. | Ela me perguntou se eu tinha visto a outra cara dela.
 The sign {says that} the sign {is} wrong. | A placa diz que a placa está errada.
 They {told us not to look} down, so we did. | Eles nos disseram para não olhar para baixo, então olhamos. == They told us not to look down, so we looked.
-"Then," {she said|~said she|~she asked}, "why are you wearing his shoes?" | "Então", disse ela, "por que você está usando os sapatos dele?"
+"Then," {she said|~said she|~she asked}, "why are you wearing his shoes?" | "Então", disse ela, "por que você está usando os sapatos dele?" == "So," {she said|she asked}, "why are you wearing his shoes?"
 The bank {denied that} it {was} in trouble and {asked} everybody {to stay} calm. | O banco negou que estivesse em apuros e pediu a todos que ficassem calmos. == The bank denied {being|that it was} in trouble and asked everybody to {stay|remain|keep} calm.
 
 ~words
@@ -310,7 +310,7 @@ It's vital {that the letter not reach|~that the letter doesn't reach} my wife be
 {Whoever} stole my umbrella, I hope that you're very happy and very wet. | Quem quer que tenha roubado o meu guarda-chuva, espero que esteja muito feliz e muito molhado. == Whoever stole my umbrella, I hope {they're|he's|you're} very happy and very wet.
 {Wherever|~Everywhere} I go, somebody {suggests that I sit|suggests I sit|~suggests that I should sit} down. | Aonde quer que eu vá, alguém sugere que eu me sente.
 {However|~No matter how} small the kitchen is, the whole party ends up in it. | Por menor que seja a cozinha, a festa inteira acaba nela. == {However|No matter how} small the kitchen is, the whole party ends up {in it|there}.
-The lender {demanded that the company sell|demanded the company sell} the building, {whatever|~no matter} the price. | O credor exigiu que a empresa vendesse o prédio, qualquer que fosse o preço. == The {lender|creditor} demanded that the company sell the building, {whatever the price|whatever the price was|no matter the price|no matter what the price was}.
+The lender {demanded that the company sell|demanded the company sell} the building, {whatever|~no matter} the price. | O credor exigiu que a empresa vendesse o prédio, qualquer que fosse o preço. == The {lender|creditor} demanded that the company sell the building, {whatever the price|whatever the price was|no matter the price|no matter what the price was}. == The {lender|creditor} demanded that the company sell the building, regardless of the price.
 
 ~words
 stipulate | verb | to say in a contract that something must be done | estipular | The contract {stipulates} that they meet on Thursdays. | stipulation

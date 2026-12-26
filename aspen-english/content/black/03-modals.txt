@@ -38,7 +38,7 @@ I must to leave early yesterday. => I had to leave early yesterday. :: Passado d
 {Would you mind holding|~Do you mind holding} this snake for a moment? | Você se incomodaria de segurar esta cobra um instante? == Would you mind holding this snake for a {second|minute}?
 You {don't have to love|don't need to love} me, but you {must not feed|can't feed} me fish. | Você não precisa me amar, mas não pode me dar peixe. == You don't have to love me, but you {can't|must not} give me fish.
 We{'d better leave|'d better go} before he starts to sing. | É melhor a gente ir embora antes que ele comece a cantar. == We {had better leave|had better go|should leave|should go} before he {starts singing|starts to sing}.
-I {should have kept} the horse and {sold} the hat. | Eu devia ter ficado com o cavalo e vendido o chapéu.
+I {should have kept} the horse and {sold} the hat. | Eu devia ter ficado com o cavalo e vendido o chapéu. == I should have stayed with the horse and sold the hat.
 {I was wondering if|~I wonder if|~I wanted to know if} you {could|~would|~can} lend me your brother. | Eu queria saber se você poderia me emprestar o seu irmão. == I'd like to know if you could lend me your brother.
 Banks {must keep|have to keep} records, but nobody {has to read|needs to read} them. | Os bancos têm que guardar registros, mas ninguém é obrigado a lê-los. == Banks {must|have to} keep records, but nobody is {obliged|forced|required} to read them.
 
@@ -169,7 +169,7 @@ How about we to split the cake? => How about splitting the cake? | How about we 
 ~say
 You{'re not supposed to laugh} at your own funeral. | Não é para você rir no seu próprio enterro. == You {aren't supposed to|shouldn't} laugh at your own funeral.
 This {was supposed to be|was meant to be} a small wedding, and there are three buses outside. | Era para ser um casamento pequeno, e há três ônibus lá fora. == It {was supposed to be|was meant to be} a small wedding, and there are three buses {outside|out there}.
-We {could sell} the car, or we {could learn} to push it. | A gente poderia vender o carro, ou poderia aprender a empurrá-lo. == We could sell the car, or {we could learn|learn} {to push|how to push} it.
+We {could sell} the car, or we {could learn} to push it. | A gente poderia vender o carro, ou poderia aprender a empurrá-lo. == We could sell the car, or {we could learn|learn} {to push|how to push} it. == We could either sell the car or learn {to|how to} push it.
 {Why don't we pretend} that we've never met? | Por que a gente não finge que nunca se viu? == Why don't we pretend that we {never met|have never seen each other|never saw each other}?
 Cats {are supposed to be|~are said to be} proud, but ours apologizes. | Dizem que os gatos são orgulhosos, mas o nosso pede desculpas. == {They|People} say that cats are proud, but ours {apologizes|says sorry}.
 The merger {was supposed to save|was meant to save} money, and so far it's {cost} three dinners. | A fusão era para economizar dinheiro, e até agora custou três jantares. == The merger was supposed to save money, and {so far|until now|up to now} it {cost|has cost} three dinners.
@@ -295,11 +295,11 @@ She must have forgot. => She must have forgotten. | She must've forgotten. :: Mu
 
 ~say
 You {must be|~have to be|~have got to be} the famous uncle. | Você deve ser o famoso tio.
-They {might have eaten|may have eaten|could have eaten} it, or it {might have walked|may have walked|could have walked} away. | Talvez eles o tenham comido, ou talvez ele tenha saído andando. == Maybe they {ate|have eaten} it, or maybe it {walked|has walked} away.
+They {might have eaten|may have eaten|could have eaten} it, or it {might have walked|may have walked|could have walked} away. | Talvez eles o tenham comido, ou talvez ele tenha saído andando. == Maybe they {ate|have eaten} it, or maybe it {walked|has walked} away. == They {might|may|could} have eaten him, or he {might|may|could} have walked {away|off}. == Maybe they {ate|have eaten} him, or maybe he {walked|has walked} {away|off}.
 That {can't be|couldn't be} the moon. The moon's over there. | Aquilo não pode ser a lua. A lua está ali. == That can't be the moon. The moon's {there|right there}.
 He {must have loved} her very much to learn the trombone. | Ele deve tê-la amado muito para aprender trombone. == He must have loved her {very much|a lot|so much} to {learn|have learned} {the trombone|to play the trombone}.
 The answer {should be|must be|ought to be|~is probably} on the last page. It {could be|might be|may be} on the ceiling. | A resposta deve estar na última página. Pode estar no teto.
-Somebody {must have known} that the bank {couldn't pay|~wasn't able to pay}. | Alguém devia saber que o banco não tinha como pagar. == Somebody must have known that the bank had no way {to pay|of paying}.
+Somebody {must have known} that the bank {couldn't pay|~wasn't able to pay}. | Alguém devia saber que o banco não tinha como pagar. == Somebody must have known that the bank had no way {to pay|of paying}. == Somebody should have known that the bank {couldn't pay|had no way to pay}.
 
 ~words
 plausible | adjective | that could easily be true | plausível | It's a {plausible} story. | contrário: implausible

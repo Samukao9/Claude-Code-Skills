@@ -36,11 +36,11 @@ The people here is very nice. => The people here are very nice. :: "People" é p
 
 ~say
 {I'm} new here, but {I'm} ready. | Sou novo aqui, mas estou pronto.
-My hands {are} cold, but {I'm not} tired. | Minhas mãos estão geladas, mas não estou cansado.
+My hands {are} cold, but {I'm not} tired. | Minhas mãos estão geladas, mas não estou cansado. == My hands are {freezing|frozen|ice cold}, but I'm not tired.
 Walt {isn't} angry. {He's} just loud. | O Walt não está bravo. Ele só fala alto.
 {It's} seven in the morning, and the shop {is} already full. | São sete da manhã, e a loja já está cheia.
 These boots {are} too small, and that helmet {is} too big. | Estas botas estão pequenas demais, e aquele capacete está grande demais.
-{I'm not} afraid of the work. {I'm} afraid of the phone. | Não tenho medo do trabalho. Tenho medo do telefone.
+{I'm not} afraid of the work. {I'm} afraid of the phone. | Não tenho medo do trabalho. Tenho medo do telefone. == I'm not afraid of {work|the job}. I'm afraid of the phone.
 The good news {is} that the slopes {are} open. The bad news {is} that the gloves {are} gone. | A boa notícia é que as pistas estão abertas. A má notícia é que as luvas acabaram.
 
 ~words
@@ -154,10 +154,10 @@ Americans often ask "How are you doing?" or "How's it going?" as a simple hello.
 {Are you} okay? Your hands {are} red. | Você está bem? Suas mãos estão vermelhas.
 {Where are} the small helmets? | Onde estão os capacetes pequenos?
 {Is it} your first time here? | É a sua primeira vez aqui?
-{How much is} a locker for the day? | Quanto custa um armário por dia?
-{Who's} that guy with the yellow skis? | Quem é aquele cara com os esquis amarelos?
+{How much is} a locker for the day? | Quanto custa um armário por dia? == How much {does a locker cost|is a locker} {a day|per day|for a day|for the day}?
+{Who's} that guy with the yellow skis? | Quem é aquele cara com os esquis amarelos? == Who's the guy with the yellow skis?
 {Why are} the lights off? {Is} everything okay? | Por que as luzes estão apagadas? Está tudo bem?
-{What's} the problem? {Are} the boots too tight, or {are} they just new? | Qual é o problema? As botas estão apertadas demais ou só são novas?
+{What's} the problem? {Are} the boots too tight, or {are} they just new? | Qual é o problema? As botas estão apertadas demais ou só são novas? == What's the problem? Are the boots too tight, or {just|only} new?
 
 ~words
 seat | noun | a place where you can sit | assento, lugar | Is this {seat} free? | have a seat = sente-se; take a seat; window seat
@@ -269,13 +269,13 @@ He's siting on the floor. => He's sitting on the floor. :: Sit dobra o T: sittin
 Same form in both. In fast American speech, -ing often loses the G: "What are you doin'?"
 
 ~say
-Tyler {is fixing} a snowboard. | O Tyler está consertando uma prancha.
+Tyler {is fixing} a snowboard. | O Tyler está consertando uma prancha. == Tyler is fixing a board.
 Wait, the phone {is ringing}. | Espera, o telefone está tocando.
 {I'm not watching} this. You can change it. | Não estou assistindo a isto. Pode trocar.
-Two kids {are crying}, and nobody {is helping} them. | Duas crianças estão chorando, e ninguém está ajudando.
+Two kids {are crying}, and nobody {is helping} them. | Duas crianças estão chorando, e ninguém está ajudando. == Two kids are crying, and nobody is {helping|helping out}.
 It {isn't snowing} anymore, but the wind {is getting} worse. | Não está mais nevando, mas o vento está piorando.
 {I'm looking} for a quiet place because Dev {is playing} the drums. | Estou procurando um lugar tranquilo porque o Dev está tocando bateria.
-The company {is losing} money this year, so they {are closing} two offices. | A empresa está perdendo dinheiro este ano, então está fechando dois escritórios.
+The company {is losing} money this year, so they {are closing} two offices. | A empresa está perdendo dinheiro este ano, então está fechando dois escritórios. == The company is losing money this year, so {it's|they're} {closing|closing down|shutting down} two offices.
 
 ~words
 lie | verb | to be flat on a bed or on the floor | deitar, estar deitado | A boy is {lying} on the floor of the shop. | lie down; lie também é mentir: He's lying!

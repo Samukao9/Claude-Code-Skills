@@ -34,7 +34,7 @@ On the phone Americans ask "Who is this?" The British ask "Who's that?" Both wan
 Who's {that}? | Quem é aquele?
 {These} are the good old days. | Estes são os bons e velhos tempos.
 {That's} not what I said. | Não foi isso que eu disse.
-Is {this} seat taken? | Este lugar está ocupado?
+Is {this} seat taken? | Este lugar está ocupado? == Is this {spot|place} taken? == Is {anyone|someone} sitting here? == Is this seat occupied?
 {These} prices are high, but {those} salaries are higher. | Estes preços são altos, mas aqueles salários são maiores.
 
 ~words
@@ -151,8 +151,8 @@ Same in both. Americans say "this one here" and "that one there" when they point
 Not that {one}. The other {one}. | Esse não. O outro.
 Do you have a bigger {one}? | Você tem um maior?
 The {ones} on the top shelf are for tall people. | Os da prateleira de cima são para gente alta.
-I had an idea, but it wasn't a good {one}. | Tive uma ideia, mas não era boa.
-There are safe investments and exciting {ones}, and people confuse the two. | Há investimentos seguros e investimentos emocionantes, e as pessoas confundem os dois.
+I had an idea, but it wasn't a good {one}. | Tive uma ideia, mas não era boa. == I had an idea, but it wasn't {good|a good idea}.
+There are safe investments and exciting {ones}, and people confuse the two. | Há investimentos seguros e investimentos emocionantes, e as pessoas confundem os dois. == There are safe investments and exciting investments, and people confuse {the two|them|both of them}.
 
 ~words
 wool | noun | warm material from sheep | lã | Do you have a {wool} one? | rima com full; a wool hat
@@ -264,8 +264,8 @@ Same in both. In casual speech you'll hear "Got any gum?" for "Have you got any 
 
 ~say
 Do you have {any} idea what time it is? | Você tem alguma ideia de que horas são?
-I need {some|a little} sleep. | Preciso dormir um pouco.
-Can I have {some|a little} of that? | Posso pegar um pouco disso?
+I need {some|a little} sleep. | Preciso dormir um pouco. == I need to {sleep a little|sleep a bit|get some sleep|get a little sleep}.
+Can I have {some|a little} of that? | Posso pegar um pouco disso? == {Can|Could|May} I {have|get|take|grab} {some|a little|a bit} of {that|this}?
 We didn't have {any} problems at {any} point. | Não tivemos nenhum problema em nenhum momento.
 {Any} fool can criticize. {Some} fools do it for money. | Qualquer tolo consegue criticar. Alguns fazem isso por dinheiro.
 If you have {any} savings, put {some|a little} away for bad years. | Se você tem alguma economia, guarde um pouco para os anos ruins.
@@ -381,12 +381,12 @@ I have none money. => I have no money. | I don't have any money. :: Antes de sub
 Same in both. You'll hear double negatives in songs and in some dialects ("I ain't got no money"). It's real English, but not for an interview.
 
 ~say
-There's {no} place like home. | Não há lugar como a nossa casa.
-{None} of my friends believe me. | Nenhum dos meus amigos acredita em mim.
-We had {no} idea you were coming. | Não fazíamos ideia de que você vinha.
+There's {no} place like home. | Não há lugar como a nossa casa. == There's no place like our {home|house|own home}.
+{None} of my friends believe me. | Nenhum dos meus amigos acredita em mim. == None of my friends {believe|believes} in me.
+We had {no} idea you were coming. | Não fazíamos ideia de que você vinha. == We had no idea you {would come|were going to come}.
 I looked for a reason and found {none}. | Procurei um motivo e não encontrei nenhum.
-It's {none} of your business. | Não é da sua conta.
-With {no} trust, there is {no} market. | Sem confiança, não há mercado.
+It's {none} of your business. | Não é da sua conta. == {It's|That's} none of your {business|concern}.
+With {no} trust, there is {no} market. | Sem confiança, não há mercado. == {Without|With no} {trust|confidence}, {there's no market|there isn't a market}.
 
 ~words
 heat | noun | when something is hot; what warms a house | calor; aquecimento | There's no {heat} upstairs. | heater = aquecedor; heat up = esquentar
@@ -501,7 +501,7 @@ There's {nothing} to eat in this house. | Não tem nada para comer nesta casa.
 Don't tell {anybody}. | Não conte para ninguém.
 I have {nothing} against him. I have {nothing} for him either. | Não tenho nada contra ele. Também não tenho nada a favor.
 {Nobody} said {anything}, and that said everything. | Ninguém disse nada, e isso disse tudo.
-{Nobody} saw the crisis coming, they say, but {nobody} was asked either. | Ninguém viu a crise chegando, dizem, mas também ninguém foi consultado.
+{Nobody} saw the crisis coming, they say, but {nobody} was asked either. | Ninguém viu a crise chegando, dizem, mas também ninguém foi consultado. == Nobody saw the crisis coming, they say, but nobody was consulted either.
 
 ~words
 strange | adjective | unusual, not normal | estranho | There's a {strange} smell in here. | a stranger = um desconhecido; weird é mais informal
@@ -614,12 +614,12 @@ Someone have called you. => Someone has called you. | Someone called you. :: Sin
 Americans often say "someplace" and "anyplace" for "somewhere" and "anywhere" in casual speech.
 
 ~say
-Is there {anybody} home? | Tem alguém em casa?
-Say {something} nice or say {nothing}. | Diga algo gentil ou não diga nada.
+Is there {anybody} home? | Tem alguém em casa? == {Is there anyone|Is anyone} {home|at home}?
+Say {something} nice or say {nothing}. | Diga algo gentil ou não diga nada. == Say something {nice|kind} or {don't say anything|say nothing}.
 There's {nowhere} to hide. | Não há onde se esconder.
-Can I get you {anything|something} else? | Posso trazer mais alguma coisa?
+Can I get you {anything|something} else? | Posso trazer mais alguma coisa? == {Can|Could|May} I {bring|get} you {anything else|something else}?
 {Somebody} has to say {something} about the smell. | Alguém tem que dizer alguma coisa sobre o cheiro.
-Money always goes {somewhere}. Your job is to find out where. | O dinheiro sempre vai para algum lugar. Seu trabalho é descobrir para onde.
+Money always goes {somewhere}. Your job is to find out where. | O dinheiro sempre vai para algum lugar. Seu trabalho é descobrir para onde. == Money always goes somewhere. Your job is to {find out|figure out|discover} where.
 
 ~words
 smell | noun | what your nose notices | cheiro | There's something strange about that {smell}. | smell (verb): It smells good
@@ -734,10 +734,10 @@ Same in both. Careful with spelling: "every day" (two words) says how often; "ev
 ~say
 {Every} child is an artist. | Toda criança é um artista.
 It rained {all|the whole} night. | Choveu a noite toda.
-{Everything} is fine. Stop asking. | Está tudo bem. Pare de perguntar.
+{Everything} is fine. Stop asking. | Está tudo bem. Pare de perguntar. == {Everything's okay|Everything is all right|It's all right|It's okay|It's fine}. Stop asking.
 I call my mother {every} other day. | Ligo para a minha mãe dia sim, dia não.
 {Everybody} wants to change the world. {Nobody} wants to change the toilet paper. | Todo mundo quer mudar o mundo. Ninguém quer trocar o papel higiênico.
-{Every} boom ends, and {every|each} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende.
+{Every} boom ends, and {every|each} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende. == Every {boom|period of euphoria} ends, and {every time everybody is surprised|every time everybody gets surprised|everybody is surprised every time|everybody gets surprised every time}.
 
 ~words
 everyday | adjective | normal, not special | do dia a dia | These are my {everyday} shoes. | não confundir com every day
@@ -793,7 +793,7 @@ What did you do all day last Sunday? What do you do every Sunday?
 
 ~test
 ? There's food for __. :: everybody | every people | every
-? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I was on the phone the whole morning. | I spent all morning on the phone. | I spent the whole morning on the phone.
+? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I was on the phone the whole morning. | I spent all morning on the phone. | I spent the whole morning on the phone. | I've been on the phone {all morning|the whole morning}.
 ? [Corrija] Every students have a card, and all the card have a number. => Every student has a card, and all the cards have a number. | Every student has a card, and every card has a number. | Every student has a card, and each card has a number. | All the students have a card, and all the cards have a number. | All students have a card, and all the cards have a number.
 ? Every seat {was} taken. (be, past)
 open: Describe your generation: what does everybody have, what does everybody want, what do they do every day and what makes every one of them different?
@@ -848,11 +848,11 @@ The most of them are students. => Most of them are students. :: Most sem the.
 Same in both. "All the" and "all of the" are both fine: "all the people", "all of the people".
 
 ~say
-{All of|All} my socks have holes. | Todas as minhas meias têm furos.
-{Most} accidents happen at home. | A maioria dos acidentes acontece em casa.
+{All of|All} my socks have holes. | Todas as minhas meias têm furos. == All my socks have holes in them.
+{Most} accidents happen at home. | A maioria dos acidentes acontece em casa. == Most accidents take place at home.
 {None of} this is your fault. | Nada disso é culpa sua.
-{Some of} them were laughing, and {some of} them were crying. | Alguns deles estavam rindo, e outros chorando.
-Have you eaten {all of} it? | Você comeu tudo?
+{Some of} them were laughing, and {some of} them were crying. | Alguns deles estavam rindo, e outros chorando. == Some of them were laughing, and {others were crying|others crying|some were crying|some crying}.
+Have you eaten {all of} it? | Você comeu tudo? == {Did you eat|Have you eaten} {it all|everything|all of it|the whole thing}?
 {Most of} the money belongs to {some of|a few of} the people. | A maior parte do dinheiro pertence a algumas das pessoas.
 
 ~words
@@ -964,10 +964,10 @@ Same in both. "Either way" (in both cases) is very common in speech: "Either way
 
 ~say
 {Both|Both of} my grandmothers are called Maria. | Minhas duas avós se chamam Maria.
-{Neither} answer is correct. | Nenhuma das duas respostas está certa.
-You can park on {either} side. | Pode estacionar de qualquer lado.
-We {both} know that isn't true. | Nós dois sabemos que isso não é verdade.
-I asked two doctors, and {neither of} them agreed with the other. | Perguntei a dois médicos, e nenhum concordou com o outro.
+{Neither} answer is correct. | Nenhuma das duas respostas está certa. == {Neither of the answers|Neither of the two answers} is {correct|right}.
+You can park on {either} side. | Pode estacionar de qualquer lado. == You can park on any side.
+We {both} know that isn't true. | Nós dois sabemos que isso não é verdade. == We both know {it isn't|this isn't|that that isn't|that this isn't} true.
+I asked two doctors, and {neither of} them agreed with the other. | Perguntei a dois médicos, e nenhum concordou com o outro. == I asked two doctors, and {neither agreed|neither one agreed|neither of them agreed} with the other.
 In a good deal {both} sides win. In a bad one, {neither} does. | Num bom negócio, os dois lados ganham. Num ruim, nenhum.
 
 ~words
@@ -1082,9 +1082,9 @@ Same in both. "Lots of" is a little more informal than "a lot of". "Plenty of" m
 {How much|What} do I owe you? | Quanto eu te devo?
 There weren't {many|a lot of} people, but there was {a lot of|lots of} noise. | Não havia muita gente, mas havia muito barulho.
 You talk {a lot}, and you don't say {much|a lot}. | Você fala muito e não diz muita coisa.
-{How many} times do I have to tell you? | Quantas vezes eu tenho que te dizer?
-We've been through {a lot|so much} together. | Passamos por muita coisa juntos.
-He earns {a lot}, spends {a lot} and doesn't have {much|a lot} to show for it. | Ele ganha muito, gasta muito e não tem muita coisa para mostrar.
+{How many} times do I have to tell you? | Quantas vezes eu tenho que te dizer? == How often do I have to tell you?
+We've been through {a lot|so much} together. | Passamos por muita coisa juntos. == {We've been|We've gone|We went} through {a lot|so much|a lot of things|many things} together.
+He earns {a lot}, spends {a lot} and doesn't have {much|a lot} to show for it. | Ele ganha muito, gasta muito e não tem muita coisa para mostrar. == He {earns|makes} a lot, {spends|he spends} a lot, and {doesn't|he doesn't} have much to show for it.
 
 ~words
 paycheck | noun | the money you get from work, or the check with it | salário, cheque do salário | My first {paycheck}! | pay stub = contracheque; live paycheck to paycheck = viver no aperto
@@ -1196,10 +1196,10 @@ Same in both. "Quite a few" is a trap: it means "a lot", not "a small number".
 
 ~say
 I'm {a little|a bit} tired, but I'm okay. | Estou um pouco cansado, mas estou bem.
-There are only {a few} seats left. | Restam só alguns lugares.
-{Very few|Hardly any} people know this place. | Pouquíssima gente conhece este lugar.
-Have {a little|some|a bit of} patience. | Tenha um pouco de paciência.
-I've made {quite a few|a lot of|many} mistakes, and I remember {very few|hardly any} of them. | Cometi um bocado de erros e me lembro de pouquíssimos.
+There are only {a few} seats left. | Restam só alguns lugares. == There are only a few {seats|spots|places} left. == Only a few {seats|spots|places} {are left|left|remain}.
+{Very few|Hardly any} people know this place. | Pouquíssima gente conhece este lugar. == Very few people know about this place.
+Have {a little|some|a bit of} patience. | Tenha um pouco de paciência. == Have {a little|a bit of|some} patience. == Be a {little|bit} patient.
+I've made {quite a few|a lot of|many} mistakes, and I remember {very few|hardly any} of them. | Cometi um bocado de erros e me lembro de pouquíssimos. == {I've made|I made} {quite a few|quite a lot of|a lot of|a bunch of} mistakes, and I remember {very few of them|very few}.
 With {a little|some|a bit of} discipline and {a few|some} years, small savings become freedom. | Com um pouco de disciplina e alguns anos, pequenas economias viram liberdade.
 
 ~words

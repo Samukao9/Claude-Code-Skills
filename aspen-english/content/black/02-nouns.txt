@@ -42,10 +42,10 @@ For the British a team, a government or a family can be plural: "The team are ti
 ~say
 {Each|~Each one} of the twins {has} a different idea of who started it. | Cada um dos gêmeos tem uma ideia diferente de quem começou.
 {Forty years} {is|~are} a long time to look for a key. | Quarenta anos é muito tempo para procurar uma chave.
-{Half} of the musicians {were} asleep, and the other half {were|~was} playing. | Metade dos músicos dormia, e a outra metade tocava. == Half of the musicians were sleeping, and the other half were playing.
-{Nobody} in the whole village {knows} how old the bridge {is}. | Ninguém na aldeia inteira sabe a idade da ponte.
-{A number of|~Several|~Many} people {have} asked about the smell. | Várias pessoas perguntaram sobre o cheiro. == {A number of|Several|Many} people asked about the smell.
-{The number of} people out of work {has} fallen, but so {have} wages. | O número de desempregados caiu, mas os salários também. == The number of {people out of work|unemployed people} {has fallen|fell|has dropped|dropped}, but {so have wages|so have salaries|so did wages|so did salaries|wages have too|salaries have too|wages did too|salaries did too}.
+{Half} of the musicians {were} asleep, and the other half {were|~was} playing. | Metade dos músicos dormia, e a outra metade tocava. == Half of the musicians were sleeping, and the other half were playing. == Half of the musicians slept, and the other half played.
+{Nobody} in the whole village {knows} how old the bridge {is}. | Ninguém na aldeia inteira sabe a idade da ponte. == Nobody in the {whole|entire} village knows {the age of the bridge|the bridge's age}.
+{A number of|~Several|~Many} people {have} asked about the smell. | Várias pessoas perguntaram sobre o cheiro. == {A number of|Several|Many} people asked about the smell. == A lot of people {asked|have asked} about the smell.
+{The number of} people out of work {has} fallen, but so {have} wages. | O número de desempregados caiu, mas os salários também. == The number of {people out of work|unemployed people} {has fallen|fell|has dropped|dropped}, but {so have wages|so have salaries|so did wages|so did salaries|wages have too|salaries have too|wages did too|salaries did too}. == The number of {unemployed|unemployed people} {fell|has fallen|dropped}, but wages {fell too|did too|fell as well|did as well}.
 
 ~words
 staff | noun | all the people who work in a place | equipe, quadro de funcionários | The {staff} is very small. | uma pessoa só: a staff member; no singular: the staff is
@@ -177,7 +177,7 @@ Americans leave the apostrophe out of many names: Veterans Day, Harpers Ferry. T
 ~say
 Those are {my parents'} chairs, and this is {my parents'} silence. | Aquelas são as cadeiras dos meus pais, e este é o silêncio dos meus pais.
 It was a {two-suitcase} divorce. | Foi um divórcio de duas malas.
-The {children's} names are written on the {kitchen door}. | Os nomes das crianças estão escritos na porta da cozinha.
+The {children's} names are written on the {kitchen door}. | Os nomes das crianças estão escritos na porta da cozinha. == The names of the children are written on the kitchen door.
 In {a moment's} time you'll hear {a lifetime's} work. | Daqui a um instante vocês vão ouvir o trabalho de uma vida inteira. == In a moment, you'll hear {a lifetime's work|the work of a lifetime}.
 The {Hendersons} sold everything but the {Hendersons'} cat. | Os Henderson venderam tudo, menos o gato dos Henderson. == The Hendersons sold everything {except|except for} the Hendersons' cat.
 It's a {ten-million-dollar} company with a {ten-dollar} chair. | É uma empresa de dez milhões de dólares com uma cadeira de dez dólares.
@@ -309,7 +309,7 @@ In Britain you're "in hospital", and in America "in the hospital". Both go to sc
 {The} moon was up, and {a} moon like that doesn't ask {questions}. | A lua estava no céu, e uma lua assim não faz perguntas. == The moon was in the sky, and a moon like {that|this} doesn't ask questions.
 {Money} can't buy {love}, but {the} money in that drawer bought {a} ring. | Dinheiro não compra amor, mas o dinheiro daquela gaveta comprou um anel. == Money {doesn't|can't} buy love, but the money {in|from} that drawer bought a ring.
 He's not {a} doctor. He's {the} doctor. There's only one. | Ele não é um médico. Ele é o médico. Só tem um.
-{Silence} is one thing, and {the} silence after {a} joke is another. | Silêncio é uma coisa, e o silêncio depois de uma piada é outra.
+{Silence} is one thing, and {the} silence after {a} joke is another. | Silêncio é uma coisa, e o silêncio depois de uma piada é outra. == Silence is one thing, and silence after a joke is another.
 She has {an} aunt in every port and {a} deep knowledge of {soup}. | Ela tem uma tia em cada porto e um conhecimento profundo de sopa.
 {Inflation} is {a} number until you go to {the} supermarket. | Inflação é um número até você ir ao supermercado. == Inflation is {a number|just a number} until you go to the {supermarket|grocery store}.
 
@@ -436,7 +436,7 @@ Supermarkets on both sides write "Ten items or less", and people on both sides w
 
 ~say
 {Few} people came to the funeral, and {a few|~some} of them were laughing. | Pouca gente foi ao enterro, e alguns estavam rindo. == {Few|Very few|Not many} people {came to|went to} the funeral, and {a few|some|a few of them|some of them} were laughing.
-There's {a little|~some} hope and {hardly any|barely any|almost no|~little} sugar. | Há um pouco de esperança e quase nenhum açúcar.
+There's {a little|~some} hope and {hardly any|barely any|almost no|~little} sugar. | Há um pouco de esperança e quase nenhum açúcar. == There's a bit of hope and {hardly any|barely any|almost no} sugar.
 {Most of} the stars that we see have {plenty of|~a lot of|~lots of} time. | A maioria das estrelas que vemos tem tempo de sobra. == Most {of the stars|stars} that we see have {time to spare|plenty of time}.
 He owns {a great many|~very many|~a lot of} hats and {a great deal of|~a lot of|~a large amount of} silence. | Ele possui muitíssimos chapéus e uma enorme quantidade de silêncio. == He {owns|has} {a great many|a lot of|so many|a huge number of} hats and {a great deal|a huge amount|an enormous amount} of silence.
 {As many as|No fewer than|~At least} nine cats have been elected mayor. | Nada menos que nove gatos já foram eleitos prefeitos. == No {fewer|less} than nine cats have {been|already been} elected {mayor|mayors}.

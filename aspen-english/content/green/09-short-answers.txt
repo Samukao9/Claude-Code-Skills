@@ -32,8 +32,8 @@ She has a car and I have too a car. => She has a car, and I do too. | She has a 
 British speakers sometimes add "do" after a helper: "I might do." Americans stop at the helper: "I might."
 
 ~say
-Nobody believed him, but I {did}. | Ninguém acreditou nele, mas eu acreditei.
-She said she'd call, but she {hasn't}. | Ela disse que ia ligar, mas não ligou.
+Nobody believed him, but I {did}. | Ninguém acreditou nele, mas eu acreditei. == Nobody believed him, but I {believed him|did believe him}.
+She said she'd call, but she {hasn't}. | Ela disse que ia ligar, mas não ligou. == She said {she'd call|she was going to call}, but she {didn't|didn't call|hasn't|hasn't called|never did}.
 My brother can sing. I {can't}, but I {do}. | Meu irmão sabe cantar. Eu não sei, mas canto.
 You think I'm joking, but I'm {not}. | Você acha que estou brincando, mas não estou.
 I wasn't nervous. Okay, I {was}. | Eu não estava nervoso. Está bem, estava.
@@ -153,7 +153,7 @@ Americans prefer "You did?" "She is?" and "right?". Full tags such as "isn't it?
 ~say
 You{'re not} going to eat that, {are you}? | Você não vai comer isso, vai?
 "I got the job!" "{You did|Did you}? Good for you!" | "Consegui o emprego!" "É mesmo? Que bom para você!"
-It{'s} beautiful, {isn't it}? | É lindo, não é?
+It{'s} beautiful, {isn't it}? | É lindo, não é? == That's beautiful, isn't it?
 We{'ve} met before, {haven't we}? | A gente já se conhece, não é? == We already know each other, {don't we|right|huh}? == We've met before, {right|huh}?
 Your dad {has} a boat, {right|doesn't he}? | O seu pai tem um barco, né?
 If rates go up, house prices {fall|drop|go down}, {don't they}? | Se os juros sobem, o preço das casas cai, não cai?
@@ -267,11 +267,11 @@ She doesn't smoke and me too. => She doesn't smoke, and neither do I. | She does
 Many Americans pronounce "either" and "neither" with a long E at the start; many British speakers say them like "eye". Both are heard everywhere.
 
 ~say
-"I'm starving." "{So am I.}" | "Estou morrendo de fome." "Eu também."
-I can't stay long, and {neither can Dev}. | Não posso ficar muito tempo, e o Dev também não.
+"I'm starving." "{So am I.}" | "Estou morrendo de fome." "Eu também." == "I'm starving." "{Me too|I'm starving too}."
+I can't stay long, and {neither can Dev}. | Não posso ficar muito tempo, e o Dev também não. == I can't stay {long|too long|very long|for long|for very long}, and {neither can Dev|Dev can't either}.
 My mom calls every day, and {so does} my grandmother. | Minha mãe liga todo dia, e minha avó também.
 I don't trust him, and she doesn't {either}. | Eu não confio nele, e ela também não.
-"I've never told anyone." "{Neither have I.}" | "Nunca contei para ninguém." "Nem eu."
+"I've never told anyone." "{Neither have I.}" | "Nunca contei para ninguém." "Nem eu." == "I never told anyone." "{Neither did I|I didn't either|Me neither}." == "I've never told anyone." "{Me neither|I haven't either}."
 Stocks fell yesterday, and {so did} the dollar. | As ações caíram ontem, e o dólar também.
 
 ~words
@@ -330,7 +330,7 @@ Finish these and answer them as two people: "I've never...", "I can't...", "I'd 
 ~test
 ? "I didn't sleep well." "__" :: Neither did I. | So did I. | Neither do I.
 ? She's Brazilian, and {so} is her boss. (so / too / either)
-? [Diga em inglês] Eu não vou, e ele também não. => I'm not going, and neither is he. | I'm not going, and he isn't either. | I'm not going, and he's not either.
+? [Diga em inglês] Eu não vou, e ele também não. => I'm not going, and neither is he. | I'm not going, and he isn't either. | I'm not going, and he's not either. | I won't go, and neither will he. | I won't go, and he won't either.
 ? [Corrija] "I'm hungry." "So I am." => "I'm hungry." "So am I." | So am I. | Me too.
 open: You're looking for a new roommate. Talk to a candidate about habits, food, noise and money. Agree when you can and disagree politely when you can't.
 
@@ -365,7 +365,7 @@ No helper? Bring do, does or did, and put the verb back in the simple form. || S
 For orders, use "don't": "Don't run." "Don't be late." || Até com be: Don't be afraid.
 ? {Don't be|Do not be} afraid. The dog is friendly. (not / be) || Ordem negativa com be. || Don't be afraid.
 One negative is enough: "I didn't see anybody" or "I saw nobody". || Em português, dupla negação é normal: "não vi ninguém". Em inglês culto, só uma.
-? [Diga em inglês] Eu não disse nada. => I didn't say anything. | I said nothing. || Duas negativas em português, uma em inglês. || I didn't say anything.
+? [Diga em inglês] Eu não disse nada. => I didn't say anything. | I said nothing. | I didn't say a thing. || Duas negativas em português, uma em inglês. || I didn't say anything.
 
 ~form
 affirmative | negative
@@ -385,11 +385,11 @@ He isn't work here. => He doesn't work here. | He isn't working here. :: Work se
 
 ~say
 {Don't} tell him I said that. | Não conte a ele que eu disse isso.
-We {haven't} had a day off in two weeks. | Não temos folga há duas semanas.
+We {haven't} had a day off in two weeks. | Não temos folga há duas semanas. == We haven't had {any time off|time off|a break} in two weeks.
 She {isn't} angry. She just {doesn't} smile. | Ela não está brava. Só não sorri.
-You {shouldn't} have said that, and I {won't} repeat it. | Você não devia ter dito isso, e eu não vou repetir.
-I {couldn't} care less. | Eu não estou nem aí.
-The numbers {don't} lie, but they {don't} explain anything either. | Os números não mentem, mas também não explicam nada.
+You {shouldn't} have said that, and I {won't} repeat it. | Você não devia ter dito isso, e eu não vou repetir. == You shouldn't have said that, and I won't say it again.
+I {couldn't} care less. | Eu não estou nem aí. == {I don't care|I really don't care|I don't care at all|I don't give a damn}.
+The numbers {don't} lie, but they {don't} explain anything either. | Os números não mentem, mas também não explicam nada. == {Numbers|The numbers} don't lie, but {they don't explain anything either|they also don't explain anything|they explain nothing either}.
 
 ~words
 opposite | noun | something completely different | contrário, oposto | Say the {opposite}! | the opposite of; opposite the bank = de frente para o banco

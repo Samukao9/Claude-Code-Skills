@@ -12,7 +12,7 @@ scene: The sign-up board: people write where they are going on their free day.
 "Go" + -ing for sports and free time: go skiing, go shopping, go dancing. || "Ir esquiar" é go skiing, sem to e sem "to ski".
 ? Do you want to go {swimming} on Sunday? (swim) || Atividade de lazer: go + ... || go swimming (dois M).
 "Go for a" + noun: go for a walk, a run, a drive, a swim. || "Dar uma volta": go for a walk.
-? [Diga em inglês] Vamos dar uma volta de carro. => Let's go for a drive. | Let's go for a ride. | Let's take a drive. || Drive aqui é substantivo. || go for a drive.
+? [Diga em inglês] Vamos dar uma volta de carro. => Let's go for a drive. | Let's go for a ride. | Let's take a drive. | Let's {go for|take} a {ride|drive}. || Drive aqui é substantivo. || go for a drive.
 "Go on" + trip, vacation, strike, a diet, a date. || Viagem, férias, greve, encontro: go on.
 ? They're going __ vacation in July. :: on | to | for || Vacation pede qual preposição? || go on vacation.
 
@@ -33,11 +33,11 @@ We went in a trip to the lake. => We went on a trip to the lake. | We took a tri
 Americans go "on vacation"; the British go "on holiday". Americans also say "go to the movies"; the British say "go to the cinema".
 
 ~say
-Do you want to {go for|go get|go grab|go out for|go have|get|grab} a coffee? | Quer ir tomar um café?
-She {went shopping} for one hat and came back with a dog. | Ela foi comprar um gorro e voltou com um cachorro.
-My grandparents have never {gone abroad|been abroad|traveled abroad}. | Meus avós nunca foram ao exterior.
+Do you want to {go for|go get|go grab|go out for|go have|get|grab} a coffee? | Quer ir tomar um café? == Do you want to {go get|go have|go grab|get|grab} {a coffee|some coffee}?
+She {went shopping} for one hat and came back with a dog. | Ela foi comprar um gorro e voltou com um cachorro. == She {went to buy|went out to buy|went shopping for} {a|one} hat and came back with a dog.
+My grandparents have never {gone abroad|been abroad|traveled abroad}. | Meus avós nunca foram ao exterior. == My grandparents {never went|have never been|have never gone} {abroad|overseas}.
 We're {going camping} in February. Yes, on purpose. | Vamos acampar em fevereiro. Sim, de propósito.
-I'm going {to bed|to sleep}. Wake me up in March. | Vou dormir. Me acorde em março.
+I'm going {to bed|to sleep}. Wake me up in March. | Vou dormir. Me acorde em março. == I'm {going to sleep|going to go to sleep|off to bed}. Wake me up in March.
 The pilots {went on strike}, so nobody {went anywhere}. | Os pilotos entraram em greve, então ninguém foi a lugar nenhum.
 
 ~words
@@ -149,12 +149,12 @@ She got married with a pilot. => She got married to a pilot. | She married a pil
 The American past participle is "gotten" when it means become or receive: "It's gotten worse." British speakers say "It's got worse".
 
 ~say
-{Get} some rest. | Descanse um pouco.
+{Get} some rest. | Descanse um pouco. == {Rest a little|Rest a bit|Rest for a bit|Rest for a while|Get a little rest|Take a rest}.
 How do I {get to} the station from here? | Como eu chego à estação daqui?
 He {got lost} in his own neighborhood. | Ele se perdeu no próprio bairro.
-Don't {get} me wrong. I like him. | Não me entenda mal. Eu gosto dele.
+Don't {get} me wrong. I like him. | Não me entenda mal. Eu gosto dele. == Don't misunderstand me. I like him.
 We {got off} the bus at the wrong stop. | Descemos do ônibus no ponto errado.
-Things {got better} for investors and {got worse} for everyone else. | As coisas melhoraram para os investidores e pioraram para todos os outros.
+Things {got better} for investors and {got worse} for everyone else. | As coisas melhoraram para os investidores e pioraram para todos os outros. == Things got better for investors and worse for everyone else. == Things have gotten better for investors and {worse|gotten worse} for everyone else. == Things improved for investors and got worse for everyone else.
 
 ~words
 get lost | phrase | to not know where you are | perder-se | We {got lost} in the snow. | Get lost! = cai fora! (rude)
@@ -267,9 +267,9 @@ Americans "take a shower" and "do the dishes"; the British "have a shower" and "
 
 ~say
 I'll {do|wash} the dishes if you {make|cook} dinner. | Eu lavo a louça se você fizer o jantar.
-It's hard to {make} friends as an adult. | É difícil fazer amigos na vida adulta.
+It's hard to {make} friends as an adult. | É difícil fazer amigos na vida adulta. == It's hard to make friends {in adult life|in adulthood|when you're an adult}.
 {Did} you {do} your best? Then don't worry. | Você fez o seu melhor? Então não se preocupe.
-Who's {making} all that noise? | Quem está fazendo todo esse barulho?
+Who's {making} all that noise? | Quem está fazendo todo esse barulho? == Who's making all the noise?
 We need to {make} a decision tonight. | Precisamos tomar uma decisão hoje à noite.
 They {do} business with everyone and {make} money with no one. | Eles fazem negócio com todo mundo e não ganham dinheiro com ninguém.
 
@@ -382,8 +382,8 @@ Americans "take a break", "take a shower", "take a nap"; the British often "have
 
 ~say
 {Have} a great day! | Tenha um ótimo dia!
-We {had} an amazing time. | A gente se divertiu muito.
-Can I {have} a word with you? | Posso falar com você um instante?
+We {had} an amazing time. | A gente se divertiu muito. == We had {a great time|a really good time|a good time|a wonderful time|such a good time|such a great time|a lot of fun|so much fun|lots of fun|great fun|a blast}.
+Can I {have} a word with you? | Posso falar com você um instante? == {Can|Could|May} I {talk to|speak to|speak with|talk with} you for a {second|minute|moment|sec}?
 She's {having|going to have|expecting} a baby in April. | Ela vai ter um bebê em abril.
 I {have} a sore throat, but I'm {having|eating|going to have} ice cream anyway. | Estou com dor de garganta, mas vou tomar sorvete mesmo assim.
 We {had} a long discussion, and nobody {had} an answer. | Tivemos uma longa discussão, e ninguém tinha uma resposta.

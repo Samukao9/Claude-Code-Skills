@@ -35,7 +35,7 @@ There's a fly {in} my soup. | Tem uma mosca na minha sopa.
 Write your name {at} the top {of} the page. | Escreva seu nome no alto da página.
 She lives {on} the third floor. | Ela mora no terceiro andar.
 Who's that {at|in} the window? | Quem é aquele na janela?
-He keeps a photo of his boat {on} his desk {in|at} the office. | Ele mantém uma foto do barco na mesa do escritório.
+He keeps a photo of his boat {on} his desk {in|at} the office. | Ele mantém uma foto do barco na mesa do escritório. == He keeps a photo of {his|the} boat on {his desk at the office|his desk in the office|his office desk|the desk in his office|the office desk|the desk in the office}.
 The money isn't {in} the vault. It's a number {on} a screen. | O dinheiro não está no cofre. É um número numa tela.
 
 ~words
@@ -148,12 +148,12 @@ She's in home with a cold. => She's at home with a cold. | She's home with a col
 Americans are "in the hospital"; the British are "in hospital". For streets, Americans say "on Main Street"; the British often say "in".
 
 ~say
-Is Maya {at} home? | A Maya está em casa?
+Is Maya {at} home? | A Maya está em casa? == Is Maya {home|in}?
 I met my wife {on} a bus. | Conheci minha esposa num ônibus.
 They're {at|in} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
 There's something about you {in} the paper. | Tem algo sobre você no jornal.
 He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz.
-He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV.
+He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV. == He was at a conference in Miami when the news {came out|aired|came on} on TV. == He was at a conference in Miami when the news came on TV.
 
 ~words
 ship | noun | a big boat | navio | We were on a {ship} for a month. | não confundir com sheep nem com chip
@@ -269,10 +269,10 @@ Same in both. "Have you ever been to...?" uses "to" in both countries because it
 ~say
 Welcome {to} Wisconsin! | Bem-vindo a Wisconsin!
 I've never been {to} New York. | Nunca fui a Nova York.
-Text me when you {get there|arrive there|arrive}. | Me mande mensagem quando chegar lá.
+Text me when you {get there|arrive there|arrive}. | Me mande mensagem quando chegar lá. == {Text me|Send me a text|Send me a message|Message me} when you {get there|arrive}.
 The train {arrives in|gets to|gets into|reaches} Boston at ten. | O trem chega a Boston às dez.
 She walked {to} the end of the street and didn't come back. | Ela andou até o fim da rua e não voltou.
-Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro.
+Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro. == Capital goes {where|wherever|to where|to wherever} it feels safe.
 
 ~words
 arrive | verb | to get to a place | chegar | They {arrived} in the rain. | arrival (noun); nunca "arrive to"
@@ -386,8 +386,8 @@ Americans say "across from the bank"; the British say "opposite the bank". Ameri
 ~say
 Who's sitting {next to|beside|by} you? | Quem está sentado ao seu lado?
 The answer is right {in front of} you. | A resposta está bem na sua frente.
-There's a tunnel {under|beneath|underneath} the mountain. | Há um túnel embaixo da montanha.
-We live {above|over|on top of} a bakery. It's a kind of torture. | Moramos em cima de uma padaria. É um tipo de tortura.
+There's a tunnel {under|beneath|underneath} the mountain. | Há um túnel embaixo da montanha. == There's a tunnel below the mountain.
+We live {above|over|on top of} a bakery. It's a kind of torture. | Moramos em cima de uma padaria. É um tipo de tortura. == We live {above|over|on top of} a bakery. It's {a kind of|kind of} torture.
 She hid the money {behind} the painting, {between} two old letters. | Ela escondeu o dinheiro atrás do quadro, entre duas cartas velhas.
 {Behind} every big number there's a small one that explains it. | Por trás de todo número grande há um pequeno que o explica.
 
@@ -504,12 +504,12 @@ She got down of the bus. => She got off the bus. :: Descer do ônibus: get off.
 Americans say "around the corner" and "turn around"; the British often say "round the corner" and "turn round".
 
 ~say
-Let's go {for} a walk {along|by} the river. | Vamos dar uma volta pela beira do rio.
+Let's go {for} a walk {along|by} the river. | Vamos dar uma volta pela beira do rio. == Let's {go for a walk|take a walk|take a stroll|go for a stroll} {along|by} the {river|riverside|riverbank}.
 Somebody threw a snowball {through|out|out of} the window. | Alguém jogou uma bola de neve pela janela.
-Look {both ways} before you go {across} the street. | Olhe para os dois lados antes de atravessar a rua.
+Look {both ways} before you go {across} the street. | Olhe para os dois lados antes de atravessar a rua. == Look both ways before {crossing|you cross} the street.
 The bird flew {into} the kitchen, {around} the lamp and {out of} the house. | O pássaro entrou voando na cozinha, deu a volta na lâmpada e saiu da casa.
 Climb {over} it, crawl {under} it or go {around} it. Just don't stop. | Suba por cima, rasteje por baixo ou dê a volta. Só não pare.
-Money flows {out of|from} one country and {into|to} another in seconds. | O dinheiro sai de um país e entra em outro em segundos.
+Money flows {out of|from} one country and {into|to} another in seconds. | O dinheiro sai de um país e entra em outro em segundos. == Money {leaves one country and enters|leaves one country and goes into|goes out of one country and into|flows out of one country and into|goes out of one country and comes into} another in seconds.
 
 ~words
 fence | noun | a wall made of wood or wire | cerca | We jumped over the {fence}. | on the fence = em cima do muro
@@ -566,7 +566,7 @@ Describe a chase scene for a movie: who runs into, jumps over, falls down?
 ~test
 ? The kids ran {out of} the school when the bell rang. (out / into / out of)
 ? We swam __ the lake and back. :: across | through of | along of
-? [Diga em inglês] Passe pela igreja e vire à direita. => Go past the church and turn right. | Walk past the church and turn right. | Pass the church and turn right. | Go by the church and turn right.
+? [Diga em inglês] Passe pela igreja e vire à direita. => Go past the church and turn right. | Walk past the church and turn right. | Pass the church and turn right. | Go by the church and turn right. | Pass by the church and turn right.
 ? [Corrija] The thief entered in the house for the window and went down of the roof. => The thief {entered|got into|climbed into|went into|came into} the house through the window and {came|went|climbed|got} down {off|from} the roof.
 open: Invent an obstacle race for your friends, your boss or your teachers. Explain the course, and then comment on it live as they run.
 

@@ -39,7 +39,7 @@ I'm not {bored}. This is my {interested} face. | Não estou entediado. Esta é a
 The ending was {disappointing}, but the popcorn was {moving|touching}. | O final foi decepcionante, mas a pipoca foi comovente.
 Nothing is as {tiring|exhausting} as a very {relaxed} brother. | Nada cansa tanto quanto um irmão muito relaxado. == Nothing {tires you|tires you out|tires me|tires people} as much as a very relaxed brother.
 She told us a {shocking} story in a {bored} voice. | Ela nos contou uma história chocante com voz de tédio. == She told us a shocking story with a bored voice.
-He's an {embarrassing} dancer who's never been {embarrassed}. | Ele dança de dar vergonha e nunca ficou com vergonha. == He's an embarrassing dancer {and|and he} has never been embarrassed.
+He's an {embarrassing} dancer who's never been {embarrassed}. | Ele dança de dar vergonha e nunca ficou com vergonha. == He's an embarrassing dancer {and|and he} has never been embarrassed. == He dances {embarrassingly|embarrassingly badly} and {has never been|has never felt|has never gotten} embarrassed.
 {Surprising} numbers make headlines, and {surprised} investors make losses. | Números surpreendentes viram manchete, e investidores surpresos viram prejuízo. == Surprising numbers {become|turn into} headlines, and surprised investors {become|turn into} losses.
 
 ~words
@@ -158,7 +158,7 @@ Same in both. Nobody teaches native speakers this order, and nobody gets it wron
 
 ~say
 He came to his own wedding in a {big old yellow|huge old yellow|enormous old yellow} bus. | Ele foi ao próprio casamento num velho e enorme ônibus amarelo. == He went to his own wedding {in|on} {a big|a huge|an enormous} old yellow bus.
-It tastes {strange|weird|odd|funny}, it looks {alive}, and I'm {hungry}. | Tem um gosto estranho, parece vivo, e eu estou com fome.
+It tastes {strange|weird|odd|funny}, it looks {alive}, and I'm {hungry}. | Tem um gosto estranho, parece vivo, e eu estou com fome. == It {tastes strange|tastes weird|has a strange taste|has a weird taste}, {looks|it looks} alive, and I'm hungry.
 She had a {beautiful old French|lovely old French} clock that sounded {angry}. | Ela tinha um lindo relógio francês antigo que parecia zangado. == She had a {beautiful|lovely|gorgeous} {old|antique} French clock that {seemed|looked|sounded} angry.
 You look {wonderful|great|fantastic}. What have you broken? | Você está com uma cara ótima. O que você quebrou? == You look {wonderful|great|fantastic}. What did you break?
 It was a {long, cold, wet} week, and that was only Monday. | Foi uma semana longa, fria e molhada, e era só segunda-feira. == It was a long, cold, {wet|and wet} week, and {it was only|it was just|that was only} Monday.
@@ -282,8 +282,8 @@ In conversation Americans drop the ending: "real good", "Drive slow", "You did g
 He lied {beautifully} and dressed {badly}. | Ele mentia lindamente e se vestia mal. == He {used to lie|would lie} beautifully and dress badly.
 {Suddenly}, nothing happened. | De repente, nada aconteceu.
 She {quietly|silently} ate the evidence. | Ela comeu as provas em silêncio. == She ate the evidence {quietly|silently|in silence}.
-He was a {careful} man who fell in love {carelessly|recklessly}. | Era um homem cuidadoso que se apaixonou sem cuidado nenhum. == He was a careful man who fell in love without {any care|any caution|being careful}.
-I'm {seriously} worried about how {happily|cheerfully} you said that. | Estou seriamente preocupado com a alegria com que você disse isso.
+He was a {careful} man who fell in love {carelessly|recklessly}. | Era um homem cuidadoso que se apaixonou sem cuidado nenhum. == He was a careful man who fell in love without {any care|any caution|being careful}. == He was a careful man who fell in love with no care at all. == He was a careful man who fell in love without any care at all.
+I'm {seriously} worried about how {happily|cheerfully} you said that. | Estou seriamente preocupado com a alegria com que você disse isso. == I'm seriously worried about the joy {with which you said that|you said that with}.
 Prices rise {slowly}, fall {suddenly} and are explained {perfectly} afterward. | Os preços sobem devagar, caem de repente e depois são explicados com perfeição. == Prices {rise|go up} slowly, {fall|go down|drop} suddenly, and {are explained perfectly afterward|are perfectly explained afterward|are then explained perfectly|then are explained perfectly|are then perfectly explained}.
 
 ~words
@@ -402,12 +402,12 @@ I can't hardly hear you. => I can hardly hear you. | I can't hear you. | I can b
 "How are you?" "I'm good." Everybody in America says it. Your grandmother's grammar wanted "I'm well." Both are fine; "I'm good" also means "No, thanks."
 
 ~say
-He works {hard|~a lot} and she {hardly|barely|scarcely} works, and they're equally tired. | Ele trabalha muito e ela mal trabalha, e os dois estão igualmente cansados. == He works {hard|a lot} and she {hardly|barely} works, and {they're both|both are|both of them are} equally tired.
+He works {hard|~a lot} and she {hardly|barely|scarcely} works, and they're equally tired. | Ele trabalha muito e ela mal trabalha, e os dois estão igualmente cansados. == He works {hard|a lot} and she {hardly|barely} works, and {they're both|both are|both of them are} equally tired. == He works {hard|a lot} and she {hardly|barely} works, and they're {both just as|just as} tired.
 I know him {well} enough to {hardly|barely|scarcely} trust him. | Eu o conheço bem o suficiente para mal confiar nele.
-You've come {late}, and {lately|~recently} you haven't come at all. | Você chegou tarde, e ultimamente nem tem vindo. == You {came|arrived|got here} late, and lately you haven't {come|been coming} at all.
+You've come {late}, and {lately|~recently} you haven't come at all. | Você chegou tarde, e ultimamente nem tem vindo. == You {came|arrived|got here} late, and lately you haven't {come|been coming} at all. == You {came|arrived|got here} late, and lately you haven't even {come|been coming}.
 She drives {fast|~quickly} and parks {by ear}. | Ela dirige rápido e estaciona de ouvido.
-There's {hardly|barely|scarcely} any soup left and {hardly|barely|scarcely} anyone to blame. | Quase não sobrou sopa, e quase não há em quem pôr a culpa. == There's almost no soup left and almost {no one|nobody} to blame.
-The plan went {well}, the market fell {hard}, and {hardly|barely|scarcely} anyone remembers the plan. | O plano correu bem, o mercado caiu com força, e quase ninguém se lembra do plano. == The plan went well, the market fell hard, and almost {no one|nobody} remembers the plan.
+There's {hardly|barely|scarcely} any soup left and {hardly|barely|scarcely} anyone to blame. | Quase não sobrou sopa, e quase não há em quem pôr a culpa. == There's almost no soup left and almost {no one|nobody} to blame. == There's {hardly|barely} any soup left, and there's {hardly|barely} anyone to blame.
+The plan went {well}, the market fell {hard}, and {hardly|barely|scarcely} anyone remembers the plan. | O plano correu bem, o mercado caiu com força, e quase ninguém se lembra do plano. == The plan went well, the market fell hard, and almost {no one|nobody} remembers the plan. == The plan went well, the market {fell|dropped} {hard|sharply|heavily}, and {hardly|barely} anyone remembers the plan.
 
 ~words
 crisis | noun | a time of great danger or difficulty | crise | It was the worst {crisis} of the summer. | plural: crises (CRY-seez)
@@ -466,7 +466,7 @@ Tell a story in which somebody arrives late and it's the right moment.
 ~test
 ? I'm so tired that I can __ keep my eyes open. :: hardly | hard | not hardly
 ? It's raining {hard|~heavily|~a lot}. Take the bus. (a lot, strong)
-? [Diga em inglês] Ela quase nunca chega atrasada. => She's {hardly ever|almost never|rarely} late. | She {hardly ever|almost never|rarely} {arrives|gets here|gets there|comes|shows up} late.
+? [Diga em inglês] Ela quase nunca chega atrasada. => She's {hardly ever|almost never|rarely} late. | She {hardly ever|almost never|rarely} {arrives|gets here|gets there|comes|shows up} late. | She {hardly ever|almost never} gets in late.
 ? [Corrija] He speaks well Spanish and drives good, but he has worked too hardly late. => He speaks {Spanish well|good Spanish} and drives well, but {he has worked|he's been working} too hard lately.
 open: Interview the oldest machine in the world. It has worked hard, it has slept badly, and lately it's been having thoughts.
 
@@ -526,7 +526,7 @@ Young Americans put so before almost anything: "That is so not true", "I'm so do
 
 ~say
 I was {so} hungry that I ate the menu. | Eu estava com tanta fome que comi o cardápio.
-He's {such a} good liar that he believes himself. | Ele mente tão bem que acredita em si mesmo. == He lies so well that he believes himself.
+He's {such a} good liar that he believes himself. | Ele mente tão bem que ele mesmo acredita. == He lies so well that {he believes himself|he believes it himself|he himself believes it|even he believes it|he believes his own lies}. == He's such a good liar that {he believes it himself|he himself believes it|even he believes it|he believes his own lies}.
 We had {such|so much} fun that we were asked to leave. | Nos divertimos tanto que pediram para a gente sair. == We had {such|so much} fun that they asked us to leave.
 It was {such a} long speech that the mayor grew a beard. | Foi um discurso tão longo que cresceu barba no prefeito. == The speech was so long that the mayor grew a beard.
 There were {so} {many} cooks that nobody cooked. | Havia tantos cozinheiros que ninguém cozinhou.
@@ -650,7 +650,7 @@ The room was {big enough|large enough} for two, and there were three of us, coun
 I've had {enough} advice to last me until Thursday. | Já recebi conselhos suficientes para durar até quinta. == I've {already had|already received|already gotten|received|gotten} enough advice to last {until|me until} Thursday.
 It's {too} late to apologize and {too} early to eat. | É tarde demais para pedir desculpas e cedo demais para comer. == It's too late to say sorry and too early to eat.
 There's {too much} soup and not {enough} spoons. | Tem sopa demais e colheres de menos. == There's too much soup and {too few|there aren't enough} spoons.
-It was {too} good to be true, and it paid nine percent. | Era bom demais para ser verdade, e rendia nove por cento. == It was too good to be true, and it {yielded|earned} nine percent.
+It was {too} good to be true, and it paid nine percent. | Era bom demais para ser verdade, e rendia nove por cento. == It was too good to be true, and it {yielded|earned} nine percent. == It was too good to be true, and it {was paying|was yielding|returned} nine percent.
 
 ~words
 ripe | adjective | ready to eat | maduro (fruta) | The cherries aren't {ripe} yet. | rima com type; pessoa madura = mature
@@ -771,7 +771,7 @@ Many Americans keep "farther" for distance ("two miles farther") and "further" f
 The truth is {shorter} than the excuse. | A verdade é mais curta que a desculpa.
 I'm {older} than I look and {younger} than my knees. | Sou mais velho do que pareço e mais novo que os meus joelhos.
 It's {easier} to ask for forgiveness than for a receipt. | É mais fácil pedir perdão do que nota fiscal. == It's easier to {ask for|beg for} forgiveness than {a receipt|for a receipt|to ask for a receipt|an invoice|for an invoice}.
-Today is {worse} than yesterday, but {better} than Tuesday was. | Hoje está pior que ontem, mas melhor do que foi a terça. == Today is worse than yesterday, but better than Tuesday.
+Today is {worse} than yesterday, but {better} than Tuesday was. | Hoje está pior que ontem, mas melhor do que foi a terça. == Today is worse than yesterday, but better than Tuesday. == It's worse today than yesterday, but better than {Tuesday|Tuesday was|it was on Tuesday}.
 She speaks {more quietly|more softly|~quieter|~softer|~lower} when she's {angrier|madder}. | Ela fala mais baixo quando está mais brava. == She speaks in a lower voice when she's angrier.
 Cash is {safer} than shares, until it's {riskier|more risky}. | Dinheiro vivo é mais seguro que ações, até ser mais arriscado.
 
@@ -1141,7 +1141,7 @@ Same in both. But American towns collect superlatives: the world's largest ball 
 The {shortest} way home is {the longest} story. | O caminho mais curto para casa é a história mais comprida.
 You're {the best} thing that's ever interrupted me. | Você é a melhor coisa que já me interrompeu.
 It was {the quietest} argument of {the loudest|the noisiest} year. | Foi a briga mais silenciosa do ano mais barulhento. == It was the {quietest|most silent} {argument|fight} of the {loudest|noisiest} year.
-He's {the least} dangerous man I've ever been afraid of. | Ele é o homem menos perigoso de quem já tive medo.
+He's {the least} dangerous man I've ever been afraid of. | Ele é o homem menos perigoso de quem já tive medo. == He's the least dangerous man I've ever {feared|been scared of}.
 That's one of {the kindest|the nicest} lies anyone's ever told me. | Essa é uma das mentiras mais gentis que já me contaram. == That's one of the {kindest|nicest} lies {I've ever been told|they've ever told me|people have ever told me}.
 {The most expensive} words in finance are "this time it's different". | As palavras mais caras das finanças são "desta vez é diferente".
 

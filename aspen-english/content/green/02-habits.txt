@@ -31,10 +31,10 @@ Who is cooking? It's smelling good. => Who is cooking? It smells good. :: Para o
 In fast American speech "What are you doing?" becomes something like "Whatcha doin'?" You will hear it every day, but you don't write it.
 
 ~say
-{Are you listening} to me? | Você está me ouvindo?
+{Are you listening} to me? | Você está me ouvindo? == {Can|Do} you hear me?
 {What are you looking} for? | O que você está procurando?
 {Why is everybody laughing}? | Por que todo mundo está rindo?
-{Is Dev talking} to himself, or {is he practicing} for an interview? | O Dev está falando sozinho ou está treinando para uma entrevista?
+{Is Dev talking} to himself, or {is he practicing} for an interview? | O Dev está falando sozinho ou está treinando para uma entrevista? == Is Dev talking to himself or {practicing|training} for an interview?
 {Who are you texting} at two in the morning? | Para quem você está mandando mensagem às duas da manhã?
 {Where are all these people going}, and {why are they running}? | Aonde vai toda essa gente, e por que estão correndo?
 
@@ -146,8 +146,8 @@ Same form in both. Americans say "on weekends" and "on the weekend"; British boo
 Water {freezes} at thirty-two degrees Fahrenheit. | A água congela a trinta e dois graus Fahrenheit.
 Grace {teaches} kids in the morning and {drives} the bus at night. | A Grace dá aula para crianças de manhã e dirige o ônibus à noite.
 I usually {get} up at six, but I never {feel} ready. | Eu costumo levantar às seis, mas nunca me sinto pronto.
-Every season {has} its own problems. | Toda temporada tem os seus problemas.
-Tyler always {says} five minutes, and it always {takes} thirty. | O Tyler sempre diz cinco minutos, e sempre leva trinta.
+Every season {has} its own problems. | Toda temporada tem os seus problemas. == {Every|Each} season has its problems.
+Tyler always {says} five minutes, and it always {takes} thirty. | O Tyler sempre diz cinco minutos, e sempre leva trinta. == Tyler always says five minutes, and {always takes|he always takes} thirty.
 When prices {go} up, people {buy} less, but they {complain} more. | Quando os preços sobem, as pessoas compram menos, mas reclamam mais.
 
 ~words
@@ -259,7 +259,7 @@ Same form in both. In songs and casual speech you may hear "she don't". Understa
 
 ~say
 I {don't understand} this form. | Eu não entendo este formulário.
-Rafael {doesn't miss} the traffic, but he misses the beach. | O Rafael não sente falta do trânsito, mas sente falta da praia.
+Rafael {doesn't miss} the traffic, but he misses the beach. | O Rafael não sente falta do trânsito, mas sente falta da praia. == Rafael doesn't miss {the traffic|traffic}, but {he misses|misses|he does miss|does miss} the beach.
 Tyler {doesn't talk} much before ten. | O Tyler não fala muito antes das dez.
 We {don't rent} skis without boots. | Nós não alugamos esquis sem botas.
 It {doesn't matter} what you say. It matters how you say it. | Não importa o que você diz. Importa como você diz.
@@ -376,8 +376,8 @@ Americans say "Do you have...?" for almost everything. British books also teach 
 {Where does it hurt}? | Onde dói?
 {How does this feel}? Too tight? | Como está? Apertado demais?
 {What do you do} when you're not on vacation? | O que você faz quando não está de férias?
-{Does your son want} to ski or to snowboard? | O seu filho quer esquiar ou andar de snowboard?
-{Why do people pay} so much to be cold? | Por que as pessoas pagam tanto para passar frio?
+{Does your son want} to ski or to snowboard? | O seu filho quer esquiar ou andar de snowboard? == Does your {son|kid} want to {ski or snowboard|go skiing or snowboarding}?
+{Why do people pay} so much to be cold? | Por que as pessoas pagam tanto para passar frio? == Why do people pay so much to {get|feel} cold?
 
 ~words
 hurt | verb | to give you pain | doer; machucar | Where does it {hurt}? | hurt, hurt, hurt; It hurts here; hurt someone's feelings
@@ -490,10 +490,10 @@ Same rule in both. You will hear "I'm loving it" and "I'm liking this place" in 
 
 ~say
 I {don't need} a jacket. I {need} a volcano. | Não preciso de um casaco. Preciso de um vulcão.
-Tyler {is feeling} better, but he still {sounds} terrible. | O Tyler está se sentindo melhor, mas a voz dele ainda está péssima.
+Tyler {is feeling} better, but he still {sounds} terrible. | O Tyler está se sentindo melhor, mas a voz dele ainda está péssima. == Tyler is feeling better, but his voice {is still terrible|is still awful|still sounds terrible|still sounds awful}.
 {Are you waiting} for someone, or {do you work} here? | Você está esperando alguém ou trabalha aqui?
 Prices usually {fall} in spring, but this year they {are rising}. | Os preços costumam cair na primavera, mas este ano estão subindo.
-I {think} it's a bad idea, but I'{m thinking} about it. | Acho uma má ideia, mas estou pensando nisso.
+I {think} it's a bad idea, but I'{m thinking} about it. | Acho uma má ideia, mas estou pensando nisso. == I think that's a bad idea, but I'm thinking about it.
 She {speaks} four languages, and right now she {is arguing} in all of them. | Ela fala quatro línguas, e agora está discutindo em todas elas.
 
 ~words
@@ -606,10 +606,10 @@ Your British book gives "I've got" and "Have you got...?" first. In the US, ask 
 
 ~say
 Do you {have} a minute? | Você tem um minuto?
-{I've got} good news and bad news. | Tenho uma notícia boa e uma ruim.
-This room {doesn't have} a window, but it {has} character. | Este quarto não tem janela, mas tem personalidade.
+{I've got} good news and bad news. | Tenho uma notícia boa e uma ruim. == I've got some good news and some bad news.
+This room {doesn't have} a window, but it {has} character. | Este quarto não tem janela, mas tem personalidade. == This room {doesn't have a window|doesn't have any windows|has no window|has no windows}, but it has {character|personality}.
 Tyler {has} a tool for everything. | O Tyler tem uma ferramenta para tudo.
-We {don't have} your size, but I {have} an idea. | Não temos o seu número, mas eu tenho uma ideia.
+We {don't have} your size, but I {have} an idea. | Não temos o seu tamanho, mas eu tenho uma ideia.
 A country can {have} a lot of money and still {have} a lot of poor people. | Um país pode ter muito dinheiro e ainda assim ter muita gente pobre.
 
 ~words
@@ -664,7 +664,7 @@ What do you have in your bag or on your table right now? What does it say about 
 Describe somebody who has everything but isn't happy.
 
 ~test
-? [Diga em inglês] Você tem irmãos? => Do you have any brothers or sisters? | Do you have brothers and sisters? | Do you have brothers or sisters? | Do you have any siblings? | Do you have siblings? | Have you got any brothers or sisters?
+? [Diga em inglês] Você tem irmãos? => Do you have any brothers or sisters? | Do you have brothers and sisters? | Do you have brothers or sisters? | Do you have any siblings? | Do you have siblings? | Have you got any brothers or sisters? | Do you have {any brothers|brothers}?
 ? My phone __ a camera, but it's terrible. :: has | have | is
 ? [Passe para a negativa] He has a key. => He doesn't have a key. | He hasn't got a key.
 ? [Corrija] Does she has a plan? Yes, she have. => Does she have a plan? Yes, she does.

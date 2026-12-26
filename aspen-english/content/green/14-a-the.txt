@@ -34,7 +34,7 @@ Is it {an} animal? | É um animal?
 I'm {an} only child. | Sou filho único.
 What {a} mess! | Que bagunça!
 He's not {a} doctor. He just plays one on TV. | Ele não é médico. Só faz papel de um na TV.
-It was {an} honest mistake. | Foi um erro sincero.
+It was {an} honest mistake. | Foi um erro sincero. == It was a {genuine|sincere} mistake.
 {A} recession is {an} idea until you lose {a} job. | Uma recessão é uma ideia até você perder o emprego.
 
 ~words
@@ -153,7 +153,7 @@ My {feet} are killing me. | Meus pés estão me matando.
 These {scissors} don't cut anything. | Esta tesoura não corta nada.
 Two {women} and three {children|kids} got off the bus. | Duas mulheres e três crianças desceram do ônibus.
 Cats have nine {lives}. Phones have one. | Gatos têm sete vidas. Celulares têm uma.
-Rich {countries} have old {people}, and poor {countries} have young ones. | Países ricos têm gente velha, e países pobres têm gente jovem.
+Rich {countries} have old {people}, and poor {countries} have young ones. | Países ricos têm gente velha, e países pobres têm gente jovem. == Rich countries have old people, and poor countries have young people.
 
 ~words
 scissors | noun | a tool for cutting paper | tesoura | Where are the {scissors}? | sempre plural; o C é mudo
@@ -265,10 +265,10 @@ We had a lot of snows. => We had a lot of snow. :: Snow não tem plural.
 Same in both. Americans order "a water" and "two beers" in restaurants: they mean glasses or bottles.
 
 ~say
-Is there any {milk} left? | Sobrou leite?
-I'd like a {glass of} wine and some {olives}. | Queria uma taça de vinho e umas azeitonas.
-Do you take {sugar} in your coffee? | Você põe açúcar no café?
-There's {sand} in everything I own. | Tem areia em tudo o que eu tenho.
+Is there any {milk} left? | Sobrou leite? == Is there {milk|some milk} left?
+I'd like a {glass of} wine and some {olives}. | Queria uma taça de vinho e umas azeitonas. == I'd like a glass of wine and {olives|a few olives}.
+Do you take {sugar} in your coffee? | Você põe açúcar no café? == Do you {put|take|have|use} sugar in your coffee?
+There's {sand} in everything I own. | Tem areia em tudo o que eu tenho. == There's sand in everything {I have|I've got}.
 Time is {money}, but {money} isn't time. | Tempo é dinheiro, mas dinheiro não é tempo.
 {Oil} is cheap this year, but {electricity} isn't. | O petróleo está barato este ano, mas a eletricidade não.
 
@@ -384,7 +384,7 @@ Her hairs are beautiful. => Her hair is beautiful. :: Cabelo: hair, no singular.
 
 ~say
 No {news} {is} good {news}. | Não ter notícias é uma boa notícia.
-That's the best {advice} I've ever ignored. | Esse foi o melhor conselho que eu já ignorei.
+That's the best {advice} I've ever ignored. | Esse foi o melhor conselho que eu já ignorei. == {That's|That was|This was|It was} the best {advice|piece of advice} {I've|I} ever ignored.
 How much {luggage} do you have? | Quanta bagagem você tem?
 I have too much {work} and not enough coffee. | Tenho trabalho demais e café de menos.
 Her {hair} {is} red this week. | O cabelo dela está vermelho esta semana.
@@ -481,7 +481,7 @@ Use "the" when there is only one possible: the door, the sun, the kitchen (in a 
 Use "a" for "one of many" or "any": "I need a pen." "Is there a bank near here?" || Qualquer um serve: a.
 ? Is there __ gas station near here? :: a | the | an || Qualquer posto serve. || a gas station.
 "The" explains which one: "the woman at the door", "the book on the table". || O detalhe depois do substantivo diz qual é.
-? [Diga em inglês] O homem de chapéu é meu tio. => The man with the hat is my uncle. | The man in the hat is my uncle. || Qual homem? O de chapéu. || The man in/with the hat.
+? [Diga em inglês] O homem de chapéu é meu tio. => The man with the hat is my uncle. | The man in the hat is my uncle. | The man {in|wearing} {the|a} hat is my uncle. || Qual homem? O de chapéu. || The man in/with the hat.
 
 ~form
 situation | article
@@ -502,8 +502,8 @@ Same in both. Jokes and stories often begin with "this" in speech: "So this guy 
 There's {a} man at {the} door. | Tem um homem na porta.
 I have {an} idea. It's {the} best idea I've ever had. | Tenho uma ideia. É a melhor ideia que já tive.
 Is there {a} doctor on {the} plane? | Tem um médico no avião?
-{The} sun never comes to {the} kitchen in January. | O sol nunca chega à cozinha em janeiro.
-She found {a} ring, and {the} ring had {a} name inside. | Ela achou um anel, e o anel tinha um nome dentro.
+{The} sun never comes to {the} kitchen in January. | O sol nunca chega à cozinha em janeiro. == The sun never {gets to|reaches|comes into|makes it to|gets into} the kitchen in January.
+She found {a} ring, and {the} ring had {a} name inside. | Ela achou um anel, e o anel tinha um nome dentro. == She found a ring, and {the ring|it} had a name {inside|in it|inside it|on the inside}.
 {A} customer is {a} person; {the} customer is {an} idea in {a} presentation. | Um cliente é uma pessoa; "o cliente" é uma ideia numa apresentação.
 
 ~words
@@ -618,7 +618,7 @@ Look at {the sky}! | Olhe para o céu!
 She plays {the drums|drums}, and I live downstairs. | Ela toca bateria, e eu moro no andar de baixo.
 My name is at {the bottom|the foot} of {the} page. | Meu nome está no pé da página.
 Is this {the first} time you've seen {the ocean|the sea}? | É a primeira vez que você vê o mar?
-Don't believe everything on {the internet}. | Não acredite em tudo que está na internet.
+Don't believe everything on {the internet}. | Não acredite em tudo que está na internet. == Don't believe everything {that's|you see|you read|you find} on the internet.
 {The} same storm that closed {the} roads raised {the} price of bread. | A mesma tempestade que fechou as estradas aumentou o preço do pão.
 
 ~words
@@ -731,12 +731,12 @@ He's in the prison for robbery. => He's in prison for robbery. | He's in jail fo
 Americans say "in the hospital" and "go to the hospital"; the British say "in hospital". Americans say "in school" for any student, even at a university.
 
 ~say
-What time do you get {home}? | A que horas você chega em casa?
-My grandmother is in {the hospital}, and she's teaching the nurses to dance. | Minha avó está no hospital e está ensinando as enfermeiras a dançar.
-I'm not going to {work} tomorrow. | Não vou trabalhar amanhã.
+What time do you get {home}? | A que horas você chega em casa? == What time do you {come|arrive} home?
+My grandmother is in {the hospital}, and she's teaching the nurses to dance. | Minha avó está no hospital e está ensinando as enfermeiras a dançar. == My grandmother is at the hospital, and she's teaching the nurses {to dance|how to dance}.
+I'm not going to {work} tomorrow. | Não vou trabalhar amanhã. == {I'm not working|I won't work|I won't be working} tomorrow.
 He started {college|university} at sixty. | Ele começou a faculdade aos sessenta.
 You need to go to {the dentist}. | Você precisa ir ao dentista.
-She went to {the bank} for a loan and came {home} with a job. | Ela foi ao banco pedir um empréstimo e voltou para casa com um emprego.
+She went to {the bank} for a loan and came {home} with a job. | Ela foi ao banco pedir um empréstimo e voltou para casa com um emprego. == She went to the bank {to ask for|to get|to request|to apply for|for} a loan and {came home|came back home|went home|returned home} with a job.
 
 ~words
 prison | noun | a place where criminals live | prisão | He was in {prison} for two years. | jail = cadeia (penas curtas)
@@ -849,9 +849,9 @@ Same in both. "The" + a whole group of people can sound cold. "Poor people" and 
 I don't trust {people} who don't like {dogs}. | Não confio em gente que não gosta de cachorro.
 {Coffee} is a hug in a mug. | Café é um abraço numa caneca.
 Do you believe in {love} at first sight? | Você acredita em amor à primeira vista?
-{The coffee} in this place is terrible. | O café deste lugar é horrível.
+{The coffee} in this place is terrible. | O café deste lugar é horrível. == The coffee at this place is {terrible|awful|horrible}. == This place's coffee is {terrible|awful|horrible}.
 {Happiness} is free, but {the rent|rent} isn't. | A felicidade é de graça, mas o aluguel não.
-{Inflation} hurts {the poor|poor people} more than {the rich|rich people}. | A inflação machuca mais os pobres do que os ricos.
+{Inflation} hurts {the poor|poor people} more than {the rich|rich people}. | A inflação machuca mais os pobres do que os ricos. == Inflation hurts the poor more than it {hurts|does} the rich.
 
 ~words
 life | noun | the time between birth and death | vida | {Life} is full of surprises. | plural: lives; That's life = é a vida
@@ -961,9 +961,9 @@ Americans say "the Mississippi River" or "the Mississippi"; the British put "Riv
 
 ~say
 Have you ever been to {the} Grand Canyon? | Você já foi ao Grand Canyon?
-She crossed {the} Atlantic in a small boat. | Ela atravessou o Atlântico num barco pequeno.
-Turn left on {Main Street} and right on {Second Avenue}. | Vire à esquerda na Main Street e à direita na Second Avenue.
-{Lake Michigan} looks like the sea, but it doesn't taste like it. | O lago Michigan parece o mar, mas não tem o mesmo gosto.
+She crossed {the} Atlantic in a small boat. | Ela atravessou o Atlântico num barco pequeno. == She crossed the Atlantic {in|on} a small boat.
+Turn left on {Main Street} and right on {Second Avenue}. | Vire à esquerda na Main Street e à direita na Second Avenue. == Turn left {on|onto|at} Main Street and {right|turn right} {on|onto|at} Second Avenue.
+{Lake Michigan} looks like the sea, but it doesn't taste like it. | O lago Michigan parece o mar, mas não tem o mesmo gosto. == Lake Michigan looks like the sea, but {it doesn't|doesn't} {taste like it|taste the same|have the same taste}.
 My cousin moved from {Italy} to {the} Netherlands. | Meu primo se mudou da Itália para os Países Baixos.
 {Brazil} sells coffee to {the} United States, and {the} United States sells coffee makers to {Brazil}. | O Brasil vende café aos Estados Unidos, e os Estados Unidos vendem cafeteiras ao Brasil.
 

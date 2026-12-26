@@ -36,8 +36,8 @@ Same in both. In offices you'll hear "Please contact Dev or myself." It sounds f
 ~say
 I taught {myself} the piano, and the piano taught {itself} patience. | Aprendi piano sozinho, e o piano aprendeu a ter paciência. == {I taught myself|I learned} {the piano|piano|to play the piano}{ by myself| on my own|}, and the piano learned {patience|to be patient|to have patience}.
 Talk to {yourself}, but don't interrupt. | Fale sozinho, mas não interrompa.
-They looked at {each other|one another}, and then at {themselves} in the window. | Eles se olharam, e depois se viram no vidro da janela. == They looked at each other, and then {saw themselves|they saw themselves} in the {window|window glass}.
-The cake {itself} was fine. The candles exploded. | O bolo em si estava bom. As velas explodiram. == The cake itself was good. The candles exploded.
+They looked at {each other|one another}, and then at {themselves} in the window. | Eles se olharam, e depois se viram no vidro da janela. == They looked at each other, and then {saw themselves|they saw themselves} in the {window|window glass}. == They looked at each other, and then {saw themselves|they saw themselves} in the glass of the window.
+The cake {itself} was fine. The candles exploded. | O bolo em si estava bom. As velas explodiram. == The cake itself was good. The candles exploded. == The cake itself was {fine|good}. The candles blew up.
 We {met} in a tunnel and {felt} at home. | Nós nos conhecemos num túnel e nos sentimos em casa.
 The market corrects {itself}, and the rest of us pay for the correction. | O mercado se corrige sozinho, e o resto de nós paga a correção.
 
@@ -218,7 +218,7 @@ Tell a story that begins, "A friend of mine", and let us guess whether it's real
 ~test
 ? They don't need our help. They can do it __. :: by themselves | by their own | on themselves
 ? Is Dev a friend of {yours}? (you)
-? [Diga em inglês] Eu quero ter a minha própria empresa. => I want to have my own company. | I want my own company. | I'd like to have my own company. | I want to have my own business. | I want my own business.
+? [Diga em inglês] Eu quero ter a minha própria empresa. => I want to have my own company. | I want my own company. | I'd like to have my own company. | I want to have my own business. | I want my own business. | I want to own my own {company|business}.
 ? [Corrija] A cousin of me lives by his own and cuts the own hair. => A cousin of mine lives on his own and cuts his own hair. | A cousin of mine lives by himself and cuts his own hair. | A cousin of mine lives alone and cuts his own hair.
 open: You find a room of your own in a house you share with nine people. Describe it, defend it, and tell us who you let in first.
 
@@ -399,8 +399,8 @@ Someone and somebody are the same, everywhere. Americans also say "someplace" an
 ~say
 {Anybody} can open a jar. {Somebody} has to find the lid. | Qualquer um abre um pote. Alguém tem que achar a tampa.
 {Someone} has parked {their|~the|~his|~a} boat in my kitchen. | Alguém estacionou o barco na minha cozinha. == Someone parked {their|the|his} boat in my kitchen.
-Come {any} time, but not this year. | Venha quando quiser, mas não este ano. == Come {whenever you want|whenever you like|when you want}, but not this year.
-We did it without {any} help and with {some|a little} tape. | Fizemos sem nenhuma ajuda e com um pouco de fita. == We did it {without any help|without help|with no help} and with {some|a little|a bit of} tape.
+Come {any} time, but not this year. | Venha quando quiser, mas não este ano. == Come {whenever you want|whenever you like|when you want}, but not this year. == Come {any time|anytime} {you want|you like}, but not this year.
+We did it without {any} help and with {some|a little} tape. | Fizemos sem nenhuma ajuda e com um pouco de fita. == We did it {without any help|without help|with no help} and with {some|a little|a bit of} tape. == We did it with no help and {some|a little} tape.
 I'd do {anything} for you, and I'll do {something} on Thursday. | Eu faria qualquer coisa por você, e vou fazer alguma coisa na quinta.
 {Any} company can make money in a year like this. {Some} are still trying. | Qualquer empresa ganha dinheiro num ano como este. Algumas ainda estão tentando. == Any company makes money in a year like this. Some are still trying.
 
@@ -503,7 +503,7 @@ One negative is enough. "I said nothing" or "I didn't say anything", never both.
 ? [Reescreva com anything] She told me nothing. => She didn't tell me anything. || Didn't + anything. || She didn't tell me anything.
 After nobody, use they: "Nobody called, did they?" || Depois de nobody, o pronome é they.
 ? Nobody phoned while I was out, did {they}? || They. || did they?
-? [Diga em inglês] Não tem ninguém em casa. => There's nobody home. | There's nobody at home. | There isn't anybody home. | There's no one home. | There isn't anyone home. | There's no one at home. | Nobody's home. || Uma negação só. || There's nobody home.
+? [Diga em inglês] Não tem ninguém em casa. => There's nobody home. | There's nobody at home. | There isn't anybody home. | There's no one home. | There isn't anyone home. | There's no one at home. | Nobody's home. | There's nobody in the house. || Uma negação só. || There's nobody home.
 
 ~form
 question | answer | the same with not
@@ -522,11 +522,11 @@ In American songs and movies you'll hear "I ain't got no money". It's dialect, i
 
 ~say
 {Nobody} expects a duck. | Ninguém espera um pato.
-There's {no} hurry, {no} plan and {no} gas. | Não há pressa, nem plano, nem gasolina.
-{None} of us wanted the job, so we all voted for her. | Nenhum de nós queria o cargo, então todos votamos nela.
+There's {no} hurry, {no} plan and {no} gas. | Não há pressa, nem plano, nem gasolina. == There's no {hurry|rush}, no plan, no gas.
+{None} of us wanted the job, so we all voted for her. | Nenhum de nós queria o cargo, então todos votamos nela. == None of us wanted the {position|post}, so we all voted for her.
 I said {nothing}, twice. | Eu não disse nada, duas vezes. == I didn't say anything, twice.
 We're going {nowhere}, but we've got good seats. | Não estamos indo a lugar nenhum, mas temos bons lugares. == We aren't going anywhere, but we have good seats.
-{No} bank has ever failed for lack of meetings. | Nenhum banco jamais quebrou por falta de reuniões. == No bank {has ever failed|ever failed|has ever gone broke|has ever gone bankrupt} {for lack of|for a lack of|because of a lack of|due to a lack of} meetings.
+{No} bank has ever failed for lack of meetings. | Nenhum banco jamais quebrou por falta de reuniões. == No bank {has ever failed|ever failed|has ever gone broke|has ever gone bankrupt} {for lack of|for a lack of|because of a lack of|due to a lack of} meetings. == No bank has ever {failed|gone under|collapsed} {because of|due to|for} {lack of|a lack of} meetings.
 
 ~words
 vacancy | noun | a room or job that is free | vaga | The sign said "No {vacancy}". | vacant = vago, desocupado
@@ -767,11 +767,11 @@ All us voted for you. => All of us voted for you. | We all voted for you. :: All
 Both accept "all my life" and "all of my life". Americans use of a little more often. Songs decide by the number of beats.
 
 ~say
-{Most} secrets are boring. {Most of} mine are about cheese. | A maioria dos segredos é chata. A maioria dos meus é sobre queijo.
+{Most} secrets are boring. {Most of} mine are about cheese. | A maioria dos segredos é chata. A maioria dos meus é sobre queijo. == Most secrets are boring. Most of my secrets are about cheese.
 {All of us|~We all} voted, and {none of us} agreed. | Todos nós votamos, e nenhum de nós concordou.
 {Some of} the best ideas were {some of} the worst ones on Monday. | Algumas das melhores ideias eram algumas das piores na segunda-feira. == Some of the best ideas were some of the worst on Monday.
 He ate {half|half of} the cake and blamed {all of} us. | Ele comeu metade do bolo e culpou todos nós. == He ate {half|half of} the cake and blamed us all.
-{None of} this is your fault, but {all of} it is your job. | Nada disso é culpa sua, mas tudo isso é trabalho seu. == None of this is your fault, but {all of this|all of it} is your {job|work}.
+{None of} this is your fault, but {all of} it is your job. | Nada disso é culpa sua, mas tudo isso é trabalho seu. == None of this is your fault, but {all of this|all of it} is your {job|work}. == None of this is your fault, but it's all your job.
 {Most} investors beat the market, according to {most} investors. | A maioria dos investidores ganha do mercado, segundo a maioria dos investidores.
 
 ~words
@@ -1136,10 +1136,10 @@ Same in both. Watch the spelling: "everyone" = all people; "every one" = each si
 
 ~say
 {Each|Each one|Every one} of my socks has a different past. | Cada uma das minhas meias tem um passado diferente.
-They {each} brought a spoon. Nobody brought the soup. | Cada um trouxe uma colher. Ninguém trouxe a sopa. == {Each one|Each of them|Each person|Everyone} brought a spoon. Nobody brought the soup.
+They {each} brought a spoon. Nobody brought the soup. | Cada um trouxe uma colher. Ninguém trouxe a sopa. == {Each one|Each of them|Each person|Everyone} brought a spoon. Nobody brought the soup. == Everyone brought a spoon. Nobody brought {soup|the soup}.
 {Every|Each} wave is the first one for somebody. | Toda onda é a primeira para alguém. == {Every|Each} wave is {the first|somebody's first} for somebody. == {Every|Each} wave is somebody's {first|first one}.
 I have two ideas, and {each|each one} is afraid of the other. | Tenho duas ideias, e cada uma tem medo da outra.
-{Every} single one of you is late, and {each|each one} has a better story. | Todos vocês, sem exceção, estão atrasados, e cada um tem uma história melhor. == All of you, without exception, are late, and {each one|each of you} has a better story.
+{Every} single one of you is late, and {each|each one} has a better story. | Todos vocês, sem exceção, estão atrasados, e cada um tem uma história melhor. == All of you, without exception, are late, and {each one|each of you} has a better story. == All of you, without exception, are late, and each has a better story.
 {Each|Every} share is one vote, so {every|each} vote has a price. | Cada ação é um voto, então todo voto tem um preço.
 
 ~words

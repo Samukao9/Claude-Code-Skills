@@ -33,7 +33,7 @@ Americans say "schedule" with SK; many British speakers say it with SH. Both use
 {Are} you {doing} anything tonight? | Você vai fazer alguma coisa hoje à noite? == Are you {doing|going to do} {anything|something} tonight? == Do you have {any plans|plans} {tonight|for tonight}?
 We{'re not going} away this year. We{'re saving} money. | Não vamos viajar este ano. Estamos economizando. == We're not {going away|traveling|going to travel|taking a trip} this year. We're {saving money|saving|saving up}.
 The sun {rises} at 5:20 tomorrow, and I {plan|intend} to be asleep. | O sol nasce às 5h20 amanhã, e eu pretendo estar dormindo. == The sun {rises|comes up} at 5:20 tomorrow, and {I plan|I intend|I'm planning} to be {asleep|sleeping}.
-She{'s moving|~'s going to move} to Chicago in June. | Ela vai se mudar para Chicago em junho.
+She{'s moving|~'s going to move} to Chicago in June. | Ela vai se mudar para Chicago em junho. == She'll be moving to Chicago in June.
 Hurry! The show {begins|starts} in ten minutes. | Corre! O show começa em dez minutos. == Hurry up! The show {begins|starts} in ten minutes.
 The offer {ends|expires} at midnight on March 31, and we{'re meeting} the bank on the 30th. | A oferta termina à meia-noite de 31 de março, e vamos nos reunir com o banco no dia 30. == The offer {ends|expires} at midnight on March 31, and we're {meeting with|going to meet|going to meet with} the bank on the 30th.
 
@@ -248,7 +248,7 @@ scene: The lights went out in the middle of the meeting. Eleven people offer to 
 "I'll" when you decide at the moment of speaking: "The phone's ringing." "I'll get it." || Decisão na hora, muitas vezes em português no presente: "Deixa que eu atendo."
 ? "It's cold in here." "I __ the window." :: 'll close | close | 'm closing always || Decidi agora. || I'll close the window.
 Never use the simple present for offers: "I'll help you", not "I help you". || Erro clássico: "I help you". Oferta em inglês é I'll.
-? [Diga em inglês] Deixa que eu te ajudo com isso. => I'll help you with that. | I'll help you with this. | Let me help you with that. | I'll give you a hand with that. | Let me help you with this. || Oferta: I'll. || I'll help you with that.
+? [Diga em inglês] Deixa que eu te ajudo com isso. => I'll help you with that. | I'll help you with this. | Let me help you with that. | I'll give you a hand with that. | Let me help you with this. | {Let me|I'll} {give you a hand|help you|help you out} with {that|this}. || Oferta: I'll. || I'll help you with that.
 Promise and agree: "I'll pay you back on Friday." "I won't tell anyone." || Promessa: I'll, I won't.
 ? Thanks for the money. I {'ll pay|will pay} you back tomorrow. (pay) || Promessa. || I'll pay you back.
 "Won't" = refuses: "The car won't start." "He won't listen." || Não quer, não vai de jeito nenhum: won't. Serve até para máquinas.
@@ -275,7 +275,7 @@ The computer isn't wanting to start. => The computer won't start. :: Máquina qu
 ~say
 {I'll} be right back. | Já volto. == I'll be back {in a minute|in a second|in a moment|soon|in a sec}. == I'll come right back.
 {I'll} think about it. | Vou pensar.
-My son {won't|~doesn't} eat anything that has a color. | Meu filho não come nada que tenha cor. == My son {won't|doesn't} eat anything {that has a color|that has color|with a color|with color|colored|colorful}.
+My son {won't|~doesn't} eat anything that has a color. | Meu filho não come nada que tenha cor. == My son {won't|doesn't} eat anything {that has a color|that has color|with a color|with color|colored|colorful}. == My son {won't|doesn't} eat anything that {has any color|is colorful|is colored}.
 You{'ll} love it. I promise. | Você vai adorar. Eu prometo.
 Don't cry. {I'll} tell him it was the cat. | Não chore. Eu digo a ele que foi o gato.
 {I'll} give you the loan, but {I won't} give you any advice. | Eu te dou o empréstimo, mas não te dou conselho nenhum.
@@ -396,11 +396,11 @@ Older British English uses "shall" with I and we. Americans use "shall" almost o
 
 ~say
 You{'ll} never {guess} who I saw. | Você nunca vai adivinhar quem eu vi.
-I {bet} he{'ll cry} first. | Aposto que ele vai chorar primeiro. == I bet he'll be the first {to cry|one to cry}.
-I {doubt} they{'ll notice}. | Duvido que eles percebam.
+I {bet} he{'ll cry} first. | Aposto que ele vai chorar primeiro. == I bet he'll be the first {to cry|one to cry}. == I'll bet he'll cry first.
+I {doubt} they{'ll notice}. | Duvido que eles percebam. == I doubt they'll {notice it|realize|realize it}.
 In ten years this {will} all {be} a story. | Daqui a dez anos tudo isso vai ser uma história. == {In ten years|Ten years from now} {all this|all of this|everything} will be a story. == Ten years from now this will all be a story.
 I {hope} the soup {is|~will be} better than the speech. | Tomara que a sopa seja melhor que o discurso.
-Nobody knows where the market {will be} next year, and the people who say so {will probably charge} you for it. | Ninguém sabe onde o mercado vai estar no ano que vem, e quem diz que sabe provavelmente vai te cobrar por isso. == Nobody knows where the market {will be|is going to be} next year, and {the people|people|those} who say {so|they do|they know} will probably charge you for it.
+Nobody knows where the market {will be} next year, and the people who say so {will probably charge} you for it. | Ninguém sabe onde o mercado vai estar no ano que vem, e quem diz que sabe provavelmente vai te cobrar por isso. == Nobody knows where the market {will be|is going to be} next year, and {the people|people|those} who say {so|they do|they know} will probably charge you for it. == Nobody knows where the market {will be|is going to be} next year, and {whoever|anyone who} says {so|they do|they know} will probably charge you for it.
 
 ~words
 prediction | noun | what you say will happen | previsão | My {prediction} was wrong. | predict (verb)
@@ -497,7 +497,7 @@ Prediction: both are possible as opinion. With evidence in front of you, only go
 ? There isn't a cloud in the sky. It {'s going to be|is going to be} a beautiful day. (be, evidence) || Evidência no céu. || It's going to be.
 Going to says it's my plan; will can sound like an offer or a promise. || "I'm going to help you" informa. "I'll help you" oferece.
 ? Your friend can't reach a shelf. You say: :: I'll get it for you. | I'm going to get it for you. | I get it for you. || Oferta espontânea. || I'll get it for you.
-? [Diga em inglês] Não se preocupe, eu não vou contar pra ninguém. => Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. || Promessa: won't. || I won't tell anyone.
+? [Diga em inglês] Não se preocupe, eu não vou contar pra ninguém. => Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I'm not telling anyone. || Promessa: won't. || I won't tell anyone.
 
 ~form
 situation | will | going to
@@ -514,7 +514,7 @@ Look! That car won't stop! (you can see it) => Look! That car isn't going to sto
 Same logic in both. In American service English, "I'm going to have the burger" and "I'll have the burger" are equally polite.
 
 ~say
-OK, OK. {I'll} do it. | Tá bom, tá bom. Eu faço. == {All right, all right|Fine, fine}. I'll do it.
+OK, OK. {I'll} do it. | Tá bom, tá bom. Eu faço. == {All right, all right|Fine, fine}. I'll do it. == Okay, okay. I'll do it.
 I know. I{'m going to|~'ll} do it after lunch. | Eu sei. Vou fazer depois do almoço.
 Watch out! It{'s going to} explode! | Cuidado! Vai explodir! == {Watch out|Look out|Careful|Be careful}! It's {going to|about to} {explode|blow up}!
 One day you{'ll} thank me for this. | Um dia você vai me agradecer por isso.
@@ -631,12 +631,12 @@ We'll be marry for ten years in May. => We'll have been married for ten years in
 Same in both. In American customer service you'll hear a lot of "I'll be helping you today" and "Will that be all?"
 
 ~say
-This time next week {we'll be lying} on a beach, or in a hospital. | Na semana que vem, a esta hora, vamos estar deitados numa praia, ou num hospital.
+This time next week {we'll be lying} on a beach, or in a hospital. | Na semana que vem, a esta hora, vamos estar deitados numa praia, ou num hospital. == {This time next week|Next week at this time|At this time next week|Next week at this hour}, {we'll be lying|we're going to be lying} on a beach, or in a hospital.
 {Will you be staying|~Are you staying|~Are you going to stay|~Will you stay} for dinner? | Você vai ficar para o jantar?
-By the time you read this, {I'll have left|I'll have already left|I'll already have left|I'll have gone|~I'll be gone|~I'll already be gone}. | Quando você ler isto, eu já terei ido embora. == When you read this, {I'll have left|I'll have already left|I'll already have left|I'll be gone|I'll already be gone}.
+By the time you read this, {I'll have left|I'll have already left|I'll already have left|I'll have gone|~I'll be gone|~I'll already be gone}. | Quando você ler isto, eu já terei ido embora. == When you read this, {I'll have left|I'll have already left|I'll already have left|I'll be gone|I'll already be gone}. == By the time you read this, I'll {be long gone|have left already|be gone already}.
 Don't worry, they {won't have noticed|~must not have noticed|~probably didn't notice|~probably haven't noticed}. | Não se preocupe, eles não devem ter percebido.
 In 2050 my kids {will be complaining} about their kids. | Em 2050 meus filhos vão estar reclamando dos filhos deles.
-By the time the report comes out, the smart money {will have moved|will have already moved|will already have moved}. | Quando o relatório sair, o dinheiro esperto já terá se mexido. == When the report comes out, the smart money {will have moved|will have already moved|will already have moved}.
+By the time the report comes out, the smart money {will have moved|will have already moved|will already have moved}. | Quando o relatório sair, o dinheiro esperto já terá se mexido. == When the report comes out, the smart money {will have moved|will have already moved|will already have moved}. == {By the time|When} the report is out, the smart money {will have moved|will have already moved|will already have moved}.
 
 ~words
 midnight | noun | twelve o'clock at night | meia-noite | We'll be waiting until {midnight}. | at midnight; midday = noon
@@ -756,9 +756,9 @@ Americans use the simple present here more than the perfect: "Call me when you f
 {When} you{'re} older, you{'ll} laugh about this. | Quando você for mais velho, vai rir disso. == When {you're|you get} older, you'll laugh {about|at} this.
 I{'ll} believe it {when} I {see} it. | Só acredito vendo.
 Nobody leaves the table {until|till} everyone {has eaten|has finished eating|~is done eating|~eats}. | Ninguém sai da mesa até todos terem comido.
-{As soon as|~Once|~When} I{'ve learned|~learn} the rules, they{'ll} change them. | Assim que eu tiver aprendido as regras, eles vão mudá-las.
+{As soon as|~Once|~When} I{'ve learned|~learn} the rules, they{'ll} change them. | Assim que eu tiver aprendido as regras, eles vão mudá-las. == As soon as I've learned the rules, {they'll|they're going to} change them.
 {If} I {don't see} you again, thank you for the soup. | Se eu não te vir de novo, obrigado pela sopa.
-We{'ll} sign {when|~once|~after|~as soon as} we{'ve read|~read} every page, including the ones they don't want us to read. | Vamos assinar quando tivermos lido cada página, inclusive as que eles não querem que a gente leia.
+We{'ll} sign {when|~once|~after|~as soon as} we{'ve read|~read} every page, including the ones they don't want us to read. | Vamos assinar quando tivermos lido cada página, inclusive as que eles não querem que a gente leia. == We'll sign {when|once|after|as soon as} we've read every page, including {the ones|those|the pages} {they|that they} don't want us to read.
 
 ~words
 stamp | verb | to put an official mark on paper | carimbar | She has to {stamp} the form. | a stamp = carimbo ou selo

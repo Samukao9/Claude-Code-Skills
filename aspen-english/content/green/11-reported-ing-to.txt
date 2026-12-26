@@ -36,8 +36,8 @@ Maya {said} we {could} close early. | A Maya disse que a gente podia fechar mais
 He {told me} he {was} a doctor. | Ele me disse que era médico.
 You {said} it {would} be easy! | Você disse que ia ser fácil!
 She {told} everyone that I {snored}. | Ela contou para todo mundo que eu roncava.
-They {said} they {had} never {seen} snow. | Eles disseram que nunca tinham visto neve.
-The report {said} the company {was} healthy. Two weeks later it {was} gone. | O relatório dizia que a empresa estava saudável. Duas semanas depois, ela não existia mais.
+They {said} they {had} never {seen} snow. | Eles disseram que nunca tinham visto neve. == They said {they'd never seen|they've never seen} {snow|snow before}.
+The report {said} the company {was} healthy. Two weeks later it {was} gone. | O relatório dizia que a empresa estava saudável. Duas semanas depois, ela não existia mais. == The report said the company was healthy. Two weeks later {it didn't exist anymore|it no longer existed|it had disappeared}.
 
 ~words
 say | verb | to speak words | dizer | She didn't {say} anything. | say, said (rima com bed), said; say something to someone
@@ -148,7 +148,7 @@ I enjoy to ski. => I enjoy skiing. :: Enjoy pede -ing.
 Do you {want to dance}? | Você quer dançar?
 Can you {stop singing} for one minute? | Dá para parar de cantar por um minuto?
 You don't {have to be|need to be} perfect. | Você não precisa ser perfeito.
-I {finished reading|have finished reading} your letter and I {need to sit|have to sit} down. | Terminei de ler a sua carta e preciso me sentar.
+I {finished reading|have finished reading} your letter and I {need to sit|have to sit} down. | Terminei de ler a sua carta e preciso me sentar. == I'm done reading your letter, and I need to sit down.
 He {might know|may know} the answer. He {used to work|worked} there. | Ele talvez saiba a resposta. Ele trabalhava lá.
 We {should stop spending|ought to stop spending} money we {don't have}. | Devíamos parar de gastar dinheiro que não temos.
 
@@ -260,11 +260,11 @@ We hope seeing you soon. => We hope to see you soon. :: Hope + to.
 Same in both. "Try and" is common in speech ("Try and relax"). Write "try to".
 
 ~say
-I'm {trying to sleep}. Would you {mind turning} that off? | Estou tentando dormir. Você se importa de desligar isso?
+I'm {trying to sleep}. Would you {mind turning} that off? | Estou tentando dormir. Você se importa de desligar isso? == I'm trying to sleep. {Do|Would} you mind turning {that|it|this} off?
 He {refused to} apologize. | Ele se recusou a pedir desculpas.
 {Keep trying|Keep on trying}. You're almost there. | Continue tentando. Você está quase lá.
 We {forgot to lock} the van. | A gente esqueceu de trancar a van.
-Who {suggested eating} outside? | Quem sugeriu comer lá fora?
+Who {suggested eating} outside? | Quem sugeriu comer lá fora? == Who suggested {eating|that we eat|we eat} {outside|outdoors|out there}?
 Investors {hate losing|hate to lose} money more than they {enjoy making|like making|like to make|enjoy earning|like earning} it. | Investidores odeiam perder dinheiro mais do que gostam de ganhá-lo.
 
 ~words
@@ -381,7 +381,7 @@ I {want you to meet} my mother. | Quero que você conheça a minha mãe.
 Nobody {told us to bring} food. | Ninguém nos disse para trazer comida.
 You always {make me laugh}. | Você sempre me faz rir.
 What do you {expect me to do}? | O que você espera que eu faça?
-The government {wants people to spend}, and the central bank {wants them to save}. | O governo quer que as pessoas gastem, e o banco central quer que elas economizem.
+The government {wants people to spend}, and the central bank {wants them to save}. | O governo quer que as pessoas gastem, e o banco central quer que elas economizem. == The government wants people to spend, and the central bank wants them to {save|save money}. == The government wants people to spend money, and the central bank wants them to {save|save it|save money}.
 
 ~words
 let | verb | to allow | deixar, permitir | {Let} her finish. | let, let, let; let me know = me avise
@@ -496,8 +496,8 @@ I'm just calling {to say} hi. | Só estou ligando para dizer oi.
 Do you have a minute {to talk}? | Você tem um minuto para conversar?
 He learned Portuguese {to impress} a girl. | Ele aprendeu português para impressionar uma garota.
 There's nothing {to worry} about. | Não há nada com que se preocupar.
-We need somewhere {to sleep} and someone {to call}. | Precisamos de um lugar para dormir e de alguém para quem ligar.
-They sold the building {to pay|to pay off} the debt, and then rented it {to have} an office. | Venderam o prédio para pagar a dívida e depois o alugaram para ter um escritório.
+We need somewhere {to sleep} and someone {to call}. | Precisamos de um lugar para dormir e de alguém para quem ligar. == We need {somewhere|a place} to sleep and someone to call.
+They sold the building {to pay|to pay off} the debt, and then rented it {to have} an office. | Venderam o prédio para pagar a dívida e depois o alugaram para ter um escritório. == They sold the building to {pay|pay off} the debt and then rented it to have an office.
 
 ~words
 impress | verb | to make someone admire you | impressionar | He's doing it to {impress} her. | impressive, impressed; make a good impression

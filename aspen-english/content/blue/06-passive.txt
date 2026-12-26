@@ -34,10 +34,10 @@ Same in both. American teachers often tell students to avoid the passive in essa
 ~say
 You{'re} not {allowed} in here. | Você não tem permissão para entrar aqui. == You're not allowed to {come in|come in here|enter|enter here}. == You don't have permission to {come in|come in here|enter|enter here}.
 Mistakes {were made}. By me. | Erros foram cometidos. Por mim.
-The letter {was sent} in 1944 and {delivered} in 1986. | A carta foi enviada em 1944 e entregue em 1986.
+The letter {was sent} in 1944 and {delivered} in 1986. | A carta foi enviada em 1944 e entregue em 1986. == The letter was sent in 1944 and was delivered in 1986.
 How {is} this word {pronounced}? | Como se pronuncia esta palavra? == How do you {pronounce|say} this word?
 The cake {was eaten}, the band {was paid}, and nobody {was arrested}. | O bolo foi comido, a banda foi paga e ninguém foi preso.
-The first shares in history {were sold} in Amsterdam in 1602, and the first complaints {were heard} soon after. | As primeiras ações da história foram vendidas em Amsterdã em 1602, e as primeiras reclamações foram ouvidas logo depois.
+The first shares in history {were sold} in Amsterdam in 1602, and the first complaints {were heard} soon after. | As primeiras ações da história foram vendidas em Amsterdã em 1602, e as primeiras reclamações foram ouvidas logo depois. == The first shares in history were sold in Amsterdam in 1602, and the first complaints were heard {shortly after|shortly afterward|shortly thereafter|soon afterward|right after|right after that|soon after that|shortly after that}.
 
 ~words
 robbery | noun | the crime of stealing from a place | roubo, assalto | A bank {robbery} was reported. | rob a bank; steal money; robber
@@ -158,7 +158,7 @@ Same in both. "Being" and "been" sound close in fast American speech: BEE-ing (t
 You{'re being watched}. | Você está sendo observado.
 This {can't be repeated|~must not be repeated|~may not be repeated} outside this room. | Isto não pode ser repetido fora desta sala.
 All the tickets {have been sold|~were sold|~are sold}. | Todos os ingressos foram vendidos. == {All the|The} tickets are {all sold|sold out}.
-He wants {to be loved}, not {to be understood}. | Ele quer ser amado, não ser compreendido.
+He wants {to be loved}, not {to be understood}. | Ele quer ser amado, não ser compreendido. == He wants to be loved, not {be understood|understood}.
 It {should have been|ought to have been} fixed before you were born. | Isso devia ter sido consertado antes de você nascer. == {It|This} should have been {repaired|fixed} before you were born.
 The loan {has been approved|~was approved}, the papers {are being printed}, and nothing {can be spent} until Monday. | O empréstimo foi aprovado, os papéis estão sendo impressos, e nada pode ser gasto até segunda-feira.
 
@@ -221,7 +221,7 @@ What do you like being asked? What do you hate being told?
 ~test
 ? This work has to __ today. :: be finished | finish | been finished
 ? The room looks different. {Has|~Was} it {been painted|~painted}? (paint, news)
-? [Diga em inglês] O problema está sendo discutido agora. => The problem is being discussed {now|right now|at the moment}.
+? [Diga em inglês] O problema está sendo discutido agora. => The problem is being discussed {now|right now|at the moment}. | The problem is {now|currently} being discussed.
 ? [Corrija] Our house was been built when the storm come. It should been finished in June. => Our house was being built when the storm came. It should have been finished in June.
 open: Two people wait outside a closed door behind which something important is being decided. Say what has been said, what might be happening and what will have to be done.
 
@@ -278,11 +278,11 @@ Americans use the get-passive a lot in conversation: "He got fired", "We got rob
 
 ~say
 I {was told} there would be cake. | Me disseram que haveria bolo. == {They told me|I was told|Someone told me} there {would be|was going to be} {cake|a cake}.
-He{'s used to} {being obeyed}. | Ele está acostumado a ser obedecido.
+He{'s used to} {being obeyed}. | Ele está acostumado a ser obedecido. == He's {used|accustomed} to being obeyed.
 She {got fired|was fired} on Friday and {got hired|was hired} by the competition on Monday. | Ela foi demitida na sexta e contratada pela concorrência na segunda. == She {got fired|was fired} on Friday and {hired|was hired|got hired} by {the competition|a competitor|the competitor} on Monday.
 We {were shown} a room with no door. | Nos mostraram um quarto sem porta. == {They showed us|We were shown} a room {without a door|with no door}.
 Nobody enjoys {being compared} to a potato. | Ninguém gosta de ser comparado a uma batata. == Nobody likes {being|to be} compared {to|with} a potato.
-They {were paid|~got paid} in shares, {were promised|promised} a fortune and {were left|left} with a very nice mug. | Foram pagos em ações, lhes prometeram uma fortuna e ficaram com uma caneca muito bonita.
+They {were paid|~got paid} in shares, {were promised|promised} a fortune and {were left|left} with a very nice mug. | Foram pagos em ações, lhes prometeram uma fortuna e ficaram com uma caneca muito bonita. == They were paid in shares, promised a fortune and {got|ended up with|were left with} a very {nice|pretty|beautiful} mug.
 
 ~words
 hire | verb | to give someone a job | contratar | She got {hired} on the spot. | opposite: fire; rent = alugar (nos EUA)
@@ -404,7 +404,7 @@ It {was supposed to} be a surprise! | Era para ser surpresa!
 He{'s said to} have eaten nine eggs on a bet. | Dizem que ele comeu nove ovos numa aposta. == {They say|People say|It's said that} he ate nine eggs {on a bet|for a bet}.
 What {am} I {supposed to} do with a goat? | O que é que eu faço com um bode? == What {do|should|can} I do with a goat?
 She{'s known to} be difficult, brilliant and late. | Ela é conhecida por ser difícil, brilhante e atrasada. == She's known for being difficult, brilliant and late.
-Diversification {is supposed to} protect you, and it {is believed to|is thought to} work until everybody runs for the same door. | A diversificação deveria proteger você, e acredita-se que funcione até todos correrem para a mesma porta.
+Diversification {is supposed to} protect you, and it {is believed to|is thought to} work until everybody runs for the same door. | A diversificação deveria proteger você, e acredita-se que funcione até todos correrem para a mesma porta. == Diversification {should|is supposed to} protect you, and {it is believed to work|people believe it works|people think it works} until everybody runs for the same door. == Diversification {is supposed to|should} protect you, and it's {believed|thought} to work until everybody {runs to|runs toward|rushes to|rushes for|heads for} the same door.
 
 ~words
 haunted | adjective | with ghosts | mal-assombrado | The hotel is supposed to be {haunted}. | haunt = assombrar

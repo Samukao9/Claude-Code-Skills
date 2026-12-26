@@ -35,7 +35,7 @@ In both countries people say "It's me", not "It is I". At the start of a sentenc
 ~say
 Who's that? Do you know {him}? | Quem é aquele? Você o conhece?
 {She} loves {them}, but {they} don't know {her}. | Ela ama eles, mas eles não a conhecem.
-Give {it} to {me}. | Me dê isso.
+Give {it} to {me}. | Me dê isso. == {Give me that|Give me this|Give that to me|Give this to me}.
 {He} told {us}, and {we} told {her}. | Ele contou para nós, e nós contamos para ela.
 Don't look at {them}. Look at {me}. | Não olhe para eles. Olhe para mim.
 If {they} trust {us} with their money, {we} have to tell {them} the truth. | Se eles nos confiam o dinheiro deles, temos que lhes dizer a verdade.
@@ -155,8 +155,8 @@ Same in both. When you don't know if a person is a man or a woman, say "their": 
 What's {your} last name? | Qual é o seu sobrenome?
 {Her} brother is {my} boss. | O irmão dela é meu chefe.
 They sold {their} house and bought a boat. | Eles venderam a casa e compraram um barco.
-Somebody left {their|his|her} teeth in the bathroom. | Alguém deixou a dentadura no banheiro.
-Put {your} phone in {your} pocket and look at {my} face. | Coloque o celular no bolso e olhe para o meu rosto.
+Somebody left {their|his|her} teeth in the bathroom. | Alguém deixou a dentadura no banheiro. == Somebody left {their|his|her|the} {dentures|false teeth} in the bathroom.
+Put {your} phone in {your} pocket and look at {my} face. | Coloque o celular no bolso e olhe para o meu rosto. == Put {the phone|the cell phone} in your pocket and look at my face.
 Every country protects {its} farmers and loves {its} consumers a little less. | Todo país protege seus agricultores e ama um pouco menos seus consumidores.
 
 ~words
@@ -270,11 +270,11 @@ Same in both. Americans say "a buddy of mine" for a male friend; the British say
 
 ~say
 {Whose} turn is it? | De quem é a vez?
-The mistake was {mine}, not {yours}. | O erro foi meu, não seu.
+The mistake was {mine}, not {yours}. | O erro foi meu, não seu. == It was my mistake, not yours.
 Is he a friend of {yours}? | Ele é amigo seu?
 Our room is small. {Theirs} has a view. | O nosso quarto é pequeno. O deles tem vista.
 What's {mine} is {yours}, except the chocolate. | O que é meu é seu, menos o chocolate.
-When profits are {theirs} and losses are {ours}, something is wrong with the rules. | Quando os lucros são deles e os prejuízos são nossos, há algo errado com as regras.
+When profits are {theirs} and losses are {ours}, something is wrong with the rules. | Quando os lucros são deles e os prejuízos são nossos, há algo errado com as regras. == When {profits|the profits} are theirs and {losses|the losses} are ours, {something is wrong|there's something wrong} with the rules.
 
 ~words
 box | noun | a container with straight sides | caixa | Whose {box} is this? | plural: boxes
@@ -504,12 +504,12 @@ He did it hisself. => He did it himself. :: É himself.
 Same in both. "Help yourself!" is what Americans say when you can take food or anything you like without asking.
 
 ~say
-{Help yourself} to some coffee. | Sirva-se de café.
+{Help yourself} to some coffee. | Sirva-se de café. == Help yourself to {coffee|the coffee}.
 Did you do this {by yourself|on your own|yourself|alone}? | Você fez isso sozinho?
 We haven't seen {each other|one another} in years. | Não nos vemos há anos.
 Don't blame {yourself}. | Não se culpe.
 He laughs at his own jokes, so he's never really {by himself|alone|on his own}. | Ele ri das próprias piadas, então nunca está sozinho de verdade.
-Banks that lend to {each other|one another} have to trust {each other|one another}. | Bancos que emprestam uns aos outros precisam confiar uns nos outros.
+Banks that lend to {each other|one another} have to trust {each other|one another}. | Bancos que emprestam uns aos outros precisam confiar uns nos outros. == Banks lending to {each other|one another} {have to|need to} trust {each other|one another}.
 
 ~words
 mirror | noun | a glass where you can see yourself | espelho | He looked at himself in the {mirror}. | look in the mirror
@@ -622,11 +622,11 @@ Same in both. With time, both use 's: "today's lunch", "last week's news", "ten 
 
 ~say
 That's {Maya's} chair. Trust me. | Essa é a cadeira da Maya. Confie em mim.
-It's my {grandparents'} anniversary. | É aniversário de casamento dos meus avós.
+It's my {grandparents'} anniversary. | É aniversário de casamento dos meus avós. == It's my grandparents' wedding anniversary.
 I've forgotten the {name of} the movie. | Esqueci o nome do filme.
-We're all at {Dev's}. Come over! | Estamos todos na casa do Dev. Venha!
+We're all at {Dev's}. Come over! | Estamos todos na casa do Dev. Venha! == We're all at {Dev's|Dev's house|Dev's place}. {Come over|Come|Come on over}!
 {Tomorrow's} weather will be worse than {today's}. | O tempo de amanhã vai ser pior que o de hoje.
-{Yesterday's} price tells you nothing about the {value of} a company. | O preço de ontem não diz nada sobre o valor de uma empresa.
+{Yesterday's} price tells you nothing about the {value of} a company. | O preço de ontem não diz nada sobre o valor de uma empresa. == Yesterday's price {says nothing|doesn't say anything|tells us nothing|doesn't tell us anything|doesn't tell you anything|tells you nothing} about {the value of a company|a company's value|what a company is worth}.
 
 ~words
 grandparents | noun | your mother's or father's parents | avós | My {grandparents'} house smells of soup. | grandma, grandpa; grandson, granddaughter
@@ -682,7 +682,7 @@ Describe the house of a person you know: what's at the top, in the middle, at th
 
 ~test
 ? My __ names are Leo and Bia. :: children's | childrens' | children
-? [Diga em inglês] Qual é o nome da rua? => What's the name of the street? | What's the street called?
+? [Diga em inglês] Qual é o nome da rua? => What's the name of the street? | What's the street called? | What's the street name?
 ? [Corrija] The car of my brother is at the my uncle's. => My brother's car is at my uncle's. | My brother's car is at my uncle's place. | My brother's car is at my uncle's house.
 ? Have you read {today's} news? (today)
 open: Tell us about an object that has belonged to several people: whose it was first, whose it was later, whose it is now and what will happen at the end of the story.

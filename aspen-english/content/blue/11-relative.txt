@@ -274,7 +274,7 @@ The reason because I'm late is the snow. => The reason I'm late is the snow. | T
 Whom is fading everywhere. In America it survives in letters, in law and in the mouths of people who want you to know that they know.
 
 ~say
-She married a man {whose} boat was bigger than his house. | Ela se casou com um homem cujo barco era maior que a casa. == She {married|got married to} a man whose boat was {bigger|larger} than his house.
+She married a man {whose} boat was bigger than his house. | Ela se casou com um homem cujo barco era maior que a casa. == She {married|got married to} a man whose boat was {bigger|larger} than his house. == She married a man whose boat was bigger than the house.
 This is the town {where|~in which} nothing happened, twice. | Esta é a cidade onde nada aconteceu, duas vezes.
 {The day we met|The day that we met|On the day we met|The day when we met}, we were both looking for somebody else. | No dia em que nos conhecemos, nós dois estávamos procurando outra pessoa.
 {The reason} he's late is asleep upstairs. | O motivo do atraso dele está dormindo lá em cima. == The reason {he's late|for his delay} is {asleep|sleeping} upstairs.
@@ -338,7 +338,7 @@ What was the day your life changed? Would you have known it by the weather?
 ~test
 ? That's the man __ car was hit by a tree. :: whose | who's | that his
 ? I'd like to live in a place {where} it never gets dark. (relative, one word)
-? [Diga em inglês] Você lembra o dia em que a gente se conheceu? => Do you remember the day we met? | Do you remember the day that we met? | Do you remember the day when we met?
+? [Diga em inglês] Você lembra o dia em que a gente se conheceu? => Do you remember the day we met? | Do you remember the day that we met? | Do you remember the day when we met? | Do you remember the day we first met?
 ? [Corrija] The reason because I came is to meet the author that his books changed my life. => The reason I came is to meet the author whose books changed my life. | The reason why I came is to meet the author whose books changed my life. | The reason that I came is to meet the author whose books changed my life.
 open: Introduce five people at a funeral to someone who never met the dead man. Use whose for each. By the fifth, we should know him.
 
@@ -393,11 +393,11 @@ We stopped in Paris, that we bought socks. => We stopped in Paris, where we boug
 Same in both. Extra clauses are more common in writing. In conversation Americans simply start again: "Joan? She was a bookkeeper? She loved numbers."
 
 ~say
-My uncle, {who} has never been wrong, is lost. | Meu tio, que nunca errou, está perdido. == My uncle, who has never made a mistake, is lost.
+My uncle, {who} has never been wrong, is lost. | Meu tio, que nunca errou, está perdido. == My uncle, who has never made a mistake, is lost. == My uncle, who has never {made mistakes|been wrong|made a mistake}, is lost. == My uncle, who never {makes mistakes|made a mistake}, is lost.
 The cake, {which} was meant for the wedding, met the dog. | O bolo, que era para o casamento, encontrou o cachorro. == The cake, which was for the wedding, met the dog.
-This soup, {which} I made myself, has a story and a key in it. | Esta sopa, que eu mesmo fiz, tem uma história e uma chave dentro. == This soup, which I made myself, has a story and a key inside.
+This soup, {which} I made myself, has a story and a key in it. | Esta sopa, que eu mesmo fiz, tem uma história e uma chave dentro. == This soup, which I made myself, has a story and a key inside. == This soup, which I made myself, has a story and a key inside {it|of it}.
 Dr. Webb, {whose} patients love him, is afraid of blood. | O dr. Webb, cujos pacientes o adoram, tem medo de sangue.
-We moved to the coast, {where} we argue with a better view. | Nós nos mudamos para o litoral, onde brigamos com uma vista melhor. == We moved to the coast, where we fight with a better view.
+We moved to the coast, {where} we argue with a better view. | Nós nos mudamos para o litoral, onde brigamos com uma vista melhor. == We moved to the coast, where we fight with a better view. == We moved to the coast, where we {argued|fought} with a better view.
 The euro, {which} was going to unite us, gave us something to argue about. | O euro, que ia nos unir, nos deu assunto para brigar. == The euro, which was going to {unite us|bring us together}, gave us something to {argue|fight} about.
 
 ~words
@@ -632,11 +632,11 @@ The woman injuring in the race is better. => The woman injured in the race is be
 Same in both. These short forms live in American headlines: "Man bitten by goat sues goat."
 
 ~say
-The man {sitting|seated|~who is sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal. == The man sitting beside me is eating my newspaper.
+The man {sitting|seated|~who is sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal. == The man sitting beside me is eating my newspaper. == The man sitting {next to|beside} me is eating my paper.
 A letter {sent|mailed} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência. == A letter sent in 1971 arrived this morning, {looking good|in good shape|in good condition}.
-There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup.
+There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup. == There's something moving around in the soup.
 The woman {painted} on the ceiling is laughing at us. | A mulher pintada no teto está rindo de nós.
-There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it.
+There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it. == There's one cookie left, and two people {smiling|are smiling} at it. == There {was|is} a cookie left, and two people smiling at it.
 Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins. == Money borrowed in good times is {paid back|repaid|returned} by people {living|who live} in bad {ones|times}.
 
 ~words
