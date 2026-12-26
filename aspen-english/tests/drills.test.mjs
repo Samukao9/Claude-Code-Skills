@@ -17,6 +17,7 @@ test('verbs ask for the two past forms, accept both when there are two, and say 
   assert.deepEqual(of('be').q.stem[1], ['was', 'were', 'was/were', 'was, were']);
   assert.equal(of('go').q.why, 'Vêm de verbos diferentes.');
   assert.equal(of('go').say, 'go, went, gone');
+  assert.equal(of('be').say, 'be, was, were, been');
   assert.equal(of('go').label, 'Passado e particípio de *go*: ir');
 });
 

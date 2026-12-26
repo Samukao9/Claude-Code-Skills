@@ -1,6 +1,6 @@
-// Irregular verbs in families, each with the reason of its forms. American forms come first after "/".
+// Irregular verbs in families, each with the reason of its forms. "/" separates two right forms, the more American one first.
 
-= Nada muda | O verbo já terminava em t ou d. A terminação antiga do passado também era um t ou d, e as duas se fundiram em uma só. O que sobra para mostrar o tempo é o resto da frase: I put it here yesterday.
+= Nada muda | O verbo já terminava em t ou d. A terminação antiga do passado também era um t ou d, e na maioria deles as duas se fundiram em uma só. Outros, como let e burst, tinham vogal própria no passado e acabaram imitando a fila. O que sobra para mostrar o tempo é o resto da frase: I put it here yesterday.
 put put put | pôr, colocar
 cut cut cut | cortar
 hit hit hit | bater, atingir
@@ -16,10 +16,12 @@ bet bet bet | apostar
 burst burst burst | estourar
 cast cast cast | lançar, escalar (elenco)
 upset upset upset | chatear, transtornar
-broadcast broadcast broadcast | transmitir
-forecast forecast forecast | prever (o tempo)
+broadcast broadcast/broadcasted broadcast/broadcasted | transmitir
+forecast forecast/forecasted forecast/forecasted | prever (o tempo)
 bid bid bid | dar um lance
-fit fit fit | servir, caber
+fit fit/fitted fit/fitted | servir, caber
+knit knit/knitted knit/knitted | tricotar
+wet wet/wetted wet/wetted | molhar
 rid rid rid | livrar (de um incômodo)
 shed shed shed | perder (folhas, pelo)
 slit slit slit | cortar em fenda
@@ -32,7 +34,7 @@ lend lent lent | emprestar (dar)
 bend bent bent | dobrar, curvar
 build built built | construir
 
-= A vogal longa encurta e entra um t | Com o t grudado no fim, a sílaba ficou fechada, e o inglês encurtou a vogal: /i/ virou /ɛ/. Por isso kept, slept e felt têm a mesma vogal de bed.
+= A vogal longa encurta e entra um t | Com o t grudado, a palavra passou a terminar em duas consoantes, e antes delas o inglês encurtou a vogal: /i/ virou /ɛ/. Por isso kept, slept e felt têm a mesma vogal de bed.
 keep kept kept | manter, guardar
 sleep slept slept | dormir
 feel felt felt | sentir
@@ -40,23 +42,26 @@ leave left left | sair, deixar
 mean meant meant | querer dizer
 deal dealt dealt | lidar, negociar
 sweep swept swept | varrer
-kneel knelt knelt | ajoelhar
+kneel knelt/kneeled knelt/kneeled | ajoelhar
 creep crept crept | andar sorrateiro
 weep wept wept | chorar
 
-= Só a vogal encurta | O verbo já terminava em d ou t, então a terminação sumiu dentro dele. Sobrou a marca que ela deixou: a vogal curta.
+= Só a vogal encurta | O verbo já terminava em d ou t, então a terminação sumiu dentro dele. Sobrou a marca que ela deixou: a vogal curta. Em flee o d entrou de verdade, e a vogal encurtou do mesmo jeito.
 meet met met | encontrar, conhecer
 feed fed fed | alimentar
 lead led led | liderar, levar a
-read read read | ler (o passado soa como "red")
+read read~ read~ | ler (o passado soa como "red")
 bleed bled bled | sangrar
 breed bred bred | criar (animais)
-speed sped sped | acelerar
+speed sped/speeded sped/speeded | acelerar
 flee fled fled | fugir
-light lit lit | acender
+light lit/lighted lit/lighted | acender
 slide slid slid | deslizar
 shoot shot shot | atirar, filmar
+
+= Vogal curta e -en | O passado encurtou a vogal, como em meet e read. O particípio guardou o -en antigo, e com ele o t e o d dobram na escrita.
 hide hid hidden | esconder
+bite bit bitten | morder
 
 = Tudo termina em -ought ou -aught | Havia ali um som parecido com o "ch" do alemão, que o inglês parou de falar. O gh ficou na escrita como lembrança dele. Todos rimam: bought, caught, thought.
 think thought thought | pensar, achar
@@ -67,49 +72,54 @@ seek sought sought | buscar
 catch caught caught | pegar, apanhar
 teach taught taught | ensinar
 
-= i, a, u | Trocar a vogal de dentro para mostrar o tempo é um sistema muito antigo, da época em que o inglês e o alemão eram uma língua só. O português faz algo parecido em "faço, fiz". Nesta família cada forma guardou a sua vogal.
+= i, a, u | Trocar a vogal de dentro para mostrar o tempo é um sistema muito antigo, da época em que o inglês e o alemão eram uma língua só. O português faz algo parecido em "faço, fiz". Nesta família cada forma guardou a sua vogal. Na fala, muito americano já usa o u de shrunk, sunk e sprung também no passado.
 sing sang sung | cantar
 ring rang rung | tocar (sino, telefone)
 drink drank drunk | beber
 swim swam swum | nadar
 begin began begun | começar
-sink sank sunk | afundar
-shrink shrank shrunk | encolher
-stink stank stunk | feder
-spring sprang sprung | saltar, brotar
+sink sank/sunk sunk | afundar
+shrink shrank/shrunk shrunk | encolher
+stink stank/stunk stunk | feder
+spring sprang/sprung sprung | saltar, brotar
 
-= i, u, u | É a mesma família de sing, com um passo a menos: o passado e o particípio acabaram iguais.
+= i, u, u | É a mesma família de sing, com um passo a menos: o passado e o particípio acabaram iguais. Hang e sneak não tinham i e copiaram o u dos outros.
 win won won | ganhar, vencer
 stick stuck stuck | grudar, enfiar
 dig dug dug | cavar
-hang hung hung | pendurar
+hang hung hung | pendurar (enforcar é regular: hanged)
 swing swung swung | balançar
 spin spun spun | girar
 sting stung stung | picar, arder
 cling clung clung | agarrar-se
 string strung strung | enfileirar, pôr corda
 strike struck struck | golpear, fazer greve
-sneak snuck snuck | entrar escondido
+sneak snuck/sneaked snuck/sneaked | entrar escondido
 fling flung flung | arremessar
+sling slung slung | pendurar no ombro, lançar
+wring wrung wrung | torcer (roupa molhada)
 
-= Particípio em -en com o som "ou" | O -en é a terminação antiga do particípio, a mesma de written e given. O passado mudou a vogal, e o particípio copiou a vogal do passado: broke, broken.
+= Particípio em -en com o som "ou" | O -en é a terminação antiga do particípio, a mesma de written e given. O passado copiou a vogal do particípio: antes se dizia brake, e foi broken que puxou broke.
 break broke broken | quebrar
 speak spoke spoken | falar
 steal stole stolen | roubar, furtar
 freeze froze frozen | congelar
 choose chose chosen | escolher
 wake woke woken | acordar
+awake awoke awoken | despertar
 weave wove woven | tecer
 
-= *i* longo, *o*, *i* curto + *-en* | A vogal troca duas vezes: drive com "ai", drove com "ou", driven com i curto. A letra i do particípio é a mesma do verbo, mas o som encurtou.
+= *i* longo, *o*, *i* curto + *-en* | A vogal troca duas vezes: drive com "ai", drove com "ou", driven com i curto. A letra i do particípio é a mesma do verbo, mas o som é o curto. Dive era regular, e os americanos criaram dove por imitação de drove.
 drive drove driven | dirigir
 write wrote written | escrever
 ride rode ridden | andar de, cavalgar
 rise rose risen | subir, nascer (sol)
 arise arose arisen | surgir
+stride strode stridden | andar a passos largos
+dive dove~/dived dived | mergulhar
 strive strove/strived striven/strived | esforçar-se
 
-= -ew e -own | O w do fim atraiu a vogal no passado e segurou o n do particípio, que é o que restou do -en: know + n deu known.
+= -ew e -own | O passado termina em -ew, com som de "u", e o particípio em -n, que é o que restou do -en: know + n deu known. Draw segue a fila com a vogal dele: drawn.
 know knew known | saber, conhecer
 grow grew grown | crescer, cultivar
 throw threw thrown | jogar, arremessar
@@ -124,21 +134,21 @@ shake shook shaken | sacudir
 mistake mistook mistaken | confundir
 undertake undertook undertaken | assumir, empreender
 forsake forsook forsaken | abandonar
+partake partook partaken | participar, tomar parte
 
-= -ore e -orn | O r segurou a vogal "o" no passado, e o -en virou um n colado nele: wore, worn.
+= -ore e -orn | O particípio perdeu o *e* do -en, e o n colou no r: worn, torn. O passado copiou dele a vogal "o": antes se dizia *tare* e *sware*.
 wear wore worn | vestir, usar
 tear tore torn | rasgar
 bear bore borne | suportar
 swear swore sworn | jurar, xingar
 
-= O particípio volta para a vogal do verbo | Só o passado mudou de vogal. O particípio guardou a do verbo e ganhou o -en ou o -n: give, given; see, seen.
+= O particípio volta para a vogal do verbo | Só o passado mudou de vogal. O particípio guardou a do verbo e ganhou o -en ou o -n: give, given; see, seen. Em beat nem o passado mudou.
 give gave given | dar
 forgive forgave forgiven | perdoar
 forbid forbade forbidden | proibir
 eat ate eaten | comer
 fall fell fallen | cair
 see saw seen | ver
-bite bit bitten | morder
 beat beat beaten | vencer, bater
 
 = O particípio volta a ser igual ao verbo | Estes perderam o -en do particípio, e por isso a terceira forma repete a primeira. Diga em sequência: come, came, come.
@@ -156,14 +166,14 @@ hold held held | segurar
 find found found | encontrar, achar
 bind bound bound | amarrar
 grind ground ground | moer
-wind wound wound | dar corda, serpentear
+wind~ wound~ wound~ | dar corda, serpentear
 
 = -ood | O n de stand só existia no presente. O passado nunca teve n, e a vogal é a de good.
 stand stood stood | ficar de pé
 understand understood understood | entender
 withstand withstood withstood | resistir a
 
-= Encolheram de tanto uso | Eram quase regulares: *maked, haved, sayed*. As palavras mais usadas são as que mais se gastam, e a consoante do meio caiu. Said soa como "sed".
+= Encolheram de tanto uso | Eram quase regulares: *maked, haved*. As palavras mais usadas são as que mais se gastam, e a consoante do meio caiu. Paid e laid são regulares no som, e só a escrita mudou. Em said e heard a vogal também encurtou: said soa como "sed", e heard rima com bird.
 have had had | ter
 make made made | fazer, fabricar
 say said said | dizer
@@ -174,7 +184,7 @@ hear heard heard | ouvir
 
 = Uma troca só | A vogal muda uma vez, e a mesma forma serve para o passado e para o particípio.
 sit sat sat | sentar
-spit spat spat | cuspir
+spit spat/spit spat/spit | cuspir
 babysit babysat babysat | cuidar de criança
 shine shone/shined shone/shined | brilhar
 
@@ -192,21 +202,21 @@ undo undid undone | desfazer
 lie lay lain | deitar-se, ficar deitado
 lose lost lost | perder
 
-= Regulares nos Estados Unidos | Na Inglaterra estes ainda aparecem com t no fim: learnt, burnt, dreamt. O inglês americano preferiu regularizar, e você só precisa reconhecer a forma britânica.
-learn learned learned/learnt | aprender
-burn burned burned/burnt | queimar
-dream dreamed dreamed/dreamt | sonhar
-spell spelled spelled/spelt | soletrar
-spill spilled spilled/spilt | derramar
-smell smelled smelled/smelt | cheirar
-lean leaned leaned/leant | encostar-se
-leap leaped leaped/leapt | saltar
-spoil spoiled spoiled/spoilt | estragar, mimar
+= Regulares nos Estados Unidos | Na Inglaterra estes ainda aparecem com t no fim: learnt, burnt, dreamt. O inglês americano prefere a forma regular, mas dreamt, burnt e leapt também aparecem por lá.
+learn learned/learnt learned/learnt | aprender
+burn burned/burnt burned/burnt | queimar
+dream dreamed/dreamt dreamed/dreamt | sonhar
+spell spelled/spelt spelled/spelt | soletrar
+spill spilled/spilt spilled/spilt | derramar
+smell smelled/smelt smelled/smelt | cheirar
+lean leaned/leant leaned/leant | encostar-se
+leap leaped/leapt leaped/leapt | saltar
+spoil spoiled/spoilt spoiled/spoilt | estragar, mimar
 
 = Passado regular, particípio antigo | O passado já se regularizou com -ed. O particípio em -n resiste, e muitas vezes vira adjetivo: a proven method, swollen feet.
 show showed shown | mostrar
 prove proved proven/proved | provar
-sew sewed sewn | costurar
-swell swelled swollen | inchar
-mow mowed mown/mowed | cortar grama
+sew sewed sewn/sewed | costurar
+swell swelled swollen/swelled | inchar
+mow mowed mowed/mown | cortar grama
 shave shaved shaved/shaven | fazer a barba, raspar

@@ -1,12 +1,41 @@
 // Builds a sentence in any tense, piece by piece, so that the screen can show what each piece does.
 
-const VOWEL = /[aeiou]/, HARD = /(s|x|z|ch|sh|o)$/;
 /** Short verbs that end in consonant, vowel, consonant double the last letter. So do these longer ones, strong at the end. */
-const doubles = v => (/^[^aeiou]*[aeiou][^aeiouwxy]$/.test(v) || /^(begin|forget|prefer|occur|admit|commit|permit|refer|regret|control|upset|babysit)$/.test(v));
+const LONG = new Set(('abet abhor abut acquit admit allot annul babysit beget begin beset bootleg commit compel concur confer control debug defer deter dispel eavesdrop embed emit equip ' +
+  'excel expel forbid forget format handicap incur infer input kidnap leapfrog occur offset omit outbid outfit outrun outwit overlap overrun patrol permit prefer preset program propel ' +
+  'rebel rebut recur refer refit regret remit repel rerun reset sidestep sublet submit transfer transmit typeset undercut underpin unpin unplug unwrap unzip upset zigzag').split(' '));
+const SHORT = /^(?:[^aeiou]|qu)*[aeiou][^aeiouwxy]$/;
+/** The verb as it stands before -ing and -ed: "stop" -> "stopp", "panic" -> "panick". */
+const readied = v => (SHORT.test(v) || LONG.has(v) ? v + v.at(-1) : /ic$/.test(v) ? `${v}k` : v);
+const HISSES = v => /(?:s|x|z|(?<!stoma)ch|sh|[^aeiou]o)$/.test(v) && v !== 'solo';
 
-export const sOf = v => (v === 'have' ? 'has' : v === 'be' ? 'is' : HARD.test(v) ? `${v}es` : /[^aeiou]y$/.test(v) ? `${v.slice(0, -1)}ies` : `${v}s`);
-export const ingOf = v => (/ie$/.test(v) ? `${v.slice(0, -2)}ying` : v !== 'be' && /[^eoy]e$/.test(v) ? `${v.slice(0, -1)}ing` : doubles(v) ? `${v}${v.at(-1)}ing` : `${v}ing`);
-export const edOf = v => (/e$/.test(v) ? `${v}d` : /[^aeiou]y$/.test(v) ? `${v.slice(0, -1)}ied` : doubles(v) ? `${v}${v.at(-1)}ed` : `${v}ed`);
+export const sOf = v => (v === 'have' ? 'has' : v === 'be' ? 'is' : HISSES(v) ? `${/z$/.test(v) ? readied(v) : v}es` : /[^aeiou]y$/.test(v) ? `${v.slice(0, -1)}ies` : `${v}s`);
+export const ingOf = v => (/ie$/.test(v) ? `${v.slice(0, -2)}ying` : v !== 'be' && /[^eoy]e$/.test(v) ? `${v.slice(0, -1)}ing` : `${readied(v)}ing`);
+export const edOf = v => (/e$/.test(v) ? `${v}d` : /[^aeiou]y$/.test(v) ? `${v.slice(0, -1)}ied` : `${readied(v)}ed`);
+
+const PREFIXES = 'be for fore in inter mis out over re sub type un under up with'.split(' ');
+/** Verbs that only look like a prefix and a verb of the table. */
+const WHOLE = new Set('befit behave belay belie interleave outfit relay'.split(' '));
+/** [past forms, participles]. A verb with a prefix changes like the verb inside it: "rewrite" like "write". */
+function formsOf(verb, irregular) {
+  if (Object.hasOwn(irregular, verb)) return irregular[verb].map(x => x.split('/'));
+  const prefix = WHOLE.has(verb) ? undefined : PREFIXES.find(p => verb.startsWith(p) && Object.hasOwn(irregular, verb.slice(p.length)));
+  return prefix ? irregular[verb.slice(prefix.length)].map(x => x.split('/').map(w => prefix + w)) : [[edOf(verb)], [edOf(verb)]];
+}
+
+/** The verb behind a form that somebody typed: "going" -> "go". What is already a verb of the table, or has no other behind it, stays. */
+export function baseVerb(typed, irregular, isWord) {
+  if (/^(?:am|is|are)$/.test(typed)) return 'be';
+  if (Object.hasOwn(irregular, typed)) return typed;
+  const table = Object.keys(irregular), cuts = ['s', 'es', 'd', 'ed', 'ing'].filter(end => typed.endsWith(end)).map(end => typed.slice(0, -end.length));
+  const others = [...PREFIXES.filter(p => typed.startsWith(p)).flatMap(p => table.map(v => p + v)), ...cuts.flatMap(c => [c, `${c}e`, c.slice(0, -1), c.replace(/i$/, 'y'), c.replace(/y$/, 'ie')])];
+  return [...table, ...others.filter(v => v.length > 2 && isWord(v))].find(v => [sOf(v), ingOf(v), ...formsOf(v, irregular).flat()].includes(typed)) ?? typed;
+}
+
+/** Alone, these would be heard as another word: the present of "read", the "tear" of the eye. The voice gets words that sound right. */
+const HEARD = { read: 'read, red, red', tear: 'tare, tore, torn', wind: 'wined, wound up, wound up' };
+/** The three forms for the voice: the first of each, and was and were together. @param {{b: string, p: string, pp: string}} v */
+export const spokenForms = ({ b, p, pp }) => HEARD[b] ?? [b, ...(b === 'be' ? p.split('/') : [p.split('/')[0]]), pp.split('/')[0]].join(', ');
 
 /** name in English and Portuguese, the time it talks about, and the helpers before the verb: "+" marks the one that changes with the subject. */
 export const TENSES = {
@@ -43,7 +72,7 @@ const pieceOf = (verb, text) => {
  * @returns {{k: 'subject'|'aux'|'not'|'verb'|'rest'|'end', text: string, end?: number}[]}
  */
 export function conjugate({ tense, subject, verb, form = '+', rest: tail = '', irregular }) {
-  const t = TENSES[tense], [past, participle] = irregular[verb]?.map(x => x.split('/')) ?? [[edOf(verb)], [edOf(verb)]];
+  const t = TENSES[tense], [past, participle] = formsOf(verb, irregular);
   const was = past.length > 1 && verb === 'be' ? agree('were', subject) : past[0];
   let aux = t.aux ? t.aux.map((a, i) => (i === 0 ? agree(a, subject) : a)) : [], main;
   if (t.aux) main = { ing: ingOf(verb), pp: participle[0], base: verb }[t.end];

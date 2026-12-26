@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { conjugate, contracted, ingOf, edOf, sOf, TENSES } from '../app/js/core/tenses.js';
+import { conjugate, contracted, ingOf, edOf, sOf, baseVerb, spokenForms, TENSES } from '../app/js/core/tenses.js';
 
 const irregular = { go: ['went', 'gone'], write: ['wrote', 'written'], have: ['had', 'had'], be: ['was/were', 'been'], get: ['got', 'gotten/got'] };
 const say = (tense, subject, verb, form = '+') => conjugate({ tense, subject, verb, form, irregular }).map(p => p.text).join(' ').replace(/ ([?.])/g, '$1');
@@ -9,6 +9,43 @@ test('the endings follow the spelling rules', () => {
   assert.deepEqual(['work', 'watch', 'study', 'play', 'go', 'miss', 'have'].map(sOf), ['works', 'watches', 'studies', 'plays', 'goes', 'misses', 'has']);
   assert.deepEqual(['work', 'write', 'stop', 'study', 'lie', 'see', 'open', 'ski', 'begin'].map(ingOf), ['working', 'writing', 'stopping', 'studying', 'lying', 'seeing', 'opening', 'skiing', 'beginning']);
   assert.deepEqual(['work', 'love', 'stop', 'study', 'play', 'open', 'ski', 'fix'].map(edOf), ['worked', 'loved', 'stopped', 'studied', 'played', 'opened', 'skied', 'fixed']);
+});
+
+test('a longer verb doubles the last letter when its last syllable is the strong one', () => {
+  assert.deepEqual(['quit', 'quiz', 'squat', 'transfer', 'forbid', 'infer', 'compel', 'excel', 'equip', 'submit', 'input', 'visit', 'listen', 'travel', 'cancel', 'focus'].map(ingOf),
+    ['quitting', 'quizzing', 'squatting', 'transferring', 'forbidding', 'inferring', 'compelling', 'excelling', 'equipping', 'submitting', 'inputting', 'visiting', 'listening', 'traveling', 'canceling', 'focusing']);
+  assert.deepEqual(['transfer', 'incur', 'kidnap', 'program', 'offer', 'open'].map(edOf), ['transferred', 'incurred', 'kidnapped', 'programmed', 'offered', 'opened']);
+});
+
+test('a final C keeps its sound with a K, and a final O takes -es only after a consonant', () => {
+  assert.deepEqual(['panic', 'picnic', 'traffic'].flatMap(v => [ingOf(v), edOf(v)]), ['panicking', 'panicked', 'picnicking', 'picnicked', 'trafficking', 'trafficked']);
+  assert.deepEqual(['echo', 'veto', 'video', 'radio', 'shampoo', 'solo', 'stomach', 'quiz', 'buzz'].map(sOf), ['echoes', 'vetoes', 'videos', 'radios', 'shampoos', 'solos', 'stomachs', 'quizzes', 'buzzes']);
+});
+
+test('a verb with a prefix changes like the verb inside it', () => {
+  const inside = { ...irregular, understand: ['understood', 'understood'], lay: ['laid', 'laid'], fit: ['fit/fitted', 'fit/fitted'] };
+  const past = verb => conjugate({ tense: 'past-simple', subject: 'She', verb, irregular: inside }).at(-1).text;
+  assert.deepEqual(['rewrite', 'misunderstand', 'undergo', 'overlay', 'forgo'].map(past), ['rewrote', 'misunderstood', 'underwent', 'overlaid', 'forwent']);
+  assert.deepEqual(['relay', 'outfit', 'belie', 'behave'].map(past), ['relayed', 'outfitted', 'belied', 'behaved'], 'these only look like it');
+  assert.equal(say('present-perfect', 'He', 'rewrite'), 'He has rewritten');
+});
+
+test('a form that somebody types leads to its verb', () => {
+  const all = { ...irregular, lie: ['lay', 'lain'], lay: ['laid', 'laid'], see: ['saw', 'seen'], feed: ['fed', 'fed'], find: ['found', 'found'] };
+  const words = new Set('go goes going work worked see saw seed feed fee fed sing found find study studies stop stopping are am is be been rewrite rewrote bring miss dress'.split(' '));
+  const of = v => baseVerb(v, all, w => words.has(w));
+  assert.deepEqual(['going', 'goes', 'worked', 'studies', 'stopping', 'are', 'am', 'been', 'saw', 'found', 'rewrote', 'written'].map(of), ['go', 'go', 'work', 'study', 'stop', 'be', 'be', 'be', 'see', 'find', 'rewrite', 'write']);
+  assert.deepEqual(['lay', 'feed', 'sing', 'bring', 'miss', 'dress', 'work', 'seed'].map(of), ['lay', 'feed', 'sing', 'bring', 'miss', 'dress', 'work', 'seed'], 'already a verb');
+});
+
+test('the voice reads the three forms, and was and were together', () => {
+  assert.equal(spokenForms({ b: 'be', p: 'was/were', pp: 'been' }), 'be, was, were, been');
+  assert.equal(spokenForms({ b: 'sneak', p: 'snuck/sneaked', pp: 'snuck/sneaked' }), 'sneak, snuck, snuck');
+});
+
+test('a voice reads a lone "read" or "tear" as another word, so it gets one that sounds right', () => {
+  assert.equal(spokenForms({ b: 'read', p: 'read', pp: 'read' }), 'read, red, red');
+  assert.equal(spokenForms({ b: 'tear', p: 'tore', pp: 'torn' }), 'tare, tore, torn');
 });
 
 test('each of the twelve tenses, in the affirmative', () => {

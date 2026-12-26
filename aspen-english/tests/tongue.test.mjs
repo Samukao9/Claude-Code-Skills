@@ -131,6 +131,8 @@ test('the build marks what a page explains, and leaves alone what is said, typed
   assert.deepEqual(at.unit(unit), { ...unit, pt: 'o *be*', why: told, teach: [{ en: 'Use be.', pt: 'Use *be*.', qs: [{ ...q, ...marks }] }], talk: { ...unit.talk, qs: [{ ...q, ...marks }] }, read: { ...unit.read, qs: [{ ...q, ...marks }] }, test: { qs: [{ ...q, ...marks }], open: 'Use be.' },
     watch: [{ wrong: 'I is.', right: ['I am.'], why: 'Com *I* vai *am*.' }], words: [{ w: 'be', pt: 'ser do be', more: 'vem de *being*' }], covers: [{ pt: 'o *be*', at: ['x 1A'], in: ['t1'] }] });
   assert.deepEqual(at.unit({ ...unit, why: undefined, covers: undefined }).covers, undefined, 'a unit without the two parts stays without them');
+  assert.deepEqual(at.family({ name: 'Com be', why: 'O be.', verbs: [{ b: 'be', p: 'was', pp: 'been', pt: 'ser, o be' }] }), { name: 'Com *be*', why: 'O *be*.', verbs: [{ b: 'be', p: 'was', pp: 'been', pt: 'ser, o *be*' }] });
+  assert.deepEqual(at.place({ w: 'at', pt: 'no be', ex: 'I am {at} home.', tr: 'Eu sou do be.' }), { w: 'at', pt: 'no *be*', ex: 'I am {at} home.', tr: 'Eu sou do be.' });
   assert.deepEqual(at.list({ key: 'k', name: 'Com be', lead: 'O be.', groups: [{ name: 'Só be', why: 'O be.', items: [{ en: 'be', pt: 'ser; o be', ex: 'I {am}.', tr: 'Eu sou do be.' }] }] }), { key: 'k', name: 'Com *be*', lead: 'O *be*.', groups: [{ name: 'Só *be*', why: 'O *be*.', items: [{ en: 'be', pt: 'ser; o *be*', ex: 'I {am}.', tr: 'Eu sou do be.' }] }] });
 });
 

@@ -76,7 +76,7 @@ function rootPage(app, actions, id, spot) {
 
 const MOVES = new Set(['into', 'out of', 'onto', 'off', 'through', 'across', 'along', 'around', 'past', 'to', 'from', 'toward', 'up', 'down']);
 function placesPart(app, actions, [name]) {
-  const card = p => h('li', { class: 'place-card', id: `lugar-${p.w.replaceAll(' ', '-')}` }, place(p.w), h('div', {}, h('h3', { class: 'en', lang: 'en' }, p.w), h('p', { class: 'muted small' }, p.pt)), h('div', { class: 'ex' }, hearRow(bare(p.ex)), h('div', {}, formed(p.ex), h('p', { class: 'muted small' }, p.tr))));
+  const card = p => h('li', { class: 'place-card', id: `lugar-${p.w.replaceAll(' ', '-')}` }, place(p.w), h('div', {}, h('h3', { class: 'en', lang: 'en' }, p.w), h('p', { class: 'muted small' }, mixed(p.pt))), h('div', { class: 'ex' }, hearRow(bare(p.ex)), h('div', {}, formed(p.ex), h('p', { class: 'muted small' }, p.tr))));
   return page({ title: 'Lugares e caminhos', lead: 'A bola dourada é aquilo de que a frase fala.', back: HOME, seed: 31 },
     h('p', {}, mixed('O português resolve quase tudo com "em". O inglês pergunta que imagem está na cabeça de quem fala: um espaço que envolve (*in*), uma superfície que encosta (*on*) ou só um ponto no mapa (*at*). '), h('a', { href: '#guia/gramatica/g099' }, 'Ver o porquê completo'), '.'),
     later(loadGuide, ({ places }) => {

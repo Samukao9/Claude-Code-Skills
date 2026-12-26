@@ -7,7 +7,7 @@ const clean = s => s.trim().replace(/\s+/g, ' ');
 /** Every line that is not empty nor a note, with its number. */
 const linesOf = text => text.split('\n').map((l, i) => [clean(l), i + 1]).filter(([l]) => l && !l.startsWith('//'));
 
-/** "= family | reason", and under it "go went gone | ir", with "/" between two forms of the same tense. */
+/** "= family | reason", and under it "go went gone | ir", with "/" between two forms of the same tense and "~" after the one that takes the second reading of its word ("read read~ read~"). */
 export function parseVerbs(text) {
   const groups = [], errors = [], seen = new Set();
   for (const [line, n] of linesOf(text)) {
@@ -18,9 +18,11 @@ export function parseVerbs(text) {
     const forms = left.split(' ');
     if (!groups.length) { fail('verb outside a family'); continue; }
     if (forms.length !== 3) { fail('expected the three forms of the verb'); continue; }
-    if (seen.has(forms[0])) { fail(`"${forms[0]}" is here twice`); continue; }
-    seen.add(forms[0]);
-    groups.at(-1).verbs.push({ b: forms[0], p: forms[1], pp: forms[2], pt: right });
+    const base = forms[0].replace('~', '');
+    if (seen.has(base)) { fail(`"${base}" is here twice`); continue; }
+    seen.add(base);
+    const second = forms.flatMap((f, i) => f.split('/').filter(w => w.endsWith('~')).map(w => `${['b', 'p', 'pp'][i]}:${w.slice(0, -1)}`)), [b, p, pp] = forms.map(f => f.replaceAll('~', ''));
+    groups.at(-1).verbs.push({ b, p, pp, pt: right, ...(second.length > 0 && { second }) });
   }
   return { groups, errors };
 }

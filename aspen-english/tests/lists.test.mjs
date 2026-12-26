@@ -8,6 +8,12 @@ test('verbs come in families, each with its reason', () => {
   assert.deepEqual(groups, [{ name: 'Nada muda', why: 'O verbo já terminava em t.', verbs: [{ b: 'put', p: 'put', pp: 'put', pt: 'pôr' }, { b: 'get', p: 'got', pp: 'gotten/got', pt: 'conseguir, ficar' }] }]);
 });
 
+test('a form said with the second reading of its word is marked with ~', () => {
+  const { groups, errors } = parseVerbs('= A | b\nread read~ read~ | ler\ndive dove~/dived dived | mergulhar\nput put put | pôr\n');
+  assert.deepEqual(errors, []);
+  assert.deepEqual(groups[0].verbs, [{ b: 'read', p: 'read', pp: 'read', pt: 'ler', second: ['p:read', 'pp:read'] }, { b: 'dive', p: 'dove/dived', pp: 'dived', pt: 'mergulhar', second: ['p:dove'] }, { b: 'put', p: 'put', pp: 'put', pt: 'pôr' }]);
+});
+
 test('a verb without its three forms, twice in the list, or outside a family is refused', () => {
   assert.match(parseVerbs('put put | pôr').errors.join(), /verbs\.txt:1/);
   assert.match(parseVerbs('= A | b\nput put | pôr').errors.join(), /three forms/);

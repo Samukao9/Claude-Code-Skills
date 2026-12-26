@@ -50,7 +50,7 @@ pairs: big/biggie, dog/doggy, luck/lucky, rock/rocky, sleep/sleepy
 line: Stop at the club and pick up a big black bag.
 # s-cluster | sk sp st | S no começo sem "es" (ski, stop)
 also: encontro de consoantes
-mouth: Comece direto no chiado do S, comprido, e emende a consoante.
+mouth: Comece direto no S, comprido, e emende a consoante.
 trap: Colocar um "i" antes: "iski", "istop", "ispeak".
 words: ski, stop, speak, slope, snow, student
 pairs: state/estate, steam/esteem, sleep/asleep, spire/aspire, stray/astray
@@ -81,7 +81,7 @@ words: cup, lunch, money, job, lock, body
 pairs: cut/cot, luck/lock, nut/not, duck/dock, bucks/box
 line: My mom got a hot lunch and lots of money.
 # law-low | ɔ oʊ | "Law" e "low" (ɔ e oʊ)
-mouth: ɔ é um som só, parado. oʊ desliza e termina com os lábios fechando em "u".
+mouth: ɔ é um som só, parado. oʊ desliza e termina com os lábios fechando em "u". Muitos americanos dizem "law" com o ɑ de "lock", e os dois jeitos estão certos.
 trap: Cortar o fim de "go", "no", "cold".
 words: call, coat, talk, toast, cold, hold
 pairs: call/coal, bought/boat, saw/so, law/low, caught/coat
@@ -96,7 +96,7 @@ line: She worked, cleaned, waited and finally relaxed.
 # s-endings | s z ɪz | Final -s (works, calls, watches)
 also: pronúncia do plural e da terceira pessoa
 mouth: Depois de som sem voz, S. Depois de som com voz, Z. Depois de s, z, sh, ch, x e do som final de *change*, a sílaba extra ɪz.
-trap: Esquecer o -s ou chiar todos iguais.
+trap: Esquecer o -s ou dizer todos com o mesmo S.
 words: works, calls, watches, boots, gloves, boxes
 pairs: work/works, call/calls, watch/watches, glove/gloves, price/prices
 line: He cleans gloves, checks boots and watches boxes.
@@ -108,12 +108,12 @@ pairs: some/sun, sun/sung, thin/thing, seem/seen, win/wing
 line: Some young men can sing in the morning sun.
 # dark-l | ɫ | L no fim (cold, feel, bottle)
 mouth: A ponta da língua sobe e encosta atrás dos dentes. Segure ali.
-trap: Trocar por U: "couldi", "feeu", "botou".
+trap: Trocar por U: "coud", "fiu", "bótou".
 words: cold, feel, bottle, people, help, all
 pairs: feel/few, tool/two, call/cow, build/bid, goal/go
 line: All people feel cold until April.
 # t-d-i | t d | T e D antes de I (tea, did)
-mouth: Ponta da língua seca atrás dos dentes, sem chiar.
+mouth: A ponta da língua encosta atrás dos dentes e solta de uma vez, sem chiar.
 trap: Dizer "tchi" e "dji": "tchicket", "djinner".
 words: tea, tip, ticket, did, dinner, deal
 pairs: tip/chip, tin/chin, deep/jeep, dim/gym, tease/cheese
@@ -125,7 +125,7 @@ words: shop, chair, shoe, choose, wash, watch
 pairs: shop/chop, share/chair, wash/watch, ship/chip, shoes/choose
 line: She chose the cheap shoes at the church shop.
 # j-zh | dʒ ʒ | J de "job" e o som de "*usual*"
-mouth: dʒ começa preso, como em "djeans". ʒ é contínuo, como "já".
+mouth: dʒ começa preso, como em "adjetivo". ʒ é contínuo, como em "já".
 trap: Dizer "jób" com o J do português.
 words: job, July, manage, usual, measure, decision
 pairs: jet/yet, jeep/sheep, joke/choke, jam/yam, major/measure
@@ -173,7 +173,7 @@ words: to, for, of, and, from, at
 line: It's a cup of coffee for you and a bag of ice for Tom.
 # linking | ‿ | Ligação entre palavras
 also: palavras emendadas, *connected speech*
-mouth: Consoante final gruda na vogal seguinte: "pick‿it‿up" vira "pi-ki-tup".
+mouth: Consoante final gruda na vogal seguinte: "pick‿it‿up" vira "pi-ki-rup", com o T no som do R de "caro".
 trap: Fazer uma pausa entre cada palavra.
 words: pick, look, turn, off, of, up
 line: Pick it up, look at it and turn it off again.

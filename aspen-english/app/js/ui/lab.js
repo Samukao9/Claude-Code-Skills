@@ -4,19 +4,20 @@ import { en, mixed, hear, hearRow, noVoice } from './parts.js';
 import { page, part, later, reach, choice, fold, families } from './page.js';
 import { timeline } from './timeline.js';
 import { s } from './art.js';
-import { conjugate, contracted, TENSES } from '../core/tenses.js';
+import { conjugate, contracted, baseVerb, spokenForms, TENSES } from '../core/tenses.js';
 import { VOWELS, GLIDES, ZONES, CONSONANTS } from '../core/ipa.js';
 import { verbDrill, tenseDrill, soundDrill } from '../core/drills.js';
 import { plain } from '../core/find.js';
 import { signs } from '../core/phonetics.js';
 import { capital, unmarked } from '../core/markup.js';
-import { loadGuide, ipaOf, isWord } from '../data.js';
+import { loadGuide, ipaOf, isWord, lookup } from '../data.js';
 
 const HOME = ['#guia', 'Guia'];
 const irregularOf = groups => Object.fromEntries(groups.flatMap(g => g.verbs.map(v => [v.b, [v.p, v.pp]])));
 
 /* Tenses */
 
+const MODALS = /^(?:can|could|may|might|must|shall|should|will|would|ought|cannot)$/;
 /** What is on the bench. It stays there while the learner looks at other pages. */
 const bench = { subject: 'She', verb: 'work', form: '+', tense: 'present-perfect' };
 const ROWS = [['past', 'Passado'], ['present', 'Presente'], ['future', 'Futuro']];
@@ -56,9 +57,9 @@ function bench3(app, actions, { verbs, tenses }) {
   const say = h('span', { class: 'small', role: 'alert' });
   const verb = h('input', { class: 'field', type: 'text', list: 'verbos', autocapitalize: 'none', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Verbo na forma base', on: { change: () => {
     const v = verb.value.trim().toLowerCase().replace(/^to /, '');
-    const ok = /^[a-z]+$/.test(v) && isWord(v), changed = verbs.flatMap(g => g.verbs).find(x => x.b !== v && [...x.p.split('/'), ...x.pp.split('/')].includes(v));
-    say.replaceChildren(mixed(!ok ? 'Escreva um verbo em inglês, uma palavra só, como *go*.' : changed ? `Esta é uma forma de *${changed.b}*. Usei *${changed.b}*.` : ''));
-    if (ok) bench.verb = changed ? changed.b : v;
+    const helper = MODALS.test(v), ok = !helper && /^[a-z]+$/.test(v) && isWord(v), base = ok ? baseVerb(v, irregular, isWord) : v;
+    say.replaceChildren(mixed(helper ? `*${capital(v)}* só acompanha outro verbo e não passa por estes tempos. Escolha outro, como *go*.` : !ok ? 'Não achei esse verbo no dicionário do app. Escreva um em inglês, uma palavra só, como *go*.' : base !== v ? `Esta é uma forma de *${base}*. Usei *${base}*.` : ''));
+    if (ok) bench.verb = base;
     verb.value = bench.verb;
     draw();
   } } });
@@ -78,12 +79,13 @@ export function verbsPart(app, actions, [verb]) {
   return page({ title: 'Verbos irregulares', lead: 'Cada família mudou pelo mesmo motivo. Quem entende o motivo decora uma vez só.', back: HOME, seed: 81 }, later(loadGuide, ({ verbs }) => {
     const { mem } = app.store.get(), total = verbs.reduce((n, g) => n + g.verbs.length, 0), firm = verbs.flatMap(g => g.verbs).filter(v => mem[`verb:${v.b}`]?.s >= 3).length;
     const drill = (name, groups) => actions.practise(name, round => verbDrill(groups, app.store.get().mem, round));
-    const form = text => h('td', { lang: 'en' }, text.split('/').map(w => h('span', { class: 'form-of' }, en(w), h('span', { class: 'ipa small' }, ipaOf(w) && `/${ipaOf(w)}/`))));
-    const row = v => h('tr', { id: `verbo-${v.b}`, data: { find: plain(`${v.b} ${v.p} ${v.pp} ${v.pt}`) } }, h('th', { scope: 'row' }, hearRow(`${v.b}, ${v.p.replace('/', ', ')}, ${v.pp.split('/')[0]}`)), form(v.b), form(v.p), form(v.pp), h('td', { class: 'pt' }, v.pt, mem[`verb:${v.b}`]?.s >= 3 && h('span', { class: 'tag solid small' }, icon('check'), 'firme')));
+    const sound = (v, k, w) => (v.second?.includes(`${k}:${w}`) ? lookup(w)?.other : ipaOf(w));
+    const form = (v, k) => h('td', { lang: 'en' }, v[k].split('/').map(w => h('span', { class: 'form-of' }, en(w), h('span', { class: 'ipa small' }, sound(v, k, w) && `/${sound(v, k, w)}/`))));
+    const row = v => h('tr', { id: `verbo-${v.b}`, data: { find: plain(`${v.b} ${v.p} ${v.pp} ${v.pt}`) } }, h('th', { scope: 'row' }, hearRow(spokenForms(v))), form(v, 'b'), form(v, 'p'), form(v, 'pp'), h('td', { class: 'pt' }, mixed(v.pt), mem[`verb:${v.b}`]?.s >= 3 && h('span', { class: 'tag solid small' }, icon('check'), 'firme')));
     const table = g => h('table', { class: 'verbs' }, h('thead', {}, h('tr', {}, h('th', {}, h('span', { class: 'visually-hidden' }, 'Ouvir')), ['Base', 'Passado', 'Particípio', 'Em português'].map(t => h('th', { scope: 'col' }, t)))), h('tbody', {}, g.verbs.map(row)));
     if (verb) requestAnimationFrame(() => reach(document.getElementById(`verbo-${verb}`)));
     return [h('div', { class: 'row' }, button('Treinar todas', { icon: 'again', kind: 'main', on: () => drill('Verbos irregulares', verbs) }), h('span', { class: 'muted' }, `${total} verbos em ${verbs.length} famílias${firm ? `, ${firm} já firmes` : ''}.`)), 
-      families(verbs.map(g => ({ name: g.name, why: g.why, words: g.verbs.map(v => v.b), label: 'Treinar esta família', drill: () => drill(`Verbos: ${g.name}`, [g]), table: table(g) })), { label: 'Filtrar verbos', hint: 'Filtrar: bring, trouxe, trazer', none: 'Nenhum verbo irregular com essas letras. Se ele existe em inglês, é regular: passado e particípio em *-ed*.', at: verb && `verbo-${verb}` })];
+      families(verbs.map(g => ({ name: g.name, why: g.why, words: g.verbs.map(v => v.b), label: 'Treinar esta família', drill: () => drill(`Verbos: ${g.name}`, [g]), table: table(g) })), { label: 'Filtrar verbos', hint: 'Filtrar: bring, trouxe, trazer', none: 'Nenhum verbo desta tabela com essas letras. Os que não estão aqui são quase todos regulares, com *-ed*. Se há um prefixo, vale o verbo de dentro: *misunderstand* muda como *understand*.', at: verb && `verbo-${verb}` })];
   }));
 }
 

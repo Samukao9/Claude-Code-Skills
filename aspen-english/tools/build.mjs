@@ -67,7 +67,10 @@ const itemsOf = l => l.groups.flatMap(g => g.items);
 const { shelves, errors: e5 } = parseShelves(read('shelves.txt'), lists.map(l => l.key));
 errors.push(...e5);
 for (const l of lists) for (const x of itemsOf(l)) for (const w of `${bare(x.en)} ${bare(unclued(x.ex ?? ''))}`.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, `list ${l.key}, ${bare(x.en)}`);
-for (const v of verbs.flatMap(g => g.verbs)) for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
+for (const v of verbs.flatMap(g => g.verbs)) {
+  for (const w of [v.b, ...v.p.split('/'), ...v.pp.split('/')]) say(w, 'verbs.txt');
+  for (const w of v.second ?? []) if (!Array.isArray(pron[w.split(':')[1]])) errors.push(`verbs.txt: "${w.split(':')[1]}" has one reading only, and "~" asks for the second`);
+}
 for (const t of [...places.map(p => bare(p.ex)), ...Object.values(tenses).flatMap(t => t.ex.map(e => e.en))]) for (const w of t.match(/[A-Za-z]+(?:'[a-z]+)?/g)) say(w, 'the guide');
 
 // The pages about be, do, have, to and the modals.
@@ -103,8 +106,8 @@ const isEnglish = w => !!pron[w] || (w in dictionary && !portuguese.has(w));
 const told = setApart(marker({ isEnglish, ...tongues }));
 // A mark written by hand is only for a text that the pages draw with it.
 const plainly = setApart(s => s.replace(/\*([^*]+)\*/g, '$1'));
-const everything = f => ({ units: units.map(f.unit), segments: segments.map(f.segment), verbs: verbs.map(f.family), tenses: Object.fromEntries(Object.entries(tenses).map(([k, t]) => [k, f.tense(t)])), topics: topics.map(f.topic), lists: lists.map(f.list), sounds: Object.fromEntries(Object.entries(sounds).map(([k, s]) => [k, f.sound(s)])), door: helpers.door && f.helper(helpers.door), helpers: helpers.words.map(f.helper) });
-for (const stray of JSON.stringify([everything(plainly), places, free]).match(/"[^"]*\*[^"]*"/g) ?? []) errors.push(`an asterisk where the page does not draw it, or without its pair: ${stray.slice(0, 120)}`);
+const everything = f => ({ units: units.map(f.unit), segments: segments.map(f.segment), verbs: verbs.map(f.family), places: places.map(f.place), tenses: Object.fromEntries(Object.entries(tenses).map(([k, t]) => [k, f.tense(t)])), topics: topics.map(f.topic), lists: lists.map(f.list), sounds: Object.fromEntries(Object.entries(sounds).map(([k, s]) => [k, f.sound(s)])), door: helpers.door && f.helper(helpers.door), helpers: helpers.words.map(f.helper) });
+for (const stray of JSON.stringify([everything(plainly), free]).match(/"[^"]*\*[^"]*"/g) ?? []) errors.push(`an asterisk where the page does not draw it, or without its pair: ${stray.slice(0, 120)}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -132,7 +135,7 @@ write('pron.json', `{\n${Object.keys(pron).sort().map(w => `${JSON.stringify(w)}
 write('sounds.json', rows(Object.values(set.sounds)));
 fs.mkdirSync(path.join(out, 'lists'));
 for (const l of set.lists) write(`lists/${l.key}.json`, `${JSON.stringify(l)}\n`);
-write('guide.json', `${JSON.stringify({ verbs: set.verbs, places, tenses: set.tenses })}\n`);
+write('guide.json', `${JSON.stringify({ verbs: set.verbs, places: set.places, tenses: set.tenses })}\n`);
 write('helpers.json', `${JSON.stringify({ door: set.door, words: set.helpers })}\n`);
 write('talks.json', rows(units.map(u => ({ u: u.id, ...u.role }))));
 write('free.json', `${JSON.stringify({ scenes: free.scenes, partners: free.partners })}\n`);

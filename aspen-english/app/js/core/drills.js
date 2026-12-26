@@ -2,7 +2,7 @@
 import { fromItem, loose, shuffle, causesOf } from './steps.js';
 import { bare, gapsIn, unclued, cluesIn } from './markup.js';
 import { checkAnswer } from './check.js';
-import { conjugate } from './tenses.js';
+import { conjugate, spokenForms } from './tenses.js';
 
 /** Where the answers of what belongs to no unit are counted. */
 export const GUIDE = 'guia';
@@ -18,7 +18,7 @@ export function verbDrill(groups, mem, round, n = 10) {
   const all = groups.flatMap(g => g.verbs.map(v => ({ ...v, group: g })));
   return byNeed(all, v => `verb:${v.b}`, mem, round).slice(0, n).map(v => loose(`verb${round}:${v.b}`,
     { k: 'gap', stem: [`${v.b}, `, forms(v.p, v.b === 'be'), ', ', forms(v.pp)], hint: `Família: ${v.group.name}. ${v.group.verbs.length > 1 ? `Mesma ideia de ${v.group.verbs.filter(x => x !== v).slice(0, 2).map(x => `*${x.b}*`).join(' e ')}.` : ''}`.trim(), why: v.group.why },
-    { label: `Passado e particípio de *${v.b}*: ${v.pt}`, unit: GUIDE, step: 'grammar', mem: `verb:${v.b}`, say: `${v.b}, ${v.p.replace('/', ' ')}, ${v.pp.split('/')[0]}` }));
+    { label: `Passado e particípio de *${v.b}*: ${v.pt}`, unit: GUIDE, step: 'grammar', mem: `verb:${v.b}`, say: spokenForms(v) }));
 }
 
 /** Whether the clue after a hole is the long form of what goes in it, so that writing it again is no answer. */
