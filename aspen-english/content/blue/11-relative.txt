@@ -1,0 +1,720 @@
+@ Relative clauses | Orações relativas
+
+# b090 | B1 | The woman who cut this trail
+refs: int 90
+pt: who, that e which como sujeito
+goal: Join two ideas about a person or thing with who, that or which, without repeating the subject.
+scene: June. Maya and Tyler are planting cherry seeds along the edge of the hill, and behind the trees they find a trail that isn't on any map.
+
+~teach
+Who for people, that for things (and, in speech, for people too). "The woman who lives next door." "The bus that goes to the airport." || Who: pessoas. That: coisas (na fala, pessoas também). Which: coisas, mais formal.
+? The people {who|that} live upstairs have a trombone. || Pessoas. || The people who live upstairs.
+Who or that already is the subject. Don't add he, she or it. || O who já é o sujeito: "the man who called", nunca "who he called".
+? What was the name of the man __? :: who called | who he called | which called || Sem repetir o sujeito. || the man who called.
+Put the clause right after the noun it describes. || A oração vem colada no nome que ela explica.
+? [Ponha em ordem] The woman / who cut / this trail / was a bookkeeper. => The woman who cut this trail was a bookkeeper. || The woman who... || The woman who cut this trail was a bookkeeper.
+What = the thing that. "What happened was my fault." || What = o que, aquilo que.
+? __ happened next is a secret. :: What | That | Which || Aquilo que aconteceu. || What happened next.
+The verb agrees with the noun before who: "people who live", "a man who lives". || O verbo concorda com o nome: people who live.
+? [Diga em inglês] Eu não gosto de gente que fala alto. => I don't like people who talk loudly. | I don't like people who speak loudly. | I don't like people who talk loud. | I don't like people that talk loudly. || People + plural. || I don't like people who talk loudly.
+
+~form
+noun | link | example
+a person | {who}, that | a man {who} sells ladders
+a thing | {that}, which | a door {that} doesn't close
+the thing that | {what} | {What} she said was true.
+
+~watch
+The man who he lives next door is a pilot. => The man who lives next door is a pilot. | The man that lives next door is a pilot. :: Sem he.
+The things who are on the table are mine. => The things that are on the table are mine. | The things which are on the table are mine. | The things on the table are mine. :: Coisas: that.
+I know a girl which speaks five languages. => I know a girl who speaks five languages. | I know a girl that speaks five languages. :: Pessoa: who.
+
+~usuk
+"The guy that called" is normal American speech. In writing, who for people. American editors also prefer "that" to "which" when there are no commas.
+
+~say
+A friend is someone {who knows} the code to your door and knocks. | Amigo é quem sabe a senha da sua porta e bate.
+I don't trust clocks {that agree}. | Não confio em relógios que concordam.
+The people {who left} early missed the explosion. | As pessoas que saíram cedo perderam a explosão.
+It's a book about a man {who eats} a library. | É um livro sobre um homem que come uma biblioteca.
+{What} hurts isn't the fall. It's the audience. | O que dói não é a queda. É a plateia.
+A bubble is a party {that ends} when somebody asks who's paying. | Uma bolha é uma festa que acaba quando alguém pergunta quem está pagando.
+
+~words
+trail | noun | a path in the woods or down a ski hill | trilha, pista | There's a {trail} behind the trees. | sinônimo de path; trail map
+chainsaw | noun | a machine that cuts trees | motosserra | She cut it with a {chainsaw}. | saw = serra, serrote
+moss | noun | a small soft green plant on stones and trees | musgo | The sign was covered with {moss}. | rima com boss
+coward | noun | a person who isn't brave | covarde | Only a {coward} would hide it. | cowardly; brave é o oposto
+architect | noun | a person who designs buildings | arquiteto | The {architect} never climbed those stairs. | CH com som de K
+bookkeeper | noun | a person who keeps the money records of a business | contador, guarda-livros | She was a {bookkeeper} from Madison. | três letras dobradas seguidas: oo-kk-ee
+
+~talk The trail behind the trees
+Tyler: Whoa. There's a road in there that goes down the back of the hill.
+Maya: It isn't a road. It's a trail. Somebody cut it.
+Tyler: The guy who made our map must have been asleep.
+Maya: Or he's the one who left it out.
+Tyler: Look at the trees that are growing in the middle. They're thinner than my arm.
+Maya: So the person who cut it did it thirty or forty years ago.
+Tyler: Who cuts a trail that nobody can find?
+Maya: Somebody who had a chainsaw and a secret.
+Tyler: Dude, there's a sign under the moss! It says "SLOWLY".
+Maya: That isn't a warning, Tyler. That's what somebody used to say to somebody.
+? Why isn't the trail on the map? :: Someone left it out on purpose, it seems. | It's too new. | It's too dangerous.
+? What does the sign say? => Slowly. | It says "slowly". | "SLOWLY".
+? The person {who|that} cut the trail did it a long time ago.
+
+~read The woman who took packages
+There's a woman on the first floor who is always home. The people who live above her aren't, and so the packages that come for them go to her. She keeps them in the hall, in rows. She knows the man who orders two boots and sends back the left one. The boy who brings the packages used to leave them on the stairs. Now he knocks, because she's the only person who asks him if he's eaten. In December there was a box that had her own name on it. "That's a mistake," she said. "I don't know anybody who'd send me anything." She put it in the row with the others, in case somebody came. All week the boy looked at it. He's not a person who talks much. On Friday he stood at the door a little longer than usual, holding something that wasn't for anyone. "You could open it," he said. "I mean, some people who get packages do."
+? Why do packages go to the woman? => She's always home. | Because she's always home. | The others aren't home. | The people upstairs aren't home.
+? Who probably sent her the box? :: the boy | the man with the boots | nobody knows her address
+? She's the only person {who|that} asks him if he's eaten.
+
+~sound
+use: th-voiced, weak-forms
+words: who, that, the one that, people who
+line: The man that I saw was the man who saw you.
+
+~role
+you: a person who can't remember the names of things or people
+they: a clerk at the lost and found, who guesses badly
+goal: Describe six things or people with a thing that ..., a person who ..., what I mean is ...
+twist: The clerk has forgotten a word, too, and it's an important one.
+> A thing that opens other things. A key? A crowbar? A lawyer?
+> So it's a person who comes to your house and takes your chairs. Is this a crime or a cousin?
+> Wait. What do you call the place that you go home to?
+
+~write
+Write a dictionary for visitors from another planet: ten entries.
+- a person who ..., a place that ..., a machine that ...
+- what people do when ...
+- one definition that is truer than a real dictionary
+
+~think
+Describe a friend with five sentences beginning, "She's the kind of person who" or "He's the kind of person who".
+What happens to people who never change their minds? And to those who always do?
+
+~test
+? A widow is a woman __ husband is dead. :: whose | who | that
+? The dog {that|which} bit me was very small, and very sorry. (thing or animal)
+? [Diga em inglês] A chave que abre esta porta sumiu. => The key that opens this door is gone. | The key that opens this door has disappeared. | The key which opens this door is gone. | The key that opens this door is missing. | The key that opens this door disappeared.
+? [Corrija] I have a neighbor which he plays the drums, and that he plays is terrible. => I have a neighbor who plays the drums, and what he plays is terrible. | I have a neighbor that plays the drums, and what he plays is terrible.
+open: You find a path that isn't on any map. Who made it? Give three theories, each about a person who had a different reason.
+
+~covers
+int 90A | who para pessoas; a oração logo depois do nome | t1 t3 form w1 x3
+int 90B | that e which para coisas | t1 form w2 x2 usuk
+int 90C | who e that no lugar de he, she, it | t2 q1 x1
+int 90D | what: a coisa que | t4 form w3 q3
+
+~why
+Você tem duas frases sobre a mesma pessoa: I met a man. He sells ladders. Para juntar, who tira o he da cadeira e se senta no lugar dele: a man who sells ladders. A cadeira é uma só. Quem deixa o he ali põe dois na mesma cadeira.
+
+O português usa "que" para tudo. O inglês pergunta antes: é gente ou é coisa? Gente, who. Coisa, that ou which. E sempre logo depois do nome, para não restar dúvida sobre quem é descrito.
+= the woman who lives next door | digo de que pessoa estou falando | That também se ouve na fala. | I know a guy {who fixes} skis. | Conheço um cara que conserta esquis. | {People who smoke} can sit outside.
+= the bus that goes to the airport | digo de que coisa estou falando | That é o mais comum. Which cabe também. | We need a door {that locks}. | Precisamos de uma porta que tranque. | The keys {that were} here are gone.
+= what happened, what she said | digo "a coisa que" numa palavra | What já inclui o nome, então nenhum nome vem antes. | {What you need} is sleep. | O que você precisa é de sono. | I heard {what he said}.
+? Por que the man who he lives next door está errado? || Who já é o he. É o mesmo homem, com outra roupa, e não pode aparecer duas vezes.
+? People who live, a man who lives: quem decide o -s? || O nome antes do who. Who não tem número, só repete o que recebeu.
+? Quando uso what e quando uso that? || Olhe para trás. Se há um nome ou everything antes, that: everything that happened. Se não há nada, what: what happened.
+! Gente: who. Coisa: that. "O que", sem nome antes: what.
+
+# b091 | B1 | The sign we found
+refs: int 91
+pt: quando dá para tirar o that
+goal: Leave out who and that when they are the object, and put the preposition at the end.
+scene: Maya shows the sign to Jim. He looks at the sky, at his boots and at a very interesting tree.
+
+~teach
+When who/that is the object, you can leave it out: "the man (that) I met", "the car we rented". || Se depois vem outro sujeito (I, we, they), o that pode sumir.
+? The sign __ was covered with moss. :: we found | who we found | we found it || Sem that e sem it. || The sign we found.
+You can't leave it out when it's the subject: "the man that called". || Se that é o sujeito, ele fica.
+? You can leave out "that" in __. :: the book that I lent you | the book that changed my life | the dog that bit me || Procure um sujeito novo depois de that. || the book (that) I lent you.
+Don't repeat the object: "the book I lent you", never "the book I lent you it". || Não repita: nada de it no fim.
+? Did you like the movie __? :: we saw last night | we saw it last night | what we saw last night || Sem it. || the movie we saw last night.
+Prepositions stay at the end: "the people we work with", "the chair you're sitting on". || A preposição fica no fim, no lugar dela.
+? Are those the keys you were looking {for}? (search) || Look for. || the keys you were looking for.
+After all, everything, the only thing, nothing: that or nothing, never what. || Tudo o que = everything (that), nunca "everything what".
+? [Diga em inglês] Tudo o que ela disse era verdade. => Everything she said was true. | Everything that she said was true. | All she said was true. | All that she said was true. || Everything (that) she said... || Everything she said was true.
+
+~form
+full sentence | with that | in conversation
+I lost the keys. | the keys {that} I lost | the keys {I lost}
+You told me about a man. | the man {that} you told me about | the man you told me {about}
+We stayed at a hotel. | the hotel {that} we stayed at | the hotel we stayed {at}
+
+~watch
+The book that I bought it is boring. => The book that I bought is boring. | The book I bought is boring. :: Sem it.
+All what he said was true. => All he said was true. | All that he said was true. | Everything he said was true. | Everything that he said was true. :: Nunca all what.
+The people which I work with are funny. => The people I work with are funny. | The people who I work with are funny. | The people that I work with are funny. :: Pessoas: who, that ou nada.
+
+~usuk
+Both drop it in speech: "the guy I told you about". In American business writing, keep that when the sentence is long: it helps tired readers.
+
+~say
+The bridge {we crossed} isn't there anymore. | A ponte que atravessamos não está mais lá.
+Everything {I touch} turns into soup. | Tudo o que eu toco vira sopa.
+Is that the hat {you were born in}? | Esse é o chapéu em que você nasceu?
+The only song {he knows} is the one {we hate}. | A única música que ele sabe é a que a gente odeia.
+Everybody {you meet} is fighting a printer {you can't see}. | Todo mundo que você encontra está brigando com uma impressora que você não vê.
+The risk {you don't see} is the one {you've already taken}. | O risco que você não vê é o que você já correu.
+
+~words
+mosquito | noun | a small insect that bites | mosquito, pernilongo | I killed the {mosquito} that bit me. | mus-KEE-to
+shade | noun | a place where the sun doesn't reach | sombra (lugar fresco) | Let's sit in the {shade}. | shadow = a sombra com forma de alguém
+shortcut | noun | a quicker way | atalho | It's a {shortcut} he never told us about. | short + cut; atalho de teclado também
+souvenir | noun | a thing you keep to remember a place | lembrancinha | This stone is a {souvenir}. | soo-ve-NEER
+rusty | adjective | covered with a brown-red material because of water | enferrujado | The nails are {rusty}. | my English is rusty = está enferrujado
+get rid of | phrasal verb | to throw away or make go away | livrar-se de | I can't {get rid of} this cold. | get rid of it
+
+~talk Something you're not telling me
+Maya: Jim, do you recognize the sign we found?
+Jim: What sign?
+Maya: The one you're not looking at.
+Jim: It's just something I saw once.
+Maya: Where? On the trail nobody told me about?
+Jim: There are things people ask you to keep.
+Maya: I'm the president of this hill, Jim.
+Jim: And I'm the mechanic you depend on. The only thing I can tell you is who to ask.
+Maya: Fine. Who?
+Jim: The man you call every Sunday.
+Maya: My dad?
+Jim: I didn't say anything. I'm looking at a tree.
+? Who should Maya ask? => Her father. | Her dad. | The man she calls every Sunday. | Her own father.
+? Why won't Jim tell her? :: He promised someone to keep it secret. | He's forgotten. | He's angry with her.
+? Jim is the mechanic she depends {on}.
+
+~read The house we didn't buy
+On Sundays we drive past the house we didn't buy. It has the door you liked and the tree I was afraid of. The people we'd have been are out in the yard, or they've gone in and left the hose on. The mailbox they've put up is the red one, the one you wanted. I know the noise the third stair makes; it's the only thing I remember. "They've cut the tree," you say. "It's the light they wanted," I say. We slow down, but we don't stop. Everything we have is somewhere else: the children we had, the walls we painted and painted. Once there was a woman at the window. She was holding something I couldn't see. She looked at the car, and at the two people she saw every Sunday, the way you look at a thing you almost bought. Then she turned around and said something to someone. "Drive," you said.
+? Why do the couple drive past the house? :: They imagine another life there. | They want to sell it. | They've lost something there.
+? What does the narrator remember about the house? => The noise the third stair makes. | The noise of the third stair. | The third stair's noise. | The sound the third stair makes.
+? It has the tree I was afraid {of}.
+
+~sound
+use: linking, thought-groups
+words: the one I like, the man I met, the house we saw
+line: The people I live with ate the pizza I'd been thinking about.
+
+~role
+you: a guest who's come back for something they left
+they: a hotel clerk who has found many things, but not that one
+goal: Describe it: the coat I left, the chair I put it on, the person I was talking to.
+twist: The clerk is wearing it.
+> The coat you left? Was it the coat you came in with?
+> Is this the room you slept in? Because the person I found in it says no.
+> This? This is something I've had for hours.
+
+~write
+Write a letter that begins, "The person you're looking for doesn't live here anymore."
+- six relative clauses without who or that
+- three that end in a preposition
+- everything ... and the only thing ...
+
+~think
+What's the best advice you've ever been given? And the best you didn't take?
+Describe the place you're sitting in through things you can't see from here.
+
+~test
+? The people __ were very kind. :: I met | who I met them | which I met
+? That's the restaurant I was telling you {about}. (preposition)
+? [Diga em inglês] O trabalho que ela quer é em Chicago. => The job she wants is in Chicago. | The job that she wants is in Chicago.
+? [Corrija] The movie what we saw it was long, and the man I was sitting next was asleep. => The movie we saw was long, and the man I was sitting next to was asleep. | The movie that we saw was long, and the man I was sitting next to was asleep.
+open: Tell a love story using only things: the umbrella she lent him, the bus they missed, the soup neither of them liked.
+
+~covers
+int 91A | who e that como sujeito ficam | t2 w1
+int 91B | como objeto podem cair | t1 t3 form w2 x1 x3
+int 91C | a preposição no fim | t4 form w3
+int 91D | everything they said, what they said | t5 w4 x2
+
+~why
+O inglês só deixa cair o que não faz falta. Em the man I met, a palavra I logo depois de man avisa: começou outra frase, e nela o homem é quem recebe. O that não acrescenta nada. Já em the man that called, se você o tira, sobra the man called, uma frase completa que diz outra coisa.
+
+O teste cabe numa pergunta: depois do nome vem uma pessoa ou vem um verbo? Se vem uma pessoa, pode cortar. Se vem um verbo, deixe.
+= the man that called, the keys that were here | depois do nome vem um verbo | Who e that são o sujeito, e ficam. | The guy {who called} is outside. | O cara que ligou está lá fora. | It's the bus {that goes} downtown.
+= the man I met, the car we rented | depois do nome vem uma pessoa | A conversa corta quase sempre. | This is the jacket {I bought}. | Esta é a jaqueta que comprei. | Everyone {she knows} skis.
+= the people we work with | o verbo tem uma preposição | Ela fica no fim, no lugar de sempre. | The bed {I slept in} was hard. | A cama em que dormi era dura. | Is that the guy {you told me about}?
+= everything he said, all I know, the only thing I need | o antecedente é all, everything ou the only | That ou nada, nunca what. | {All I have} is ten dollars. | Tudo que tenho são dez dólares. | {Nothing they do} works.
+? Por que the book that I bought it está errado? || That já é o livro. O it repetiria a mesma coisa no fim da frase. O português também não diz "o livro que eu comprei ele".
+? Por que a preposição não some junto? || Porque pertence ao verbo: sleep in, work with, talk about. Sem ela o sentido muda ou se perde.
+? Cortar o that é preguiça? || É o normal na conversa e aceito na escrita. Em frases longas, mantê-lo ajuda o leitor.
+! Depois do nome vem verbo? Fica. Vem pessoa? Pode cair.
+
+# b092 | B1 | The man whose thumb is in the picture
+refs: int 92
+pt: whose, whom, where, the reason why
+goal: Link possession, place, time and reason with whose, where, the day (that) and the reason (why).
+scene: Sunday, at Maya's father's kitchen table. He owned the hill once. He opens a drawer that he's kept locked since 1988.
+
+~teach
+Whose = his, her, their: "the man whose wallet was stolen" (his wallet was stolen). || Whose = cujo, cuja. Depois dele, sem artigo.
+? I met a woman __ sister skied in the Olympics. :: whose | who | who's || A irmã dela. || a woman whose sister...
+Who's = who is or who has. Whose shows an owner. They sound the same. || Mesmo som: who's = who is/has; whose = cujo.
+? The man {who's} waving is the one {whose} dog ate the map. (who is / possession) || Who is; cujo. || who's; whose.
+Where for places: "the hotel where we stayed" = "the hotel we stayed at". || Onde, em que: where, ou preposição no fim. Não os dois.
+? The house __ I grew up is a dentist's office now. :: where | which | that || Lugar: where. || The house where I grew up.
+"The day (that) we met", "the year I was born", "the reason (why) she left". || O dia em que = the day (that). O motivo pelo qual = the reason (why).
+? The {reason} I'm calling is that your goat is in my car. (the why, one word) || The reason (why). || The reason I'm calling.
+Whom is formal, and lives after a preposition: "To whom it may concern". In conversation: "who ... to". || Whom é formal; na conversa: the woman he wrote to.
+? [Diga em inglês] Eu tenho uma amiga cujo pai é piloto. => I have a friend whose father is a pilot. | I have a friend whose dad is a pilot. | I've got a friend whose father is a pilot. || Whose + nome, sem artigo. || I have a friend whose father is a pilot.
+
+~form
+idea | link | example
+possession | {whose} | a girl {whose} name is April
+place | {where} | the town {where} it happened
+time | (that), or nothing | the day {I left}
+reason | (why), or nothing | the reason {I came}
+formal, after a preposition | {whom} | the person to {whom} I spoke
+
+~watch
+I met a man that his wife is a judge. => I met a man whose wife is a judge. :: Que a mulher dele = whose wife.
+The hotel where we stayed in was old. => The hotel where we stayed was old. | The hotel we stayed in was old. | The hotel that we stayed in was old. :: Where ou in, não os dois.
+The reason because I'm late is the snow. => The reason I'm late is the snow. | The reason why I'm late is the snow. | The reason that I'm late is the snow. :: The reason (why).
+
+~usuk
+Whom is fading everywhere. In America it survives in letters, in law and in the mouths of people who want you to know that they know.
+
+~say
+She married a man {whose} boat was bigger than his house. | Ela se casou com um homem cujo barco era maior que a casa.
+This is the town {where} nothing happened, twice. | Esta é a cidade onde nada aconteceu, duas vezes.
+{The day we met}, we were both looking for somebody else. | No dia em que nos conhecemos, nós dois estávamos procurando outra pessoa.
+{The reason} he's late is asleep upstairs. | O motivo do atraso dele está dormindo lá em cima.
+To {whom} it may concern: it doesn't. | A quem possa interessar: não interessa.
+Trust a fund {whose} manager eats what he cooks. | Confie num fundo cujo gestor come o que cozinha.
+
+~words
+orphan | noun | a child whose parents are dead | órfão | The {orphan} grew up in the library. | orphanage
+widow | noun | a woman whose husband is dead | viúva | She's a {widow} who learned English alone. | widower = viúvo
+initials | noun | the first letters of your names | iniciais | Whose {initials} are these? | in-ISH-als
+carve | verb | to cut wood or stone into a shape; to cut meat | entalhar, esculpir; trinchar | She {carved} the letters by hand. | carve a pumpkin
+relative | noun | a person in your family | parente | He's a {relative} of mine. | falso amigo: parentes = relatives; parents = pais
+thumb | noun | the short thick finger | polegar | His {thumb} is in every picture. | B mudo; thumbs up = joinha
+
+~talk The locked drawer
+Dad: This is the summer it rained for forty days. 1988.
+Maya: Who's the woman whose face is all dirty?
+Dad: A guest. A bookkeeper from Madison whose husband didn't ski.
+Maya: And whose thumb is this?
+Dad: Mine. I never learned to use that camera.
+Maya: Is this the place where we found the sign?
+Dad: It's the place where she put it. She carved those letters herself.
+Maya: Dad, the woman whose husband didn't ski. Was it Joan Hanson?
+Dad: I promised her I'd never tell the man who sits on the bench.
+Maya: And have you?
+Dad: No. But you're not a man, and you never sit down.
+? Whose thumb is in the picture? => Maya's father's. | Her father's. | Maya's dad's. | Her dad's. | Dad's. | The father's.
+? Whom did he promise not to tell? => Walt. | Walt Hanson. | Joan's husband. | The man who sits on the bench. | The man on the bench.
+? She was a bookkeeper {whose} husband didn't ski.
+
+~read The man whose coat it was
+The man whose coat I'm wearing was taller than I am. I bought it in a shop where everything has belonged to somebody. In the inside pocket there was a ticket from a theater I'd never heard of, for the year I was nine. Row F, seat twelve. It's as good a reason to go somewhere as any. The street where the theater had been was still a street, and the place where it had stood was a place where you could leave your car. I found the spot where row F might have been, and stood in it, between a van and a small blue Ford. There was a woman there. She was one of those people whose age you can't guess. She was standing in seat eleven, more or less, with her collar up, a woman whose feet hurt. She didn't look at my face. She looked at the coat, for some time, and at its buttons, one of which was new. "You're late," she said.
+? Where does the narrator go? => To the place where the theater was. | To the theater. | To the street where the theater was. | To a parking lot where the theater used to be. | To the place where the theater used to be.
+? Who might the woman be? :: someone who was waiting for the coat's owner | the owner of the shop | a parking officer
+? The shop is a place {where} everything has belonged to somebody.
+
+~sound
+use: h, s-z
+words: whose, who's, whom, who
+line: Who's the one whose hat is in the house where he used to live?
+
+~role
+you: a person showing an old family photo
+they: a cousin who has never seen it and asks about everybody
+goal: Explain who's who: the one whose ..., the house where ..., the day we ..., the reason he ...
+twist: There's someone in the photo whom nobody knows.
+> Who's the man whose mustache is on crooked?
+> Is that the house where the thing happened?
+> And the one at the back? The one whose hand is on your grandmother's shoulder?
+
+~write
+Write the captions for eight photographs that got lost.
+- three with whose
+- two with where, two with the day or the year
+- one with the reason why nobody is smiling
+
+~think
+Describe the house where you were happiest. Whose voice do you hear in it?
+What was the day your life changed? Would you have known it by the weather?
+
+~test
+? That's the man __ car was hit by a tree. :: whose | who's | that his
+? I'd like to live in a place {where} it never gets dark. (relative, one word)
+? [Diga em inglês] Você lembra o dia em que a gente se conheceu? => Do you remember the day we met? | Do you remember the day that we met? | Do you remember the day when we met?
+? [Corrija] The reason because I came is to meet the author that his books changed my life. => The reason I came is to meet the author whose books changed my life. | The reason why I came is to meet the author whose books changed my life. | The reason that I came is to meet the author whose books changed my life.
+open: Introduce five people at a funeral to someone who never met the dead man. Use whose for each. By the fifth, we should know him.
+
+~covers
+int 92A | whose: cujo | t1 t2 form w1 x1
+int 92B | whom depois de preposição | t5 form w4 usuk
+int 92C | where para lugares | t3 form w2 x2
+int 92D | the day, the time, the reason | t4 form w3 x3
+
+~why
+Whose junta duas frases em que a segunda começa por his, her ou their. I met a man. His wife is a judge. O his se transforma em whose: a man whose wife is a judge. O português tem "cujo", bonito e quase sem uso, e no lugar dele se diz "que a mulher dele é". Essa tradução não funciona em inglês.
+
+Where faz com o lugar o que who faz com a pessoa. Ele já contém o "em": the hotel where we stayed é o hotel no qual ficamos.
+= a man whose wife is a judge | a segunda ideia fala de algo que pertence à pessoa | Depois de whose vem um nome, sem artigo. | That's the kid {whose bike} was stolen. | Esse é o menino que teve a bicicleta roubada. | I know a girl {whose name} is April.
+= the town where I grew up | falo do lugar em que algo acontece | Pode ser trocado por that e uma preposição no fim. | This is the spot {where he fell}. | Foi neste lugar que ele caiu. | Is there a place {where we can} eat?
+= the day we met, the reason I called | falo de dia, ano, vez ou motivo | O that ou o why podem ficar, e quase sempre caem. | That was the year {I moved} here. | Foi o ano em que me mudei para cá. | {The last time} I saw her, she was fine.
+= the person to whom I spoke | escrevo num tom formal | Depois da preposição só cabe whom. Na conversa, the person I spoke to. | {To whom} it may concern: | A quem possa interessar: | friends {with whom} I grew up
+? Whose ou who's? || Who's é who is ou who has. Troque por his: se a frase funciona, é whose.
+? Por que the hotel where we stayed in está errado? || O in já mora dentro do where. Ou where we stayed, ou that we stayed in.
+? Por que the reason because não se diz? || Reason já é o motivo, e because diria o motivo de novo. The reason I'm late is the snow.
+! His vira whose. There vira where. Cada um já leva o que substitui.
+
+# b093 | B2 | Joan, who hated surprises
+refs: int 93
+pt: informação extra, com vírgulas
+goal: Add extra information between commas with who, which, whose and where, and hear the difference it makes.
+scene: Night on the porch. Maya tells Lucia what her father told her. They have to stop twice.
+
+~teach
+Extra information goes between commas. Without it, we still know who or what: "Joan, who was a bookkeeper, loved numbers." || Com vírgulas: comentário extra. A frase vive sem ele.
+? My mother, __, still drives a truck. :: who is ninety | that is ninety | is ninety || Extra: who, nunca that. || My mother, who is ninety, ...
+Between commas, that is not possible, and you can't leave anything out. || Entre vírgulas: who, which, whose, where. Nunca that, nunca "nada".
+? The trail, {which} isn't on any map, goes down the back of the hill. || Coisa, informação extra. || which.
+Commas change the meaning. "My brother who lives in Ohio" (I have others). "My brother, who lives in Ohio," (I have one). || Sem vírgula: qual deles. Com vírgula: o único, e um detalhe.
+? "My brother, who lives in Ohio, is a cook." So I probably have __. :: one brother | two or more brothers | no brothers || Com vírgulas: o único. || one brother.
+Whose and where work here, too: "She went back to Madison, where nobody asked her anything." || Whose e where também aceitam vírgula.
+? Mrs. Novak, {whose} English is self-taught, writes our letters. (her English) || Dela: whose. || whose English.
+In speech, the commas are two short pauses and a lower voice. || Na fala, a voz desce e faz duas pausas curtas.
+? [Diga em inglês] Minha avó, que tem noventa anos, ainda dirige. => My grandmother, who is ninety, still drives. | My grandmother, who is ninety years old, still drives. | My grandma, who is ninety, still drives. || Who entre vírgulas. || My grandmother, who is ninety, still drives.
+
+~form
+kind | punctuation | links
+which one? | no commas | who, {that}, or nothing
+extra comment | {commas} | {who}, {which}, whose, where
+
+~watch
+Lake Michigan, that is huge, was frozen. => Lake Michigan, which is huge, was frozen. :: Entre vírgulas: which.
+Walt, I told you about him, is waiting outside. => Walt, who I told you about, is waiting outside. | Walt, whom I told you about, is waiting outside. :: Who, sem him.
+We stopped in Paris, that we bought socks. => We stopped in Paris, where we bought socks. :: Lugar: where.
+
+~usuk
+Same in both. Extra clauses are more common in writing. In conversation Americans simply start again: "Joan? She was a bookkeeper? She loved numbers."
+
+~say
+My uncle, {who} has never been wrong, is lost. | Meu tio, que nunca errou, está perdido.
+The cake, {which} was meant for the wedding, met the dog. | O bolo, que era para o casamento, encontrou o cachorro.
+This soup, {which} I made myself, has a story and a key in it. | Esta sopa, que eu mesmo fiz, tem uma história e uma chave dentro.
+Dr. Webb, {whose} patients love him, is afraid of blood. | O dr. Webb, cujos pacientes o adoram, tem medo de sangue.
+We moved to the coast, {where} we argue with a better view. | Nós nos mudamos para o litoral, onde brigamos com uma vista melhor.
+The euro, {which} was going to unite us, gave us something to argue about. | O euro, que ia nos unir, nos deu assunto para brigar.
+
+~words
+comma | noun | the mark , in writing | vírgula | One {comma} cost them a million dollars. | dois pontos: colon; ponto e vírgula: semicolon
+gentle | adjective | soft, kind, not steep | suave, delicado | It's a long, {gentle} trail. | falso amigo: gentil = kind; a gentle slope
+expert | noun | a person who knows a lot about something | especialista | She became an {expert} on trees. | EX-pert
+surround | verb | to be all around something | cercar, rodear | The trail is {surrounded} by trees. | surroundings = arredores
+old-fashioned | adjective | not modern | antiquado, à moda antiga | He's an {old-fashioned} liar. | *fashion* = moda
+meanwhile | adverb | while something else is happening | enquanto isso | {Meanwhile}, Walt was on his bench. | in the meantime
+
+~talk Slowly
+Lucia: So Joan, who knew Walt couldn't ski, built him a trail?
+Maya: It took her a whole summer. Walt, who thought she was at her sister's, never knew.
+Lucia: Why didn't she tell him?
+Maya: She was waiting for him to tell her. "The day he says he can't ski," she told my dad, "I'll take him there."
+Lucia: And Walt, who's the most stubborn man in Wisconsin, never said it.
+Maya: They came back every winter. She sat on that bench with her book, which she never finished, and she waited.
+Lucia: And the sign?
+Maya: The sign, which everybody would take for a warning, is just what she used to say to him. "Slowly, Walt."
+Lucia: I need a minute.
+Maya: Take mine, too.
+? What was Joan waiting for? => For Walt to tell her the truth. | For Walt to say he couldn't ski. | She was waiting for him to tell her he couldn't ski. | For him to say "I can't ski". | For Walt to say "I can't ski". | For Walt to confess.
+? Where did Walt think she was that summer? => At her sister's. | With her sister. | At her sister's house. | Visiting her sister.
+? The sign, {which} looks like a warning, is something else.
+
+~read The general
+In the middle of our square stands General Ortega, who was never here. The sculptor, whose check was late, gave him the face of our baker. The horse, which is excellent, was made for another general. On the day of the ceremony the mayor, who hadn't been told, pulled off the cloth, and the band stopped. The baker, who was in the front row, took off his hat. Nobody said a word. The general's widow, who had come all the way from the capital, looked up for a long time. She was a small woman in gray, whose shoes had walked behind a lot of flags. "That's him," she said. She came back the next spring, and the spring after that. She stays at the Hotel Central, where she always has the same room, which has no view of the square. She buys her bread at the baker's, who is a widower, and who has begun, people say, to sit very straight.
+? Whose face does the statue have? => The baker's. | The baker's face. | It has the baker's face. | Their baker's.
+? Why does the widow come back every spring? :: She's interested in the baker. | She loves statues. | She wants to correct the mistake.
+? The horse, {which} is excellent, was made for another general.
+
+~sound
+use: thought-groups, falling
+words: Joan, who knew him; the trail, which is long; my dad, who's quiet
+line: Walt, who can't ski, sat on the bench, which was cold, and waited for Joan, who was smiling.
+
+~role
+you: a guide at a party who whispers about each guest
+they: a newcomer who wants to know everything, with details
+goal: Point people out and add gossip between commas: who ..., whose ..., which ..., where ...
+twist: The newcomer is the person whom the last story was about.
+> And the lady by the piano, who hasn't stopped eating?
+> Really? The bishop, whose hat it was?
+> How interesting. My husband, whom you've just described, told it differently.
+
+~write
+Write an obituary, a wedding speech or a review in which the truth is only between the commas.
+- three who, two which, one whose, one where
+- every sentence must still work without its commas
+- read it aloud twice: once with the extra parts, once without
+
+~think
+Introduce your family with one extra comment each. What do you choose to put between the commas?
+Meanwhile, what would they put between yours?
+
+~test
+? Our teacher, __ is from Texas, says "y'all". :: who | that | which
+? The hotel, {which} was built in 1890, has one elevator and two ghosts.
+? [Diga em inglês] O Walt, que tem 68 anos, nunca esquiou. => Walt, who is 68, has never skied. | Walt, who is sixty-eight, has never skied. | Walt, who is 68 years old, has never skied. | Walt, who is sixty-eight years old, has never skied.
+? [Corrija] My father, that he is a cook, was born in Rio, that is a beautiful city. => My father, who is a cook, was born in Rio, which is a beautiful city.
+open: Write the back cover of a novel in four sentences. Everything the publisher wants to hide should be between commas.
+
+~covers
+int 93A | a oração que identifica e a que acrescenta | t1 t3 t5 form w1 w2
+int 93B | sem that e sem cortes entre vírgulas | t2 form w2 x1 x2
+int 93C | whose e where nos dois tipos | t4 w3 x3
+
+~why
+As vírgulas funcionam como parênteses. O que está dentro delas é um comentário, e a frase viveria sem ele. My brother, who lives in Ohio, is an architect: tenho um irmão só, e aproveito para contar onde mora. Sem vírgulas, a oração escolhe um entre vários: my brother who lives in Ohio, e não o outro.
+
+That fica fora dos parênteses porque o seu trabalho é escolher, apontar qual. Para comentar, who e which.
+= the woman who lives next door is a doctor | sem a oração, ninguém saberia quem é | Sem vírgula, sem pausa. | {The bus that goes} downtown is late. | O ônibus que vai para o centro está atrasado. | Is this the hotel {you told me about}?
+= Joan, who hated surprises, left early | já se sabe quem é, e acrescento algo | Vírgula dos dois lados, voz mais baixa. Só who e which. | Walt, {who is eighty}, skis every day. | O Walt, que tem oitenta anos, esquia todo dia. | We ate at Lou's, {which was full}.
+= Lisa, whose car had broken down; Paris, where we met | acrescento algo sobre posse ou lugar | Whose e where aceitam as vírgulas. | We went back to Madison, {where} she was born. | Voltamos a Madison, onde ela nasceu. | Tyler, {whose dog} bit me, apologized.
+? Como sei se preciso de vírgula? || Tire a oração. Se o ouvinte ainda sabe de quem se fala, era comentário, com vírgulas. Nome próprio quase sempre pede vírgula, porque já identifica.
+? Por que Lake Michigan, that is huge está errado? || That serve para escolher, e só existe um Lake Michigan. Não há o que escolher: which is huge.
+? Por que ali não posso cortar o who, como em the man I met? || O corte funciona quando as duas partes formam um bloco. As vírgulas separam os blocos, e o comentário precisa de uma porta de entrada.
+! Escolhe qual: sem vírgula, that serve. Comenta: com vírgula, só who e which.
+
+# b094 | B2 | Thirty-one turns, none of which is steep
+refs: int 94
+pt: of whom, of which e o "which" que resume tudo
+goal: Add numbers and quantities with of whom and of which, and comment on a whole sentence with which.
+scene: July. Grace, who teaches beginners, walks the hidden trail with Eleanor, who is eighty-six and faster.
+
+~teach
+Quantity + of whom (people) or of which (things): all of whom, most of which, two of whom, none of which. || Todos os quais, a maioria dos quais, dois dos quais.
+? She has three brothers, all of __ are judges. :: whom | them | who || Pessoas, depois de of. || all of whom.
+? There are thirty-one turns, none of {which} is steep. || Coisas. || none of which.
+Two sentences: "I have two keys. Neither of them works." One sentence: "I have two keys, neither of which works." || Uma frase só: of which. Duas frases (ou and): of them.
+? I tried two keys, neither of __ opened the door. :: which | them | that || Só há uma vírgula. || neither of which.
+A comma + which can comment on the whole sentence: "It rained, which was good for the seeds." || O que (= e isso): which, nunca what.
+? He apologized, __ surprised everybody. :: which | what | that || "O que surpreendeu": which. || which surprised everybody.
+Formal: preposition + whom or which. In conversation, the preposition goes to the end. || Formal: the company for which she works. Falado: the company she works for.
+? The person to {whom} you wrote no longer works here. (formal) || To + whom. || to whom you wrote.
+? [Diga em inglês] Ninguém ligou, o que foi estranho. => Nobody called, which was strange. | No one called, which was strange. | Nobody called, which was weird. | No one called, which was weird. || , which... || Nobody called, which was strange.
+
+~form
+idea | example
+people + quantity | two sons, both {of whom} cook
+things + quantity | ten eggs, most {of which} were broken
+the whole sentence | It snowed all night, {which} helped.
+formal preposition | the day {on which} it began
+
+~watch
+She has two cats, both which are blind. => She has two cats, both of which are blind. | She has two cats, both of whom are blind. | She has two cats. Both of them are blind. | She has two cats, and both of them are blind. :: Both of which.
+He never says thank you, what makes me angry. => He never says thank you, which makes me angry. :: O que = which.
+The woman with who I spoke was polite. => The woman with whom I spoke was polite. | The woman I spoke with was polite. | The woman who I spoke with was polite. | The woman I spoke to was polite. :: With whom, ou with no fim.
+
+~usuk
+"Most of whom" is written English on both sides of the ocean. The "which" that comments on everything is spoken English, too: "Which is fine." Americans even start sentences with it.
+
+~say
+We invited forty people, {none of whom} were hungry. | Convidamos quarenta pessoas, nenhuma das quais estava com fome.
+He gave me three reasons, {two of which} were the same. | Ele me deu três motivos, dois dos quais eram iguais.
+It snowed in July, {which} the cows took personally. | Nevou em julho, o que as vacas levaram para o lado pessoal.
+I have six umbrellas, {all of which} are at your house. | Tenho seis guarda-chuvas, todos na sua casa.
+She laughed, {which} is how it started. | Ela riu, e foi assim que começou.
+The fund had forty managers, {most of whom} had never lost money, {which} should have worried someone. | O fundo tinha quarenta gestores, a maioria dos quais nunca tinha perdido dinheiro, o que deveria ter preocupado alguém.
+
+~words
+steep | adjective | going up or down very quickly | íngreme | It's too {steep} for beginners. | a steep price = um preço salgado
+blister | noun | a small bubble of water under the skin | bolha (na pele) | Her hands were full of {blisters}. | bolha de sabão = bubble
+by hand | phrase | without a machine | à mão | She cleared it {by hand}. | handmade
+suitable | adjective | right for a person or purpose | adequado, apropriado | It's {suitable} for beginners. | suit (verb) = cair bem; SOO-ta-ble
+proposal | noun | a plan you offer; an offer of marriage | proposta; pedido de casamento | There were two {proposals}, both of which failed. | propose
+applicant | noun | a person who asks for a job | candidato a vaga | We had ten {applicants}. | apply, application = inscrição
+
+~talk A whole morning
+Grace: I've counted thirty-one turns, none of which is steep.
+Eleanor: It takes a whole morning to get down, which is exactly the idea.
+Grace: And there are flat places, most of which are big enough for two.
+Eleanor: For a man who needs to sit down.
+Grace: She did all this by hand?
+Eleanor: The first half. Then she got a chainsaw, which was safer than her temper. That fall I asked her about the blisters. "Gardening," she said.
+Grace: I've taught beginners for twenty years, many of whom cried. This is the best first trail I've ever seen.
+Eleanor: She'd never had a lesson, which may be why.
+Grace: So what do we tell Walt?
+Eleanor: Nothing. There's no snow till December, which gives us five months to be quiet.
+Grace: Eleanor, Rafael knows.
+Eleanor: Oh dear.
+? How many turns does the trail have? => Thirty-one. | 31. | Thirty-one turns.
+? What did Joan say when Eleanor asked about her hands? => Gardening. | That she'd been gardening. | She said it was gardening. | That it was gardening.
+? What's the problem at the end? :: Rafael can't keep a secret. | Rafael can't ski. | Rafael wants to tell the owner.
+
+~read None of which agreed
+My aunt had nine clocks, none of which agreed. This meant that it was always a good time for something, which she liked. She also had three sisters, all of whom wore watches. They came on Sundays at two, which at my aunt's could be lunch or bedtime. "Which one is right?" they'd ask her, and she'd say that they all were, once. She left me the house, a cat to whom nothing had ever been explained, and the clocks, every one of which had stopped, which didn't surprise the lawyer. I wound them up in the order in which they hung. It took most of a day. And at four, or at some of the fours, while I was standing on a chair with the key in my hand, they struck, all nine of them, together, for the first time in their lives. The cat, who had been asleep, got up and went to the door. I opened it. There was nobody there, which is what I'd expected. "Come in," I said. "You're early."
+? What was unusual about the clocks? => None of them agreed. | They all showed different times. | They never agreed. | None of which agreed.
+? Whom does the narrator seem to welcome? :: the aunt | one of the sisters | the lawyer
+? She had three sisters, all of {whom} wore watches.
+
+~sound
+use: thought-groups, falling
+words: none of which, most of whom, which is why, all of whom
+line: He told us three stories, none of which was true, which is why we loved them.
+
+~role
+you: a manager describing a team, a budget or a menu to an inspector
+they: the inspector, who counts everything
+goal: Give numbers with of whom and of which, and comment on them with which is why, which means.
+twist: The inspector turns out to be an applicant for a job.
+> You have twelve cooks, how many of whom can cook?
+> You say most of it is edible. Which part isn't?
+> I counted eleven chairs, one of which is an umbrella. Which is fine. Is it fine?
+
+~write
+Write the description of a very unusual school, hotel or family.
+- all of whom, one of whom, most of which, neither of which
+- three comments with , which
+- one formal sentence: to whom, in which or for which
+
+~think
+Name five things you own, some of which you've never used. Which says most about you?
+Tell a story in which every sentence ends with a comment: which was strange, which is why ...
+
+~test
+? He has two daughters, both of __ live in Denver. :: whom | them | who
+? She got the job, {which} was no surprise. (comment on the whole idea)
+? [Diga em inglês] Ela tem dez relógios, nenhum dos quais funciona. => She has ten clocks, none of which works. | She has ten clocks, none of which work. | She has ten watches, none of which works. | She has ten watches, none of which work.
+? [Corrija] We had fifty guests, most of them didn't know us, what was a relief. => We had fifty guests, most of whom didn't know us, which was a relief.
+open: Describe a collection (keys, letters, enemies) in seven sentences. Count, divide, comment. In the last one, tell us which piece is missing.
+
+~covers
+int 94A | to whom, without which; a preposição no fim | t4 form w3 x3
+int 94B | all of whom, most of which | t1 t2 form w1 w2 x1
+int 94C | which: a frase inteira | t3 form w4 x2
+
+~why
+Aqui a oração faz conta. I have two keys. Neither of them works. Para unir as duas, o them se transforma em which, e o resto fica como estava: two keys, neither of which works. Com pessoas, them vira whom. Trocar a palavra e pôr uma vírgula é tudo o que muda.
+
+O which que vem depois de uma vírgula tem um segundo emprego. Ele engole a frase inteira: He never says thank you, which makes me angry. O que me irrita é o fato, não uma palavra.
+= three sons, all of whom ski | acrescento uma quantidade sobre pessoas | All, most, many, some, one, two, none, both, neither, e depois of whom. | We hired six people, {two of whom} quit. | Contratamos seis pessoas, das quais duas saíram. | She has friends, {many of whom} I know.
+= ten eggs, most of which were broken | acrescento uma quantidade sobre coisas | A mesma construção com which. | I tried four keys, {none of which} worked. | Testei quatro chaves, e nenhuma funcionou. | They have two cars, {one of which} is mine.
+= the map without which we'd be lost | escrevo com a preposição na frente | Tom formal. Falando, ela volta para o fim. | the day {on which} it began | o dia em que começou | the friend {with whom} I live
+= it snowed all night, which helped | comento a frase inteira | Which, com vírgula antes. Em português: "o que". | She passed, {which} surprised everybody. | Ela passou, o que surpreendeu todo mundo. | It's free, {which} is nice.
+? Por que what makes me angry está errado ali? || What quer dizer "a coisa que" e abre uma ideia nova. Para apontar o que acabou de ser dito, o inglês usa which.
+? Por que with who I spoke está errado, se who I spoke with está certo? || Colado depois da preposição, o who vira whom. Longe dela, na frente da oração, a fala aceita who.
+? Preciso usar of whom na conversa? || Não. Duas frases resolvem: She has two cats. Both of them are blind. A forma unida é para escrever.
+! Them vira whom ou which. A frase inteira vira which.
+
+# b095 | B2 | A box buried under the sign
+refs: int 95
+pt: "o homem sentado ali", "a caixa enterrada aqui"
+goal: Shorten relative clauses with -ing (active) and -ed or a past participle (passive).
+scene: Tyler and Lucia are cleaning the trail. The sign needs a new post, so somebody has to dig.
+
+~teach
+-ing = who is (or was) doing it: "the woman talking to Jim", "the man sitting by the window". || -ing: ativo, em andamento. Em português muitas vezes é "sentado", "deitado".
+? Who's the woman __ to Jim? :: talking | talked | talks || Que está falando. || the woman talking to Jim.
+-ed, or a past participle = it was done to it: "a box buried in 1988", "the people invited to the wedding". || Particípio: passivo. A caixa enterrada, a carta escrita.
+? It was a letter {written} in 1987. (write) || Foi escrita. || a letter written in 1987.
+? The boy {injured|hurt} in the accident is fine now. (injure) || Foi ferido. || the boy injured in the accident.
+-ing also for what something always does: "a path leading to the lake", "a window looking over the park". || Característica permanente: a path leading to...
+? We took the path {leading} to the lake. (lead) || Que leva. || the path leading to the lake.
+There is + noun + -ing or -ed: "There's somebody coming." "There was nobody left." || Tem alguém vindo: There's somebody coming.
+? [Ponha em ordem] There's / somebody / coming up / the path. => There's somebody coming up the path. || There's somebody... || There's somebody coming up the path.
+? [Diga em inglês] Tem um homem sentado no banco. => There's a man sitting on the bench. | There is a man sitting on the bench. || Sentado = sitting. || There's a man sitting on the bench.
+
+~form
+full clause | short
+the man who is waiting outside | the man {waiting} outside
+the road that goes to town | the road {going} to town
+the money that was stolen | the money {stolen}
+the words that were carved here | the words {carved} here
+
+~watch
+The man talks to Grace is my uncle. => The man talking to Grace is my uncle. | The man who is talking to Grace is my uncle. :: Reduzida: talking.
+There's a man seated in my place and a dog wait outside. => There's a man sitting in my place and a dog waiting outside. | There's a man seated in my place and a dog waiting outside. :: A dog waiting.
+The woman injuring in the race is better. => The woman injured in the race is better. | The woman who was injured in the race is better. :: Passivo: injured.
+
+~usuk
+Same in both. These short forms live in American headlines: "Man bitten by goat sues goat."
+
+~say
+The man {sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal.
+A letter {sent} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência.
+There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa.
+The woman {painted} on the ceiling is laughing at us. | A mulher pintada no teto está rindo de nós.
+There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele.
+Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins.
+
+~words
+bury | verb | to put something under the ground | enterrar | They {buried} it under the sign. | som de BERRY! burial = enterro
+lid | noun | the cover of a box, jar or pot | tampa | The {lid} is sealed. | caneta: cap; olho: eyelid = pálpebra
+wax | noun | what candles are made of | cera | It was closed with {wax}. | ski wax = cera de esqui
+investigate | verb | to try to find the truth about something | investigar | They decided to {investigate}. | an investigation; in-VES-ti-gate
+involved | adjective | taking part in something | envolvido | Everyone {involved} promised to be quiet. | get involved in
+can | noun | a metal container for food or drink | lata | There was a {can} of chocolate in the box. | canned food; British: tin
+
+~talk Sit on the box
+Tyler: There's something buried under the sign!
+Lucia: Be careful. What is it?
+Tyler: A box made of metal. The lid's sealed with wax.
+Lucia: Open it.
+Tyler: Two cups wrapped in newspaper, and a can of... chocolate?
+Lucia: Hot chocolate. Oh, Joan.
+Tyler: There's something written on the lid. "For the day he tells me."
+Lucia: Put it back. Put it back right now.
+Tyler: Why?
+Lucia: There's somebody coming up the path.
+Tyler: It's Walt! He's carrying a shovel and a cherry seed!
+Lucia: Sit on the box, Tyler. And smile.
+? What is in the box? => Two cups and a can of chocolate. | Two cups and a can of hot chocolate. | Two cups and some chocolate. | Cups and chocolate. | Two cups and chocolate.
+? What is Walt going to do there, probably? => Plant his cherry seed. | Plant a cherry seed. | Plant his seed. | He's going to plant a cherry seed. | He's going to plant his seed.
+? There's a box {buried} under the sign. (bury)
+
+~read The guard
+In the picture there's a woman sitting at a table set for two. There's a cup filled to the top, a chair pushed back, a door left open. The light coming through the window is the light you get at four. People standing in front of it always say how calm it is. I'm the guard. I've had my own stool, placed in the corner, for eleven years. The hand resting on the tablecloth isn't resting. The dog lying under the table is looking at something. And there's something burning: look at the pan, painted very small, with a gray thread rising from it. "She's daydreaming," said a girl sent by her school to look at art. "She's listening," I said. There's someone walking away, on a road covered by the frame. You can hear him if you come at closing time. The steps get smaller and smaller. Then, some evenings, not all, they stop.
+? What does the guard notice that visitors don't? :: signs that someone has just left | that the painting is fake | the painter's name
+? What is the woman doing, according to the guard? => Listening. | She's listening. | She's listening to footsteps.
+? There's a chair {pushed} back and a door {left} open. (push / leave)
+
+~sound
+use: final-nasals, ed-endings
+words: sitting, buried, sealed, wrapped
+line: There's a box buried under a sign carved by a woman laughing at a man sitting on a bench.
+
+~role
+you: a witness describing a painting, a photo or a street scene over the phone
+they: a detective who draws everything you say
+goal: Describe people sitting, standing, wearing; things broken, stolen, left behind.
+twist: The detective finishes the drawing and recognizes the place.
+> A man wearing what? A hat made of what?
+> Is there anyone lying down? Anyone running? Anyone eating?
+> Wait. The window facing the church. Is there a phone ringing in it?
+
+~write
+Describe a photograph that doesn't exist, taken at a moment nobody noticed.
+- five -ing phrases and five past participles
+- there's somebody ..., there was nothing left ...
+- someone who isn't in the picture, but can be felt
+
+~think
+Look around you. Name things made by hand, bought by mistake, waiting to be repaired.
+If there were a box buried with your name on it, what would be written on the lid?
+
+~test
+? Do you know the people __ next door? :: living | lived | live
+? Most of the food {served} in that restaurant is frozen. (serve)
+? [Diga em inglês] A mulher deitada no chão está rindo. => The woman lying on the floor is laughing.
+? [Corrija] There's a car park in front of the house painting green, and two children sat on it. => There's a car parked in front of the house painted green, and two children sitting on it. | There's a car parked in front of the house painted green and two children sitting on it. | There's a car parked in front of the green house, and two children sitting on it.
+open: A box opened after a hundred years. List what's in it: things wrapped, folded, broken, signed; somebody smiling in a photograph. Then say who buried it, and for whom.
+
+~covers
+int 95A | a woman talking to Tom | t1 t3 form w1 w2 x1 x2
+int 95B | a boy injured in the accident | t2 form w3 x3
+int 95C | there's somebody waiting; nothing left | t4 w4
+
+~why
+O inglês gosta de podar. The man who is waiting outside perde who is, e o que sobra basta: the man waiting outside. O português poda igual com o gerúndio, "o homem esperando lá fora", e com o particípio, "a caixa enterrada no quintal".
+
+A terminação que fica conta a história. -ing: a pessoa está fazendo. -ed: fizeram com ela. A woman driving a truck dirige. A truck driven by a woman é dirigido.
+= the man waiting outside | alguém está fazendo algo no momento | O who is caiu. | Who's the kid {crying}? | Quem é a criança chorando? | I know the woman {talking} to Dev.
+= a path leading to the lake, a sign saying "Closed" | uma coisa faz isso sempre | Aqui não há movimento, e o -ing só descreve. | We got a letter {saying} no. | Recebemos uma carta dizendo que não. | a window {facing} the park
+= a box buried in 1988, the people invited | a ação caiu sobre a pessoa ou a coisa | Particípio, com sentido passivo. | The money {stolen} was never found. | O dinheiro roubado nunca foi achado. | a cabin {built} by hand
+= there's somebody coming, there's nothing left | mostro uma cena com there | Left quer dizer "que sobrou". | {There was} a car {parked} outside. | Tinha um carro estacionado lá fora. | {Is there} anyone {waiting}?
+? Por que The man talks to Grace is my uncle está errado? || Há dois verbos principais disputando a frase, talks e is. O que descreve precisa se encolher: talking.
+? Injured ou injuring? || Pergunte quem sofreu. The woman injured in the race se machucou. The woman injuring machucaria outros.
+? Todo who pode ser podado assim? || Só quando ele é o sujeito. The man I met já está podado de outro jeito, sem who e sem -ing.
+! Faz: -ing. Sofreu: particípio.

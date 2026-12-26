@@ -1,0 +1,113 @@
+// Plurals that do not follow the rule. "one, {many} | meaning | sentence | translation"
+
+# plurais | Plurais que fogem da regra | O -s venceu quase tudo. O que escapou guarda a história de cada palavra. | g065 b067 k007
+~exact
+~also plural irregular, *irregular plurals*
+
+= A vogal de dentro muda | Muito tempo atrás estes plurais tinham um i no fim. Ele sumiu, mas antes puxou a vogal de dentro para a frente da boca, e foot virou feet. São palavras do corpo, da casa e do sítio, e o uso de todo dia segurou a forma.
+foot, {feet} | pé | My {feet} hurt. | Meus pés doem.
+goose, {geese} | ganso | Two {geese} crossed the road. | Dois gansos atravessaram a estrada.
+louse, {lice} | piolho
+man, {men} | homem | The {men} are outside. | Os homens estão lá fora.
+mouse, {mice} | rato, camundongo | There are {mice} in the attic. | Há camundongos no sótão.
+tooth, {teeth} | dente | Brush your {teeth}. | Escove os dentes.
+woman, {women} | mulher | Three {women} run the shop. | Três mulheres tocam a loja.
+
+= O plural em -en | Antes de o -s tomar conta, o inglês também fazia plural com -en. Restaram estas duas de uso comum.
+child, {children} | criança | The {children|kids} are asleep. | As crianças estão dormindo.
+ox, {oxen} | boi
+
+= f vira v | No inglês antigo havia uma vogal antes do -s do plural, e o f entre vogais soava como v. A vogal sumiu da fala, e o v ficou no som e na escrita.
+calf, {calves} | bezerro
+half, {halves} | metade | Cut it into two {halves}. | Corte em duas metades.
+knife, {knives} | faca | Where are the {knives}? | Onde estão as facas?
+leaf, {leaves} | folha | The {leaves} turn gold in the fall. | As folhas ficam douradas no outono.
+life, {lives} | vida | The helmet saves {lives}. | O capacete salva vidas.
+loaf, {loaves} | pão inteiro | We need two {loaves} of bread. | Precisamos de dois pães de forma.
+scarf, {scarves|scarfs} | cachecol
+self, {selves} | o próprio eu
+shelf, {shelves} | prateleira | The boots are on the top {shelves}. | As botas estão nas prateleiras de cima.
+thief, {thieves} | ladrão | The {thieves|robbers|burglars} got away. | Os ladrões escaparam.
+wife, {wives} | esposa | They came with their {wives}. | Eles vieram com as esposas.
+wolf, {wolves} | lobo
+
+= f que fica | Chief veio do francês, quando a troca já tinha parado de acontecer, e as outras se regularizaram com o uso. Em belief o f ainda ajuda: separa o plural do verbo believes.
+belief, {beliefs} | crença
+chief, {chiefs} | chefe
+cliff, {cliffs} | penhasco
+roof, {roofs} | telhado | There's snow on all the {roofs|rooftops}. | Há neve em todos os telhados.
+
+= -o com -es | São palavras em -o que entraram cedo na língua e hoje parecem inglesas de nascença. O *e* é um costume da escrita: a pronúncia é a de um -s simples.
+echo, {echoes} | eco
+hero, {heroes} | herói | They're {heroes}. | Eles são heróis.
+potato, {potatoes} | batata | Two baked {potatoes}, please. | Duas batatas assadas, por favor.
+tomato, {tomatoes} | tomate | I bought some {tomatoes}. | Comprei tomates.
+
+= -o só com -s | Abreviações e palavras que vieram mais tarde de outras línguas ficam com -s puro. Photo é o começo de photograph, e memo é o começo de memorandum.
+auto, {autos} | automóvel
+ghetto, {ghettos|ghettoes} | gueto
+kangaroo, {kangaroos} | canguru
+kilo, {kilos} | quilo | It weighs two {kilos|kilograms}. | Pesa dois quilos.
+memo, {memos} | comunicado interno
+photo, {photos} | foto | She took a lot of {photos|pictures|photographs}. | Ela tirou muitas fotos.
+piano, {pianos} | piano
+radio, {radios} | rádio | Take two {radios} up the hill. | Leve dois rádios para o alto do morro.
+solo, {solos} | solo (de música)
+soprano, {sopranos} | soprano
+studio, {studios} | estúdio
+tattoo, {tattoos} | tatuagem | He has three {tattoos}. | Ele tem três tatuagens.
+video, {videos} | vídeo | I watch cooking {videos}. | Eu assisto a vídeos de culinária.
+zoo, {zoos} | zoológico
+
+= -o com as duas formas | O uso ainda não escolheu uma só. Com mosquito, tornado e volcano, a forma em -es é a mais comum. Com zero, é zeros.
+mosquito, {mosquitoes|mosquitos} | mosquito
+tornado, {tornadoes|tornados} | tornado
+volcano, {volcanoes|volcanos} | vulcão
+zero, {zeros|zeroes} | zero
+
+= Igual nos dois | Deer e sheep já não mudavam no inglês antigo, e outros bichos de caça e de pesca seguiram o modelo. Means, series e species já terminam em s. Quem conta a diferença é o número ou o verbo.
+deer, {deer} | veado | Two {deer} are in the parking lot. | Há dois veados no estacionamento.
+fish, {fish} | peixe | We caught six {fish}. | Pescamos seis peixes.
+means, {means} | meio | There are other {means|forms|modes} of transportation. | Há outros meios de transporte.
+offspring, {offspring} | filhote, cria
+series, {series} | série | Both {series|shows} are good. | As duas séries são boas.
+sheep, {sheep} | ovelha | Ten {sheep} blocked the road. | Dez ovelhas bloquearam a estrada.
+shrimp, {shrimp|shrimps} | camarão
+species, {species} | espécie | Many {species} live here. | Muitas espécies vivem aqui.
+
+= Do grego: -on vira -a, -is vira -es | A ciência trouxe estas palavras com o plural de origem. No plural de crisis o fim fica longo e rima com seas.
+analysis, {analyses} | análise
+basis, {bases} | base, fundamento
+criterion, {criteria} | critério | What are the {criteria}? | Quais são os critérios?
+crisis, {crises} | crise | The town survived two {crises}. | A cidade sobreviveu a duas crises.
+hypothesis, {hypotheses} | hipótese
+oasis, {oases} | oásis
+parenthesis, {parentheses} | parêntese | Put the date in {parentheses|brackets}. | Ponha a data entre parênteses.
+phenomenon, {phenomena} | fenômeno
+thesis, {theses} | tese
+
+= Do latim | O latim tinha uma terminação para cada tipo de palavra: -us vira -i, -a vira -ae, -um vira -a, e -ix e -ex viram -ices. Na conversa, muitas já aceitam o -s inglês.
+appendix, {appendices|appendixes} | apêndice
+bacterium, {bacteria} | bactéria | {Bacteria} are everywhere. | As bactérias estão em toda parte.
+cactus, {cacti|cactuses} | cacto
+curriculum, {curricula|curriculums} | currículo escolar
+datum, {data} | dado
+formula, {formulas|formulae} | fórmula
+fungus, {fungi|funguses} | fungo
+index, {indexes|indices} | índice
+medium, {media} | meio de comunicação
+memorandum, {memoranda|memorandums} | memorando
+nucleus, {nuclei|nucleuses} | núcleo
+stimulus, {stimuli} | estímulo
+syllabus, {syllabi|syllabuses} | programa de um curso
+vertebra, {vertebrae|vertebras} | vértebra
+
+= Só existem no plural | Óculos, calças e tesouras têm duas partes iguais, e para contar o inglês usa pair: two pairs of goggles. Clothes, people e police são conjuntos, e o verbo combina com quem está dentro deles.
+clothes | roupas | My {clothes} are wet. | Minhas roupas estão molhadas.
+glasses | óculos | Where {are} my glasses? | Onde estão os meus óculos?
+goggles | óculos de esqui | These goggles {are} too big. | Estes óculos de esqui estão grandes demais.
+jeans | calça jeans | Your jeans {are} on the chair. | A sua calça jeans está na cadeira.
+pants | calça | My pants {are} dry. | A minha calça está seca.
+people | pessoas, gente | A lot of people {are} waiting. | Tem muita gente esperando.
+police | polícia | The police {are} on their way. | A polícia está a caminho.
+scissors | tesoura | The scissors {are} in the drawer. | A tesoura está na gaveta.

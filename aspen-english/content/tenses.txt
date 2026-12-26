@@ -1,0 +1,96 @@
+// What each tense is for. The first unit is the one that opens it, the others go deeper.
+# present-simple | presente simples | g005 g006 g007 b002
+when: algo é verdade em geral, ou se repete
+why: O presente simples não olha para o agora. Ele fala do que vale sempre: hábitos, fatos, horários. Como o verbo sozinho já basta, a única marca que sobrou é o -s de he, she e it.
+draw: Vale antes, agora e depois :: dots -5,-3,-1,1,3,5 it keeps happening ; now
+ex: The shop opens at eight. | A loja abre às oito.
+
+# present-continuous | presente contínuo | g003 g004 b001
+when: algo está acontecendo agora ou nesta fase, e vai acabar
+why: O be mostra o momento e o -ing mostra a ação aberta, no meio do caminho. Juntos, eles filmam em vez de fotografar.
+draw: Começou, ainda não acabou :: wave -2 2 it's in progress ; now
+ex: It's snowing, so I'm waiting inside. | Está nevando, então estou esperando aqui dentro.
+
+# present-perfect | present perfect | g015 g016 g017 b007 b008
+when: algo do passado importa agora, ou o período ainda não acabou
+why: Have quer dizer "ter". I have finished é "eu tenho isso terminado": a frase fala do que está na sua mão hoje. Por isso o have fica no presente e a data não cabe.
+draw: O passado que chega até agora :: dot -3 it happened ; link -3 0 ; aim 0 what matters is now ; now
+ex: I've lost my locker key. | Perdi a chave do meu armário.
+
+# present-perfect-continuous | present perfect contínuo | b009 b010
+when: uma atividade começou antes e veio até agora, e o que importa é a duração
+why: Have liga ao presente, been + -ing mantém a ação aberta. O resultado é uma linha que vem do passado e encosta no agora.
+draw: Uma linha que encosta no agora :: wave -5 0 it's been going on ; now
+ex: She's been teaching since nine. | Ela está dando aula desde as nove.
+
+# past-simple | passado simples | g011 g012 b005
+when: aconteceu em um momento que acabou
+why: O passado simples fecha a porta. Ontem, em 2019, quando cheguei: o momento está lá atrás e não encosta no agora. Um -ed basta para dizer isso.
+draw: Um ponto que ficou para trás :: dot -3 it happened then ; now
+ex: We rented forty pairs yesterday. | Alugamos quarenta pares ontem.
+
+# past-continuous | passado contínuo | g013 g014 b006
+when: algo estava em andamento quando outra coisa aconteceu
+why: É o mesmo filme do presente contínuo, com o be no passado. Ele monta o cenário, e o passado simples entra em cena no meio dele.
+draw: Uma ação aberta, outra que corta :: wave -5 -1 I was closing the shop ; dot -3 the phone rang ; now
+ex: I was closing when the phone rang. | Eu estava fechando quando o telefone tocou.
+
+# past-perfect | past perfect | b014 k004
+when: preciso mostrar qual de duas coisas passadas veio antes
+why: Had empurra o ponto de vista para o passado: de lá, você olha para algo que já estava pronto. Sem duas ações para ordenar, ele não faz falta.
+draw: Um passo antes do passado :: dot -5 the lift had closed ; dot -2 we arrived ; link -5 -2 ; now
+ex: The lift had closed when we arrived. | O teleférico já tinha fechado quando chegamos.
+
+# past-perfect-continuous | past perfect contínuo | b015 k004
+when: conto há quanto tempo algo vinha acontecendo até um ponto do passado
+why: É a linha do present perfect contínuo, deslocada: em vez de encostar no agora, ela encosta em um momento que já passou.
+draw: A linha encosta em um ponto do passado :: wave -6 -2 we had been waiting ; dot -2 the bus came ; now
+ex: We had been waiting for an hour when the bus came. | Fazia uma hora que esperávamos quando o ônibus chegou.
+
+# future-simple | futuro com will | g028 g029 b020 b021
+when: decido na hora, prometo, ofereço ou prevejo
+why: Will era um verbo inteiro, "querer", e ainda guarda isso: ele mostra a vontade de quem fala neste instante. É uma palavra fixa, sem -s e sem to depois.
+draw: A decisão nasce agora :: aim 0 I decide now ; dot 3 I'll do it ; link 0 3 ; now
+ex: Sit down. I'll bring your boots. | Sente-se. Eu trago as suas botas.
+
+# future-continuous | futuro contínuo | b023 k005
+when: algo vai estar em andamento em um momento do futuro
+why: Will leva para a frente e be + -ing deixa a ação aberta. Você imagina a cena daquela hora, já no meio dela.
+draw: No meio da ação, lá na frente :: wave 1 5 I'll be working ; dot 3 at nine tomorrow ; now
+ex: I'll be working at nine tomorrow. | Amanhã às nove vou estar trabalhando.
+
+# future-perfect | futuro perfeito | b023 k005
+when: algo vai estar pronto antes de um momento do futuro
+why: Will leva para a frente e have + particípio entrega o resultado. Você se coloca no futuro e olha para trás, para o que já estará feito.
+draw: Pronto antes do prazo :: dot 2 we'll have finished ; dot 5 by noon ; link 2 5 ; now
+ex: We'll have finished by noon. | Até o meio-dia já teremos terminado.
+
+# future-perfect-continuous | futuro perfeito contínuo | k005
+when: conto quanto tempo algo terá durado em um ponto do futuro
+why: Junta tudo: will leva para a frente, have been traz a linha desde o começo, -ing mostra que ela continua. É raro, e quase sempre vem com for e uma data.
+draw: Quanto terá durado até lá :: wave -3 4 I'll have been working ; dot 4 in June ; now
+ex: In June, I'll have been working here for a year. | Em junho vai fazer um ano que trabalho aqui.
+
+# going-to | futuro com going to | g027 b019 b022
+when: o plano já existe, ou o sinal já está à vista
+why: Going quer dizer que você já está a caminho. A intenção veio antes da conversa, ou a nuvem já está no céu, e o futuro sai do que existe agora.
+draw: O plano já existia :: dot -2 I decided before ; aim 0 ; dot 3 I'm going to do it ; link -2 3 ; now
+ex: I'm going to apply for that job. | Vou me candidatar àquela vaga.
+
+# used-to | hábito que acabou | g025 b017 k016
+when: era assim antes e não é mais
+why: Use já significou "ter o costume". O sentido velho sobreviveu só no passado, e por isso não existe use to para o presente: para o que você faz hoje, usually.
+draw: Acontecia, e parou :: dots -6,-5,-4,-3 I used to do it ; now
+ex: I used to live by the beach. | Eu morava perto da praia.
+
+# would | would | g035 g112 b034 b036
+when: imagino, peço com cuidado, ou conto o futuro visto do passado
+why: Would é o passado de will. O passo para trás no verbo cria distância da realidade: distância do que é possível, distância educada no pedido, distância no tempo.
+draw: Um passo para fora da realidade :: aim 0 what I imagine ; now
+ex: I would live here if I could. | Eu moraria aqui se pudesse.
+
+# would-have | would have | b034 b038 k035
+when: imagino um passado que não aconteceu
+why: Would afasta da realidade e have + particípio leva para trás. A combinação fala de um caminho que ninguém tomou.
+draw: Um passado que não existiu :: aim -3 it didn't happen ; now
+ex: We would have called you. | Nós teríamos ligado para você.

@@ -1,0 +1,610 @@
+@ Passive | Voz passiva
+
+# b040 | B1 | It was built in 1961
+refs: int 40
+pt: foi feito, é feito
+goal: Use the passive when the action matters more than who did it.
+scene: The National News wants the history of the hill in sixty seconds. Grace has nine pages.
+
+~teach
+Be + past participle: "This house was built in 1935." || Ser + particípio: is/was + built. Como em português: foi construída.
+? How many languages __ here? :: are spoken | are speaking | speak || Alguém fala; não importa quem. || are spoken.
+Use the passive when we don't know or don't care who did it: "Our car was stolen." || Quando não se sabe ou não importa quem fez.
+? A lot of money {was stolen} in the robbery. (steal) || Money é singular. || was stolen.
+By + person: "It was designed by Lucia." || Por quem: by.
+? "Hamlet" was {written} {by} Shakespeare. (write, two words) || Particípio + by. || written by.
+Present: am/is/are done. Past: was/were done. Questions: "When was it built?" "Is it cleaned every day?" || Pergunta: o be vai para a frente.
+? When {was} the telephone {invented}? (invent) || Was + sujeito + particípio. || When was it invented?
+? [Diga em inglês] Fomos convidados, mas não fomos. => We were invited, but we didn't go. || Were invited. || We were invited, but we didn't go.
+
+~form
+tense | active | passive
+present | They {clean} it. | It {is cleaned}.
+past | They {cleaned} it. | It {was cleaned}.
+negative | They {don't clean} it. | It {isn't cleaned}.
+
+~watch
+The house built in 1920. => The house was built in 1920. :: Falta was.
+My wallet was stole. => My wallet was stolen. :: Particípio: stolen.
+This song was sang by my aunt. => This song was sung by my aunt. | My aunt sang this song. :: Sung.
+
+~usuk
+Same in both. American teachers often tell students to avoid the passive in essays. Newspapers and scientists use it every day.
+
+~say
+You{'re} not {allowed} in here. | Você não tem permissão para entrar aqui.
+Mistakes {were made}. By me. | Erros foram cometidos. Por mim.
+The letter {was sent} in 1944 and {delivered} in 1986. | A carta foi enviada em 1944 e entregue em 1986.
+How {is} this word {pronounced}? | Como se pronuncia esta palavra?
+The cake {was eaten}, the band {was paid}, and nobody {was arrested}. | O bolo foi comido, a banda foi paga e ninguém foi preso.
+The first shares in history {were sold} in Amsterdam in 1602, and the first complaints {were heard} soon after. | As primeiras ações da história foram vendidas em Amsterdã em 1602, e as primeiras reclamações foram ouvidas logo depois.
+
+~words
+robbery | noun | the crime of stealing from a place | roubo, assalto | A bank {robbery} was reported. | rob a bank; steal money; robber
+design | verb | to plan how something will look | projetar | It was {designed} by a farmer. | G mudo; designer; falso amigo: desenhar = draw
+pronounce | verb | to say a word with the right sounds | pronunciar | How is it {pronounced}? | pronunciation (sem o segundo O!)
+discover | verb | to find something new | descobrir | It was {discovered} by accident. | discovery
+damage | verb | to hurt a thing | danificar | The roof was {damaged}. | damage (noun), sem plural; injured é para pessoas
+slope | noun | the side of a hill | encosta, pista | The {slope} was cut by hand. | a steep slope = ladeira íngreme
+
+~talk Sixty seconds
+Grace: The hill was opened in 1961...
+Producer: Shorter.
+Grace: The first lift was made from a tractor.
+Producer: Good. That's television. Who was it built by?
+Grace: By farmers. The trees were cut by hand, and the lights were stolen.
+Producer: Stolen?
+Eleanor: Borrowed. From a football field. They were returned in 1974.
+Producer: And how is the snow made?
+Jim: At night, by me, with water and bad words.
+Producer: Was anyone ever hurt?
+Jim: Only once. By a cow.
+Producer: And now it's being... no, too long. Give me the last line.
+Grace: "It was built by neighbors, and it isn't sold yet."
+Producer: Forty-nine seconds. You're hired.
+? What was the first lift made from? => A tractor. | From a tractor. | It was made from a tractor.
+? Where were the first lights taken from? => A football field. | From a football field.
+? Why does the producer like Grace's last line? :: It's short and strong. | It's a joke. | It's about cows.
+
+~read The museum of small things
+This spoon was used by a man who crossed the ocean twice and never learned to swim. It was found in his coat. This ticket was bought and not used. The shoes in case four were worn at one wedding, by the bride, and at eleven funerals, by her sisters. Nothing here is expensive; nothing was ever insured. The rooms are cleaned on Mondays, and the glass is touched all week. The radio in the corner was dropped from a window on the night the war was declared, and it still works, but only one station is received, and only when it rains. Visitors are asked to leave something. That's how it's done: a drawer is opened, a card is written. "What if I have nothing?" a girl asked. She was given a pencil. The card says "Nothing", and it's kept in case nine, between a key that was made for no door and a photograph from which somebody has been carefully cut.
+? How does the museum get its objects? => Visitors leave them. | Visitors leave something. | From visitors. | They are left by visitors.
+? What was dropped from a window? => A radio. | The radio.
+? The spoon {was found} in his coat. (find)
+
+~sound
+use: ed-endings, weak-forms
+words: was built, were made, is cleaned, was designed
+line: It was planned in spring, built in summer, and opened before the paint was dry.
+
+~role
+you: a museum guide who has forgotten all the names
+they: a visitor who wants to know when, how and by whom
+goal: Tell the history of three objects with the passive.
+twist: One of the objects belongs to the visitor.
+> What's this? When was it made?
+> And who was it used by? How was it broken?
+> Where was that found? That's my grandmother's.
+
+~write
+Write the card for five objects from your home, as if they were in a museum.
+- was made, found, bought, given, broken
+- three with by + person or by accident
+- one is/are done that tells how it's used today
+
+~think
+Follow a cup of coffee backwards: where was it bought, made, carried, grown? By whom?
+How is the news made in your country? What is shown, and what is hidden?
+
+~test
+? The office __ every evening. :: is cleaned | is cleaning | cleans
+? Many people {were injured|were hurt} in the storm, but nobody {was killed}. (injure, kill)
+? [Diga em inglês] Este livro foi traduzido para quarenta idiomas. => This book was translated into forty languages. | This book has been translated into forty languages. | This book was translated into 40 languages.
+? [Corrija] The painting did by a child and was sell for a million. => The painting was done by a child and was sold for a million. | The painting was made by a child and was sold for a million. | The painting was done by a child and sold for a million.
+open: Tell the life of a building or a bridge without saying who did anything, until the very last sentence, when one name appears.
+
+~covers
+int 40A | ativa e passiva: quem age ou o que acontece ao sujeito | t1 t2 form w1
+int 40B | sem dizer quem fez; by | t2 t3 w2 w3
+int 40C | be + particípio no presente e no passado | t4 form w4 x1 x2 x3
+
+~why
+A frase inglesa gosta de começar pelo que interessa. Se a conversa é sobre a casa, a casa vai para a frente, mesmo que ela não tenha feito nada: This house was built in 1935. O construtor fica de fora porque ninguém perguntou por ele.
+
+O português tem outra saída para isso, "construíram a casa, roubaram meu carro", com um sujeito que ninguém conhece. O inglês não pode deixar a cadeira vazia, e por isso usa a passiva muito mais do que nós.
+= our car was stolen | não sei quem fez, ou não vem ao caso | Em português seria "roubaram". | The road {was closed}. | Fecharam a estrada. | My phone {was made} in China.
+= the rooms are cleaned every day | descrevo um processo ou uma regra | Placas, manuais, notícias, ciência. | Breakfast {is served} at seven. | O café é servido às sete. | Pets {are not allowed}.
+= it was designed by Lucia | quero dizer quem fez, e essa é a novidade | By abre o fim da frase, o lugar do que é novo. | The song {was written by} a kid. | A música foi escrita por uma criança. | The fire {was caused by} a candle.
+= when was it built?, it wasn't damaged | pergunto ou nego | Só o be se mexe. O particípio fica parado. | {Was} anyone {hurt}? | Alguém se feriu? | The skis {weren't returned}.
+? Por que The house built in 1920 não é uma frase? || Falta o was. Sem ele, built só descreve a casa, como em the house built in 1920 is for sale.
+? Por que Our car was stolen, e não They stole our car? || As duas existem. They stole põe os ladrões em cena, e o ouvinte pode perguntar quem são they. Com a passiva, o assunto é o carro.
+? Todo verbo pode ir para a passiva? || Só os que têm quem receba a ação. Happen, arrive, sleep e disappear não têm: It happened, nunca it was happened.
+! O assunto recebeu a ação? Be + particípio.
+
+# b041 | B2 | It's being painted. It must be done.
+refs: int 41
+pt: está sendo, foi, deve ser feito
+goal: Use the passive with modals, infinitives, the perfect and the continuous.
+scene: Nine days left. Things are being repaired, papers have been signed, and the roof has to be seen to be believed.
+
+~teach
+After will, can, must, have to, going to: be + participle. "It must be cleaned." || Modal + be + particípio: tem que ser feito.
+? The situation is serious. Something __ before it's too late. :: must be done | must do | must been done || Must + be + particípio. || must be done.
+Perfect: have/has been done. "The meeting has been canceled." || Foi (já) cancelado: has been + particípio.
+? Have you heard? The date {has been changed|'s been changed}. (change, news) || Has been + particípio. || has been changed.
+Continuous: is/was being done. "My car is being repaired." || Está sendo consertado: is being + particípio.
+? We can't use the bathroom. It __. :: is being painted | is painting | is been painted || Em andamento. || is being painted.
+Past modals: "It should have been cleaned." "It must have been stolen." || Deve ter sido roubado: must have been + particípio.
+? My bike isn't here! It {must have been stolen|must've been stolen}. (steal, deduction) || Must have been. || must have been stolen.
+? [Diga em inglês] Ninguém gosta de ser ignorado. => Nobody likes being ignored. | Nobody likes to be ignored. | No one likes being ignored. | No one likes to be ignored. || Being ou to be + particípio. || Nobody likes being ignored.
+
+~form
+kind | passive
+modal | It {will be} done. It {can't be} done.
+infinitive | I want {to be} left alone.
+perfect | It {has been} done. It {had been} done.
+continuous | It {is being} done. It {was being} done.
+modal past | It {should have been} done.
+
+~watch
+The house is been painted. => The house is being painted. | The house has been painted. :: Being (em andamento) ou has been (pronto).
+This door must to be locked. => This door must be locked. | This door has to be locked. :: Must sem to.
+A solution has to find quickly. => A solution has to be found quickly. :: Has to be found.
+
+~usuk
+Same in both. "Being" and "been" sound close in fast American speech: BEE-ing (two syllables) and "bin".
+
+~say
+You{'re being watched}. | Você está sendo observado.
+This {can't be repeated} outside this room. | Isto não pode ser repetido fora desta sala.
+All the tickets {have been sold}. | Todos os ingressos foram vendidos.
+He wants {to be loved}, not {to be understood}. | Ele quer ser amado, não ser compreendido.
+It {should have been} fixed before you were born. | Isso devia ter sido consertado antes de você nascer.
+The loan {has been approved}, the papers {are being printed}, and nothing {can be spent} until Monday. | O empréstimo foi aprovado, os papéis estão sendo impressos, e nada pode ser gasto até segunda-feira.
+
+~words
+approve | verb | to officially accept | aprovar | Has it been {approved}? | approval; approve of someone = ver com bons olhos
+print | verb | to put words on paper with a machine | imprimir | The posters are being {printed}. | printer; print, printed
+ignore | verb | to pay no attention to | ignorar, não dar atenção | I hate being {ignored}. | falso amigo: ignorar um fato = not know
+rebuild | verb | to build again | reconstruir | The bridge had to be {rebuilt}. | rebuild, rebuilt, rebuilt
+solution | noun | an answer to a problem | solução | A {solution} must be found. | solve (verb)
+deadline | noun | the latest time to finish something | prazo final | The {deadline} can't be moved. | meet a deadline = cumprir o prazo
+
+~talk Nine days
+Maya: What's been done?
+Dev: Eleven thousand shares have been sold. The website's been fixed.
+Maya: What's being done?
+Lucia: The barn is being painted, and Tyler is being watched.
+Tyler: I'm being creative!
+Maya: What still has to be done?
+Grace: The roof must be checked. It should have been checked in the fall.
+Jim: It was being checked when the ladder was borrowed.
+Maya: By whom?
+Jim: It was returned with a sign on it. "Vote yes."
+Maya: Can it be finished by the thirty-first?
+Jim: Anything can be finished. The question is whether it'll be standing.
+Mrs. Novak: You're all going to be fed first. That has already been decided.
+? How many shares have been sold? => Eleven thousand. | 11,000. | Eleven thousand shares.
+? What is being painted? => The barn. | The barn is being painted.
+? When should the roof have been checked? => In the fall. | In the autumn.
+
+~read What is being said about the lighthouse
+It's being said that the lighthouse will be closed. It's been said before. In 1974 the lamp was going to be replaced by a machine, and a letter was written, and it was signed by everyone, including two people who had been dead since the spring. Nothing can be proved. This time a man has been sent. He's being shown the stairs. He's been given a chair, a fish and a map on which several things have been marked that can't be found on any other. "It has to be done," he says. "It's all being controlled from the city now." He's told that he must be tired. He's told that the last bus has been canceled. Tonight, when the fog comes in, he'll be taken up, and he'll be asked to hold the cloth, and the glass will have to be cleaned from the inside, slowly, with the whole black sea being looked at through it. He'll be back at his desk on Monday. He has been told that nobody will be blamed.
+? What are the villagers really doing with the man? => They're trying to change his mind. | They want to change his mind. | They are trying to save the lighthouse. | They want him to change his mind.
+? Has the bus really been canceled, probably? :: No, it's part of the plan. | Yes, because of a strike. | Yes, he canceled it.
+? He {is being shown|'s being shown} the stairs. (show, now)
+
+~sound
+use: contrast-stress, weak-forms
+words: being, been, be done, has been
+line: It's being done, it's been done before, and it has to be done again.
+
+~role
+you: the person responsible for a huge project one week before it opens
+they: an inspector with a list
+goal: Say what has been done, is being done, must be done and should have been done.
+twist: Something is being built behind you that you know nothing about.
+> Has the kitchen been cleaned? Has the wiring been checked?
+> This should have been finished in March. What's being done about it?
+> And what's being built over there? The big one, with the horns.
+
+~write
+Write a status report from a sinking ship, a wedding or a family dinner.
+- two of each: has been done, is being done, must be done
+- one should have been done
+- a calm, official tone from beginning to end
+
+~think
+What in your city is being built, destroyed or forgotten? What should be done?
+What do you like being asked? What do you hate being told?
+
+~test
+? This work has to __ today. :: be finished | finish | been finished
+? The room looks different. {Has} it {been painted}? (paint, news)
+? [Diga em inglês] O problema está sendo discutido agora. => The problem is being discussed now. | The problem is being discussed right now.
+? [Corrija] Our house was been built when the storm come. It should been finished in June. => Our house was being built when the storm came. It should have been finished in June.
+open: Two people wait outside a closed door behind which something important is being decided. Say what has been said, what might be happening and what will have to be done.
+
+~covers
+int 41A | depois de will, can, must, going to, want to | t1 form w1 x2 x3
+int 41B | should have been, might have been | t4 form w4
+int 41C | has been done, had been done | t2 form w2
+int 41D | is being done, was being done | t3 form w3 x1
+
+~why
+Parece uma lista de formas para decorar, e é uma peça só. Pegue qualquer tempo da ativa e ponha o verbo be nesse tempo. Depois, o particípio. Clean no contínuo é is cleaning, be no contínuo é is being, então is being cleaned. Clean com will é will clean, be com will é will be, então will be cleaned.
+
+Quem conjuga é sempre o be. O particípio fica no fim, imóvel, contando o que foi feito.
+= it must be cleaned, it can't be done | há um modal ou um to antes | Be na forma simples. | The door {must be locked}. | A porta tem que ser trancada. | I want {to be left} alone.
+= the meeting has been canceled | o resultado importa agora | Have com been, o particípio de be. | My room {has been cleaned}. | Meu quarto já foi limpo. | They{'ve been told}.
+= my car is being repaired | está acontecendo neste momento | Being é o -ing de be. | We{'re being followed}! | Estamos sendo seguidos! | The road {was being built} then.
+= it should have been cleaned | critico ou suponho algo do passado | Três auxiliares em fila, cada um com a sua ideia. | It {must have been stolen}. | Deve ter sido roubado. | He {could have been killed}.
+? Being ou been: como não trocar? || Olhe para o vizinho da esquerda. Depois de have, been. Depois de is ou was, being.
+? Por que A solution has to find quickly está errado? || Assim a solução é que procura alguma coisa. Ela é encontrada, então precisa do be: has to be found.
+? Por que quase ninguém diz it has been being repaired? || A forma existe na teoria e é pesada demais na boca. A língua contorna: They've been repairing it for weeks.
+! Ponha o be no tempo certo. Depois, o particípio.
+
+# b042 | B2 | I was given three reasons
+refs: int 42
+pt: me deram, fui informado, get + particípio
+goal: Begin the passive with the person, use being done after verbs, and use get in informal speech.
+scene: They were offered a different deal. Nobody was asked to sit down.
+
+~teach
+Give, offer, tell, show, teach, ask, pay have two objects. In English the person usually becomes the subject: "I was given a book." || Me deram um livro: I was given a book. Em português não existe "eu fui dado"; em inglês, sim.
+? They didn't tell me about the meeting. = I __ about the meeting. :: wasn't told | wasn't said | didn't told || A pessoa vira sujeito. || I wasn't told.
+? She {was offered} a job in Boston, but she refused it. (offer) || Ofereceram a ela. || She was offered.
+After verbs and prepositions: being done. "I don't like being told what to do." || Não gosto que me digam: I don't like being told.
+? I hate __ waiting. :: being kept | to keep | be kept || Hate + being + particípio. || being kept waiting.
+Get + participle in informal English, for things that happen: "He got hurt." "Our dog got hit by a car." || Acontecimentos: got hurt, got fired. Informal.
+? There was a party, but I {didn't get invited|did not get invited}. (invite, use get) || Get usa did. || I didn't get invited.
+Get married, get divorced, get dressed, get lost, get caught: common even when nobody else does it. || Casar-se, perder-se, ser pego: get + particípio.
+? [Diga em inglês] Me ofereceram dinheiro para ficar quieto. (comece com I) => I was offered money to keep quiet. | I was offered money to stay quiet. | I was offered money to be quiet. || I was offered. || I was offered money to keep quiet.
+
+~form
+kind | example
+person first | {I was asked} three questions.
+after a verb | I remember {being told}.
+get | The window {got broken}.
+be born | Where {were} you {born}?
+
+~watch
+It was given to me a second chance. => I was given a second chance. | A second chance was given to me. :: Comece pela pessoa.
+I was said to wait here. => I was told to wait here. :: Tell, não say.
+I don't like to be laugh at. => I don't like being laughed at. | I don't like to be laughed at. :: Being + laughed at.
+
+~usuk
+Americans use the get-passive a lot in conversation: "He got fired", "We got robbed". In formal writing use be.
+
+~say
+I {was told} there would be cake. | Me disseram que haveria bolo.
+He{'s used to} {being obeyed}. | Ele está acostumado a ser obedecido.
+She {got fired} on Friday and {got hired} by the competition on Monday. | Ela foi demitida na sexta e contratada pela concorrência na segunda.
+We {were shown} a room with no door. | Nos mostraram um quarto sem porta.
+Nobody enjoys {being compared} to a potato. | Ninguém gosta de ser comparado a uma batata.
+They {were paid} in shares, {were promised} a fortune and {were left} with a very nice mug. | Foram pagos em ações, lhes prometeram uma fortuna e ficaram com uma caneca muito bonita.
+
+~words
+hire | verb | to give someone a job | contratar | She got {hired} on the spot. | opposite: fire; rent = alugar (nos EUA)
+fire | verb | to tell someone to leave a job | demitir | He was {fired} on Monday. | you're fired!; fire também = atirar
+obey | verb | to do what someone says | obedecer | Nobody likes to {obey} a machine. | obedient; opposite: disobey
+offer | noun | something that someone proposes to give | oferta, proposta | We were made a new {offer}. | make an offer; accept/turn down an offer
+divorced | adjective | no longer married | divorciado | They got {divorced} last year. | divorce (noun)
+compare | verb | to say how things are similar or different | comparar | I hate being {compared}. | comparison; compared to/with
+
+~talk The second offer
+Margaret: I was told there'd be a mountain. I was given a parking lot.
+Maya: It's behind you.
+Margaret: Ah. You've been offered four million, Miss Olson. I'd like to offer five. To the owner, tonight.
+Mr. Lindgren: I've been asked to wait until midnight on the thirty-first.
+Margaret: By whom?
+Eleanor: By 1961.
+Margaret: I don't enjoy being kept waiting. And I'm not used to being told no.
+Rafael: Would you like some soup?
+Margaret: I was warned about the soup.
+Mrs. Novak: By my friend Mr. Shaw? The one who got fired?
+Margaret: He didn't get fired. He got sentimental.
+Mrs. Novak: In this house, people get fed first and get rich later. Sit.
+? How much is Margaret offering now? => Five million. | Five million dollars. | $5 million. | 5 million.
+? What had she been warned about? => The soup. | Mrs. Novak's soup.
+? "He got sentimental" means that Mr. Shaw... :: let his feelings decide | was fired | became ill
+
+~read I was taught
+I was taught to read by a man who couldn't. My grandfather had been given a newspaper every day for forty years, and every day he opened it and was asked what was new, and he told us. I was shown the letters: this one is a snake, this one's a ladder. I was given the sports page. When I got lost in a word, he waited; he didn't like being helped, and he thought nobody did. "What does it say?" he'd ask. I was praised for things that weren't there. I was seven when I was told, by a cousin, in a tree. I got angry. I got down. He was in his chair with the paper open, being asked by my grandmother about the weather. "It says rain," he said. I went and stood behind him. It said rain. It was the first time I was afraid for him, and I was never again so proud of being trusted with anything, because he moved the paper a little to the left, where the light was, so that I could see.
+? What was the grandfather's secret? => He couldn't read. | He could not read. | He didn't know how to read.
+? How did the cousin's news change the child? :: The child began to protect the grandfather. | The child stopped reading. | The child told everyone.
+? I {was given} the sports page. (give)
+
+~sound
+use: ed-endings, final-consonants
+words: told, asked, got fired, being
+line: I was told to wait, asked to leave, and offered a chair on the way out.
+
+~role
+you: a new employee on a confusing first day
+they: a boss who thinks you were told everything
+goal: Explain what you were and weren't told, given, shown and promised.
+twist: You were hired by mistake.
+> Weren't you given a key? You should have been given a key.
+> You were told about the snake, I hope.
+> Hmm. Your name isn't on my list. Who were you interviewed by?
+
+~write
+Write the story of a job, a school or a trip from the point of view of someone to whom everything is done.
+- I was given, told, asked, shown, promised, offered: one of each
+- two with being done
+- two with get: got lost, got caught, got married
+
+~think
+What were you taught as a child that you've had to unlearn?
+What do you enjoy being asked? What would you hate to be remembered for?
+
+~test
+? I {was asked} to give a speech, but I'm too shy. (ask)
+? She doesn't like __ at. :: being stared | to stare | be stared
+? [Diga em inglês] Nos mostraram a cidade inteira. (comece com We) => We were shown the whole city. | We were shown the entire city. | We were shown the whole town.
+? [Corrija] To me was given a wrong address and I was got lost. => I was given the wrong address and I got lost. | I was given a wrong address and I got lost.
+open: Tell the story of a perfect stranger who arrives in a village and is treated like a king by mistake: what they were given, told, asked, and how they got caught.
+
+~covers
+int 42A | I was given, I was offered: a pessoa na frente | t1 form w1 x1 x2
+int 42B | being done depois de verbos e preposições | t2 form w2 x3
+int 42C | I was born | form w3 q2
+int 42D | get + particípio | t3 t4 w4 q3
+
+~why
+Em They gave me a book há dois que recebem: o livro e eu. O inglês deixa qualquer um dos dois virar o assunto, e prefere a pessoa, porque gente interessa mais do que livro. I was given a book.
+
+O português só aceita o livro: "me deram um livro", "foi-me dado um livro". Por isso I was given parece impossível no começo. Traduza como "ganhei" ou "me deram", e a frase se encaixa.
+= I was offered a job, we were told to wait | alguém me dá, conta, mostra ou paga algo | Give, offer, tell, show, teach, ask, pay. | I {was asked} three questions. | Me fizeram três perguntas. | She {was paid} in cash.
+= I hate being told what to do | a passiva vem depois de um verbo ou preposição que pede -ing | Being entra no lugar do -ing. | He's afraid of {being seen}. | Ele tem medo de ser visto. | I remember {being taken} there.
+= I was born in July | falo do nascimento | Ninguém nasce sozinho, e o inglês diz isso: a pessoa é trazida ao mundo. Passado, porque já aconteceu. | Where {were} you {born}? | Onde você nasceu? | Two babies {were born} last night.
+= he got hurt, we got robbed | conto na fala algo que aconteceu, quase sempre ruim | Get mostra a mudança. Combina com acontecimentos, nunca com estados. | My bag {got stolen}. | Minha bolsa foi roubada. | Did anyone {get hurt}?
+? Por que I was said to wait está errado? || Say não aceita a pessoa logo depois: ninguém said me. Quem aceita é tell, então I was told to wait.
+? Por que Where are you born? está errado? || Nascer foi um dia, no passado. Are born só serve para o geral: Many babies are born in spring.
+? Por que She gets liked by everybody não funciona? || Ser querido é uma situação, não um acontecimento. Get precisa de um momento em que algo muda: She gets invited everywhere.
+! Quem recebeu vai para a frente: I was given, I was told.
+
+# b043 | B2 | It's supposed to be haunted
+refs: int 43
+pt: dizem que, era para, supostamente
+goal: Report what people say with it's said that, he's said to, and be supposed to.
+scene: The hotel at the top of the hill is supposed to have a ghost. The accountants are supposed to sleep there.
+
+~teach
+"It is said that he is 108." = "He is said to be 108." || Dizem que ele tem 108 anos: He's said to be. Também: thought, believed, known, expected, reported, alleged.
+? People say she's very rich. = She __ very rich. :: is said to be | is said being | says to be || Pessoa + is said to. || She is said to be very rich.
+? The strike is expected {to end} soon. (end) || Expected + to. || is expected to end.
+For the past: "He's said to have stolen the money." || Dizem que ele roubou: is said to have + particípio.
+? They are believed {to have left} the country last week. (leave) || Fato anterior: to have left. || to have left.
+Supposed to = people say: "It's supposed to be a great movie." || Dizem que é bom: is supposed to be.
+? Let's try that place. The pizza __ very good. :: is supposed to be | supposes to be | is supposing || Dizem. || is supposed to be.
+Supposed to also = planned, expected or allowed: "I'm supposed to be on a diet." "You're not supposed to park here." || Era para, deveria; not supposed to = não pode.
+? [Diga em inglês] Era para você me ligar às oito! => You were supposed to call me at eight! | You were supposed to call me at 8! || Era para: were supposed to. || You were supposed to call me at eight!
+
+~form
+people say... | example
+it + that | {It is said that} the house is haunted.
+person + to | The house {is said to be} haunted.
+past | He {is said to have built} it alone.
+plan, rule | We{'re supposed to} be quiet.
+failed plan | It {was supposed to} rain.
+
+~watch
+He supposed to be here at nine. => He's supposed to be here at nine. | He was supposed to be here at nine. | He is supposed to be here at nine. :: Falta o be.
+Is said that the bridge is dangerous. => It is said that the bridge is dangerous. | The bridge is said to be dangerous. | It's said that the bridge is dangerous. :: Sujeito obrigatório: it.
+I suppose to finish it today. => I'm supposed to finish it today. | I am supposed to finish it today. :: Be supposed to.
+
+~usuk
+Same in both. American news uses "allegedly" and "is alleged to" before a trial, so that nobody gets sued.
+
+~say
+You{'re not supposed to} be here. | Você não deveria estar aqui.
+It {was supposed to} be a surprise! | Era para ser surpresa!
+He{'s said to} have eaten nine eggs for a bet. | Dizem que ele comeu nove ovos numa aposta.
+What {am} I {supposed to} do with a goat? | O que é que eu faço com um bode?
+She{'s known to} be difficult, brilliant and late. | Ela é conhecida por ser difícil, brilhante e atrasada.
+Diversification {is supposed to} protect you, and it {is believed to} work until everybody runs for the same door. | A diversificação deveria proteger você, e acredita-se que funcione até todos correrem para a mesma porta.
+
+~words
+haunted | adjective | with ghosts | mal-assombrado | The hotel is supposed to be {haunted}. | haunt = assombrar
+accountant | noun | a person who works with financial records | contador | Two {accountants} are coming. | accounting, account
+allegedly | adverb | people say it, but it isn't proved | supostamente | He {allegedly} sold it twice. | al-LEG-ed-ly
+legend | noun | an old story that may not be true | lenda | The {legend} says she never left. | legendary; legenda de filme é subtitle
+diet | noun | special food to lose weight; what you eat | dieta | I'm supposed to be on a {diet}. | go on a diet
+protect | verb | to keep safe | proteger | It's supposed to {protect} us. | protection, protective
+
+~talk Room nine
+Accountant: We're supposed to check the numbers by tomorrow.
+Rafael: And you're supposed to sleep in room nine.
+Accountant: Is there a problem with room nine?
+Lucia: It's supposed to be haunted.
+Accountant: By whom?
+Tyler: A bride. She's said to have been waiting since 1931.
+Accountant: The hotel was built in 1961.
+Tyler: She's said to be very patient.
+Dev: Tyler, you're not supposed to scare them. They're supposed to say yes.
+Accountant: Is anything known to have happened in that room?
+Grace: The heat is believed to come on at three in the morning. By itself.
+Accountant: That isn't a ghost. That's an old thermostat.
+Jim: That's what the last accountant is supposed to have said.
+? What are the accountants supposed to do by tomorrow? => Check the numbers. | They're supposed to check the numbers.
+? What's wrong with the story of the bride? :: She was waiting before the hotel existed. | She was an accountant. | She never married.
+? When does the heat come on? => At three in the morning. | At 3 in the morning. | At three a.m. | By itself at three in the morning.
+
+~read What's known about my aunt
+Very little is known about my aunt Celeste. She's said to have been beautiful, but that's said of anyone who leaves. She was supposed to marry a dentist. She's believed to have taken the night boat, with a cage; nobody agrees on what was in it. In the version I was told as a child, a parrot; in my cousins' version, the dentist's mother's silver. She's reported to have been seen in Lisbon in 1959, dancing on a table that was supposed to hold six, and in 1971 in a post office, buying one stamp. It's thought that she wrote. My grandmother is known to have burned things in the garden. I was supposed to be asleep last night when the phone rang. "This is supposed to be the house with the green gate," said a voice, very old, amused, with a bird shouting behind it. I looked at the gate. We'd painted it that morning. "It still is," I said.
+? What was in the cage, probably? => A parrot. | A bird. | The parrot.
+? Why does the writer say "It still is"? :: to let Celeste come home | because the gate is new | because it's a wrong number
+? She {was supposed to} marry a dentist, but she didn't. (three words)
+
+~sound
+use: s-z, thought-groups
+words: supposed to, said to, used to, known to
+line: You're supposed to be asleep, and I'm not supposed to be laughing.
+
+~role
+you: a real estate agent selling a house with a terrible reputation
+they: a buyer who has heard all the stories
+goal: Report the rumors honestly (it's said, it's supposed to) and make the house sound wonderful.
+twist: Something that was supposed to be a legend walks past the window.
+> I've heard it's supposed to be haunted. Is that true?
+> And the last owner is said to have disappeared. In the kitchen!
+> What was that? You're not supposed to have a horse in here, are you?
+
+~write
+Write the legend of an ordinary person in your neighborhood.
+- is said to, is believed to, is known to
+- two with to have + participle
+- was supposed to, for a plan that failed
+
+~think
+What are people in your country supposed to be like? What's true?
+What were you supposed to become? Who supposed it?
+
+~test
+? He's said __ in five wars. :: to have fought | that fought | having fight
+? The train {was supposed to} arrive at noon, but it's still not here. (three words)
+? [Diga em inglês] Dizem que esse filme é muito bom. => That movie is supposed to be very good. | That movie is supposed to be really good. | This movie is supposed to be very good. | It's said that this movie is very good. | They say that movie is very good.
+? [Corrija] She is said that she lived here. We don't supposed to touch anything. => She is said to have lived here. We're not supposed to touch anything. | It is said that she lived here. We're not supposed to touch anything.
+open: Report on a mysterious event for the evening news: what is known, what's believed, who's said to have done it, and what was supposed to happen instead.
+
+~covers
+int 43A | it is said that, he is said to | t1 t2 form w1 w2 x2
+int 43B | supposed to: dizem que; estava combinado; não é permitido | t3 t4 form w3 w4 x1 x3
+
+~why
+Às vezes você quer passar adiante uma informação sem assinar embaixo. O português diz "dizem que", com um sujeito que ninguém conhece. O inglês escrito diz it is said that. A pessoa de quem se fala também pode ir para a frente: he is said to be rich.
+
+Supposed to é a versão da conversa. Suppose é supor, e o que se supõe de alguém pode ser um boato ou um dever. It's supposed to be good, dizem que é bom. I'm supposed to be there at nine, contam comigo às nove. Nos dois casos, a realidade pode ser outra.
+= it is said that the house is haunted | relato o que se diz, num tom escrito | Também believed, known, reported, expected, thought. | {It is believed that} he left the country. | Acredita-se que ele saiu do país. | {It was reported that} two men escaped.
+= he is said to be rich, he is said to have stolen it | ponho a pessoa como assunto | To be para agora, to have done para antes. | She {is known to} cheat. | Sabe-se que ela trapaceia. | They {are thought to have} drowned.
+= it's supposed to be a great movie | passo adiante uma opinião que ouvi | Eu mesmo não vi. | This place {is supposed to be} haunted. | Dizem que este lugar é assombrado. | He{'s supposed to be} a genius.
+= I'm supposed to be on a diet, you're not supposed to park here | falo do plano, do dever ou da regra | Muitas vezes a frase confessa que não está sendo cumprido. | We {were supposed to} meet at six. | Era para a gente se encontrar às seis. | You{'re not supposed to} feed the ducks.
+? Por que I suppose to finish it today está errado? || I suppose é "eu suponho". Para o dever, os outros é que supõem algo de você, e aí é passiva: I'm supposed to.
+? Supposed to ou should? || Should é a minha opinião sobre o certo. Supposed to é o combinado ou a regra, que alguém fez.
+? Por que os jornais dizem allegedly o tempo todo? || Antes do julgamento ninguém pode ser chamado de ladrão. Allegedly quer dizer "é o que se alega", e protege o jornal de um processo.
+! Dizem que, ou era para: be supposed to.
+
+# b044 | B2 | I had it fixed
+refs: int 44
+pt: mandar fazer, mandei consertar
+goal: Use have/get something done for services and for things that happen to you.
+scene: The night before the final day. Everybody is having something done: a suit, a tooth, a speech.
+
+~teach
+"I had my hair cut" = someone did it for me. "I cut my hair" = I did it. || Cortei o cabelo (no salão): I had my hair cut. Em português dizemos igual nos dois casos; em inglês, não.
+? Lisa didn't fix the roof herself. She __. :: had it fixed | had fixed it | fixed had it || Mandou consertar: had + objeto + particípio. || She had it fixed.
+Order: have + object + participle. "I'm having my car washed." || Ordem fixa: have + coisa + particípio.
+? [Ponha em ordem] having / we / kitchen / are / painted / our => We are having our kitchen painted. || Objeto no meio. || We are having our kitchen painted.
+Get works too, more informal: "I need to get this repaired." || Get: mesma ideia, mais informal.
+? You need to {get|have} your eyes tested. (arrange it) || Get ou have. || get your eyes tested.
+Questions: "Where did you have your hair cut?" || Pergunta com do/did.
+? Where {did} you {have|get} that suit made? (arrange) || Did + have. || Where did you have it made?
+Also for bad things that happen: "He had his wallet stolen." || Coisas ruins: teve a carteira roubada.
+? [Diga em inglês] Ela teve o passaporte roubado em Paris. (comece com She) => She had her passport stolen in Paris. || Had + coisa + particípio. || She had her passport stolen in Paris.
+
+~form
+time | have | object | participle
+present | I {have} | my hair | {cut} every month.
+now | He's {having} | a tooth | {pulled}.
+past | We {had} | the locks | {changed}.
+need | I need to {get} | this | {signed}.
+
+~watch
+I'll cut my hair at the salon tomorrow. (the hairdresser does it) => I'm getting my hair cut tomorrow. | I'll have my hair cut tomorrow. | I'm having my hair cut tomorrow. | I'm getting my hair cut at the salon tomorrow. :: Outra pessoa corta.
+She had fixed her car by a mechanic. => She had her car fixed by a mechanic. | She had her car fixed. :: Objeto antes do particípio.
+I need to do my eyes test. => I need to have my eyes tested. | I need to get my eyes tested. | I need to have my eyes checked. | I need to get my eyes checked. :: Have your eyes tested.
+
+~usuk
+Americans "get" things done more than they "have" them done: "I'm getting my nails done."
+
+~say
+I{'m having} my portrait {painted}. Don't laugh. | Estou mandando pintar meu retrato. Não ria.
+Where {do} you {get} your hair {done}? | Onde você arruma o cabelo?
+We {had} the locks {changed} after the party. | Mandamos trocar as fechaduras depois da festa.
+He{'s never had} a tooth {pulled} in his life. | Ele nunca arrancou um dente na vida.
+She {had} her heart {broken} twice and her car {stolen} once, and she misses the car. | Ela teve o coração partido duas vezes e o carro roubado uma, e sente falta do carro.
+Before you buy a company, you {have} its accounts {checked}, and then you {have} the checkers {checked}. | Antes de comprar uma empresa, você manda verificar as contas dela, e depois manda verificar quem verificou.
+
+~words
+salon | noun | a place where hair is cut | salão de beleza | I had it done at the {salon}. | sa-LON; hairdresser, barber
+portrait | noun | a picture of a person | retrato | She had her {portrait} painted. | POR-trit
+tailor | noun | a person who makes or fixes suits | alfaiate | The {tailor} is having lunch. | tailor-made = feito sob medida
+install | verb | to put a machine in place | instalar | We had a new heater {installed}. | installation
+nail | noun | the hard part at the end of a finger; a metal pin | unha; prego | She gets her {nails} done here. | hit the nail on the head = acertar em cheio
+pull | verb | to take out with force | arrancar; puxar | I had a tooth {pulled}. | pull someone's leg = brincar com alguém
+
+~talk The night before
+Lucia: What happened to your hair?
+Rafael: I had it cut. By Tyler.
+Lucia: You had it cut by Tyler?
+Rafael: The salon was closed. I wanted to look like a shareholder.
+Lucia: You look like you had it chewed.
+Dev: Has anyone seen my jacket? I'm having it pressed.
+Mrs. Novak: You're having it pressed by me, and I'm having my feet looked at tomorrow because of it.
+Grace: We need to get these forms signed. All seven thousand.
+Maya: And the suitcase? Did you get the lock fixed?
+Grace: I had it replaced.
+Walt: I had my speech written.
+Maya: By whom?
+Walt: By Joan. In 1987. I just need to get it read.
+? Who cut Rafael's hair? => Tyler. | Tyler did. | Tyler cut it.
+? What does Grace need to do with the forms? => Get them signed. | She needs to get them signed. | Have them signed.
+? "You look like you had it chewed" means the haircut is... :: terrible | expensive | fashionable
+
+~read The man who had everything done
+Mr. Abbott had never tied his own shoes. He had his eggs opened, his letters read, his jokes explained. He had his house moved once, stone by stone, eleven feet to the left, for the view. When his heart began to make a noise, he had it listened to in four cities. "You need to get some rest," they told him, and he asked how much it would cost to have it done. I was the one who had been hired to walk his dog. One morning the dog had been walked, the paper had been ironed, and the old man was standing in the kitchen in his socks. There was nobody else; they'd all had the day off. "I'd like," he said, and stopped. He was holding a shoe. He looked at it the way you look at an animal that might be friendly. "I could do it for you," I said. "No," said Mr. Abbott. He sat down on the floor. "Tell me how it starts," he said.
+? What does Mr. Abbott want at the end? => To learn to tie his shoes. | He wants to learn to tie his shoes. | To tie his own shoes. | To tie his own shoe.
+? How far did he have his house moved? => Eleven feet. | Eleven feet to the left. | 11 feet.
+? He had his letters {read}. (read, somebody did it for him)
+
+~sound
+use: ed-endings, contrast-stress
+words: had it cut, had cut it, get it done, fixed
+line: I didn't cut it, I had it cut, and now I'm having it fixed.
+
+~role
+you: a client with a long list of things to get done by tonight
+they: someone who can get anything done, for a price
+goal: Explain what you need to have made, repaired, delivered, removed; negotiate.
+twist: The last thing on your list can't be done by anyone else.
+> A suit by six? I can have it made by a man with one eye. He's the best.
+> You want the piano moved where? You had it moved last week.
+> Number nine on your list: "Get heart mended." We don't do that here.
+
+~write
+Write a diary page from someone who has everything done for them.
+- eight sentences with have or get + object + participle
+- one bad thing that happened to them
+- one thing they decide to do alone
+
+~think
+What do you do yourself that other people have done? What would you never let anyone do for you?
+Describe your city in a hundred years: what will people have done by machines?
+
+~test
+? I can't see well. I should __. :: have my eyes tested | test my eyes had | have tested my eyes
+? They {had} the roof {repaired|fixed} after the storm. (someone did it for them)
+? [Diga em inglês] Onde você cortou o cabelo? (alguém cortou) => Where did you get your hair cut? | Where did you have your hair cut?
+? [Corrija] He had stolen his car last night, and today he's putting a new lock. (he's the victim) => He had his car stolen last night, and today he's having a new lock installed. | He had his car stolen last night, and today he's getting a new lock installed.
+open: A billionaire has decided to have the perfect day made to order. List everything they had done, and tell us the one moment that nobody had arranged.
+
+~covers
+int 44A | have something done: outra pessoa faz para mim | t1 form w1 x1 x2
+int 44B | a ordem: have + objeto + particípio | t2 t4 form w2
+int 44C | get something done | t3 w3 x3 usuk
+int 44D | algo de ruim que me acontece | t5 w4 q2
+
+~why
+Em português "cortei o cabelo" serve para quem foi ao salão e para quem pegou a tesoura. O inglês separa. I cut my hair é a tesoura na sua mão. I had my hair cut é a tesoura na mão de outro.
+
+A ordem faz sentido se você ler devagar: I had my hair cut, eu tive o meu cabelo cortado. O objeto fica entre o have e o particípio porque é ele que recebe a ação.
+= I had my hair cut, we're having the house painted | alguém faz um serviço para mim | Cabeleireiro, oficina, dentista, fotógrafo. | She {had} her car {washed}. | Ela mandou lavar o carro. | We {have} the chimney {cleaned} every fall.
+= where did you have it done?, I don't want to have it cut | pergunto, nego ou mudo o tempo | Have é um verbo comum aqui, e chama o do. | {Did} you {have} your eyes {checked}? | Você fez exame de vista? | I{'ll have} it {sent} to you.
+= I need to get this repaired | falo do mesmo serviço em tom informal | Get é o que mais se ouve nos Estados Unidos. | I have to {get} my skis {waxed}. | Tenho que mandar encerar meus esquis. | {Get} your hair {cut}!
+= he had his wallet stolen | algo ruim acontece com as minhas coisas | Ninguém mandou. A frase põe a vítima como assunto. | We {had} our window {broken}. | Quebraram nossa janela. | She {had} her passport {stolen}.
+? Por que I had cut my hair e I had my hair cut são tão diferentes? || Na primeira, had cut fica junto e vira "eu tinha cortado", com as minhas mãos, antes de outra coisa. Na segunda, o cabelo no meio mostra que outro cortou.
+? Como sei se o ladrão foi contratado? || Pelo bom senso. Ninguém manda roubar a própria carteira, então had his wallet stolen é azar.
+? Por que não basta dizer I'll cut my hair at the salon? || O ouvinte entende que você vai ao salão com a sua tesoura. I'm getting my hair cut.
+! Outra pessoa faz: have ou get + coisa + particípio.

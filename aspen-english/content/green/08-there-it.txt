@@ -1,0 +1,342 @@
+@ There and it | There e it
+
+# g036 | A1 | there is, there are
+refs: ess 36; bas 35; int 82
+pt: tem, há
+goal: Say what exists in a place and ask what there is.
+scene: You are describing your new house to your family on a video call.
+
+~teach
+"There is" + one thing, "there are" + more than one: something exists in a place. || É o nosso "tem" ou "há". Nunca use have para isso.
+? There __ two bathrooms, but only one works. :: are | is | have || Two bathrooms: um ou mais? || Plural: there are.
+Negative: "There isn't any milk." "There aren't any chairs." Or: "There's no milk." || Duas maneiras de negar: not any ou no. Nunca as duas juntas.
+? [Passe para a negativa] There is a window in my room. => There isn't a window in my room. | There's no window in my room. | There is no window in my room. || Not entra depois de is. || There isn't a window.
+Question: "Is there a bus?" "How many rooms are there?" || O be pula para antes de there.
+? [Faça a pergunta] There is a supermarket near here. => Is there a supermarket near here? || Is vai para a frente. || Is there...?
+"There is" introduces a new thing. Then use "it" or "they": "There's a café on Main Street. It's great." || There is apresenta; it continua a conversa.
+? There's a dog in the yard. __ very friendly. :: It's | There's | Is || O cachorro já foi apresentado. || Agora use it: It's very friendly.
+
+~form
+number | affirmative | negative | question
+one | {There's} a shop | {There isn't} a shop | {Is there} a shop?
+many | {There are} shops | {There aren't} any shops | {Are there} any shops?
+
+~watch
+Have a problem with my key. => There's a problem with my key. | There is a problem with my key. | I have a problem with my key. :: "Tem um problema" é there is.
+There is many people here. => There are many people here. | There are a lot of people here. :: People é plural.
+In my house there are not no pets. => There aren't any pets in my house. | There are no pets in my house. | In my house there are no pets. | In my house there aren't any pets. :: Uma negação só: not any ou no.
+
+~usuk
+In casual speech you'll hear "there's" with plurals: "There's three guys outside." Everybody says it; almost nobody writes it.
+
+~say
+{There's} somebody at the door. | Tem alguém na porta.
+{There aren't} any clean cups. | Não tem nenhum copo limpo.
+{Is there} a bus after midnight? | Tem ônibus depois da meia-noite?
+{There are} eight billion people who aren't thinking about your mistake. | Há oito bilhões de pessoas que não estão pensando no seu erro.
+How many days {are there} until spring? | Quantos dias faltam para a primavera?
+{There's} no free lunch, but {there's} free coffee in the lobby. | Não existe almoço grátis, mas tem café grátis no saguão.
+
+~words
+yard | noun | the land around a house | quintal | There's a snowman in the {yard}. | front yard, backyard; no inglês britânico: garden
+hill | noun | a high piece of land, smaller than a mountain | colina, ladeira | There's a church on the {hill}. | uphill, downhill; over the hill = velho demais
+closet | noun | a small room for clothes | armário embutido | There's a mouse in my {closet}. | no inglês britânico: wardrobe
+downtown | adverb | in the center of a city | no centro | There are two banks {downtown}. | go downtown (sem to)
+nearby | adverb | not far away | por perto | Is there a pharmacy {nearby}? | near + lugar; nearby sozinho
+people | noun | more than one person | pessoas | There are too many {people} here. | plural de person; nunca "people is". Peoples existe, mas são os povos
+
+~talk The house tour
+Mom: So show me! Is there a kitchen?
+Rafael: There is. There's a fridge, there's a stove, and there are eleven rules on the wall.
+Mom: How many people are there in the house?
+Rafael: Four. And there's a dog who thinks he's a person.
+Mom: Is there a heater in your room?
+Rafael: There is a heater. There isn't any heat.
+Mom: Rafael! Are there blankets?
+Rafael: There are nine. I can't move, Mom, but I'm warm.
+? How many people live in the house? => Four. | 4. | Four people. | There are four.
+? What is wrong with the heater? :: It exists, but it doesn't work. | There isn't one. | It's too hot.
+? Why can't Rafael move? :: He is under nine blankets. | The dog is on his bed. | He is sick.
+
+~read Population 912
+There are nine hundred and twelve people in this town, and there is one traffic light. There is a church, a bar and another church. There are more cows than cars. There isn't a movie theater, but there's a man who shows old films on the wall of his barn in July. Is there anything to do here? Teenagers say no. But ask them again in ten years, from an office in a city where there are nine million people and nobody who knows their dog's name.
+? What do teenagers think of the town? :: There's nothing to do. | It's perfect. | There are too many people.
+? What does the writer think they'll miss? :: being known by people | the traffic light | the cows
+? {There isn't} a movie theater in this town. (there / not)
+
+~sound
+use: th-voiced, r-final
+words: there, their, where, near
+line: There are three bears over there near the stairs.
+
+~role
+you: a person who rents out a room
+they: a future tenant who asks practical questions
+goal: Describe the room, the house and the street with there is and there are. Be honest about the problems.
+twist: The person hears a strange noise during the call.
+> Hi! I saw your ad. Is there a window in the room?
+> And what's the street like? Are there any stores?
+> What was that? Is there somebody screaming?
+
+~write
+Describe an imaginary town where you'd like to live.
+- at least eight sentences with there is and there are, some negative
+- after each new thing, one more detail with it or they
+- one thing there isn't, and why that's good
+
+~think
+Close your eyes. What is there on the table in front of you?
+What is there in your country that doesn't exist anywhere else?
+
+~test
+? __ any questions? :: Are there | Is there | Does there
+? [Diga em inglês] Não tem ninguém em casa. => There's nobody home. | There is nobody at home. | There's nobody at home. | There isn't anybody home. | There isn't anybody at home. | There's no one home. | There's no one at home.
+? [Corrija] It has a good restaurant near the lift. => There's a good restaurant near the lift. | There is a good restaurant near the lift.
+? How many chairs {are there} in the room? (there / be)
+open: Describe your neighborhood to someone who wants to move there: what there is, what there isn't, and what there should be.
+
+~covers
+ess 36A, bas 35A | there is e there are, na afirmativa, na negativa e na pergunta | t1 t2 t3 form w1 w2 w3
+ess 36B, bas 35B | there is apresenta, it is comenta | t4 w4 q2
+
+~why
+O português usa "tem": tem um café na esquina. Em inglês, ter precisa de um dono, e a esquina não é dona do café. Para dizer que algo existe em um lugar há uma montagem própria: there abre a frase, o be concorda com o que existe e só depois vem a novidade.
+
+O there daqui perdeu o sentido de "lá". Ele segura a cadeira do sujeito, como o it do tempo, para que a informação nova fique no fim, onde o ouvinte presta mais atenção.
+= there is, there's | apresento uma coisa só, ou algo que não se conta | O be olha para a frente e concorda com o que vem depois. | {There's} a bus at noon. | Tem um ônibus ao meio-dia. | {There's} some snow on your hat.
+= there are | apresento mais de uma coisa | People, children e feet também são plurais, mesmo sem -s. | {There are} two bathrooms upstairs. | Tem dois banheiros lá em cima. | {There are} a lot of people here.
+= is there...?, there isn't any | pergunto ou nego que algo exista ali | O be troca de lugar com o there. Any entra porque a quantidade está em aberto ou é zero. | {Is there} a pharmacy nearby? | Tem uma farmácia por perto? | {There aren't any} towels.
+= it's, they're | já apresentei e agora comento | There traz para a conversa, e it retoma o que já chegou. São dois passos. | There's a café on Main Street. {It's} great. | Tem um café na Main Street. É ótimo. | There are two rooms. {They're} small.
+? Por que Have a problem está errado, se "tem um problema" está certo? || Have sem sujeito parece uma ordem: tenha um problema! Escolha entre dizer quem tem, I have a problem, e dizer que ele existe, there's a problem.
+? Por que What's that noise? It's a train, e não There's a train? || O barulho já está na conversa, e você está dizendo o que ele é. There's a train serviria para anunciar um trem de que ninguém falava.
+? Ouço There's three people waiting. Está certo? || Na fala todo mundo diz, porque there's virou uma peça pronta. Na escrita e em provas, there are.
+! A coisa ainda não estava na conversa? There is ou there are. Já estava? It is ou they are.
+
+# g037 | A2 | there was, has been, will be
+refs: ess 37; bas 36; int 82
+pt: tinha, houve, vai ter
+goal: Say what existed, what has happened and what is going to exist in a place.
+scene: The town meeting. One group talks about what there was; the other talks about what there will be.
+
+~teach
+Past: "there was" and "there were". "There was a storm last night." || Havia, tinha, houve: tudo isso é there was/were.
+? There __ no phones in the rooms in 1961. :: were | was | had || Phones é plural. || There were no phones.
+Until now: "there has been" and "there have been". "There have been three accidents this month." || Desde então até agora: has/have been. É assim que se dão notícias.
+? {There has been|There's been} an accident! Call somebody! (there / be) || Resultado agora, singular. || There has been an accident.
+Future: "there will be" or "there's going to be". || Vai ter = there will be. Nunca "will have".
+? [Diga em inglês] Vai ter uma festa no sábado. => There will be a party on Saturday. | There's going to be a party on Saturday. | There'll be a party on Saturday. | There's a party on Saturday. || Existir, no futuro. Nada de have. || There will be / There's going to be.
+Also with modals: "There might be a problem." "There must be a mistake." "There used to be a lake here." || There combina com qualquer ajudante + be.
+? There __ a movie theater here. Now it's a bank. :: used to be | used to have | was use to be || Existia e não existe mais. || There used to be.
+
+~form
+time | one | many
+past | {there was} | {there were}
+until now | {there has been} | {there have been}
+future | {there will be} | {there will be}
+
+~watch
+Yesterday had a party in my house. => Yesterday there was a party at my house. | There was a party at my house yesterday. | Yesterday there was a party in my house. :: "Teve uma festa" é there was.
+There was many people at the meeting. => There were many people at the meeting. | There were a lot of people at the meeting. :: Plural: there were.
+Will have a test on Monday. => There will be a test on Monday. | There's going to be a test on Monday. :: "Vai ter" é there will be.
+
+~usuk
+Same in both. News in the US often begins with "There's been...": "There's been a shooting", "There's been a change of plans".
+
+~say
+{There was} a line around the block. | Tinha uma fila que dava a volta no quarteirão.
+{There were} only two eggs left. | Só tinham sobrado dois ovos.
+{There's been} a change of plans. | Houve uma mudança de planos.
+{Will there be} food at this thing? | Vai ter comida nesse negócio?
+{There used to be} a river where that parking lot is. | Antes havia um rio onde fica aquele estacionamento.
+{There has never been} a year without a crisis, and {there will always be} people selling umbrellas. | Nunca houve um ano sem crise, e sempre vai haver gente vendendo guarda-chuva.
+
+~words
+accident | noun | something bad that happens by chance | acidente | There's been an {accident}. | by accident = sem querer
+change | noun | when something becomes different | mudança | There's been a {change} of plans. | também = troco, moedas
+meeting | noun | when people come together to talk | reunião | There was a {meeting} last night. | have a meeting; "reunion" é reencontro
+block | noun | the distance between two streets | quarteirão | It's two {blocks} away. | around the block; new kid on the block = novato
+agree | verb | to have the same opinion | concordar | There was one thing we all {agreed} on. | I agree (nunca "I am agree"); disagree
+vote | verb | to choose with your hand or on paper | votar | There were people who didn't {vote}. | a vote (noun)
+
+~talk The town meeting
+Man: There will be two hundred new jobs!
+Walt: There were two hundred jobs in 1975. Then there weren't.
+Man: There's going to be a hotel, sir, with a pool.
+Walt: There used to be a lake. It was free.
+Man: There has been a lot of talk, but there hasn't been any money in this town for years.
+Walt: That's true.
+Man: So? What do you want there to be?
+Walt: A chair at every meeting that doesn't hurt my back.
+? What does the man promise? :: a hotel and new jobs | a free lake | a new school
+? What is Walt's opinion? :: He doesn't trust big promises. | He loves the hotel. | He doesn't understand.
+? What did there use to be in the town? => A lake. | A free lake. | There used to be a lake.
+
+~read The night there was no wind
+There was no wind that night, and that was strange, because there is always wind here. There weren't any stars. At ten there was a light on the hill, then there were two, then five. "There must be hikers up there," said Grace. "There can't be," said Tyler. "I locked the gate." Nobody spoke. In the morning there were footprints in the snow, going up. There weren't any coming down. There has been a lot of talk since then, and there will be more.
+? What is the mystery? :: Somebody went up the hill and didn't come down. | The wind was very strong. | Tyler lost his key.
+? Why does Tyler say "There can't be"? :: He closed the gate. | He was on the hill. | He doesn't like hikers.
+? How many lights were there at the end? => Five. | 5. | There were five.
+
+~sound
+use: weak-forms, r-final
+words: there, were, been, was
+line: There were four of us there, and there was only one chair.
+
+~role
+you: an old resident at a town meeting
+they: a company representative with big plans
+goal: Say what there was, what there has been and what there won't be if the project happens.
+twist: The representative offers you something you really want.
+> Good evening. Imagine this street in five years. There will be shops, hotels, jobs.
+> But what is there now? Be honest. An empty building?
+> What if there were a free season pass for every resident? For life?
+
+~write
+Write a short news report about something strange that happened in a small town.
+- there was, there were, there has been, there will be
+- what a witness said
+- a last sentence that leaves a question
+
+~think
+Choose a street you know. What was there twenty years ago? What will there be in twenty years?
+What has there been too much of in your life this year? And too little?
+
+~test
+? __ any calls for me while I was out? :: Were there | Was there | Had
+? [Diga em inglês] Houve um problema com o seu cartão. => There was a problem with your card. | There's been a problem with your card.
+? [Corrija] There have been a big change here. => There has been a big change here. | There's been a big change here.
+? In a hundred years {there won't be|there will not be} any snow here. (there / not / be)
+open: Tell the history of a place from the beginning: what there was, what there used to be, what there has been lately and what there will be.
+
+~covers
+ess 37A, bas 36A | there was, there were | t1 form w1
+ess 37B, bas 36B | there has been, there have been, comparados com there was | t2 form w2 q1
+ess 37C, bas 36C | there will be, there won't be | t3 form w3
+
+~why
+There é um molde. O que muda de tempo é o be, e ele muda como em qualquer outra frase: was, has been, will be. Quem domina os tempos do be ganha esta unidade de graça.
+
+O português troca de verbo no caminho, "tinha", "houve", "vai ter", "deve haver". Em inglês é sempre there com o be no tempo certo. A novidade continua no fim e decide entre singular e plural.
+draw: ontem, até agora e amanhã :: dot -4 there was ; bar -2 0 there has been ; now ; aim 4 there will be
+= there was, there were | existia ou aconteceu em um momento encerrado | Uma coisa pede was, várias pedem were. | {There was} a storm last night. | Teve uma tempestade ontem à noite. | {There were} only two of us.
+= there has been, there have been | aconteceu e pesa agora, ou aconteceu várias vezes até hoje | O have liga ao presente. É a forma de dar uma notícia. | {There's been} an accident. | Houve um acidente. | {There have been} three storms this month.
+= there will be, there's going to be | vai existir ou acontecer | As duas servem. A segunda combina com o que já está visível ou marcado. | {There will be} fireworks at midnight. | Vai ter fogos à meia-noite. | {There's going to be} a test on Monday.
+= there might be, there must be, there used to be | talvez exista, com certeza existe, antigamente existia | O auxiliar entra entre there e be, e o be fica puro. | {There must be} a mistake. | Deve haver um engano. | {There used to be} a lake here.
+? Por que There's been an accident last night está errado? || Last night é tempo encerrado e pede There was. O has been serve para dar a notícia sem data: There's been an accident!
+? Por que Yesterday had a party está errado? || Falta quem deu a festa. Se ninguém importa, use o molde: Yesterday there was a party. Se importa, diga o dono: Maya had a party.
+? O 's de there's é is ou has? || Os dois. There's a bus é is. There's been é has, porque depois vem o particípio been.
+! Em que tempo está o "tem"? Ponha o be nesse tempo, depois de there.
+
+# g038 | A1 | it: weather, time, distance
+refs: ess 38; bas 37; int 82
+pt: o sujeito it
+goal: Talk about weather, time, distance and situations with "it".
+scene: Everyone who walks in talks about the weather. You need to answer.
+
+~teach
+Use "it" for time, days, weather and distance: "It's late." "It's Friday." "It's cold." "It's two miles." || Em português não há sujeito: "é tarde", "está frio". Em inglês o it é obrigatório.
+? __ five miles to the nearest gas station. :: It's | There's | Is || Distância. || It's five miles.
+Weather can use an adjective, a verb or a noun: "It's windy." "It's snowing." "There's a lot of fog." || It + be + adjetivo; it + verbo; there is + substantivo.
+? Look! {It's snowing|It is snowing}. (it / snow) || Está nevando agora. || It's snowing.
+To ask: "What's the weather like?" "How far is it?" "What time is it?" || "Como está o tempo?": What's the weather like?
+? [Faça a pergunta] It's ten miles from here to the airport. (how far) => How far is it from here to the airport? | How far is it to the airport from here? | How far is it to the airport? || How far + is + it. || How far is it...?
+Use "it's" + adjective + "to": "It's hard to say no." "It's nice to meet you." || "É difícil dizer não": o it guarda o lugar da ideia que vem depois.
+? [Diga em inglês] É fácil entender você. => It's easy to understand you. | You're easy to understand. || It's + adjetivo + to + verbo. || It's easy to understand you.
+
+~form
+topic | example
+time | {It's} half past nine.
+weather | {It's} freezing. {It} never {rains} here.
+distance | {It's} a long way.
+opinion | {It's} dangerous {to} ski alone.
+
+~watch
+Is difficult to understand him. => It's difficult to understand him. | It is difficult to understand him. :: Falta o it.
+Is raining a lot here. => It's raining a lot here. | It rains a lot here. :: Chuva também precisa de it.
+Are two hours to Chicago. => It's two hours to Chicago. | It is two hours to Chicago. :: Distância e tempo: it's, sempre no singular.
+
+~usuk
+Americans use miles and Fahrenheit: thirty-two degrees is freezing, seventy is a nice day. Your book uses kilometers and Celsius.
+
+~say
+{It's} ten below, and {it's} only October. | Está dez abaixo de zero, e é só outubro.
+{Is it} always like this? | É sempre assim?
+{It} never {snows} in Recife. | Nunca neva em Recife.
+{It's} been a long day. | Foi um dia longo.
+{It's} not easy {to} make friends in a new country. | Não é fácil fazer amigos num país novo.
+{It's} hard {to} save money when {it's} this expensive {to} live. | É difícil economizar quando viver custa tão caro.
+
+~words
+freezing | adjective | very, very cold | congelante | It's {freezing} in here! | freeze, froze, frozen; frozen food
+fog | noun | a thick cloud near the ground | neblina | There's a lot of {fog} this morning. | foggy (adjective)
+degree | noun | a unit for temperature | grau | It's ten {degrees} below zero. | também = diploma universitário: a degree in economics
+mild | adjective | not very cold, not very strong | ameno; suave | It's a {mild} day for January. | mild cheese, a mild cold
+far | adjective | a long distance away | longe | Is it {far}? | como pergunta e negativa: It isn't far; na afirmativa: It's a long way
+ice | noun | water that is frozen and hard | gelo | Be careful, there's {ice} on the steps. | icy (adjective); break the ice = quebrar o gelo
+
+~talk Elevator weather
+Stranger: Cold enough for you?
+Rafael: It's freezing. Is it always like this?
+Stranger: This? It's a nice day. In January it's so cold your eyes close by themselves.
+Rafael: Is it dangerous to go outside?
+Stranger: It's only dangerous to go outside in shorts.
+Rafael: Why would anyone go outside in shorts?
+Stranger: It's Wisconsin. It's thirty degrees. That's summer for my brother.
+? What does the stranger think of today's weather? :: It isn't very cold. | It's terrible. | It's dangerous.
+? What does the brother do at thirty degrees? :: He wears shorts. | He stays at home. | He closes his eyes.
+? "Cold enough for you?" is really a way to... :: start a friendly conversation | ask for a jacket | complain about the elevator
+
+~read Why they talk about it
+At first I thought Americans talked about the weather because they had nothing to say. It's cold, it's windy, it's going to snow. Then it snowed for three days, and I understood. It's dangerous to drive. It's impossible to find bread. It's four in the afternoon and it's dark, and it's nice to hear a neighbor's voice say, "Some weather, huh?" It isn't small talk. It's a way of saying: I see you, you're cold, me too, and it's good that you're here.
+? What did the writer think at first? :: that weather talk was empty | that Americans loved snow | that it was a joke
+? What does weather talk really mean, according to the writer? :: We are in this together. | The bread is finished. | Please go home.
+? [Diga em inglês] É bom ouvir a sua voz. => It's nice to hear your voice. | It's good to hear your voice. | It's great to hear your voice.
+
+~sound
+use: ship-sheep, linking
+words: it, eat, is, ease
+line: It's easy to eat it when it's hot.
+
+~role
+you: a person waiting for a bus in the snow
+they: a chatty local who loves weather
+goal: Talk about the weather, the time, the distance and what it's like to live here.
+twist: The bus isn't coming, and it's a long way home.
+> Some weather, huh? Is it like this where you come from?
+> How far is it to your place? It's not safe to walk in this.
+> Uh-oh. It says here the bus is canceled. What are you going to do?
+
+~write
+Write a postcard and a weather report for the same day: one friendly, one serious.
+- at least eight sentences with it
+- time, weather and distance
+- two sentences with "It's ... to ..."
+
+~think
+What is the weather like in your favorite memory?
+What is it difficult to explain in English? Try to explain it anyway.
+
+~test
+? __ dark at five o'clock in winter. :: It gets | Gets | There gets
+? [Diga em inglês] É longe daqui até o hotel? => Is it far from here to the hotel? | Is it far to the hotel? | Is it far to the hotel from here? | Is it a long way from here to the hotel? | Is it a long way to the hotel?
+? [Corrija] Is important to arrive early. => It's important to arrive early. | It is important to arrive early.
+? It's nice {to see} you again. (see)
+open: Call a friend in a hot country from the middle of a snowstorm. Describe the weather, the time, how far everything is, and what is hard or nice to do here.
+
+~covers
+ess 38A, bas 37A | it para hora, dia, distância e clima | t1 t2 t3 form w1 w2 w3
+ess 38B, bas 37B | it's + adjetivo + to | t4 w4 x1
+ess 38C, bas 37C | o it não pode faltar | x1 x2 q1
+
+~why
+Em português "está frio" é uma frase completa. Em inglês a cadeira do sujeito só fica vazia numa ordem, como Sit down. Quando não existe ninguém fazendo nada, como no clima, na hora e na distância, o it senta ali só para cumprir a regra.
+
+Em It's hard to say no ele faz outro favor. O assunto de verdade é to say no, que é comprido. O it guarda o lugar na frente e o assunto pesado vai para o fim.
+= it's late, it's Friday | falo de hora, dia ou data | A resposta a What time is it? traz o mesmo it da pergunta. | {It's} almost midnight. | É quase meia-noite. | {It's} my birthday tomorrow.
+= it's cold, it's snowing | falo do clima | Com adjetivo ou com verbo, o sujeito é it, e o verbo fica no singular. Com um nome, a frase muda: There's a lot of fog. | {It's} windy up there. | Está ventando lá em cima. | {It rained} all weekend.
+= it's two miles from here | falo de distância | Mesmo com um número no plural, o it pede is. A pergunta é How far is it? | {It's} ten minutes from the lodge. | Fica a dez minutos do chalé. | {How far is it} to the airport?
+= it's hard to..., it's nice to... | dou opinião sobre uma ação | O it guarda o lugar da ação, que vem no fim com to. | {It's hard to} understand Walt. | É difícil entender o Walt. | {It was nice to} meet you.
+? Por que Is raining está errado? || O ouvinte espera um sujeito e encontra um verbo na frente, o que em inglês é sinal de pergunta. Com o it a frase volta a ser afirmação: It's raining.
+? Por que It's two hours, e não Are two hours? || O sujeito é o it, não as horas. E o it é singular, seja a distância de um minuto ou de mil.
+? Por que digo There's a lot of snow, mas It's snowing? || Snow como nome é uma coisa que existe no lugar, e existência pede there is. Snowing é o verbo, e verbo sem dono pede it.
+! Quem é o sujeito? Se não há ninguém, ponha it.

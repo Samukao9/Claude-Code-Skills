@@ -1,0 +1,496 @@
+@ Word order | A ordem das palavras
+
+# b106 | B1 | The verb and its object
+refs: int 106
+pt: verbo + objeto; lugar antes do tempo
+goal: Keep the verb next to its object, and put place before time.
+scene: October. The leaves are red, Jim has put on a new cable, and on Saturday the lift opens again. Maya has to give a speech. Rafael has to introduce her.
+
+~teach
+The verb and its object stay together: "I like this hill very much." Nothing sits between them. || Verbo e objeto não se separam. O erro clássico: "I like very much this hill".
+? She speaks __. :: Portuguese very well | very well Portuguese | very Portuguese well || O objeto vem logo depois do verbo. || speaks Portuguese very well.
+Every day, very well, a lot, again, at home: they all wait until the object has sat down. || Every day, a lot, again, at home: só depois do objeto.
+? [Ponha em ordem] I / wash / the car / every Sunday => I wash the car every Sunday. || Verbo, objeto, frequência. || I wash the car every Sunday.
+Place comes before time: "We went to the lake on Sunday." || Primeiro o lugar, depois o tempo.
+? I've been working __. :: here for a long time | for a long time here | long here for time || Lugar, depois tempo. || here for a long time.
+Going somewhere works the same way: "go to bed early", "drive to work every day". || O destino também fica colado no verbo: go to bed early.
+? She usually goes __. :: to bed early | early to bed | bed early to || Primeiro aonde, depois quando. || goes to bed early.
+Time can also open the sentence: "On Saturday, the lift opens." Place doesn't do that so often. || O tempo também pode abrir a frase.
+? "On Monday I'm seeing the dentist" means the same as "I'm seeing the dentist {on} {Monday}". || Leve o tempo para o fim. || on Monday.
+? [Diga em inglês] Eu gosto muito deste lugar. => I like this place very much. | I like this place a lot. | I really like this place. || Verbo, objeto e só depois very much. || I like this place very much.
+
+~form
+who | verb | what | where | when
+we | {opened} | {the lift} | in front of the town | on Saturday
+he | {left} | {his hat} | {on the bus} | last night
+she | {does} | {her homework} | {in the bath} | {every day}
+
+~watch
+I like very much your soup. => I like your soup very much. | I like your soup a lot. | I really like your soup. :: Nada entre o verbo e o objeto.
+She opens every morning the office. => She opens the office every morning. | Every morning she opens the office. :: O objeto primeiro.
+He went last week to Chicago. => He went to Chicago last week. | Last week he went to Chicago. :: Lugar antes do tempo.
+
+~usuk
+Same in both. American newspapers love to open with the time: "On Tuesday, the governor said ..." When you read the news, look for the verb and its object. They'll be sitting together.
+
+~say
+I like your brother {very much}, in small amounts. | Gosto muito do seu irmão, em pequenas quantidades.
+She read the letter {twice} and ate it. | Ela leu a carta duas vezes e a comeu.
+We buried the treasure {in the yard} {last spring}, and then we moved. | Enterramos o tesouro no quintal na primavera passada, e depois nos mudamos.
+He's been {at the dentist's} {since Thursday}. | Ele está no dentista desde quinta-feira.
+I put my glasses {somewhere safe} {yesterday}. | Ontem guardei meus óculos num lugar seguro.
+They lost three billion dollars {in London} {before lunch}. | Perderam três bilhões de dólares em Londres antes do almoço.
+
+~words
+stage | noun | the raised place where people act or speak | palco | She stood on the {stage} and forgot her name. | at this stage = nesta fase
+paragraph | noun | a group of sentences about one idea | parágrafo | The first {paragraph} is the best one. | PAR-a-graph
+draft | noun | a first version of a text, not finished | rascunho | It's only a {draft}. | first draft, final draft; Britain: draught = corrente de ar
+ribbon | noun | a long narrow piece of colored cloth | fita | The {ribbon} is red. | cut the ribbon = inaugurar
+clap | verb | to hit your hands together to show you like something | bater palmas | Nobody {clapped}. | clapping; a clap of thunder
+introduction | noun | a short talk that presents a person; the beginning of a text | apresentação, introdução | Rafael is writing the {introduction}. | introduce = apresentar pessoas
+
+~talk The introduction
+Rafael: Listen to my introduction. "I like very much this woman."
+Mrs. Novak: No. "I like this woman very much."
+Rafael: What's the difference?
+Mrs. Novak: The verb and its object are married. You don't sit between them.
+Rafael: "She opens every morning the office at seven."
+Mrs. Novak: "She opens the office at seven every morning."
+Rafael: "She ate last night my sandwich."
+Mrs. Novak: "She ate my sandwich last night." Is that in the speech?
+Rafael: It's the most important part.
+Mrs. Novak: Then put it at the end, after they've clapped.
+? What is the verb married to, according to Mrs. Novak? => Its object. | The object. | To its object. | To the object.
+? What did Maya do last night? => She ate his sandwich. | She ate Rafael's sandwich. | She ate a sandwich. | She ate my sandwich.
+? She opens the office at seven {every} morning.
+
+~read One line a day
+My father wrote one line a day in a small notebook. "Planted beans in the yard this morning." "Fixed the gate after lunch." First what, then where, then when, and never how he felt. We found forty-one notebooks in the garage last spring. My mother read them to us at the kitchen table, with her glasses pushed up. "Took Ruth to the station at six." "Painted the hall on Sunday." Ruth was my sister. She'd left home at nineteen, after a fight, and he hadn't said a word about it then or ever. He'd painted the hall. He painted it again the next Sunday, and the Sunday after that. "I told him it looked fine," said my mother. "He did it every week until Christmas." She turned the pages slowly. "Ruth called from Denver tonight," she read. After that there was nothing for a while, only the dates. Then, in very small letters: "Washed the brushes."
+? How often did the father paint the hall? => Every Sunday. | Every week. | Every week until Christmas. | Every Sunday until Christmas. | Once a week.
+? "Washed the brushes" tells us that... :: he had stopped worrying about Ruth | the hall was dirty again | he had lost his job
+? First what, then {where}, then {when}, and never how he felt.
+
+~sound
+use: thought-groups, linking
+words: very much, every morning, last night, on Saturday
+line: We opened the lift in front of the whole town on Saturday morning.
+
+~role
+you: a witness who tells everything in the wrong order
+they: a police officer with a very slow pen
+goal: Say what, where and when, in that order; say it again with the time first when the officer asks.
+twist: The officer was in the same place at the same time.
+> Slowly. What did you see? Don't tell me when. What?
+> Where was the piano at that moment?
+> So you left your shoes in the fountain at midnight. Do you do that often?
+
+~write
+Write nine lines from the notebook of somebody who never says how they feel.
+- what, where, when, in that order
+- no line with a feeling in it
+- the reader must know the feeling anyway
+
+~think
+Say what you did yesterday in six sentences: what, where, when. Then tell it again, starting with the time.
+What do you like very much? What do you know very well? Put each object in its place.
+
+~test
+? He doesn't speak __. :: French very well | very well French | well French very
+? [Ponha em ordem] They / sold / the goat / at the market / on Friday => They sold the goat at the market on Friday.
+? [Diga em inglês] Ela lê o jornal na cozinha todas as manhãs. => She reads the newspaper in the kitchen every morning. | She reads the paper in the kitchen every morning. | Every morning she reads the newspaper in the kitchen. | Every morning she reads the paper in the kitchen.
+? [Corrija] I met last summer your cousin in Lima, and I liked very much him. => I met your cousin in Lima last summer, and I liked him very much. | Last summer I met your cousin in Lima, and I liked him very much.
+open: Give a speech of ten sentences in praise of somebody who's eaten your lunch. Keep every verb next to its object, and your temper in its place.
+
+~covers
+int 106A | verbo e objeto juntos | t1 t2 form w1 w2 x1 x2
+int 106B | o lugar depois do objeto | t4 form w3
+int 106C | o tempo depois do lugar, ou no começo | t3 t5 form w4 w5 x3
+
+~why
+O inglês perdeu quase todas as terminações que mostravam quem faz e quem recebe. O que sobrou para dizer isso foi a ordem. O verbo e o objeto precisam ficar colados porque é essa vizinhança que conta quem recebeu a ação. Pôr very much no meio dos dois é cortar o fio.
+
+O português ainda tem folga: "gosto muito da sua sopa", "comprei ontem um carro". Em inglês o advérbio espera a sua vez. Primeiro a ação completa, depois onde, por fim quando.
+draw: Verbo e objeto, depois lugar, depois tempo :: box -6 -2 she left her bag ; box -1.5 2 on the bus ; box 2.5 6 last night
+= I like your soup very much | o verbo tem um objeto | Nada entra entre os dois. | She speaks {English} well. | Ela fala bem inglês. | I lost {my keys} again.
+= we cleaned the kitchen, and I also washed the car | acrescento um advérbio pequeno | Also, always, really vão antes do verbo, e não depois. | I {really like} it. | Gosto muito disso. | He {also plays} the drums.
+= I left my hat on the bus | digo o lugar | Logo depois do objeto, ou do verbo se não houver objeto. | Put it {on the table}. | Ponha na mesa. | We walked {to the lake}.
+= we went to the lake on Sunday | digo o lugar e o tempo | Lugar primeiro. Em português tanto faz. | I'm going {home} {at six}. | Vou para casa às seis. | They live {here} {in winter}.
+= on Monday the lift opens | quero dar destaque ao tempo | O tempo pode abrir a frase inteira. Só não pode ficar no meio. | {Last week} he went to Chicago. | Semana passada ele foi a Chicago. | {Every day} she calls.
+? Por que I like very much your soup soa tão estrangeiro? || É a ordem natural do português, "gosto muito da". O ouvido inglês espera o objeto logo depois de like.
+? Por que o lugar vem antes do tempo? || O lugar pertence mais à ação: ir pede um destino. O tempo é a moldura, e moldura fica por fora.
+? E always, que não vai para o fim? || Os advérbios de frequência são curtos e têm cadeira própria, antes do verbo. A unidade seguinte cuida deles.
+! Ação completa, onde, quando.
+
+# b107 | B1 | Talk to the goat
+refs: int 107
+pt: a posição de always, also, probably, all, both
+goal: Put always, never, also, probably, all and both in the middle of the sentence without thinking about it.
+scene: Thursday night, in the empty parking lot. Grace is helping Maya with her speech. The audience has horns.
+
+~teach
+With one verb, the adverb goes before it: "She always forgets." "I also play the drums." || Um verbo só: advérbio antes dele.
+? My neighbor __ at five in the morning. :: always sings | sings always | is always sing || Antes do verbo. || always sings.
+With am, is, are, was, were, it goes after: "He's never late." || Com to be, vem depois.
+? He's {always} hungry. (every hour of the day) || Depois de is. || He's always hungry.
+With two verbs or more, it goes after the first: "I've never met him." "You can also pay in soup." || Com auxiliar: depois do primeiro verbo.
+? [Ponha em ordem] I / have / never / liked / his hat => I have never liked his hat. || Have, depois never. || I have never liked his hat.
+Probably and definitely go before the negative: "I probably won't come." || Probably vem antes de won't, don't, isn't.
+? It __ rain. :: probably won't | won't probably | probably not will || Antes da negativa. || It probably won't rain.
+All and both sit in the same place: "We all laughed." "They've both left." || All e both ficam no mesmo lugar.
+? My parents {both} work at night. (the two of them) || Antes do verbo. || They both work at night.
+In a short answer it goes before the last verb: "I always am." "He never does." || Resposta curta: antes do verbo final.
+? "Does he ever help?" "No, he never {does}." || Repita o auxiliar. || He never does.
+
+~form
+situation | where it goes | example
+one verb | {before} it | he {never cooks}
+am, is, are, was, were | {after} it | he {is never} late
+two or more verbs | {after} the first | he {has never} cooked
+probably and a negative | {before} the negative | he {probably won't} cook
+
+~watch
+I drink always coffee. => I always drink coffee. :: Antes do verbo principal.
+They have gone all home. => They have all gone home. | All of them have gone home. :: Depois do primeiro verbo.
+I won't probably go. => I probably won't go. | I'm probably not going to go. :: Probably antes da negativa.
+
+~usuk
+Americans sometimes move the adverb forward to make it stronger: "I never have liked him." "You never can tell." Learn the neutral order first, and then break it on purpose.
+
+~say
+He {never} apologizes, but he {sometimes} cooks. | Ele nunca pede desculpas, mas às vezes cozinha.
+We {all} knew, and we {all} looked at the ceiling. | Todos nós sabíamos, e todos nós olhamos para o teto.
+She {probably} won't notice the horse. | Ela provavelmente não vai notar o cavalo.
+They {both} said no, and they {both} came. | Os dois disseram que não, e os dois vieram.
+I've {always} been a little afraid of Tuesdays. | Sempre tive um pouco de medo das terças-feiras.
+The market is {usually} right, and it's {never} sorry. | O mercado costuma ter razão, e nunca se arrepende.
+
+~words
+nod | verb | to move your head up and down to say yes | fazer que sim com a cabeça | The goat {nodded}. | shake your head = fazer que não
+mumble | verb | to speak too quietly and not clearly | murmurar, falar para dentro | Please don't {mumble}. | oposto: speak up
+blush | verb | to become red in the face | corar | He always {blushes} when she looks at him. | também é a maquiagem
+nightmare | noun | a bad dream | pesadelo | I had a {nightmare} about a microphone. | a night + mare
+stage fright | noun | the fear of performing in front of people | medo de palco | She's never had {stage fright}. | fright = susto; frightened
+butterflies | noun | a nervous feeling in your stomach | frio na barriga | I always get {butterflies} before a speech. | have butterflies in your stomach; butterfly = borboleta
+
+~talk Stage fright
+Grace: Again, please. And don't mumble.
+Maya: Good evening. I've never spoken in public.
+Grace: Never begin with that. They'll all look at your knees.
+Maya: My knees are always like this.
+Grace: The lights are strong. You probably won't see the people.
+Maya: I can already see them. They all have Eleanor's face.
+Grace: And you're talking to your shoes. Talk to the goat.
+Maya: He'll probably eat the speech. Is it too long?
+Grace: I usually sleep very badly. Last night I read your speech.
+Maya: And?
+Grace: I slept like a baby.
+? Who should Maya talk to? => The goat. | To the goat. | She should talk to the goat.
+? What does Grace think of the speech? :: It's long and a little boring. | It's perfect. | It's too short.
+? You {probably} won't see the people. (it's likely, one word)
+
+~read The box under the stage
+For thirty years she sat in a small box under the stage with the book open. She hardly ever needed it. When an actor forgot a line, she gave it to him, very softly, and the audience never heard. Mr. Lang almost never forgot. He'd also been there for thirty years, and they'd never really spoken. They both usually said good night. Then one evening, in the middle of the last act, he stopped. He was supposed to say, "I have always loved you," to a young lady in blue. The silence was already quite long. "I have always loved you," whispered the box. He nodded slowly, but he didn't say it. He'd turned a little, away from the lady in blue. The whisper came again. The audience was probably beginning to worry. "I'm sorry," said Mr. Lang, quite loudly, to the floor. "I can never hear that one. Would you say it again?"
+? Where does the woman work? => Under the stage. | In a box under the stage. | In a small box under the stage. | In a theater. | At a theater.
+? Did Mr. Lang really forget his line? :: No, he wanted her to say it to him. | Yes, because he was old. | Yes, because of the lights.
+? They'd {never} really spoken. (not once)
+
+~sound
+use: weak-forms, dark-l
+words: always, usually, probably, all
+line: We've all probably told him that he's usually early and she's always late.
+
+~role
+you: somebody who's looking for a roommate for your strange grandfather
+they: the brave person who's going to live with him
+goal: Put always, usually, never, hardly ever, also and probably in the middle of the sentence.
+twist: The new roommate has exactly the same habits.
+> Does he snore? Always? I usually sleep in the kitchen, so that's fine.
+> What has he never told anybody?
+> He'll probably hate me. What else does he hate?
+
+~write
+Write the instructions for living with you, for somebody who's never met you.
+- eight adverbs in the middle: always, never, often, hardly ever, also, probably
+- one after is or are, one after have, one after can
+- one sentence with all or both
+
+~think
+What do you always notice about people that they probably don't know?
+Finish these without stopping: "I've never", "I hardly ever", "I'll probably never", "I also".
+
+~test
+? She __ the last to leave. :: is always | always be | has always
+? [Ponha em ordem] You / can / always / call / your mother => You can always call your mother.
+? [Diga em inglês] Ele provavelmente não vai ligar. => He probably won't call. | He's probably not going to call. | He probably isn't going to call.
+? [Corrija] I go often to bed late, and I am tired always. => I often go to bed late, and I am always tired.
+open: Describe a very punctual ghost: what it always does, what it's never done, what it probably doesn't know about the family, and what they've all agreed not to say.
+
+~covers
+int 107A | advérbios no meio da frase | t1 t2 t3 form w1 w2 w3
+int 107B | antes do verbo; depois de be; antes de have to | t1 t2 form w1 w2 x1
+int 107C | depois do primeiro de dois verbos; probably not | t3 t4 form w3 w4 x3
+int 107D | all e both | t5 w5 x2
+int 107E | he always is, I never will | t6 w6
+
+~why
+Existe um ponto no meio da frase inglesa onde moram as palavras pequenas: always, never, also, still, probably. Para achá-lo, procure o primeiro auxiliar e pare logo depois dele. I have never seen, she will probably come. Se não há auxiliar, o ponto fica antes do verbo: she always forgets.
+
+Be é a exceção que ajuda a entender a regra. Ele se comporta como auxiliar mesmo quando é o único verbo, e por isso a palavra vem depois: he is never late.
+= she always forgets, I also ski | há um verbo só | Antes dele, e antes de have to. | We {usually eat} at seven. | A gente costuma comer às sete. | He {never has to} wait.
+= he's never late, we're always tired | o verbo é be | Depois dele. | I{'m still} hungry. | Ainda estou com fome. | They {were both} right.
+= I've never met him, you can also pay online | há dois verbos ou mais | Depois do primeiro. | She {doesn't usually} drive. | Ela não costuma dirigir. | It {will probably be} late.
+= I probably won't come | uso probably ou definitely com uma negativa | Eles vão antes do won't ou do don't. | You {probably don't} remember. | Você provavelmente não lembra. | I {definitely can't} go.
+= we all laughed, they've both left | all e both falam do sujeito | No mesmo ponto das outras. | My friends {are all} here. | Meus amigos estão todos aqui. | We {both like} it.
+= he always is, I never will | o verbo principal ficou subentendido | Sem nada depois, a palavra pula para antes do auxiliar. | "Be careful!" "I {always am}." | "Cuidado!" "Eu sempre tomo." | She says she'll stop, but she {never does}.
+? Por que I drink always coffee está errado? || Drink e coffee são verbo e objeto, e nada entra entre eles. Always tem a cadeira da frente: I always drink coffee.
+? Por que probably won't, e não won't probably? || Provável é a negativa inteira: é provável que eu não vá. Por isso probably fica de fora dela.
+? Always pode abrir a frase? || Só em ordens: Always lock the door. Sometimes, usually e often podem abrir qualquer frase.
+! Ache o primeiro auxiliar ou o be, e ponha depois. Não achou? Antes do verbo.
+
+# b108 | B1 | He still isn't here
+refs: int 108
+pt: still, yet, already, anymore (ainda, já, não mais)
+goal: Say what continues, what has stopped, what hasn't happened and what came too soon.
+scene: Saturday evening. The ribbon's ready, the lights are on, and there's one empty chair in the front row.
+
+~teach
+Still: it goes on, it hasn't changed. It sits in the middle. "It's still raining." || Ainda (continua). No meio da frase.
+? It's noon, and he's {still} in bed. (it goes on) || Continua. || still in bed.
+Not ... anymore: it was true, and now it isn't. It goes at the end. "She doesn't live here anymore." || Não ... mais: anymore no fim.
+? We used to be friends. We don't talk __. :: anymore | more | still || Era verdade, não é mais. || We don't talk anymore.
+Yet: until now. Use it in questions and negatives, at the end. "Is he here yet?" "Not yet." || Yet: já? (pergunta) ou ainda não (negativa). No fim.
+? The food's ready, but nobody has come __. :: yet | still | already || Ainda não. || nobody has come yet.
+Already: sooner than you expected. "It's only five, and it's already dark." || Já, antes do que se esperava.
+? "What time is Ann leaving?" "She's {already} left!" (sooner than you think) || Já foi! || She's already left.
+Still + a negative = I'm losing patience. "He hasn't called yet" is calm. "He still hasn't called" isn't. || Still + negativa: impaciência. Yet é neutro.
+? I wrote to them in March, and they __ answered! :: still haven't | haven't still | haven't already || Paciência no fim. || still haven't answered.
+? [Diga em inglês] Ela não trabalha mais aqui. => She doesn't work here anymore. | She no longer works here. || Not ... anymore, no fim. || She doesn't work here anymore.
+
+~form
+meaning | word | example
+it goes on | {still} | I'm {still} here
+it stopped | {not} ... {anymore} | I'm {not} there {anymore}
+it hasn't happened | {not} ... {yet} | I'm {not} ready {yet}
+sooner than expected | {already} | I'm {already} tired
+
+~watch
+I don't live there more. => I don't live there anymore. | I no longer live there. :: Não ... mais = not ... anymore.
+Is he yet here? => Is he here yet? :: Yet no fim.
+Do you already have finished? => Have you already finished? | Have you finished already? | Have you finished yet? :: Auxiliar have; already no meio ou no fim.
+
+~usuk
+In America "anymore" is one word. And with yet and already, Americans often use the simple past: "Did you eat yet?" "I already ate." Said fast, the question sounds like "Jeet yet?"
+
+~say
+Are you {still} awake, or are you {already} dreaming? | Você ainda está acordado ou já está sonhando?
+The king isn't angry {anymore}. Now he's cooking. | O rei não está mais bravo. Agora está cozinhando.
+I {still} haven't opened your letter. I'm enjoying the envelope. | Ainda não abri a sua carta. Estou curtindo o envelope.
+Don't open the box {yet}. It's {still} moving. | Não abra a caixa ainda. Ela ainda está se mexendo.
+It's only nine, and you've {already} eaten tomorrow's lunch. | São só nove horas, e você já comeu o almoço de amanhã.
+The company doesn't make anything {anymore}, and it's {still} growing. | A empresa não produz mais nada e continua crescendo.
+
+~words
+anymore | adverb | not now, but before | (não) mais | He doesn't drive {anymore}. | em negativas e perguntas
+no longer | phrase | not now, but before (more formal) | não mais | It's {no longer} our problem. | no meio: she no longer works here
+parking lot | noun | a place where people leave their cars | estacionamento | The {parking lot} is already full. | Britain: car park
+headlights | noun | the big lights at the front of a car | faróis | I can see {headlights} on the road. | brake lights = luzes de freio
+pace | verb | to walk up and down because you're nervous | andar de um lado para o outro | Stop {pacing}. | noun: ritmo; at your own pace = no seu ritmo
+reserved | adjective | kept for somebody | reservado | This chair is {reserved}. | também para pessoas: calado
+
+~talk The empty chair
+Lucia: You're pacing. Are you still working on the speech?
+Maya: Not anymore. Is he here yet?
+Lucia: Not yet. But the parking lot's already full.
+Maya: Is there still a chair for him?
+Lucia: In the front row. The goat's sitting on it.
+Maya: He said "probably". He still says "probably" when he means no.
+Lucia: Has he ever come back? Since he sold the hill?
+Maya: Never. He doesn't talk about it anymore.
+Lucia: Does he still have that old green truck?
+Maya: Yes, but he doesn't drive at night anymore.
+Lucia: Then whose headlights are those?
+? Who's sitting on the reserved chair? => The goat. | The goat is. | A goat.
+? Has Maya's father been back since he sold the hill? => No. | Never. | No, never. | No, he hasn't. | He hasn't.
+? Who is probably in the car? :: Maya's father | Mr. Shaw | the governor
+
+~read The short road
+"Are we there yet?" I asked it every ten minutes from the back seat, from the age of three. My father never got angry. "Not yet," he said. "But we've already passed the river." Or he said, "You can still see the church." Our summers were at the end of that road. Now I'm the one who drives. He sits in the back, because he likes it there, and he doesn't always know where we're going anymore. "Are we there yet?" he says. "Not yet, Dad. But we've already passed the river." "Can you still see the church?" "You can still see it." He smiles. There's a short road. It was there before I was born, and I didn't understand, until last year, that he must have known about it. It goes straight across the valley and saves you forty minutes. "Are we there yet?" "Not yet," I say, and I drive past the turn again.
+? Who's driving now? => The narrator. | The child. | His child. | The son. | The daughter. | His son. | His daughter. | The son or the daughter.
+? Why does the narrator drive past the turn? :: to make the trip last longer | because the road is closed | by mistake
+? "Not {yet}," he said. "But we've {already} passed the river."
+
+~sound
+use: reductions, flap-t
+words: already, still, not yet, did you eat
+line: Did you eat yet? I already told you, I'm still not hungry.
+
+~role
+you: somebody who's been waiting for a package for nineteen days
+they: the calmest customer service agent in the world
+goal: Say what still hasn't happened, what has already gone wrong and what you don't believe anymore.
+twist: The package has already arrived. Somebody's sitting on it.
+> Has it arrived yet? No, I mean, have you looked under yourself yet?
+> Do you still want it?
+> I see here that it's already been returned. Twice.
+
+~write
+Write a letter to somebody you haven't seen for ten years.
+- two things you still do, and two that you don't do anymore
+- two things you haven't done yet, and one that you still haven't done
+- one thing that's already too late, said without tears
+
+~think
+What do you still believe that most people don't believe anymore?
+What have you already done that you thought you'd never do? What haven't you done yet?
+
+~test
+? It's only October, and they're __ selling Christmas trees. :: already | yet | anymore
+? Is your grandmother {still} working? At ninety? (it goes on)
+? [Diga em inglês] Eu ainda não decidi. => I haven't decided yet. | I still haven't decided.
+? [Corrija] He don't live here more, but his dog is yet in the yard. => He doesn't live here anymore, but his dog is still in the yard. | He no longer lives here, but his dog is still in the yard.
+open: A sailor is found on an island after thirty years. Tell him what still exists, what doesn't anymore, what has already been forgotten, and what people haven't learned yet.
+
+~covers
+int 108A | still | t1 t5 form w1 w5
+int 108B | not ... anymore, no longer | t2 form w2 x1
+int 108C | yet; yet e still | t3 t5 form w3 x2 q1
+int 108D | already | t4 form w4 x3 usuk
+
+~why
+Essas quatro palavras comparam o que acontece com o que se esperava. Still: já devia ter parado, e continua. Anymore: continuava, e parou. Yet: esperamos, e nada. Already: chegou antes da hora. Uma régua, com a expectativa no centro.
+
+O português usa "ainda" para duas delas: "ainda está aqui", "ainda não chegou". O inglês separa a primeira, still here, da segunda, not here yet.
+= it's still raining | algo continua | No meio da frase. | Are you {still} hungry? | Você ainda está com fome? | She {still lives} there.
+= she doesn't live here anymore | algo era e não é mais | Not no verbo, anymore no fim. No longer é a versão escrita. | I {don't} smoke {anymore}. | Não fumo mais. | They're {no longer} open.
+= is he here yet?, not yet | algo era esperado e ainda não veio | Em perguntas e negativas, no fim. | I {haven't} eaten {yet}. | Ainda não comi. | Is it ready {yet}?
+= it's already dark | algo veio mais cedo do que se pensava | No meio ou no fim. | We{'re already} late. | Já estamos atrasados. | He's finished {already}!
+= he still hasn't called | a espera passou do limite | Still antes da negativa mostra impaciência. | You {still haven't} answered me. | Você ainda não me respondeu. | It {still doesn't} work!
+? Isn't here yet e still isn't here são iguais? || O fato é o mesmo, o humor muda. A primeira espera. A segunda já olhou o relógio três vezes.
+? Por que I don't live there more está errado? || More é quantidade. Para o tempo que acabou existe anymore. O português usa "mais" para os dois.
+? Como pergunto "já"? || Depende do que você espera. Have you eaten yet? quer saber. Have you already eaten? se espanta: tão cedo?
+! Continua: still. Parou: anymore. Falta: yet. Veio cedo: already.
+
+# b109 | B2 | Even Jim
+refs: int 109
+pt: even (até, nem, ainda mais), even though, even if
+goal: Use even to show surprise, and tell even though from even if.
+scene: Maya is on the stage with a microphone and two pages. At the back, in the dark, there's a man with his hat in his hands.
+
+~teach
+Even means: this is surprising, you didn't expect it to go so far. "Even the goat was quiet." || Even = até, até mesmo. Mostra surpresa.
+? Everybody cried. __ the judge cried. :: Even | Still | Already || Surpresa: até o juiz. || Even the judge cried.
+With a verb, it goes in the middle. Not even = less than the minimum: "He can't even boil water." || Not even = nem, nem sequer. No meio da frase.
+? She just left. She didn't {even} say goodbye. (less than the minimum) || Nem isso. || She didn't even say goodbye.
+Even + a comparative = more of the same: "Yesterday was cold. Today's even colder." || Even + comparativo = ainda mais.
+? I got up early, but my neighbor got up {even} earlier. || Mais cedo ainda. || even earlier.
+Even though + a fact: "Even though it was true, nobody believed it." Never even alone. || Even though = embora (é fato). Nunca só "even".
+? __ he can't swim, he works on a boat. :: Even though | Even | Even if he || É um fato. || Even though he can't swim.
+Even if + something that may or may not happen: "I'll go even if it rains." || Even if = mesmo que (talvez aconteça).
+? I wouldn't sell it __ you gave me a million. :: even if | even though | even || Hipótese. || even if you gave me a million.
+? [Diga em inglês] Ele nem sabe o meu nome. => He doesn't even know my name. || Nem = not even, no meio. || He doesn't even know my name.
+
+~form
+structure | meaning | example
+{even} + noun | surprise | {even} the wolf said sorry
+not {even} + verb | less than the minimum | they don't {even} knock
+{even} + comparative | more of the same | {even} worse
+{even though} | it's a fact | {even though} it's Monday
+{even if} | it's possible | {even if} it's Monday
+
+~watch
+Even he was tired, he went on. => Even though he was tired, he went on. | Although he was tired, he went on. :: Antes de uma frase: even though.
+I don't know even where it is. => I don't even know where it is. :: Even no meio.
+The second book is more even boring. => The second book is even more boring. :: Even antes de more.
+
+~usuk
+Americans use even to make a question stronger: "How is that even possible?" "What does that even mean?" "Do you even ski?" It's informal and a little rude, so smile.
+
+~say
+{Even} my shadow went home early. | Até a minha sombra foi para casa mais cedo.
+He can't {even} whistle, and he's leading the orchestra. | Ele não sabe nem assobiar, e está regendo a orquestra.
+It was late, and then it got {even} later. | Era tarde, e aí ficou mais tarde ainda.
+I'd love you {even if} you were right. | Eu te amaria mesmo que você tivesse razão.
+She forgave him {even though} he was standing on her dress. | Ela o perdoou, embora ele estivesse pisando no vestido dela.
+{Even} the best model can't tell you when. | Nem o melhor modelo consegue dizer quando.
+
+~words
+tear | noun | a drop of water from the eye | lágrima | There was a {tear} on the page. | rima com ear; to tear (rasgar) rima com air
+sigh | verb | to breathe out slowly because you're sad, tired or relieved | suspirar | He {sighed} and sat down. | GH mudo; noun: a sigh
+applaud | verb | to clap to show that you liked something | aplaudir | They {applauded} for five minutes. | applause (noun)
+barely | adverb | almost not | mal, quase não | I could {barely} hear her. | = hardly
+clear your throat | phrase | to cough a little before you speak | pigarrear | She {cleared her throat} and began. | clear = limpar, desobstruir
+standing ovation | noun | when everybody stands up to clap | ovação de pé | They gave her a {standing ovation}. | o-VAY-shun
+
+~talk Two pages
+Maya: Good evening. I had eleven pages. The goat ate nine of them.
+Dad: Louder!
+Maya: My father taught me to ski on this hill before I could even read. He owned it.
+Dad: I lost it.
+Maya: You sold it, Dad. Two winters without snow, and you still paid everybody. Even Jim.
+Dad: Even Jim.
+Maya: I was ten. I didn't speak to you for a month, even though I could hear you through the wall.
+Dad: That was a long time ago.
+Maya: I've never even said I'm sorry. So I'm saying it now, with a microphone.
+Dad: Is the lift still slow?
+Maya: It's even slower.
+Dad: Then there's time. Save me a seat.
+? How many pages does Maya still have? => Two. | 2. | Two pages. | She has two.
+? Why did her father sell the hill? => There was no snow. | There were two winters without snow. | Two winters without snow. | Because there was no snow. | Because there were two winters without snow.
+? What does "Then there's time" really mean? :: He'd like to ride up with her and talk. | He wants her to speak longer. | He's going home.
+
+~read Every eight seconds
+My brother-in-law had the hiccups for six years. He had them at work, he had them in church, and he even had them in his sleep. The doctors tried everything. He drank water upside down. The mayor jumped out from behind a door, and even that didn't help, and the mayor's knee was never the same again. When he asked my sister to marry him, it took him two minutes, even though it's a short question. "What if they never stop?" he said. "Even if they never stop," said my sister, "I'll always know where you are." And she did. She could find him in a crowd, in the fog, and even at the movies, in the dark, where other people were less happy to know. Then one night in March she woke up. There wasn't a sound. There wasn't even a car in the street. She counted to eight, and she counted to eight again, and when she turned on the light, her hand was shaking. He was lying there with his eyes open. "They've stopped," he said. He looked even more frightened than she did. They listened to it for a while. "Say something," said my sister. "What?" "Anything," she said. "Every eight seconds."
+? What was good about the hiccups, for the sister? => She always knew where he was. | She could always find him. | She could find him. | She knew where he was. | She could find him anywhere. | She always knew where to find him. | She could find him in a crowd. | She could always find her husband. | She'd always know where he was.
+? Why did she wake up that night in March? :: It was too quiet. | A car went by. | He hiccuped very loudly.
+? It took him two minutes to ask her, {even} {though} it's a short question. (a fact)
+
+~sound
+use: contrast-stress, thought-groups
+words: even, even though, even if, even better
+line: Even the quiet ones were laughing, even though nobody had even finished the joke.
+
+~role
+you: the coach of the worst team in the country, before the last game
+they: a player who has an answer for everything
+goal: Use even for surprises, even though for facts, even if for what may happen, and even worse or even better.
+twist: The other team doesn't come, and you still almost lose.
+> We've lost every game, even the one against the kindergarten. Why are you smiling?
+> And what if we lose again?
+> My mother says that even she could play better than us. She's outside.
+
+~write
+Write a speech of thanks for somebody who doesn't expect one.
+- even + a person nobody expected
+- even though + a hard fact; even if + a promise
+- one sentence so short that it needs silence after it
+
+~think
+What would you do even if nobody paid you? What do you do even though you shouldn't?
+Tell a story in which everybody changes, even the furniture.
+
+~test
+? I'm going to finish this __ it takes all night. :: even if | even | even though
+? The first one was bad, and the second was {even} worse.
+? [Diga em inglês] Ela foi trabalhar mesmo estando doente. => She went to work even though she was sick. | Even though she was sick, she went to work. | She went to work although she was sick. | Although she was sick, she went to work.
+? [Corrija] Even I called him three times, he didn't answered me even. => Even though I called him three times, he didn't even answer me. | Even though I called him three times, he didn't even answer.
+open: Write the shortest speech that could make a whole town cry, even the goat. Then say it aloud, twice, more slowly the second time.
+
+~covers
+int 109A | even: o que surpreende | t1 form w1
+int 109B | no meio da frase; not even | t2 form w2 x2
+int 109C | even cheaper | t3 form w3 x3
+int 109D | even though, even when, even if | t4 t5 form w4 w5 x1
+
+~why
+Even marca o ponto mais distante de uma escala. Todos riram, os amigos, os vizinhos, even the goat. A palavra avisa: não era de esperar que chegasse até aqui. O português diz "até" para cima e "nem" para baixo. O inglês usa even para os dois, com um not na frente para descer: not even.
+
+Sozinho, even não junta frases. Ele precisa de um conector ao lado: even though para o fato, even if para a hipótese.
+= even Jim laughed | algo ou alguém surpreende | Colado ao que surpreende. | {Even} my grandma skis. | Até minha avó esquia. | He wears shorts, {even} in winter.
+= he can't even boil water | nem o mínimo acontece | No meio, depois do auxiliar. | They {didn't even} say hello. | Nem disseram oi. | I {don't even} know her.
+= even colder, even more expensive | algo já era assim, e o outro é mais ainda | Antes do comparativo. | Today is {even worse}. | Hoje está pior ainda. | It's {even bigger} than I thought.
+= even though it was true | contrasto com um fato | É o although com mais força. | {Even though} he's rich, he never pays. | Mesmo sendo rico, ele nunca paga. | I went, {even though} I was sick.
+= even if it rains | contrasto com uma possibilidade | Pode acontecer ou não, e nada muda. | I'll go {even if} you don't. | Vou mesmo que você não vá. | {Even if} I knew, I wouldn't say.
+? Por que Even he was tired, he went on está errado? || Even só dá destaque. Para ligar duas frases falta o conector: even though he was tired.
+? Even though ou even if? || Aconteceu mesmo? Even though it rained. Não se sabe ou não aconteceu? Even if it rains.
+? Even he was tired pode existir? || Pode, com outro sentido e sem segunda frase: até ele estava cansado, ele, que nunca se cansa.
+! Até, nem, ainda mais: even. Mesmo sendo: even though. Mesmo que: even if.

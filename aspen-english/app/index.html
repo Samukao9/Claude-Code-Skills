@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Aspen: inglês do A1 ao C2</title>
+<meta name="claude:search" content="App para brasileiros estudarem inglês americano do A1 ao C2 com a professora Aspen. Mapa de pistas de esqui com 330 unidades em 13 etapas: gramática com o porquê de cada forma, vocabulário, exercícios do livro em PDF, escuta, conversa, pronúncia, shadowing, leitura, escrita, tradução, revisão e avaliação. Guia com be, do, have, to e os verbos auxiliares, tempos, verbos irregulares, 21 listas (falsos amigos, preposições, pontuação, números), sons e prática livre de conversa e texto. Busca, modo claro e escuro. Corrige, dá pista antes da solução, guarda erros e retoma do ponto exato.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+// The theme and the size of the letters, before the first paint. js/ui/look.js writes them.
+try { const { look, size } = JSON.parse(localStorage.getItem('teresa:look')) ?? {}, d = document.documentElement.dataset; if (look && look !== 'auto') d.look = look; if (size) d.size = size; } catch { /* the system decides */ }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:wght@400;700&family=National+Park:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif&text=%CB%88%CB%8C%CB%90&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/scenes.css">
+<link rel="stylesheet" href="css/map.css">
+<link rel="stylesheet" href="css/lesson.css">
+<link rel="stylesheet" href="css/guide.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Ir para o conteúdo</a>
+<header class="top">
+  <a class="brand" href="#mapa" id="brand">Aspen</a>
+  <a class="way-out" href="#mapa" id="way-out"></a>
+  <nav class="nav" id="nav" aria-label="Principal"></nav>
+  <span class="sync" id="sync" role="status"></span>
+  <div class="tools at-hand" id="at-hand"></div>
+  <div class="tools" id="tools"></div>
+</header>
+<main id="main" tabindex="-1">
+  <div class="page"><p>Preparando a montanha.</p><noscript>Este app precisa de JavaScript ligado no navegador.</noscript></div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

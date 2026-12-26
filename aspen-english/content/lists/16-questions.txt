@@ -1,0 +1,93 @@
+// Question words and the pieces that go with them. "question word | meaning | question with {form} (what the answer would say) | translation"
+
+# perguntas | Palavras de pergunta | A palavra da pergunta segura o lugar da resposta que falta. Depois dela vem o ajudante, a pessoa e o verbo. | g044 g045 g046 g047 g048 b047 b048 b062 k020 | pt
+~also pronomes interrogativos, question words
+
+= Quem e o quê | Who é gente, what é coisa ou ação, e whose é dono. Which aparece quando as opções já estão na mesa.
+who | quem | "{Who} (who / what) is that?" "That's my boss." | "Quem é aquele?" "É o meu chefe."
+what | o que, qual | "{What} (who / what) are you doing?" "I'm waiting for Lucia." | "O que você está fazendo?" "Estou esperando a Lucia."
+which | qual, entre opções à vista | "{Which} (which / what) one do you want, the red or the blue?" | "Qual você quer, o vermelho ou o azul?"
+whose | de quem | "{Whose} (whose / who) gloves are these?" "They're mine." | "De quem são estas luvas?" "São minhas."
+who as the subject | quem fez | {Who} (who / who did) left the door open? | Quem deixou a porta aberta?
+whom | a quem, só em texto formal | To {whom} (who / whom) should I address the letter? | A quem devo endereçar a carta?
+which of you | quem de vocês | {Which} (which / who) of you is Tyler? | Quem de vocês é o Tyler?
+
+= Onde, quando, por quê | Where não leva to nem at na frente quando pergunta destino. Why pede a causa, e what for pede a finalidade. How come é um why espantado, e não muda a ordem da frase.
+where | onde, aonde | "{Where} (where / when) are you going?" "Home." | "Aonde você vai?" "Para casa."
+where from | de onde | Where are you {from} (of / from)? | De onde você é?
+when | quando | "{When} (when / where) does the season end?" "In March." | "Quando acaba a temporada?" "Em março."
+since when | desde quando | {Since} (since / from) when do you like onions? | Desde quando você gosta de cebola?
+why | por que | "{Why} (why / because) are you laughing?" "Look at your hat!" | "Por que você está rindo?" "Olhe o seu chapéu!"
+why not | por que não | "I can't go." "{Why not} (por que não)?" | "Não posso ir." "Por que não?"
+why don't we | que tal nós, por que a gente não | Why {don't} (do, negativa) we stop for soup? | Que tal pararmos para uma sopa?
+how come | como assim, por quê; a frase continua na ordem normal | How {come} (come / why) you're not at work? | Como é que você não está no trabalho?
+what for | para quê | "I need a hammer." "What {for} (for / to)?" | "Preciso de um martelo." "Para quê?"
+
+= How com medida | Sozinho, how pergunta o jeito. Colado num adjetivo ou advérbio, pergunta o grau, e a resposta quase sempre traz um número.
+how old | quantos anos | How {old} (old / years) is your sister? | Quantos anos tem a sua irmã?
+how tall | que altura, de pessoa ou prédio | How {tall} (tall / size) are you? | Quanto você tem de altura?
+how much does it weigh | quanto pesa | How {much} (much / heavy) do you weigh? I need it for your skis. | Quanto você pesa? Preciso saber por causa dos esquis.
+how far | a que distância | How {far} (far / long) is the airport from here? | A que distância fica o aeroporto daqui?
+how long | quanto tempo | How {long} (long / time) does it take? | Quanto tempo leva?
+how often | com que frequência | "How {often} (often / frequent) do you ski?" "Every weekend." | "Com que frequência você esquia?" "Todo fim de semana."
+how much | quanto | How {much} (much / many) is this hat? | Quanto custa este chapéu?
+how many | quantos | How {many} (much / many) helmets do you need? | De quantos capacetes vocês precisam?
+how big | de que tamanho | How {big|large} (de que tamanho) is the room? | De que tamanho é o quarto?
+how deep | de que profundidade | How {deep} (deep / depth) is the snow? | Que profundidade tem a neve?
+how fast | a que velocidade | How {fast} (fast / speed) were you going? | A que velocidade você ia?
+how late | até que horas | How {late} (late / hour) are you open tonight? | Até que horas vocês ficam abertos hoje?
+how soon | em quanto tempo, para quando | How {soon} (soon / when) do you need it? | Para quando você precisa disto?
+how hard | que dificuldade tem | How {hard|difficult} (difícil) is that trail? | Essa pista é muito difícil?
+how well | quão bem | How {well} (good / well) do you know him? | Você o conhece bem?
+
+= What com nome | What na frente de um nome escolhe entre possibilidades abertas: a hora, a cor, o tamanho, o tipo. Se as opções estão à vista, which toma o lugar.
+what time | que horas | What {time} (time / hour) do you close? | A que horas vocês fecham?
+what size | que tamanho, que número | What {size} (size / number) shoe do you wear? | Que número você calça?
+what color | que cor | What {color} (cor) is your jacket? | De que cor é a sua jaqueta?
+what kind of | que tipo de | What {kind|sort|type} (tipo) of music do you like? | De que tipo de música você gosta?
+what day | que dia da semana | "What {day} (day / date) is it today?" "Tuesday." | "Que dia é hoje?" "Terça."
+what's the date | qual é a data | "What's the {date} (day / date) today?" "The fifth." | "Que dia do mês é hoje?" "Dia cinco."
+what language | que língua | What {language} (língua) do they speak there? | Que língua falam lá?
+what else | o que mais | What {else} (else / other) do you need? | Do que mais você precisa?
+
+= What ... like | Like nestas perguntas quer dizer "parecido com quê". A resposta é uma descrição, e não um gosto. Com do e like de verbo, aí sim é gosto.
+what is it like | como é | What's the new boss {like} (like / as)? | Como é o chefe novo?
+what does it look like | como é por fora | What does your bag {look} (look / see) like? | Como é a sua mala?
+what does it taste like | que gosto tem | What does it {taste} (gosto) like? | Que gosto tem?
+what does she like | do que ela gosta | "What {does} (do / be) she like?" "Chocolate and old movies." | "Do que ela gosta?" "Chocolate e filmes antigos."
+how is she | como ela está | "How {is} (be / do) your mother?" "Much better, thanks." | "Como está a sua mãe?" "Muito melhor, obrigado."
+what about you | e você | I'm having the soup. What {about} (about / of) you? | Vou querer a sopa. E você?
+what if | e se | What {if} (if / when) it doesn't stop snowing? | E se não parar de nevar?
+
+= A preposição fica no fim | A preposição não corre para a frente com a palavra da pergunta: ela espera no lugar em que estaria na resposta. I'm waiting for Lucia vira Who are you waiting for?
+who with | com quem | Who did you go {with} (with / to)? | Com quem você foi?
+who for | para quem | Who is this coffee {for} (for / to)? | Para quem é este café?
+who to | com quem, para quem | Who are you talking {to|with} (com)? | Com quem você está falando?
+what about | sobre o quê | What is the movie {about} (about / of)? | Sobre o que é o filme?
+what in | em que, no número que veste | What sizes does this come {in} (in / on)? | Em que tamanhos isto vem?
+what for, waiting | o que se espera | What are we waiting {for} (for / to)? | O que estamos esperando?
+where to | para onde, no táxi | "Good morning! Where {to} (to / for)?" "The airport, please." | "Bom dia! Para onde?" "Para o aeroporto, por favor."
+
+= Perguntar com educação | Quando a pergunta entra dentro de outra, ela deixa de ser pergunta e a ordem volta ao normal: Where is it? vira Do you know where it is?
+do you know where | você sabe onde | Do you know where {the restroom is} (the restroom / be)? | Você sabe onde fica o banheiro?
+could you tell me | você poderia me dizer | Could you tell me what time {it is} (it / be)? | Você poderia me dizer que horas são?
+do you mind if | você se importa se | Do you {mind} (se importar) if I sit here? | Você se importa se eu me sentar aqui?
+would you mind | você se importaria de | Would you mind {closing} (close) the door? | Você se importaria de fechar a porta?
+is it okay if | tudo bem se | Is it {okay|OK|all right|alright|fine} (tudo bem) if I pay with cash? | Tudo bem se eu pagar em dinheiro?
+any idea | tem ideia | Do you have any {idea} (ideia) when the bus comes? | Você tem ideia de quando o ônibus passa?
+I was wondering if | eu queria saber se, com muita educação | I was {wondering} (imaginar: w...) if you could help me. | Eu queria saber se você poderia me ajudar.
+
+= Confirmar o que você acha | A perguntinha do fim repete o ajudante da frase com o sinal trocado: frase afirmativa, pergunta negativa. Right? serve para todas quando a cabeça não acompanha.
+isn't it | não é, com be | It's cold today, {isn't} (be, negativa) it? | Está frio hoje, não está?
+don't you | não é, com o presente | You work here, {don't} (do, negativa) you? | Você trabalha aqui, não é?
+didn't she | não foi, com o passado | She left early, {didn't} (do, negativa) she? | Ela saiu cedo, não foi?
+is he | é, depois de negativa | He isn't angry, {is} (be) he? | Ele não está bravo, está?
+right | certo, serve para qualquer frase | You're from Chicago, {right|correct} (certo)? | Você é de Chicago, certo?
+
+= Reagir com uma pergunta | Uma pergunta curta mostra que você ouviu e quer mais. Ela repete o ajudante de quem falou, sem trocar o sinal.
+you did | é mesmo, no passado | "I saw a deer." "You {did} (do)?" | "Vi um veado." "Viu mesmo?"
+she is | é mesmo, com be | "She's sixty." "She {is} (be)?" | "Ela tem sessenta anos." "Tem mesmo?"
+like what | como o quê | "We need a few things." "Like {what} (what / which)?" | "Precisamos de umas coisas." "Tipo o quê?"
+how so | como assim, por quê | "This place is different." "How {so} (so / like)?" | "Este lugar é diferente." "Como assim?"
+so what | e daí | "He's late." "So {what} (what / how)?" | "Ele está atrasado." "E daí?"
+what do you mean | o que você quer dizer | What do you {mean} (querer dizer)? | O que você quer dizer?

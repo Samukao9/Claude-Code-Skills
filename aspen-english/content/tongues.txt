@@ -1,0 +1,32 @@
+# As palavras que existem nas duas línguas. O build separa o inglês dentro das explicações em português, e estas são as que ele não decide pela grafia.
+# "do", "a", "no", "as", "me", "for", "some", "use" e "come" têm regras próprias em tools/tongue.mjs.
+# Quando a regra errar numa frase, ponha o inglês entre asteriscos na própria frase: a forma *do* some.
+
+# Sempre portuguesas, embora o dicionário inglês também as tenha.
+pt: e com um se da como todo tudo bem logo oi sol segue saudade procure doze o os era serve vale define tom sons solo trio surge sob marque chefs vistas nuances tons fracas adore
+pt: americano americana americanos americanas segura rima cabe junta posse resolve pares cobre cola claro clara dali viva agenda dado rios leis evita especial nu
+pt: mira nascimento mover mares lagos romance romances pura pinto fino fina soma presta propaganda dose latina literal mau touro rolando exemplar azar ti coincide vara
+pt: perigo ave interior cortes salgado muro pisa grave mola termine hasta cores lazer datas nervosa ai psi centavos fortes beco gerais bi di dai fatal luminoso regional bordas
+pt: universal portugal branca serra concertos polo guardado re bazar calma admira magro mania aba teatro santo dobro filma nato ida pontes dada fume salva domina novato rende
+pt: ah defender mete precise soar mole porco fritos porte vapor trigo galerias quinto cep tecla doar sarro solar ator gola fantasia registrar genial soprano tornado barra bravo brusco campos cole creme ferro gases gera latino pasta paz salas dis sanks ex-pulsar
+pt: gula constar cede defina cal cruz mancha cruze mato volante tu prudente au tis invade presume item items kit tag tags base original volume vice-versa e-mail e-mails check-in check-out doer lance feder
+
+# Sempre inglesas, e nenhum dos dicionários do build as tem.
+en: shoulda coulda woulda mighta musta inconsiderate concision sceptical swag unselfish keychain whiteboard pyjamas flatmate beeswax trespasser deadpanned self-deprecation hangry unluckily toothache afaik
+
+# Das duas: inglesas quando estão ao lado de uma palavra inglesa.
+encostada: hotel hospital tv jeans piano internet sushi pizza jazz karate café animal data age show chance menu site software van trailer chocolate banana mosquito motor canal bar radio favor extra humor zero real plus ex move similar
+encostada: debate hobby metal rude cruel professor york wisconsin fahrenheit terminal individual
+encostada: central superior vital general social total capital material principal lima rio peru gambia recife chicago boston
+encostada: maya dev tyler walt lucia rafael grace eleanor joan jim anna harold harriet gus vera ana marco dana michigan lindgren
+
+# Das duas, entre elas os nomes da gramática: inglesas só entre duas palavras inglesas.
+cercada: plural singular modal formal informal natural normal final regular irregular particular familiar usual verbal oral local ideal global legal moral mental rural visual casual gradual manual virtual criminal
+cercada: cultural neutral mortal rival radical severe popular tire est etc costume sum assume divide
+
+# Como as de cima, e inglesas também na ponta de uma lista de verbos: hope, plan, decide.
+listada: decide continue complete combine compare imagine resume note
+
+# Trechos que ficam em português, com palavras que em outro lugar são inglesas.
+trecho: em um time | eu, me, mim | eu mesmo, me | ela, a, lhe | eles, elas, os, as | shopping; | personal; | outdoor | smoking | notebook, o computador | pen drive | fazer home office
+trecho: "happy end" | hall de entrada | fashion, com estilo | andar de skate | mergulhar com snorkel

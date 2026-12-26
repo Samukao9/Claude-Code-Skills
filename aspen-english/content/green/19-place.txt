@@ -1,0 +1,587 @@
+@ Place and movement | Lugar e movimento
+
+# g099 | A1 | in, at, on: the basic picture
+refs: ess 99; bas 104; int 120
+pt: em (lugar): dentro, no ponto, em cima
+goal: Say where people and things are, choosing in, at or on by the picture in your head.
+scene: A search and rescue exercise. "Where exactly are you?" is the only question that matters.
+
+~teach
+"In" = inside a space: in a box, in the kitchen, in the water, in Chile. || Dentro de um espaço, com limites: in.
+? The keys are __ my pocket. :: in | on | at || Dentro do bolso. || in my pocket.
+"On" = touching a surface: on the table, on the wall, on the second floor. || Em cima de uma superfície ou tocando nela: on. Quadro na parede: on the wall.
+? There's a spider {on} the ceiling. (in / on / at) || Está tocando a superfície. || on the ceiling.
+"At" = a point: at the door, at the bus stop, at the top, at the corner. || Um ponto no mapa, sem pensar em dentro ou em cima: at.
+? I'll wait for you __ the bus stop. :: at | in | on || O ponto de encontro. || at the bus stop.
+The same place can have two pictures: "in the restaurant" (inside), "at the restaurant" (that's where I am). || In the shop: do lado de dentro. At the shop: é o lugar onde estou.
+? [Diga em inglês] Tem alguém na porta. => There's somebody at the door. | There's someone at the door. | Someone is at the door. | Somebody is at the door. | Someone's at the door. || Porta é um ponto. || at the door.
+
+~form
+picture | word | examples
+inside | {in} | {in} bed, {in} the car, {in} a line
+surface | {on} | {on} the floor, {on} the left, {on} page 7
+point | {at} | {at} the window, {at} the end, {at} the traffic light
+
+~watch
+The picture is in the wall. => The picture is on the wall. :: Superfície: on.
+I'm in the bus stop. => I'm at the bus stop. :: Ponto: at.
+There's a message in the door. => There's a message on the door. :: Preso na superfície: on the door.
+
+~usuk
+Americans wait "in line"; New Yorkers and some others wait "on line"; the British stand "in a queue".
+
+~say
+There's a fly {in} my soup. | Tem uma mosca na minha sopa.
+Write your name {at} the top {of} the page. | Escreva seu nome no alto da página.
+She lives {on} the third floor. | Ela mora no terceiro andar.
+Who's that {at} the window? | Quem é aquele na janela?
+He keeps a photo of his boat {on} his desk {in} the office. | Ele mantém uma foto do barco na mesa do escritório.
+The money isn't {in} the vault. It's a number {on} a screen. | O dinheiro não está no cofre. É um número numa tela.
+
+~words
+ceiling | noun | the top surface inside a room | teto | There's a hole in the {ceiling}. | C com som de S; roof é por fora
+floor | noun | the surface you walk on; a level of a building | chão; andar | We're on the second {floor}. | nos EUA, first floor = térreo
+bridge | noun | a road over a river | ponte | Meet me at the {bridge}. | burn your bridges = fechar portas para sempre
+screen | noun | the flat part of a phone or TV | tela | There's water on the {screen}. | também touch screen; no pé da tela = at the bottom of the screen
+rescue | verb | to save someone from danger | resgatar | They {rescued} him at night. | a rescue; rescue team
+branch | noun | part of a tree; an office of a company | galho; filial | There's an owl on that {branch}. | bank branch = agência bancária
+
+~talk Where exactly?
+Jim: Dev, where are you? Over.
+Dev: I'm in a tree. Over.
+Jim: In a tree or at a tree? Over.
+Dev: In it, Jim. Very much in it.
+Jim: Okay. What can you see? Over.
+Dev: There's snow on my face, a branch in my jacket and an owl on my ski.
+Jim: Are you at the top of Badger Run or at the bottom?
+Dev: I'm in the middle. In every sense.
+Jim: Don't move. Is the owl still there?
+Dev: It's on my head now. Over.
+? Where is the owl at the end? => On his head. | On Dev's head. | It's on his head.
+? Where on the run is Dev? :: in the middle | at the top | at the bottom
+? Why does Jim ask "In a tree or at a tree"? :: The picture is different: inside or next to it. | He can't hear well. | He's making a joke about owls.
+
+~read The man in the painting
+In the painting there's a room, and in the room there's a man at a window. On the wall behind him there's another painting, very small, and if you stand close, at the right angle, you can see a room in it, too, and a man at a window. I'm a guard in this museum. I sit on a chair at the end of the hall. For eleven years I've looked at the man, and he has looked at something I can't see, in the garden, on the road, at the edge of the world. Last night, before closing, a child stopped in front of him. "He's looking at you," she said. I got up. I stood at the door. She was right. He had never been looking out the window at all. He was looking at the glass.
+? What can the man in the painting see? :: the guard's reflection in the glass | the garden | another painting
+? Where does the guard sit? => On a chair at the end of the hall. | At the end of the hall. | On a chair.
+? There's a man {at} a window {in} the room. (in / at / on)
+
+~sound
+use: weak-forms, linking
+words: in it, on it, at a, at the
+line: It's in a box on a shelf at the end of an old hall.
+
+~role
+you: a lost hiker with a radio
+they: a rescue worker who needs exact positions
+goal: Describe where you are and what is in, on and at the place, so that they can find you.
+twist: You see a light at the window of a house that isn't on the map.
+> We can hear you. Are you on the road or in the forest?
+> What's at the top of the hill? Is there anything on the trees?
+> A house? There's no house in that valley. Don't go in. I repeat, don't go in.
+
+~write
+Describe a painting, a photo or a movie scene to someone on the phone.
+- in, on and at, four times each
+- begin at the top and end at the bottom
+- a small detail that changes the meaning of the picture
+
+~think
+Where are you now? Go from small to big: on a chair, in a room... until the universe.
+Describe the kitchen of your childhood: what was on the walls, in the drawers, at the window?
+
+~test
+? There's a strange man {at} the door with a box {in} his hands. (at / on / in)
+? Your glasses are __ your head. :: on | in | at
+? [Diga em inglês] Tem uma formiga no meu café. => There's an ant in my coffee. | There is an ant in my coffee.
+? [Corrija] I'm in the traffic light at your street. Is there somebody in the window? => I'm at the traffic light on your street. Is there somebody at the window?
+open: You hid something in your house. Give exact instructions to a friend so that they can find it: where to go in, what's on the wall, what's at the back of the drawer.
+
+~covers
+ess 99A, bas 104A | in: dentro | t1 form w1 q3
+ess 99B, bas 104B | at: em um ponto | t3 form w3 x2
+ess 99C, bas 104C | on: em uma superfície | t2 form w2 x1 x3 q1
+
+~why
+O português resolve os três com "em", e deixa a imagem por conta de quem ouve. O inglês obriga a dizer que desenho você tem na cabeça. Se o lugar é uma caixa, in. Se é uma superfície, on. Se é um ponto no mapa, at.
+
+O mesmo prédio pode ser os três. In the restaurant, estou lá dentro, no calor. At the restaurant, é onde me encontro na cidade. On the restaurant, estou no telhado.
+places: in, on, at
+= in the kitchen, in a box | há um espaço em volta | Paredes, água, um país, uma multidão: qualquer coisa que envolve. | The milk is {in} the fridge. | O leite está na geladeira. | We swam {in} the lake.
+= on the table, on the wall | há contato com uma superfície | Não precisa ser em cima. O quadro na parede e a mosca no teto também estão on. | There's snow {on} the roof. | Tem neve no telhado. | Your coat is {on} the floor.
+= at the door, at the bus stop | o lugar é um ponto onde algo acontece | Não importa o tamanho nem o que há dentro. | Someone is {at} the door. | Tem alguém na porta. | Turn left {at} the light.
+= at the restaurant, in the restaurant | escolho entre o ponto e o espaço | Os dois podem estar certos. Muda o que quero mostrar. | I'm {at} the airport. | Estou no aeroporto. | It's warm {in} the airport.
+? Por que The picture is in the wall está errado? || In the wall é dentro da parede, onde ficam os canos. O quadro toca a superfície: on the wall.
+? Por que on the bike, on a horse, se a gente senta "em"? || Você fica em cima, com contato, e nada envolve você. O mesmo vale para on a chair, on the grass.
+? Por que in the picture, in the mirror? || Pensa-se na imagem como um espaço com gente dentro. On the picture seria uma mancha no papel.
+! Caixa: in. Superfície: on. Ponto: at.
+
+# g100 | A2 | in the hospital, at work, on the bus
+refs: ess 100; bas 105; int 121; int 122
+pt: lugares do dia a dia
+goal: Use the fixed combinations for places people go every day.
+scene: Everybody calls Maya at the same time. "Where are you?" Each answer needs a different word.
+
+~teach
+"At" + work, school, home, a party, a concert, the airport, somebody's house. || At para onde a pessoa está fazendo algo típico: at work, at home, at a party.
+? Lucia isn't here. She's __ work. :: at | in | on || O lugar da atividade. || at work.
+"In" + bed, the hospital, prison, the car, the newspaper, the world, a book. || In bed, in the hospital, in the car: decore em bloco.
+? He read about it {in} the newspaper. (at / in / on) || Dentro do jornal. || in the newspaper.
+"On" + the bus, train, plane, ship: big vehicles you walk in. "In" + a car, a taxi. || Transporte grande, onde se anda: on. Carro e táxi: in.
+? I left my phone __ the plane. :: on | in the inside | at || Avião é grande. || on the plane.
+Compare: "I'm on the bus" (traveling), "I'm at the bus station" (the place), "in a taxi". || Dentro do carro: in the car, nunca "on the car", que seria em cima do teto.
+? [Diga em inglês] Minha mãe está no avião agora. => My mom is on the plane now. | My mother is on the plane now. | My mom is on the plane right now. | My mother is on the plane right now. || Transporte grande. || on the plane.
+
+~form
+at | in | on
+{at} home, {at} work | {in} bed, {in} the hospital | {on} the bus, {on} a plane
+{at} a party, {at} a concert | {in} a car, {in} a taxi | {on} the way
+{at} the station | {in} a book, {in} the news | {on} TV, {on} the radio
+
+~watch
+I'm on the car. => I'm in the car. :: Carro: in. On the car é em cima do teto.
+We were in a party until late. => We were at a party until late. :: Evento: at.
+She's in home with a cold. => She's at home with a cold. | She's home with a cold. :: At home.
+
+~usuk
+Americans are "in the hospital"; the British are "in hospital". For streets, Americans say "on Main Street"; the British often say "in".
+
+~say
+Is Maya {at} home? | A Maya está em casa?
+I met my wife {on} a bus. | Conheci minha esposa num ônibus.
+They're {at} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
+There's something about you {in} the paper. | Tem algo sobre você no jornal.
+He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz.
+He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV.
+
+~words
+ship | noun | a big boat | navio | We were on a {ship} for a month. | não confundir com sheep nem com chip
+concert | noun | a music show | concerto, show | I'm at a {concert}. I can't hear you! | falso amigo: conserto = repair
+newspaper | noun | paper with the news | jornal | It was in the {newspaper}. | the paper; "journal" é revista científica ou diário
+on the way | phrase | traveling to a place | a caminho | I'm {on the way}! | on my way; in the way = atrapalhando
+reception | noun | where guests arrive; a formal party | recepção | Leave it at {reception}. | wedding reception; receptionist
+conference | noun | a big meeting about one subject | congresso, conferência | She's at a {conference}. | at a conference; conference call
+
+~talk Where are you?
+Maya: Tyler, where are you?
+Tyler: I'm in the car. Almost there.
+Maya: I can hear a guitar.
+Tyler: It's on the radio.
+Maya: Lucia?
+Lucia: I'm on the bus, at the corner, behind a cow.
+Maya: Rafael?
+Rafael: I'm at the dentist's. It was on the calendar.
+Maya: And Dev?
+Dev: I'm in bed. No! I'm at work! I'm at the... Where am I?
+Maya: You're on speakerphone, Dev. With the owner.
+? Where is Tyler, according to him? => In the car. | He's in the car. | In his car.
+? What's the problem with Dev's answer? :: He admits he's in bed, and the owner is listening. | He is at the dentist's. | He can't hear.
+? What is behind Tyler's guitar story, probably? :: He's at a concert or at home. | He is driving. | He is at the shop.
+
+~read Between places
+I grew up on trains. My father worked in the kitchen car, and my mother, for reasons she never explained at parties, didn't like houses. I learned to read at stations: names, times, warnings. I did my homework in the baggage room. When I was sick I wasn't in the hospital; I was on the night train to Denver, in the arms of a conductor called Bill. "Where do you live?" people asked at school, in the towns where we stopped long enough. "On the way," I said. I have an apartment now. I'm at home most evenings. It's quiet, and the floor doesn't move. Sometimes, in bed, at two or three in the morning, I hear a whistle, far away, and my hand looks for my shoes.
+? Where did the writer live as a child? => On trains. | On a train. | On the train.
+? What does the last sentence show? :: The writer misses that life. | The writer is afraid of trains. | The writer is late.
+? My father worked {in} the kitchen car. (in / at / on)
+
+~sound
+use: h, thought-groups
+words: home, hospital, at work, on the bus
+line: She's at home, he's at the hospital, and I'm on the bus.
+
+~role
+you: a person whose location is a problem
+they: a boss, a partner or a parent who asks where you are
+goal: Say where you are, where you were and where you'll be in an hour, with believable details.
+twist: The other person is in the same place.
+> Where are you? I called you at work.
+> On the bus? I don't hear a bus. What's that music?
+> Funny. I'm at a concert too. Turn around.
+
+~write
+Write the day of a person who is never at home.
+- at, in and on with ten different everyday places
+- one bus, one car, one plane
+- the reason, in the last line
+
+~think
+Where were you when you heard an important piece of news? Describe the place.
+Where do people in your city meet, wait, think and fall in love?
+
+~test
+? He slept {on} the train and had breakfast {in} a taxi. (on / in / at)
+? We were __ a wedding when it happened. :: at | on | to
+? [Diga em inglês] Meu pai está no trabalho e minha irmã está na cama. => My dad is at work and my sister is in bed. | My father is at work and my sister is in bed.
+? [Corrija] She's in a party on her cousin's house, and I'm on hospital. => She's at a party at her cousin's house, and I'm in the hospital.
+open: Follow one object, a letter, a coin or a dog, for a week: where was it each day? In whose car, on which bus, at what party?
+
+~covers
+ess 100A, bas 105A | in bed, in the hospital, in the world, in a picture | t2 form w2
+ess 100B, bas 105B | at work, at the airport, at a party, at Jane's | t1 form w1 x2
+bas 105C | home e at home | t1 x3 q3
+ess 100C, bas 105D | on the bus, on the second floor, on the way | t3 form w3 x1 usuk
+
+~why
+Aqui os desenhos da unidade anterior viram costume. At fica com os lugares que são atividade: quem está at work trabalha, quem está at a party se diverte. In fica com o que envolve, da cama ao mundo.
+
+O ônibus parece fora da regra, e tem lógica. No navio se subia a bordo, on board, e o trem, o ônibus e o avião seguiram o navio: se dá para andar em pé lá dentro, é on. Carro e táxi, onde você se encaixa sentado, ficaram com in.
+= at work, at school, at a concert | o lugar é o que se faz nele | Trabalho, escola, festa, casa de alguém. | She's {at} work until six. | Ela está no trabalho até as seis. | We were {at} Lucia's last night.
+= in bed, in the hospital, in the world | o lugar envolve a pessoa ou a coisa | Também com jornais, livros, fotos e ruas vistas como espaço. | He's still {in} bed. | Ele ainda está na cama. | It's the best job {in} the world.
+= on the bus, on a plane | é um transporte em que se anda por dentro | Também on the way e on the second floor, que são linhas e superfícies. | I'm {on} the train. | Estou no trem. | Their room is {on} the third floor.
+= in the car, in a taxi | é um transporte em que só se senta | Você entra e ele fecha em volta de você. | Wait {in} the car. | Espere no carro. | I left my phone {in} a taxi.
+? Por que in the car, mas on the bike? || O carro envolve. Na bicicleta você está em cima.
+? Por que at the hospital e in the hospital são diferentes? || In the hospital é o paciente internado. At the hospital é quem foi visitar, trabalha lá ou está esperando.
+? Por que I'm home, sem at? || Home também funciona como advérbio, igual a here. I'm home é o que se diz ao chegar. In home não existe.
+! Anda-se em pé dentro dele? On. Só cabe sentado? In.
+
+# g101 | A2 | go to, arrive at, get to
+refs: ess 101; bas 106; int 123
+pt: movimento: a, para, em
+goal: Use to for movement, and choose in or at after arrive.
+scene: Lucia's cousin is coming from Lima. Four airports, three buses and one text message per hour.
+
+~teach
+"To" = movement: go to, come to, walk to, a trip to. "In/at" = no movement. || Para onde? to. Onde? in, at.
+? We're flying {to} Chicago tomorrow. (to / in / at) || Movimento. || flying to Chicago.
+"Arrive in" a country or city; "arrive at" other places: arrive in Peru, arrive at the hotel. || Arrive nunca leva to. Cidade ou país: in. Outros lugares: at.
+? What time did they arrive __ the station? :: at | to | in || Estação é um ponto. || arrive at the station.
+"Get to" works for every place: "get to Peru", "get to the hotel". || Get to é mais comum na conversa e serve para tudo.
+? How do I get {to} the beach? (preposition) || Get... || get to the beach.
+No preposition with home, here, there: "go home", "arrive home", "get here". || Home, here, there: sem nada.
+? [Diga em inglês] Ela chegou em casa à meia-noite. => She got home at midnight. | She arrived home at midnight. || Home sem preposição. || got home at midnight.
+
+~form
+movement | position
+go {to} the bank | be {at} the bank
+come {to} Brazil | live {in} Brazil
+arrive {in} Lima, arrive {at} the airport | get {to} the airport
+go {home}, get {here} | be {at} home, be {here}
+
+~watch
+We arrived to Milwaukee late. => We arrived in Milwaukee late. | We got to Milwaukee late. :: Arrive in + cidade.
+She went in Canada. => She went to Canada. :: Movimento: to.
+I'm going in the supermarket for buy eggs. => I'm going to the supermarket to buy eggs. :: To + lugar; to + verbo.
+
+~usuk
+Same in both. "Have you ever been to...?" uses "to" in both countries because it means going and coming back.
+
+~say
+Welcome {to} Wisconsin! | Bem-vindo a Wisconsin!
+I've never been {to} New York. | Nunca fui a Nova York.
+Text me when you {get there}. | Me mande mensagem quando chegar lá.
+The train {arrives in} Boston at ten. | O trem chega a Boston às dez.
+She walked {to} the end of the street and didn't come back. | Ela andou até o fim da rua e não voltou.
+Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro.
+
+~words
+arrive | verb | to get to a place | chegar | They {arrived} in the rain. | arrival (noun); nunca "arrive to"
+flight | noun | a trip on a plane | voo | Her {flight} is three hours late. | GH mudo; a flight attendant = comissário
+delay | noun | when something happens later | atraso | There's a {delay}. | delayed = atrasado
+passenger | noun | a person who travels in a car, bus or plane | passageiro | All {passengers} to Lima, please. | PAS-sen-ger
+land | verb | to come down to the ground | pousar | We {landed} in Atlanta. | take off = decolar
+direction | noun | the way something goes | direção | You're going in the wrong {direction}. | ask for directions = pedir informação de caminho
+
+~talk One text per hour
+Lucia: She's arrived in Panama!
+Rafael: Panama? That's not on the way to Wisconsin.
+Lucia: It is when you buy the cheapest ticket. Now she's flying to Atlanta.
+Rafael: And then?
+Lucia: Then to Chicago. Then a bus to Madison. Then to us.
+Rafael: When does she get here?
+Lucia: She gets to Madison at six.
+Rafael: In the morning or in the evening?
+Lucia: Yes. She wrote "six". I'll go to the station twice.
+? Which city comes after Panama? => Atlanta.
+? Why will Lucia go to the station twice? :: She doesn't know if it's 6 a.m. or 6 p.m. | She has two cousins. | There are two stations.
+? Why did the cousin fly to Panama? => The ticket was cheaper. | The ticket was cheap. | It was the cheapest ticket. | She bought the cheapest ticket.
+
+~read How to get there
+"How do I get to the sea from here?" I asked. The old man looked at my shoes, then at the sky. "You don't," he said. "It comes to you." I laughed and walked to the edge of the village. I walked to the next one, and to the one after that. At night I arrived at a small hotel; the owner said the sea was "that way", and pointed at a wall. On the fourth day I got to a hill, and from the top I saw a gray field that went to the end of everything. It was moving. I stood there and I thought of the old man. When I went back to the village, a month later, I told him I had seen it. "I know," he said. "You've brought it with you." He touched my sleeve, and there was salt on his finger.
+? What did the "gray field" turn out to be? => The sea. | The ocean. | It was the sea.
+? How did the old man know? :: There was salt on the writer's clothes. | He had followed the writer. | The owner of the hotel told him.
+? I arrived {at} a small hotel. (to / at / in)
+
+~sound
+use: weak-forms, linking
+words: get to, go to, to the, arrive at
+line: I got to the airport at two, and I got to the hotel at ten to two.
+
+~role
+you: a traveler who has taken the wrong bus
+they: a driver at the end of the line
+goal: Explain where you were going, where you came from and how you'll get to the right place.
+twist: The driver is also going somewhere they shouldn't.
+> Last stop! Everybody out. Where did you want to go?
+> That's in the other direction. How did you get to this bus?
+> I'll tell you a secret: I'm not going back to the garage either.
+
+~write
+Write the story of a trip through the messages someone sends.
+- go to, fly to, get to, arrive in, arrive at, get home
+- three delays or wrong directions
+- the last message changes the destination
+
+~think
+How do you get from your house to the place you like best? Describe it to a blind friend.
+Which countries have you been to? Where are you going next?
+
+~test
+? When did you __ here? :: get | get to | arrive to
+? They arrived {in} Canada in 1950. (preposition)
+? [Diga em inglês] Como eu chego ao centro? => How do I get downtown? | How do I get to downtown? | How can I get downtown?
+? [Corrija] We went to home and she arrived to the airport. => We went home and she arrived at the airport. | We went home and she got to the airport.
+open: Tell the story of someone who left home to go to one place and arrived in another. Where did they go first? How did they get there? Who was waiting?
+
+~covers
+ess 101A, bas 106A | to para movimento; in e at para quem está parado | t1 form w1 x2
+ess 101B, bas 106B | home sem to; at home | t4 form w4
+ess 101C, bas 106C | arrive in, arrive at, get to, get home | t2 t3 form w2 w3 x1
+
+~why
+To é uma seta. Ele aparece com qualquer verbo que faça a pessoa sair de um lugar e ir a outro: go, come, walk, drive, return. Quando a seta chega, o movimento acaba, e a palavra passa a ser in ou at.
+
+"Vou no mercado" é o que se fala no Brasil, e por isso sai I'm going in the market. Em inglês essa frase diz que você está entrando pela porta agora.
+= go to the bank, a trip to Canada | há movimento em direção a um lugar | Vale também para nomes que contêm uma viagem: a trip to, a flight to, welcome to. | Come {to} our cabin. | Venha ao nosso chalé. | We drove {to} Chicago.
+= arrive in Peru, arrive at the hotel | uso arrive | Chegar é o fim da seta, já parado. Por isso in para países e cidades, at para o resto. | We {arrived at} the station. | Chegamos à estação. | She {arrived in} Boston at noon.
+= get to Peru, get to the hotel | uso get | Get conta a viagem até lá, então pede a seta. É o mais comum na fala. | How do I {get to} the lake? | Como eu chego ao lago? | He {got to} work late.
+= go home, come here, get there | o destino é home, here ou there | Essas três já trazem o "para" dentro. | Let's {go home}. | Vamos para casa. | When did you {get here}?
+? Por que arrive to está errado, se "chegar a" parece tão natural? || O português vê chegar como movimento. O inglês vê como o instante em que o movimento terminou, e quem parou está in ou at.
+? Por que I've been to Canada tem to, se been é estar? || Been aqui vale por "fui e voltei". A viagem está escondida na frase, e a seta continua.
+? Por que at home e go home? || Parado, home é um lugar e pede at. Em movimento, a palavra já diz para onde.
+! Há movimento? To. Já parou? In, at.
+
+# g102 | A2 | under, behind, opposite, between
+refs: ess 102; bas 107
+pt: embaixo, atrás, em frente
+goal: Describe positions precisely: next to, between, in front of, behind, above, under.
+scene: Tyler has to find a cat that belongs to the owner's mother. She describes its favorite places.
+
+~teach
+Next to / beside = at the side. Between = with one on each side. || Ao lado: next to. Entre dois: between.
+? The bank is __ the café and the church. :: between | next | among of || Um de cada lado. || between.
+"In front of" and "behind" for a line or a view: "She's in front of me." || Na frente de, atrás de.
+? I can't see the screen. There's a tall man {in front of} me. (three words) || Ele está na minha frente. || in front of me.
+"Across from" (or "opposite") = on the other side, face to face: "The hotel is across from the station." || Em frente, do outro lado da rua: across from. In front of seria diante da porta.
+? The school is on one side of the street, and the park is on the other. The park is __ the school. :: across from | in front | behind of || Do outro lado. || across from.
+"Under / below" = lower; "above / over" = higher. "By the window" = next to the window. || Embaixo: under. Acima: above. Perto, junto: by.
+? [Diga em inglês] O gato está embaixo da cama. => The cat is under the bed. | The cat's under the bed. || Embaixo. || under the bed.
+
+~form
+position | words
+side | {next to}, {beside}, {by}
+middle | {between}
+front, back | {in front of}, {behind}
+face to face | {across from}, {opposite}
+high, low | {above}, {over}, {under}, {below}
+
+~watch
+The bus stop is in front of the bank. (on the other side of the street) => The bus stop is across from the bank. | The bus stop is opposite the bank. :: Do outro lado: across from.
+She was sitting between of us. => She was sitting between us. :: Between, sem of.
+The dog is behind of the couch. => The dog is behind the couch. :: Behind, sem of.
+
+~usuk
+Americans say "across from the bank"; the British say "opposite the bank". Americans may say "in back of" for "behind".
+
+~say
+Who's sitting {next to} you? | Quem está sentado ao seu lado?
+The answer is right {in front of} you. | A resposta está bem na sua frente.
+There's a tunnel {under} the mountain. | Há um túnel embaixo da montanha.
+We live {above} a bakery. It's a kind of torture. | Moramos em cima de uma padaria. É um tipo de tortura.
+She hid the money {behind} the painting, {between} two old letters. | Ela escondeu o dinheiro atrás do quadro, entre duas cartas velhas.
+{Behind} every big number there's a small one that explains it. | Por trás de todo número grande há um pequeno que o explica.
+
+~words
+couch | noun | a long comfortable seat | sofá | The cat is under the {couch}. | também sofa; couch potato = quem vive no sofá
+basement | noun | the room under a house | porão | There's a light in the {basement}. | attic = sótão
+curtain | noun | cloth in front of a window | cortina | He's behind the {curtain}. | close the curtains
+bakery | noun | a shop that sells bread | padaria | I live above a {bakery}. | baker, bake
+tunnel | noun | a road under the ground | túnel | We drove through a {tunnel}. | light at the end of the tunnel
+stairs | noun | steps inside a building | escada | He was sitting on the {stairs}. | upstairs, downstairs; ladder é a de mão
+
+~talk The cat
+Tyler: She says it sleeps behind the piano.
+Rafael: There's nothing behind the piano. There's a sandwich under it.
+Tyler: She says it likes to sit between the curtains.
+Rafael: No cat. Is there anything above the door?
+Tyler: Why would a cat be above a door?
+Rafael: Why would a cat be behind a piano?
+Tyler: Next to the fireplace? By the window? In front of the TV?
+Rafael: Tyler. Don't move. There's something on the chair across from you.
+Tyler: That's a hat.
+Rafael: Hats don't blink.
+? What was under the piano? => A sandwich.
+? Where is the cat? :: on the chair across from Tyler | behind the piano | above the door
+? What did Tyler think the cat was? => A hat.
+
+~read The seat between
+On long flights I ask for the seat between two strangers. The window has a view and the aisle has freedom, but the middle has stories. Once I sat between a priest and a boxer; the priest was afraid of flying, and the boxer held his hand across my knees. Once there was a woman next to me with an empty seat beside her. She had paid for it. "It's my husband's," she said. "He died in May. We bought the tickets in March." Under the seat in front of it she had put his shoes. I fell asleep somewhere above Greenland. When I woke up, there was a blanket over my legs, and she had moved, and between us there was nobody, and it didn't feel empty at all.
+? Why was the seat empty? => Her husband had died. | Her husband died. | Because her husband died. | He died in May.
+? Why does the writer like the middle seat? :: You hear people's stories. | It's cheaper. | It has a view.
+? The writer sat {between} a priest and a boxer. (position)
+
+~sound
+use: shifting-stress, linking
+words: behind, under, between, across from
+line: It's under the box behind the door, between the wall and the window.
+
+~role
+you: a person with a hidden key, cat or letter
+they: a friend in your house who can't find anything
+goal: Guide your friend through the rooms with exact positions.
+twist: Your friend describes a door that you've never seen.
+> Okay, I'm in the living room. Where is it? Behind the couch?
+> Under what? There are three tables here.
+> What's the small door behind the bookcase?
+
+~write
+Draw a map with words: the street where you grew up.
+- next to, between, across from, behind, in front of, above, under, by
+- who lived in each house
+- what isn't there anymore
+
+~think
+Look around you. What's behind you, above you, under you, between you and the door?
+What's behind the way you speak, dress or work? Tell a story about one habit.
+
+~test
+? The pharmacy is {across from|opposite} the bank, on the other side of the street. (position)
+? Put your bag __ the seat in front of you. :: under | below of | down
+? [Diga em inglês] Ela sentou ao meu lado. => She sat next to me. | She sat down next to me. | She sat beside me. | She sat by me.
+? [Corrija] There's a man in the front of the house, between of two trees. => There's a man in front of the house, between two trees.
+open: Describe a crime scene or a surprise party to someone on the phone: who is behind what, what is under what, who is standing between whom.
+
+~covers
+ess 102A, bas 107A | next to, between, in front of, behind | t1 t2 form w1 w2 x2 x3
+ess 102B, bas 107B | opposite comparado com in front of | t3 form w3 x1
+ess 102C, bas 107C | by the window | t4 w1
+ess 102D, bas 107D | under | t4 form w4
+ess 102E, bas 107E | above e below | t4 form w4 q3
+
+~why
+Estas palavras tiram uma foto e dizem onde cada coisa ficou. O português põe "de" em quase todas: atrás de, embaixo de, em cima de. O inglês quase nunca. Behind the couch, under the table, between us, sem nada no meio.
+
+A confusão maior é "em frente a". In front of quer dizer na dianteira, como na fila. Se há uma rua entre os dois prédios, eles estão across from, um olhando para o outro.
+= next to the door, by the window | a coisa está ao lado | Next to é encostado, by é perto. | Sit {next to} me. | Sente do meu lado. | She's standing {by} the fire.
+= between, in front of, behind | digo a posição numa fila ou num grupo | Between fica no meio de dois. Os três pedem o nome direto, menos in front of, que já tem o of. | Who's {behind} you? | Quem está atrás de você? | The dog sat {between} us.
+= across from the bank | os dois estão frente a frente, com espaço no meio | Cruze a rua e você chega. | We live {across from} the school. | Moramos em frente à escola. | He sat {across from} me at dinner.
+= under, below, above, over | uma coisa está mais baixa ou mais alta | Under e over ficam na mesma linha, um em cima do outro. Below e above só comparam alturas. | The keys are {under} the mat. | As chaves estão embaixo do tapete. | There's a light {over} the table.
+? Por que behind of the couch está errado? || O of só aparece quando há um nome dentro da expressão, como front em in front of. Behind, under e between são preposições inteiras.
+? Por que in front of the bank pode dar confusão? || O ouvinte vai esperar na calçada do banco. Se o ponto fica do outro lado da rua, diga across from.
+? Quando uso above, e não over? || Em medidas e em textos, above: above sea level, the sentence above. Para uma ponte ou uma luz bem em cima, over.
+! Do outro lado, olhando para mim? Across from. Na minha dianteira? In front of.
+
+# g103 | A2 | up, over, through, across
+refs: ess 103; bas 108
+pt: subir, passar por cima, atravessar
+goal: Describe movement: up, down, over, under, through, across, around, along, past, into, out of.
+scene: Eleanor describes her favorite run with her eyes closed.
+
+~teach
+"Into" a room, "out of" a room; "onto" a table, "off" a table; "up" and "down" the stairs. || Entrar em: into. Sair de: out of. Cair de cima: off.
+? The cat jumped __ the table and ran away. :: off | out | down to || Estava em cima da mesa. || jumped off the table.
+"Across" = from one side to the other of a flat thing: across the street, across the lake. "Through" = inside something: through a forest, through a door. || Atravessar por cima de algo plano: across. Por dentro: through.
+? We walked {through} the forest for two hours. (across / through) || Há árvores ao redor. || through the forest.
+"Over" the wall, "under" the bridge, "around" the lake, "along" the river, "past" the church. || Por cima, por baixo, em volta, ao longo, passar por (sem parar).
+? Go __ the gas station and turn left. :: past | pass | across || Passe pelo posto, sem parar. || Go past.
+Verb + movement word tells the "how" and the "where" together: "She ran down the hill." || Em português: "desceu a ladeira correndo". Em inglês o verbo diz como, e a palavrinha diz para onde.
+? [Diga em inglês] Ele subiu a escada correndo. => He ran up the stairs. || Verbo = correr; direção = up. || He ran up the stairs.
+
+~form
+movement | example
+{into}, {out of} | walk {into} the room, get {out of} the car
+{up}, {down} | run {up} the hill, fall {down} the stairs
+{across}, {through} | swim {across} the river, drive {through} a tunnel
+{over}, {under}, {around} | jump {over} it, crawl {under} it, go {around} it
+{along}, {past} | walk {along} the beach, go {past} the bank
+
+~watch
+He entered in the room running. => He ran into the room. | He came running into the room. :: Verbo de movimento + into.
+We crossed across the bridge walking. => We walked across the bridge. | We crossed the bridge on foot. :: Walk across.
+She got down of the bus. => She got off the bus. :: Descer do ônibus: get off.
+
+~usuk
+Americans say "around the corner" and "turn around"; the British often say "round the corner" and "turn round".
+
+~say
+Let's go {for} a walk {along} the river. | Vamos dar uma volta pela beira do rio.
+Somebody threw a snowball {through} the window. | Alguém jogou uma bola de neve pela janela.
+Look {both ways} before you go {across} the street. | Olhe para os dois lados antes de atravessar a rua.
+The bird flew {into} the kitchen, {around} the lamp and {out of} the door. | O pássaro entrou voando na cozinha, deu a volta na lâmpada e saiu pela porta.
+Climb {over} it, crawl {under} it or go {around} it. Just don't stop. | Suba por cima, rasteje por baixo ou dê a volta. Só não pare.
+Money flows {out of} one country and {into} another in seconds. | O dinheiro sai de um país e entra em outro em segundos.
+
+~words
+fence | noun | a wall made of wood or wire | cerca | We jumped over the {fence}. | on the fence = em cima do muro
+path | noun | a small road for walking | trilha, caminho | Follow the {path} along the lake. | a bike path = ciclovia
+crawl | verb | to move on your hands and knees | engatinhar, rastejar | We {crawled} under the fence. | crawl também = trânsito lento
+forest | noun | a place with many trees | floresta | The run goes through the {forest}. | the woods = o mato, mais informal
+turn | verb | to change direction | virar | {Turn} right at the church. | a turn = uma curva; a vez: It's my turn
+hill | noun | a small mountain | colina, ladeira | She ran down the {hill}. | go downhill = piorar
+
+~talk Eyes closed
+Eleanor: You get off the lift, go around the old tree, and then you wait.
+Dev: For what?
+Eleanor: For your heart. Then down, along the fence, through the forest.
+Dev: Through it? Between the trees?
+Eleanor: The trees are polite. Over the little bridge, past Walt's bench...
+Dev: Walt has a bench on the mountain?
+Eleanor: He put it there in 1990. He's never sat on it. Then across the white field, and into the sun.
+Dev: And at the bottom?
+Eleanor: At the bottom you go back up, of course.
+? What comes after the forest? :: a little bridge | the lift | the sun
+? What is strange about Walt's bench? :: He has never sat on it. | It's in the forest. | It's new.
+? How does the run end? => Into the sun. | At the bottom, in the sun. | Across the white field and into the sun. | Across the field into the sun.
+
+~read The ball
+The ball went over the wall at four o'clock. It rolled down the hill, across the road, between two cars and under a bus, and it came out on the other side. A dog took it through a market and along the river. The dog dropped it into a boat. The boat went past the last houses, under eleven bridges and out of the city. I know all this because I've asked. I was eight, and it was a blue ball, and I went after it: over the wall, down the hill, across the road. That's how I met the bus driver, the market women, the boatman and, at the end of the river, sitting on a rock with a blue ball in her lap, your grandmother.
+? Why does the writer tell the story of the ball? :: It led him to his future wife. | He lost a game. | He loves dogs.
+? Where did the dog drop the ball? => Into a boat. | In a boat. | Into the boat.
+? The boat went {under} eleven bridges. (movement)
+
+~sound
+use: linking, th-voiceless
+words: over, across, through, out of
+line: Go up and over it, across a bridge, through a tunnel and out of it.
+
+~role
+you: a guide who knows a secret way out of a building or a forest
+they: a frightened person who does exactly what you say
+goal: Guide them step by step with movement words: up, over, through, past, into, out of.
+twist: The way is blocked, and you have to improvise.
+> Okay, I'm at the bottom of the stairs. Where now?
+> Through that? It's dark. What's on the other side?
+> There's a wall here that wasn't on your map!
+
+~write
+Follow a drop of water, a dollar bill or a rumor on its journey.
+- twelve different movement words
+- each verb says how: rolled, flew, ran, crawled
+- where it is now
+
+~think
+Describe the way from your bed to the street with movement words only.
+Describe a chase scene for a movie: who runs into, jumps over, falls down?
+
+~test
+? The kids ran {out of} the school when the bell rang. (out / into / out of)
+? We swam __ the lake and back. :: across | through of | along of
+? [Diga em inglês] Passe pela igreja e vire à direita. => Go past the church and turn right. | Walk past the church and turn right. | Pass the church and turn right. | Go by the church and turn right.
+? [Corrija] The thief entered in the house for the window and went down of the roof. => The thief entered the house through the window and came down off the roof. | The thief got into the house through the window and came down off the roof. | The thief climbed into the house through the window and came down off the roof. | The thief went into the house through the window and came down off the roof. | The thief entered the house through the window and went down off the roof. | The thief got into the house through the window and went down off the roof. | The thief climbed into the house through the window and went down off the roof. | The thief went into the house through the window and went down off the roof. | The thief entered the house through the window and climbed down off the roof. | The thief got into the house through the window and climbed down off the roof. | The thief climbed into the house through the window and climbed down off the roof. | The thief went into the house through the window and climbed down off the roof. | The thief entered the house through the window and got down off the roof. | The thief got into the house through the window and got down off the roof. | The thief climbed into the house through the window and got down off the roof. | The thief went into the house through the window and got down off the roof. | The thief entered the house through the window and came down from the roof. | The thief got into the house through the window and came down from the roof. | The thief climbed into the house through the window and came down from the roof. | The thief went into the house through the window and came down from the roof. | The thief entered the house through the window and went down from the roof. | The thief got into the house through the window and went down from the roof. | The thief climbed into the house through the window and went down from the roof. | The thief went into the house through the window and went down from the roof. | The thief entered the house through the window and climbed down from the roof. | The thief got into the house through the window and climbed down from the roof. | The thief climbed into the house through the window and climbed down from the roof. | The thief went into the house through the window and climbed down from the roof. | The thief entered the house through the window and got down from the roof. | The thief got into the house through the window and got down from the roof. | The thief climbed into the house through the window and got down from the roof. | The thief went into the house through the window and got down from the roof.
+open: Invent an obstacle race for your friends, your boss or your teachers. Explain the course, and then comment on it live as they run.
+
+~covers
+ess 103A, bas 108A | as preposições de movimento | t1 t2 t3 t4 form w1 w2 w3 w4 x1 x3
+
+~why
+O português põe o caminho dentro do verbo: entrar, sair, subir, descer, atravessar. O jeito fica para o fim: "entrou correndo". O inglês faz o contrário. O verbo conta o jeito, run, walk, swim, e a palavrinha conta o caminho, into, out of, up, across.
+
+É por isso que "entrou na sala correndo" vira He ran into the room: o ran conta a corrida, e o into conta a entrada. Quando você pega essa troca, as descrições ganham vida.
+= into, out of, onto, off | algo entra, sai, sobe em uma superfície ou desce dela | In e on dizem onde está. Com o to, viram trajeto. | The cat jumped {onto} the bed. | O gato pulou na cama. | She ran {out of} the house.
+= across, through | algo vai de um lado ao outro | Across é por cima de uma coisa plana. Through é por dentro, com alguma coisa em volta. | We walked {across} the bridge. | Atravessamos a ponte. | The train went {through} a tunnel.
+= up, down, over, under, around | algo sobe, desce, passa por cima, por baixo ou em volta | Up e down valem para escada, rua e montanha. | He fell {down} the stairs. | Ele caiu da escada. | We walked {around} the lake.
+= along, past | algo acompanha uma linha ou passa por um ponto | Along segue a margem. Past deixa a coisa para trás. | Go {past} the church. | Passe pela igreja. | We drove {along} the coast.
+? Por que He entered in the room running soa estrangeiro? || Está montado no molde do português. Enter dispensa o in, e o natural é pôr o jeito no verbo: He ran into the room.
+? Por que got down of the bus está errado? || O contrário de on é off: get on, get off. Down é descer uma escada ou uma ladeira.
+? Across the forest ou through the forest? || Through, porque há árvores em volta. Across serve para um campo aberto.
+! O verbo diz como. A palavrinha diz por onde.
