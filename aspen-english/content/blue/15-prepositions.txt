@@ -38,10 +38,10 @@ Americans say "on the weekend"; the British say "at the weekend". And in America
 
 ~say
 The meeting is {at} nine, {on} the ninth, and nobody's coming. | A reunião é às nove, no dia nove, e ninguém vem.
-He proposed {in} the spring and apologized {in} the fall. | Ele fez o pedido na primavera e pediu desculpas no outono.
+He proposed {in} the spring and apologized {in} the fall. | Ele fez o pedido na primavera e pediu desculpas no outono. == He proposed in {the spring|spring} and {apologized|said sorry} in {the fall|fall|the autumn|autumn}.
 I'll be ready {in} five minutes. I said that {at} six. | Fico pronto em cinco minutos. Eu disse isso às seis.
-We only argue {on} Sundays, {at} lunch, {in} Italian. | Só brigamos aos domingos, no almoço, em italiano.
-She read the whole contract {in} one night, {at} the kitchen table. | Ela leu o contrato inteiro numa noite, na mesa da cozinha.
+We only argue {on} Sundays, {at|~over|~during} lunch, {in} Italian. | Só brigamos aos domingos, no almoço, em italiano. == We only fight on Sundays, {at|over|during} lunch, in Italian.
+She read the whole contract {in} one night, {at} the kitchen table. | Ela leu o contrato inteiro numa noite, na mesa da cozinha. == She read the {whole|entire} contract in {one|a|a single} night, at the kitchen table.
 The bank opened {in} March, {on} a Friday, and closed {at} noon. | O banco abriu em março, numa sexta-feira, e fechou ao meio-dia.
 
 ~words
@@ -144,7 +144,7 @@ In the end = finally, after everything. "We looked for a taxi for an hour. In th
 ? He changed his mind six times. {In} {the} {end}, he stayed. (three words) || Depois de tudo. || In the end, he stayed.
 The opposites: at the beginning of the movie; at first = before things changed. || At the beginning (of) = no começo de. At first = a princípio (depois mudou).
 ? __ we didn't like each other. Then he broke my piano. :: At first | At the beginning of | In the first || Depois mudou. || At first.
-? [Diga em inglês] No fim das contas, ninguém veio. => In the end, nobody came. | In the end, no one came. || In the end, sem of. || In the end, nobody came.
+? [Diga em inglês] No fim das contas, ninguém veio. => In the end, nobody {came|showed up}. || In the end, sem of. || In the end, nobody came.
 
 ~form
 words | meaning | example
@@ -162,12 +162,12 @@ The ambulance arrived on time to save him. => The ambulance arrived in time to s
 Same in both. American bosses like "on time and on budget", and coaches like "If you're on time, you're late", which means: come early.
 
 ~say
-He was born {on time} and hasn't been {on time} since. | Ele nasceu na hora certa e nunca mais foi pontual.
-We arrived {just in time} to see them leave. | Chegamos bem a tempo de vê-los partir.
-{At the end of} the speech, one person clapped, and it was a mosquito. | No fim do discurso, uma pessoa bateu palmas, e era por causa de um mosquito.
-{In the end}, the murderer was the piano. | No fim das contas, o assassino era o piano.
-{At first} I was afraid of her, and then I met her sister. | No começo eu tinha medo dela, até conhecer a irmã.
-Everybody pays {in the end}, but not everybody pays {on time}. | No fim todo mundo paga, mas nem todo mundo paga em dia.
+He was born {on time} and hasn't been {on time} since. | Ele nasceu na hora certa e nunca mais foi pontual. == He was born on time and {has never been|was never} {on time|punctual} {again|since}.
+We arrived {just in time} to see them leave. | Chegamos bem a tempo de vê-los partir. == We {arrived|got there|got here} just in time to see them {leave|go}.
+{At the end of} the speech, one person clapped, and it was a mosquito. | No fim do discurso, uma pessoa bateu palmas, e era por causa de um mosquito. == At the end of the speech, one person clapped, and it was because of a mosquito.
+{In the end}, the murderer was the piano. | No fim das contas, o assassino era o piano. == In the end, the killer was the piano.
+{At first|~In the beginning|~At the beginning} I was afraid of her, and then I met her sister. | No começo eu tinha medo dela, até conhecer a irmã. == {At first|In the beginning} I was {afraid|scared} of her, until I met her sister.
+Everybody pays {in the end|~eventually}, but not everybody pays {on time}. | No fim todo mundo paga, mas nem todo mundo paga em dia. == In the end, everybody pays, but not everybody pays on time.
 
 ~words
 punctual | adjective | arriving at the planned time | pontual | He's {punctual}, even in his sleep. | punctuality = pontualidade
@@ -265,7 +265,7 @@ The same noun, three pictures: "on the door" (a sign), "at the door" (a visitor)
 ? There's a note __ the door. It says "Gone fishing". :: on | at | in || O papel encosta na porta. || on the door.
 In the water, but on the water; in the snow, but on the snow: is it inside, or on top? || Dentro ou em cima?
 ? The keys are {in} the snow. I can't see them. (they're covered) || Estão enterradas. || in the snow.
-? [Diga em inglês] Tem uma mosca na minha sopa e outra no teto. => There's a fly in my soup and another on the ceiling. | There's a fly in my soup and another one on the ceiling. || Dentro: in. Superfície: on. || There's a fly in my soup and another one on the ceiling.
+? [Diga em inglês] Tem uma mosca na minha sopa e outra no teto. => There's a fly in my soup and {another|another one|one} on the ceiling. || Dentro: in. Superfície: on. || There's a fly in my soup and another one on the ceiling.
 
 ~form
 word | picture | example
@@ -283,10 +283,10 @@ Mostly the same. One trap: Americans live on a street ("on Maple Street"), and t
 
 ~say
 The answer is {in} the book, and the book is {in} the river. | A resposta está no livro, e o livro está no rio.
-There's a fly {on} the king, and nobody {at} the table says anything. | Tem uma mosca no rei, e ninguém à mesa diz nada.
-He's {in} the bathroom, singing, with my towel {on} his head. | Ele está no banheiro, cantando, com a minha toalha na cabeça.
-I left my heart {at} the airport and my phone {in} the taxi. | Deixei meu coração no aeroporto e meu celular no táxi.
-Meet me {at} the clock, {in} the station, {on} the left. | Me encontre no relógio, dentro da estação, à esquerda.
+There's a fly {on} the king, and nobody {at} the table says anything. | Tem uma mosca no rei, e ninguém à mesa diz nada. == There's a fly on the king, and nobody at the table is saying anything.
+He's {in} the bathroom, singing, with my towel {on|~around|~over} his head. | Ele está no banheiro, cantando, com a minha toalha na cabeça.
+I left my heart {at} the airport and my phone {in} the taxi. | Deixei meu coração no aeroporto e meu celular no táxi. == I left my heart at the airport and my {cell phone|cell} in the taxi.
+Meet me {at|~by|~under} the clock, {in|inside} the station, {on} the left. | Me encontre no relógio, dentro da estação, à esquerda.
 The money was {in} an account {on} an island, and the owner was {at} the beach. | O dinheiro estava numa conta numa ilha, e o dono estava na praia.
 
 ~words
@@ -406,12 +406,12 @@ Our house is in the end of the road. => Our house is at the end of the road. :: 
 In America the first floor is the one on the street, and the next one up is the second floor. In Britain you walk in on the ground floor, and the first floor is upstairs. Check before you jump.
 
 ~say
-I'm the one {on} the left, {in} the hat, {at} the wrong wedding. | Sou o da esquerda, de chapéu, no casamento errado.
+I'm the one {on} the left, {in|with} the hat, {at} the wrong wedding. | Sou o da esquerda, de chapéu, no casamento errado. == I'm the one on the left, {in|with|wearing} {a|the} hat, at the wrong wedding.
 There's a mistake {on} page one, and it's the title. | Tem um erro na página um, e é o título.
 The treasure's {on} this map, {in} the corner, under the coffee. | O tesouro está neste mapa, no canto, embaixo do café.
-He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos.
-We sat {in} the back row, where the good jokes are. | Sentamos na última fila, onde estão as boas piadas.
-The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda.
+He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos. == He waited at the {bottom|foot} of the stairs {in|wearing} his best shoes.
+We sat {in} the back row, where the good jokes are. | Sentamos na última fila, onde estão as boas piadas. == We sat in the last row, where the good jokes are.
+The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print.
 
 ~words
 aisle | noun | the space to walk between rows of seats | corredor (entre fileiras) | The goat walked down the {aisle}. | diga como I'll; S mudo
@@ -442,7 +442,7 @@ Eleanor: Well, they'll have a good view of everybody.
 In my parents' wedding photo there's a man in the back row, on the left, whom nobody knows. My mother thought that he was a cousin of my father's. My father thought the same, the other way around. When I was a child I invented lives for him. Then I saw him in Mrs. Bell's photo, on the piano, at the end of the third row. He was in the Hartmanns' picture, too, half behind a tree. I started to look. He'd been at every wedding in our town for eleven years, always at the edge, always in the same dark suit. My father said that it was the food. But there's something else. In all those photos everybody's looking at the camera, and he isn't. He's looking a little above it. The pictures all have the same name on the back, at the bottom, in blue ink: E. Martin. "Oh, I remember E. Martin," said my mother. "Esther. She never got married. She worked every Saturday."
 ? Where is the man in the parents' photo? => In the back row, on the left. | In the back row. | On the left. | On the left, in the back row.
 ? Who is the man looking at? :: the photographer | the bride | the food
-? In all those photos he's {at} the edge, and he's looking above the camera.
+? In all those photos he's {at|~on} the edge, and he's looking above the camera.
 
 ~sound
 use: silent-letters, linking
@@ -471,7 +471,7 @@ You're drawing the seating plan for a dinner with six people from history. Who's
 ~test
 ? Our apartment is __ the fourth floor, at the end of the hall. :: on | in | at
 ? There's a chair {in} the corner of the room. (inside the room)
-? [Diga em inglês] O nome dele está no fim da lista. => His name is at the bottom of the list. | His name is at the end of the list.
+? [Diga em inglês] O nome dele está no fim da lista. => His name is at the {bottom|end} of the list. | His name is last on the list.
 ? [Corrija] In the page 12 there's a photo, and the woman at the middle, in the left, is me. => On page 12 there's a photo, and the woman in the middle, on the left, is me.
 open: Describe an imaginary photograph so exactly that somebody could draw it. Then say who took it, and why their thumb is in the corner.
 
@@ -531,12 +531,12 @@ I'm in the bus. I'll be there soon. => I'm on the bus. I'll be there soon. :: Ô
 Americans are "in the hospital"; the British are "in hospital". Americans also drop at with home: "Are you home?" "I stayed home."
 
 ~say
-I was {at} work, and my mind was {at} the beach. | Eu estava no trabalho, e a minha cabeça estava na praia.
+I was {at} work, and my mind was {at|~on} the beach. | Eu estava no trabalho, e a minha cabeça estava na praia. == I was at work, and my head was {at|on} the beach.
 They met {in} prison. She was the judge's daughter. | Eles se conheceram na prisão. Ela era a filha do juiz.
-Is anybody {at} home, or are you all {in} the closet again? | Tem alguém em casa, ou estão todos no armário de novo?
+Is anybody {at} home, or are you all {in} the closet again? | Tem alguém em casa, ou estão todos no armário de novo? == Is {anybody|there anybody} {at home|home}, or {are you all|is everybody|are they all} in the closet again?
 He proposed {on} a bus, {in} the rain, {at} the last stop. | Ele fez o pedido num ônibus, na chuva, no ponto final.
 She's {in} bed with a cold and a detective. It's a book. | Ela está na cama com um resfriado e um detetive. É um livro.
-The numbers were {at} the office, and the truth was {at} lunch. | Os números estavam no escritório, e a verdade estava no almoço.
+The numbers were {at|~in} the office, and the truth was {at} lunch. | Os números estavam no escritório, e a verdade estava no almoço.
 
 ~words
 terminal | noun | a building at an airport where trips begin and end | terminal | Which {terminal} are you in? | computer terminal
@@ -567,7 +567,7 @@ Rafael: She says that the weather's very good for February.
 For seven months my father was at the office. He left at eight with his briefcase and got home at six. If we called, he was at a meeting, or he was in the elevator. In fact he was at the library. The office had closed in March, and he hadn't known how to say it. He sat at the table by the window and read, in alphabetical order, and by October he'd gotten to M. "How was it at work?" my mother asked every evening. "Busy," said my father. "We're in the middle of something." She made him a sandwich every morning, and she put it in the briefcase herself. Then he found a job, a small one, at the station, and that night, at dinner, he told us everything. My mother was at the sink. She didn't turn around. "You left your umbrella there in April," she said. "It's in the hall. I went and got it."
 ? Where was the father really? => At the library. | In the library. | He was at the library.
 ? How long had the mother known? :: since April | since that evening | since October
-? For seven months he said he was {at} the office, but he was {at} the library.
+? For seven months he said he was {at|~in} the office, but he was {at|~in} the library.
 
 ~sound
 use: glottal-t, reductions
@@ -658,12 +658,12 @@ He entered into the room without knocking. => He entered the room without knocki
 Same in both. "Have you been to ... ?" is how both countries start talking about travel: "I've never been to Alaska." Been to, not "been in".
 
 ~say
-She walked {into} the room as if it owed her money. | Ela entrou na sala como se a sala lhe devesse dinheiro.
-By the time we got {to} the beach, the summer had gone {home}. | Quando chegamos à praia, o verão já tinha ido para casa.
-He arrived {at} the party {in} a boat. We live in the mountains. | Ele chegou à festa num barco. Nós moramos nas montanhas.
+She walked {into} the room as if it owed her money. | Ela entrou na sala como se a sala lhe devesse dinheiro. == She {walked into|came into|went into|entered} the room {as if|as though|like} {it|the room} owed her money.
+By the time we got {to} the beach, the summer had gone {home}. | Quando chegamos à praia, o verão já tinha ido para casa. == {When|By the time} we {got to|arrived at|reached} the beach, {summer|the summer} had already gone home.
+He arrived {at} the party {in|on} a boat. We live in the mountains. | Ele chegou à festa num barco. Nós moramos nas montanhas. == He {got to|came to} the party {in|on} a boat. We live in the mountains.
 I've been {to} Paris twice, both times by accident. | Já fui a Paris duas vezes, as duas por acidente.
-Get {out of} the car, take a breath, and get back {into} it. | Saia do carro, respire e entre de novo.
-The money went {to} Panama and never came {home}. | O dinheiro foi para o Panamá e nunca voltou para casa.
+Get {out of} the car, take a breath, and get back {into|in} it. | Saia do carro, respire e entre de novo. == Get out of the car, {breathe|take a breath|take a deep breath}, and get {back in|in again|back into it}.
+The money went {to} Panama and never came {home|~back}. | O dinheiro foi para o Panamá e nunca voltou para casa. == The money went to Panama and never {came back home|returned home|went back home}.
 
 ~words
 knock | verb | to hit a door to say you're there | bater na porta | She didn't {knock}. | K mudo: nok; knock on the door
@@ -722,7 +722,7 @@ You walk into a room and everybody stops talking. Whose room is it?
 ~test
 ? What time did she __ the airport? :: get to | arrive to | get
 ? He ran {into} the house and closed the door. (from outside to inside)
-? [Diga em inglês] Eu cheguei em casa tarde e fui direto para a cama. => I got home late and went straight to bed. | I came home late and went straight to bed. | I arrived home late and went straight to bed.
+? [Diga em inglês] Eu cheguei em casa tarde e fui direto para a cama. => I {got|came|arrived} home late and went {straight|right|directly} to bed.
 ? [Corrija] We arrived to Lima at noon, got in the bus and went to home. => We arrived in Lima at noon, got on the bus and went home. | We got to Lima at noon, got on the bus and went home.
 open: Tell the longest possible way to get from your bed to your kitchen. Get into things, out of things, on and off, and don't arrive until the end.
 
@@ -786,9 +786,9 @@ Americans go on vacation, and the British go on holiday. In America water freeze
 I fell {in} love {at} first sight and {on} purpose. | Eu me apaixonei à primeira vista e de propósito.
 He's {on} a diet, {in} theory. | Ele está de dieta, em teoria.
 She said it {in} English, but she meant it {in} Greek. | Ela disse em inglês, mas quis dizer em grego.
-We were {in} a hurry, so we got lost {at} eighty miles an hour. | A gente estava com pressa, então se perdeu a cento e trinta por hora.
-Don't cry {on} the phone. Cry {in} the shower, like everybody. | Não chore ao telefone. Chore no chuveiro, como todo mundo.
-They paid {in} cash, {in} advance, {in} the dark. That was three clues. | Pagaram em dinheiro, adiantado, no escuro. Eram três pistas.
+We were {in} a hurry, so we got lost {at} eighty miles an hour. | A gente estava com pressa, então se perdeu a cento e trinta por hora. == We were in a hurry, so we got lost at {eighty miles|130 kilometers|a hundred and thirty kilometers} {an|per} hour.
+Don't cry {on} the phone. Cry {in} the shower, like everybody. | Não chore ao telefone. Chore no chuveiro, como todo mundo. == Don't cry on the phone. Cry in the shower, like everybody else.
+They paid {in|~with} cash, {in} advance, {in} the dark. That was three clues. | Pagaram em dinheiro, adiantado, no escuro. Eram três pistas. == They paid {in cash|cash|with cash}, in advance, in the dark. {There were|Those were|That was|That's} three clues.
 
 ~words
 on purpose | phrase | because you wanted to, not by accident | de propósito | He lost {on purpose}. | purpose = propósito; oposto: by accident
@@ -846,7 +846,7 @@ What do you do in the dark, on the phone, at the last minute?
 ~test
 ? Is the movie __ English? :: in | on | at
 ? They're not here. They're {on} vacation until Monday.
-? [Diga em inglês] Ele aprendeu a ler aos quatro anos. => He learned to read at the age of four. | He learned to read at four. | He learned to read when he was four.
+? [Diga em inglês] Ele aprendeu a ler aos quatro anos. => He learned {to read|how to read} {at the age of four|at four|at age four|when he was four|when he was four years old}.
 ? [Corrija] I saw it in the TV: a man of 90 years swimming under the rain by purpose. => I saw it on TV: a 90-year-old man swimming in the rain on purpose. | I saw it on TV: a man of 90 swimming in the rain on purpose.
 open: Sell a perfectly useless object live on TV: at a price, in three colors, in advance, in case, on condition. You have the host's full attention until the object falls in love.
 
@@ -908,11 +908,11 @@ Americans also say "on accident", especially the young ones, and their grandmoth
 
 ~say
 I married him {by} mistake, and I stayed {on} purpose. | Casei com ele por engano, e fiquei de propósito.
-He knows the menu {by} heart and his wife's birthday {by} accident. | Ele sabe o cardápio de cor e o aniversário da mulher por acaso.
+He knows the menu {by} heart and his wife's birthday {by} accident. | Ele sabe o cardápio de cor e o aniversário da mulher por acaso. == He knows the menu by heart and his wife's birthday by chance.
 We won {by} one goal and lost {by} one lawyer. | Ganhamos por um gol e perdemos por um advogado.
-It's a small poem {by} a very large man. | É um poema pequeno de um homem muito grande.
-She writes {by} hand, travels {by} night and sits {by} the door. | Ela escreve à mão, viaja à noite e senta perto da porta.
-Sales rose {by} two percent, and the word "record" appeared {by} lunch. | As vendas subiram dois por cento, e a palavra "recorde" apareceu antes do almoço.
+It's a small poem {by} a very large man. | É um poema pequeno de um homem muito grande. == It's a {small|short|little} poem by a very {large|big} man.
+She writes {by} hand, travels {by|~at} night and sits {by|~near} the door. | Ela escreve à mão, viaja à noite e senta perto da porta. == She writes by hand, travels {at|by} night and sits {near|close to|next to|by} the door.
+Sales rose {by} two percent, and the word "record" appeared {by|~before} lunch. | As vendas subiram dois por cento, e a palavra "recorde" apareceu antes do almoço. == Sales {rose|went up|increased} {two percent|by two percent}, and the word "record" appeared {by|before} lunch.
 
 ~words
 by heart | phrase | so well that you can say it without looking | de cor | He knows his words {by heart}. | learn by heart = decorar
@@ -972,7 +972,7 @@ Tell the story of something good that happened by mistake.
 ~test
 ? Can I pay __ credit card? :: by | in | on
 ? They missed the plane {by} two minutes. (that's the difference)
-? [Diga em inglês] Eu aprendi essa música de cor. => I learned that song by heart. | I learned this song by heart. | I've learned that song by heart.
+? [Diga em inglês] Eu aprendi essa música de cor. => I {learned|have learned} that song by heart. | I {memorized|have memorized} that song.
 ? [Corrija] We went by foot, because the bus was hit for a truck and the fare increased in a dollar. => We went on foot, because the bus was hit by a truck and the fare increased by a dollar.
 open: Invent a painting and its label: by whom, by what mistake, by how much its price has grown, and what's by the window that nobody has noticed.
 
@@ -1016,7 +1016,7 @@ To: damage to, a reaction to, a solution to, an answer to, the key to, an invita
 ? Nobody had an answer __ her question. :: to | of | for || Resposta para = answer to. || an answer to.
 Between two things: a difference between, a connection between. With one: a relationship with, contact with. || Entre dois: between. Com um: with.
 ? There's no connection {between} the two crimes. || São dois. || a connection between.
-? [Diga em inglês] Qual é a solução para esse problema? => What's the solution to this problem? | What's the solution to that problem? || Solução para = solution to. || What's the solution to this problem?
+? [Diga em inglês] Qual é a solução para esse problema? => What's the solution {to|for} this problem? || Solução para = solution to. || What's the solution to this problem?
 
 ~form
 preposition | nouns | example
@@ -1035,12 +1035,12 @@ What's the reason of your visit? => What's the reason for your visit? :: Reason 
 Both countries talk about somebody's attitude to or toward something; toward is more American. But "He has an attitude", with nothing after it, means that he's rude.
 
 ~say
-What's the reason {for} this hat? | Qual é o motivo deste chapéu?
-There's been a sudden rise {in} the number of poets. | Houve um aumento repentino no número de poetas.
+What's the reason {for|~behind} this hat? | Qual é o motivo deste chapéu?
+There's been a sudden rise {in} the number of poets. | Houve um aumento repentino no número de poetas. == {There was|There's been} a sudden {rise|increase} in the number of poets.
 He keeps a photo {of} his ex-wife's lawyer. | Ele guarda uma foto do advogado da ex-mulher.
-I've found the key {to} happiness. It doesn't fit the car. | Achei a chave da felicidade. Não serve no carro.
+I've found the key {to} happiness. It doesn't fit the car. | Achei a chave da felicidade. Não serve no carro. == I found the key to happiness. It doesn't {fit|fit in|work in} the car.
 The damage {to} the piano was small. The damage {to} the pianist wasn't. | O dano ao piano foi pequeno. O dano à pianista, não.
-The report found no connection {between} the bonus and the results. | O relatório não encontrou relação entre o bônus e os resultados.
+The report found no connection {between} the bonus and the results. | O relatório não encontrou relação entre o bônus e os resultados. == The report {found no|didn't find any|didn't find a} {connection|relationship|link} between the bonus and the results.
 
 ~words
 cause | noun | the thing that makes something happen | causa | The {cause} of the damage is asleep. | verb: to cause; because
@@ -1065,7 +1065,7 @@ Maya: Worse than a goat?
 Rafael: There was a ring in it.
 ? Who ate the bottom of the cake? => The goat. | The goat did. | The goat ate it.
 ? What's under the top of the cake now? => A drum. | A drum is. | It's on a drum.
-? What was Célia's solution {to} the problem? (to / of / for)
+? What was Célia's solution {to|~for} the problem? (one preposition)
 
 ~read About the ceiling
 Dear Ms. Hall, Thank you for your letter about the damage to our kitchen ceiling. You ask about the cause of the damage. It was water. The cause of the water was a bath, and the reason for the bath was my husband's back. He'd just turned on the water when the phone rang. It was our daughter. There had been no contact between them for six years, because of a difference of opinion about a man. I won't give you my opinion of the man. My husband stood in the hall in a towel for an hour and forty minutes. I was in the kitchen, with a good view of what was happening. With this letter you'll find a photograph of the ceiling, which is now on the floor, and a list of the things we lost: a clock, two chairs, the rice. You also ask why nothing was done to stop it. There was a solution to the problem, of course. I only had to say something.
@@ -1099,8 +1099,8 @@ Describe a good relationship with a place, an object or an animal. What's the ke
 
 ~test
 ? What was their reaction __ the news? :: to | of | about
-? The advantage {of} living alone is that nobody sees you dance.
-? [Diga em inglês] Houve um aumento no número de turistas. => There was an increase in the number of tourists. | There's been an increase in the number of tourists. | There has been a rise in the number of tourists. | There was a rise in the number of tourists.
+? The advantage {of|~to} living alone is that nobody sees you dance.
+? [Diga em inglês] Houve um aumento no número de turistas. => There {was|has been} {an increase|a rise} in the number of tourists. | The number of tourists {increased|rose|went up|has increased|has risen|has gone up}.
 ? [Corrija] The cause for the damage of the car was a lack in sleep. => The cause of the damage to the car was a lack of sleep.
 open: Present, in the voice of an expert, a report on the rise in a very silly phenomenon: the reasons for it, the public's reaction to it, and your solution.
 
@@ -1145,7 +1145,7 @@ Pleased, delighted, satisfied, disappointed, bored: with. || Satisfeito com, dec
 Tired of. Surprised by. Impressed by. Sorry about something, and sorry for somebody. || Tired of = cansado de. Sorry about = desculpe por (algo). Feel sorry for = ter pena de.
 ? I'm tired {of} eating the same thing every day. || Cansado de. || tired of eating.
 ? I feel sorry __ the goat. :: for | about | of || Ter pena de alguém. || sorry for the goat.
-? [Diga em inglês] Foi gentil da sua parte me ajudar. => It was kind of you to help me. | It was nice of you to help me. | It was very kind of you to help me. || Kind of you, nunca from. || It was kind of you to help me.
+? [Diga em inglês] Foi gentil da sua parte me ajudar. => It was {kind|nice|very kind|very nice|so kind|so nice|good|sweet} of you to help me. || Kind of you, nunca from. || It was kind of you to help me.
 
 ~form
 preposition | adjectives | example
@@ -1164,12 +1164,12 @@ I'm tired with waiting. => I'm tired of waiting. :: Cansado de: of.
 Americans get mad at each other: "Are you mad at me?" They also say angry at. In Britain, mad usually means crazy, so the same question gets a very different answer.
 
 ~say
-It was kind {of} you to catch me. | Foi gentil da sua parte me segurar.
-He's angry {with} his boots and very sweet {to} his feet. | Ele está bravo com as botas e é muito carinhoso com os pés.
+It was kind {of} you to catch me. | Foi gentil da sua parte me segurar. == It was {kind|nice} of you to {catch|hold} me.
+He's angry {with|at} his boots and very sweet {to|~with} his feet. | Ele está bravo com as botas e é muito carinhoso com os pés. == He's {angry|mad} {with|at} his boots and very {sweet|kind|gentle|affectionate} {to|with} his feet.
 I'm excited {about} the trip and nervous {about} the lunch. | Estou empolgado com a viagem e nervoso com o almoço.
-We were surprised {by} the snow. It was in the living room. | Ficamos surpresos com a neve. Ela estava na sala.
-I'm sorry {about} the piano, and I feel sorry {for} whoever finds it. | Desculpe pelo piano, e tenho pena de quem o encontrar.
-Investors were pleased {with} the results and worried {about} how pleased they were. | Os investidores ficaram satisfeitos com os resultados e preocupados com o tamanho dessa satisfação.
+We were surprised {by|at} the snow. It was in the living room. | Ficamos surpresos com a neve. Ela estava na sala.
+I'm sorry {about|~for} the piano, and I feel sorry {for} whoever finds it. | Desculpe pelo piano, e tenho pena de quem o encontrar. == {Sorry|I'm sorry} {about|for} the piano, and I feel sorry for {whoever|the person who|anyone who} finds it.
+Investors were pleased {with} the results and worried {about} how pleased they were. | Os investidores ficaram satisfeitos com os resultados e preocupados com o tamanho dessa satisfação. == {The investors|Investors} were {pleased|satisfied|happy} with the results and worried about {how pleased they were|how satisfied they were|how happy they were|the size of that satisfaction}.
 
 ~words
 furious | adjective | extremely angry | furioso | The bride isn't {furious}. She's driving. | FYUR-ee-us; fury
@@ -1195,7 +1195,7 @@ Jim: That's nice of you, Walt.
 Walt: Now stop being nervous about it, and let me fix that tie.
 ? What is Jim going to use as a ring? => A nut. | The nut. | A nut from chair nine. | The nut from chair nine.
 ? Why is the nut a good idea? :: It comes from the place where she said yes. | It's made of gold. | It belonged to Walt.
-? Jim's furious {with} Rafael and worried {about} the wind.
+? Jim's furious {with|~at} Rafael and worried {about} the wind.
 
 ~read Notes on two doors
 "It was very kind of you to wake us at five. Number 4."
@@ -1427,12 +1427,12 @@ Look me when I'm talking to you. => Look at me when I'm talking to you. :: Look 
 Americans write somebody: "Write me when you get there." The British write to somebody: "Write to me." Everybody texts somebody, with nothing in between.
 
 ~say
-He talks {to} his plants, and they look {at} each other. | Ele fala com as plantas, e elas se entreolham.
+He talks {to|~with} his plants, and they look {at} each other. | Ele fala com as plantas, e elas se entreolham.
 She smiled {at} me, so I looked behind me. | Ela sorriu para mim, então olhei para trás.
 Throw it {to} me, not {at} me. I'm your lawyer. | Jogue para mim, não em mim. Sou seu advogado.
-Would you mind pointing that {at} somebody else? | Você se importaria de apontar isso para outra pessoa?
+Would you mind pointing that {at} somebody else? | Você se importaria de apontar isso para outra pessoa? == Would you mind pointing that at another person?
 Nobody explained {to} the goat that it was a hat. | Ninguém explicou para o bode que era um chapéu.
-Nobody listened {to} the economist until they were shouting {at} him. | Ninguém deu ouvidos ao economista até estarem gritando com ele.
+Nobody listened {to} the economist until they were shouting {at} him. | Ninguém deu ouvidos ao economista até estarem gritando com ele. == Nobody listened to the economist until {they were|people were} {shouting|yelling} at him.
 
 ~words
 bouquet | noun | flowers held together, for example at a wedding | buquê | The {bouquet} landed on her head. | bo-KAY; T mudo
@@ -1555,11 +1555,11 @@ Many Americans say "I could care less", and they mean that they couldn't. The Br
 
 ~say
 I'm looking {for} a husband. He was here a minute ago. | Estou procurando um marido. Ele estava aqui há um minuto.
-She asked {for} the truth and a small salad. | Ela pediu a verdade e uma saladinha.
-We talked {about} everything except the crocodile. | Falamos de tudo, menos do crocodilo.
-He left home {for} the moon and got as far as the station. | Ele saiu de casa rumo à lua e chegou até a estação.
-Somebody should look {after} the person who looks {after} everybody. | Alguém deveria cuidar de quem cuida de todo mundo.
-They waited {for} the perfect moment, and they paid {for} it. | Eles esperaram o momento perfeito, e pagaram caro por ele.
+She asked {for} the truth and a small salad. | Ela pediu a verdade e uma saladinha. == She {asked for|ordered} the truth and a {small|little} salad.
+We talked {about} everything except the crocodile. | Falamos de tudo, menos do crocodilo. == We talked about everything {but|except for} the crocodile.
+He left home {for} the moon and got as far as the station. | Ele saiu de casa rumo à lua e chegou até a estação. == He left home for the moon and {got to|made it to|made it as far as} the station.
+Somebody should look {after} the person who looks {after} everybody. | Alguém deveria cuidar de quem cuida de todo mundo. == Somebody should {take care of|look after} {whoever takes care of|whoever looks after|the person who takes care of|those who take care of|those who look after} everybody.
+They waited {for} the perfect moment, and they paid {for} it. | Eles esperaram o momento perfeito, e pagaram caro por ele. == They waited for the perfect moment, and {they paid|paid} {dearly for it|a lot for it|a high price for it}.
 
 ~words
 intern | noun | a person who works for a short time to learn a job | estagiário | We need two {interns}. | IN-turn
@@ -1683,12 +1683,12 @@ This place remembers me my childhood. => This place reminds me of my childhood. 
 Same in both. "I've heard so much about you" is the most polite sentence at an American door. The answer is "All good things, I hope."
 
 ~say
-I dreamed {about} you, and you were late there, too. | Sonhei com você, e lá também você estava atrasado.
-You remind me {of} somebody I've never met. | Você me lembra alguém que eu nunca conheci.
-I've heard {of} love, but I've never heard {from} it. | Já ouvi falar do amor, mas nunca tive notícias dele.
+I dreamed {about|~of} you, and you were late there, too. | Sonhei com você, e lá também você estava atrasado. == I {dreamed about|dreamed of|dreamt about|had a dream about} you, and you were late there, too.
+You remind me {of} somebody I've never met. | Você me lembra alguém que eu nunca conheci. == You remind me of somebody I never met.
+I've heard {of|~about} love, but I've never heard {from} it. | Já ouvi falar do amor, mas nunca tive notícias dele.
 She complained {to} the sea {about} the noise. | Ela reclamou com o mar do barulho.
-I'm thinking {of} a number. No, smaller. | Estou pensando num número. Não, menor.
-Nobody warned them {about} the crash, except everybody. | Ninguém os avisou do crash, exceto todo mundo.
+I'm thinking {of|~about} a number. No, smaller. | Estou pensando num número. Não, menor.
+Nobody warned them {about|of} the crash, except everybody. | Ninguém os avisou do crash, exceto todo mundo.
 
 ~words
 opportunity | noun | a chance to do something good | oportunidade | It's a great {opportunity}. | op-er-TOO-ni-tee
@@ -1747,7 +1747,7 @@ What do you think about when you can't sleep? What's the last thing you thought 
 ~test
 ? I've never heard __ that island. Does it exist? :: of | from | about it
 ? Remind me {to} buy bread, will you?
-? [Diga em inglês] Sonhei com você ontem à noite. => I dreamed about you last night. | Last night I dreamed about you. | I dreamt about you last night. | I had a dream about you last night.
+? [Diga em inglês] Sonhei com você ontem à noite. => I {dreamed about|dreamed of|dreamt about|dreamt of|had a dream about} you last night.
 ? [Corrija] He complained with his boss of the noise, and she remembered him that he was the noise. => He complained to his boss about the noise, and she reminded him that he was the noise.
 open: Call somebody you haven't heard from for ten years. What did you dream about them? What reminded you of them? Say all of that before you tell them who you are.
 
@@ -1789,7 +1789,7 @@ From: suffer from, protect somebody from. || Sofrer de, proteger de.
 ? The wall protects the village __ the wind. :: from | of | to || Proteger de. || protects the village from.
 On: depend on, rely on, live on, congratulate somebody on. || Depender de, contar com, viver de, parabenizar por: on.
 ? It depends __ the weather. :: on | of | from || Depender de = depend on. || It depends on the weather.
-? They congratulated her {on} her speech. || Parabenizar por = congratulate on. || congratulated her on.
+? They congratulated her {on|~for} her speech. || Parabenizar por = congratulate on. || congratulated her on.
 ? [Diga em inglês] Obrigado por me esperar. => Thank you for waiting for me. | Thanks for waiting for me. || Obrigado por = thank you for + -ing. || Thank you for waiting for me.
 
 ~form
@@ -1809,11 +1809,11 @@ Who paid the dinner? => Who paid for dinner? | Who paid for the dinner? :: Pagar
 "Dinner's on me" is American and British for "I'm paying". And if the waiter says "It's on the house", smile: nobody's paying.
 
 ~say
-I forgive you {for} everything except the hat. | Eu te perdoo por tudo, menos pelo chapéu.
-He lived {on} coffee and suffered {from} politeness. | Ele vivia de café e sofria de educação.
-The committee consists {of} people who don't approve {of} committees. | O comitê é formado por pessoas que não aprovam comitês.
-An umbrella protects you {from} rain and {from} conversation. | Um guarda-chuva protege da chuva e da conversa.
-They congratulated me {on} the baby. It was a pumpkin. | Me deram os parabéns pelo bebê. Era uma abóbora.
+I forgive you {for} everything except the hat. | Eu te perdoo por tudo, menos pelo chapéu. == I forgive you for everything {but|except for} the hat.
+He lived {on|~off} coffee and suffered {from} politeness. | Ele vivia de café e sofria de educação.
+The committee consists {of} people who don't approve {of} committees. | O comitê é formado por pessoas que não aprovam comitês. == The committee {is made up of|is composed of|is formed by|consists of} people who don't approve of committees.
+An umbrella protects you {from|~against} rain and {from|~against} conversation. | Um guarda-chuva protege da chuva e da conversa. == An umbrella protects {you|us} from {the rain|rain} and {from conversation|conversation}.
+They congratulated me {on|~for} the baby. It was a pumpkin. | Me deram os parabéns pelo bebê. Era uma abóbora.
 Everything depends {on} trust, and nobody pays {for} it in advance. | Tudo depende de confiança, e ninguém paga por ela adiantado.
 
 ~words
@@ -1838,7 +1838,7 @@ Rafael: She's thanked me for the nut.
 Judge: Then I congratulate you on your defense. Now pass me a piece of the evidence.
 ? What does Rafael blame the goat for? => The bottom of the cake. | Eating the bottom of the cake. | The bottom. | For the bottom of the cake. | Eating the bottom half.
 ? What is "the evidence"? => The cake. | A piece of cake. | The cake is.
-? The judge congratulated him {on} his defense.
+? The judge congratulated him {on|~for} his defense.
 
 ~read The saint
 When it didn't rain, we blamed the saint. We'd paid for his gold and his new nose, and we depended on him. So in dry years he was carried out of the church and put in the middle of the field without his hat, so that he'd suffer from the sun as we did. The priest didn't approve of it. The saint said nothing. That summer he'd been out there for forty days. The river consisted of stones. We apologized to him for the hat; we didn't give it back. Now, old Marta suffered from nothing but kindness. One night she took her umbrella and walked out to the field, and she opened it, and tied it to his hand, to protect him from the morning. At dawn we found him. The whole village accused her of helping him. The mayor was still shouting when something fell on his hat, and then on mine. That was in 1911. We still can't agree on who to thank for it.
@@ -1874,7 +1874,7 @@ What do people blame you for that you're secretly proud of?
 ? Our team consists __ four people and a plant. :: of | in | from
 ? I'd like to apologize {for} being late.
 ? [Diga em inglês] Depende de você. => It depends on you. | That depends on you. | It's up to you.
-? [Corrija] They thanked me of coming, accused my brother for lying and said that all depends from us. => They thanked me for coming, accused my brother of lying and said that it all depends on us. | They thanked me for coming, accused my brother of lying and said that everything depends on us.
+? [Corrija] They thanked me of coming, accused my brother for lying and said that all depends from us. => They thanked me for coming, accused my brother of lying and said that {it all|everything} depends on us.
 open: Hold a small trial for something that happened in your home this month. Accuse, defend, blame and forgive. The verdict depends on a witness nobody expected.
 
 ~covers

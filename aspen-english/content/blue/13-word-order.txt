@@ -34,11 +34,11 @@ He went last week to Chicago. => He went to Chicago last week. | Last week he we
 Same in both. American newspapers love to open with the time: "On Tuesday, the governor said ..." When you read the news, look for the verb and its object. They'll be sitting together.
 
 ~say
-I like your brother {very much}, in small amounts. | Gosto muito do seu irmão, em pequenas quantidades.
-She read the letter {twice} and ate it. | Ela leu a carta duas vezes e a comeu.
-We buried the treasure {in the yard} {last spring}, and then we moved. | Enterramos o tesouro no quintal na primavera passada, e depois nos mudamos.
-He's been {at the dentist's} {since Thursday}. | Ele está no dentista desde quinta-feira.
-I put my glasses {somewhere safe} {yesterday}. | Ontem guardei meus óculos num lugar seguro.
+I like your brother {very much|a lot}, in small amounts. | Gosto muito do seu irmão, em pequenas quantidades. == I {like your brother very much|like your brother a lot|really like your brother}, in small {amounts|doses|quantities}.
+She read the letter {twice|two times} and ate it. | Ela leu a carta duas vezes e a comeu.
+We buried the treasure {in the yard|in the backyard|in our yard} {last spring}, and then we moved. | Enterramos o tesouro no quintal na primavera passada, e depois nos mudamos.
+He's been {at the dentist's|at the dentist} {since Thursday}. | Ele está no dentista desde quinta-feira.
+I put my glasses {somewhere safe|in a safe place} {yesterday}. | Ontem guardei meus óculos num lugar seguro.
 They lost three billion dollars {in London} {before lunch}. | Perderam três bilhões de dólares em Londres antes do almoço.
 
 ~words
@@ -157,12 +157,12 @@ I won't probably go. => I probably won't go. | I'm probably not going to go. :: 
 Americans sometimes move the adverb forward to make it stronger: "I never have liked him." "You never can tell." Learn the neutral order first, and then break it on purpose.
 
 ~say
-He {never} apologizes, but he {sometimes} cooks. | Ele nunca pede desculpas, mas às vezes cozinha.
-We {all} knew, and we {all} looked at the ceiling. | Todos nós sabíamos, e todos nós olhamos para o teto.
+He {never} apologizes, but he {sometimes} cooks. | Ele nunca pede desculpas, mas às vezes cozinha. == He never {apologizes|says sorry}, but {he sometimes cooks|sometimes he cooks|sometimes cooks|he cooks sometimes}.
+We {all} knew, and we {all} looked at the ceiling. | Todos nós sabíamos, e todos nós olhamos para o teto. == {We all|All of us} knew, and {we all|all of us} looked at the ceiling.
 She {probably} won't notice the horse. | Ela provavelmente não vai notar o cavalo.
-They {both} said no, and they {both} came. | Os dois disseram que não, e os dois vieram.
-I've {always} been a little afraid of Tuesdays. | Sempre tive um pouco de medo das terças-feiras.
-The market is {usually} right, and it's {never} sorry. | O mercado costuma ter razão, e nunca se arrepende.
+They {both} said no, and they {both} came. | Os dois disseram que não, e os dois vieram. == {They both|Both of them|Both} said no, and {they both|both of them|both} came.
+I've {always} been a little afraid of Tuesdays. | Sempre tive um pouco de medo das terças-feiras. == {I've always been|I was always} {a little|a bit|a little bit} {afraid|scared} of Tuesdays.
+The market is {usually|generally|~often} right, and it's {never} sorry. | O mercado costuma ter razão, e nunca se arrepende. == The market is usually right, and it never {regrets it|regrets anything|has regrets|feels sorry}.
 
 ~words
 nod | verb | to move your head up and down to say yes | fazer que sim com a cabeça | The goat {nodded}. | shake your head = fazer que não
@@ -283,11 +283,11 @@ In America "anymore" is one word. And with yet and already, Americans often use 
 
 ~say
 Are you {still} awake, or are you {already} dreaming? | Você ainda está acordado ou já está sonhando?
-The king isn't angry {anymore}. Now he's cooking. | O rei não está mais bravo. Agora está cozinhando.
-I {still} haven't opened your letter. I'm enjoying the envelope. | Ainda não abri a sua carta. Estou curtindo o envelope.
+The king isn't angry {anymore}. Now he's cooking. | O rei não está mais bravo. Agora está cozinhando. == The king {isn't mad anymore|is no longer angry|is no longer mad}. Now he's cooking.
+I {still} haven't opened your letter. I'm enjoying the envelope. | Ainda não abri a sua carta. Estou curtindo o envelope. == I haven't opened your letter yet. I'm enjoying the envelope.
 Don't open the box {yet}. It's {still} moving. | Não abra a caixa ainda. Ela ainda está se mexendo.
-It's only nine, and you've {already} eaten tomorrow's lunch. | São só nove horas, e você já comeu o almoço de amanhã.
-The company doesn't make anything {anymore}, and it's {still} growing. | A empresa não produz mais nada e continua crescendo.
+It's only nine, and you've {already} eaten tomorrow's lunch. | São só nove horas, e você já comeu o almoço de amanhã. == It's only {nine|nine o'clock}, and you {have already eaten|already ate} tomorrow's lunch.
+The company doesn't make anything {anymore}, and it's {still} growing. | A empresa não produz mais nada e continua crescendo. == The company {doesn't make anything anymore|doesn't produce anything anymore|no longer makes anything|no longer produces anything}, and {it's still growing|it keeps growing|it continues to grow|keeps growing|continues to grow|is still growing}.
 
 ~words
 anymore | adverb | not now, but before | (não) mais | He doesn't drive {anymore}. | em negativas e perguntas
@@ -346,7 +346,7 @@ What have you already done that you thought you'd never do? What haven't you don
 ~test
 ? It's only October, and they're __ selling Christmas trees. :: already | yet | anymore
 ? Is your grandmother {still} working? At ninety? (it goes on)
-? [Diga em inglês] Eu ainda não decidi. => I haven't decided yet. | I still haven't decided.
+? [Diga em inglês] Eu ainda não decidi. => I haven't {decided|made up my mind} yet. | I still haven't {decided|made up my mind}.
 ? [Corrija] He don't live here more, but his dog is yet in the yard. => He doesn't live here anymore, but his dog is still in the yard. | He no longer lives here, but his dog is still in the yard.
 open: A sailor is found on an island after thirty years. Tell him what still exists, what doesn't anymore, what has already been forgotten, and what people haven't learned yet.
 
@@ -382,7 +382,7 @@ Even means: this is surprising, you didn't expect it to go so far. "Even the goa
 With a verb, it goes in the middle. Not even = less than the minimum: "He can't even boil water." || Not even = nem, nem sequer. No meio da frase.
 ? She just left. She didn't {even} say goodbye. (less than the minimum) || Nem isso. || She didn't even say goodbye.
 Even + a comparative = more of the same: "Yesterday was cold. Today's even colder." || Even + comparativo = ainda mais.
-? I got up early, but my neighbor got up {even} earlier. || Mais cedo ainda. || even earlier.
+? I got up early, but my neighbor got up {even|~much|~a lot|~far|~a bit|~a little} earlier. || Mais cedo ainda. || even earlier.
 Even though + a fact: "Even though it was true, nobody believed it." Never even alone. || Even though = embora (é fato). Nunca só "even".
 ? __ he can't swim, he works on a boat. :: Even though | Even | Even if he || É um fato. || Even though he can't swim.
 Even if + something that may or may not happen: "I'll go even if it rains." || Even if = mesmo que (talvez aconteça).
@@ -406,12 +406,12 @@ The second book is more even boring. => The second book is even more boring. :: 
 Americans use even to make a question stronger: "How is that even possible?" "What does that even mean?" "Do you even ski?" It's informal and a little rude, so smile.
 
 ~say
-{Even} my shadow went home early. | Até a minha sombra foi para casa mais cedo.
-He can't {even} whistle, and he's leading the orchestra. | Ele não sabe nem assobiar, e está regendo a orquestra.
+{Even} my shadow went home early. | Até a minha sombra foi para casa mais cedo. == Even my shadow went home {earlier|early}.
+He can't {even} whistle, and he's leading the orchestra. | Ele não sabe nem assobiar, e está regendo a orquestra. == He {can't even|doesn't even know how to} whistle, and he's {conducting|leading} the orchestra.
 It was late, and then it got {even} later. | Era tarde, e aí ficou mais tarde ainda.
 I'd love you {even if} you were right. | Eu te amaria mesmo que você tivesse razão.
-She forgave him {even though} he was standing on her dress. | Ela o perdoou, embora ele estivesse pisando no vestido dela.
-{Even} the best model can't tell you when. | Nem o melhor modelo consegue dizer quando.
+She forgave him {even though|~although|~though} he was standing on her dress. | Ela o perdoou, embora ele estivesse pisando no vestido dela. == She forgave him, {even though|although|though} he was {standing|stepping} on her dress.
+{Even} the best model can't tell you when. | Nem o melhor modelo consegue dizer quando. == {Not even the best model can|Even the best model can't} {tell you|say} when.
 
 ~words
 tear | noun | a drop of water from the eye | lágrima | There was a {tear} on the page. | rima com ear; to tear (rasgar) rima com air
@@ -470,8 +470,8 @@ Tell a story in which everybody changes, even the furniture.
 
 ~test
 ? I'm going to finish this __ it takes all night. :: even if | even | even though
-? The first one was bad, and the second was {even} worse.
-? [Diga em inglês] Ela foi trabalhar mesmo estando doente. => She went to work even though she was sick. | Even though she was sick, she went to work. | She went to work although she was sick. | Although she was sick, she went to work.
+? The first one was bad, and the second was {even|~much|~a lot|~far} worse.
+? [Diga em inglês] Ela foi trabalhar mesmo estando doente. => She went to work {even though|although|though} she was sick. | {Even though|Although|Though} she was sick, she went to work. | She went to work {despite|in spite of} being sick. | {Despite|In spite of} being sick, she went to work.
 ? [Corrija] Even I called him three times, he didn't answered me even. => Even though I called him three times, he didn't even answer me. | Even though I called him three times, he didn't even answer.
 open: Write the shortest speech that could make a whole town cry, even the goat. Then say it aloud, twice, more slowly the second time.
 

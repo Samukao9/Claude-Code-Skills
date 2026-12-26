@@ -33,12 +33,12 @@ I know a girl which speaks five languages. => I know a girl who speaks five lang
 "The guy that called" is normal American speech. In writing, who for people. American editors also prefer "that" to "which" when there are no commas.
 
 ~say
-A friend is someone {who knows} the code to your door and knocks. | Amigo é quem sabe a senha da sua porta e bate.
-I don't trust clocks {that agree}. | Não confio em relógios que concordam.
-The people {who left} early missed the explosion. | As pessoas que saíram cedo perderam a explosão.
-It's a book about a man {who eats} a library. | É um livro sobre um homem que come uma biblioteca.
-{What} hurts isn't the fall. It's the audience. | O que dói não é a queda. É a plateia.
-A bubble is a party {that ends} when somebody asks who's paying. | Uma bolha é uma festa que acaba quando alguém pergunta quem está pagando.
+A friend is someone {who knows|that knows} the code to your door and knocks. | Amigo é quem sabe a senha da sua porta e bate.
+I don't trust clocks {that agree|which agree}. | Não confio em relógios que concordam.
+The people {who left|that left} early missed the explosion. | As pessoas que saíram cedo perderam a explosão.
+It's a book about a man {who eats|that eats} a library. | É um livro sobre um homem que come uma biblioteca.
+{What} hurts isn't the fall. It's the audience. | O que dói não é a queda. É a plateia. == It isn't the fall that hurts. It's the audience.
+A bubble is a party {that ends|which ends} when somebody asks who's paying. | Uma bolha é uma festa que acaba quando alguém pergunta quem está pagando.
 
 ~words
 trail | noun | a path in the woods or down a ski hill | trilha, pista | There's a {trail} behind the trees. | sinônimo de path; trail map
@@ -95,7 +95,7 @@ What happens to people who never change their minds? And to those who always do?
 
 ~test
 ? A widow is a woman __ husband is dead. :: whose | who | that
-? The dog {that|which} bit me was very small, and very sorry. (thing or animal)
+? The dog {that|which|~who} bit me was very small, and very sorry. (thing or animal)
 ? [Diga em inglês] A chave que abre esta porta sumiu. => The key that opens this door is gone. | The key that opens this door has disappeared. | The key which opens this door is gone. | The key that opens this door is missing. | The key that opens this door disappeared.
 ? [Corrija] I have a neighbor which he plays the drums, and that he plays is terrible. => I have a neighbor who plays the drums, and what he plays is terrible. | I have a neighbor that plays the drums, and what he plays is terrible.
 open: You find a path that isn't on any map. Who made it? Give three theories, each about a person who had a different reason.
@@ -151,12 +151,12 @@ The people which I work with are funny. => The people I work with are funny. | T
 Both drop it in speech: "the guy I told you about". In American business writing, keep that when the sentence is long: it helps tired readers.
 
 ~say
-The bridge {we crossed} isn't there anymore. | A ponte que atravessamos não está mais lá.
-Everything {I touch} turns into soup. | Tudo o que eu toco vira sopa.
-Is that the hat {you were born in}? | Esse é o chapéu em que você nasceu?
-The only song {he knows} is the one {we hate}. | A única música que ele sabe é a que a gente odeia.
-Everybody {you meet} is fighting a printer {you can't see}. | Todo mundo que você encontra está brigando com uma impressora que você não vê.
-The risk {you don't see} is the one {you've already taken}. | O risco que você não vê é o que você já correu.
+The bridge {we crossed|that we crossed} isn't there anymore. | A ponte que atravessamos não está mais lá.
+Everything {I touch|that I touch} turns into soup. | Tudo o que eu toco vira sopa. == Everything I touch {becomes|turns to} soup.
+Is that the hat {you were born in|that you were born in|~in which you were born}? | Esse é o chapéu em que você nasceu?
+The only song {he knows|that he knows} is the one {we hate|that we hate}. | A única música que ele sabe é a que a gente odeia.
+Everybody {you meet|that you meet} is fighting a printer {you can't see|that you can't see|you don't see}. | Todo mundo que você encontra está brigando com uma impressora que você não vê. == Everybody you meet is fighting {a printer|with a printer} you {can't|don't} see.
+The risk {you don't see|that you don't see|you can't see} is the one {you've already taken|that you've already taken|you already took}. | O risco que você não vê é o que você já correu.
 
 ~words
 mosquito | noun | a small insect that bites | mosquito, pernilongo | I killed the {mosquito} that bit me. | mus-KEE-to
@@ -274,10 +274,10 @@ The reason because I'm late is the snow. => The reason I'm late is the snow. | T
 Whom is fading everywhere. In America it survives in letters, in law and in the mouths of people who want you to know that they know.
 
 ~say
-She married a man {whose} boat was bigger than his house. | Ela se casou com um homem cujo barco era maior que a casa.
-This is the town {where} nothing happened, twice. | Esta é a cidade onde nada aconteceu, duas vezes.
-{The day we met}, we were both looking for somebody else. | No dia em que nos conhecemos, nós dois estávamos procurando outra pessoa.
-{The reason} he's late is asleep upstairs. | O motivo do atraso dele está dormindo lá em cima.
+She married a man {whose} boat was bigger than his house. | Ela se casou com um homem cujo barco era maior que a casa. == She {married|got married to} a man whose boat was {bigger|larger} than his house.
+This is the town {where|~in which} nothing happened, twice. | Esta é a cidade onde nada aconteceu, duas vezes.
+{The day we met|The day that we met|On the day we met|The day when we met}, we were both looking for somebody else. | No dia em que nos conhecemos, nós dois estávamos procurando outra pessoa.
+{The reason} he's late is asleep upstairs. | O motivo do atraso dele está dormindo lá em cima. == The reason {he's late|for his delay} is {asleep|sleeping} upstairs.
 To {whom} it may concern: it doesn't. | A quem possa interessar: não interessa.
 Trust a fund {whose} manager eats what he cooks. | Confie num fundo cujo gestor come o que cozinha.
 
@@ -393,12 +393,12 @@ We stopped in Paris, that we bought socks. => We stopped in Paris, where we boug
 Same in both. Extra clauses are more common in writing. In conversation Americans simply start again: "Joan? She was a bookkeeper? She loved numbers."
 
 ~say
-My uncle, {who} has never been wrong, is lost. | Meu tio, que nunca errou, está perdido.
-The cake, {which} was meant for the wedding, met the dog. | O bolo, que era para o casamento, encontrou o cachorro.
-This soup, {which} I made myself, has a story and a key in it. | Esta sopa, que eu mesmo fiz, tem uma história e uma chave dentro.
+My uncle, {who} has never been wrong, is lost. | Meu tio, que nunca errou, está perdido. == My uncle, who has never made a mistake, is lost.
+The cake, {which} was meant for the wedding, met the dog. | O bolo, que era para o casamento, encontrou o cachorro. == The cake, which was for the wedding, met the dog.
+This soup, {which} I made myself, has a story and a key in it. | Esta sopa, que eu mesmo fiz, tem uma história e uma chave dentro. == This soup, which I made myself, has a story and a key inside.
 Dr. Webb, {whose} patients love him, is afraid of blood. | O dr. Webb, cujos pacientes o adoram, tem medo de sangue.
-We moved to the coast, {where} we argue with a better view. | Nós nos mudamos para o litoral, onde brigamos com uma vista melhor.
-The euro, {which} was going to unite us, gave us something to argue about. | O euro, que ia nos unir, nos deu assunto para brigar.
+We moved to the coast, {where} we argue with a better view. | Nós nos mudamos para o litoral, onde brigamos com uma vista melhor. == We moved to the coast, where we fight with a better view.
+The euro, {which} was going to unite us, gave us something to argue about. | O euro, que ia nos unir, nos deu assunto para brigar. == The euro, which was going to {unite us|bring us together}, gave us something to {argue|fight} about.
 
 ~words
 comma | noun | the mark , in writing | vírgula | One {comma} cost them a million dollars. | dois pontos: colon; ponto e vírgula: semicolon
@@ -456,7 +456,7 @@ Meanwhile, what would they put between yours?
 ~test
 ? Our teacher, __ is from Texas, says "y'all". :: who | that | which
 ? The hotel, {which} was built in 1890, has one elevator and two ghosts.
-? [Diga em inglês] O Walt, que tem 68 anos, nunca esquiou. => Walt, who is 68, has never skied. | Walt, who is sixty-eight, has never skied. | Walt, who is 68 years old, has never skied. | Walt, who is sixty-eight years old, has never skied.
+? [Diga em inglês] O Walt, que tem 68 anos, nunca esquiou. => Walt, who is {68|68 years old}, {has never skied|never skied|has never been skiing|has never gone skiing}.
 ? [Corrija] My father, that he is a cook, was born in Rio, that is a beautiful city. => My father, who is a cook, was born in Rio, which is a beautiful city.
 open: Write the back cover of a novel in four sentences. Everything the publisher wants to hide should be between commas.
 
@@ -493,7 +493,7 @@ A comma + which can comment on the whole sentence: "It rained, which was good fo
 ? He apologized, __ surprised everybody. :: which | what | that || "O que surpreendeu": which. || which surprised everybody.
 Formal: preposition + whom or which. In conversation, the preposition goes to the end. || Formal: the company for which she works. Falado: the company she works for.
 ? The person to {whom} you wrote no longer works here. (formal) || To + whom. || to whom you wrote.
-? [Diga em inglês] Ninguém ligou, o que foi estranho. => Nobody called, which was strange. | No one called, which was strange. | Nobody called, which was weird. | No one called, which was weird. || , which... || Nobody called, which was strange.
+? [Diga em inglês] Ninguém ligou, o que foi estranho. => Nobody called, which was {strange|weird|odd}. || , which... || Nobody called, which was strange.
 
 ~form
 idea | example
@@ -511,11 +511,11 @@ The woman with who I spoke was polite. => The woman with whom I spoke was polite
 "Most of whom" is written English on both sides of the ocean. The "which" that comments on everything is spoken English, too: "Which is fine." Americans even start sentences with it.
 
 ~say
-We invited forty people, {none of whom} were hungry. | Convidamos quarenta pessoas, nenhuma das quais estava com fome.
-He gave me three reasons, {two of which} were the same. | Ele me deu três motivos, dois dos quais eram iguais.
+We invited forty people, {none of whom} were hungry. | Convidamos quarenta pessoas, nenhuma das quais estava com fome. == We invited forty people, none of whom was hungry.
+He gave me three reasons, {two of which} were the same. | Ele me deu três motivos, dois dos quais eram iguais. == He gave me three reasons, two of which were {identical|equal|alike}.
 It snowed in July, {which} the cows took personally. | Nevou em julho, o que as vacas levaram para o lado pessoal.
-I have six umbrellas, {all of which} are at your house. | Tenho seis guarda-chuvas, todos na sua casa.
-She laughed, {which} is how it started. | Ela riu, e foi assim que começou.
+I have six umbrellas, {all of which} are at your house. | Tenho seis guarda-chuvas, todos na sua casa. == I have six umbrellas, {all|all of them} at your {house|place}.
+She laughed, {which} is how it started. | Ela riu, e foi assim que começou. == She laughed, and that's how it {started|began}.
 The fund had forty managers, {most of whom} had never lost money, {which} should have worried someone. | O fundo tinha quarenta gestores, a maioria dos quais nunca tinha perdido dinheiro, o que deveria ter preocupado alguém.
 
 ~words
@@ -577,7 +577,7 @@ Tell a story in which every sentence ends with a comment: which was strange, whi
 ? He has two daughters, both of __ live in Denver. :: whom | them | who
 ? She got the job, {which} was no surprise. (comment on the whole idea)
 ? [Diga em inglês] Ela tem dez relógios, nenhum dos quais funciona. => She has ten clocks, none of which works. | She has ten clocks, none of which work. | She has ten watches, none of which works. | She has ten watches, none of which work.
-? [Corrija] We had fifty guests, most of them didn't know us, what was a relief. => We had fifty guests, most of whom didn't know us, which was a relief.
+? [Corrija] We had fifty guests, most of them didn't know us, what was a relief. => We had fifty guests, {most of whom|and most of them} didn't know us, which was a relief.
 open: Describe a collection (keys, letters, enemies) in seven sentences. Count, divide, comment. In the last one, tell us which piece is missing.
 
 ~covers
@@ -632,12 +632,12 @@ The woman injuring in the race is better. => The woman injured in the race is be
 Same in both. These short forms live in American headlines: "Man bitten by goat sues goat."
 
 ~say
-The man {sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal.
-A letter {sent} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência.
-There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa.
+The man {sitting|seated|~who is sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal. == The man sitting beside me is eating my newspaper.
+A letter {sent|mailed} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência. == A letter sent in 1971 arrived this morning, {looking good|in good shape|in good condition}.
+There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup.
 The woman {painted} on the ceiling is laughing at us. | A mulher pintada no teto está rindo de nós.
-There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele.
-Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins.
+There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it.
+Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins. == Money borrowed in good times is {paid back|repaid|returned} by people {living|who live} in bad {ones|times}.
 
 ~words
 bury | verb | to put something under the ground | enterrar | They {buried} it under the sign. | som de BERRY! burial = enterro
@@ -697,7 +697,7 @@ If there were a box buried with your name on it, what would be written on the li
 ~test
 ? Do you know the people __ next door? :: living | lived | live
 ? Most of the food {served} in that restaurant is frozen. (serve)
-? [Diga em inglês] A mulher deitada no chão está rindo. => The woman lying on the floor is laughing.
+? [Diga em inglês] A mulher deitada no chão está rindo. => The woman {lying|who is lying} {on the floor|on the ground} is laughing.
 ? [Corrija] There's a car park in front of the house painting green, and two children sat on it. => There's a car parked in front of the house painted green, and two children sitting on it. | There's a car parked in front of the house painted green and two children sitting on it. | There's a car parked in front of the green house, and two children sitting on it.
 open: A box opened after a hundred years. List what's in it: things wrapped, folded, broken, signed; somebody smiling in a photograph. Then say who buried it, and for whom.
 

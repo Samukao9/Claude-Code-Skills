@@ -34,10 +34,10 @@ They can take care of theirselves. => They can take care of themselves. :: Thems
 Same in both. In offices you'll hear "Please contact Dev or myself." It sounds formal, but "Dev or me" is better English.
 
 ~say
-I taught {myself} the piano, and the piano taught {itself} patience. | Aprendi piano sozinho, e o piano aprendeu a ter paciência.
+I taught {myself} the piano, and the piano taught {itself} patience. | Aprendi piano sozinho, e o piano aprendeu a ter paciência. == {I taught myself|I learned} {the piano|piano|to play the piano}{ by myself| on my own|}, and the piano learned {patience|to be patient|to have patience}.
 Talk to {yourself}, but don't interrupt. | Fale sozinho, mas não interrompa.
-They looked at {each other}, and then at {themselves} in the window. | Eles se olharam, e depois se viram no vidro da janela.
-The cake {itself} was fine. The candles exploded. | O bolo em si estava bom. As velas explodiram.
+They looked at {each other|one another}, and then at {themselves} in the window. | Eles se olharam, e depois se viram no vidro da janela. == They looked at each other, and then {saw themselves|they saw themselves} in the {window|window glass}.
+The cake {itself} was fine. The candles exploded. | O bolo em si estava bom. As velas explodiram. == The cake itself was good. The candles exploded.
 We {met} in a tunnel and {felt} at home. | Nós nos conhecemos num túnel e nos sentimos em casa.
 The market corrects {itself}, and the rest of us pay for the correction. | O mercado se corrige sozinho, e o resto de nós paga a correção.
 
@@ -97,9 +97,9 @@ Do you talk to yourself? In which language? Who wins?
 ~test
 ? She's old enough to look after __. :: herself | himself | her
 ? They've known {each other|one another} since they were children. (two words)
-? [Diga em inglês] Você se machucou? => Did you hurt yourself? | Have you hurt yourself?
+? [Diga em inglês] Você se machucou? => Did you {hurt yourself|get hurt}? | Have you hurt yourself?
 ? [Corrija] Relax yourself! We enjoyed very much, and nobody hurt himselves. => Relax! We enjoyed ourselves very much, and nobody hurt themselves. | Relax! We really enjoyed ourselves, and nobody hurt themselves. | Relax! We enjoyed ourselves very much, and nobody got hurt.
-open: Describe an evening on which everything went wrong and nobody was guilty: things that broke themselves, people who hurt themselves, and two who blamed each other.
+open: Describe an evening on which everything went wrong and nobody was guilty: things that broke by themselves, people who hurt themselves, and two who blamed each other.
 
 ~covers
 int 80A | quem faz e quem recebe são a mesma pessoa | t1 t5 form w1 x3
@@ -137,7 +137,7 @@ My own, your own, their own: always with an owner in front. "I want my own room"
 On my own = by myself = without help, or without company. || Sozinho: on my own, by myself. Não misture: nunca "by my own".
 ? He's six. He can't cross the street __. :: on his own | by his own | on himself || On + own; by + self. || on his own.
 ? He's very old. He can't live by {himself}. (he) || By + -self. || by himself.
-? [Diga em inglês] Uma amiga minha mora sozinha. => A friend of mine lives alone. | A friend of mine lives on her own. | A friend of mine lives by herself. || Of mine; on her own ou by herself. || A friend of mine lives on her own.
+? [Diga em inglês] Uma amiga minha mora sozinha. => A friend of mine lives {alone|on her own|by herself}. | One of my friends lives {alone|on her own|by herself}. || Of mine; on her own ou by herself. || A friend of mine lives on her own.
 
 ~form
 owner | a friend | alone
@@ -155,11 +155,11 @@ He learned to swim by his own. => He learned to swim on his own. | He learned to
 Same in both. American parents say "all by yourself?" to a child with one shoe on the right foot.
 
 ~say
-An idea of {yours} has eaten an idea of {mine}. | Uma ideia sua comeu uma ideia minha.
-She built the boat on {her own}, indoors. | Ela construiu o barco sozinha, dentro de casa.
-I have {my own} problems, and I've lent you two. | Tenho os meus próprios problemas, e te emprestei dois.
-He went to the movies by {himself} and laughed for two. | Ele foi ao cinema sozinho e riu por dois.
-That friend of {theirs} is wearing a coat of {ours}. | Aquele amigo deles está usando um casaco nosso.
+An idea of {yours} has eaten an idea of {mine}. | Uma ideia sua comeu uma ideia minha. == An idea of yours ate an idea of mine. == One of your ideas {ate|has eaten} one of {mine|my ideas}.
+She built the boat on {her own}, indoors. | Ela construiu o barco sozinha, dentro de casa. == She built the boat {by herself|on her own|alone|herself}, {indoors|inside the house|inside|in the house}.
+I have {my own} problems, and I've lent you two. | Tenho os meus próprios problemas, e te emprestei dois. == I have my own problems, and I {lent you two|lent you two of them|lent two to you}.
+He went to the movies by {himself} and laughed for two. | Ele foi ao cinema sozinho e riu por dois. == He went to the movies {alone|on his own} and laughed for two.
+That friend of {theirs} is wearing a coat of {ours}. | Aquele amigo deles está usando um casaco nosso. == That friend of theirs is wearing one of our coats.
 A bank can't save itself with {its own} money. That's what everybody else is for. | Um banco não consegue se salvar com o próprio dinheiro. É para isso que servem todos os outros.
 
 ~words
@@ -278,12 +278,12 @@ It was a man at the door asking for you. => There was a man at the door asking f
 In speech, Americans say "there's" even before a plural: "There's two guys outside." You'll hear it all day. Write "there are".
 
 ~say
-{There's} a hole in the boat. {It's} small, but ambitious. | Tem um furo no barco. É pequeno, mas ambicioso.
-{There used to be} a river here. {It} left. | Antes havia um rio aqui. Ele foi embora.
-{It's} a long way to the top if {there's} no coffee. | É um longo caminho até o topo se não houver café.
-{There must be} some mistake. {It's} usually me. | Deve haver algum engano. Geralmente sou eu.
-{It's} raining on one side of the street only. | Está chovendo só de um lado da rua.
-{There's} no such thing as a free lunch, and {it's} the economist who tells you over dessert. | Não existe almoço grátis, e é o economista quem te conta isso na sobremesa.
+{There's} a hole in the boat. {It's} small, but ambitious. | Tem um furo no barco. É pequeno, mas ambicioso. == The boat has a {hole|hole in it}. It's small, but ambitious.
+{There used to be} a river here. {It} left. | Antes havia um rio aqui. Ele foi embora. == There {used to be|was once|once was} a river here. It {left|went away}.
+{It's} a long way to the top if {there's} no coffee. | É um longo caminho até o topo se não houver café. == It's a long way to the top if there isn't {any coffee|coffee}.
+{There must be|~There has to be} some mistake. {It's} usually me. | Deve haver algum engano. Geralmente sou eu.
+{It's} raining on one side of the street only. | Está chovendo só de um lado da rua. == It's {only raining on|raining only on|raining on only|raining on just} one side of the street.
+{There's} no such thing as a free lunch, and {it's} the economist who tells you over dessert. | Não existe almoço grátis, e é o economista quem te conta isso na sobremesa. == There's no {such thing as a free lunch|free lunch}, and it's the economist who tells you {that|this|so} {over|during|at} dessert.
 
 ~words
 lightning | noun | the light in the sky in a storm | relâmpago, raio | There was {lightning} over the hill. | uma sílaba a menos que parece: LIGHT-ning
@@ -341,7 +341,7 @@ What's the weather like in your best memory? How far is it from here?
 ~test
 ? "What time __?" "Ten past nine." :: is it | is there | is
 ? There {will} be a lot of people at the wedding tomorrow, so go early. (future, one word)
-? [Diga em inglês] É longe daqui até a estação? => Is it far from here to the station? | Is it a long way from here to the station? | Is it far to the station from here?
+? [Diga em inglês] É longe daqui até a estação? => Is it {far|a long way} from here to the station? | Is it far to the station from here? | Is the station far from here?
 ? [Corrija] Has a problem with the car. Was snowing, and had a lot of ice on the road. => There's a problem with the car. It was snowing, and there was a lot of ice on the road. | There is a problem with the car. It was snowing, and there was a lot of ice on the road.
 open: Forecast the weather inside a house where a family of six is about to have dinner. What is there on the horizon? What's it going to be like by dessert?
 
@@ -380,7 +380,7 @@ Any in positive sentences = it doesn't matter which. "Take any bus." "Come any t
 Somebody, anyone, everything take a singular verb. Then we say they and their. || Verbo no singular; depois, they e their para a pessoa: Someone has left their umbrella.
 ? Somebody {has} left {their} umbrella on my chair. (have / of that person) || Has; their. || Somebody has left their umbrella.
 If + any: "If anyone calls, I'm not here." || Com if, any.
-? [Diga em inglês] Qualquer pessoa pode votar. => Anyone can vote. | Anybody can vote. || Qualquer = any. || Anyone can vote.
+? [Diga em inglês] Qualquer pessoa pode votar. => Anyone {can|may} vote. | Any person {can|may} vote. || Qualquer = any. || Anyone can vote.
 
 ~form
 sentence | people | things | places
@@ -398,11 +398,11 @@ Someone and somebody are the same, everywhere. Americans also say "someplace" an
 
 ~say
 {Anybody} can open a jar. {Somebody} has to find the lid. | Qualquer um abre um pote. Alguém tem que achar a tampa.
-{Someone} has parked {their} boat in my kitchen. | Alguém estacionou o barco na minha cozinha.
-Come {any} time, but not this year. | Venha quando quiser, mas não este ano.
-We did it without {any} help and with {some} tape. | Fizemos sem nenhuma ajuda e com um pouco de fita.
+{Someone} has parked {their|~the|~his|~a} boat in my kitchen. | Alguém estacionou o barco na minha cozinha. == Someone parked {their|the|his} boat in my kitchen.
+Come {any} time, but not this year. | Venha quando quiser, mas não este ano. == Come {whenever you want|whenever you like|when you want}, but not this year.
+We did it without {any} help and with {some|a little} tape. | Fizemos sem nenhuma ajuda e com um pouco de fita. == We did it {without any help|without help|with no help} and with {some|a little|a bit of} tape.
 I'd do {anything} for you, and I'll do {something} on Thursday. | Eu faria qualquer coisa por você, e vou fazer alguma coisa na quinta.
-{Any} company can make money in a year like this. {Some} are still trying. | Qualquer empresa ganha dinheiro num ano como este. Algumas ainda estão tentando.
+{Any} company can make money in a year like this. {Some} are still trying. | Qualquer empresa ganha dinheiro num ano como este. Algumas ainda estão tentando. == Any company makes money in a year like this. Some are still trying.
 
 ~words
 candidate | noun | a person who wants to be elected or get a job | candidato | We need a {candidate}. | candidacy; run for president = candidatar-se
@@ -460,8 +460,8 @@ If you could live anywhere, where would it be? Is there something that stops you
 ~test
 ? I'm so hungry that I could eat __. :: anything | something | nothing
 ? She refuses to eat {any} vegetables, and hardly {anybody|anyone} can change her mind. (quantity / person)
-? [Diga em inglês] Alguém esqueceu o casaco. => Someone forgot their coat. | Somebody forgot their coat. | Someone left their coat. | Somebody left their coat. | Someone has forgotten their coat. | Somebody has forgotten their coat. | Someone has left their coat. | Somebody has left their coat.
-? [Corrija] If someone have some question, he can ask in some moment. => If anyone has any questions, they can ask at any time. | If anybody has any questions, they can ask at any time. | If anyone has a question, they can ask at any time. | If anybody has a question, they can ask at any time.
+? [Diga em inglês] Alguém esqueceu o casaco. => Someone {forgot|left|has forgotten|has left} {their|a|his|her|the} coat.
+? [Corrija] If someone have some question, he can ask in some moment. => If {anyone|someone} has {any questions|a question|any question}, {they|he or she} can ask {at any time|any time|at any moment}.
 open: You're opening a school where anyone can learn anything from somebody. Present it to parents who don't believe a word.
 
 ~covers
@@ -524,9 +524,9 @@ In American songs and movies you'll hear "I ain't got no money". It's dialect, i
 {Nobody} expects a duck. | Ninguém espera um pato.
 There's {no} hurry, {no} plan and {no} gas. | Não há pressa, nem plano, nem gasolina.
 {None} of us wanted the job, so we all voted for her. | Nenhum de nós queria o cargo, então todos votamos nela.
-I said {nothing}, twice. | Eu não disse nada, duas vezes.
-We're going {nowhere}, but we've got good seats. | Não estamos indo a lugar nenhum, mas temos bons lugares.
-{No} bank has ever failed for lack of meetings. | Nenhum banco jamais quebrou por falta de reuniões.
+I said {nothing}, twice. | Eu não disse nada, duas vezes. == I didn't say anything, twice.
+We're going {nowhere}, but we've got good seats. | Não estamos indo a lugar nenhum, mas temos bons lugares. == We aren't going anywhere, but we have good seats.
+{No} bank has ever failed for lack of meetings. | Nenhum banco jamais quebrou por falta de reuniões. == No bank {has ever failed|ever failed|has ever gone broke|has ever gone bankrupt} {for lack of|for a lack of|because of a lack of|due to a lack of} meetings.
 
 ~words
 vacancy | noun | a room or job that is free | vaga | The sign said "No {vacancy}". | vacant = vago, desocupado
@@ -587,7 +587,7 @@ Is doing nothing difficult? When did you last do it well?
 ? "How many eggs are there?" "__. We ate them." :: None | No | Nothing
 ? There was {nothing} in the box. It was empty. (zero things)
 ? [Diga em inglês] Eu não conheço ninguém nesta cidade. => I don't know anyone in this town. | I don't know anybody in this town. | I don't know anyone in this city. | I don't know anybody in this city. | I know nobody in this town. | I know no one in this town.
-? [Corrija] Nobody didn't tell me nothing, and I have none idea what to do. => Nobody told me anything, and I have no idea what to do. | No one told me anything, and I have no idea what to do.
+? [Corrija] Nobody didn't tell me nothing, and I have none idea what to do. => Nobody told me anything, and I {have no idea|don't have any idea} what to do.
 open: Write the speech of a politician who promises nothing, to nobody, and wins. Use every negative word you know, one at a time.
 
 ~covers
@@ -644,12 +644,12 @@ There are plenty chairs in the hall. => There are plenty of chairs in the hall. 
 Americans measure life in bunches and tons: "a bunch of emails", "a ton of work", "tons of people". And "quite a few" means many, on both sides of the ocean.
 
 ~say
-{Few} people read the manual, and {a few} of them still have ten fingers. | Poucas pessoas leem o manual, e algumas delas ainda têm dez dedos.
-There's {little} I can do, but I can do it loudly. | Há pouco que eu possa fazer, mas posso fazer bem alto.
-We have {plenty of} chairs and {very little} patience. | Temos cadeiras de sobra e muito pouca paciência.
-{A little} knowledge is a dangerous thing, and {a lot} is a degree. | Um pouco de conhecimento é perigoso, e muito é um diploma.
+{Few|~Not many} people read the manual, and {a few|some} of them still have ten fingers. | Poucas pessoas leem o manual, e algumas delas ainda têm dez dedos.
+There's {little|~not much} I can do, but I can do it loudly. | Há pouco que eu possa fazer, mas posso fazer bem alto. == There's {little|not much} I can do, but I can do it {very loudly|really loudly|loud}. == There isn't much I can do, but I can do it {loudly|loud}.
+We have {plenty of|~a lot of|~lots of} chairs and {very little|~not much} patience. | Temos cadeiras de sobra e muito pouca paciência.
+{A little} knowledge is a dangerous thing, and {a lot} is a degree. | Um pouco de conhecimento é perigoso, e muito é um diploma. == A little knowledge is {dangerous|a dangerous thing}, and a lot is a {degree|diploma}.
 How {much} snow is too {much}? Ask the roof. | Quanta neve é neve demais? Pergunte ao telhado.
-{Few} things are as expensive as cheap money, and {little} is learned from it. | Poucas coisas são tão caras quanto dinheiro barato, e pouco se aprende com ele.
+{Few} things are as expensive as cheap money, and {little|~not much} is learned from it. | Poucas coisas são tão caras quanto dinheiro barato, e pouco se aprende com ele. == Few things are as expensive as cheap money, and {we learn|people learn|you learn} little from it.
 
 ~words
 amount | noun | how much of something there is | quantidade, quantia | It's a large {amount} of sausage. | amount + incontável; number + contável
@@ -709,7 +709,7 @@ What do you have too little of? What do few people know about?
 ? "Do you know anyone here?" "Yes, __ people." :: a few | few | a little
 ? Hurry up! We have very {little} time. (almost none)
 ? [Diga em inglês] Poucas pessoas entendem o que ele diz. => Few people understand what he says. | Very few people understand what he says. | Not many people understand what he says.
-? [Corrija] I have much homework, few patience and only few pencils. => I have a lot of homework, little patience and only a few pencils. | I have a lot of homework, little patience, and only a few pencils. | I have lots of homework, little patience and only a few pencils.
+? [Corrija] I have much homework, few patience and only few pencils. => I have {a lot of|lots of} homework, {little|very little|not much} patience and only a few pencils.
 open: Give the annual report of a very small country: how much, how many, how little, how few. The numbers are bad. Make the people clap.
 
 ~covers
@@ -747,7 +747,7 @@ Particular ones: of + the, my, these. "Most of my friends", "some of these eggs"
 With it, us, you, them: always of. "All of us", "none of it". || Com pronome: sempre of.
 ? "How many of these people do you know?" "None __." :: of them | them | of they || Of them. || None of them.
 After all and half, of is optional before a noun: all my friends, half the money. || All e half: o of é opcional antes de nome.
-? [Diga em inglês] Metade da sopa sumiu. => Half the soup is gone. | Half of the soup is gone. | Half the soup has disappeared. | Half of the soup has disappeared. | Half the soup disappeared. | Half of the soup disappeared. || Half (of) the. || Half the soup is gone.
+? [Diga em inglês] Metade da sopa sumiu. => {Half|Half of} the soup {is gone|has disappeared|disappeared|has vanished|vanished|is missing}. || Half (of) the. || Half the soup is gone.
 Some of the time, most of the day; none of + plural takes a singular or plural verb. || None of the lifts works / work: os dois.
 ? It rained for {most} of the day, but not all of it. (more than half) || Most of the day. || most of the day.
 
@@ -768,10 +768,10 @@ Both accept "all my life" and "all of my life". Americans use of a little more o
 
 ~say
 {Most} secrets are boring. {Most of} mine are about cheese. | A maioria dos segredos é chata. A maioria dos meus é sobre queijo.
-{All of us} voted, and {none of us} agreed. | Todos nós votamos, e nenhum de nós concordou.
-{Some of} the best ideas were {some of} the worst ones on Monday. | Algumas das melhores ideias eram algumas das piores na segunda-feira.
-He ate {half} the cake and blamed {all of} us. | Ele comeu metade do bolo e culpou todos nós.
-{None of} this is your fault, but {all of} it is your job. | Nada disso é culpa sua, mas tudo isso é trabalho seu.
+{All of us|~We all} voted, and {none of us} agreed. | Todos nós votamos, e nenhum de nós concordou.
+{Some of} the best ideas were {some of} the worst ones on Monday. | Algumas das melhores ideias eram algumas das piores na segunda-feira. == Some of the best ideas were some of the worst on Monday.
+He ate {half|half of} the cake and blamed {all of} us. | Ele comeu metade do bolo e culpou todos nós. == He ate {half|half of} the cake and blamed us all.
+{None of} this is your fault, but {all of} it is your job. | Nada disso é culpa sua, mas tudo isso é trabalho seu. == None of this is your fault, but {all of this|all of it} is your {job|work}.
 {Most} investors beat the market, according to {most} investors. | A maioria dos investidores ganha do mercado, segundo a maioria dos investidores.
 
 ~words
@@ -870,7 +870,7 @@ Pairs: both ... and, neither ... nor, either ... or. || Tanto ... quanto; nem ..
 ? She speaks __ Spanish nor English. We drew pictures. :: neither | either | both || Nor pede neither. || neither Spanish nor English.
 ? I want to study {either} law or economics. (one of the two) || Either ... or. || either law or economics.
 Two or more than two? Either / any; neither / none; both / all. || Dois: either, neither, both. Três ou mais: any, none, all.
-? [Diga em inglês] Nenhum dos dois quer perder. => Neither of them wants to lose. | Neither one wants to lose. | Neither wants to lose. | Neither of them want to lose. || Dois: neither. || Neither of them wants to lose.
+? [Diga em inglês] Nenhum dos dois quer perder. => {Neither of them|Neither one|Neither one of them|Neither|Neither of the two} wants to lose. | Neither of them want to lose. || Dois: neither. || Neither of them wants to lose.
 
 ~form
 idea | two | three or more
@@ -888,12 +888,12 @@ Or you pay or you leave. => Either you pay or you leave. | You either pay or lea
 Most Americans say EE-ther and NEE-ther; many Britons say EYE-ther. Either is fine in either country, and there's a song about it.
 
 ~say
-{Both} of my feet are left feet. | Meus dois pés são pés esquerdos.
+{Both} of my feet are left feet. | Meus dois pés são pés esquerdos. == I have two left feet. == My two feet are left feet.
 {Either} the clock is right {or} we are. | Ou o relógio está certo ou nós estamos.
-{Neither} of them apologized, very politely. | Nenhum dos dois pediu desculpas, muito educadamente.
+{Neither} of them apologized, very politely. | Nenhum dos dois pediu desculpas, muito educadamente. == Neither of them said sorry, very politely.
 She's {neither} asleep {nor} awake. She's in a meeting. | Ela não está nem dormindo nem acordada. Está numa reunião.
-You can take {either} road. They {both} end at my mother-in-law's. | Você pode pegar qualquer uma das duas estradas. As duas acabam na casa da minha sogra.
-{Neither} the buyer {nor} the seller is happy, which is how you know the price is fair. | Nem o comprador nem o vendedor está feliz, e é assim que se sabe que o preço é justo.
+You can take {either} road. They {both} end at my mother-in-law's. | Você pode pegar qualquer uma das duas estradas. As duas acabam na casa da minha sogra. == You can take {either road|either of the roads|either of the two roads|either one of the roads}. {They both|Both of them|Both} {end|end up} at my {mother-in-law's|mother-in-law's house}.
+{Neither} the buyer {nor} the seller is happy, which is how you know the price is fair. | Nem o comprador nem o vendedor está feliz, e é assim que se sabe que o preço é justo. == Neither the buyer nor the seller is happy, and that's how {you know|we know|one knows} the price is fair.
 
 ~words
 treasurer | noun | the person who looks after a club's money | tesoureiro | They both want to be {treasurer}. | treasure = tesouro; som de J francês: TREZH-er
@@ -994,7 +994,7 @@ The whole + singular countable: the whole day, a whole pie, my whole life. Uncou
 Every day is Monday, Tuesday, Wednesday... All day is from morning to night. Every time = each time. All the time = always. || Todo dia: every day. O dia todo: all day.
 ? It rained __ day, from seven to seven. :: all | every | whole || O dia todo. || all day.
 ? The bus runs {every} ten minutes. || Frequência: every. || every ten minutes.
-? [Diga em inglês] Ele me contou a vida inteira dele. => He told me his whole life story. | He told me his whole life. | He told me about his whole life. | He told me his entire life story. || His whole life. || He told me his whole life.
+? [Diga em inglês] Ele me contou a vida inteira dele. => He told me {his whole life story|his entire life story|his whole life|his entire life|about his whole life|about his entire life}. || His whole life. || He told me his whole life.
 
 ~form
 Portuguese idea | English | example
@@ -1013,12 +1013,12 @@ I read all the book in one night. => I read the whole book in one night. | I rea
 Same grammar. An American who wants to say "absolutely everything" says "the whole nine yards". Nobody knows whose yards they were.
 
 ~say
-{Every} family has one, and we have the {whole} set. | Toda família tem um, e nós temos a coleção inteira.
+{Every|~Each} family has one, and we have the {whole|entire|~complete|~full} set. | Toda família tem um, e nós temos a coleção inteira. == Every family has one, and we have the {whole|entire} collection.
 {All} I did was sneeze. | Tudo o que eu fiz foi espirrar.
-She sleeps {all} day and works {every} night. | Ela dorme o dia todo e trabalha todas as noites.
-He told me his {whole} life in one elevator. | Ele me contou a vida inteira num elevador só.
-{Everybody} wants to go to heaven, but {nobody} wants to be early. | Todo mundo quer ir para o céu, mas ninguém quer chegar cedo.
-Don't put {all} your eggs in one basket, unless you own the {whole} basket. | Não ponha todos os ovos numa cesta só, a menos que a cesta inteira seja sua.
+She sleeps {all|~the whole|~the entire} day and works {every} night. | Ela dorme o dia todo e trabalha todas as noites.
+He told me his {whole|entire} life in one elevator. | Ele me contou a vida inteira num elevador só. == He told me his {whole|entire} {life|life story} in {one|a single|just one|one single} elevator.
+{Everybody} wants to go to heaven, but {nobody} wants to be early. | Todo mundo quer ir para o céu, mas ninguém quer chegar cedo. == Everybody wants to go to heaven, but nobody wants to {get there|arrive} early.
+Don't put {all} your eggs in one basket, unless you own the {whole|entire} basket. | Não ponha todos os ovos numa cesta só, a menos que a cesta inteira seja sua. == Don't put all your eggs in one basket, unless the {whole|entire} basket is yours.
 
 ~words
 entire | adjective | whole, complete | inteiro | He ate an {entire} pie. | entirely = totalmente; en-TIRE
@@ -1076,7 +1076,7 @@ Tell your whole life in six sentences, and leave out everything important.
 ~test
 ? I've lived here my __ life. :: whole | all | every
 ? {Everything} was so expensive that we left with nothing. (100% of the things)
-? [Diga em inglês] Eu fiquei em casa o dia inteiro. => I stayed home all day. | I stayed at home all day. | I stayed home the whole day. | I was home all day. | I was at home all day. | I stayed at home the whole day.
+? [Diga em inglês] Eu fiquei em casa o dia inteiro. => I {stayed|was} {home|at home} {all day|the whole day|all day long|the entire day}.
 ? [Corrija] All were happy because all the day was sunny, and all the people go there all the summers. => Everybody was happy because the whole day was sunny, and everybody goes there every summer. | Everyone was happy because the whole day was sunny, and everyone goes there every summer. | Everybody was happy because it was sunny all day, and everybody goes there every summer. | Everyone was happy because it was sunny all day, and everyone goes there every summer.
 open: Something in your house is eating everything, a little every night. Tell the story of the whole week, and what was left at the end.
 
@@ -1108,7 +1108,7 @@ scene: One in the morning. At the door stands Eleanor, with jars. Nobody may lea
 
 ~teach
 Each = one by one, separately. Every = all of them as a group. Often both are possible. || Each olha um a um; every olha o conjunto.
-? Study {each} sentence carefully, one by one. || Um a um. || each sentence.
+? Study {each|~every} sentence carefully, one by one. || Um a um. || each sentence.
 Each for two or more; every only for three or more. "A ring on each hand." || Com dois: each. Every só de três para cima.
 ? He had a suitcase in __ hand. :: each | every | all || Duas mãos. || in each hand.
 Each can stand alone, or take of. Every needs a noun, or one: every one of them. || Each. Each of them. Every one of them.
@@ -1135,12 +1135,12 @@ Each days are different. => Each day is different. | Every day is different. :: 
 Same in both. Watch the spelling: "everyone" = all people; "every one" = each single thing or person. The voice stops for a moment between the two words.
 
 ~say
-{Each} of my socks has a different past. | Cada uma das minhas meias tem um passado diferente.
-They {each} brought a spoon. Nobody brought the soup. | Cada um trouxe uma colher. Ninguém trouxe a sopa.
-{Every} wave is the first one for somebody. | Toda onda é a primeira para alguém.
-I have two ideas, and {each} is afraid of the other. | Tenho duas ideias, e cada uma tem medo da outra.
-{Every} single one of you is late, and {each} has a better story. | Todos vocês, sem exceção, estão atrasados, e cada um tem uma história melhor.
-{Each} share is one vote, so {every} vote has a price. | Cada ação é um voto, então todo voto tem um preço.
+{Each|Each one|Every one} of my socks has a different past. | Cada uma das minhas meias tem um passado diferente.
+They {each} brought a spoon. Nobody brought the soup. | Cada um trouxe uma colher. Ninguém trouxe a sopa. == {Each one|Each of them|Each person|Everyone} brought a spoon. Nobody brought the soup.
+{Every|Each} wave is the first one for somebody. | Toda onda é a primeira para alguém. == {Every|Each} wave is {the first|somebody's first} for somebody. == {Every|Each} wave is somebody's {first|first one}.
+I have two ideas, and {each|each one} is afraid of the other. | Tenho duas ideias, e cada uma tem medo da outra.
+{Every} single one of you is late, and {each|each one} has a better story. | Todos vocês, sem exceção, estão atrasados, e cada um tem uma história melhor. == All of you, without exception, are late, and {each one|each of you} has a better story.
+{Each|Every} share is one vote, so {every|each} vote has a price. | Cada ação é um voto, então todo voto tem um preço.
 
 ~words
 seed | noun | a small thing from which a plant grows | semente | Put the {seed} in the ground. | pit, stone = caroço de cereja, pêssego

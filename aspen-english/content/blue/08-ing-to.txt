@@ -15,7 +15,7 @@ Negative: not + -ing: "I can't imagine not having a phone." || Negativa: not ant
 With another person: "I can't imagine Walt skiing." || Com outra pessoa: imagine + pessoa + -ing.
 ? Can you imagine your boss {dancing} on the table? (dance) || Pessoa + -ing. || your boss dancing.
 Keep (on) -ing = continue or do again and again. Give up, go on, put off also take -ing. || Continuar, ficar fazendo: keep + -ing.
-? [Diga em inglês] Ela fica me interrompendo. => She keeps interrupting me. | She keeps on interrupting me. || Keep + -ing. || She keeps interrupting me.
+? [Diga em inglês] Ela fica me interrompendo. => She {keeps|keeps on} interrupting me. | She's always interrupting me. || Keep + -ing. || She keeps interrupting me.
 
 ~form
 verb | -ing
@@ -34,9 +34,9 @@ She stopped to talk to me after the fight. (she doesn't talk to me anymore) => S
 "Keep on doing" and "keep doing" are the same. For politeness, Americans say "Would you mind...?" and the right answer to help is "Not at all".
 
 ~say
-{Stop} {worrying}. {Keep} {walking}. | Pare de se preocupar. Continue andando.
-Have you {finished} {eating} my lunch? | Você já terminou de comer o meu almoço?
-He {denied} {stealing} the cake, with cake on his chin. | Ele negou ter roubado o bolo, com bolo no queixo.
+{Stop|Quit} {worrying}. {Keep|Keep on|Go on} {walking}. | Pare de se preocupar. Continue andando. == Don't worry. {Keep|Keep on|Go on|Continue} walking.
+Have you {finished} {eating} my lunch? | Você já terminou de comer o meu almoço? == {Did you finish|Are you done|Are you finished} eating my lunch?
+He {denied} {stealing|having stolen} the cake, with cake on his chin. | Ele negou ter roubado o bolo, com bolo no queixo.
 I {miss} {not knowing} who was calling. | Tenho saudade de não saber quem estava ligando.
 Let's {avoid} {mentioning} the wedding. | Vamos evitar mencionar o casamento.
 If you {keep} {borrowing} to pay what you borrowed, you {risk} {meeting} people without a sense of humor. | Se você continua pegando emprestado para pagar o que pegou, arrisca conhecer gente sem senso de humor.
@@ -71,7 +71,7 @@ Lindgren: Then I suggest not looking back.
 I gave up smoking first, because everyone suggested starting there. Then I gave up reading the news at breakfast. I stopped correcting people who say "nucular". I quit running, which I'd never enjoyed; I'd enjoyed having run. My doctor recommended avoiding salt, and my sister recommended avoiding my doctor. It becomes a habit, giving up; you go through your life like a house, turning off lights. I considered giving up you. I practiced: I practiced not looking at the time when your train came in. I finished eating what you'd left in the fridge. The jar of olives I put off throwing away until March, and then I couldn't imagine the fridge not having it. On the stairs I heard somebody coming up, slowly, with something heavy, stopping at each floor. I kept standing there with the jar. If it was you, I thought, I wouldn't mind being wrong.
 ? What was the hardest thing to give up? => The person. | A person. | "You". | The person who left. | You. | The person he loved.
 ? How does the story end? :: Someone who may be that person is arriving. | The writer moves to another house. | The writer begins smoking again.
-? I {stopped} correcting people. (quit, past)
+? I {stopped|quit|~gave up} correcting people. (what the writer no longer does)
 
 ~sound
 use: final-nasals, linking
@@ -100,8 +100,8 @@ Imagine not having a name for one day. What would you enjoy? What would you risk
 ~test
 ? He admitted __ the window. :: breaking | to break | break
 ? I don't feel like going out, but I wouldn't mind {watching} a movie. (watch)
-? [Diga em inglês] Pare de olhar para mim! => Stop looking at me! | Stop staring at me!
-? [Corrija] She suggested to leave early to avoid to get stuck in traffic. => She suggested leaving early to avoid getting stuck in traffic. | She suggested that we leave early to avoid getting stuck in traffic.
+? [Diga em inglês] Pare de olhar para mim! => {Stop|Quit} {looking|staring} at me!
+? [Corrija] She suggested to leave early to avoid to get stuck in traffic. => She suggested leaving early to avoid getting stuck in traffic. | She suggested {that we leave|we leave|that we should leave} early to avoid getting stuck in traffic.
 open: Interview a very old person about what they've finished, given up, missed, avoided and kept on doing, and what they still can't imagine not doing.
 
 ~covers
@@ -159,11 +159,11 @@ Can you teach me how play? => Can you teach me how to play? | Can you teach me t
 Same in both. "Dare" often goes without to in speech: "I wouldn't dare tell him." "How dare you!"
 
 ~say
-I can't {afford} {to be} sick. | Não posso me dar ao luxo de ficar doente.
-She {pretended} {not to know} me. | Ela fingiu que não me conhecia.
-He {seems} {to have lost} his pants. | Ele parece ter perdido as calças.
-Nobody {dared} {to ask}. | Ninguém se atreveu a perguntar.
-We{'ve decided} {to stay} married until the dog dies. | Decidimos continuar casados até o cachorro morrer.
+I can't {afford} {to be|to get} sick. | Não posso me dar ao luxo de ficar doente.
+She {pretended} {not to know} me. | Ela fingiu que não me conhecia. == She pretended {that she|she} didn't know me.
+He {seems|appears} {to have lost} his pants. | Ele parece ter perdido as calças. == It {looks like|seems|seems like} {he's lost|he lost} his pants.
+Nobody {dared} {to ask|ask}. | Ninguém se atreveu a perguntar.
+We{'ve decided|decided} {to stay|to remain} married until the dog dies. | Decidimos continuar casados até o cachorro morrer.
 The company {failed} {to mention} one small thing: it had {agreed} {to buy} itself. | A empresa deixou de mencionar uma coisinha: tinha concordado em comprar a si mesma.
 
 ~words
@@ -282,12 +282,12 @@ Do you want I help you? => Do you want me to help you? :: Do you want me to.
 Americans usually drop "to" after help: "Help me move the couch." "Have someone do" is also very American: "I'll have her call you."
 
 ~say
-What do you {want me to} do? | O que você quer que eu faça?
+What do you {want me to} do? | O que você quer que eu faça? == What would you like me to do?
 {Don't let} the cat {drive}. | Não deixe o gato dirigir.
 You {make me} {want to} be a better person. | Você me faz querer ser uma pessoa melhor.
-I {wasn't expecting you to} remember. | Eu não esperava que você lembrasse.
-They {were made to} apologize to the goose. | Eles foram obrigados a pedir desculpas ao ganso.
-The bank {persuaded us to} refinance, and nobody {warned us to} read page nine. | O banco nos convenceu a refinanciar, e ninguém nos avisou para ler a página nove.
+I {wasn't expecting you to|didn't expect you to} remember. | Eu não esperava que você lembrasse.
+They {were made to|~were forced to|~had to|~were obliged to} apologize to the goose. | Eles foram obrigados a pedir desculpas ao ganso.
+The bank {persuaded us to|convinced us to} refinance, and nobody {warned us to|~told us to} read page nine. | O banco nos convenceu a refinanciar, e ninguém nos avisou para ler a página nove.
 
 ~words
 encourage | verb | to give someone hope or confidence | encorajar, incentivar | They {encouraged} me to try. | courage = coragem; discourage
@@ -312,7 +312,7 @@ Lucia: Who, me?
 Mrs. Lindgren: I'd advise you to take turns.
 ? How will Mrs. Lindgren travel? => On a sled. | By sled. | On the sled. | They'll pull her on a sled.
 ? Who will pull it? => Lucia and Rafael. | Rafael and Lucia. | They will. | Lucia, Rafael and her son.
-? Mrs. Lindgren {wants} them {to take} her to the hill. (want / take)
+? Mrs. Lindgren {wants|wanted} them {to take} her to the hill. (want / take)
 
 ~read What my father wanted me to be
 He wanted me to be tall. He wanted me to like boats. He never told me to do anything; he let me find it, the disappointment, by myself, like a light switch in a strange room. My mother made me practice the piano, and he'd sit on the stairs, where he thought nobody could see him, and he let the soup burn. I'd have liked him to say something. When I was fifteen, I asked him to come to a concert. I warned him not to expect too much. There were six of us, and I was made to go last. I made two mistakes. In the car he let the engine run and didn't drive. "Your mother wanted me to be a dentist," he said. It was raining on both sides. "What did you want?" "I wanted somebody to ask," said my father. He put the car in gear. "Play me the one with the mistakes," he said, and he took me home.
@@ -348,7 +348,7 @@ Who makes you laugh, think, spend money? Who never lets you win?
 ? The teacher made us __ the whole page. :: rewrite | to rewrite | rewriting
 ? I'd like {you} {to meet} my sister. (you / meet, two gaps)
 ? [Diga em inglês] Você quer que eu vá com você? => Do you want me to go with you? | Do you want me to come with you? | Would you like me to go with you? | Would you like me to come with you?
-? [Corrija] I want that she lets me to drive, but she says me to wait. => I want her to let me drive, but she tells me to wait.
+? [Corrija] I want that she lets me to drive, but she says me to wait. => I want her to let me drive, but she {tells me to wait|says to wait|is telling me to wait}.
 open: A machine arrives that does whatever you want people to do. Say who you'd use it on, what you'd make them do, what you'd let them keep, and who would persuade you to turn it off.
 
 ~covers
@@ -379,7 +379,7 @@ scene: Three in the afternoon. A sled, two people from warm countries, and an ol
 Some verbs take -ing or to with no real difference: begin, start, continue, bother. "It started raining / to rain." || Begin, start, continue: tanto faz.
 ? Which one is also correct? "It started raining." = "It __." :: started to rain | started rain | start to raining || Start + to ou -ing. || It started to rain.
 Remember doing = I did it, and now I remember. Remember to do = first remember, then do it. || Lembro de ter feito: remember doing. Lembre-se de fazer: remember to do.
-? I clearly remember {locking} the door. I can see myself doing it. (lock) || Já fiz: -ing. || I remember locking.
+? I clearly remember {locking|having locked} the door. I can see myself doing it. (lock) || Já fiz: -ing. || I remember locking.
 ? Please remember {to lock} the door when you leave. (lock) || Ainda vai fazer: to. || remember to lock.
 Regret doing = I'm sorry I did it. "I regret to say" = I'm sorry that I have to say (formal). || Arrependo-me de ter feito: regret doing. Lamento informar: I regret to inform you.
 ? She regrets __ school at fifteen. :: leaving | to leave | leave || Arrependimento: -ing. || regrets leaving.
@@ -403,12 +403,12 @@ I regret to have told her. (I'm sorry I did it) => I regret telling her. | I reg
 Same in both. "We regret to inform you..." opens every rejection letter in the English-speaking world.
 
 ~say
-I {remember being} small enough to fit in a drawer. | Lembro de ser pequeno o bastante para caber numa gaveta.
-{Remember to} breathe. | Lembre-se de respirar.
-I{'ll never forget} {seeing} the sea for the first time. | Nunca vou esquecer de ter visto o mar pela primeira vez.
-You{'re going to regret} {asking} me that. | Você vai se arrepender de me perguntar isso.
-She {went on} {to win} the Nobel Prize, and he {went on} {making} sandwiches. Both were happy. | Ela acabou ganhando o Nobel, e ele continuou fazendo sanduíches. Os dois eram felizes.
-We {regret to} inform you that the money you {remember} {investing} doesn't remember you. | Lamentamos informar que o dinheiro que o senhor lembra de ter investido não se lembra do senhor.
+I {remember being} small enough to fit in a drawer. | Lembro de ser pequeno o bastante para caber numa gaveta. == I remember when I was small enough to fit in a drawer.
+{Remember to|~Don't forget to} breathe. | Lembre-se de respirar.
+I{'ll never forget} {seeing|having seen} the sea for the first time. | Nunca vou esquecer de ter visto o mar pela primeira vez. == I'll never forget {seeing|having seen} the {sea|ocean} for the first time. == I'll never forget the first time I saw the {sea|ocean}.
+You{'re going to regret|'ll regret} {asking|having asked} me that. | Você vai se arrepender de me perguntar isso.
+She {went on} {to win} the Nobel Prize, and he {went on|~kept|~kept on|~continued} {making} sandwiches. Both were happy. | Ela acabou ganhando o Nobel, e ele continuou fazendo sanduíches. Os dois eram felizes. == She {went on to win|ended up winning} the {Nobel Prize|Nobel}, and he {went on|kept|kept on|continued} making sandwiches. {Both were|They were both|Both of them were} happy.
+We {regret to} inform you that the money you {remember} {investing|having invested} doesn't remember you. | Lamentamos informar que o dinheiro que o senhor lembra de ter investido não se lembra do senhor.
 
 ~words
 inform | verb | to tell someone officially | informar | We regret to {inform} you. | information; informed; informal não vem daqui
@@ -432,7 +432,7 @@ Rafael: Do you regret not telling anyone?
 Mrs. Lindgren: I went on to tell everybody. Nobody remembered to listen.
 ? What was Mrs. Lindgren's job on the night of the agreement? => She held the lamp. | Holding the lamp. | To hold the lamp.
 ? What did the men forget to do? :: put the women in the picture | sign the paper | bring the coffee
-? I remember {holding} the lamp. (hold)
+? I remember {holding|having held} the lamp. (hold)
 
 ~read I regret to inform you
 I've written eleven thousand letters that begin with "We regret". I remember writing the first one; my hand shook. We regret to inform you that your poem, your photograph, your plan for a bridge. After a while I stopped seeing the names. I went on typing, and I went on to become head of the department, and I remembered to water the plant. Then one came back. Somebody had written on it, in green ink, "I don't regret sending it." That was all. I looked for the poem; I'd forgotten to throw it away. It was about a man who's paid to close doors, and at night he remembers leaving one of them open. It wasn't good. I read it nine times. Dear Miss Aldous, I wrote, and I stopped, with the cursor going on and off like something breathing. I've never regretted anything so carefully. I regret to inform you, I wrote, that I made a mistake.
@@ -466,9 +466,9 @@ What do you regret not saying? What are you glad you forgot to do?
 
 ~test
 ? Oh no! I forgot __ the letter. It's still in my bag. :: to mail | mailing | mail
-? I'll never forget {meeting} her for the first time. (meet)
+? I'll never forget {meeting|having met} her for the first time. (meet)
 ? [Diga em inglês] Você lembrou de trancar a porta? => Did you remember to lock the door?
-? [Corrija] I remember to play here when I was a child. Now I regret to sell the house. => I remember playing here when I was a child. Now I regret selling the house. | I remember playing here when I was a child. Now I regret having sold the house.
+? [Corrija] I remember to play here when I was a child. Now I regret to sell the house. => I remember playing here {when I was a child|as a child}. Now I regret {selling|having sold} the house.
 open: Two very old friends disagree about the most important night of their lives. What does each remember doing? What did they both forget to tell the others?
 
 ~covers
@@ -507,7 +507,7 @@ Help (to) do: with or without to. "Can you help me move?" || Ajudar: help me (to
 ? Everybody helped {clean|to clean|us clean|us to clean} the kitchen. (clean) || Com ou sem to. || helped clean.
 Can't help doing = I can't stop myself. || Não consigo deixar de: I can't help -ing. Não posso evitar.
 ? She looked so serious that I couldn't help __. :: laughing | to laugh | laugh || Can't help + -ing. || couldn't help laughing.
-? [Diga em inglês] Não consigo deixar de pensar nisso. => I can't help thinking about it. | I can't stop thinking about it. | I can't help thinking about that. || Can't help + -ing. || I can't help thinking about it.
+? [Diga em inglês] Não consigo deixar de pensar nisso. => I can't help thinking about {it|that}. | I can't {help but think|stop thinking} about {it|that}. || Can't help + -ing. || I can't help thinking about it.
 
 ~form
 verb | to | -ing
@@ -524,12 +524,12 @@ I can't help to eat chocolate. => I can't help eating chocolate. :: Can't help +
 "The car needs washed" is something you'll really hear in Pittsburgh and parts of the Midwest. It's regional: smile, understand, and write "needs washing".
 
 ~say
-{Try} {turning} it off and on again. | Tente desligar e ligar de novo.
+{Try} {turning} it off and on again. | Tente desligar e ligar de novo. == Try turning it off and {back on|then on again|back on again}.
 I{'m trying} {to be} nice. It isn't working. | Estou tentando ser legal. Não está dando certo.
-Your hair {needs} {cutting}, and your heart {needs} {using}. | Seu cabelo precisa ser cortado, e seu coração precisa ser usado.
-I {can't help} {noticing} that you're wearing my hat. | Não posso deixar de notar que você está usando o meu chapéu.
-{Help} me {find} my glasses so I can {help} you {look} for them. | Me ajude a achar meus óculos para eu poder te ajudar a procurá-los.
-They {tried} {cutting} costs, they {tried} {raising} prices, and finally they {tried} {to understand} the customer. | Tentaram cortar custos, tentaram subir preços e, por fim, tentaram entender o cliente.
+Your hair {needs} {cutting|to be cut|~a cut}, and your heart {needs} {using|to be used}. | Seu cabelo precisa ser cortado, e seu coração precisa ser usado.
+I {can't help|~couldn't help} {noticing} that you're wearing my hat. | Não posso deixar de notar que você está usando o meu chapéu. == I {can't|couldn't} help but notice that you're wearing my hat.
+{Help} me {find|to find} my glasses so I can {help} you {look|to look} for them. | Me ajude a achar meus óculos para eu poder te ajudar a procurá-los.
+They {tried} {cutting|~to cut} costs, they {tried} {raising|~to raise} prices, and finally they {tried} {to understand|~understanding} the customer. | Tentaram cortar custos, tentaram subir preços e, por fim, tentaram entender o cliente.
 
 ~words
 gate | noun | a door in a fence | portão | The {gate} needs painting. | gate no aeroporto = portão de embarque
@@ -587,8 +587,8 @@ What in the world needs fixing, and what only needs listening to?
 
 ~test
 ? I tried __ the heavy box, but I couldn't move it. :: to lift | lifting | lift
-? You look tired. Your eyes are red. You need {to rest|to sleep|to get some rest}. (rest)
-? [Diga em inglês] Tente colocar mais sal. (experimente) => Try adding more salt. | Try putting in more salt. | Try adding some more salt. | Try putting more salt in it. | Try adding a little more salt.
+? You look tired. Your eyes are red. You need {to rest|to sleep|to get some rest|~some rest|~a rest}. (rest)
+? [Diga em inglês] Tente colocar mais sal. (experimente) => Try {adding|putting in|putting|using} {more|some more|a little more|a bit more} salt. | Try putting {more|some more|a little more} salt {in it|on it}.
 ? [Corrija] The roof needs to repair, so I tried calling him for an hour, but he didn't help me fixing it. => The roof needs repairing, so I tried to call him for an hour, but he didn't help me fix it. | The roof needs to be repaired, so I tried to call him for an hour, but he didn't help me fix it. | The roof needs repairing, so I tried calling him for an hour, but he didn't help me fix it. | The roof needs to be repaired, so I tried calling him for an hour, but he didn't help me fix it.
 open: You're alone in a spaceship and a red light goes on. Speak to Earth: what are you trying to do, what have you tried doing, what needs fixing, and what can't you help seeing out the window?
 
@@ -647,12 +647,12 @@ I'd like to saw your face. => I'd like to have seen your face. | I would like to
 Americans use like to do more than the British, who prefer like doing for pleasure. Both are understood everywhere.
 
 ~say
-I {love} {being} right, and I {hate} {to say} so. | Adoro estar certo, e odeio dizer isso.
+I {love} {being|to be} right, and I {hate} {to say|saying} so. | Adoro estar certo, e odeio dizer isso.
 I{'d like} {to thank} my mother, who told me not to come. | Gostaria de agradecer à minha mãe, que me disse para não vir.
-She {likes} {to count} the money twice, once for the number and once for pleasure. | Ela gosta de contar o dinheiro duas vezes, uma pelo número e outra por prazer.
-I{'d hate} {to be} the one who tells him. | Eu odiaria ser quem conta para ele.
-He{'d like} {to have been} born in another century. | Ele gostaria de ter nascido em outro século.
-Most people {like} {investing} until the first time they{'d like} {to have sold}. | A maioria gosta de investir até a primeira vez em que gostaria de ter vendido.
+She {likes} {to count|counting} the money twice, once for the number and once for pleasure. | Ela gosta de contar o dinheiro duas vezes, uma pelo número e outra por prazer.
+I{'d hate} {to be} the one who tells him. | Eu odiaria ser quem conta para ele. == I'd hate to be the one {to tell|telling|who has to tell} him.
+He{'d like} {to have been} born in another century. | Ele gostaria de ter nascido em outro século. == He {would have liked to be|wishes he had been|wishes he were} born in another century.
+Most people {like} {investing|to invest} until the first time they{'d like} {to have sold}. | A maioria gosta de investir até a primeira vez em que gostaria de ter vendido.
 
 ~words
 pleasure | noun | a feeling of being happy | prazer | It's a {pleasure} to meet you. | my pleasure = de nada; S com som de J
@@ -713,7 +713,7 @@ Which event in history would you like to have seen? Where would you have stood?
 ~test
 ? Would you like __ now, or shall we wait? :: to leave | leaving | leave
 ? I live near the river, and I like {living} there. (live)
-? [Diga em inglês] Gostaria de ter conhecido seu avô. => I'd like to have met your grandfather. | I would like to have met your grandfather. | I wish I had met your grandfather. | I would have liked to meet your grandfather. | I'd have liked to meet your grandfather.
+? [Diga em inglês] Gostaria de ter conhecido seu avô. => I'd {like|love} to have met your grandfather. | I would have {liked|loved} to {meet|have met} your grandfather. | I wish I had met your grandfather.
 ? [Corrija] I would like going out, but my cat hates be alone. => I would like to go out, but my cat hates being alone. | I'd like to go out, but my cat hates to be alone. | I'd like to go out, but my cat hates being alone.
 open: Write your own list for the person who will know you best: what you like, how you like it done, what you'd hate them to forget, and what you'd like to have told them sooner.
 
@@ -767,15 +767,15 @@ I'd rather to go by train. => I'd rather go by train. :: Rather sem to.
 I'd rather you don't call me at work. => I'd rather you didn't call me at work. :: You didn't.
 
 ~usuk
-In American speech you'll also hear "I'd rather you not call me", with the base form. "I'd rather not" alone is a polite and complete refusal.
+In American speech you'll also hear "I'd rather you not call me", with the base form. "I'd rather not" alone is a polite and complete refusal. Many Americans also say "I prefer tea over coffee"; in writing, keep "to".
 
 ~say
-{I'd rather} be lucky {than} smart. | Prefiro ter sorte a ser inteligente.
-{I'd rather not} say. | Prefiro não dizer.
-{Would you rather} fight one duck the size of a horse, or a hundred horses the size of a duck? | Você prefere lutar com um pato do tamanho de um cavalo ou com cem cavalos do tamanho de um pato?
-{I'd rather} you {told} me the truth. | Prefiro que você me diga a verdade.
-She {prefers} old maps {to} new cities. | Ela prefere mapas antigos a cidades novas.
-Some investors {would rather} lose money with everybody {than} make it alone. | Alguns investidores preferem perder dinheiro com todo mundo a ganhar sozinhos.
+{I'd rather} be lucky {than} smart. | Prefiro ter sorte a ser inteligente. == I'd rather be lucky than {intelligent|be smart|be intelligent}. == I prefer being lucky to being {smart|intelligent}.
+{I'd rather not} say. | Prefiro não dizer. == I'd prefer not to say.
+{Would you rather|~Would you prefer to} fight one duck the size of a horse, or a hundred horses the size of a duck? | Você prefere lutar com um pato do tamanho de um cavalo ou com cem cavalos do tamanho de um pato? == {Would you rather|Would you prefer to} fight {one|a} horse-sized duck or a hundred duck-sized horses? == {Would you rather|Would you prefer to} fight a duck the size of a horse or a hundred horses the size of {a duck|ducks}?
+{I'd rather} you {told|tell} me the truth. | Prefiro que você me diga a verdade. == I'd prefer {you to|that you} tell me the truth.
+She {prefers} old maps {to|~over} new cities. | Ela prefere mapas antigos a cidades novas.
+Some investors {would rather} lose money with everybody {than} make it alone. | Alguns investidores preferem perder dinheiro com todo mundo a ganhar sozinhos. == Some investors would rather lose money with everybody than {win|make money|earn money} alone. == Some investors prefer losing money with everybody to {making it|making money|winning} alone.
 
 ~words
 rather | adverb | more happily, preferably; quite | de preferência; um tanto | I'd {rather} not go. | rather cold = um tanto frio
@@ -833,8 +833,8 @@ What would you rather people didn't say to you? What would you prefer to hear?
 
 ~test
 ? I'd rather __ at home tonight. :: stay | to stay | staying
-? He prefers swimming {to} running.
-? [Diga em inglês] Prefiro ir a pé. (hoje) => I'd rather walk. | I'd prefer to walk. | I would rather walk.
+? He prefers swimming {to|~over} running.
+? [Diga em inglês] Prefiro ir a pé. (hoje) => I'd rather {walk|go on foot}. | I'd prefer to {walk|go on foot}.
 ? [Corrija] I prefer live in a small town than in a city, and I'd rather you don't laugh. => I prefer living in a small town to living in a city, and I'd rather you didn't laugh. | I'd rather live in a small town than in a city, and I'd rather you didn't laugh. | I prefer to live in a small town rather than in a city, and I'd rather you didn't laugh.
 open: Two passengers, one seat. Each would rather the other had it, or so they say. Act out their politeness until it becomes a war.
 
@@ -892,12 +892,12 @@ Thank you for help me. => Thank you for helping me. :: For + -ing.
 Same in both. "How about we go?" is also common in American speech, with a full sentence.
 
 ~say
-{How about} {starting} again? | Que tal começar de novo?
-He made his fortune {by} {selling} ice in winter. | Ele fez fortuna vendendo gelo no inverno.
-She's good {at} {listening} {without} {looking} bored. | Ela é boa em escutar sem parecer entediada.
-{After} {thinking} about it, I've decided to stop thinking about it. | Depois de pensar no assunto, decidi parar de pensar nele.
-{In spite of} {having} no money, we ordered dessert. | Apesar de não termos dinheiro, pedimos sobremesa.
-Banks make money {by} {borrowing} short and {lending} long, and lose it {by} {forgetting} that. | Bancos ganham dinheiro tomando emprestado a curto prazo e emprestando a longo, e perdem quando se esquecem disso.
+{How about|What about} {starting} again? | Que tal começar de novo? == {How about|What about} starting over? == {How about we|Why don't we} start {again|over}?
+He made his fortune {by} {selling} ice in winter. | Ele fez fortuna vendendo gelo no inverno. == He made {his|a} fortune {by selling|selling} ice in {winter|the winter}.
+She's good {at} {listening} {without} {looking|seeming|appearing} bored. | Ela é boa em escutar sem parecer entediada.
+{After} {thinking|having thought} about it, I've decided to stop thinking about it. | Depois de pensar no assunto, decidi parar de pensar nele. == After thinking about it, I decided to stop thinking about it.
+{In spite of|Despite} {having} no money, we ordered dessert. | Apesar de não termos dinheiro, pedimos sobremesa. == {In spite of|Despite} not having {any money|money}, we ordered dessert. == {Although|Even though|Though} we {had no|didn't have any} money, we ordered dessert.
+Banks make money {by} {borrowing} short and {lending} long, and lose it {by} {forgetting} that. | Bancos ganham dinheiro tomando emprestado a curto prazo e emprestando a longo, e perdem quando se esquecem disso. == Banks make money {by borrowing|borrowing} {short|short-term} and lending {long|long-term}, and {lose it|they lose it} when they forget that.
 
 ~words
 electricity | noun | power for lights and machines | eletricidade, luz | The {electricity} is out. | nos EUA também: the power is out
@@ -957,7 +957,7 @@ How could you make a stranger's day better without speaking?
 ? She passed the exam __ very hard. :: by studying | with studying | to study
 ? Before {going} to bed, he checks all the doors. (go)
 ? [Diga em inglês] Obrigado por ter me esperado. => Thank you for waiting for me. | Thanks for waiting for me. | Thank you for having waited for me. | Thanks for having waited for me.
-? [Corrija] I'm looking forward to meet you. After to finish work, how about have a coffee? => I'm looking forward to meeting you. After finishing work, how about having a coffee? | I'm looking forward to meeting you. After finishing work, how about having coffee? | I'm looking forward to meeting you. After finishing work, how about a coffee?
+? [Corrija] I'm looking forward to meet you. After to finish work, how about have a coffee? => I'm looking forward to meeting you. After finishing work, how about {having a coffee|having coffee|a coffee|we have a coffee|we have coffee}?
 open: Explain to an alien how to make a friend: by doing what, without doing what, before and after doing what, instead of what.
 
 ~covers
@@ -989,7 +989,7 @@ scene: Eight in the evening. Mrs. Lindgren arrives on her sled. She isn't used t
 ? Rafael is from Recife. He __ the cold. :: isn't used to | didn't use to | doesn't used to || Não está acostumado: isn't used to. || He isn't used to the cold.
 ? She lives alone, and she's used to {living} alone. (live) || To é preposição: -ing. || used to living alone.
 "Get used to" = become used to: "You'll get used to it." || Acostumar-se: get used to.
-? At first I hated the noise, but I {got} used to it. (get) || Passado de get. || I got used to it.
+? At first I hated the noise, but I {got|have gotten} used to it. (get) || Passado de get. || I got used to it.
 Don't mix them: "I used to live alone" (past, finished) and "I'm used to living alone" (it's normal for me). || Used to do = costumava (passado). Be used to doing = estar acostumado.
 ? "He used to get up at five" means: :: He did it in the past, but not now. | It's normal for him now. | He'll do it soon. || Used to + verbo = passado. || in the past, not now
 ? [Diga em inglês] Não estou acostumado a falar em público. => I'm not used to speaking in public. | I'm not used to public speaking. | I'm not used to talking in public. | I am not used to speaking in public. || Be used to + -ing. || I'm not used to speaking in public.
@@ -1010,11 +1010,11 @@ You'll be used to with it soon. => You'll get used to it soon. | You'll be used 
 
 ~say
 You{'ll get used to} it. Everybody says that. | Você vai se acostumar. Todo mundo diz isso.
-I{'m not used to} {being} listened to. | Não estou acostumado a ser escutado.
-She {used to} be shy. Now we{'re getting used to} the opposite. | Ela era tímida. Agora estamos nos acostumando com o contrário.
+I{'m not used to} {being} listened to. | Não estou acostumado a ser escutado. == I'm not used to {being heard|people listening to me}.
+She {used to} be shy. Now we{'re getting used to} the opposite. | Ela era tímida. Agora estamos nos acostumando com o contrário. == She was shy. Now we're getting used to the opposite.
 He{'s used to} {driving} on the left, which explains the fence. | Ele está acostumado a dirigir pela esquerda, o que explica a cerca.
 It took me years {to get used to} my own name. | Levei anos para me acostumar com o meu próprio nome.
-Markets {got used to} cheap money, and nobody {is used to} {paying} for it anymore. | Os mercados se acostumaram com dinheiro barato, e ninguém está mais acostumado a pagar por ele.
+Markets {got used to|have gotten used to} cheap money, and nobody {is used to} {paying} for it anymore. | Os mercados se acostumaram com dinheiro barato, e ninguém está mais acostumado a pagar por ele.
 
 ~words
 get used to | phrase | to begin to feel that something is normal | acostumar-se com | I can't {get used to} this bed. | get used to + -ing
@@ -1072,7 +1072,7 @@ What are people getting used to today that they shouldn't?
 
 ~test
 ? I'm a nurse. I'm used to __ at night. :: working | work | worked
-? It was hard at first, but we {got} used to living without a car. (get)
+? It was hard at first, but we {got|have gotten} used to living without a car. (get)
 ? [Diga em inglês] Você se acostuma. => You get used to it. | You'll get used to it.
 ? [Corrija] I used to living alone, so I don't am used to share a bathroom. => I'm used to living alone, so I'm not used to sharing a bathroom. | I used to live alone, so I'm not used to sharing a bathroom.
 open: You wake up one day and everyone walks backwards. Tell us your first day, your first month and your first year.
@@ -1129,11 +1129,11 @@ The rain didn't stop us to play. => The rain didn't stop us from playing. :: Sto
 Americans say "think about doing" more than "think of doing". "Prevent somebody doing" without from is British.
 
 ~say
-I {apologize for} {shouting}. You{'re deaf in} one ear, and I forgot which. | Peço desculpas por ter gritado. Você é surdo de um ouvido, e esqueci de qual.
-She {dreams of} {opening} a hotel for dogs. | Ela sonha em abrir um hotel para cachorros.
-He {succeeded in} {annoying} everyone before breakfast. | Ele conseguiu irritar todo mundo antes do café.
-{Congratulations on} {surviving} your family. | Parabéns por sobreviver à sua família.
-Nothing {prevents} you {from} {being} kind, except traffic. | Nada impede você de ser gentil, exceto o trânsito.
+I {apologize for|~am sorry for} {shouting|having shouted|yelling}. You{'re deaf in} one ear, and I forgot which. | Peço desculpas por ter gritado. Você é surdo de um ouvido, e esqueci de qual. == {I apologize|I'm sorry} for {shouting|yelling|having shouted}. You're deaf in one ear, and I {forgot|forget|can't remember} {which|which one}.
+She {dreams of|dreams about} {opening} a hotel for dogs. | Ela sonha em abrir um hotel para cachorros. == She {dreams of|dreams about} opening a dog hotel.
+He {succeeded in} {annoying|irritating} everyone before breakfast. | Ele conseguiu irritar todo mundo antes do café. == He managed to {annoy|irritate} everyone before breakfast.
+{Congratulations on} {surviving|having survived} your family. | Parabéns por sobreviver à sua família.
+Nothing {prevents|stops|keeps} you {from} {being} kind, except traffic. | Nada impede você de ser gentil, exceto o trânsito. == Nothing {prevents|stops|keeps} you from being {kind|nice}, except {traffic|the traffic}.
 They {were accused of} {hiding} losses, and they {blamed} the software {for} {finding} them. | Foram acusados de esconder prejuízos, e culparam o software por encontrá-los.
 
 ~words
@@ -1195,7 +1195,7 @@ Who would you like to thank, and for doing what? Why haven't you?
 ~test
 ? I congratulated her __ first prize. :: on winning | for win | to win
 ? The noise prevented us {from} sleeping.
-? [Diga em inglês] Estou pensando em mudar de emprego. => I'm thinking about changing jobs. | I'm thinking of changing jobs. | I'm thinking about changing my job. | I'm thinking about getting a new job.
+? [Diga em inglês] Estou pensando em mudar de emprego. => I'm thinking {about|of} {changing jobs|switching jobs|changing my job|getting a new job|getting another job}.
 ? [Corrija] He apologized me for to be late and insisted to take a taxi. => He apologized to me for being late and insisted on taking a taxi.
 open: Give the speech of someone who has just won a prize for the worst year of their life: whom do they thank, for doing what, whom do they forgive, and what did nobody succeed in preventing?
 
@@ -1232,7 +1232,7 @@ scene: Ten o'clock. They're six hundred shares short, and Dev is having trouble 
 ? Did you have any trouble __ our house? :: finding | to find | for find || Trouble + -ing. || trouble finding our house?
 Spend / waste (time) doing, be busy doing, go swimming / shopping / skiing. || Gastar ou perder tempo fazendo, estar ocupado fazendo, ir nadar: + -ing.
 ? She's busy {packing} her suitcase. (pack) || Busy + -ing. || busy packing.
-? [Diga em inglês] Vale a pena ler este livro. => This book is worth reading. | It's worth reading this book. || Be worth + -ing. || This book is worth reading.
+? [Diga em inglês] Vale a pena ler este livro. => This book is worth {reading|the read}. | {It's worth reading|It's worth it to read|It's worthwhile to read} this book. | Reading this book is worth it. || Be worth + -ing. || This book is worth reading.
 
 ~form
 expression | -ing
@@ -1252,12 +1252,12 @@ She spends hours to look at maps. => She spends hours looking at maps. :: Spend 
 Americans prefer "have trouble" and "have a hard time". "It's no good complaining" is more British; "There's no point" works everywhere.
 
 ~say
-It{'s no use} {hiding}. I can see your feet. | Não adianta se esconder. Estou vendo seus pés.
-{Is it worth} {losing} a friend over a parking space? | Vale a pena perder um amigo por uma vaga?
+It{'s no use|'s no good} {hiding|~to hide}. I can see your feet. | Não adianta se esconder. Estou vendo seus pés. == {There's no point in|There's no point|There's no use} hiding. I can see your feet. == It's {pointless|useless} to hide. I can see your feet.
+{Is it worth} {losing} a friend over a parking space? | Vale a pena perder um amigo por uma vaga? == Is it {worth losing|worth it to lose} a friend {over|for|because of} a {parking space|parking spot}?
 I {spent} my youth {waiting} for my hair to grow, and my old age {watching} it go. | Passei a juventude esperando o cabelo crescer, e a velhice vendo ele ir embora.
-There{'s no point in} {having} a car if you can't find it. | Não adianta ter carro se você não consegue achá-lo.
-We{'re having trouble} {believing} you. | Estamos tendo dificuldade em acreditar em você.
-Before asking if a stock {is worth} {buying}, ask who{'s busy} {selling} it. | Antes de perguntar se vale a pena comprar uma ação, pergunte quem está ocupado vendendo.
+There{'s no point in|'s no point|'s no use|'s no sense in} {having} a car if you can't find it. | Não adianta ter carro se você não consegue achá-lo. == {It's no use|It's no good|It's useless|It's pointless} having a car if you can't find it.
+We{'re having trouble|'re having difficulty|'re having a hard time} {believing} you. | Estamos tendo dificuldade em acreditar em você.
+Before asking if a stock {is worth} {buying}, ask who{'s busy} {selling} it. | Antes de perguntar se vale a pena comprar uma ação, pergunte quem está ocupado vendendo. == Before {asking|you ask} {if|whether} {a stock is worth buying|it's worth buying a stock}, ask who's busy selling it.
 
 ~words
 worthwhile | adjective | good enough for the time or effort | que vale a pena | It was a {worthwhile} trip. | worth, worthless = sem valor
@@ -1315,8 +1315,8 @@ What is there no point in arguing about? What's always worth arguing about?
 ~test
 ? It's a nice town, but it isn't worth __ a whole week there. :: spending | to spend | spend
 ? I had trouble {understanding} her accent at first. (understand)
-? [Diga em inglês] Não adianta discutir com ele. => There's no point in arguing with him. | It's no use arguing with him. | There's no point arguing with him. | It's no good arguing with him.
-? [Corrija] We wasted two hours to look for a hotel. It doesn't worth to travel without a reservation. => We wasted two hours looking for a hotel. It isn't worth traveling without a reservation. | We wasted two hours looking for a hotel. It's not worth traveling without a reservation.
+? [Diga em inglês] Não adianta discutir com ele. => {There's no point in|There's no point|There's no use|It's no use|It's no good} arguing with him. | It's {pointless|useless} to argue with him.
+? [Corrija] We wasted two hours to look for a hotel. It doesn't worth to travel without a reservation. => We wasted two hours looking for a hotel. {It isn't worth traveling|It's not worth it to travel|It isn't worth it to travel} without a reservation.
 open: You're allowed to tell your younger self three things: something not worth worrying about, something worth fighting for and something there's no point in hiding.
 
 ~covers
@@ -1356,7 +1356,7 @@ For somebody to do: "There's no chair for him to sit on." || Para ele sentar: fo
 ? The letter was too small {for} me {to read}. (read, two gaps) || For + pessoa + to. || for me to read.
 So that + can, could, will, would, don't: with a new subject, or a negative, or can. || Para que (sujeito novo, negativa, poder): so that.
 ? I whispered __ nobody would hear. :: so that | for that | to that || Para que ninguém ouvisse. || so that nobody would hear.
-? [Diga em inglês] Eu anotei para não esquecer. => I wrote it down so that I wouldn't forget. | I wrote it down so I wouldn't forget. | I wrote it down so that I won't forget. | I wrote it down so I won't forget. | I wrote it down so as not to forget. | I wrote it down in order not to forget. || So (that) + wouldn't. || I wrote it down so that I wouldn't forget.
+? [Diga em inglês] Eu anotei para não esquecer. => I {wrote it down|noted it down|made a note of it} {so that|so} I {wouldn't|won't|don't|didn't} {forget|forget it}. | I {wrote it down|noted it down} {so as not to|in order not to} {forget|forget it}. || So (that) + wouldn't. || I wrote it down so that I wouldn't forget.
 
 ~form
 purpose | structure
@@ -1377,10 +1377,10 @@ In American speech, "that" often disappears: "I'll write it down so I don't forg
 ~say
 {What} are friends {for}? | Para que servem os amigos?
 I didn't come here {to be} polite. | Não vim aqui para ser educado.
-She closed the window {so that} the song {wouldn't} get out. | Ela fechou a janela para que a música não saísse.
-It{'s time} {for} you {to choose} a horse. | Está na hora de você escolher um cavalo.
-He bought a bigger table {for} people he hadn't met yet. | Ele comprou uma mesa maior para pessoas que ainda não tinha conhecido.
-Companies borrow {to grow}, {to survive}, or {so that} the next manager {will} have something {to explain}. | Empresas tomam empréstimos para crescer, para sobreviver ou para que o próximo gerente tenha algo a explicar.
+She closed the window {so that|so} the song {wouldn't|couldn't|~didn't} get out. | Ela fechou a janela para que a música não saísse. == She closed the window {so that|so} the {song|music} {wouldn't|couldn't} {get out|escape|leave}. == She closed the window to keep the {song|music} from {getting out|escaping}.
+It{'s time} {for} you {to choose|to pick} a horse. | Está na hora de você escolher um cavalo. == It's time you {chose|picked} a horse.
+He bought a bigger table {for} people he hadn't met yet. | Ele comprou uma mesa maior para pessoas que ainda não tinha conhecido. == He bought a {bigger|larger} table for people he {hadn't met yet|still hadn't met|didn't know yet}.
+Companies borrow {to grow}, {to survive}, or {so that|so} the next manager {will|can} have something {to explain}. | Empresas tomam empréstimos para crescer, para sobreviver ou para que o próximo gerente tenha algo a explicar. == Companies {borrow|borrow money|take out loans} to grow, to survive, or {so that|so} the next manager {will have|has} something to explain.
 
 ~words
 purpose | noun | the reason for doing something | propósito, finalidade | What's the {purpose} of your visit? | on purpose = de propósito
@@ -1438,8 +1438,8 @@ What do you do so that other people won't worry?
 ~test
 ? I need a box __ these books in. :: to put | for put | for putting
 ? He gave me his number {so that|so} I could call him. (purpose)
-? [Diga em inglês] Para que serve isto? => What's this for? | What is this for?
-? [Corrija] We went to the mall for buy a present, and we left early for that we don't miss the bus. => We went to the mall to buy a present, and we left early so that we wouldn't miss the bus. | We went to the mall to buy a present, and we left early so we wouldn't miss the bus.
+? [Diga em inglês] Para que serve isto? => What's this {for|used for|good for}?
+? [Corrija] We went to the mall for buy a present, and we left early for that we don't miss the bus. => We went to the mall to buy a present, and we left early {so that we wouldn't|so we wouldn't|so that we didn't|so we didn't|so as not to|in order not to} miss the bus.
 open: Empty your bag or your pockets in front of a border guard from the year 3000. Explain what each thing is for, and why you carry it.
 
 ~covers
@@ -1498,12 +1498,12 @@ He was the first person arrive. => He was the first person to arrive. :: To arri
 Same in both. Americans say "Nice to meet you" on meeting, and "Nice meeting you" when they leave.
 
 ~say
-You{'re impossible} {to surprise}. | Você é impossível de surpreender.
-It{'s stupid} {of} me {to ask}, but are you alive? | É bobagem minha perguntar, mas você está vivo?
-I{'m sorry to} {interrupt}, but the kitchen is on fire. | Desculpe interromper, mas a cozinha está pegando fogo.
-He{'s always the last to} {know} and {the first to} {tell}. | Ele é sempre o último a saber e o primeiro a contar.
-That{'s a hard thing} {to say}, and it was brave {of} you {to say} it. | É uma coisa difícil de dizer, e foi corajoso da sua parte dizer.
-Risk is {easy to} sell, {hard to} price and {the last thing to} appear in the photo. | O risco é fácil de vender, difícil de precificar e a última coisa a aparecer na foto.
+You{'re impossible} {to surprise}. | Você é impossível de surpreender. == It's impossible to surprise you.
+It{'s stupid|'s silly|'s foolish|'s dumb} {of} me {to ask}, but are you alive? | É bobagem minha perguntar, mas você está vivo?
+I{'m sorry to} {interrupt}, but the kitchen is on fire. | Desculpe interromper, mas a cozinha está pegando fogo. == {I'm sorry|Sorry} {to interrupt|for interrupting}, but the kitchen is on fire.
+He{'s always the last to} {know} and {the first to} {tell}. | Ele é sempre o último a saber e o primeiro a contar. == He's always the last {one|person} to know and the first {one|person} to tell.
+That{'s a hard thing|'s a difficult thing} {to say}, and it was brave {of} you {to say} it. | É uma coisa difícil de dizer, e foi corajoso da sua parte dizer. == {That's|It's} {a hard thing|a difficult thing|hard|difficult} to say, and it was {brave|courageous} of you to say {it|that|so}.
+Risk is {easy to} sell, {hard to|difficult to} price and {the last thing to} appear in the photo. | O risco é fácil de vender, difícil de precificar e a última coisa a aparecer na foto.
 
 ~words
 please | verb | to make someone happy | agradar | She's hard to {please}. | pleased, pleasant, pleasure
@@ -1605,7 +1605,7 @@ Sorry to bother you (now). Sorry for shouting / that I shouted (before). || Desc
 ? I'm sorry __ you yesterday. I was in a bad mood. :: for shouting at | to shout at | of shouting at || Já aconteceu. || sorry for shouting at you.
 Want to do but think of doing; hope to do but dream of doing; allow somebody to do but prevent somebody from doing. || Pares parecidos com estruturas diferentes: decore juntos.
 ? They didn't allow us __, and the noise prevented us from sleeping. :: to rest | resting | of resting || Allow + to. || allow us to rest.
-? [Diga em inglês] Tenho medo de voar. => I'm afraid of flying. | I'm scared of flying. | I'm afraid to fly. || Medo em geral: of flying. || I'm afraid of flying.
+? [Diga em inglês] Tenho medo de voar. => I'm {afraid|scared} {of flying|to fly}. | I have a fear of flying. || Medo em geral: of flying. || I'm afraid of flying.
 
 ~form
 to do | preposition + -ing
@@ -1624,12 +1624,12 @@ I'm sorry for tell you, but you didn't pass. => I'm sorry to tell you, but you d
 Same in both. "Scared to" and "scared of" work exactly like "afraid", and Americans use them more in speech.
 
 ~say
-Don't be {afraid} {to ask}. | Não tenha medo de perguntar.
-He{'s} {afraid of} {being forgotten}, so he never leaves. | Ele tem medo de ser esquecido, então nunca vai embora.
-I{'d be interested} {to know} who paid for this. | Eu gostaria de saber quem pagou por isto.
-{Sorry to} {call} so late. It{'s about} your roof. | Desculpe ligar tão tarde. É sobre o seu telhado.
-She{'s} not {afraid to} {fall}. She{'s} {afraid of} {landing}. | Ela não tem medo de cair. Tem medo de aterrissar.
-A good banker is {afraid of} {losing} your money and not {afraid to} {tell} you. | Um bom banqueiro tem medo de perder o seu dinheiro e não tem medo de lhe dizer isso.
+Don't be {afraid|scared} {to ask}. | Não tenha medo de perguntar.
+He{'s} {afraid of|scared of} {being forgotten}, so he never leaves. | Ele tem medo de ser esquecido, então nunca vai embora.
+I{'d be interested|~'d like|~'d love} {to know} who paid for this. | Eu gostaria de saber quem pagou por isto.
+{Sorry to|I'm sorry to} {call} so late. It{'s about} your roof. | Desculpe ligar tão tarde. É sobre o seu telhado. == {Sorry|I'm sorry} for calling so late. It's about your roof.
+She's not {afraid to fall|afraid of falling|scared of falling}. She's {afraid of landing|scared of landing}. | Ela não tem medo de cair. Tem medo de aterrissar.
+A good banker is {afraid of|scared of} {losing} your money and not {afraid to|scared to} {tell} you. | Um bom banqueiro tem medo de perder o seu dinheiro e não tem medo de lhe dizer isso.
 
 ~words
 scared | adjective | afraid | com medo, assustado | I'm {scared} of heights. | scare (verb), scary
@@ -1688,7 +1688,7 @@ What do you dream of doing? What do you hope to do? Why aren't they the same thi
 ~test
 ? I was afraid __ late, so I ran. :: of being | to being | be
 ? I'm sorry {to bother|for bothering} you, but have you got a minute? (bother)
-? [Diga em inglês] Ela tem medo de perder o emprego. => She's afraid of losing her job. | She is afraid of losing her job. | She's scared of losing her job.
+? [Diga em inglês] Ela tem medo de perder o emprego. => She's {afraid|scared} of losing her job. | She's {afraid|scared} {she'll|she might} lose her job.
 ? [Corrija] I'm interested to buy your car, but I'm afraid of ask the price. => I'm interested in buying your car, but I'm afraid to ask the price.
 open: Someone stands at the open door of an airplane with a parachute. Write what they're afraid of, afraid to do, sorry for and interested to see, in the last ten seconds.
 
@@ -1745,12 +1745,12 @@ I listened her singing in the shower. => I listened to her singing in the shower
 Same in both. In the passive you need "to" or "-ing": "He was seen to leave", "He was seen leaving". Americans prefer the second.
 
 ~say
-I {heard} you {come} in at four. | Ouvi você entrar às quatro.
-{Did you feel} the house {move}? | Você sentiu a casa se mexer?
-We {watched} the cat {think} about it. | Ficamos vendo o gato pensar no assunto.
-I {can smell} something {burning}, and it isn't my fault. | Estou sentindo cheiro de queimado, e a culpa não é minha.
-They {caught} him {writing} poems at work. | Pegaram ele escrevendo poemas no trabalho.
-In 2008 people {saw} the numbers {falling}, {heard} the experts {talking}, and {felt} the floor {disappear}. | Em 2008 as pessoas viram os números caindo, ouviram os especialistas falando e sentiram o chão sumir.
+I {heard} you {come|coming} in at four. | Ouvi você entrar às quatro. == I heard you {get in|getting in} at four.
+{Did you feel} the house {move|moving}? | Você sentiu a casa se mexer?
+We {watched} the cat {think|thinking} about it. | Ficamos vendo o gato pensar no assunto.
+I {can smell|smell} something {burning}, and it isn't my fault. | Estou sentindo cheiro de queimado, e a culpa não é minha. == Something smells {burned|burnt}, and it isn't my fault. == It smells like something's burning, and it isn't my fault.
+They {caught} him {writing} poems at work. | Pegaram ele escrevendo poemas no trabalho. == They caught him writing {poems|poetry} at work. == He {was|got} caught writing {poems|poetry} at work.
+In 2008 people {saw} the numbers {falling|fall}, {heard} the experts {talking|talk}, and {felt} the floor {disappear|disappearing}. | Em 2008 as pessoas viram os números caindo, ouviram os especialistas falando e sentiram o chão sumir.
 
 ~words
 tower | noun | a tall narrow building or structure | torre | He's climbing the {tower}. | rima com flower
@@ -1810,7 +1810,7 @@ What have you caught yourself doing lately? What did somebody catch you doing on
 ? I heard the rain __ on the roof all night. :: falling | to fall | fell
 ? I saw him {drop} the glass. It broke. (drop, whole action)
 ? [Diga em inglês] Eu nunca vi você chorar. => I've never seen you cry. | I have never seen you cry. | I've never seen you crying.
-? [Corrija] I saw her to cross the street, and then I heard a car to stopping. => I saw her cross the street, and then I heard a car stopping. | I saw her cross the street, and then I heard a car stop. | I saw her crossing the street, and then I heard a car stop.
+? [Corrija] I saw her to cross the street, and then I heard a car to stopping. => I saw her {cross|crossing} the street, and then I heard a car {stopping|stop}.
 open: Describe a crowd watching something that we can't see. What do they see happen? What do you see them doing? Let us guess what it is.
 
 ~covers
@@ -1865,11 +1865,11 @@ Same in both. These openings are more common in writing. In speech Americans say
 
 ~say
 She left {laughing}. | Ela saiu rindo.
-{Not having} a plan, they had a sandwich. | Não tendo um plano, comeram um sanduíche.
+{Not having} a plan, they had a sandwich. | Não tendo um plano, comeram um sanduíche. == Not having a plan, they ate a sandwich. == Having no plan, they {ate|had} a sandwich.
 I spent the wedding {hiding} from my aunt. | Passei o casamento me escondendo da minha tia.
-{Having said} goodbye twice, he couldn't very well stay. | Tendo se despedido duas vezes, ele não podia mais ficar.
-{Being} the only one awake, I was elected. | Sendo o único acordado, fui eleito.
-{Having bought} at the top and {sold} at the bottom, he became a professor of finance. | Tendo comprado no topo e vendido no fundo, ele se tornou professor de finanças.
+{Having said} goodbye twice, he couldn't very well stay. | Tendo se despedido duas vezes, ele não podia mais ficar. == Having said goodbye twice, he {couldn't stay anymore|couldn't stay any longer|could no longer stay}.
+{Being} the only one awake, I was elected. | Sendo o único acordado, fui eleito. == Being the only person awake, I was elected.
+{Having bought} at the top and {sold} at the bottom, he became a professor of finance. | Tendo comprado no topo e vendido no fundo, ele se tornou professor de finanças. == Having bought at the top and sold at the bottom, he became a finance professor.
 
 ~words
 coin | noun | a round piece of metal money | moeda | It's a jar full of {coins}. | flip a coin = cara ou coroa

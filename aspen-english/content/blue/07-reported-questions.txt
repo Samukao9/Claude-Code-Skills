@@ -39,7 +39,7 @@ He {said} he{'d} call, and he {said} it with his coat on. | Ele disse que ligari
 You {said} it {was} easy! | Você disse que era fácil!
 My father always {said} that money {can't} swim. | Meu pai sempre dizia que dinheiro não sabe nadar.
 They {told} us they {had} never {seen} a crowd like that. | Eles nos disseram que nunca tinham visto uma multidão assim.
-In March he {said} prices {would} fall, and in April he {said} he {had never said} it. | Em março ele disse que os preços cairiam, e em abril disse que nunca tinha dito isso.
+In March he {said} prices {would} fall, and in April he {said} he {had never said|~never said} it. | Em março ele disse que os preços cairiam, e em abril disse que nunca tinha dito isso.
 
 ~words
 claim | verb | to say something is true without proof | alegar, afirmar | He {claims} he saw it. | a claim; falso amigo: reclamar = complain
@@ -137,7 +137,7 @@ Negative: not to: "He asked me not to tell anyone." || Negativa: not antes do to
 ? "Don't shout," I said to him. = I told him __. :: not to shout | to don't shout | no shout || Not to + verbo. || I told him not to shout.
 Other verbs work the same way: warn, advise, remind, invite, beg, order. || Avisar, aconselhar, lembrar, convidar, implorar, ordenar: mesma estrutura.
 ? He {warned} me not to open the door. (He said it was dangerous: warn) || Avisou do perigo. || He warned me not to.
-? [Diga em inglês] Ela me pediu para não contar ao Tyler. => She asked me not to tell Tyler. || Asked me not to. || She asked me not to tell Tyler.
+? [Diga em inglês] Ela me pediu para não contar ao Tyler. => She asked me {not to|to not} tell Tyler. || Asked me not to. || She asked me not to tell Tyler.
 
 ~form
 direct | reported
@@ -155,8 +155,8 @@ He told that he was tired. => He said that he was tired. | He told us that he wa
 Same in both. In American speech "said to" is common for instructions: "The sign said to wait." "Mom said to call her."
 
 ~say
-I {told} you {not to} press that. | Eu te disse para não apertar isso.
-She {asked} me {to} be honest, and then she {told} me {to} leave. | Ela me pediu para ser sincero, e depois me mandou embora.
+I {told} you {not to} press that. | Eu te disse para não apertar isso. == I told you not to push that.
+She {asked} me {to} be honest, and then she {told} me {to} leave. | Ela me pediu para ser sincero, e depois me mandou embora. == She asked me to be honest, and then she {sent me away|kicked me out|told me to go away}.
 Nobody {told} me anything. | Ninguém me disse nada.
 The sign {says to} push. The door {says to} think again. | A placa diz para empurrar. A porta diz para pensar melhor.
 He {begged} us {not to} open the letter. | Ele implorou que não abríssemos a carta.
@@ -189,7 +189,7 @@ Maya: She'll order you to.
 
 ~read Instructions from my mother
 My mother told me never to trust a man with clean boots. She told me to count my change, to salt the water, to look up. She asked me to look after my brother, and she asked him to look after me, and she told neither of us. When I left, she stood at the gate and warned me not to sit near the driver, not to sit at the back and not to sit next to anyone who said he was a poet. "What did she say?" asked the poet. I'd fallen asleep on him. "She told me not to talk to you," I said. He asked me to give her his regards. He had terrible boots. Years later, when she was very ill, I told her that. She asked me to come closer. She'd forgotten the names of the months by then, but she remembered the bus. "I told you to look up," she said, "and you were looking at boots."
-? Whom did the writer sit next to? => A poet. | The poet. | A poet with terrible boots.
+? Who did the writer sit next to? => A poet. | The poet. | A poet with terrible boots.
 ? What does the mother mean at the end? :: Pay attention to bigger things than rules. | The boots were clean. | The bus was late.
 ? She told me {not to sit} near the driver. (not / sit)
 
@@ -220,7 +220,7 @@ What would you ask your future self to remember, and warn your past self not to 
 ~test
 ? He __ goodbye and left. :: said | told | asked
 ? The police {told|ordered} us {not to move}. ("Don't move!") || dois espaços
-? [Diga em inglês] Eles me convidaram para jantar com eles. => They invited me to have dinner with them. | They invited me to dinner with them. | They invited me to eat dinner with them.
+? [Diga em inglês] Eles me convidaram para jantar com eles. => They invited me {to have dinner|to dinner|to eat dinner|for dinner} with them. | They invited me {to|for} dinner.
 ? [Corrija] She said me to don't be late, and I told that I will try. => She told me not to be late, and I said that I would try. | She told me not to be late, and I said I would try. | She told me not to be late, and I told her that I would try. | She told me not to be late, and I told her I would try. | She told me not to be late, and I said I'd try.
 open: You've just come out of a room where a king, a cook and a child were all giving orders at once. Report to the people outside: who told whom to do what?
 
@@ -279,7 +279,7 @@ How long you are waiting? => How long have you been waiting? :: Have you been.
 "Whom" is correct after a preposition in formal English, but Americans say "Who are you talking to?" Nobody says "To whom are you talking?" without a bow tie.
 
 ~say
-{Who's} in charge here? | Quem é o responsável aqui?
+{Who's} in charge here? | Quem é o responsável aqui? == Who's responsible here?
 {What happened} to your eyebrows? | O que aconteceu com as suas sobrancelhas?
 {Who does} she {think} she is? | Quem ela pensa que é?
 {What are} you so afraid {of}? | Do que você tem tanto medo?
@@ -313,7 +313,7 @@ Eleanor: My sister. Isn't this live?
 
 ~read Questions my daughter asked on the train
 Who drives when he's asleep? What does the river do at night? Who told the cows? How long has that man been old? Doesn't he mind? What's under the under? If the train is going fast, why am I sitting still? Who did you belong to before me? Where do tunnels go when we're not in them? I answered the first three. The man, who'd been old since Milwaukee, leaned over. "What do you do," he asked her, "when you don't know?" She thought about it. "I ask," she said. "And who answers?" "She does." She pointed at me with her sandwich. "And who does she ask?" There was a field with one white horse in it, and it went by. My daughter turned around and looked at me, for the first time, as if I might have come from somewhere. "Who do you ask?" she said.
-? What does the daughter suddenly understand? :: Her mother is a person who doesn't know everything. | The train is late. | The man is her grandfather.
+? What does the daughter suddenly understand? :: Her own parent doesn't know everything. | The train is late. | The man is her grandfather.
 ? Who asked "And who answers?" => The old man. | The man. | The man on the train.
 ? Who {told} the cows? (tell)
 
@@ -382,7 +382,7 @@ Yes/no questions need if or whether: "Do you know if they're open?" || Pergunta 
 ? I have no idea __ he's coming or not. :: whether | that | what || Sim ou não. || whether he's coming or not.
 Reported questions work the same way: "He asked me where I had been." || Pergunta contada: He asked me where I was. Sem ponto de interrogação.
 ? "How old are you?" = She asked me how old {I was}. (two words) || Ordem normal, um passo atrás. || how old I was.
-? [Diga em inglês] Você sabe a que horas a loja fecha? => Do you know what time the store closes? | Do you know when the store closes? || Sem does, com -s. || what time the store closes.
+? [Diga em inglês] Você sabe a que horas a loja fecha? => Do you know {what time|when|at what time} the store closes? || Sem does, com -s. || what time the store closes.
 
 ~form
 direct | inside
@@ -400,12 +400,12 @@ He asked me did I have a car. => He asked me if I had a car. | He asked me wheth
 Same in both. Polite American questions love this: "Could you tell me where the restroom is?" (not "toilet").
 
 ~say
-{Do you have any idea} how late {it is}? | Você tem ideia de como é tarde?
-I {wonder} who {they are}. | Fico me perguntando quem eles são.
+{Do you have any idea} how late {it is}? | Você tem ideia de como é tarde? == Do you {know|realize} how late it is?
+I {wonder} who {they are}. | Fico me perguntando quem eles são. == {I keep|I'm} wondering who they are.
 Nobody knows what {she does} all day. | Ninguém sabe o que ela faz o dia todo.
-He {asked} me {if} I{'d ever been} in love, and I {asked} him {if} he {wanted} fries. | Ele me perguntou se eu já tinha me apaixonado, e eu perguntei se ele queria batata frita.
-{Can you tell me} why there{'s} a goat in the elevator? | Pode me dizer por que há um bode no elevador?
-Investors always ask how much they{'ll make}, and never {whether} they {can} sleep. | Investidores sempre perguntam quanto vão ganhar, e nunca se vão conseguir dormir.
+He {asked} me {if|whether} I{'d ever been} in love, and I {asked} him {if|whether} he {wanted} fries. | Ele me perguntou se eu já tinha me apaixonado, e eu perguntei se ele queria batata frita.
+{Can you tell me|Could you tell me} why there{'s} a goat in the elevator? | Pode me dizer por que há um bode no elevador?
+Investors always ask how much they{'ll make}, and never {whether|if} they {can|~'ll be able to} sleep. | Investidores sempre perguntam quanto vão ganhar, e nunca se vão conseguir dormir. == Investors always ask how much they'll {make|earn}, and never {whether|if} they'll be able to sleep.
 
 ~words
 restroom | noun | a public bathroom | banheiro (público) | Do you know where the {restroom} is? | nos EUA; toilet = o vaso
@@ -502,7 +502,7 @@ Me too: So + auxiliary + I. Me neither: Neither + auxiliary + I. || Eu também: 
 ? "I can't swim." "__" :: Neither can I. | So can't I. | Neither I can. || Neither + auxiliar + sujeito. || Neither can I.
 I think so, I hope so, I guess so, I'm afraid so. Negative: I don't think so, but I hope not, I guess not, I'm afraid not. || Acho que sim, espero que sim. Espero que não: I hope not. Acho que não: I don't think so.
 ? "Is it going to break?" "I {hope not}." (I don't want it to) || Com hope: not. || I hope not.
-? [Diga em inglês] Acho que não. => I don't think so. || Com think: I don't think so. || I don't think so.
+? [Diga em inglês] Acho que não. => I don't think so. | I guess not. || Com think: I don't think so. || I don't think so.
 
 ~form
 meaning | positive | negative
@@ -520,10 +520,10 @@ I think that yes. => I think so. :: Acho que sim: I think so.
 "Me too" and "Me neither" are the everyday American answers. "So do I" is a little more careful. "I suppose so" is more British; Americans say "I guess so".
 
 ~say
-"I love you." "{So does} my dentist." | "Eu te amo." "Meu dentista também."
+"I love you." "{So does} my dentist." | "Eu te amo." "Meu dentista também." == "I love you." "My dentist does too."
 You don't believe me, {do} you? Nobody {does}. | Você não acredita em mim, acredita? Ninguém acredita.
 I {hope not}, but I {think so}. | Espero que não, mas acho que sim.
-He can't cook. {Neither can} I. We eat a lot of apples. | Ele não sabe cozinhar. Nem eu. Comemos muita maçã.
+He can't cook. {Neither can|~Nor can} I. We eat a lot of apples. | Ele não sabe cozinhar. Nem eu. Comemos muita maçã. == He {can't|doesn't know how to} cook. {Me neither|Neither do I|I can't either}. We eat a lot of apples.
 "I've never told anyone this." "{Haven't} you?" | "Nunca contei isso a ninguém." "Não contou?"
 "Will rates go up?" "I{'m afraid so}." "{So is} everybody. That's why they will." | "Os juros vão subir?" "Receio que sim." "Todo mundo receia. É por isso que vão."
 
@@ -585,8 +585,8 @@ Will robots write poems people cry over? Is that good? Answer first in three wor
 
 ~test
 ? "I've never been to Asia." "__" :: Neither have I. | So have I. | Neither did I.
-? "Is she going to be all right?" "I {hope so}. We're all worried." (two words)
-? [Diga em inglês] "Estou cansada." "Eu também." => "I'm tired." "So am I." | "I'm tired." "Me too."
+? "Is she going to be all right?" "I {hope so|~think so|~believe so}. We're all worried." (two words)
+? [Diga em inglês] "Estou cansada." "Eu também." => "I'm tired." "{So am I|Me too|I am too|Same here}."
 ? [Corrija] "I don't speak Greek." "So do I. And you like it?" "I think yes." => "I don't speak Greek." "Neither do I. Do you like it?" "I think so." | "I don't speak Greek." "Neither do I. And do you like it?" "I think so." | "I don't speak Greek." "Me neither. Do you like it?" "I think so."
 open: Two spies from enemy countries share a table by accident. They discover, one short answer at a time, that they have the same life.
 
@@ -627,7 +627,7 @@ Special ones: "I'm late, aren't I?" "Nobody called, did they?" "Let's go, okay?"
 ? I'm on the list, {aren't} I? || Com I am, a tag é aren't I. || aren't I?
 Voice down = I'm sure, agree with me. Voice up = a real question. || Voz descendo: só confirme. Voz subindo: quero saber mesmo.
 ? You want a real answer. Your voice at the end goes __. :: up | down | nowhere || Pergunta de verdade: sobe. || up
-? [Diga em inglês] Você sabe nadar, né? => You can swim, can't you? | You know how to swim, don't you? || Can: can't you. || You can swim, can't you?
+? [Diga em inglês] Você sabe nadar, né? => You can swim, {can't you|right|huh}? | You know how to swim, {don't you|right|huh}? || Can: can't you. || You can swim, can't you?
 
 ~form
 sentence | tag
@@ -646,10 +646,10 @@ You don't have a light, don't you? => You don't have a light, do you? :: Negativ
 The British use tags all the time. Americans use fewer; they often say "right?" or "huh?": "Cold, huh?" "You're new, right?"
 
 ~say
-You{'re not} going to cry, {are you}? | Você não vai chorar, vai?
-That {was} close, {wasn't it}? | Essa foi por pouco, não foi?
-You {didn't} tell her, {did you}? | Você não contou para ela, contou?
-We{'ve} met before, {haven't we}? | A gente já se conhece, não é?
+You{'re not} going to cry, {are you}? | Você não vai chorar, vai? == You won't cry, will you?
+That {was} close, {wasn't it}? | Essa foi por pouco, não foi? == That was {close|a close call|a close one}, {wasn't it|right|huh}?
+You {didn't} tell her, {did you}? | Você não contou para ela, contou? == You haven't told her, have you?
+We{'ve} met before, {haven't we}? | A gente já se conhece, não é? == We already know each other, {don't we|right|huh}? == We've met before, {right|huh}?
 Nobody {saw} us, {did they}? | Ninguém nos viu, viu?
 If everyone at the bank {knew}, then it {wasn't} really a secret, {was it}? | Se todo mundo no banco sabia, então não era bem um segredo, era?
 
