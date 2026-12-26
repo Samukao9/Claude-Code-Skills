@@ -119,9 +119,8 @@ const none = s => s.replace(/\b(do|does|did) not have any (?=\w)/g, (all, helper
   .replace(/\b(will|fut|would|could|should|might|can|must) not (\w+) any (?=\w)/g, '$1 $2 no ').replace(/\bdo not (know|want|need|see|like|say|do|have) any(body|thing|where)\b/g, '$1 no$2');
 const HAVING = { do: 'have', does: 'has', did: 'had' };
 
-/** A sentence in English to be corrected, or a question about a text, opens nothing of Portuguese. */
-const ENGLISH = /\b(?:the|is|are|was|were|does|did|you|she|they|what|why|who|how)\b/i;
-const portuguese = from => (ENGLISH.test(from) ? '' : from);
+/** A sentence to correct and a question about a text are in English (`true`): there is no Portuguese to say what the words could become. */
+const portuguese = from => (typeof from === 'string' ? from : '');
 
 const names = text => (text.match(/(?<=[^.!?"] )\p{Lu}[\p{L}]+/gu) ?? []).map(w => w.toLowerCase());
 const subjects = text => `(?:${[SUBJECT, ...names(text)].join('|')})\\b`;
@@ -149,7 +148,7 @@ const JA = says('já'), ISSO = says('(?<!(?:além|apesar) )[nd]?isso'), POINTS_A
 const whole = from => [resumed, doing, none, alone(from), ...(JA.test(from) ? [asked] : []), ...(HOURS.test(from) ? [clock] : []),
   ...(POINTS_AT.test(from) ? [] : ISSO.test(from) ? [pointed] : ESSE.test(from) || SOMEBODY.test(from) ? [] : [unnamed])];
 
-/** @param {string[]} mine readings of the answer @param {string[]} theirs readings of `target` @param {string} from what was put into English */
+/** @param {string[]} mine readings of the answer @param {string[]} theirs readings of `target` @param {string|true} from the Portuguese that was put into English, or `true` */
 export function alike(mine, theirs, target, from) {
   const pt = portuguese(from), rules = rulesFor(target, pt), later = FUTURE.test(pt), looks = pt ? whole(pt) : [];
   const plain = s => looks.reduce((t, look) => look(t), rules.reduce((t, [x, y]) => t.replace(x, y), later ? future(s) : s));

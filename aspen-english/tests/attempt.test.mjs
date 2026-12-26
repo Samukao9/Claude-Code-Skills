@@ -203,5 +203,16 @@ test('a sentence of the learner may use another word for the same thing, unless 
   assert.equal(said({ instr: 'Reescreva com *that*', stem: 'I think he is right.', answers: ['I think that he is right.'] }, 'I think he is right.').status, 'open');
   assert.equal(said({ stem: 'I saw a film yesterday.', answers: ['I saw a movie yesterday.'] }, 'I saw a film yesterday.').status, 'open', 'the sentence to correct is never its own correction');
   assert.equal(said({ lang: 'pt', stem: 'As crianças adoram neve.', answers: ['Children love snow.'] }, 'Kids loves snow').hints[0], 'Kids l___ snow');
-  assert.deepEqual([pt, { stem: 'Who is asleep?', answers: ['The kids.'] }, { ...pt, instr: 'Diga em inglês' }, { ...pt, lang: undefined, instr: 'Passe para a negativa' }, { ...pt, stem: '' }].map(q => fromOf({ k: 'full', ...q }) !== ''), [true, true, true, false, false]);
+  assert.deepEqual([pt, { stem: 'Who is asleep?', answers: ['The kids.'] }, { ...pt, instr: 'Diga em inglês' }, { ...pt, lang: undefined, instr: 'Passe para a negativa' }, { ...pt, stem: '' }].map(q => !!fromOf({ k: 'full', ...q })), [true, true, true, false, false]);
+});
+
+test('only a sentence in Portuguese opens what its words can become, and its own accents never close it', () => {
+  const said = (q, answer) => submit(startAttempt({ k: 'full', ...q }), answer).status;
+  const papers = { lang: 'pt', stem: 'Os papéis já estão sendo impressos, e ninguém está bravo.', answers: ['The papers are already being printed, and nobody is angry.'] };
+  assert.equal(said(papers, 'The papers are already being printed, and nobody is mad.'), 'right', '"papéis" ends in "is"');
+  assert.equal(said({ lang: 'pt', stem: 'Ele não está bravo. (comece com He)', answers: ["He isn't angry."] }, "He isn't mad."), 'right', 'the note is in English');
+  // "Come" and "me" are words of both languages. A sentence to correct never says what else the words could be.
+  assert.equal(fromOf({ k: 'full', lang: 'pt', stem: 'Me ajude.', answers: ['Help me.'] }), 'Me ajude.');
+  assert.equal(fromOf({ k: 'full', stem: 'My phone stole yesterday.', answers: ['My phone was stolen yesterday.'] }), true);
+  assert.equal(fromOf({ k: 'full', stem: 'I am right.', answers: ['I am right.'] }), false);
 });

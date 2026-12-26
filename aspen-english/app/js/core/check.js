@@ -308,7 +308,7 @@ function capitals(answer, target, inside) {
 /**
  * @param {string} answer what the learner typed
  * @param {string[]} accepted accepted answers, best one first. One that begins with "~" is right English and is not what is asked
- * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string, inside?: boolean, from?: string}} [opts] `after`: the words that follow, when the answer is a piece of a sentence. `inside`: that piece does not open it. `from`: what the learner puts into words of their own, a sentence in Portuguese or a question about a text
+ * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string, inside?: boolean, from?: string|true}} [opts] `after`: the words that follow, when the answer is a piece of a sentence. `inside`: that piece does not open it. `from`: the learner puts it into words of their own: the sentence in Portuguese, or `true` for a question about a text
  * @returns {{verdict: 'right'|'typo'|'aside'|'wrong'|'empty', target: string, diff: object[], typos?: {got: string, want: string, spoken?: boolean}[], caps?: string[], close?: boolean, alike?: boolean}} `alike`: right, in other words than `target`
  */
 export function checkAnswer(answer, accepted, opts = {}) {

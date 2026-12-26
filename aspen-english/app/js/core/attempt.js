@@ -3,8 +3,8 @@ import { checkAnswer, maskHint } from './check.js';
 
 /** A sentence that the learner writes. No list has all the right ways to say it, so the app never closes it: the learner asks for the answer. What was dictated and the spelling of a word have only one. */
 export const ownWords = q => q.k === 'full' && !!q.stem && !q.spell;
-/** What the learner puts into words of their own: a sentence in Portuguese, or a question about a text. An exercise about a form ("Passe para a negativa") keeps its words, and the sentence to correct is never its own correction. */
-export const fromOf = q => (ownWords(q) && (q.lang === 'pt' || (!q.instr && checkAnswer(q.stem, q.answers, { from: q.stem }).verdict !== 'right')) ? q.stem : '');
+/** Whether the learner puts it into words of their own: the sentence in Portuguese, or `true` for a question about a text. An exercise about a form ("Passe para a negativa") keeps its words, and the sentence to correct is never its own correction. */
+export const fromOf = q => ownWords(q) && (q.lang === 'pt' ? q.stem : !q.instr && checkAnswer(q.stem, q.answers, { from: true }).verdict !== 'right');
 const accepted = q => (q.k === 'pick' ? [q.options[0]] : q.k === 'gap' ? null : q.answers);
 const gapsOf = q => q.stem.filter(Array.isArray);
 /** What a gap is read with: the words right after it and after its clue, or nothing when a comma or the end of the sentence closes it. */
