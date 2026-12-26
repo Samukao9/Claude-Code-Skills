@@ -32,16 +32,16 @@ Listen to "can't": Americans say it with the vowel of "cat"; most British speake
 ~say
 {Can} you {hear} that? | Você está ouvindo isso?
 I {can't find} my other glove. | Não consigo achar a outra luva.
-{Could} you {say} that again, please? | Você poderia repetir, por favor?
+{Could|Can|~Would} you {say} that again, please? | Você poderia repetir, por favor?
 When she was five, she {could} already {ski} backwards. | Aos cinco anos, ela já conseguia esquiar de costas.
 You {can't park} here, but you {can park} behind the lodge. | Você não pode estacionar aqui, mas pode atrás do lodge.
-Money {can't buy} happiness, but it {can pay} the heating bill. | Dinheiro não compra felicidade, mas paga a conta do aquecimento.
+Money {can't buy} happiness, but it {can pay} the heating bill. | O dinheiro não pode comprar a felicidade, mas pode pagar a conta do aquecimento.
 
 ~words
 be able to | phrase | can | conseguir, ser capaz de | Will you {be able to} come? | use depois de will e outros ajudantes, onde can não entra
 upstairs | adverb | on or to a higher floor | no andar de cima | I can hear someone {upstairs}. | opposite: downstairs
 backwards | adverb | with the back in front; in the opposite direction | de costas, para trás | Can you ski {backwards}? | Your sweater is on backwards = está ao contrário
-borrow | verb | to use somebody's thing and give it back | pegar emprestado | Can I {borrow} your phone? | Can you lend me...? é o outro lado
+borrow | verb | to use something that is not yours and give it back | pegar emprestado | Can I {borrow} your phone? | Can you lend me...? é o outro lado
 help | verb | to do something for a person who needs it | ajudar | Can I {help} you? | help yourself = sirva-se; I can't help it = não consigo evitar
 fill out | phrasal verb | to write information on a form | preencher | Could you {fill out} this form? | no inglês britânico: fill in
 
@@ -61,7 +61,7 @@ Grace: You're hired. Could you start at two?
 Marta can't hear, but she can feel. When she skis, she can feel the ice through her boots and the wind on one side of her face. As a child she couldn't join the school team; the teacher said she couldn't hear the start signal. So her brother stood at the top with a red flag. When it fell, she flew. Last year she won a race in Colorado. The crowd was screaming. She couldn't hear it. "I can tell you exactly what it looked like," she says.
 ? Why couldn't Marta join the team? :: The teacher thought she couldn't start without hearing. | She couldn't ski. | Her brother said no.
 ? How did her brother help? :: He used a flag as a signal. | He raced for her. | He talked to the teacher.
-? She {couldn't hear|could not hear} the crowd, but she {could see} it. (not / hear) (see)
+? She {couldn't hear|could not hear} the crowd, but she {could see} it. (can / not / hear) (can / see)
 
 ~sound
 use: can-cant, weak-forms
@@ -88,7 +88,7 @@ What could you do as a child that you can't do now?
 Describe an animal by what it can and can't do. Don't say its name.
 
 ~test
-? I looked everywhere, but I {couldn't find|could not find} it. (not / find)
+? I looked everywhere, but I {couldn't find|could not find|~didn't find} it. (can / not / find)
 ? [Diga em inglês] Ela sabe dirigir, mas não sabe nadar. => She can drive, but she can't swim. | She can drive but she can't swim. | She can drive, but can't swim.
 ? [Corrija] Can you to help me? => Can you help me? | Could you help me?
 ? __ I use your bathroom, please? :: Can | Do | Am
@@ -146,11 +146,11 @@ British speakers use "must" and "mustn't" much more in everyday speech: "I must 
 
 ~say
 You {must be} Lucia. I've heard a lot about you. | Você deve ser a Lucia. Já ouvi muito falar de você.
-All equipment {must be returned} by four o'clock. | Todo o equipamento deve ser devolvido até as quatro.
-There {must be} a mistake. I didn't order a pony. | Deve haver um engano. Eu não pedi um pônei.
-She drives that car? She {must have} a lot of money. | Ela dirige aquele carro? Deve ter muito dinheiro.
-You {must not feed} the bears. | É proibido alimentar os ursos.
-If everyone is selling, somebody {must know} something. | Se todo mundo está vendendo, alguém deve saber de alguma coisa.
+All equipment {must be returned|~has to be returned|~should be returned} by four o'clock. | Todo o equipamento deve ser devolvido até as quatro.
+There {must be|~has to be} a mistake. I didn't order a pony. | Deve haver um engano. Eu não pedi um pônei.
+She drives that car? She {must have|~probably has} a lot of money. | Ela dirige aquele carro? Deve ter muito dinheiro.
+You {must not feed|~can't feed|~may not feed} the bears. | É proibido alimentar os ursos.
+If everyone is selling, somebody {must know|~has to know} something. | Se todo mundo está vendendo, alguém deve saber de alguma coisa.
 
 ~words
 suitcase | noun | a bag for your clothes when you travel | mala | Whose {suitcase} is this? | pack a suitcase = fazer a mala
@@ -203,8 +203,8 @@ Look at a stranger's photo. What must be true about this person? What can't be t
 Which rule in your country must change?
 
 ~test
-? You've been driving all night. You {must be} tired. (be)
-? [Diga em inglês] Deve haver uma saída. => There must be a way out. | There must be an exit. | There has to be a way out.
+? You've been driving all night. You {must be} tired. (be, I'm almost sure)
+? [Diga em inglês] Deve haver uma saída. => There must be a way out. | There must be an exit. | There has to be a way out. | There has to be an exit.
 ? [Corrija] Visitors must to wait here. => Visitors must wait here. | Visitors have to wait here.
 ? He's holding a map upside down. He __ from here. :: can't be | mustn't | must to be
 open: You arrive home and everything is different: music, flowers, three pairs of shoes at the door. Think aloud. What must have changed? Who must be here? What can't be true?
@@ -237,7 +237,7 @@ scene: Everybody has advice for Rafael about his first date in English.
 
 ~teach
 "Should" + verb: a good idea or the right thing. "You should call her." || É o nosso "você devia". Não é ordem, é conselho.
-? You look terrible. You {should see|ought to see|need to see} a doctor. (see, advice) || Should + verbo simples. || You should see.
+? You look terrible. You {should see|ought to see|need to see|'d better see} a doctor. (see, advice) || Should + verbo simples. || You should see.
 "Shouldn't" means it's a bad idea: "You shouldn't drive tonight." || Não é proibido, só não é bom.
 ? [Diga em inglês] Você não deveria dizer isso. => You shouldn't say that. | You shouldn't say this. || Should + not + verbo. || You shouldn't say that.
 To sound less direct, add "I think" or "maybe": "Maybe you should ask first." In negatives: "I don't think you should go." || De novo, o inglês nega o think.
@@ -270,7 +270,7 @@ advice | noun | an opinion about what someone should do | conselho | Can I give 
 date | noun | a romantic meeting; the day of the month | encontro; data | I have a {date} on Friday. | a blind date = encontro às cegas; date someone = namorar, sair com
 lie | noun | something you say that isn't true | mentira | Don't start with a {lie}. | tell a lie; a white lie = mentirinha inofensiva
 honest | adjective | telling the truth | honesto, sincero | You should be {honest} with her. | o H é mudo; to be honest = para ser sincero
-belt | noun | a thing you wear around your pants | cinto | You should wear a {belt}. | a seat belt = cinto de segurança
+belt | noun | a long thin piece of leather that you wear around your waist | cinto | You should wear a {belt}. | a seat belt = cinto de segurança
 worth | adjective | good enough for the time or money | que vale (a pena) | You should go. It's {worth} it. | It's worth it = vale a pena; worth + -ing: worth seeing
 
 ~talk Advice for Friday
@@ -469,7 +469,7 @@ scene: Lucia covers a shift at the lodge restaurant. She has never been a waitre
 
 ~teach
 "I'd like" is the polite form of "I want": "I'd like a coffee, please." || "Eu queria um café": o inglês usa would. "I want a coffee" soa mandão.
-? [Diga em inglês] Eu queria a sopa, por favor. => I'd like the soup, please. | I'd like the soup please. || Would like, na forma curta. || I'd like the soup, please.
+? [Diga em inglês] Eu queria a sopa, por favor. => I'd like the soup, please. | I'd like to have the soup, please. | I'll have the soup, please. | {Can|Could} I {have|get} the soup, please? || Would like, na forma curta. || I'd like the soup, please.
 Offer with "Would you like...?" + a thing: "Would you like some water?" || Para oferecer coisas.
 ? __ some more bread? :: Would you like | Do you like | Would you want to || Você está oferecendo ou perguntando o gosto? || Oferta: Would you like...?
 Invite with "Would you like to" + verb: "Would you like to sit by the window?" || Com verbo, entra to.
@@ -492,11 +492,11 @@ I'd like that you help me. => I'd like you to help me. :: Would like + pessoa + 
 In a US restaurant, "Can I get...?" and "I'll have..." are as common and polite as "I'd like...". British speakers more often say "Could I have...?"
 
 ~say
-{Would you like} a bag? | Você quer uma sacola?
+{Would you like|~Do you want} a bag? | Você quer uma sacola?
 {I'd like} to try these on, please. | Eu queria experimentar estes, por favor.
-{Would you like to} join us? | Quer se juntar a nós?
+{Would you like to|~Do you want to} join us? | Quer se juntar a nós?
 What {would} your daughter {like} to drink? | O que a sua filha gostaria de beber?
-{I'd like} to thank everybody who stayed late. | Eu gostaria de agradecer a todos que ficaram até tarde.
+{I'd like|~I want} to thank everybody who stayed late. | Eu gostaria de agradecer a todos que ficaram até tarde.
 {Would you like to} invest now, or {would you like to} think about it? | O senhor gostaria de investir agora ou gostaria de pensar no assunto?
 
 ~words
@@ -555,7 +555,7 @@ What would you like to learn that nobody has ever taught you?
 ? "__ to see my photos?" "Sure!" :: Would you like | Do you like | Are you liking
 ? [Diga em inglês] Eu gostaria de falar com o gerente. => I'd like to talk to the manager. | I'd like to speak to the manager. | I'd like to speak with the manager. | I'd like to talk with the manager.
 ? [Corrija] Would you like drink something? => Would you like to drink something? | Would you like something to drink?
-? She {would like|'d like} a room with a view. (like)
+? (At the front desk) My wife {would like|'d like} a room with a view, please. (like)
 open: You're at a hotel at midnight: there's no reservation, your friend is hungry and you'd both like many things. Talk to the front desk politely and solve everything.
 
 ~covers

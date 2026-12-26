@@ -139,3 +139,11 @@ test('the marks of the explanations stay on the page: what goes to Claude has no
   for (const p of all) for (const x of ['*be*', '*am*', '*are*', '*if*']) assert.ok(!p.includes(x), `${x} in ${p.slice(-400)}`);
   assert.match(all[1], /Reescreva com if/);
 });
+
+test('Claude hears which answers are the form in training, and which ones are only right English', () => {
+  const p = judgePrompt({ q: { k: 'gap', stem: ['They ', ['have sold', "'ve sold", '~sold'], ' the house.'] }, answer: 'They selled the house.', unit });
+  assert.match(p, /Answers already accepted: have sold or 've sold\n/);
+  assert.match(p, /not the form in training: sold/);
+  const long = judgePrompt({ q: { k: 'full', stem: 'x', answers: Array.from({ length: 60 }, (_, i) => `Answer ${i}.`) }, answer: 'x', unit });
+  assert.doesNotMatch(long, /Answer 20\./);
+});

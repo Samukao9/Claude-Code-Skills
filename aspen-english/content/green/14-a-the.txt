@@ -151,7 +151,7 @@ Americans say "pants" for what goes over your legs. In Britain "pants" are under
 How many {people} are in line? | Quantas pessoas estão na fila?
 My {feet} are killing me. | Meus pés estão me matando.
 These {scissors} don't cut anything. | Esta tesoura não corta nada.
-Two {women} and three {children} got off the bus. | Duas mulheres e três crianças desceram do ônibus.
+Two {women} and three {children|kids} got off the bus. | Duas mulheres e três crianças desceram do ônibus.
 Cats have nine {lives}. Phones have one. | Gatos têm sete vidas. Celulares têm uma.
 Rich {countries} have old {people}, and poor {countries} have young ones. | Países ricos têm gente velha, e países pobres têm gente jovem.
 
@@ -211,8 +211,8 @@ What do you have too many of? What do you always have only one of?
 ~test
 ? My two front {teeth} hurt. (tooth)
 ? These __ are too tight. :: jeans | jean | a jeans
-? [Diga em inglês] Duas pessoas estão esperando por você. => Two people are waiting for you.
-? [Corrija] The mans and the womans bought two scissor. => The men and the women bought two pairs of scissors.
+? [Diga em inglês] Duas pessoas estão esperando por você. => Two people are waiting for you. | There are two people waiting for you.
+? [Corrija] The mans and the womans bought two scissor. => The men and the women bought two pairs of scissors. | The men and women bought two pairs of scissors.
 open: Describe a family gathering or a market by numbers: how many people, children, dishes, knives, stories and arguments there were.
 
 ~covers
@@ -383,7 +383,7 @@ Her hairs are beautiful. => Her hair is beautiful. :: Cabelo: hair, no singular.
 "Luggage" and "baggage" are both used. Americans say "baggage claim" for the place in the airport where you wait for your bags.
 
 ~say
-No {news} {is} good {news}. | Notícia ruim chega logo.
+No {news} {is} good {news}. | Não ter notícias é uma boa notícia.
 That's the best {advice} I've ever ignored. | Esse foi o melhor conselho que eu já ignorei.
 How much {luggage} do you have? | Quanta bagagem você tem?
 I have too much {work} and not enough coffee. | Tenho trabalho demais e café de menos.
@@ -445,7 +445,7 @@ How do you get news? How much of it do you believe?
 ~test
 ? How __ furniture did you buy? :: much | many | few
 ? [Diga em inglês] As notícias são boas. => The news is good.
-? [Corrija] She gave me many advices about my works. => She gave me a lot of advice about my job. | She gave me a lot of advice about my work.
+? [Corrija] She gave me many advices about my works. => She gave me a lot of advice about my job. | She gave me a lot of advice about my work. | She gave me lots of advice about my job. | She gave me lots of advice about my work.
 ? I have to do two {pieces} of homework. (piece)
 open: You're moving to a new city next week. Ask an expert for information about housing, work, furniture, traffic and weather, and react to the advice.
 
@@ -596,7 +596,7 @@ Use it with positions and order: the top, the end, the left, the first time, the
 Musical instruments: "She plays the violin." Media: "on the radio", "on the internet". But: "watch TV", "on TV". || Tocar violão: play the guitar. Na TV: on TV, sem the.
 ? Turn on {the} radio, please. (the / -) || Radio leva artigo. || the radio.
 No "the" before meals and "next/last" with time: "have breakfast", "last week", "next Monday". || Almoço, jantar, semana passada, mês que vem: sem the.
-? [Diga em inglês] Nós jantamos com eles na semana passada. => We had dinner with them last week. || Dinner e last week sem artigo. || We had dinner with them last week.
+? [Diga em inglês] Nós jantamos com eles na semana passada. => We had dinner with them last week. | Last week we had dinner with them. || Dinner e last week sem artigo. || We had dinner with them last week.
 
 ~form
 with the | without the
@@ -615,9 +615,9 @@ Musicians in both countries often drop the article: "He plays guitar in a band."
 
 ~say
 Look at {the sky}! | Olhe para o céu!
-She plays {the drums}, and I live downstairs. | Ela toca bateria, e eu moro no andar de baixo.
-My name is at {the bottom} of {the} page. | Meu nome está no pé da página.
-Is this {the first} time you've seen {the ocean}? | É a primeira vez que você vê o mar?
+She plays {the drums|drums}, and I live downstairs. | Ela toca bateria, e eu moro no andar de baixo.
+My name is at {the bottom|the foot} of {the} page. | Meu nome está no pé da página.
+Is this {the first} time you've seen {the ocean|the sea}? | É a primeira vez que você vê o mar?
 Don't believe everything on {the internet}. | Não acredite em tudo que está na internet.
 {The} same storm that closed {the} roads raised {the} price of bread. | A mesma tempestade que fechou as estradas aumentou o preço do pão.
 
@@ -734,7 +734,7 @@ Americans say "in the hospital" and "go to the hospital"; the British say "in ho
 What time do you get {home}? | A que horas você chega em casa?
 My grandmother is in {the hospital}, and she's teaching the nurses to dance. | Minha avó está no hospital e está ensinando as enfermeiras a dançar.
 I'm not going to {work} tomorrow. | Não vou trabalhar amanhã.
-He started {college} at sixty. | Ele começou a faculdade aos sessenta.
+He started {college|university} at sixty. | Ele começou a faculdade aos sessenta.
 You need to go to {the dentist}. | Você precisa ir ao dentista.
 She went to {the bank} for a loan and came {home} with a job. | Ela foi ao banco pedir um empréstimo e voltou para casa com um emprego.
 
@@ -794,7 +794,7 @@ When do you feel at home? Is it a place?
 ~test
 ? My sister isn't here. She's __. :: at work | at the work | in work
 ? [Diga em inglês] As crianças já foram para a cama. => The children have already gone to bed. | The kids have already gone to bed. | The kids already went to bed. | The children already went to bed. | The children have gone to bed already.
-? [Corrija] After the school I go to the home. => After school I go home.
+? [Corrija] After the school I go to the home. => After school I go home. | I go home after school.
 ? He's sick and he's in {the} hospital in Denver. (American English: the / -)
 open: Describe where the members of your family are right now, what time it is there and what they're probably doing. Then say where you would like each of them to be.
 
@@ -850,8 +850,8 @@ I don't trust {people} who don't like {dogs}. | Não confio em gente que não go
 {Coffee} is a hug in a mug. | Café é um abraço numa caneca.
 Do you believe in {love} at first sight? | Você acredita em amor à primeira vista?
 {The coffee} in this place is terrible. | O café deste lugar é horrível.
-{Happiness} is free, but {the rent} isn't. | A felicidade é de graça, mas o aluguel não.
-{Inflation} hurts {the poor} more than {the rich}. | A inflação machuca mais os pobres do que os ricos.
+{Happiness} is free, but {the rent|rent} isn't. | A felicidade é de graça, mas o aluguel não.
+{Inflation} hurts {the poor|poor people} more than {the rich|rich people}. | A inflação machuca mais os pobres do que os ricos.
 
 ~words
 life | noun | the time between birth and death | vida | {Life} is full of surprises. | plural: lives; That's life = é a vida
@@ -1021,7 +1021,7 @@ Which place name do you love? What do you imagine when you hear it?
 
 ~test
 ? They crossed __ on a train. :: the Rocky Mountains | Rocky Mountains | a Rocky Mountains
-? [Diga em inglês] Eu moro perto do lago Superior, nos Estados Unidos. => I live near Lake Superior, in the United States. | I live near Lake Superior in the United States.
+? [Diga em inglês] Eu moro perto do lago Superior, nos Estados Unidos. => I live near Lake Superior, in the United States. | I live near Lake Superior, in the US. | I live near Lake Superior, in the USA.
 ? [Corrija] The Mount Everest is in the Asia. => Mount Everest is in Asia.
 ? The boat sailed down {the} Nile. (the / -)
 open: You're a guide on a boat, a train or a plane. Tell the passengers what they can see: rivers, cities, mountains, borders. Include one thing that isn't on any map.

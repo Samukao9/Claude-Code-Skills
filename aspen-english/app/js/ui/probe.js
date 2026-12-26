@@ -1,15 +1,13 @@
 // The diagnosis: a pole into the snow for each unit, to see how deep the learner already goes, and where to begin.
 import { h, icon, button, runSign } from './dom.js';
-import { en, mixed, waiting } from './parts.js';
+import { en, mixed } from './parts.js';
 import { page, part, later, reach } from './page.js';
 import { s } from './art.js';
-import { statusTag, answered } from './report.js';
+import { statusTag, answered, defend } from './report.js';
 import { openBook, openChat } from './side.js';
 import { RUNS } from '../core/plan.js';
 import { printed } from '../core/books.js';
-import { judgePrompt, readJudge } from '../core/prompts.js';
 import { probeStatus, probeMarks, probeAnswers, probeDrill, toAsk, roundOf, askAgain } from '../core/probe.js';
-import { aiReady, askFor, explainAi } from '../ai.js';
 import { loadUnit } from '../data.js';
 
 /** Units in a block. After each one, the page of the subject shows what came out. */
@@ -71,32 +69,14 @@ function subjectPage(app, actions, t) {
   const names = status => t.units.filter(id => probeStatus(state, id) === status).map(id => byId[id].title).join('; ') || 'nothing yet';
   const show = id => reach(document.getElementById(`sonda-${id}`));
 
-  /** The learner says that a refused answer is also right. Aspen judges it when Claude is here; without Claude, the learner's word counts. */
-  function defend(unit, { act, answer }) {
-    const box = h('div', { class: 'row', 'aria-live': 'polite' });
-    const accept = code => { app.store.update(x => act.keep(x, code, answer)); actions.redraw(); show(unit.id); };
-    const words = Array.isArray(answer) ? act.q.stem.map(p => (Array.isArray(p) ? answer[act.q.stem.filter(Array.isArray).indexOf(p)] : p)).join('') : answer;
-    async function plead() {
-      if (!aiReady()) { accept('s'); return; }
-      const stopper = new AbortController();
-      box.replaceChildren(waiting('A Aspen está avaliando a sua resposta', () => stopper.abort()));
-      try {
-        const j = await askFor(readJudge, judgePrompt({ q: act.q, answer: words, unit }), { signal: stopper.signal });
-        if (!box.isConnected) return;
-        if (j.accept) accept('1'); else box.replaceChildren(h('p', {}, mixed(j.why)));
-      } catch (e) { box.replaceChildren(h('p', {}, explainAi(e)), again()); }
-    }
-    const again = () => button('Minha resposta também vale', { kind: 'quiet', on: plead });
-    box.append(again());
-    return box;
-  }
+  const accept = (r, id) => code => { app.store.update(x => r.act.keep(x, code, r.answer)); actions.redraw(); show(id); };
 
   /** One line for each unit. The ones with answers open to show them. */
   function row(id) {
     const u = byId[id], status = probeStatus(state, id), line = [h('span', {}, en(u.title), h('span', { class: 'pt' }, mixed(u.pt))), probeTag(status)], box = h('div', {});
     if (status === 'none') return h('li', { id: `sonda-${id}` }, h('a', { class: 'probed', href: `#guia/gramatica/${id}` }, line));
     const ways = h('div', { class: 'row' }, status === 'weak' && button('Estudar esta unidade', { icon: 'lesson', on: () => actions.study(id) }), button('Perguntar de novo', { icon: 'again', on: () => ask([id], { again: true }) }), h('a', { class: 'btn quiet', href: `#guia/gramatica/${id}` }, icon('root'), 'Ver o porquê'));
-    const fill = () => { if (!box.children.length) box.append(later(() => loadUnit(id), unit => [h('ul', { class: 'errs' }, probeAnswers(app.store.get(), unit).map(r => answered(r, !r.ok && r.answer !== '' && defend(unit, r)))), ways])); };
+    const fill = () => { if (!box.children.length) box.append(later(() => loadUnit(id), unit => [h('ul', { class: 'errs' }, probeAnswers(app.store.get(), unit).map(r => answered(r, defend(r, unit, accept(r, id))))), ways])); };
     return h('li', { id: `sonda-${id}` }, h('details', { on: { toggle: fill } }, h('summary', { class: 'probed' }, line, icon('down')), box));
   }
 

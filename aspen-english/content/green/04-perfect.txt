@@ -8,7 +8,7 @@ scene: You arrive for the afternoon shift, and everything has changed.
 
 ~teach
 Form: have/has + past participle. "Tyler has fixed the lift." || Não traduza como "tem consertado". Aqui é "consertou", e o resultado está aí agora.
-? The bus {has left|'s left}. We have to walk. (leave) || Has + a terceira forma de leave. || leave, left, left: has left.
+? The bus {has left|'s left|~left|~just left}. We have to walk. (leave) || Has + a terceira forma de leave. || leave, left, left: has left.
 Use it when the result is here now: "I've lost my key" means I don't have it now. || Passado simples conta a história. Present perfect mostra a consequência.
 ? "Why is she crying?" "__" :: She's broken her phone. | She breaks her phone. | She was breaking her phone. || O telefone está quebrado agora? || O resultado está presente: she's broken it.
 With a finished time (yesterday, last night, at five), use the past simple, never the present perfect. || Disse quando foi? Então é passado simples.
@@ -30,12 +30,12 @@ We have already ate. => We have already eaten. | We already ate. | We've already
 Where British speakers say "I've lost my key", many Americans simply say "I lost my key". Both are correct in the US.
 
 ~say
-Oh no. {I've left} my wallet at home. | Ah, não. Esqueci minha carteira em casa.
-Somebody {has eaten} my sandwich. | Alguém comeu o meu sanduíche.
-{Have you changed} your hair? It looks great. | Você mudou o cabelo? Ficou ótimo.
-The snow {has stopped}. Let's go outside. | A neve parou. Vamos lá fora.
-Maya {hasn't told} them the truth. | A Maya não contou a verdade para eles.
-The bank {has raised} its rates, so people {have stopped} buying houses. | O banco subiu os juros, então as pessoas pararam de comprar casas.
+Oh no. {I've left|I've forgotten|~I left|~I forgot} my wallet at home. | Ah, não. Esqueci minha carteira em casa.
+Somebody {has eaten|~ate} my sandwich. | Alguém comeu o meu sanduíche.
+{Have you changed|~Did you change} your hair? It looks great. | Você mudou o cabelo? Ficou ótimo.
+The snow {has stopped|~stopped}. Let's go outside. | A neve parou. Vamos lá fora.
+Maya {hasn't told|~didn't tell} them the truth. | A Maya não contou a verdade para eles.
+The bank {has raised|has increased|~raised|~increased} its rates, so people {have stopped|~stopped} buying houses. | O banco subiu os juros, então as pessoas pararam de comprar casas.
 
 ~words
 lose | verb | to not have something because you can't find it | perder | I always {lose} my gloves. | lose, lost, lost; cuidado: loose (com dois O) = frouxo
@@ -61,7 +61,7 @@ Rafael: So it isn't all bad news.
 Ten years ago this was a sleepy town. Now look at it. Somebody has painted the old bank yellow. The hardware store has closed, and a coffee shop with plants on the ceiling has taken its place. Rents have doubled. Young families have come, and some old families have left. "Has it gotten better?" I ask Walt. He looks at the yellow bank for a long time. "It has gotten louder," he says. "I haven't decided about better."
 ? What has happened to rents? :: They are twice as high. | They are lower. | They haven't changed.
 ? What does Walt think? :: He isn't sure the change is good. | He loves everything new. | He wants to paint the bank.
-? The hardware store {has closed}, and there is a coffee shop there now. (close)
+? The hardware store {has closed|~closed}, and there is a coffee shop there now. (close)
 
 ~sound
 use: contractions, linking
@@ -88,7 +88,7 @@ Look at your hands, your clothes and your phone. What has happened to them today
 What has changed most in you since you were fifteen?
 
 ~test
-? They {have sold|'ve sold} the house. New people live there now. (sell)
+? They {have sold|'ve sold|~sold} the house. New people live there now. (sell)
 ? [Diga em inglês] Perdi meu passaporte. Não posso viajar. => I've lost my passport. I can't travel. | I lost my passport. I can't travel.
 ? [Corrija] She has bought this car last year. => She bought this car last year.
 ? "Is Maya here?" "No, she __ to the bank." :: 's gone | 's been | have gone
@@ -123,9 +123,9 @@ scene: Opening day is tomorrow. Maya has a list with twenty things on it.
 "Just" means a very short time ago: "I've just finished." || É o nosso "acabei de".
 ? Don't sit there! Tyler __ painted it. :: has just | has yet | just has || Just fica entre has e o verbo. || has just painted = acabou de pintar.
 "Already" means before now, often sooner than you expected: "They've already left." || É o "já" das frases afirmativas.
-? [Ponha em ordem] have / the / already / boots / arrived => The boots have already arrived. | The boots have arrived already. || Already fica entre have e o verbo. || have already arrived.
+? [Ponha em ordem] have / the / already / boots / arrived => The boots have already arrived. | The boots have arrived already. | Have the boots already arrived? | Have the boots arrived already? || Already fica entre have e o verbo. || have already arrived.
 "Yet" goes at the end, in negatives and questions: "I haven't eaten yet." "Have you eaten yet?" || Na negativa é "ainda não". Na pergunta é "já".
-? [Diga em inglês] Você já ligou para ela? => Have you called her yet? | Did you call her yet? | Have you already called her? || "Já" em pergunta costuma ser yet, no fim. || Have you called her yet?
+? [Diga em inglês] Você já ligou para ela? => Have you called her yet? | Did you call her yet? | Have you already called her? | Did you already call her? || "Já" em pergunta costuma ser yet, no fim. || Have you called her yet?
 In American English the past simple is very common with these words: "I already ate." "Did you eat yet?" "I just got here." || Nos EUA as duas formas valem. O livro britânico prefere o present perfect.
 ? Which one sounds natural in Wisconsin? :: both: "I just saw him" and "I've just seen him" | only "I've just seen him" | only "I just see him" || O inglês americano aceita mais de uma forma. || As duas são corretas nos EUA.
 
@@ -144,10 +144,10 @@ I just finish my shift. => I just finished my shift. | I've just finished my shi
 British: "I've already eaten." American: "I've already eaten" or "I already ate." Nobody in the US will correct either one.
 
 ~say
-I{'ve just} talked to Maya. She's not happy. | Acabei de falar com a Maya. Ela não está contente.
+{I've just|~I just} talked to Maya. She's not happy. | Acabei de falar com a Maya. Ela não está contente.
 We've {already} sold out of gloves. | Já vendemos todas as luvas.
 The helmets haven't arrived {yet}. | Os capacetes ainda não chegaram.
-Have you eaten {yet}? I'm starving. | Você já comeu? Estou morrendo de fome.
+Have you eaten {yet|~already}? I'm starving. | Você já comeu? Estou morrendo de fome.
 It's only nine, and I've {already} had four coffees. | São só nove horas, e eu já tomei quatro cafés.
 They {haven't} signed the contract {yet}, but the news has {already} moved the price. | Eles ainda não assinaram o contrato, mas a notícia já mexeu no preço.
 
@@ -204,7 +204,7 @@ Explain "just", "already" and "yet" to a friend, using a pizza.
 
 ~test
 ? Wait for me! I haven't found my shoes __. :: yet | already | just
-? [Ponha em ordem] just / called / has / your / mother => Your mother has just called.
+? [Ponha em ordem] just / called / has / your / mother => Your mother has just called. | Has your mother just called? | Has your mother just called?
 ? [Diga em inglês] Ele já pagou, mas ainda não recebeu o recibo. => He's already paid, but he hasn't gotten the receipt yet. | He already paid, but he hasn't gotten the receipt yet. | He's already paid, but he hasn't received the receipt yet. | He already paid, but he didn't get the receipt yet. | He already paid, but he hasn't received the receipt yet.
 ? [Corrija] Did you finished yet? => Did you finish yet? | Have you finished yet?
 open: You are moving to another country tomorrow. Tell a friend what you've already done, what you haven't done yet and what you've just remembered.
@@ -236,7 +236,7 @@ scene: A long lift ride with a stranger, and a good question.
 
 ~teach
 For life experience, the time isn't important: "I've been to Peru." "She's never seen the ocean." || Não importa quando. Importa se já aconteceu alguma vez.
-? Dev {has never eaten|'s never eaten} a cheese curd. (never / eat) || Never fica entre has e o particípio. || eat, ate, eaten.
+? Dev {has never eaten|'s never eaten|~never ate} a cheese curd. (never / eat) || Never fica entre has e o particípio. || eat, ate, eaten.
 "Ever" means at any time in your life. Use it in questions. || Ever = "alguma vez". Na resposta afirmativa ele some.
 ? [Faça a pergunta] You have broken a bone. (ever) => Have you ever broken a bone? || Ever fica logo depois do sujeito. || Have you ever + particípio.
 When somebody asks "when?" or "how was it?", change to the past simple. || A conversa começa no present perfect e continua no passado simples.
@@ -259,11 +259,11 @@ Americans often ask "Did you ever...?" with the same meaning: "Did you ever try 
 
 ~say
 {Have you ever} fallen asleep on a bus and woken up in another city? | Você já dormiu num ônibus e acordou em outra cidade?
-I{'ve never seen} so much snow in my life. | Nunca vi tanta neve na minha vida.
-She{'s met} a president and two murderers. | Ela já conheceu um presidente e dois assassinos.
+{I've never seen|~I never saw} so much snow in my life. | Nunca vi tanta neve na minha vida.
+{She's met|~She met} a president and two murderers. | Ela já conheceu um presidente e dois assassinos.
 {Have you ever} worked with somebody you couldn't stand? | Você já trabalhou com alguém que não suportava?
-It's the best cheese I{'ve ever eaten}. | É o melhor queijo que eu já comi.
-He{'s started} three companies, and none of them {has ever made} a profit. | Ele já abriu três empresas, e nenhuma delas jamais deu lucro.
+It's the best cheese {I've ever eaten|I've ever had|I've ever tasted|~I ever ate}. | É o melhor queijo que eu já comi.
+{He's started|He's opened|He's founded|~He started} three companies, and none of them {has ever made|have ever made|~ever made} a profit. | Ele já abriu três empresas, e nenhuma delas jamais deu lucro.
 
 ~words
 ride | verb | to travel on a horse, a bike or a lift | andar (a cavalo, de bicicleta, de teleférico) | Have you ever {ridden} a horse? | ride, rode, ridden; a ride (noun) = carona: Can I get a ride?
@@ -289,7 +289,7 @@ Stranger: Of course. I married the hot dog guy.
 On Friday night we played a game. One person says, "Never have I ever eaten snails," and everybody who has eaten snails drinks. It's a simple game, and it's very dangerous. In one hour I learned that Grace has slept in a museum, that Tyler has never read a whole book, and that Mrs. Novak, who only came in to bring cookies, has been arrested. Twice. "It was the sixties," she said, and she took her glass.
 ? How does the game work? :: You drink if you have done the thing. | You drink if you have never done it. | You drink when you laugh.
 ? What did they learn about Mrs. Novak? :: The police have arrested her two times. | She has never left Wisconsin. | She has slept in a museum.
-? Tyler {has never read|'s never read} a whole book. (never / read)
+? Tyler {has never read|'s never read|~never read} a whole book. (never / read)
 
 ~sound
 use: weak-forms, r-final
@@ -316,7 +316,7 @@ What is something most people have done, but you haven't? Why?
 Imagine you are ninety. What have you done with your life?
 
 ~test
-? She {has written|'s written} six books, and I've read all of them. (write)
+? She {has written|'s written|~wrote} six books, and I've read all of them. (write)
 ? [Diga em inglês] Você já andou de trenó? => Have you ever ridden a sled? | Have you ever ridden on a sled? | Have you ever gone sledding? | Have you ever been sledding? | Have you ever been on a sled?
 ? [Corrija] I have never saw a bear. => I have never seen a bear. | I've never seen a bear. | I never saw a bear.
 ? "Have you ever been to Peru?" "Yes, I __ there in 2021." :: went | have gone | have been
@@ -375,10 +375,10 @@ Same rule in both. This is one place where Americans always use the present perf
 ~say
 How long {have you been} in the States? | Há quanto tempo você está nos Estados Unidos?
 I{'ve been} here since November. | Estou aqui desde novembro.
-We{'ve been standing} in this line for forty minutes. | Estamos nesta fila há quarenta minutos.
+We{'ve been standing|'ve been waiting|'ve been} in this line for forty minutes. | Estamos nesta fila há quarenta minutos.
 She{'s had} the same phone for eight years. | Ela tem o mesmo celular há oito anos.
 Tyler {has been talking} about that woman all week. | O Tyler está falando daquela mulher a semana inteira.
-Economists {have been arguing} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove.
+Economists {have been arguing|have argued} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove.
 
 ~words
 married | adjective | having a husband or wife | casado | They've been {married} for thirty years. | get married = casar-se; married to (não "with")
@@ -402,7 +402,7 @@ Lucia: Oh. Since 1987.
 ? How long has Lucia worked there? => For six weeks. | Six weeks. | She has worked there for six weeks. | She's been there for six weeks.
 
 ~read The oldest customer
-Eleanor has been skiing at Badger Bluff since the first winter. She has had the same red jacket since 1974. She has broken both legs, not at the same time. "People ask how long I've been doing this," she says, "but it's the wrong question. The right question is why I haven't stopped." She has been looking at the mountain while we talk. The clouds have been moving in for an hour. "Because it has never been the same twice," she says, and she picks up her skis.
+Eleanor has been skiing at Badger Bluff since the first winter. She has had the same red jacket since 1974. She has broken both legs, not at the same time. "People ask how long I've been doing this," she says, "but it's the wrong question. The right question is why I haven't stopped." She has been looking at the mountain the whole time. The clouds have been moving in for an hour. "Because it has never been the same twice," she says, and she picks up her skis.
 ? How long has Eleanor had her jacket? :: since 1974 | for one winter | since last year
 ? Why does she still ski? :: The mountain is always different. | She has nothing else to do. | Her doctor told her to.
 ? The clouds {have been moving} in for an hour. (move)
@@ -490,7 +490,7 @@ In negatives Americans often say "in": "I haven't seen her in years." British sp
 We've been best friends {since} first grade. | Somos melhores amigos desde a primeira série.
 I haven't eaten meat {for} two years. | Não como carne há dois anos.
 The bus left five minutes {ago}. | O ônibus saiu há cinco minutos.
-{Since} I moved here, I've learned to love soup. | Desde que me mudei para cá, aprendi a amar sopa.
+{Since|Ever since} I moved here, I've learned to love soup. | Desde que me mudei para cá, aprendi a amar sopa.
 How long {ago} did you two break up? | Há quanto tempo vocês terminaram?
 Interest rates haven't been this high {since} 2007. | Os juros não ficam tão altos assim desde 2007.
 
@@ -516,7 +516,7 @@ Grace: Tyler, I've had lunch with you every day for two months.
 ? When did Grace and Ben break up? :: two months ago | for two months | since two months
 
 ~read The clock that stopped
-The clock in the lodge stopped at 4:10 one afternoon in 1996. Nobody has fixed it since. At first people complained. Then they got used to it. For almost thirty years it has been 4:10 at Badger Bluff, and strange as it sounds, it's a very good time. Lunch was a while ago. Dinner isn't for hours. The light is gold. Last month a new manager wanted to repair the clock. Two hundred people signed a letter against it.
+The clock in the lodge stopped at 4:10 one afternoon in 1996. Nobody has fixed it since. At first people complained. Then they got used to it. For almost thirty years it has been 4:10 at Badger Bluff, and strange as it sounds, it's a very good time. Lunch was a while ago. Dinner isn't for hours. The light is golden. Last month a new manager wanted to repair the clock. Two hundred people signed a letter against it.
 ? How long has the clock been stopped? :: since 1996 | for one month | since lunch
 ? Why do people like 4:10? :: It feels like a relaxed time of day. | It's when the lodge closes. | It's when dinner is ready.
 ? What happened when a manager wanted to fix the clock? :: Many people were against it. | Nobody cared. | The clock started again.
@@ -600,12 +600,12 @@ In my life I visited ten countries. => In my life I've visited ten countries. | 
 In the US, the past simple is common for recent news: "Did you hear? They closed the road." British speakers say "Have you heard? They've closed the road."
 
 ~say
-I{'ve lost} my badge. I {had} it this morning. | Perdi o meu crachá. Eu estava com ele hoje de manhã.
-{Have you ever managed} people? How many {did you manage}? | Você já chefiou pessoas? Quantas você chefiou?
+{I've lost|~I lost} my badge. I {had} it this morning. | Perdi o meu crachá. Eu estava com ele hoje de manhã.
+{Have you ever managed|~Did you ever manage} people? How many {did you manage}? | Você já chefiou pessoas? Quantas você chefiou?
 We {sold} ninety passes yesterday, and we{'ve sold} forty so far today. | Vendemos noventa passes ontem, e hoje já vendemos quarenta até agora.
 She {lived} in Lima for twenty years. Now she{'s been} here for two. | Ela morou em Lima por vinte anos. Agora está aqui há dois.
-I {didn't like} him when I {met} him, but he{'s changed}. | Não gostei dele quando o conheci, mas ele mudou.
-The fund {has lost} money three times this year. It {didn't lose} a cent last year. | O fundo já perdeu dinheiro três vezes este ano. No ano passado não perdeu um centavo.
+I {didn't like} him when I {met} him, but {he's changed|~he changed}. | Não gostei dele quando o conheci, mas ele mudou.
+The fund {has lost|~lost} money three times this year. It {didn't lose} a cent last year. | O fundo já perdeu dinheiro três vezes este ano. No ano passado não perdeu um centavo.
 
 ~words
 so far | phrase | until now | até agora | It's been a good season {so far}. | So far, so good = até aqui, tudo bem
@@ -661,7 +661,7 @@ Choose one thing you've done this year and tell the full story with dates.
 Which is more useful at work: success or failure? Give an example from your life.
 
 ~test
-? I {haven't seen|have not seen} the boss today. She {called} an hour ago. (not / see) (call)
+? I {haven't seen|have not seen|~didn't see} the boss today. She {called} an hour ago. (not / see) (call)
 ? [Diga em inglês] Você já comeu aqui? Eu vim no ano passado e adorei. => Have you ever eaten here? I came last year and loved it. | Have you eaten here before? I came last year and loved it. | Have you ever eaten here? I came last year and I loved it. | Have you ever eaten here? I came here last year and loved it.
 ? [Corrija] When have you bought these skis? => When did you buy these skis?
 ? We __ three managers since I started here. :: have had | had | have

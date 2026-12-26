@@ -2,11 +2,13 @@
 import { h, icon, button } from './dom.js';
 import { s as svg, tree, dice } from './art.js';
 import { scenery, STEP_PLACE } from './vignettes.js';
-import { en, mixed, verdict, fixList } from './parts.js';
+import { en, mixed, verdict, fixList, waiting } from './parts.js';
 import { STEPS, stepOf } from '../core/plan.js';
-import { unitReport, mastery, pending } from '../core/progress.js';
+import { unitReport, mastery, pending, amended } from '../core/progress.js';
 import { startAttempt, submit, solutionOf } from '../core/attempt.js';
 import { shownOption } from '../core/markup.js';
+import { judgePrompt, readJudge } from '../core/prompts.js';
+import { aiReady, askFor, explainAi } from '../ai.js';
 import { isWord } from '../data.js';
 
 export const STATUS = { solid: ['check', 'Domino'], weak: ['again', 'Preciso reforçar'], none: ['', 'Sem avaliação'] };
@@ -25,15 +27,41 @@ export function stepEnd({ state, unit, step, next, detour, onNext, onMore, onBac
 
 const askedOf = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem || q.pieces?.join(' / ') || '');
 
-/** A question answered without hints, with what was right. An empty answer means "I do not know yet", and the mark 's' is the learner's own word. */
-export function answered({ act: { q, ctx, why }, answer, ok, mark }, ...more) {
+/** A question answered without hints, with what was right. An empty answer means "I do not know yet", and the mark 's' is the learner's own word. `title` says how it went in other words. */
+export function answered({ act: { q, ctx, why }, answer, ok, mark, title }, ...more) {
   const shown = s => (q.k === 'pick' && s ? shownOption(s) : s), own = shown(Array.isArray(answer) ? answer.join(' / ') : answer), asked = askedOf(q);
   return h('li', {}, h('p', {}, q.instr && mixed(`${q.instr}: `), q.lang === 'pt' ? h('span', { class: 'pt' }, asked) : en(asked)), ctx.pt && h('p', { class: 'muted' }, mixed(ctx.pt)),
-    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia', fixList([own && ['Sua resposta', own], !ok && ['Resposta', shown(solutionOf(q))]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
+    verdict(ok ? 'right' : 'miss', mark === 's' ? 'Contada como certa por você' : title ?? (ok ? 'Certo' : own ? 'Para rever' : 'Você ainda não sabia'), fixList([own && ['Sua resposta', own], !ok && ['Resposta', shown(solutionOf(q))]]), (q.why ?? why?.pt) && h('p', {}, mixed(q.why ?? why.pt)), more));
 }
 
-const testRows = (acts, answers) => acts.filter(a => a.kind === 'question' && answers[a.id] !== undefined)
-  .map(act => { const { ok, answer } = submit(startAttempt(act.q, { mode: 'test', isWord }), answers[act.id]); return answered({ act, answer, ok }); });
+/**
+ * For an answer that was refused: the learner says that it is also right. Aspen judges it when Claude is here; without Claude, the learner's word counts.
+ * `accept` gets the mark to keep, '1' or 's'. A choice has one right option, and an answer that was not given has nothing to defend.
+ */
+export function defend({ act: { q, ctx }, answer, ok }, unit, accept) {
+  if (ok || q.k === 'pick' || !String(answer)) return null;
+  const words = Array.isArray(answer) ? q.stem.map(p => (Array.isArray(p) ? answer[q.stem.filter(Array.isArray).indexOf(p)] : p)).join('') : answer;
+  const box = h('div', { class: 'row', 'aria-live': 'polite' }), again = () => button('Minha resposta também vale', { kind: 'quiet', on: plead });
+  async function plead() {
+    if (!aiReady()) { accept('s'); return; }
+    const stopper = new AbortController();
+    box.replaceChildren(waiting('A Aspen está avaliando a sua resposta', () => stopper.abort()));
+    try {
+      const j = await askFor(readJudge, judgePrompt({ q, answer: words, unit, shown: ctx }), { signal: stopper.signal });
+      if (!box.isConnected) return;
+      if (j.accept) accept('1'); else box.replaceChildren(h('p', {}, mixed(j.why)));
+    } catch (e) { box.replaceChildren(h('p', {}, explainAi(e)), again()); }
+  }
+  box.append(again());
+  return box;
+}
+
+const testRows = (state, unit, acts, onAccept) => acts.filter(a => a.kind === 'question' && state.mine[a.id] !== undefined).map(act => {
+  const answer = state.mine[act.id], mark = amended(state, act.id, answer), ok = !!mark || submit(startAttempt(act.q, { mode: 'test', isWord }), answer).ok;
+  const row = answered({ act, answer, ok, mark, title: mark && 'Aceita: também está certa' }, defend({ act, answer, ok }, unit, code => onAccept(act, answer, code)));
+  row.id = `item-${act.id.replaceAll(':', '-')}`;
+  return row;
+});
 
 const CLOSING = {
   open: 'A próxima unidade só abre quando você autorizar. Se preferir, reforce antes o que ainda não está firme.',
@@ -51,13 +79,13 @@ function unitTree(kind, unit) {
 }
 
 /** Three lists, the test itself, and the only button that opens the next unit. */
-export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce, onStep }) {
+export function unitEnd({ state, unit, acts, next, onNext, onClose, onReinforce, onStep, onAccept }) {
   const report = unitReport(state, unit.id);
   const group = (status, empty) => {
     const rows = report.filter(r => r.status === status);
     return h('div', { class: 'part' }, h('h3', {}, statusTag(status)), rows.length ? h('ul', { class: 'row' }, rows.map(r => h('li', {}, button(stepOf(r.step).en, { on: () => onStep(r.step) })))) : h('p', { class: 'muted' }, empty));
   };
-  const rows = testRows(acts, state.mine), closed = state.closed.includes(unit.id);
+  const rows = testRows(state, unit, acts, onAccept), closed = state.closed.includes(unit.id);
   return h('div', { class: 'act' }, unitTree(closed ? 'gold' : 'part', unit),
     h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, 'Avaliação da unidade'), en(unit.title)),
     h('p', {}, 'Isto vem do que você respondeu nesta unidade. Resposta com pista vale menos, e menos de três respostas não dizem nada: por isso algumas etapas ficam sem avaliação.'),

@@ -273,18 +273,20 @@ function capitals(answer, target, inside) {
 
 /**
  * @param {string} answer what the learner typed
- * @param {string[]} accepted accepted answers, best one first
+ * @param {string[]} accepted accepted answers, best one first. One that begins with "~" is right English and is not what is asked
  * @param {{strictContractions?: boolean, exactSpelling?: boolean, isWord?: (w: string) => boolean, after?: string, inside?: boolean}} [opts] `after`: the words that follow, when the answer is a piece of a sentence. `inside`: that piece does not open it
- * @returns {{verdict: 'right'|'typo'|'wrong'|'empty', target: string, diff: object[], typos?: object[], caps?: string[], close?: boolean}}
+ * @returns {{verdict: 'right'|'typo'|'aside'|'wrong'|'empty', target: string, diff: object[], typos?: object[], caps?: string[], close?: boolean}}
  */
-export function checkAnswer(answer, accepted, { strictContractions = false, exactSpelling = false, isWord = () => true, after = '', inside = false } = {}) {
+export function checkAnswer(answer, accepted, opts = {}) {
+  const { strictContractions = false, exactSpelling = false, isWord = () => true, after = '', inside = false } = opts;
   if (!tokens(answer).length) return { verdict: 'empty', target: accepted[0], diff: [] };
   const read = s => (strictContractions ? [plain(s)] : readings(s, after));
-  const targets = accepted.flatMap(wordings);
+  const targets = accepted.filter(a => a[0] !== '~').flatMap(wordings), besides = accepted.filter(a => a[0] === '~').map(a => a.slice(1));
   for (const target of targets) {
     const [mine, theirs] = courteous(answer, target).map(read);
     if (mine.some(r => theirs.includes(r))) return { verdict: 'right', target, diff: diffWords(answer, target), ...capitals(answer, target, inside) };
   }
+  if (besides.length && checkAnswer(answer, besides, opts).verdict === 'right') return { verdict: 'aside', target: accepted[0], diff: [] };
   const { target, diff } = nearest(answer, targets);
   const typos = exactSpelling ? null : slipsOnly(diff, target, isWord);
   if (typos) return { verdict: 'typo', target, diff, typos, ...capitals(answer, target, inside) };

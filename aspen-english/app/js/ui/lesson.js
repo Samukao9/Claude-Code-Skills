@@ -10,11 +10,12 @@ import { rootView, helperLinks } from './root.js';
 import { SKY } from './art.js';
 import { scenery, glimpse, rider, placeAt, STEP_PLACE } from './vignettes.js';
 import { stepEnd, unitEnd, stepList } from './report.js';
+import { reach } from './page.js';
 import { showWord, closeWord } from './word.js';
 import { STEPS, stepOf, stepIndex } from '../core/plan.js';
 import { buildStep, reviewItems, extraPractice, fromQuestions } from '../core/steps.js';
 import { place, doneIn, firstOpen, stepStatus, finishStep, nextStepOf, closeUnit, reviewPlan, commandOf, actOf } from '../core/session.js';
-import { record, addError, settleError, owe, dropPending, write } from '../core/progress.js';
+import { record, amend, addError, settleError, owe, dropPending, write } from '../core/progress.js';
 import { whereIn, refPages } from '../core/books.js';
 import { unmarked } from '../core/markup.js';
 import { morePrompt, readMore } from '../core/prompts.js';
@@ -318,6 +319,7 @@ function showUnitEnd() {
     onClose: () => { update(s => closeUnit(s, unit.id, units)); showUnitEnd(); },
     onStep: key => openStep(unit.id, key, { detour: true, redo: true }),
     onReinforce: () => reinforce(unit),
+    onAccept: (act, answer, code) => { update(s => amend(s, { unit: unit.id, step: 'final', id: act.id, answer, code })); showUnitEnd(); reach(document.getElementById(`item-${act.id.replaceAll(':', '-')}`)); },
   }));
 }
 

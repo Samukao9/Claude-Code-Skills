@@ -155,7 +155,7 @@ Same in both. When you don't know if a person is a man or a woman, say "their": 
 What's {your} last name? | Qual é o seu sobrenome?
 {Her} brother is {my} boss. | O irmão dela é meu chefe.
 They sold {their} house and bought a boat. | Eles venderam a casa e compraram um barco.
-Somebody left {their} teeth in the bathroom. | Alguém deixou a dentadura no banheiro.
+Somebody left {their|his|her} teeth in the bathroom. | Alguém deixou a dentadura no banheiro.
 Put {your} phone in {your} pocket and look at {my} face. | Coloque o celular no bolso e olhe para o meu rosto.
 Every country protects {its} farmers and loves {its} consumers a little less. | Todo país protege seus agricultores e ama um pouco menos seus consumidores.
 
@@ -330,7 +330,7 @@ Which is better: your phone or your friend's? Compare without repeating the noun
 
 ~test
 ? "Is that Maya's car?" "No, __ is red." :: hers | her | she
-? [Diga em inglês] De quem são essas chaves? => Whose keys are these? | Whose are these keys? | Whose keys are those? | Whose are those keys?
+? [Diga em inglês] De quem são essas chaves? => Whose keys are these? | Whose are these keys? | Whose keys are those? | Whose are those keys? | Who do these keys belong to? | Who do those keys belong to?
 ? [Corrija] A friend of me lost her's passport. => A friend of mine lost her passport.
 ? This is our table. That one is {theirs}. (they)
 open: You and two friends are separating after living together for years. Decide who keeps what, and defend what's yours.
@@ -368,7 +368,7 @@ Four jobs, four forms. Does the action: I. Receives it: me. Before a noun: my. A
 For "they": they, them, their, theirs. For "we": we, us, our, ours. || Repare: them (objeto) e their (posse) são confundidos o tempo todo.
 ? They love __ job, and it loves them. :: their | them | theirs || Antes do substantivo job. || their job.
 In a chain, change the form each time the job changes: "She called him because he had her keys." || Pergunte a cada vez: faz, recebe ou possui?
-? [Diga em inglês] Nós demos a eles o nosso endereço, e eles nos deram o deles. => We gave them our address, and they gave us theirs. || Nós, a eles, nosso; eles, nos, deles. || We gave them our address, and they gave us theirs.
+? [Diga em inglês] Nós demos a eles o nosso endereço, e eles nos deram o deles. => We gave them our address, and they gave us theirs. | We gave our address to them, and they gave theirs to us. || Nós, a eles, nosso; eles, nos, deles. || We gave them our address, and they gave us theirs.
 
 ~form
 does | receives | before a noun | alone
@@ -449,7 +449,7 @@ What is mine, what is yours and what is ours on the planet?
 
 ~test
 ? He loves his children and they love {him}. (he)
-? [Diga em inglês] Ela me mostrou as fotos dela, e eu mostrei as minhas para ela. => She showed me her photos, and I showed her mine. | She showed me her pictures, and I showed her mine.
+? [Diga em inglês] Ela me mostrou as fotos dela, e eu mostrei as minhas para ela. => She showed me her photos, and I showed her mine. | She showed me her pictures, and I showed her mine. | She showed me her photos, and I showed mine to her. | She showed me her pictures, and I showed mine to her.
 ? [Corrija] Them parents called we last night. => Their parents called us last night.
 ? This isn't our bill. It's __. :: theirs | their | them
 open: Two teams, two bands or two companies fight over one idea. Explain who gave what to whom, whose idea it was and who has it now.
@@ -505,11 +505,11 @@ Same in both. "Help yourself!" is what Americans say when you can take food or a
 
 ~say
 {Help yourself} to some coffee. | Sirva-se de café.
-Did you do this {by yourself}? | Você fez isso sozinho?
-We haven't seen {each other} in years. | Não nos vemos há anos.
+Did you do this {by yourself|on your own|yourself|alone}? | Você fez isso sozinho?
+We haven't seen {each other|one another} in years. | Não nos vemos há anos.
 Don't blame {yourself}. | Não se culpe.
-He laughs at his own jokes, so he's never really {by himself}. | Ele ri das próprias piadas, então nunca está sozinho de verdade.
-Banks that lend to {each other} have to trust {each other}. | Bancos que emprestam uns aos outros precisam confiar uns nos outros.
+He laughs at his own jokes, so he's never really {by himself|alone|on his own}. | Ele ri das próprias piadas, então nunca está sozinho de verdade.
+Banks that lend to {each other|one another} have to trust {each other|one another}. | Bancos que emprestam uns aos outros precisam confiar uns nos outros.
 
 ~words
 mirror | noun | a glass where you can see yourself | espelho | He looked at himself in the {mirror}. | look in the mirror
@@ -682,7 +682,7 @@ Describe the house of a person you know: what's at the top, in the middle, at th
 
 ~test
 ? My __ names are Leo and Bia. :: children's | childrens' | children
-? [Diga em inglês] Qual é o nome da rua? => What's the name of the street? | What is the name of the street?
+? [Diga em inglês] Qual é o nome da rua? => What's the name of the street? | What's the street called?
 ? [Corrija] The car of my brother is at the my uncle's. => My brother's car is at my uncle's. | My brother's car is at my uncle's place. | My brother's car is at my uncle's house.
 ? Have you read {today's} news? (today)
 open: Tell us about an object that has belonged to several people: whose it was first, whose it was later, whose it is now and what will happen at the end of the story.

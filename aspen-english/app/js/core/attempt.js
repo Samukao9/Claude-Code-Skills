@@ -1,6 +1,8 @@
 // One question, from the first try to the explanation. States: open -> right | revealed (learn), open -> answered (test).
 import { checkAnswer, maskHint } from './check.js';
 
+/** A sentence that the learner writes. No list has all the right ways to say it, so the app never closes it: the learner asks for the answer. What was dictated and the spelling of a word have only one. */
+export const ownWords = q => q.k === 'full' && !!q.stem && !q.spell;
 const accepted = q => (q.k === 'pick' ? [q.options[0]] : q.k === 'gap' ? null : q.answers);
 const gapsOf = q => q.stem.filter(Array.isArray);
 /** What a gap is read with: the words right after it and after its clue, or nothing when a comma or the end of the sentence closes it. */
@@ -17,8 +19,8 @@ export function solutionOf(q) {
   return q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('').trim() : accepted(q)[0];
 }
 
-/** What comes back without counting as a try: something is missing, or it is not in words. */
-const SENT_BACK = ['empty', 'digits'];
+/** What comes back without counting as a try: something is missing, it is not in words, or it is right English and not the form in training. */
+const SENT_BACK = ['empty', 'digits', 'aside'];
 
 export function startAttempt(q, { mode = 'learn', isWord } = {}) {
   return { q, mode, isWord, status: 'open', tries: 0, helped: false, hints: [], ruledOut: [], last: null };
@@ -28,7 +30,8 @@ const nextHint = (a, answer) => {
   if (a.hints.length === 0 && a.q.hint) return a.q.hint;
   if (a.q.k === 'pick') return null;
   if (a.q.k === 'gap') { const masks = gapsOf(a.q).map((g, i) => (a.gaps?.[i] === 'right' ? null : maskHint('', g[0]))); return masks.length > 1 ? { masks } : masks[0]; }
-  return maskHint(answer ?? '', a.q.answers[0]);
+  const near = a.last?.diff?.some(d => d.op === 'same') && a.last.target;
+  return maskHint(answer ?? '', near || a.q.answers[0]);
 };
 
 /** `masks` has the letters of each gap that is not right yet. The new ones take the place of the old ones. */
@@ -53,6 +56,7 @@ function judge(a, answer) {
   const caps = [...new Set(results.flatMap(r => r.caps ?? []))];
   const left = results.filter(r => r.verdict === 'empty').length;
   if (left) return { last: { verdict: 'empty', left, diff: [] } };
+  if (results.every(r => good(r) || r.verdict === 'aside') && !results.every(good)) return { last: { verdict: 'aside', diff: [] }, ...(a.mode !== 'test' && { gaps: results.map(r => (good(r) ? 'right' : 'aside')) }) };
   const verdict = all('right') ? 'right' : results.every(good) ? 'typo' : 'wrong';
   return { gaps: results.map(r => (good(r) ? 'right' : r.verdict)), last: { verdict, diff: [], ...(typos.length && { typos }), ...(caps.length && verdict !== 'wrong' && { caps }) } };
 }
@@ -71,7 +75,7 @@ export function submit(a, answer) {
     const ruledOut = [...a.ruledOut, answer];
     return ruledOut.length >= a.q.options.length - 1 ? close({ ...counted, ruledOut }) : withHint({ ...counted, ruledOut }, answer);
   }
-  return counted.tries >= 3 ? close(counted) : withHint(counted, answer);
+  return counted.tries >= 3 && !ownWords(a.q) ? close(counted) : withHint(counted, answer);
 }
 
 const tried = a => (typeof a.answer === 'string' ? a.answer : '');

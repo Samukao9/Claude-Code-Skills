@@ -41,6 +41,14 @@ export function record(state, { unit, step, id, code, mem, why }) {
   };
 }
 
+/** An answer that the app refused and that turned out to be right: its mark takes the place of the last miss of the step. */
+export function amend(state, { unit, step, id, answer, code }) {
+  const u = state.units[unit], s = u?.steps[step], i = s?.ev.lastIndexOf('0') ?? -1, next = write(state, `${id}:ok`, { a: answer, c: code });
+  return i < 0 ? next : { ...next, units: { ...state.units, [unit]: { ...u, steps: { ...u.steps, [step]: { ...s, ev: s.ev.slice(0, i) + code + s.ev.slice(i + 1) } } } } };
+}
+/** What `amend` left for this answer. Another answer to the same question has nothing. */
+export const amended = (state, id, answer) => { const kept = state.mine[`${id}:ok`]; return kept && String(kept.a) === String(answer) ? kept.c : undefined; };
+
 export function unitReport(state, unit) {
   return STEPS.map(({ key }) => {
     const ev = state.units[unit]?.steps[key]?.ev ?? '';

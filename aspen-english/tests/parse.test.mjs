@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseUnits, parseQuestion } from '../tools/parse.mjs';
+import { spread } from '../app/js/core/markup.js';
 
 const SAMPLE = `
 // comments are ignored
@@ -200,4 +201,16 @@ test('unreadable lines of the reasons are reported with their place', () => {
   assert.match(bad.errors.join('\n'), /:4: expected "\? question \|\| answer"/);
   assert.match(bad.errors.join('\n'), /:5: unreadable drawing/);
   assert.match(bad.errors.join('\n'), /:7: expected "book section, \.\.\. \| topic \| places"/);
+});
+
+test('an answer can bring its alternatives inside it, and each one becomes a sentence', () => {
+  assert.deepEqual(parseQuestion('[Diga em inglês] Ele voltou tarde. => He {came|got} {back|home} late. | He returned late.').answers,
+    ['He came back late.', 'He came home late.', 'He got back late.', 'He got home late.', 'He returned late.']);
+  assert.deepEqual(parseUnits('# x1 | A1 | T\n~watch\nShe go. => She {goes|walks}. | She does go. :: why\n').units[0].watch[0].right, ['She goes.', 'She walks.', 'She does go.']);
+});
+
+test('what the braces hold is written beside its neighbours the way English writes it', () => {
+  assert.deepEqual(spread("There {will be|'ll be|~is} a line."), ['There will be a line.', "There'll be a line.", 'There is a line.']);
+  assert.deepEqual(spread("I{'ve forgotten|~forgot} it."), ["I've forgotten it.", 'I forgot it.']);
+  assert.deepEqual(spread("I {did}{n't} sleep {until|till} three."), ["I didn't sleep until three.", "I didn't sleep till three."]);
 });

@@ -35,7 +35,7 @@ In both countries, friends drop words in fast speech: "You coming?" "Want some?"
 {Have you} always {been} this fast? | Você sempre foi tão rápida assim?
 {Isn't it} dangerous to train alone? | Não é perigoso treinar sozinha?
 {What would you} tell a beginner? | O que você diria a um iniciante?
-{Are the people} in your team your friends too? | As pessoas do seu time também são suas amigas?
+{Are the people} on your team your friends too? | As pessoas do seu time também são suas amigas?
 {When did you} last {cry}? | Quando foi a última vez que você chorou?
 {Who will} pay for this if the plan {doesn't work}? | Quem vai pagar por isso se o plano não funcionar?
 
@@ -93,7 +93,7 @@ Which question do you hate? Why do people ask it?
 
 ~test
 ? [Faça a pergunta] They have finished the report. => Have they finished the report?
-? [Ponha em ordem] the / in / is / the / kitchen / man / your / uncle => Is the man in the kitchen your uncle? | Is your uncle the man in the kitchen?
+? [Ponha em ordem] the / in / is / the / kitchen / man / your / uncle => Is the man in the kitchen your uncle? | Is your uncle the man in the kitchen? | The man in the kitchen is your uncle. | Your uncle is the man in the kitchen.
 ? [Diga em inglês] Por que você não me contou? => Why didn't you tell me?
 ? [Corrija] How much costs this jacket? => How much does this jacket cost? | How much is this jacket?
 open: You find a stranger sleeping on your couch. Ask everything you need to know, politely and in the right order.
@@ -176,10 +176,10 @@ Grace: Tyler. What color is my grandmother's lipstick?
 ? "Everybody saw it." Which question does this answer? :: Who saw it? | Who did you see? | Who did see it?
 
 ~read Who called whom?
-At 6:01 Dev's phone rang. It was his mother. She had called because his aunt had called her. His aunt had called because a neighbor had seen him on television. "Who saw me?" "Mrs. Pike." "Who did she tell?" "Everyone." "What was I doing?" "Falling, dear. In the background. Behind the weather man." So who made Dev famous? Nobody. The wind did. It pushed a woman, the woman pushed a tree, and the tree said hello to Dev.
+At 6:01 Dev's phone rang. It was his mother. She had called because his aunt had called her. His aunt had called because a neighbor had seen him on television. "Who saw me?" "Mrs. Pike." "Who did she tell?" "Everyone." "What was I doing?" "Falling, dear. In the background. Behind the weatherman." So who made Dev famous? Nobody. The wind did. It pushed a woman, the woman pushed a tree, and the tree said hello to Dev.
 ? Who saw Dev on television? => Mrs. Pike. | A neighbor. | Mrs. Pike did. | The neighbor.
-? What was Dev doing? :: falling | dancing | talking to the weather man
-? Who told Dev the news? :: his mother | his aunt | the weather man
+? What was Dev doing? :: falling | dancing | talking to the weatherman
+? Who told Dev the news? :: his mother | his aunt | the weatherman
 
 ~sound
 use: h, reductions
@@ -207,7 +207,7 @@ Who taught you the most important thing you know? What was it?
 
 ~test
 ? Who __ you to drive? :: taught | did teach | did taught
-? [Diga em inglês] Quem você viu ontem? => Who did you see yesterday?
+? [Diga em inglês] Quem você viu ontem? => Who did you see yesterday? | Whom did you see yesterday?
 ? [Diga em inglês] Quem viu você ontem? => Who saw you yesterday?
 ? [Corrija] What did make you laugh? => What made you laugh?
 open: Your team won or lost something important. Interview the witnesses: who did what, who helped whom, what happened first.
@@ -325,7 +325,7 @@ Describe your city to somebody who has never seen a city.
 ~test
 ? [Faça a pergunta] He's afraid of something. (what) => What is he afraid of?
 ? "What's the weather __ in Lima in July?" "Gray." :: like | how | as
-? [Diga em inglês] Com quem você mora? => Who do you live with?
+? [Diga em inglês] Com quem você mora? => Who do you live with? | With whom do you live?
 ? [Corrija] What are you listening? => What are you listening to?
 open: A friend has just moved to another planet. Call and ask what everything is like there, who lives there, what people talk about and what they're afraid of.
 
@@ -358,7 +358,7 @@ scene: Fitting skis is a science: height, weight, age, level. You need numbers.
 "Which one" and "which of these" avoid repeating the noun. || Qual deles? = Which one?
 ? These are both good. {Which one} is cheaper? (which / one) || Qual (deles)? || Which one...?
 "How" + adjective or adverb asks for a measure: how old, how tall, how far, how often, how fast. || How + adjetivo substitui "qual é a altura", "qual é a distância".
-? [Faça a pergunta] The mountain is 1,200 feet high. => How high is the mountain? || How + o adjetivo da frase. || How high is it?
+? [Faça a pergunta] The mountain is 1,200 feet high. => How high is the mountain? | How tall is the mountain? || How + o adjetivo da frase. || How high is it?
 "What kind of", "what size", "what color", "what time": fixed pairs. || O substantivo vem colado em what.
 ? [Diga em inglês] Que tipo de música você ouve? => What kind of music do you listen to? | What type of music do you listen to? | What kind of music do you like to listen to? || Listen pede uma preposição no fim. || What kind of music do you listen to?
 
@@ -500,7 +500,7 @@ How long does {it take} to learn a language? | Quanto tempo leva para aprender u
 {It took} us an hour to find the car. | Levamos uma hora para achar o carro.
 {It won't take} long. | Não vai demorar.
 {It takes} two seconds to say thank you. | Leva dois segundos para dizer obrigado.
-{Take} your time. There's no hurry. | Não tenha pressa. Temos tempo.
+{Take} your time. There's no hurry. | Vá no seu tempo. Não há pressa.
 {It took} the company ten years to make a profit and a week to lose it. | A empresa levou dez anos para dar lucro e uma semana para perdê-lo.
 
 ~words
@@ -612,9 +612,9 @@ I don't know if is open. => I don't know if it's open. | I don't know if it is o
 Same in both. "I was wondering if..." is one of the softest ways to ask for something in American offices.
 
 ~say
-Do you know {how much it costs}? | Você sabe quanto custa?
+Do you know {how much it costs|how much it is}? | Você sabe quanto custa?
 I have no idea {what he's talking about}. | Não faço ideia do que ele está falando.
-Can you tell me {if there's} a pharmacy near here? | Você pode me dizer se tem uma farmácia aqui perto?
+Can you tell me {if there's|whether there's} a pharmacy near here? | Você pode me dizer se tem uma farmácia aqui perto?
 I wonder {why she left}. | Eu me pergunto por que ela foi embora.
 Nobody remembers {who had} the key. | Ninguém se lembra de quem estava com a chave.
 Before you invest, ask {how they make} money and {who checks} the numbers. | Antes de investir, pergunte como eles ganham dinheiro e quem confere os números.

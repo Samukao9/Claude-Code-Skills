@@ -60,13 +60,15 @@ export function readCorrection(v) {
 }
 
 const asked = q => [q.instr && unmarked(q.instr), Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem].filter(Boolean).join(': ');
-const known = q => (q.k === 'gap' ? q.stem.filter(Array.isArray).map(p => p.join(' or ')).join(' / ') : (q.answers ?? q.options?.slice(0, 1) ?? []).join(' | '));
+const each = (q, keep) => q.stem.filter(Array.isArray).map(p => p.filter(keep).join(' or ')).join(' / ');
+const known = q => (q.k === 'gap' ? each(q, o => o[0] !== '~') : (q.answers?.slice(0, 12) ?? q.options?.slice(0, 1) ?? []).join(' | '));
+const besides = q => (q.k === 'gap' ? each(q, o => o[0] === '~').replaceAll('~', '') : '');
 
 /** `shown` is what stood on the screen with the question: what the sentence means, or the definition of the word. */
 export function judgePrompt({ q, answer, unit, shown = {} }) {
   return block(
     ASPEN, focus(unit),
-    [`Question: ${asked(q)}`, shown.pt && `Meaning in Portuguese, on the screen: ${unmarked(shown.pt)}`, shown.clue && `English definition on the screen: ${unmarked(shown.clue)}`, `Answers already accepted: ${known(q)}`].filter(Boolean).join('\n'),
+    [`Question: ${asked(q)}`, shown.pt && `Meaning in Portuguese, on the screen: ${unmarked(shown.pt)}`, shown.clue && `English definition on the screen: ${unmarked(shown.clue)}`, `Answers already accepted: ${known(q)}`, /\w/.test(besides(q)) && `Right English, but not the form in training: ${besides(q)}`].filter(Boolean).join('\n'),
     quote(answer),
     `The checker did not recognize this answer. Decide whether a careful American teacher would accept it: correct English, does what the question asks, same meaning. British spelling is fine. A grammar error is never accepted.
 "why": in Brazilian Portuguese, up to 25 words. If you do not accept it, say what is off without writing the right answer. "better": a more natural version when you accept it and there is one, else "".

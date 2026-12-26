@@ -235,6 +235,14 @@ test('REVISAR brings mistakes and weak items without filling up with the current
   assert.deepEqual(acts[0].q.answers, ["I'm 22.", "I'm twenty-two."]);
 });
 
+test('a mistake made in a sentence of the course accepts, in the review, whatever the course accepts for it', () => {
+  const u = { ...u1, say: [{ target: '{I am|I feel} tired.', en: 'I am tired.', pt: 'Estou cansado.', alt: ['I need some rest.'] }] };
+  const again = tag => reviewItems({ errors: [{ tag, unit: 'g001', mine: 'I have tired.', fix: 'I am tired.', why: 'x' }], review: [], units: { g001: u } })[0].q.answers;
+  assert.deepEqual(again('g001:s0'), ['I am tired.', 'I feel tired.', 'I need some rest.']);
+  assert.deepEqual(again('g001:x0'), ['I am tired.', ...u.watch[0].right]);
+  for (const tag of ['cansaço', 'g001:s9', 'g999:s0', 'g001:w:line']) assert.deepEqual(again(tag), ['I am tired.']);
+});
+
 test('speaking starts by taking the place of someone from the conversation just heard', () => {
   const s = buildStep(u1, 'speaking', env);
   assert.deepEqual(s.map(a => a.kind), ['role', 'role']);
@@ -284,4 +292,14 @@ test('the English that the build marks only goes to places that draw it', () => 
   const marked = { ...env, sounds: Object.fromEntries(Object.entries(sounds).map(([k, x]) => [k, mark.sound(x)])), units: Object.fromEntries(units.map(u => [u.id, mark.unit(u)])) };
   for (const u of Object.values(marked.units)) for (const { key } of STEPS) for (const a of buildStep(u, key, marked)) see(a, a.kind, a);
   assert.deepEqual([...seen].sort(), [...DRAWN].sort());
+});
+
+test('what a gap accepts is accepted in the whole sentence too', () => {
+  const u = { ...u1, say: u1.say.map(s => ({ ...s, target: '{Somebody|A man} {has eaten|~ate} my lunch.', en: 'Somebody has eaten my lunch.', pt: 'Alguém comeu o meu almoço.', alt: ['My lunch {was|has been} eaten.'] })) };
+  const t = buildStep(u, 'translation', env).filter(a => a.kind === 'question');
+  assert.ok(t.length >= 4);
+  for (const a of t) {
+    assert.deepEqual(a.q.answers, ['Somebody has eaten my lunch.', 'Somebody ate my lunch.', 'A man has eaten my lunch.', 'A man ate my lunch.', 'My lunch was eaten.', 'My lunch has been eaten.']);
+    assert.equal(a.q.lang, 'pt', 'the question says that it is a translation');
+  }
 });

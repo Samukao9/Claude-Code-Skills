@@ -1,7 +1,7 @@
 // Content rules. Every message names the unit and the place, so a writer can fix it without reading code.
 import { pageOf, printed } from '../app/js/core/books.js';
 import { checkAnswer, tokens } from '../app/js/core/check.js';
-import { bare, gapsIn } from '../app/js/core/markup.js';
+import { bare, gapsIn, spread } from '../app/js/core/markup.js';
 
 const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 const POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'phrase', 'phrasal verb', 'idiom', 'conjunction', 'pronoun']);
@@ -25,7 +25,7 @@ function* english(u) {
   for (const r of u.form) for (const c of r) yield ['form', bare(c)];
   for (const [i, x] of (u.why?.uses ?? []).entries()) for (const s of [x.ex, x.more]) if (s) yield [`why use ${i + 1}`, bare(s)];
   for (const [i, x] of u.watch.entries()) for (const s of x.right) yield [`watch ${i + 1}`, s];
-  for (const [i, s] of u.say.entries()) for (const t of [s.en, ...(s.alt ?? [])]) yield [`say ${i + 1}`, t];
+  for (const [i, s] of u.say.entries()) for (const t of [s.en, ...(s.alt ?? []).flatMap(spread)]) yield [`say ${i + 1}`, t];
   for (const w of u.words) for (const s of [w.w, w.def, bare(w.ex)]) yield [`words ${w.w}`, s];
   for (const [, line] of u.talk?.lines ?? []) yield ['talk', line];
   for (const q of u.talk?.qs ?? []) yield* questionText('talk', q);
@@ -78,6 +78,14 @@ function echoes(answer, before, after) {
   return [first === left && left, last === right && right].filter(w => w && w !== 'had' && w !== 'that');
 }
 
+/** Every whole sentence that a unit accepts as an answer. */
+function* answers(u) {
+  const asked = [...u.teach.flatMap((t, i) => t.qs.map(q => [`teach ${i + 1}`, q])), ...[['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]].flatMap(([name, qs]) => (qs ?? []).map(q => [name, q]))];
+  for (const [where, q] of asked) for (const s of q.answers ?? []) yield [where, s];
+  for (const [i, x] of u.watch.entries()) for (const s of x.right) yield [`watch ${i + 1}`, s];
+  for (const [i, x] of u.say.entries()) for (const s of x.alt ?? []) yield [`say ${i + 1}`, s];
+}
+
 /** What is wrong with a question: two options alike, an answer that is already on the screen, a gap that repeats the word beside it. */
 export function questionProblems(q) {
   const out = [];
@@ -94,7 +102,13 @@ export function questionProblems(q) {
   } else if (q.k === 'gap') {
     if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) out.push('empty gap');
     if (q.stem.some(p => p.includes('__'))) out.push('stray blank: use {answer} or __, not both');
-    q.stem.forEach((p, i) => { if (Array.isArray(p)) for (const a of p) for (const w of echoes(a, q.stem[i - 1], q.stem[i + 1])) out.push(`the answer "${a}" repeats "${w}", which is already beside the gap`); });
+    q.stem.forEach((p, i) => {
+      if (!Array.isArray(p)) return;
+      if (p[0][0] === '~') out.push(`a gap begins with "~": the first answer is the form in training, in "${p.join('|')}"`);
+      const trained = p.filter(a => a[0] !== '~'), after = typeof q.stem[i + 1] === 'string' ? q.stem[i + 1] : '';
+      if (trained.length) p.filter(a => a[0] === '~' && checkAnswer(a.slice(1), trained, { after }).verdict === 'right').forEach(a => out.push(`"${a}" is already accepted as the form in training`));
+    });
+    q.stem.forEach((p, i) => { if (Array.isArray(p)) for (const a of p.map(x => x.replace(/^~/, ''))) for (const w of echoes(a, q.stem[i - 1], q.stem[i + 1])) out.push(`the answer "${a}" repeats "${w}", which is already beside the gap`); });
   }
   return out;
 }
@@ -133,6 +147,7 @@ export function validateUnit(u, { sounds }) {
     if (!POS.has(w.pos)) bad(`words ${w.w}`, `unknown class "${w.pos}"`);
     if (gapsIn(w.ex).filter(Array.isArray).length !== 1) bad(`words ${w.w}`, 'the example needs exactly one {word}');
   }
+  for (const [where, s] of answers(u)) if (s[0] === '~') bad(where, `"~" outside the braces, in "${s}"`);
   for (const [where, s] of requests(u)) if (CLOCK.test(s ?? '')) bad(where, `no clock on the learner: "${s.slice(0, 60)}"`);
   for (const [where, s] of english(u)) {
     const problem = textProblem(s);

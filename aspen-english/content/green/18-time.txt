@@ -39,8 +39,8 @@ See you {on} Thursday {at} noon. | Até quinta ao meio-dia.
 It gets dark {at} four {in} December. | Escurece às quatro em dezembro.
 I'll be ready {in} ten minutes. | Fico pronto em dez minutos.
 Where were you {on} the night of the storm? | Onde você estava na noite da tempestade?
-We only see each other {at} Christmas. | A gente só se vê no Natal.
-The markets open {at} 9:30, {on} weekdays, {in} New York time. | Os mercados abrem às 9h30, nos dias úteis, no horário de Nova York.
+We only see each other {at|on} Christmas. | A gente só se vê no Natal.
+The markets in New York open {at} 9:30 {in} the morning {on} weekdays. | Os mercados de Nova York abrem às 9h30 da manhã nos dias úteis.
 
 ~words
 calendar | noun | a list of the days of the year | calendário | Put it on the {calendar}. | acento em CAL
@@ -156,11 +156,11 @@ We walked until the station. => We walked to the station. | We walked as far as 
 Americans also say "Monday through Friday", including Friday. The British say "Monday to Friday".
 
 ~say
-I'm awake {from} midnight {to} five. | Fico acordado da meia-noite às cinco.
-{Until} when? | Até quando?
+I'm awake {from} midnight {to|until|till} five. | Fico acordado da meia-noite às cinco.
+{Until|Till} when? | Até quando?
 I haven't seen him {since} the wedding. | Não o vejo desde o casamento.
 We talked {for} hours. | Conversamos por horas.
-Don't open it {until} I get there. | Não abra até eu chegar.
+Don't open it {until|till|before} I get there. | Não abra até eu chegar.
 Rates were near zero {for} years, and nobody has slept well {since} they rose. | Os juros ficaram perto de zero por anos, e ninguém dorme bem desde que subiram.
 
 ~words
@@ -274,10 +274,10 @@ After I will finish, I'll help you. => After I finish, I'll help you. | I'll hel
 Same in both. "Whilst" for "while" is British and formal. Americans never say it.
 
 ~say
-Look both ways {before crossing}. | Olhe para os dois lados antes de atravessar.
+Look both ways {before crossing|before you cross}. | Olhe para os dois lados antes de atravessar.
 Somebody laughed {during} the funeral. | Alguém riu durante o velório.
 Hold this {while} I look for the key. | Segure isto enquanto eu procuro a chave.
-{After saying} goodbye, she stayed for another hour. | Depois de se despedir, ela ficou mais uma hora.
+{After saying|After she said} goodbye, she stayed for another hour. | Depois de se despedir, ela ficou mais uma hora.
 Think {before} you speak, and listen {while} you wait. | Pense antes de falar e escute enquanto espera.
 {Before} the crash everyone was an expert; {after} it, everyone was a victim. | Antes da quebra todos eram especialistas; depois dela, todos eram vítimas.
 
@@ -336,8 +336,8 @@ What happened to you before, during and after the most important day of your lif
 
 ~test
 ? Don't use your phone __ driving. :: while | during | for
-? {After} {leaving} school, he worked on a farm. (leave)
-? [Diga em inglês] Eu aprendi muito durante a viagem. => I learned a lot during the trip.
+? {After} {leaving|he left} school, he worked on a farm. (leave)
+? [Diga em inglês] Eu aprendi muito durante a viagem. => I learned a lot during the trip. | I learned a lot on the trip.
 ? [Corrija] While the flight, I slept, and after I ate. After arrive, I called her. => During the flight, I slept, and then I ate. After arriving, I called her. | During the flight, I slept, and then I ate. After I arrived, I called her. | During the flight, I slept, and after that I ate. After arriving, I called her. | During the flight, I slept, and after that I ate. After I arrived, I called her.
 open: Tell the story of one night in three parts: before the lights went out, while they were out and after they came back.
 

@@ -451,6 +451,86 @@ async function run() {
       await page.waitForSelector('.detour >> text=Revisão');
       assert.match(await page.locator('.stage').innerText(), /I have 22 years/);
     },
+    async 'right English that is not the form in training comes back without counting, and a test says why too'() {
+      const at = (step, i) => here({ clock: 9, pos: { unit: 'g015', step, i }, units: { g015: { steps: { grammar: { done: ['g015:grammar:root'], ev: '' } } } } });
+      const page = await screen({ storage: await at('grammar', 1) });
+      await page.go('aula');
+      const gap = page.locator('.stage .gap'), fb = page.locator('.stage .fb');
+      await gap.fill('left');
+      await press(page, 'Conferir');
+      assert.match(await fb.innerText(), /Também é inglês certo\s+Não conta como erro\. Aqui o treino é com outra forma/);
+      assert.equal(await page.locator('.stage .hint').count(), 0);
+      assert.equal(await page.locator('.stage').getByRole('button', { name: 'Ver a resposta' }).count(), 0, 'it was not a try');
+      assert.equal(await gap.evaluate(e => e.classList.contains('wrong')), false);
+      await gap.fill('has left');
+      await press(page, 'Conferir');
+      await page.waitForSelector('.stage .fb.right');
+      assert.equal((await saved(page)).g015.steps.grammar.ev, '1', 'a first try');
+
+      const test = await screen({ storage: await at('final', 0) });
+      await test.go('aula');
+      await test.locator('.stage .gap').fill('sold');
+      await press(test, 'Responder');
+      assert.match(await test.locator('.stage .fb').innerText(), /Também é inglês certo\s+Aqui a pergunta é sobre a forma que a unidade treina: escreva de novo com ela/);
+      await test.locator('.stage .gap').fill("'ve sold");
+      await press(test, 'Responder');
+      await test.waitForSelector('text=Resposta registrada');
+    },
+    async 'a sentence the app does not recognise is compared, not condemned, and it is the learner or Aspen who calls it a mistake'() {
+      const at = await here({ clock: 9, pos: { unit: 'g015', step: 'translation', i: 0 } });
+      const said = page => page.locator('.stage .fb').innerText(), write = async (page, s) => { await page.locator('.stage textarea').first().fill(s); await page.locator('.stage').getByRole('button', { name: /^Conferir/ }).click(); };
+      const page = await screen({ storage: at });
+      await page.go('aula');
+      for (const s of ['Banana boats sing.', 'Oh no. I forgot my wallet in home.', 'Oh no. My wallet stayed in the house.', "Oh no. I've lost my wallet at home."]) await write(page, s);
+      const close = await said(page);
+      assert.match(close, /Quase: só uma palavra difere/);
+      assert.match(close, /O sublinhado é o que difere da resposta esperada\. O traço mostra onde falta uma palavra\./);
+      assert.match(close, /Se a sua frase também está certa, toque em "Minha resposta também vale"/);
+      await write(page, 'Banana boats sing.');
+      assert.match(await said(page), /Ainda não bate com a resposta esperada/);
+      assert.doesNotMatch(await said(page), /precisa mudar|Ainda não saiu/);
+      await write(page, 'Oh no. I left my wallet at home.');
+      assert.match(await said(page), /Certo|Isso mesmo|Perfeito|Boa/);
+      assert.equal((await saved(page)).g015.errors?.length ?? 0, 0, 'the app cannot tell whether the first one was wrong');
+      assert.equal(await page.locator('.stage').getByRole('button', { name: 'Guardar meu erro para revisar' }).count(), 0, 'and it has nothing to do with the answer');
+
+      await forward(page);
+      await write(page, 'You changed the hair? It looks great.');
+      await press(page, 'Ver a resposta');
+      assert.match(await said(page), /Compare com a resposta esperada/);
+      await press(page, 'Guardar meu erro para revisar');
+      await page.locator('.stage').getByText('Guardado no caderno.').waitFor();
+      const [error] = (await saved(page)).g015.errors;
+      assert.deepEqual([error.mine, error.fix, error.tag], ['You changed the hair? It looks great.', 'Have you changed your hair? It looks great.', 'g015:s2']);
+
+      const judged = await screen({ storage: at, claude: { reply: { text: JSON.stringify({ accept: false, why: 'Em casa é *at home*.', better: '' }) } } });
+      await judged.go('aula');
+      await write(judged, 'Oh no. I left my wallet in home.');
+      await press(judged, 'Minha resposta também vale');
+      await judged.locator('.stage').getByText('Em casa é').waitFor();
+      await write(judged, 'Oh no. I left my wallet at home.');
+      await judged.waitForSelector('.stage .fb.right');
+      const kept = (await saved(judged)).g015.errors;
+      assert.deepEqual(kept.map(e => [e.mine, e.why]), [['Oh no. I left my wallet in home.', 'Em casa é *at home*.']]);
+      assert.equal(await judged.locator('.stage').getByRole('button', { name: 'Guardar meu erro para revisar' }).count(), 0, 'it is already there');
+    },
+    async 'an answer the test of the unit refused can be defended, and its mark is given back'() {
+      const mine = { 'g015:final:q1': "I've misplaced my passport. I can't travel.", 'g015:final:q2': 'She bought this car last year.' };
+      const at = await here({ clock: 9, pos: { unit: 'g015', step: 'final', i: 5 }, mine, units: { g015: { steps: { final: { done: ['g015:final:q0', 'g015:final:q1', 'g015:final:q2', 'g015:final:q3', 'g015:final:open'], ev: '10111' } } } } });
+      for (const [claude, title, ev] of [[undefined, 'Contada como certa por você', '1s111'], [{ reply: { text: JSON.stringify({ accept: true, why: '', better: '' }) } }, 'Aceita: também está certa', '11111'], [{ reply: { text: JSON.stringify({ accept: false, why: 'Falta uma parte.', better: '' }) } }, 'Falta uma parte.', '10111']]) {
+        const page = await screen({ storage: at, claude });
+        await page.go('aula');
+        const rows = page.locator('.stage .errs > li');
+        assert.equal(await rows.count(), 2);
+        assert.equal(await page.locator('.stage').getByRole('button', { name: 'Minha resposta também vale' }).count(), 1, 'only where an answer was refused');
+        await rows.first().getByRole('button', { name: 'Minha resposta também vale' }).click();
+        await rows.first().getByText(title).waitFor();
+        assert.equal((await saved(page)).g015.steps.final.ev, ev);
+        await page.reload();
+        await page.waitForSelector('.stage .errs > li');
+        assert.equal(await page.locator('.stage').getByText(title).count(), ev.includes('0') ? 0 : 1, 'the page remembers it');
+      }
+    },
     async 'a verdict that arrives after the learner gave up on the answer changes nothing'() {
       const page = await screen({ claude: { reply: { wait: true, deaf: true, text: JSON.stringify({ accept: true, why: 'Também serve.', better: '' }) } } });
       await page.go('aula');
@@ -464,7 +544,7 @@ async function run() {
       await page.evaluate(() => window.__let());
       await page.waitForTimeout(150);
       const said = await page.locator('.stage .fb').innerText();
-      assert.match(said, /Esta ainda não saiu/);
+      assert.match(said, /Compare com a resposta esperada/);
       assert.doesNotMatch(said, /Também serve|cancelado/);
     },
     async 'a new device opens where the other one stopped, whether the database is quick or slow'() {
@@ -1273,7 +1353,12 @@ async function run() {
         const row = page.locator('#sonda-g003');
         await row.locator('summary').click();
         await row.getByRole('button', { name: 'Minha resposta também vale' }).click();
-        if (claude) { await row.getByText('Falta o verbo.').waitFor(); assert.match(await row.innerText(), /Vale uma aula/); continue; }
+        if (claude) {
+          await row.getByText('Falta o verbo.').waitFor();
+          assert.match(await row.innerText(), /Vale uma aula/);
+          assert.ok((await page.evaluate(() => window.__asked.at(-1))).includes(await row.locator('.errs .muted').first().innerText()), 'Aspen knows the meaning that was on the screen');
+          continue;
+        }
         await page.waitForFunction(() => /Pela metade/.test(document.querySelector('#sonda-g003').innerText));
         await row.locator('summary').click();
         await row.getByText('Contada como certa por você').waitFor();

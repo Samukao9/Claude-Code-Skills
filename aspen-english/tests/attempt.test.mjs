@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { startAttempt, submit, askHint, hintLeft, reveal, evidence } from '../app/js/core/attempt.js';
+import { startAttempt, submit, askHint, hintLeft, reveal, evidence, ownWords } from '../app/js/core/attempt.js';
 
 const full = { k: 'full', stem: 'She is late. (negative)', answers: ["She isn't late.", "She's not late."], hint: 'Use "not".', why: 'O "not" vem depois do be.' };
 const pick = { k: 'pick', stem: 'My boots __ wet.', options: ['are', 'is', 'am'], hint: 'Boots é plural.' };
@@ -20,7 +20,8 @@ test('a wrong answer shows the hint and keeps the solution hidden', () => {
 });
 
 test('the second wrong answer adds a masked hint, the third reveals the solution', () => {
-  let a = submit(startAttempt(full), 'She not late');
+  const said = { k: 'full', stem: '', answers: ["She isn't late."], hint: 'Use "not".' };
+  let a = submit(startAttempt(said), 'She not late');
   a = submit(a, 'She no late');
   assert.equal(a.status, 'open');
   assert.equal(a.hints.length, 2);
@@ -154,4 +155,40 @@ test('the clue after a gap does not end the sentence: what comes after it still 
   assert.equal(says(['She ', ['is'], ' (be) ready.'], "'s"), 'right');
   assert.equal(says([["He's"], ' (he / just / arrive) arrived.'], 'He has'), 'right');
   assert.notEqual(says(['Yes, ', ['she is'], ' (she / be).'], "she's"), 'right', 'at the end of the sentence there is no short form');
+});
+
+test('right English that is not the form in training comes back without counting as a try', () => {
+  const q = { k: 'gap', stem: ['They ', ['have sold', '~sold'], ' the house and ', ["haven't told", "~didn't tell"], ' us.'] };
+  let a = submit(startAttempt(q), ['sold', "haven't told"]);
+  assert.deepEqual([a.status, a.tries, a.last.verdict], ['open', 0, 'aside']);
+  assert.deepEqual(a.gaps, ['aside', 'right'], 'the other gap already shows that it is right');
+  assert.deepEqual(a.hints, []);
+  a = submit(a, ['have sold', "haven't told"]);
+  assert.equal(evidence(a), '1');
+  assert.equal(a.solution, "They have sold the house and haven't told us.");
+
+  a = submit(startAttempt(q), ['sold', 'not told']);
+  assert.deepEqual([a.status, a.tries, a.last.verdict], ['open', 1, 'wrong'], 'a mistake in the other gap is still a mistake');
+  assert.deepEqual(a.gaps, ['aside', 'wrong']);
+
+  const test = submit(startAttempt(q, { mode: 'test' }), ['sold', "haven't told"]);
+  assert.deepEqual([test.status, test.last.verdict, test.gaps], ['open', 'aside', undefined], 'in a test nothing is said about the other gaps');
+});
+
+test('the letters of the hint come from the right answer nearest to what the learner wrote', () => {
+  const q = { k: 'full', lang: 'pt', stem: 'Esqueci a carteira em casa.', answers: ["I've left my wallet at home.", 'I forgot my wallet at home.'] };
+  assert.equal(submit(startAttempt(q), 'I forgot my wallet in home.').hints[0], 'I forgot my wallet a_ home');
+  assert.equal(submit(startAttempt(q), 'Banana boats sing.').hints[0], "I'__ l___ m_ w_____ a_ h___", 'with nothing in common, the first one');
+  assert.equal(askHint(startAttempt(q)).hints[0], "I'__ l___ m_ w_____ a_ h___");
+});
+
+test('a sentence of the learner is never closed for them: there is more than one right way to say it', () => {
+  const q = { k: 'full', lang: 'pt', stem: 'Ela sentou ao meu lado.', answers: ['She sat next to me.'] };
+  const four = q => ['She took the seat by mine.', 'She was sitting with me.', 'She sat at my side.', 'She sat on my side.'].reduce(submit, startAttempt(q));
+  assert.deepEqual([four(q).status, four(q).tries], ['open', 4]);
+  assert.equal(reveal(four(q)).solution, 'She sat next to me.');
+  assert.equal(four({ ...q, lang: undefined, stem: 'Where did she sit?' }).status, 'open', 'an answer to a question');
+  assert.equal(four({ ...q, lang: undefined, stem: 'She sat in my side.' }).status, 'open', 'a correction');
+  assert.equal(submit(startAttempt(q, { mode: 'test' }), 'She sat with me.').status, 'answered');
+  assert.deepEqual([q, { ...q, stem: '' }, { ...q, stem: 'sit', spell: true }, gap].map(ownWords), [true, false, false, false], 'what was dictated and the spelling of a word have one answer');
 });

@@ -1,4 +1,4 @@
-// "{It's|It is} cold." marks what the learner fills in. The first option is the best one.
+// "{It's|It is} cold." marks what the learner fills in. The first option is the best one. "~" opens an option that is right English and is not the form in training: "They {have sold|~sold} it."
 
 /** -> [["It's", "It is"], " cold."] */
 export function gapsIn(s) {
@@ -14,6 +14,11 @@ export function gapsIn(s) {
 
 /** -> "It's cold." */
 export const bare = s => s.replace(/\{([^}|]+)(?:\|[^}]*)?\}/g, '$1');
+
+/** An option after what comes before it: "There " + "'ll" is one word, "I" + "forgot" are two, "did" + "n't" is one. */
+const joined = (before, o) => (/^['’]/.test(o) ? before.trimEnd() : /\p{L}$/u.test(before) && /^(?!n['’]t)\p{L}/u.test(o) ? `${before} ` : before) + o;
+/** Every sentence that the marks stand for, the best one first: "{It's|It is} {cold|~freezing}." -> It's cold. It's freezing. It is cold. It is freezing. */
+export const spread = s => gapsIn(s).reduce((all, p) => all.flatMap(before => (Array.isArray(p) ? p.map(o => joined(before, o.replace(/^~/, ''))) : [before + p])), ['']);
 
 /** Without what is in parentheses, which is a clue for the gap and not a part of the sentence: "Come with {me} (I)." -> "Come with {me}." */
 export const unclued = s => s.replace(/\s*\([^()]*\)/g, '').trim();

@@ -276,3 +276,13 @@ test('the British way to write a word is the same answer', () => {
     assert.equal(checkAnswer(`I said ${american} twice.`, [`I said ${british} twice.`]).verdict, 'right', american);
   }
 });
+
+test('an answer marked with "~" is right English that is not what is asked: it is told apart from a mistake', () => {
+  const accepted = ['have sold', '~sold'];
+  assert.equal(checkAnswer("'ve sold", accepted, { after: ' the house' }).verdict, 'right');
+  assert.equal(checkAnswer('sold', accepted).verdict, 'aside');
+  assert.equal(checkAnswer('sold', accepted).target, 'have sold');
+  const wrong = checkAnswer('selled', accepted, { isWord: w => w !== 'selled' });
+  assert.equal(wrong.verdict, 'wrong');
+  assert.equal(wrong.target, 'have sold', 'what is wrong is compared with the form in training');
+});

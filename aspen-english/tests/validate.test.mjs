@@ -158,3 +158,17 @@ test('every lettered section and every chart of the books has a unit that teache
   assert.match(checkCovers([unit('g001', [ess], 'ess 1C')], books).errors[0], /ess has no section 1C/);
   assert.match(checkCovers([unit('g001', [], 'ess 1A')], books).errors[0], /ess 1A is not in the unit's refs/);
 });
+
+test('a gap begins with the form in training, and what is only right English cannot be that same form', () => {
+  const gap = stem => problems(u => { u.test.qs[0] = { k: 'gap', stem }; });
+  assert.equal(gap(['They ', ['have sold', '~sold'], ' the house.']), '');
+  assert.match(gap(['They ', ['~sold', 'have sold'], ' the house.']), /begins with "~"/);
+  assert.match(gap(['They ', ['have sold', "~'ve sold"], ' the house.']), /"~'ve sold" is already accepted/);
+  assert.match(gap(['They ', ['have sold', '~sold the'], ' the house.']), /"sold the" repeats "the"/);
+});
+
+test('outside the braces "~" has no place: a whole sentence is accepted or it is not', () => {
+  assert.match(problems(u => { u.test.qs[0] = { k: 'full', stem: 'Eles venderam a casa.', lang: 'pt', answers: ['They have sold the house.', '~They sold the house.'] }; }), /"~" outside the braces/);
+  assert.match(problems(u => { u.say[0].alt = ['~They sold the house.']; }), /"~" outside the braces/);
+  assert.match(problems(u => { u.watch[0].right = ['She is cold.', '~She feels cold.']; }), /"~" outside the braces/);
+});

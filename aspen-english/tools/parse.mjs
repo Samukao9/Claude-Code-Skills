@@ -1,9 +1,11 @@
 // Reads the short content format in content/**/*.txt. The format is described in content/FORMAT.md.
 
-import { bare, gapsIn } from '../app/js/core/markup.js';
+import { bare, gapsIn, spread } from '../app/js/core/markup.js';
 
 const clean = s => s.trim().replace(/\s+/g, ' ');
 const parts = (s, sep) => s.split(sep).map(clean).filter(Boolean);
+/** "He {came|got} back. | He returned." are three answers: a bar inside braces divides a part of the sentence. */
+const answersIn = s => parts(s, /\|(?![^{]*\})/).flatMap(spread);
 
 /** One question line, without the leading "? ". */
 export function parseQuestion(line) {
@@ -17,7 +19,7 @@ export function parseQuestion(line) {
     Object.assign(q, { k: 'pick', stem: clean(stem), options: parts(options, '|') });
   } else if (rest.includes(' => ')) {
     const [stem, answers] = rest.split(' => ');
-    const list = parts(answers, '|');
+    const list = answersIn(answers);
     if (q.instr === 'Ponha em ordem') Object.assign(q, { k: 'order', stem: '', pieces: parts(stem, '/'), answers: list, end: /[.!?]$/.exec(list[0])?.[0] ?? '' });
     else Object.assign(q, { k: 'full', stem: clean(stem), answers: list, ...(q.instr === 'Diga em inglês' && { lang: 'pt' }), ...(/^Escreva a forma/.test(q.instr) && { spell: true }) });
   } else if (/\{[^}]+\}/.test(rest)) {
@@ -91,7 +93,7 @@ export const SECTIONS = {
     const [body, why] = line.split(' :: ').map(clean);
     const [wrong, right] = body.split(' => ').map(clean);
     if (!right || !why) return fail('expected "wrong => right :: why"');
-    u.watch.push({ wrong, right: parts(right, '|'), why });
+    u.watch.push({ wrong, right: answersIn(right), why });
   },
   usuk(u, line) { u.usuk = u.usuk ? `${u.usuk} ${line}` : line; },
   say(u, line, fail) {

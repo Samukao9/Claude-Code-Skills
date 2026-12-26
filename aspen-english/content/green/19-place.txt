@@ -34,8 +34,8 @@ Americans wait "in line"; New Yorkers and some others wait "on line"; the Britis
 There's a fly {in} my soup. | Tem uma mosca na minha sopa.
 Write your name {at} the top {of} the page. | Escreva seu nome no alto da página.
 She lives {on} the third floor. | Ela mora no terceiro andar.
-Who's that {at} the window? | Quem é aquele na janela?
-He keeps a photo of his boat {on} his desk {in} the office. | Ele mantém uma foto do barco na mesa do escritório.
+Who's that {at|in} the window? | Quem é aquele na janela?
+He keeps a photo of his boat {on} his desk {in|at} the office. | Ele mantém uma foto do barco na mesa do escritório.
 The money isn't {in} the vault. It's a number {on} a screen. | O dinheiro não está no cofre. É um número numa tela.
 
 ~words
@@ -95,7 +95,7 @@ Describe the kitchen of your childhood: what was on the walls, in the drawers, a
 ? There's a strange man {at} the door with a box {in} his hands. (at / on / in)
 ? Your glasses are __ your head. :: on | in | at
 ? [Diga em inglês] Tem uma formiga no meu café. => There's an ant in my coffee. | There is an ant in my coffee.
-? [Corrija] I'm in the traffic light at your street. Is there somebody in the window? => I'm at the traffic light on your street. Is there somebody at the window?
+? [Corrija] I'm in the traffic light. Your keys are in the table. => I'm at the traffic light. Your keys are on the table.
 open: You hid something in your house. Give exact instructions to a friend so that they can find it: where to go in, what's on the wall, what's at the back of the drawer.
 
 ~covers
@@ -150,7 +150,7 @@ Americans are "in the hospital"; the British are "in hospital". For streets, Ame
 ~say
 Is Maya {at} home? | A Maya está em casa?
 I met my wife {on} a bus. | Conheci minha esposa num ônibus.
-They're {at} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
+They're {at|in} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
 There's something about you {in} the paper. | Tem algo sobre você no jornal.
 He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz.
 He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV.
@@ -269,8 +269,8 @@ Same in both. "Have you ever been to...?" uses "to" in both countries because it
 ~say
 Welcome {to} Wisconsin! | Bem-vindo a Wisconsin!
 I've never been {to} New York. | Nunca fui a Nova York.
-Text me when you {get there}. | Me mande mensagem quando chegar lá.
-The train {arrives in} Boston at ten. | O trem chega a Boston às dez.
+Text me when you {get there|arrive there|arrive}. | Me mande mensagem quando chegar lá.
+The train {arrives in|gets to|gets into|reaches} Boston at ten. | O trem chega a Boston às dez.
 She walked {to} the end of the street and didn't come back. | Ela andou até o fim da rua e não voltou.
 Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro.
 
@@ -329,7 +329,7 @@ Which countries have you been to? Where are you going next?
 ~test
 ? When did you __ here? :: get | get to | arrive to
 ? They arrived {in} Canada in 1950. (preposition)
-? [Diga em inglês] Como eu chego ao centro? => How do I get downtown? | How do I get to downtown? | How can I get downtown?
+? [Diga em inglês] Como eu chego ao centro? => How do I get downtown? | How do I get to downtown? | How can I get downtown? | How do I get to the center? | How do I get to the city center? | How do I get to the center of town?
 ? [Corrija] We went to home and she arrived to the airport. => We went home and she arrived at the airport. | We went home and she got to the airport.
 open: Tell the story of someone who left home to go to one place and arrived in another. Where did they go first? How did they get there? Who was waiting?
 
@@ -384,10 +384,10 @@ The dog is behind of the couch. => The dog is behind the couch. :: Behind, sem o
 Americans say "across from the bank"; the British say "opposite the bank". Americans may say "in back of" for "behind".
 
 ~say
-Who's sitting {next to} you? | Quem está sentado ao seu lado?
+Who's sitting {next to|beside|by} you? | Quem está sentado ao seu lado?
 The answer is right {in front of} you. | A resposta está bem na sua frente.
-There's a tunnel {under} the mountain. | Há um túnel embaixo da montanha.
-We live {above} a bakery. It's a kind of torture. | Moramos em cima de uma padaria. É um tipo de tortura.
+There's a tunnel {under|beneath|underneath} the mountain. | Há um túnel embaixo da montanha.
+We live {above|over|on top of} a bakery. It's a kind of torture. | Moramos em cima de uma padaria. É um tipo de tortura.
 She hid the money {behind} the painting, {between} two old letters. | Ela escondeu o dinheiro atrás do quadro, entre duas cartas velhas.
 {Behind} every big number there's a small one that explains it. | Por trás de todo número grande há um pequeno que o explica.
 
@@ -447,7 +447,7 @@ What's behind the way you speak, dress or work? Tell a story about one habit.
 ~test
 ? The pharmacy is {across from|opposite} the bank, on the other side of the street. (position)
 ? Put your bag __ the seat in front of you. :: under | below of | down
-? [Diga em inglês] Ela sentou ao meu lado. => She sat next to me. | She sat down next to me. | She sat beside me. | She sat by me.
+? [Diga em inglês] Ela sentou ao meu lado. => She sat next to me. | She sat down next to me. | She sat beside me. | She sat down beside me. | She sat by me.
 ? [Corrija] There's a man in the front of the house, between of two trees. => There's a man in front of the house, between two trees.
 open: Describe a crime scene or a surprise party to someone on the phone: who is behind what, what is under what, who is standing between whom.
 
@@ -504,12 +504,12 @@ She got down of the bus. => She got off the bus. :: Descer do ônibus: get off.
 Americans say "around the corner" and "turn around"; the British often say "round the corner" and "turn round".
 
 ~say
-Let's go {for} a walk {along} the river. | Vamos dar uma volta pela beira do rio.
-Somebody threw a snowball {through} the window. | Alguém jogou uma bola de neve pela janela.
+Let's go {for} a walk {along|by} the river. | Vamos dar uma volta pela beira do rio.
+Somebody threw a snowball {through|out|out of} the window. | Alguém jogou uma bola de neve pela janela.
 Look {both ways} before you go {across} the street. | Olhe para os dois lados antes de atravessar a rua.
-The bird flew {into} the kitchen, {around} the lamp and {out of} the door. | O pássaro entrou voando na cozinha, deu a volta na lâmpada e saiu pela porta.
+The bird flew {into} the kitchen, {around} the lamp and {out of} the house. | O pássaro entrou voando na cozinha, deu a volta na lâmpada e saiu da casa.
 Climb {over} it, crawl {under} it or go {around} it. Just don't stop. | Suba por cima, rasteje por baixo ou dê a volta. Só não pare.
-Money flows {out of} one country and {into} another in seconds. | O dinheiro sai de um país e entra em outro em segundos.
+Money flows {out of|from} one country and {into|to} another in seconds. | O dinheiro sai de um país e entra em outro em segundos.
 
 ~words
 fence | noun | a wall made of wood or wire | cerca | We jumped over the {fence}. | on the fence = em cima do muro
@@ -567,7 +567,7 @@ Describe a chase scene for a movie: who runs into, jumps over, falls down?
 ? The kids ran {out of} the school when the bell rang. (out / into / out of)
 ? We swam __ the lake and back. :: across | through of | along of
 ? [Diga em inglês] Passe pela igreja e vire à direita. => Go past the church and turn right. | Walk past the church and turn right. | Pass the church and turn right. | Go by the church and turn right.
-? [Corrija] The thief entered in the house for the window and went down of the roof. => The thief entered the house through the window and came down off the roof. | The thief got into the house through the window and came down off the roof. | The thief climbed into the house through the window and came down off the roof. | The thief went into the house through the window and came down off the roof. | The thief entered the house through the window and went down off the roof. | The thief got into the house through the window and went down off the roof. | The thief climbed into the house through the window and went down off the roof. | The thief went into the house through the window and went down off the roof. | The thief entered the house through the window and climbed down off the roof. | The thief got into the house through the window and climbed down off the roof. | The thief climbed into the house through the window and climbed down off the roof. | The thief went into the house through the window and climbed down off the roof. | The thief entered the house through the window and got down off the roof. | The thief got into the house through the window and got down off the roof. | The thief climbed into the house through the window and got down off the roof. | The thief went into the house through the window and got down off the roof. | The thief entered the house through the window and came down from the roof. | The thief got into the house through the window and came down from the roof. | The thief climbed into the house through the window and came down from the roof. | The thief went into the house through the window and came down from the roof. | The thief entered the house through the window and went down from the roof. | The thief got into the house through the window and went down from the roof. | The thief climbed into the house through the window and went down from the roof. | The thief went into the house through the window and went down from the roof. | The thief entered the house through the window and climbed down from the roof. | The thief got into the house through the window and climbed down from the roof. | The thief climbed into the house through the window and climbed down from the roof. | The thief went into the house through the window and climbed down from the roof. | The thief entered the house through the window and got down from the roof. | The thief got into the house through the window and got down from the roof. | The thief climbed into the house through the window and got down from the roof. | The thief went into the house through the window and got down from the roof.
+? [Corrija] The thief entered in the house for the window and went down of the roof. => The thief {entered|got into|climbed into|went into|came into} the house through the window and {came|went|climbed|got} down {off|from} the roof.
 open: Invent an obstacle race for your friends, your boss or your teachers. Explain the course, and then comment on it live as they run.
 
 ~covers

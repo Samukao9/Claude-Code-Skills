@@ -32,12 +32,12 @@ They are two differents problems. => They are two different problems. :: Differe
 Americans use "nice", "great" and "awesome" for almost everything. A British "quite good" is less positive than an American "quite good".
 
 ~say
-You look {amazing} in that hat. | Você fica incrível com esse chapéu.
+You look {amazing|incredible|awesome|great} in that hat. | Você fica incrível com esse chapéu.
 It's a {long} story. | É uma longa história.
 That sounds {like} a terrible idea. | Isso parece uma péssima ideia.
-I feel {sick}. It tasted {strange}. | Estou me sentindo mal. O gosto era estranho.
-She's a {kind}, {funny}, {impossible} woman. | Ela é uma mulher gentil, engraçada e impossível.
-The numbers look {good}, but something smells {bad}. | Os números parecem bons, mas alguma coisa cheira mal.
+I feel {sick|bad|ill|unwell} after that soup. It tasted {strange|weird|odd|funny}. | Estou me sentindo mal depois daquela sopa. O gosto era estranho.
+She's a {kind|gentle|nice}, {funny}, {impossible} woman. | Ela é uma mulher gentil, engraçada e impossível.
+The numbers look {good}, but something smells {bad|fishy}. | Os números parecem bons, mas alguma coisa cheira mal.
 
 ~words
 review | noun | an opinion about a product or place | avaliação | It got a bad {review}. | write a review; review (verb) = revisar
@@ -94,7 +94,7 @@ What does your favorite place smell and sound like?
 ~test
 ? It __ rain. Look at those clouds. :: looks like | looks | seems like of
 ? They have two {beautiful} daughters. (beautiful)
-? [Diga em inglês] Isso parece interessante. (you heard an idea) => That sounds interesting. | That sounds interesting to me.
+? [Diga em inglês] Isso parece interessante. (you heard an idea) => That sounds interesting. | That sounds interesting to me. | It sounds interesting. | This sounds interesting.
 ? [Corrija] She is a woman very intelligent and sounds nicely. => She is a very intelligent woman and sounds nice. | She's a very intelligent woman and she sounds nice. | She's a very intelligent woman and sounds nice.
 open: Describe a person you met only once and never forgot: how they looked, sounded and smelled, what they looked like and how you felt.
 
@@ -151,9 +151,9 @@ In casual American speech people say "I'm doing good" and "drive slow". In writi
 Can you speak more {slowly}, please? | Você pode falar mais devagar, por favor?
 He dances {badly} but {happily}. | Ele dança mal, mas feliz da vida.
 I know her very {well}. | Eu a conheço muito bem.
-It's snowing {heavily}. Drive {carefully}. | Está nevando forte. Dirija com cuidado.
-She answered {honestly}, and the room went {quiet}. | Ela respondeu com sinceridade, e a sala ficou em silêncio.
-The economy is growing {slowly}, but debt is growing {fast}. | A economia está crescendo devagar, mas a dívida cresce depressa.
+It's snowing {heavily|hard}. Drive {carefully}. | Está nevando forte. Dirija com cuidado.
+She answered {honestly|sincerely|frankly|truthfully}, and the room went {quiet|silent}. | Ela respondeu com sinceridade, e a sala ficou em silêncio.
+The economy is growing {slowly}, but debt is growing {fast|quickly|rapidly}. | A economia está crescendo devagar, mas a dívida cresce depressa.
 
 ~words
 jury | noun | a group of people who decide something | júri | The {jury} listened carefully. | também o júri de tribunal
@@ -211,8 +211,8 @@ How do people drive, speak and wait in your country? And in the US?
 ~test
 ? The exam was easy. I did it {easily}. (easy)
 ? I was so tired that I __ understood the movie. :: hardly | hard | well
-? [Diga em inglês] Você dirige rápido demais. => You drive too fast.
-? [Corrija] They played very good, but they lost bad. => They played very well, but they lost badly.
+? [Diga em inglês] Você dirige rápido demais. => You drive too fast. | You drive too quickly.
+? [Corrija] They played very good, but they lost bad. => They played very well, but they lost badly. | They played very well, but lost badly.
 open: You're a sports commentator at a very ordinary event: people having breakfast, a cat crossing a street, a man looking for his keys. Describe how everything happens.
 
 ~covers
@@ -267,11 +267,11 @@ Americans usually say "farther" for distance ("two miles farther") and "further"
 
 ~say
 It's getting {colder}. | Está ficando mais frio.
-Life was {simpler}, not {better}. | A vida era mais simples, não melhor.
+Life was {simpler|more simple}, not {better}. | A vida era mais simples, não melhor.
 Do you have anything {cheaper}? | Você tem algo mais barato?
 The {older} I get, the {better} I sleep. | Quanto mais velho fico, melhor eu durmo.
 Things got {worse} before they got {better}. | As coisas pioraram antes de melhorar.
-A {higher} salary means {higher} taxes and {more expensive} friends. | Um salário maior significa impostos maiores e amigos mais caros.
+A {higher|bigger|larger} salary means {higher|bigger} taxes and {more expensive} friends. | Um salário maior significa impostos maiores e amigos mais caros.
 
 ~words
 heavy | adjective | that weighs a lot | pesado | These are {heavier} than mine. | heavy rain = chuva forte
@@ -365,7 +365,7 @@ After than: "me" in speech, or "I am": "He's older than me" or "older than I am"
 To say how much: "much older", "a lot cheaper", "a little better", "three inches taller". || Muito mais caro: much more expensive, nunca "very more".
 ? The new one is __ more expensive. :: much | very | more || Intensificar um comparativo. || much more expensive.
 "More than" and "less than" with quantities: "more than fifty people", "less than an hour". || Mais de cinquenta = more than fifty.
-? [Diga em inglês] Eu moro aqui há mais de um ano. => I've lived here for more than a year. | I've been living here for more than a year. | I've been here for more than a year. || Mais de = more than. || for more than a year.
+? [Diga em inglês] Eu moro aqui há mais de um ano. => I've lived here for more than a year. | I've been living here for more than a year. | I've lived here for over a year. | I've been living here for over a year. | I've been here for more than a year. || Mais de = more than. || for more than a year.
 
 ~form
 pattern | example
@@ -384,11 +384,11 @@ Same in both. "Way" is a very common American word for "much": "It's way better"
 
 ~say
 You know him {better than} I do. | Você o conhece melhor do que eu.
-It was {much easier than} I thought. | Foi muito mais fácil do que eu pensava.
-{More than} half of the students work. | Mais da metade dos alunos trabalha.
-My dog is {smarter than} your boyfriend. | Meu cachorro é mais esperto que o seu namorado.
-He's {a little shorter than} his photo. | Ele é um pouco mais baixo que a foto dele.
-It's {cheaper} to keep a customer {than} to find a new one. | É mais barato manter um cliente do que encontrar um novo.
+It was {much easier than|a lot easier than|way easier than|far easier than} I thought. | Foi muito mais fácil do que eu pensava.
+{More than|Over} half of the students work. | Mais da metade dos alunos trabalha.
+My dog is {smarter than|more intelligent than|cleverer than} your boyfriend. | Meu cachorro é mais esperto que o seu namorado.
+He's {a little shorter than|a bit shorter than|slightly shorter than} his photo. | Ele é um pouco mais baixo que a foto dele.
+It's {cheaper|less expensive} to keep a customer {than} to find a new one. | É mais barato manter um cliente do que encontrar um novo.
 
 ~words
 than | conjunction | used to compare | do que | It's bigger {than} mine. | then = então, depois
@@ -483,7 +483,7 @@ scene: Rafael's mother asks if Wisconsin is as cold as the freezer.
 With quantities: "as much as", "as many as": "I don't work as much as you." || Tanto quanto: much com verbo ou incontável, many com plural.
 ? I don't have as __ friends as you. :: many | much | more || Friends é plural. || as many friends as.
 "The same as" and "different from": "Your hat is the same as mine." || Igual a = the same as. Nunca "the same than" ou "equal of".
-? [Diga em inglês] A sua jaqueta é igual à minha. => Your jacket is the same as mine. | Your jacket's the same as mine. | Your jacket is just like mine. || The same + as. || the same as mine.
+? [Diga em inglês] A sua jaqueta é igual à minha. => Your jacket is the same as mine. | Your jacket's the same as mine. | Your jacket is just like mine. | Your jacket is like mine. | Your jacket is identical to mine. || The same + as. || the same as mine.
 
 ~form
 meaning | pattern | example
@@ -501,12 +501,12 @@ He's so tall as his father. => He's as tall as his father. :: Igualdade: as ... 
 Same in both. Americans often say "different than" in speech; "different from" is accepted everywhere.
 
 ~say
-It's {not as} easy {as} it looks. | Não é tão fácil quanto parece.
+It's {not as|not so} easy {as} it looks. | Não é tão fácil quanto parece.
 Call me {as soon as} you can. | Me ligue assim que puder.
 I love you {as much as} chocolate. Almost. | Eu te amo tanto quanto chocolate. Quase.
 She eats {as many} tacos {as} her dad. | Ela come tantos tacos quanto o pai.
 My room is {the same} size {as} your car. | Meu quarto é do mesmo tamanho que o seu carro.
-Prices don't fall {as fast as} they rise. | Os preços não caem tão rápido quanto sobem.
+Prices don't fall {as fast as|as quickly as} they rise. | Os preços não caem tão rápido quanto sobem.
 
 ~words
 freezer | noun | a very cold box for frozen food | congelador | It's as cold as a {freezer}. | freeze, froze, frozen
@@ -624,7 +624,7 @@ You're {the best}. | Você é o máximo.
 What's {the longest} you've ever worked? | Qual foi o máximo de tempo que você já trabalhou?
 She's {the youngest} of five. | Ela é a mais nova de cinco.
 That's {the most ridiculous} hat I've ever seen. | Esse é o chapéu mais ridículo que já vi.
-{The nicest} people in town live in {the ugliest} house. | As pessoas mais legais da cidade moram na casa mais feia.
+{The nicest|The coolest|The kindest} people in town live in {the ugliest} house. | As pessoas mais legais da cidade moram na casa mais feia.
 {The cheapest} option is often {the most expensive} one in the end. | A opção mais barata costuma ser a mais cara no fim.
 
 ~words
@@ -858,9 +858,9 @@ Same in both. In friendly American English "too good" and "too funny" can be com
 It's {too} good to be true. | É bom demais para ser verdade.
 You think {too much}. | Você pensa demais.
 I'm {too old} for this. | Estou velho demais para isso.
-There were {too many} people and {not enough} air. | Havia gente demais e ar de menos.
+There were {too many} people and {not enough|too little} air. | Havia gente demais e ar de menos.
 It's never {too late} to say you're sorry. | Nunca é tarde demais para pedir desculpas.
-{Too much} money chasing {too few} goods: that's inflation in one line. | Dinheiro demais atrás de produtos de menos: isso é a inflação em uma frase.
+{Too much} money chasing {too few|not enough} goods: that's inflation in one line. | Dinheiro demais atrás de produtos de menos: isso é a inflação em uma frase.
 
 ~words
 tight | adjective | too small and close to your body | apertado | They're too {tight}. | opposite: loose; hold tight

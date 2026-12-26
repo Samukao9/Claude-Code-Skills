@@ -99,7 +99,7 @@ Say something you love and hate at the same time, with but, so and because.
 ~test
 ? Do you want to pay now __ later? :: or | but | so
 ? The road was closed {because of} the snow. (two words)
-? [Diga em inglês] Estava chovendo, então ficamos em casa. => It was raining, so we stayed home. | It was raining, so we stayed at home.
+? [Diga em inglês] Estava chovendo, então ficamos em casa. => It was raining, so we stayed home. | It was raining, so we stayed at home. | It was raining, so we stayed in.
 ? [Corrija] Because she was late, so she took a taxi but lost anyway the train. => Because she was late, she took a taxi but missed the train anyway. | She was late, so she took a taxi but missed the train anyway.
 open: Explain a decision that changed your life: what you wanted but couldn't have, what happened, what you did because of it, and why, really.
 
@@ -154,12 +154,12 @@ When I arrived at home I will sleep. => When I get home, I'll sleep. | When I go
 Same in both. "Once" is a natural American alternative to "as soon as": "Once I get there, I'll call you."
 
 ~say
-I'll be happy {when} this {is} over. | Vou ficar feliz quando isso acabar.
+I'll be happy {when|once} this {is} over. | Vou ficar feliz quando isso acabar.
 {When} I was your age, we {walked}. | Quando eu tinha a sua idade, a gente andava a pé.
-Call me {as soon as} you {know}. | Me ligue assim que souber.
+Call me {as soon as} you {know|find out}. | Me ligue assim que souber.
 Don't open your eyes {until} I {say} so. | Não abra os olhos até eu mandar.
-{When} the music {stops}, somebody {won't have} a chair. | Quando a música parar, alguém vai ficar sem cadeira.
-{When} rates {fall}, companies {will borrow} more, and {when} they {rise}, somebody {will pay}. | Quando os juros caírem, as empresas vão tomar mais empréstimos, e quando subirem, alguém vai pagar.
+{When} the music {stops}, somebody {won't have|will be without} a chair. | Quando a música parar, alguém vai ficar sem cadeira.
+{When} rates {fall|drop|go down}, companies {will borrow} more, and {when} they {rise|go up}, somebody {will pay|will have to pay}. | Quando os juros caírem, as empresas vão tomar mais empréstimos, e quando subirem, alguém vai pagar.
 
 ~words
 once | conjunction | as soon as | assim que, depois que | {Once} you try it, you'll love it. | once (adverb) = uma vez
@@ -269,12 +269,12 @@ If I'll go, I call you. => If I go, I'll call you. :: O will vai na outra parte.
 Same in both. "If you like" and "if you want" are friendly ways of saying yes: "Can I come?" "If you want."
 
 ~say
-{If} you {don't ask}, you'll never {know}. | Se você não perguntar, nunca vai saber.
+{If} you {don't ask}, you'll never {know|find out}. | Se você não perguntar, nunca vai saber.
 What will you do {if} she {says} no? | O que você vai fazer se ela disser não?
 {If} it {isn't} broken, {don't fix} it. | Se não está quebrado, não conserte.
 I'll be angry {if} you {pay} for this. | Vou ficar bravo se você pagar isso.
 {If} you {can't explain} it simply, you {don't understand} it. | Se você não consegue explicar de forma simples, não entendeu.
-{If} everyone {runs} to the bank at once, the bank {will fail}, even {if} it {was} healthy. | Se todos correrem ao banco ao mesmo tempo, o banco quebra, mesmo que estivesse saudável.
+{If} everyone {runs} to the bank at once, the bank {will fail|fails}, even {if} it {was|were} healthy. | Se todos correrem ao banco ao mesmo tempo, o banco quebra, mesmo que estivesse saudável.
 
 ~words
 plan | noun | an idea of what you're going to do | plano | What's the {plan} if it snows? | plan B; plan to do
@@ -387,10 +387,10 @@ Same in both. "If I was you" is common in speech everywhere; "If I were you" is 
 ~say
 {If} I {had} wings, I{'d} still {be} late. | Se eu tivesse asas, ainda assim me atrasaria.
 What {would} you {say} {if} he {asked}? | O que você diria se ele perguntasse?
-{If} I {were} you, I {wouldn't touch} that. | Se eu fosse você, não tocaria nisso.
+{If} I {were|was} you, I {wouldn't touch} that. | Se eu fosse você, não tocaria nisso.
 She{'d} be here {if} she {could}. | Ela estaria aqui se pudesse.
 {If} people {listened} more, there {would be} fewer podcasts. | Se as pessoas ouvissem mais, haveria menos podcasts.
-{If} the future {were} certain, there {would be} no profit in being right. | Se o futuro fosse certo, não haveria lucro em acertar.
+{If} the future {were|was} certain, there {would be} no profit in being right. | Se o futuro fosse certo, não haveria lucro em acertar.
 
 ~words
 lottery | noun | a game where you buy numbers to win money | loteria | What if we won the {lottery}? | win the lottery; a lottery ticket
@@ -503,12 +503,12 @@ She's the one who she knows the code. => She's the one who knows the code. | She
 Same in both. Americans prefer "that" for things and keep "which" for extra information after a comma.
 
 ~say
-Do you know anybody {who} {can fix} a piano? | Você conhece alguém que conserte piano?
-He's the kind of man {who} {irons} his jeans. | Ele é o tipo de homem que passa a calça jeans.
-It's a disease {that} {doesn't have} a name yet. | É uma doença que ainda não tem nome.
-Where's the cheese {that} {was} in here? | Cadê o queijo que estava aqui?
-People {who} {say} it can't be done shouldn't interrupt people {who} {are} doing it. | Quem diz que é impossível não devia interromper quem está fazendo.
-A banker is a person {who} {lends} you an umbrella {that} {disappears} when it rains. | Um banqueiro é uma pessoa que te empresta um guarda-chuva que some quando chove.
+Do you know anybody {who|that} {can fix|can repair|could fix|fixes} a piano? | Você conhece alguém que conserte piano?
+He's the kind of man {who|that} {irons} his jeans. | Ele é o tipo de homem que passa a calça jeans.
+It's a disease {that|which} {doesn't have} a name yet. | É uma doença que ainda não tem nome.
+Where's the cheese {that|which} {was} in here? | Cadê o queijo que estava aqui?
+People {who|that} {say} it can't be done shouldn't interrupt people {who|that} {are} doing it. | Quem diz que é impossível não devia interromper quem está fazendo.
+A banker is a person {who|that} {lends|loans} you an umbrella {that|which} {disappears|vanishes} when it rains. | Um banqueiro é uma pessoa que te empresta um guarda-chuva que some quando chove.
 
 ~words
 liar | noun | a person who doesn't tell the truth | mentiroso | He's a {liar} who smiles. | lie (verb), lying
@@ -565,8 +565,8 @@ Define "friend", "boss" and "weekend" so that a child would laugh.
 ~test
 ? I don't like movies __ have sad endings. :: that | who | what
 ? The people {who|that} live next door are never home.
-? [Diga em inglês] Eu preciso de alguém que fale alemão. => I need someone who speaks German. | I need somebody who speaks German. | I need someone who can speak German.
-? [Corrija] A thief is a person what he steals things who aren't his. => A thief is a person who steals things that aren't his. | A thief is a person that steals things that aren't his.
+? [Diga em inglês] Eu preciso de alguém que fale alemão. => I need {someone|a person} {who|that} {speaks|can speak} German.
+? [Corrija] A thief is a person what he steals things who aren't his. => A thief is a person {who|that} steals things {that|which} aren't his.
 open: Describe five people from your life without names: "the one who..." Make us want to meet one of them.
 
 ~covers
@@ -602,7 +602,7 @@ But when who/that is the subject, you need it: "the man who called". || Se o que
 Don't repeat the object: "the man I saw", not "the man I saw him". || Não repita him, her, it no fim.
 ? [Corrija] The cake that you made it was great. => The cake that you made was great. | The cake you made was great. || Há um it sobrando. || The cake you made.
 Prepositions stay at the end: "the house I live in", "the people I work with". || "As pessoas com quem eu trabalho": the people I work with.
-? [Diga em inglês] A mulher com quem eu falei. => The woman I talked to. | The woman I spoke to. | The woman that I talked to. | The woman I talked with. | The woman who I talked to. | The woman I spoke with. || Sem que, com a preposição no fim. || The woman I talked to.
+? [Diga em inglês] A mulher com quem eu falei. => The woman {I talked|I spoke|that I talked|that I spoke|who I talked|who I spoke} {to|with}. | The woman {to|with} whom I {talked|spoke}. || Sem que, com a preposição no fim. || The woman I talked to.
 
 ~form
 full | short
@@ -620,12 +620,12 @@ The girl lives next door is Greek. => The girl who lives next door is Greek. | T
 "The people with whom I work" is correct and very formal. You'll see it in academic texts and hear it almost never.
 
 ~say
-Everything {you said} was true. | Tudo o que você disse era verdade.
-That's the guy {I was telling you about}. | Esse é o cara de quem eu estava te falando.
-Is this the song {you like}? | É desta música que você gosta?
-The person {you're looking for} isn't here. | A pessoa que você está procurando não está aqui.
-I still have the first dollar {I earned} and the last letter {she wrote}. | Ainda tenho o primeiro dólar que ganhei e a última carta que ela escreveu.
-The risk {you don't see} is bigger than the risk {you talk about}. | O risco que você não vê é maior do que o risco de que você fala.
+Everything {you said|that you said} was true. | Tudo o que você disse era verdade.
+That's the guy {I was telling you about|that I was telling you about|who I was telling you about|I told you about}. | Esse é o cara de quem eu estava te falando.
+Is this the song {you like|that you like}? | É desta música que você gosta?
+The person {you're looking for|that you're looking for|who you're looking for} isn't here. | A pessoa que você está procurando não está aqui.
+I still have the first dollar {I earned|I made|that I earned|I ever earned|I ever made} and the last letter {she wrote|that she wrote|she wrote me}. | Ainda tenho o primeiro dólar que ganhei e a última carta que ela escreveu.
+The risk {you don't see|that you don't see|you can't see} is bigger than the risk {you talk about|that you talk about|you're talking about}. | O risco que você não vê é maior do que o risco de que você fala.
 
 ~words
 remind | verb | to make someone remember | lembrar (alguém) | You {remind} me of someone I knew. | remind someone of/to; remember = lembrar-se
@@ -683,8 +683,8 @@ What's the thing you want most and talk about least?
 ~test
 ? The keys __ are on the table. :: you lost | that lost | who you lost
 ? She's the friend I went to school {with}. (preposition)
-? [Diga em inglês] O livro que você me deu é ótimo. => The book you gave me is great. | The book that you gave me is great.
-? [Corrija] The hotel that we stayed in it was cheap, but the people worked there were great. => The hotel we stayed in was cheap, but the people who worked there were great. | The hotel that we stayed in was cheap, but the people who worked there were great. | The hotel we stayed in was cheap, but the people that worked there were great.
+? [Diga em inglês] O livro que você me deu é ótimo. => The book {you gave|that you gave} me is {great|excellent|wonderful|really good}.
+? [Corrija] The hotel that we stayed in it was cheap, but the people worked there were great. => The hotel {we stayed|that we stayed} in was cheap, but the people {who|that} worked there were great.
 open: Close this level with a speech: the people you've met in English, the mistakes you've made, the words you love and the things you still want to be able to say.
 
 ~covers

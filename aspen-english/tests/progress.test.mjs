@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newState, record, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates, pending, dropPending, write, skillReport, passOf } from '../app/js/core/progress.js';
+import { newState, record, amend, amended, mastery, unitReport, addError, settleError, registerText, parseRegister, mergeStates, pending, dropPending, write, skillReport, passOf } from '../app/js/core/progress.js';
 
 const INDEX = { g001: { id: 'g001', n: 1, title: 'am, is, are', book: 'Essential, unidade 1, PDF p. 9 e 10' }, g002: { id: 'g002', n: 2, title: 'Questions with be' } };
 const answer = (s, id, code, extra = {}) => record(s, { unit: 'g001', step: 'grammar', id, code, ...extra });
@@ -15,6 +15,20 @@ test('needs at least three answers before judging a step', () => {
 test('recent answers weigh more than an old stumble', () => {
   assert.equal(mastery([...'000', ...'1111111111']), 'solid');
   assert.equal(mastery([...'1111111111', ...'00000']), 'weak');
+});
+
+test('an answer that was refused and turned out to be right gives its mark back', () => {
+  const s = ['1', '0', '2', '0', '1'].reduce((s, c, i) => answer(s, `g001:q${i}`, c), newState());
+  const fixed = amend(s, { unit: 'g001', step: 'grammar', id: 'g001:q3', answer: 'She sat by me.', code: 's' });
+  assert.equal(fixed.units.g001.steps.grammar.ev, '102s1');
+  assert.deepEqual(fixed.units.g001.steps.grammar.done, s.units.g001.steps.grammar.done);
+  assert.equal(fixed.clock, s.clock);
+  assert.equal(amended(fixed, 'g001:q3', 'She sat by me.'), 's');
+  assert.equal(amended(fixed, 'g001:q3', 'She sat in my side.'), undefined, 'the test was taken again, with another answer');
+  assert.equal(amended(fixed, 'g001:q1', 'x'), undefined);
+  const gone = amend(answer(newState(), 'g001:q0', '1'), { unit: 'g001', step: 'grammar', id: 'g001:q0', answer: ['is', 'am'], code: '1' });
+  assert.equal(gone.units.g001.steps.grammar.ev, '1', 'with no miss left to give back, the marks stay');
+  assert.equal(amended(gone, 'g001:q0', ['is', 'am']), '1');
 });
 
 test('recording an answer moves the clock, stores the evidence and feeds the review', () => {

@@ -42,7 +42,7 @@ The company {is announcing} its results on Thursday, and the market {opens} at n
 dentist | noun | a doctor for your teeth | dentista | I'm seeing the {dentist} on Monday. | see the dentist, see the doctor
 schedule | noun | a list of times and plans | horário, escala | Is my name on the {schedule}? | on schedule = no prazo; scheduled = marcado
 land | verb | to come down to the ground from the air | pousar | We're {landing} at midnight. | take off = decolar; land (noun) = terra
-wedding | noun | the party when two people get married | casamento (festa) | I'm going to a {wedding} in June. | marriage = o casamento, a vida de casado
+wedding | noun | the event where two people get married | casamento (a cerimônia, a festa) | I'm going to a {wedding} in June. | marriage = o casamento, a vida de casado
 shift | noun | the hours you work in one day | turno | I'm working the late {shift}. | the night shift, swap shifts = trocar de turno
 off | adverb | free from work | de folga | I'm {off} on Tuesday. | a day off = um dia de folga; time off
 
@@ -242,7 +242,7 @@ scene: Grace reads "the future" in coffee cups for a dollar. Everyone knows it's
 The negative is "won't": "It won't take long." || Won't = will not. Cuidado com o som: não é "want".
 ? [Passe para a negativa] They will notice. => They won't notice. || Will not tem forma curta especial. || They won't notice.
 Use it with I think, I'm sure, probably, maybe. "I don't think it'll rain." || O mais natural em inglês é negar o "acho": "acho que não vai chover" = I don't think it'll rain.
-? [Diga em inglês] Acho que ele não vem. => I don't think he'll come. | I don't think he's coming. | I don't think he's going to come. || Negue o "think", não o "come". || I don't think he'll come.
+? [Diga em inglês] Acho que ele não vem. => I don't think he'll come. | I don't think he's coming. | I don't think he's going to come. | I think {he won't come|he's not coming|he's not going to come}. || Negue o "think", não o "come". || I don't think he'll come.
 Don't use "will" for plans that are already arranged: "I'm working on Saturday", not "I'll work". || Já está marcado? Volte para a unidade anterior: I'm working.
 ? I __ my brother at the airport tonight. Everything is arranged. :: 'm meeting | 'll meet | meet || Está combinado. || Plano marcado: I'm meeting.
 
@@ -262,7 +262,7 @@ Will you coming to the party? => Will you come to the party? | Are you coming to
 You{'ll} love her. She's just like you. | Você vai adorar ela. Ela é igualzinha a você.
 {Will} it hurt? | Vai doer?
 I {won't} tell anyone, I promise. | Não vou contar para ninguém, prometo.
-There {will} probably {be} a line, so bring a book. | Provavelmente vai ter fila, então traga um livro.
+There {will probably be|'ll probably be|~is probably going to be} a line, so bring a book. | Provavelmente vai ter fila, então traga um livro.
 In ten years, nobody {will} remember this. | Daqui a dez anos, ninguém vai se lembrar disso.
 Robots {will} do our jobs, but who {will} buy the things they make? | Os robôs vão fazer o nosso trabalho, mas quem vai comprar as coisas que eles fazem?
 
@@ -493,12 +493,12 @@ She mights call later. => She might call later. :: Might não leva S.
 Same in both. "May" for permission ("May I sit here?") is polite everywhere and a little formal in the US. Most people say "Can I...?"
 
 ~say
-I {might} be wrong. | Posso estar errado.
-We {might not} have enough boots. | Talvez a gente não tenha botas suficientes.
-Don't touch that. It {might} be hot. | Não toque nisso. Pode estar quente.
-I {might} go to grad school, or I {might} open a food truck. | Talvez eu faça uma pós, ou talvez abra um food truck.
-Call her. She {might} say yes. | Liga para ela. Ela pode dizer sim.
-The Fed {may} cut rates in June, but it {might not} help. | O banco central pode cortar os juros em junho, mas talvez não ajude.
+I {might|may|could} be wrong. | Posso estar errado.
+We {might not|may not} have enough boots. | Talvez a gente não tenha botas suficientes.
+Don't touch that. It {might|may|could} be hot. | Não toque nisso. Pode estar quente.
+I {might|may} go to grad school, or I {might|may} open a food truck. | Talvez eu faça uma pós, ou talvez abra um food truck.
+Call her. She {might|may|could} say yes. | Liga para ela. Ela pode dizer sim.
+The Fed {may|might|could} cut rates in June, but it {might not|may not} help. | O Fed pode cortar os juros em junho, mas talvez não ajude.
 
 ~words
 maybe | adverb | it is possible | talvez | {Maybe} we'll see you there. | maybe (uma palavra) = talvez; may be = pode ser

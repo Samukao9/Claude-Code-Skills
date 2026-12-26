@@ -92,7 +92,7 @@ What are "those days" for you? What was better? What is better these days?
 ~test
 ? Take __ papers here and put them on that desk. :: these | those | this
 ? [Diga em inglês] Quem são aquelas pessoas? => Who are those people?
-? [Corrija] These news is good. Who told you this people? => This news is good. | That news is good.
+? [Corrija] This people are waiting for that keys. => These people are waiting for those keys. | These people are waiting for that key.
 ? "It's my birthday." "Really? {That's|That is} great!" (pointing at the news)
 open: Show a visitor your workplace, school or neighborhood: what's this, what are those, who is that, and what happened in this place.
 
@@ -209,7 +209,7 @@ Describe two of your jackets, friends or teachers. "The first one..., the other 
 ~test
 ? My phone is broken. I need a new __. :: one | it | ones
 ? The best stories are the short {ones}. (one / ones)
-? [Diga em inglês] Quais você quer? Os que estão na mesa. => Which ones do you want? The ones on the table. | Which ones do you want? The ones that are on the table.
+? [Diga em inglês] Quais você quer? Os que estão na mesa. => Which ones do you want? The ones on the table. | Which ones do you want? The ones that are on the table. | Which do you want? The ones on the table. | Which do you want? The ones that are on the table.
 ? [Corrija] I don't like this picture. I prefer that ones with the boat. => I don't like this picture. I prefer that one with the boat. | I don't like this picture. I prefer the one with the boat.
 open: Compare three things you use every day, an old one and a new one. Which ones would you save in a fire, and why?
 
@@ -264,11 +264,11 @@ Same in both. In casual speech you'll hear "Got any gum?" for "Have you got any 
 
 ~say
 Do you have {any} idea what time it is? | Você tem alguma ideia de que horas são?
-I need {some} sleep. | Preciso dormir um pouco.
-Can I have {some} of that? | Posso pegar um pouco disso?
+I need {some|a little} sleep. | Preciso dormir um pouco.
+Can I have {some|a little} of that? | Posso pegar um pouco disso?
 We didn't have {any} problems at {any} point. | Não tivemos nenhum problema em nenhum momento.
 {Any} fool can criticize. {Some} fools do it for money. | Qualquer tolo consegue criticar. Alguns fazem isso por dinheiro.
-If you have {any} savings, put {some} away for bad years. | Se você tem alguma economia, guarde um pouco para os anos ruins.
+If you have {any} savings, put {some|a little} away for bad years. | Se você tem alguma economia, guarde um pouco para os anos ruins.
 
 ~words
 candle | noun | a stick of wax that gives light | vela | Do we have any {candles}? | birthday candles
@@ -443,7 +443,7 @@ What do you have none of, and don't miss?
 ~test
 ? There __ any tickets left. :: aren't | are | are no
 ? "How much sugar do you take?" "{None}, thanks." (one word)
-? [Diga em inglês] Nenhum de nós sabia. => None of us knew.
+? [Diga em inglês] Nenhum de nós sabia. => None of us knew. | Neither of us knew.
 ? [Corrija] I didn't get no answer, so I have none choice. => I didn't get any answer, so I have no choice. | I got no answer, so I have no choice. | I didn't get an answer, so I have no choice.
 open: Describe the worst vacation, party or exam in history: what there wasn't, what nobody had, how many people enjoyed it.
 
@@ -617,7 +617,7 @@ Americans often say "someplace" and "anyplace" for "somewhere" and "anywhere" in
 Is there {anybody} home? | Tem alguém em casa?
 Say {something} nice or say {nothing}. | Diga algo gentil ou não diga nada.
 There's {nowhere} to hide. | Não há onde se esconder.
-Can I get you {anything} else? | Posso trazer mais alguma coisa?
+Can I get you {anything|something} else? | Posso trazer mais alguma coisa?
 {Somebody} has to say {something} about the smell. | Alguém tem que dizer alguma coisa sobre o cheiro.
 Money always goes {somewhere}. Your job is to find out where. | O dinheiro sempre vai para algum lugar. Seu trabalho é descobrir para onde.
 
@@ -677,8 +677,8 @@ Is there anything that everybody loves? Try to find one thing.
 ~test
 ? Would you like __ to drink? :: something | anything of | nothing
 ? There was {nowhere} to park, so we went home. (place)
-? [Diga em inglês] Você viu alguém interessante na festa? => Did you see anybody interesting at the party? | Did you see anyone interesting at the party?
-? [Corrija] There isn't nothing to do anywhere cold. Let's go in a warm somewhere. => There isn't anything to do anywhere cold. Let's go somewhere warm. | There's nothing to do anywhere cold. Let's go somewhere warm.
+? [Diga em inglês] Você viu alguém interessante na festa? => Did you see anybody interesting at the party? | Did you see anyone interesting at the party? | Did you see someone interesting at the party?
+? [Corrija] There isn't nothing to do here. Let's go to a warm somewhere. => There isn't anything to do here. Let's go somewhere warm. | There's nothing to do here. Let's go somewhere warm.
 open: You wake up in a place you've never seen. Describe it: is there anybody there? Is there anything to eat? Where can you go? What do you do first?
 
 ~covers
@@ -733,17 +733,17 @@ Same in both. Careful with spelling: "every day" (two words) says how often; "ev
 
 ~say
 {Every} child is an artist. | Toda criança é um artista.
-It rained {all} night. | Choveu a noite toda.
+It rained {all|the whole} night. | Choveu a noite toda.
 {Everything} is fine. Stop asking. | Está tudo bem. Pare de perguntar.
 I call my mother {every} other day. | Ligo para a minha mãe dia sim, dia não.
 {Everybody} wants to change the world. {Nobody} wants to change the toilet paper. | Todo mundo quer mudar o mundo. Ninguém quer trocar o papel higiênico.
-{Every} boom ends, and {every} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende.
+{Every} boom ends, and {every|each} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende.
 
 ~words
 everyday | adjective | normal, not special | do dia a dia | These are my {everyday} shoes. | não confundir com every day
 whole | adjective | all of something | inteiro | I slept the {whole} day. | the whole day = all day
 reason | noun | why something happens | motivo | Every rule has a {reason}. | for some reason = por algum motivo
-sign | verb | to write your name on a paper | assinar | Everybody has to {sign} the form. | signature = assinatura; G mudo
+sign | verb | to write your name on a paper | assinar | Everybody has to {sign} the form. | o G é mudo em sign, mas se ouve em signature = assinatura
 member | noun | a person in a group | membro | Every {member} gets a free drink. | a gym member; membership
 almost | adverb | nearly, not completely | quase | {Almost} everybody was there. | almost every = quase todo
 
@@ -793,7 +793,7 @@ What did you do all day last Sunday? What do you do every Sunday?
 
 ~test
 ? There's food for __. :: everybody | every people | every
-? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I spent all morning on the phone. | I spent the whole morning on the phone.
+? [Diga em inglês] Passei a manhã toda no telefone. => I was on the phone all morning. | I was on the phone the whole morning. | I spent all morning on the phone. | I spent the whole morning on the phone.
 ? [Corrija] Every students have a card, and all the card have a number. => Every student has a card, and all the cards have a number. | Every student has a card, and every card has a number. | Every student has a card, and each card has a number. | All the students have a card, and all the cards have a number. | All students have a card, and all the cards have a number.
 ? Every seat {was} taken. (be, past)
 open: Describe your generation: what does everybody have, what does everybody want, what do they do every day and what makes every one of them different?
@@ -848,12 +848,12 @@ The most of them are students. => Most of them are students. :: Most sem the.
 Same in both. "All the" and "all of the" are both fine: "all the people", "all of the people".
 
 ~say
-{All of} my socks have holes. | Todas as minhas meias têm furos.
+{All of|All} my socks have holes. | Todas as minhas meias têm furos.
 {Most} accidents happen at home. | A maioria dos acidentes acontece em casa.
 {None of} this is your fault. | Nada disso é culpa sua.
 {Some of} them were laughing, and {some of} them were crying. | Alguns deles estavam rindo, e outros chorando.
 Have you eaten {all of} it? | Você comeu tudo?
-{Most of} the money belongs to {some of} the people. | A maior parte do dinheiro pertence a algumas das pessoas.
+{Most of} the money belongs to {some of|a few of} the people. | A maior parte do dinheiro pertence a algumas das pessoas.
 
 ~words
 survey | noun | questions you ask many people | pesquisa de opinião | Most of them answered the {survey}. | take a survey; SUR-vey
@@ -963,7 +963,7 @@ The both are good. => Both are good. | Both of them are good. | They're both goo
 Same in both. "Either way" (in both cases) is very common in speech: "Either way, we lose."
 
 ~say
-{Both} my grandmothers are called Maria. | Minhas duas avós se chamam Maria.
+{Both|Both of} my grandmothers are called Maria. | Minhas duas avós se chamam Maria.
 {Neither} answer is correct. | Nenhuma das duas respostas está certa.
 You can park on {either} side. | Pode estacionar de qualquer lado.
 We {both} know that isn't true. | Nós dois sabemos que isso não é verdade.
@@ -1025,7 +1025,7 @@ Coffee or tea, city or country, book or movie? Say why, or say why you want both
 ~test
 ? "Do you want the window or the aisle?" "__. I don't mind." :: Either | Both | Neither of
 ? [Diga em inglês] Nenhum dos meus pais dirige. => Neither of my parents drives. | Neither of my parents drive.
-? [Corrija] Both of the hotels was full, and I didn't like neither. => Both of the hotels were full, and I didn't like either. | Both of the hotels were full, and I didn't like either of them.
+? [Corrija] Both of the hotels was full, and I didn't like neither. => Both of the hotels were full, and I didn't like either. | Both of the hotels were full, and I didn't like either of them. | Both hotels were full, and I didn't like either. | Both hotels were full, and I didn't like either of them. | Both of the hotels were full, and I liked neither.
 ? {Both} of us {are} tired. Let's stop. (two) (be)
 open: Two friends tell you opposite versions of the same story. Tell us what both of them say, what neither of them admits and which side you're on.
 
@@ -1079,12 +1079,12 @@ There is a lot people here. => There are a lot of people here. :: A lot of + are
 Same in both. "Lots of" is a little more informal than "a lot of". "Plenty of" means more than enough.
 
 ~say
-{How much} do I owe you? | Quanto eu te devo?
-There weren't {many} people, but there was {a lot of} noise. | Não havia muita gente, mas havia muito barulho.
-You talk {a lot}, and you don't say {much}. | Você fala muito e não diz muita coisa.
+{How much|What} do I owe you? | Quanto eu te devo?
+There weren't {many|a lot of} people, but there was {a lot of|lots of} noise. | Não havia muita gente, mas havia muito barulho.
+You talk {a lot}, and you don't say {much|a lot}. | Você fala muito e não diz muita coisa.
 {How many} times do I have to tell you? | Quantas vezes eu tenho que te dizer?
-We've been through {a lot} together. | Passamos por muita coisa juntos.
-He earns {a lot}, spends {a lot} and doesn't have {much} to show for it. | Ele ganha muito, gasta muito e não tem muita coisa para mostrar.
+We've been through {a lot|so much} together. | Passamos por muita coisa juntos.
+He earns {a lot}, spends {a lot} and doesn't have {much|a lot} to show for it. | Ele ganha muito, gasta muito e não tem muita coisa para mostrar.
 
 ~words
 paycheck | noun | the money you get from work, or the check with it | salário, cheque do salário | My first {paycheck}! | pay stub = contracheque; live paycheck to paycheck = viver no aperto
@@ -1195,12 +1195,12 @@ Give me little minutes. => Give me a few minutes. :: Alguns minutos: a few.
 Same in both. "Quite a few" is a trap: it means "a lot", not "a small number".
 
 ~say
-I'm {a little} tired, but I'm okay. | Estou um pouco cansado, mas estou bem.
+I'm {a little|a bit} tired, but I'm okay. | Estou um pouco cansado, mas estou bem.
 There are only {a few} seats left. | Restam só alguns lugares.
-{Very few} people know this place. | Pouquíssima gente conhece este lugar.
-Have {a little} patience. | Tenha um pouco de paciência.
-I've made {quite a few} mistakes, and I remember {very few} of them. | Cometi um bocado de erros e me lembro de pouquíssimos.
-With {a little} discipline and {a few} years, small savings become freedom. | Com um pouco de disciplina e alguns anos, pequenas economias viram liberdade.
+{Very few|Hardly any} people know this place. | Pouquíssima gente conhece este lugar.
+Have {a little|some|a bit of} patience. | Tenha um pouco de paciência.
+I've made {quite a few|a lot of|many} mistakes, and I remember {very few|hardly any} of them. | Cometi um bocado de erros e me lembro de pouquíssimos.
+With {a little|some|a bit of} discipline and {a few|some} years, small savings become freedom. | Com um pouco de disciplina e alguns anos, pequenas economias viram liberdade.
 
 ~words
 lonely | adjective | sad because you're alone | solitário, sozinho | I felt a little {lonely} at first. | alone = sem companhia; lonely = com tristeza
@@ -1257,7 +1257,7 @@ Describe your neighborhood at five in the morning: who is there, how much noise,
 ~test
 ? I can't pay. I have very {little} money this month. (little / few)
 ? She's not alone. She knows __ people here. :: a few | few | a little
-? [Diga em inglês] Só preciso de um pouco de ajuda. => I just need a little help. | I only need a little help. | I just need a little bit of help. | I need just a little help.
+? [Diga em inglês] Só preciso de um pouco de ajuda. => I just need a little help. | I only need a little help. | I just need some help. | I only need some help. | I only need a little bit of help. | I just need a little bit of help. | I need just a little help.
 ? [Corrija] There's a few milk and very little eggs. => There's a little milk and very few eggs.
 open: Tell us about a time when you had very little (time, money, information or hope) and a few people or things made the difference.
 

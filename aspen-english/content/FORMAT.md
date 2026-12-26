@@ -117,6 +117,20 @@ Outras instruções entre colchetes funcionam como frase inteira: `[Passe para a
 
 Uma tradução que aceita vários caminhos e quer um só leva a pista entre parênteses no fim: `Ela mora aqui há dez anos. (for)`. Sem a pista, cadastre todos os caminhos.
 
+### Mais de uma resposta certa
+
+Recusar uma resposta certa é defeito. Antes de escrever a única resposta, procure sinônimos, outra ordem das palavras, *that* a mais ou a menos e a forma que o americano também usa.
+
+| Onde | Como escrever |
+|---|---|
+| Lacuna | `The snow {starts\|begins} at five.` A primeira opção é a que o app mostra. |
+| Frase inteira, `~watch` e depois de `==` | As chaves valem nas respostas: `=> He {came\|got} {back\|home} late. \| He returned late.` são cinco respostas. |
+| Tradução das frases de `~say` | Tudo que a lacuna aceita já vale na frase inteira. Depois de `==` vão as outras maneiras de dizer. |
+
+O til abre uma opção que é inglês certo e não é a forma em treino: `They {have sold\|~sold} the house.` numa unidade de present perfect. Na lacuna, o app responde "Também é inglês certo", não conta a tentativa e pede a outra forma. Na frase inteira, ela é aceita. O til só existe dentro das chaves e nunca na primeira opção.
+
+Contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, e a posição de *yesterday* ou de uma oração com *if* e *when* o app já resolve sozinho: não repita a frase por causa disso.
+
 ## O guia
 
 | Arquivo | O que vai em cada linha |

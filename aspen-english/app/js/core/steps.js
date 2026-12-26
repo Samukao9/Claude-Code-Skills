@@ -1,5 +1,5 @@
 // Turns one unit into the activities of its 13 steps. Same unit, same ids, same order, every time.
-import { bare, gapsIn as gaps, unclued, filled } from './markup.js';
+import { bare, gapsIn as gaps, unclued, filled, spread } from './markup.js';
 import { POS } from './plan.js';
 import { refPages, chapterName } from './books.js';
 
@@ -32,7 +32,9 @@ const question = (id, q, extra = {}) => ({ id, kind: 'question', origin: 'aspen'
 const open = (id, prompt, extra = {}) => ({ id, kind: 'open', origin: 'aspen', label: extra.label ?? 'Escreva em inglês', prompt, checks: [], ctx: {}, ...extra });
 const info = (id, extra) => ({ id, kind: 'info', origin: 'aspen', ctx: {}, ...extra });
 
-const answersOf = s => [s.en, ...(s.alt ?? [])];
+/** Whatever fits a gap of the sentence is right in the whole of it too. */
+const answersOf = s => [...new Set([s.target, ...(s.alt ?? [])].flatMap(spread))];
+const intoEnglish = (s, stem = s.pt) => ({ k: 'full', lang: 'pt', stem, answers: answersOf(s) });
 /** The finished sentence, for the learner to hear once the question is closed. */
 const said = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('') : q.k === 'pick' && q.stem.includes('__') ? filled(q.stem, q.options[0]) : q.k === 'full' ? q.answers[0] : undefined);
 /** Two sides of the same idea have "=" between them on the screen. The voice only stops there. */
@@ -44,10 +46,10 @@ const orderQ = (s, seed) => {
 };
 
 const sentenceForms = {
-  toEn: (u, i, id) => question(id, { k: 'full', stem: u.say[i].pt, answers: answersOf(u.say[i]) }, { label: 'Traduza para o inglês', stemLang: 'pt', skill: 'translation' }),
+  toEn: (u, i, id) => question(id, intoEnglish(u.say[i]), { label: 'Traduza para o inglês', stemLang: 'pt', skill: 'translation' }),
   gap: (u, i, id) => question(id, { k: 'gap', stem: gaps(u.say[i].target) }, { label: 'Complete a frase', ctx: { pt: u.say[i].pt } }),
   order: (u, i, id) => question(id, orderQ(u.say[i], id), { label: 'Monte a frase' }),
-  dictation: (u, i, id) => question(id, { k: 'full', stem: '', answers: answersOf(u.say[i]).slice(0, 1) }, { label: 'Ditado', ctx: { audio: { lines: [['', u.say[i].en]], hidden: true } }, skill: 'listening' }),
+  dictation: (u, i, id) => question(id, { k: 'full', stem: '', answers: [u.say[i].en] }, { label: 'Ditado', ctx: { audio: { lines: [['', u.say[i].en]], hidden: true } }, skill: 'listening' }),
 };
 const ROTATION = ['toEn', 'gap', 'order', 'dictation'];
 
@@ -68,9 +70,15 @@ function standIn(u, id) {
   return [{ id: id('standin'), kind: 'role', origin: 'aspen', label: `Assuma o lugar de ${me}`, role, scene: u.scene, goal: u.goal, words: u.words.map(w => w.w), ctx: {} }];
 }
 
+/** What the course accepts for the sentence where a mistake was made, when the mistake was in a sentence of the course. */
+function acceptedFor({ tag }, units) {
+  const [unit, ...item] = tag.split(':'), a = units[unit] && fromItem(units[unit], item.join(':'));
+  return a?.q.k === 'full' ? a.q.answers : [];
+}
+
 /** The learner's own mistakes first, then what the memory asked for. `round` changes the shape of each item. */
 export function reviewItems({ errors, review, units }, round = 0) {
-  const out = errors.map(e => ({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [e.fix, ...(e.natural ? [e.natural] : [])], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag, about: e.unit }));
+  const out = errors.map(e => ({ ...question(`e:${e.tag}`, { k: 'full', stem: e.mine, answers: [...new Set([e.fix, ...(e.natural ? [e.natural] : []), ...acceptedFor(e, units)])], why: e.why }, { label: 'Você já errou isto. Corrija.', wrongStem: true }), settle: e.tag, about: e.unit }));
   review.forEach((key, i) => {
     const [unit, ...item] = key.split(':');
     const a = units[unit] && fromItem(units[unit], item.join(':'), round + i + 1);
@@ -201,7 +209,7 @@ const BUILD = {
     const good = u.talk.lines.map(([, s], i) => [s, i]).filter(([s]) => count(s) >= 4 && count(s) <= 12);
     good.filter((_, k) => k === 1 || k === good.length - 1).forEach(([s, i]) => out.push(question(id(`d${i}`), { k: 'full', stem: '', answers: [s] }, { label: 'Ditado', ctx: { audio: { lines: [u.talk.lines[i]], hidden: true } } })));
     const fast = pickIndexes(u.say.length, [4])[0];
-    out.push(question(id(`fast${fast}`), { k: 'full', stem: '', answers: answersOf(u.say[fast]).slice(0, 1) }, { label: 'Ditado em velocidade natural', ctx: { audio: { lines: [['', u.say[fast].en]], hidden: true, rate: 1.15 } }, mem: `${u.id}:s${fast}` }));
+    out.push(question(id(`fast${fast}`), { k: 'full', stem: '', answers: [u.say[fast].en] }, { label: 'Ditado em velocidade natural', ctx: { audio: { lines: [['', u.say[fast].en]], hidden: true, rate: 1.15 } }, mem: `${u.id}:s${fast}` }));
     out.push({ id: id('transcript'), kind: 'transcript', origin: 'aspen', label: 'Agora leia o que você ouviu', ctx: { audio: { ...audio, hidden: false } } });
     return out;
   },
@@ -240,7 +248,7 @@ const BUILD = {
     return [
       ...toEn.map(i => ({ ...sentenceForms.toEn(u, i, id(`en${i}`)), mem: `${u.id}:s${i}`, say: u.say[i].en })),
       ...there.map(i => open(id(`pt${i}`), u.say[i].en, { label: 'Traduza para o português', model: u.say[i].pt, answerLang: 'pt', saveAs: `${u.id}:pt${i}`, mini: true })),
-      ...there.map(i => question(id(`back${i}`), { k: 'full', stem: env.mine[`${u.id}:pt${i}`] ?? u.say[i].pt, answers: answersOf(u.say[i]) }, { label: 'Tradução reversa: reconstrua a frase em inglês', stemLang: 'pt', mem: `${u.id}:s${i}`, say: u.say[i].en })),
+      ...there.map(i => question(id(`back${i}`), intoEnglish(u.say[i], env.mine[`${u.id}:pt${i}`]), { label: 'Tradução reversa: reconstrua a frase em inglês', stemLang: 'pt', mem: `${u.id}:s${i}`, say: u.say[i].en })),
     ];
   },
   thinking: (u, id) => u.think.map((p, i) => open(id(`t${i}`), p, { label: 'Pense em inglês', voiceFirst: true, checks: ['só em inglês', 'faltou palavra? explicou a ideia com as que já sabe'] })),
