@@ -37,6 +37,10 @@ const ALSO = [
 /** Portuguese has one word where English has two, unless the sentence sets one thing against another. */
 const ESSE = /(?<!\p{L})(?:[nd]?ess[ea]s?|[nd]?isso)(?!\p{L})/iu, OTHER = /(?<!\p{L})(?:[nd]?est[ea]s?|[nd]?isto|[nd]?aquel[ea]s?|[nd]?aquilo|àquel[ea]s?|aqui|aí|ali|lá)(?!\p{L})/iu;
 
+/** "Só" is "only" and "just", in the middle of the sentence or before a quantity. Before a subject and in "the only one" it is "only"; before an order, "just". */
+const SO = /(?<!\p{L})(?:só|apenas|somente)(?!\p{L})/iu;
+const ONLY = /(?<!^)(?<!\b(?:the|an|my|your|his|her|our|their|if|not) )\bonly\b(?! (?:if|when|then|after|because|until|i|you|he|she|it|we|they)\b)|^only(?= (?:\d|a (?:few|little)\b|one\b))/g;
+
 /** "Vou fazer" and "farei": English takes "will" or "be going to". */
 const FUTURE = /(?<!\p{L})(?:vou|vai|vamos|vão)(?: \p{L}+){0,3}? \p{L}*(?:[aei]r|ôr)(?!\p{L})|\p{L}{2,}(?:rá|rão|rei|remos)(?!\p{L})/iu;
 const BETWEEN = "((?: (?!(?:am|is|are)\\b)[\\w']+){0,4}?)", GOING = new RegExp(`((?:[\\w']+ ){0,2})\\b(am|is|are)${BETWEEN} going to (?!(?:${HAS}|an?|bed|school|church|town|college|jail)\\b)`, 'g');
@@ -71,8 +75,9 @@ function rulesFor(target, from) {
     [loose(target), ' '],
     // "My brother, who lives in Recife," takes no "that".
     ...(/, (?:who|whom|which|whose)\b/.test(target) ? [] : [who, which].flatMap(w => [[new RegExp(`${w} (?=${subject})`, 'g'), ' '], [new RegExp(`${w}\\b`, 'g'), ' that']])),
-    ...SAME, [/\b(?:to|at) the films\b|\w+/g, twin],
+    ...SAME, [/\b(?:to|at) the films\b|\w+/g, twin], [/\bchildren'(?!\w)/g, "children's"],
     ...(ESSE.test(from) && !OTHER.test(from) ? [[/\bthat\b/g, 'this'], [/\bthose\b/g, 'these']] : []),
+    ...(SO.test(from) ? [[ONLY, 'just']] : []),
   ];
 }
 

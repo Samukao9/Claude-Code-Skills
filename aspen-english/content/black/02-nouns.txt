@@ -40,12 +40,12 @@ The prices of milk has gone up. => The price of milk has gone up. | The prices o
 For the British a team, a government or a family can be plural: "The team are tired." For Americans a team is one thing: "The team is tired." But the players are.
 
 ~say
-{Each} of the twins {has} a different idea of who started it. | Cada um dos gêmeos tem uma ideia diferente de quem começou.
-{Forty years} {is} a long time to look for a key. | Quarenta anos é muito tempo para procurar uma chave.
-{Half} of the musicians {were} asleep, and the other half {were} playing. | Metade dos músicos dormia, e a outra metade tocava.
+{Each|~Each one} of the twins {has} a different idea of who started it. | Cada um dos gêmeos tem uma ideia diferente de quem começou.
+{Forty years} {is|~are} a long time to look for a key. | Quarenta anos é muito tempo para procurar uma chave.
+{Half} of the musicians {were} asleep, and the other half {were|~was} playing. | Metade dos músicos dormia, e a outra metade tocava. == Half of the musicians were sleeping, and the other half were playing.
 {Nobody} in the whole village {knows} how old the bridge {is}. | Ninguém na aldeia inteira sabe a idade da ponte.
-{A number of} people {have} asked about the smell. | Várias pessoas perguntaram sobre o cheiro.
-{The number of} people out of work {has} fallen, but so {have} wages. | O número de desempregados caiu, mas os salários também.
+{A number of|~Several|~Many} people {have} asked about the smell. | Várias pessoas perguntaram sobre o cheiro. == {A number of|Several|Many} people asked about the smell.
+{The number of} people out of work {has} fallen, but so {have} wages. | O número de desempregados caiu, mas os salários também. == The number of {people out of work|unemployed people} {has fallen|fell|has dropped|dropped}, but {so have wages|so have salaries|so did wages|so did salaries|wages have too|salaries have too|wages did too|salaries did too}.
 
 ~words
 staff | noun | all the people who work in a place | equipe, quadro de funcionários | The {staff} is very small. | uma pessoa só: a staff member; no singular: the staff is
@@ -106,7 +106,7 @@ Describe your family as if it were a small country: its population, its governme
 ~test
 ? The list of guests __ longer than the wedding. :: is | are | were || O núcleo é list. || The list is longer.
 ? Physics {was} my favorite subject, and the results {were} terrible. (be, past) || Physics é singular. || Physics was; the results were.
-? [Diga em inglês] Cada uma das malas pesa trinta quilos. => Each of the suitcases weighs thirty kilos. | Every one of the suitcases weighs thirty kilos. | Each of the bags weighs thirty kilos. | Each suitcase weighs thirty kilos. | Each one of the suitcases weighs thirty kilos.
+? [Diga em inglês] Cada uma das malas pesa trinta quilos. => {Each|Each one|Every one} of the {suitcases|bags} weighs thirty {kilos|kilograms}. | Each {suitcase|bag} weighs thirty {kilos|kilograms}.
 ? [Corrija] The number of people who speaks two languages are growing. => The number of people who speak two languages is growing.
 open: Present the results of an imaginary survey about your street, your office or your classmates. Give numbers, fractions and at least one discrepancy that nobody can explain.
 
@@ -178,8 +178,8 @@ Americans leave the apostrophe out of many names: Veterans Day, Harpers Ferry. T
 Those are {my parents'} chairs, and this is {my parents'} silence. | Aquelas são as cadeiras dos meus pais, e este é o silêncio dos meus pais.
 It was a {two-suitcase} divorce. | Foi um divórcio de duas malas.
 The {children's} names are written on the {kitchen door}. | Os nomes das crianças estão escritos na porta da cozinha.
-In {a moment's} time you'll hear {a lifetime's} work. | Daqui a um instante vocês vão ouvir o trabalho de uma vida inteira.
-The {Hendersons} sold everything but the {Hendersons'} cat. | Os Henderson venderam tudo, menos o gato dos Henderson.
+In {a moment's} time you'll hear {a lifetime's} work. | Daqui a um instante vocês vão ouvir o trabalho de uma vida inteira. == In a moment, you'll hear {a lifetime's work|the work of a lifetime}.
+The {Hendersons} sold everything but the {Hendersons'} cat. | Os Henderson venderam tudo, menos o gato dos Henderson. == The Hendersons sold everything {except|except for} the Hendersons' cat.
 It's a {ten-million-dollar} company with a {ten-dollar} chair. | É uma empresa de dez milhões de dólares com uma cadeira de dez dólares.
 
 ~words
@@ -241,8 +241,8 @@ Explain a very old fight in your family or your town, and don't take sides.
 ~test
 ? My __ names are Ana and Bia. :: sisters' | sister's | sisters || Duas irmãs. || My sisters' names.
 ? Three {thieves} stole four {sheep} from the {Kowalskis}. (thief, sheep, Kowalski) || Irregular, invariável, família. || Three thieves, four sheep, the Kowalskis.
-? [Diga em inglês] Foi uma viagem de duas horas. => It was a two-hour trip. | It was a two-hour drive. | It was a two-hour journey. | It was a two-hour ride.
-? [Corrija] My parents's friends have a two-floors house. => My parents' friends have a two-floor house. | My parents' friends have a two-story house.
+? [Diga em inglês] Foi uma viagem de duas horas. => It was a two-hour {trip|drive|journey|ride|flight}.
+? [Corrija] My parents's friends have a two-floors house. => My parents' friends have a {two-floor|two-story} house.
 open: Draw two families, two teams or two towns in words: whose is whose, how old the feud is, and what each side's grandmother would say about it.
 
 ~covers
@@ -288,7 +288,7 @@ With names, a and the play games: "She's a Kowalski" = one of the family. "Are y
 
 Portuguese counts many things that English doesn't: advice, information, news, luggage, furniture, equipment, machinery, homework, traffic, progress, evidence. No a, no -s. Count the pieces: a piece of evidence. || Conselho, informação, móvel, bagagem, progresso, prova: em inglês não se contam. Sem a e sem -s; conte com a piece of.
 ? They found two __ in the barn. :: pieces of evidence | evidences | evidence || Evidence não se conta; os pedaços, sim. || They found two pieces of evidence.
-? [Corrija] She gave me a good advice about furnitures. => She gave me good advice about furniture. | She gave me some good advice about furniture. | She gave me a good piece of advice about furniture. || Dois nomes que não se contam. || She gave me some good advice about furniture.
+? [Corrija] She gave me a good advice about furnitures. => She gave me {good advice|some good advice|a good piece of advice|a piece of good advice} about furniture. || Dois nomes que não se contam. || She gave me some good advice about furniture.
 
 ~form
 in general | one of them | that one
@@ -306,12 +306,12 @@ He works as engineer in a dairy. => He works as an engineer in a dairy. :: Profi
 In Britain you're "in hospital", and in America "in the hospital". Both go to school without an article, because school is an activity there. Go to the school, and you've come to complain.
 
 ~say
-{The} moon was up, and {a} moon like that doesn't ask {questions}. | A lua estava no céu, e uma lua assim não faz perguntas.
-{Money} can't buy {love}, but {the} money in that drawer bought {a} ring. | Dinheiro não compra amor, mas o dinheiro daquela gaveta comprou um anel.
+{The} moon was up, and {a} moon like that doesn't ask {questions}. | A lua estava no céu, e uma lua assim não faz perguntas. == The moon was in the sky, and a moon like {that|this} doesn't ask questions.
+{Money} can't buy {love}, but {the} money in that drawer bought {a} ring. | Dinheiro não compra amor, mas o dinheiro daquela gaveta comprou um anel. == Money {doesn't|can't} buy love, but the money {in|from} that drawer bought a ring.
 He's not {a} doctor. He's {the} doctor. There's only one. | Ele não é um médico. Ele é o médico. Só tem um.
 {Silence} is one thing, and {the} silence after {a} joke is another. | Silêncio é uma coisa, e o silêncio depois de uma piada é outra.
 She has {an} aunt in every port and {a} deep knowledge of {soup}. | Ela tem uma tia em cada porto e um conhecimento profundo de sopa.
-{Inflation} is {a} number until you go to {the} supermarket. | Inflação é um número até você ir ao supermercado.
+{Inflation} is {a} number until you go to {the} supermarket. | Inflação é um número até você ir ao supermercado. == Inflation is {a number|just a number} until you go to the {supermarket|grocery store}.
 
 ~words
 cattle | noun | cows and bulls, as a group | gado | The {cattle} are eating. | sempre plural, sem singular
@@ -409,7 +409,7 @@ scene: Fifty steps under the Kowalskis' farm. The list says 2,400 cheeses. Dev c
 ~teach
 Few and little complain: almost none. A few and a little are happy: some. || Few, little = quase nada (queixa). A few, a little = alguns, um pouco (dá para o gasto).
 ? She has __ friends, so she spends Christmas with the cat. :: few | a few | a little || Quase nenhum: tom negativo. || She has few friends.
-? There's {a little} soup left. Sit down! (some) || Dá para o gasto. || There's a little soup left.
+? There's {a little|~some} soup left. Sit down! (some) || Dá para o gasto. || There's a little soup left.
 Of needs the, this, my or a pronoun after it: most people, but most of the people here, most of them. || Of só com the, this, my ou pronome: most people; most of the people here.
 ? __ cheese is made from cow's milk, but __ this cheese is goat. :: Most, most of | Most of, most | The most, most || Em geral, sem of; este queijo, com of. || Most cheese; most of this cheese.
 A great deal of + uncountable. A great many + plural. Both are a little formal, and stronger than a lot. || A great deal of + incontável; a great many + plural. Mais formais e fortes que a lot.
@@ -435,12 +435,12 @@ He gave me few money, but it was enough. => He gave me a little money, but it wa
 Supermarkets on both sides write "Ten items or less", and people on both sides write to the supermarket to say that it should be "or fewer". The supermarket has few regrets, and the letter writers have a few.
 
 ~say
-{Few} people came to the funeral, and {a few} of them were laughing. | Pouca gente foi ao enterro, e alguns estavam rindo.
-There's {a little} hope and {hardly any} sugar. | Há um pouco de esperança e quase nenhum açúcar.
-{Most of} the stars that we see have {plenty of} time. | A maioria das estrelas que vemos tem tempo de sobra.
-He owns {a great many} hats and {a great deal of} silence. | Ele possui muitíssimos chapéus e uma enorme quantidade de silêncio.
-{As many as} nine cats have been elected mayor. | Nada menos que nove gatos já foram eleitos prefeitos.
-{Little} was saved and {a great deal} was spent, and they called it a budget. | Pouco se economizou, muito se gastou, e chamaram aquilo de orçamento.
+{Few} people came to the funeral, and {a few|~some} of them were laughing. | Pouca gente foi ao enterro, e alguns estavam rindo. == {Few|Very few|Not many} people {came to|went to} the funeral, and {a few|some|a few of them|some of them} were laughing.
+There's {a little|~some} hope and {hardly any|barely any|almost no|~little} sugar. | Há um pouco de esperança e quase nenhum açúcar.
+{Most of} the stars that we see have {plenty of|~a lot of|~lots of} time. | A maioria das estrelas que vemos tem tempo de sobra. == Most {of the stars|stars} that we see have {time to spare|plenty of time}.
+He owns {a great many|~very many|~a lot of} hats and {a great deal of|~a lot of|~a large amount of} silence. | Ele possui muitíssimos chapéus e uma enorme quantidade de silêncio. == He {owns|has} {a great many|a lot of|so many|a huge number of} hats and {a great deal|a huge amount|an enormous amount} of silence.
+{As many as|No fewer than|~At least} nine cats have been elected mayor. | Nada menos que nove gatos já foram eleitos prefeitos. == No {fewer|less} than nine cats have {been|already been} elected {mayor|mayors}.
+{Little} was saved and {a great deal|~a lot|~much} was spent, and they called it a budget. | Pouco se economizou, muito se gastou, e chamaram aquilo de orçamento. == {Little|Very little|Not much} was saved, {a lot|much|a great deal} was spent, and they called {it|that} a budget.
 
 ~words
 inventory | noun | a complete list of the things in a place | inventário, estoque | We're doing the {inventory}. | take inventory
@@ -501,7 +501,7 @@ Describe a country in which there's a shortage of something strange.
 ~test
 ? We have __ time, so walk, don't run. :: a little | little | a few || Dá para o gasto. || We have a little time.
 ? Most {of} the people in this photograph are my cousins. (preposition) || The pede of. || Most of the people in this photograph.
-? [Diga em inglês] Quase nenhum dos convidados comeu o queijo. => Hardly any of the guests ate the cheese. | Almost none of the guests ate the cheese. | Hardly any of the guests ate any cheese. | Almost none of the guests ate any cheese. | Hardly any guests ate the cheese. | Barely any of the guests ate the cheese. | Practically none of the guests ate the cheese.
+? [Diga em inglês] Quase nenhum dos convidados comeu o queijo. => {Hardly any|Barely any|Almost none|Practically none} of the guests ate {the|any} cheese. | {Hardly any|Barely any|Almost no} guests ate {the|any} cheese.
 ? [Corrija] There were less people than last year, and the most of them left early. => There were fewer people than last year, and most of them left early.
 open: Describe a party, a journey or a family dinner only through quantities: what there was plenty of, what ran out, and what there was one too many of.
 
@@ -536,13 +536,13 @@ scene: The office fridge. Harriet's lunch has disappeared for the third time, an
 
 ~teach
 Somebody, everybody and a person take they, their and them, even though the verb is singular. || Somebody, everybody, a person: verbo no singular, mas pronome they / their.
-? Somebody has left {their} teeth in the fridge. (possessive) || Pessoa desconhecida: their. || Somebody has left their teeth.
+? Somebody has left {their|~his or her|~his|~her} teeth in the fridge. (possessive) || Pessoa desconhecida: their. || Somebody has left their teeth.
 In a formal text you can write he or she, but most Americans now prefer they, or a plural subject. || Texto formal aceita he or she; hoje se prefere they, ou o sujeito no plural.
 ? An intern should know what __ signing. :: they're | he's or she's | it's || Uma pessoa qualquer. || what they're signing.
 A reflexive goes back to the subject: he cut himself. By yourself = alone, or without help. || Reflexivo volta ao sujeito. By yourself = sozinho.
 ? Did you carry that printer all by {yourself}? (one person) || Sozinho. || all by yourself?
 English is less reflexive than Portuguese: feel, relax, concentrate, remember, complain and get up take nothing. || Sentir-se, relaxar, concentrar-se, lembrar-se, queixar-se: sem reflexivo.
-? [Corrija] I don't feel myself well. => I don't feel well. | I'm not feeling well. || Feel sem reflexivo. || I don't feel well.
+? [Corrija] I don't feel myself well. => I {don't feel|am not feeling} {well|~good}. || Feel sem reflexivo. || I don't feel well.
 After a verb or a preposition: me, him, her, them. "Between you and I" is a mistake in a nice suit. || Depois de verbo ou preposição: me, him, her. "Between you and I" é erro de quem quer parecer fino.
 ? Between you and __, the soup was Dev's idea. :: me | I | myself || Depois de preposição. || Between you and me.
 ? Harriet and {I} were here all night. (me or I) || Sujeito. || Harriet and I were here.
@@ -566,12 +566,12 @@ I can't concentrate myself with that music. => I can't concentrate with that mus
 "One does what one can" sounds British, or like an American pretending to be a duke. In America it becomes "You do what you can". In the South "you" for two or more people is "y'all", and in Chicago you'll hear "you guys", for men, women and committees.
 
 ~say
-If {anybody} calls, tell {them} that I've gone to buy a horse. | Se alguém ligar, diga que eu fui comprar um cavalo.
-The king {himself} opened the door, in his socks. | O próprio rei abriu a porta, de meias.
-{You} never know who {you're} sitting next to. | A gente nunca sabe do lado de quem está sentado.
-{They} say that the lake has no bottom. | Dizem que o lago não tem fundo.
-She introduced {herself}, sat down between {him} and {me}, and won. | Ela se apresentou, sentou-se entre mim e ele, e ganhou.
-A bank protects {itself} first, and {its} clients later. | Um banco protege primeiro a si mesmo, e depois os seus clientes.
+If {anybody|somebody} calls, tell {them} that I've gone to buy a horse. | Se alguém ligar, diga que eu fui comprar um cavalo. == If {anybody|somebody} calls, {tell them I went|say I went|say I've gone} to buy a horse.
+The king {himself} opened the door, in his socks. | O próprio rei abriu a porta, de meias. == The king opened the door himself, in his socks. == The king himself opened the door {in|wearing} socks.
+{You} never know who {you're} sitting next to. | A gente nunca sabe do lado de quem está sentado. == {You|We} never know who {you're|we're} sitting {next to|beside|by}.
+{They|~People} say that the lake has no bottom. | Dizem que o lago não tem fundo. == {They|People} say the lake {is bottomless|doesn't have a bottom}.
+She introduced {herself}, sat down between {him} and {me}, and won. | Ela se apresentou, sentou-se entre mim e ele, e ganhou. == She introduced herself, {sat|sat down} between {me and him|him and me}, and won.
+A bank protects {itself} first, and {its} clients later. | Um banco protege primeiro a si mesmo, e depois os seus clientes. == A bank {protects itself first|first protects itself}, and {then its clients|then its customers|its customers later|its clients later}.
 
 ~words
 culprit | noun | the person who did the bad thing | culpado, responsável | We've found the {culprit}. | KUL-prit; culpable = culpável
@@ -604,7 +604,7 @@ Harriet: Well. At least somebody around here has manners.
 Somebody left their coat in our bakery on the coldest day of January. We kept it for them behind the counter. It was a good coat, and whoever it was must have been freezing without it. After a week I looked in the pockets, to see if there was a name. There was a glove, a train ticket, and a note in a big, careful hand: "Keep yourself warm." I thought about that for a while. That evening a boy was sitting on the step outside, the way he did when it got dark, with his hands inside his sleeves. I'd given him bread before, but you can't put bread on. I took him the coat. He looked at it, and he looked at me. "Whose is it?" he asked. "Yours," I said. Last Tuesday, in the first snow of the year, an old woman bought two rolls, paid, and walked out. She'd left her scarf on the chair. I ran after her with it. She was already at the corner, walking very fast for a person of her age, and she didn't turn around when I called.
 ? What was in the pocket with the glove and the ticket? => A note. | A note that said "Keep yourself warm." | There was a note. | A handwritten note.
 ? What does the old woman do every winter, probably? :: leaves warm clothes for somebody who needs them | forgets where she is | steals rolls
-? Somebody left {their} coat, and nobody came back for it.
+? Somebody left {their|~his or her|~his|~her|~a} coat, and nobody came back for it.
 
 ~sound
 use: weak-forms, contrast-stress
@@ -633,8 +633,8 @@ Give the advice that "they" always give, and say who they are.
 ~test
 ? If anyone asks, tell __ that I've retired. :: them | him or his | itself || Uma pessoa qualquer: them. || tell them.
 ? They gave the keys to Dev and __. :: me | I | myself || Depois de preposição. || to Dev and me.
-? [Diga em inglês] Eu não me lembro do nome dela. => I don't remember her name. | I can't remember her name.
-? [Corrija] Somebody forgot his phone, and my boss and me are looking for them. => Somebody forgot their phone, and my boss and I are looking for them. | Somebody has forgotten their phone, and my boss and I are looking for them.
+? [Diga em inglês] Eu não me lembro do nome dela. => I {don't|can't} {remember|recall} her name.
+? [Corrija] Somebody forgot his phone, and my boss and me are looking for them. => Somebody {forgot|has forgotten} their phone, and my boss and I are looking for them. | Somebody {forgot|has forgotten} his phone, and my boss and I are looking for him.
 open: Somebody in your building has been doing something kind, or something terrible, for years, and nobody knows who. Describe them only through what they do.
 
 ~covers
@@ -672,7 +672,7 @@ With a number, another can count time and money: another two weeks, another ten 
 ? [Diga em inglês] Eu preciso de mais duas semanas. => I need another two weeks. | I need two more weeks. || Another + número + plural. || I need another two weeks.
 The other = the last one, when we know how many there are. The others = all the rest. || The other = o outro (o que falta); the others = todos os demais.
 ? I have two grandmothers. One is a saint, and __ plays poker. :: the other | another | other || São duas: a que falta. || the other plays poker.
-? Six people came in, but only one spoke. {The others} looked at the floor. || Todos os demais. || The others looked at the floor.
+? Six people came in, but only one spoke. {The others|~The rest|~Everybody else|~The other five} looked at the floor. || Todos os demais. || The others looked at the floor.
 Others = some more, we don't know which. Other never takes an s in front of a noun. || Others = outros, sem dizer quais. Antes de substantivo, other nunca leva s.
 ? Some cheeses need a month, and __ need ten years. :: others | the other | other || Alguns... outros. || others need ten years.
 Every other = one yes, one no. The other day = a few days ago. Other than = except. || Every other day = dia sim, dia não. The other day = outro dia. Other than = a não ser.
@@ -694,12 +694,12 @@ Every other days I run. => I run every other day. | Every other day I run. :: Ev
 "I saw her the other day" can mean last Monday or last spring, on both sides of the Atlantic. For Tuesdays that come and go, Americans say "every other Tuesday". The British say that too, or "once a fortnight", which means every two weeks, and which no American understands.
 
 ~say
-One of my shoes was in the lake, and {the other} was on the judge. | Um dos meus sapatos estava no lago, e o outro estava no juiz.
-{Every other} house on this street has a ghost. | Casa sim, casa não, nesta rua tem um fantasma.
-They finished {each other's} sentences and {each other's} desserts. | Eles terminavam as frases e as sobremesas um do outro.
-Wait {another} five minutes. He always comes back for his hat. | Espere mais cinco minutos. Ele sempre volta para buscar o chapéu.
-{Other than} the weather, the food and the bed, it was perfect. | Tirando o tempo, a comida e a cama, foi perfeito.
-Some investors sell too early, and {others} never sell. The rich do {the other} thing. | Alguns investidores vendem cedo demais, e outros nunca vendem. Os ricos fazem a outra coisa.
+One of my shoes was in the lake, and {the other|the other one} was on the judge. | Um dos meus sapatos estava no lago, e o outro estava no juiz.
+{Every other|~Every second} house on this street has a ghost. | Casa sim, casa não, nesta rua tem um fantasma.
+They finished {each other's|one another's} sentences and {each other's|one another's} desserts. | Eles terminavam as frases e as sobremesas um do outro. == They {finished|used to finish|would finish} each other's sentences and {desserts|each other's desserts}.
+Wait {another} five minutes. He always comes back for his hat. | Espere mais cinco minutos. Ele sempre volta para buscar o chapéu. == Wait {another five|five more} minutes. He always comes back {for|to get} his hat.
+{Other than|~Apart from|~Aside from|~Except for} the weather, the food and the bed, it was perfect. | Tirando o tempo, a comida e a cama, foi perfeito.
+Some investors sell too early, and {others} never sell. The rich do {the other} thing. | Alguns investidores vendem cedo demais, e outros nunca vendem. Os ricos fazem a outra coisa. == Some investors sell too {early|soon}, and others never sell. {The rich|Rich people} do the other thing.
 
 ~words
 identical | adjective | exactly the same | idêntico | The two caves are {identical}. | identical twins = gêmeos idênticos
@@ -731,7 +731,7 @@ Trudy: Nothing. Have another cracker.
 There were two of us. One was good at everything, and the other was me. Teachers would open the list on the first day of school, look up, and say, "Another one!" and smile, and by the second week they'd stopped smiling. He played the piano every other evening, and on the others he won things. I'm not complaining. We were fond of each other. When he was twenty he went to the capital, and he became a famous man, and people here began to stop me in the street. "Aren't you the brother?" they'd say. I got used to that, too. Last month I went to visit him for the first time in years. He has a house with another house inside it, for guests. In the kitchen there was an old woman who'd worked for him since the beginning. She put down her knife when she saw me, and she wiped her hands. "Oh," she said. "So you're the one he's always talking about."
 ? How did the teachers feel after two weeks? :: disappointed | proud | afraid
 ? What does the narrator find out in the kitchen? => His brother talks about him all the time. | That his brother always talks about him. | His brother is always talking about him. | His brother always talks about him.
-? One brother is famous, and {the other} is the narrator.
+? One brother is famous, and {the other|the other one} is the narrator.
 
 ~sound
 use: th-voiced, contrast-stress
@@ -759,8 +759,8 @@ What do you and your best friend know about each other that nobody else knows?
 
 ~test
 ? This elevator's full. We'll take the next one. No, there are only two. We'll take __. :: the other | another | other || Só há dois. || We'll take the other.
-? He calls his mother every {other} Sunday, so twice a month. || Um sim, um não. || every other Sunday.
-? [Diga em inglês] Eles não se falam há anos. (um com o outro) => They haven't spoken to each other for years. | They haven't spoken to each other in years. | They haven't talked to each other for years. | They haven't talked to each other in years.
+? He calls his mother every {other|~second} Sunday, so twice a month. || Um sim, um não. || every other Sunday.
+? [Diga em inglês] Eles não se falam há anos. (um com o outro) => They haven't {spoken|talked} to each other {for|in} years.
 ? [Corrija] I've read one of the two books. Another is too long, and the others people didn't like it. => I've read one of the two books. The other is too long, and other people didn't like it. | I've read one of the two books. The other one is too long, and other people didn't like it.
 open: Tell the story of two neighbors, two shops or two languages that have lived next to each other for a hundred years. What does each of them say about the other?
 

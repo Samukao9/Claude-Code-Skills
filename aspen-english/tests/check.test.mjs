@@ -337,6 +337,24 @@ test('"esse" and "isso" are both "this" and "that"', () => {
   assert.equal(free('How much is these sweater?', 'How much is this sweater?', 'Quanto custa esse suéter?'), 'wrong');
 });
 
+test('"só" is both "only" and "just"', () => {
+  const from = 'É só o fim do capítulo.';
+  assert.equal(free("It's just the end of the chapter", "It's only the end of the chapter.", from), 'right');
+  assert.equal(free("I'm only calling to say hi", "I'm just calling to say hi.", 'Só estou ligando para dizer oi.'), 'right');
+  assert.equal(free('There are just two eggs left', 'There are only two eggs left.', 'Só sobraram dois ovos.'), 'right');
+  assert.equal(free('Only tell me the time', 'Just tell me the time.', 'Só me diga a hora.'), 'wrong', 'before an order there is only "just"');
+  assert.equal(free('Just he knows', 'Only he knows.', 'Só ele sabe.'), 'wrong', 'before the subject there is only "only"');
+  assert.equal(free("He's the just one here", "He's the only one here.", 'Só ele está aqui, é o único.'), 'wrong');
+  assert.equal(free('I go just if you go', 'I go only if you go.', 'Só vou se você for.'), 'wrong');
+  assert.equal(free('She has only left', 'She has just left.', 'Ela acabou de sair.'), 'wrong', 'without "só" they are not the same');
+});
+
+test('the twins keep their owners: the kids\' names, the children\'s names', () => {
+  assert.equal(free("The kids' names are on the door", "The children's names are on the door."), 'right');
+  assert.equal(free("My mom's car is here", "My mother's car is here."), 'right');
+  assert.equal(free("The kid's names are on the door", "The children's names are on the door."), 'wrong');
+});
+
 test('the spelling of fast speech is right, and the full form is shown', () => {
   const said = (answer, accepted, opts) => { const r = checkAnswer(answer, [].concat(accepted), { isWord, ...opts }); return [r.verdict, (r.typos ?? []).map(t => `${t.got} > ${t.want}`).join(', ')]; };
   assert.deepEqual(said("I'm gonna call her", "I'm going to call her."), ['typo', 'gonna > going to']);

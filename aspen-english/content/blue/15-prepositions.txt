@@ -1937,11 +1937,11 @@ In both countries "I ran into your mother yesterday" is good news. Nobody was hu
 
 ~say
 I don't believe {in} ghosts, and they don't believe {in} me. | Não acredito em fantasmas, e eles não acreditam em mim.
-He bumped {into} a door, apologized {to} it and bumped {into} it again. | Ele esbarrou numa porta, pediu desculpas a ela e esbarrou de novo.
-What happened {to} your face? It's turned {into} your mother's. | O que aconteceu com o seu rosto? Virou o da sua mãe.
-She insisted {on} silence, and then she filled it {with} advice. | Ela insistiu no silêncio e depois o encheu de conselhos.
-Divide it {into} six, and don't concentrate {on} the biggest piece. | Divida em seis, e não se concentre no pedaço maior.
-He specializes {in} turning other people's money {into} his own. | Ele é especialista em transformar o dinheiro dos outros no dele.
+He bumped {into} a door, apologized {to} it and bumped {into} it again. | Ele esbarrou numa porta, pediu desculpas a ela e esbarrou de novo. == He bumped into a door, {apologized to it|apologized|said sorry to it} and bumped into it again.
+What happened {to} your face? It's turned {into} your mother's. | O que aconteceu com o seu rosto? Virou o da sua mãe. == What happened to your face? {It turned into|It became|It's become} your mother's.
+She insisted {on} silence, and then she filled it {with} advice. | Ela insistiu no silêncio e depois o encheu de conselhos. == She insisted on silence and then filled it with advice.
+Divide it {into|in} six, and don't concentrate {on} the biggest piece. | Divida em seis, e não se concentre no pedaço maior. == Divide it {into|in} six, and don't focus on the biggest piece.
+He specializes {in} turning other people's money {into} his own. | Ele é especialista em transformar o dinheiro dos outros no dele. == {He specializes in|He's a specialist in|He's an expert in|He's an expert at} turning other people's money into {his own|his}.
 
 ~words
 divide | verb | to separate into parts | dividir | We {divided} it into 611 pieces. | division; divided by = dividido por
@@ -1967,7 +1967,7 @@ Tyler: I don't know how to waltz.
 Lucia: Believe in yourself. And don't step on me.
 ? What did Tyler bite into? => The ring. | A ring. | The wedding ring. | Something hard. | Something hard, the ring.
 ? What do the guests believe? :: that Tyler is proposing to Lucia | that Tyler has broken a tooth | that the party's over
-? "What's happening {to} the music?"
+? "What's happening {to|~with} the music?"
 
 ~read My grandfather in English
 My grandfather never learned English. He insisted on that. My grandmother translated him for forty years, at banks, at doctors', at school, and she believed in translating freely. "What did he say?" asked my teacher. My grandfather had just said that the school looked like a prison. "He's very happy with everything," said my grandmother. He used to concentrate on her face while she spoke. He could tell that something had happened to his sentence. When she died, I did it. I divided him into short pieces, as you're supposed to, and I was exact. I translated every word into the right word. People were surprised by him, and he lost some friends. One morning, in the bakery, he said something about the bread. I turned it into English, and the baker's face fell. My grandfather looked at him, and he looked at me. "No," he said, slowly. It was the first English that I'd ever heard from him. "Like her."
@@ -2003,7 +2003,7 @@ Finish these: "Something happened to me when", "I'd prefer silence to", "It turn
 ? The car crashed __ a wall, but nobody was hurt. :: into | on | with
 ? What happened {to} the last piece of cake? It was here.
 ? [Diga em inglês] Você acredita em fantasmas? => Do you believe in ghosts?
-? [Corrija] He translated the letter in English, divided it in two parts and insisted to read it. => He translated the letter into English, divided it into two parts and insisted on reading it.
+? [Corrija] He translated the letter in English, divided it in two parts and insisted to read it. => He translated the letter into English, divided it {into two parts|in two} and insisted on reading it.
 open: Tell the story of a frog that's turned into a banker. What happened to it? What does it believe in, what does it spend its money on, and what does it still prefer to money?
 
 ~covers

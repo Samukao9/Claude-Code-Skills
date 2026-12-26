@@ -10,16 +10,16 @@ scene: A day in April, six in the morning. Two interns are standing in front of 
 Three times, four points of view: the whole fact, the inside of an action, a look back, and a look back at something in progress. || Três tempos e quatro pontos de vista: o fato inteiro, a ação por dentro, um olhar para trás, um olhar para trás para algo em curso.
 ? We __ here since five, and I can't feel my feet. :: have been standing | stand | are standing || Começou às cinco e ainda está em curso. || We've been standing here since five.
 Simple is the whole photo: a habit, a fact, a finished event. Progressive puts you inside, where you can't see the beginning or the end. || Simples = a foto inteira. Contínuo = você está dentro, sem ver começo nem fim.
-? When the guard came out, we {were singing} to keep warm. (sing) || A cena já estava em curso quando ele saiu. || we were singing.
+? When the guard came out, we {were singing|~had been singing} to keep warm. (sing) || A cena já estava em curso quando ele saiu. || we were singing.
 Perfect gives you a place to stand, and you look back from it: from now, from then, or from a day that hasn't come. || Perfect = um ponto de onde se olha para trás: de agora, de então ou de um dia que ainda não chegou.
 ? By the time this bank opens, we {will have frozen} to death. (freeze) || De um ponto no futuro, olhando para trás. || we will have frozen to death.
-? It was only the second time that he {had worn} a tie. (wear) || De um ponto no passado, olhando para trás. || he had worn a tie.
+? It was only the second time that he {had worn|~wore} a tie. (wear) || De um ponto no passado, olhando para trás. || he had worn a tie.
 Words like since, so far, by then and at this time tomorrow tell you where to stand. || Since, so far, by then, at this time tomorrow: são eles que marcam o ponto de vista.
 ? At this time tomorrow we __ in front of somebody important. :: will be sitting | will sit | will have sat || Amanhã, no meio da ação. || we'll be sitting.
 Always, never, just and probably go before the main verb, but after be and after the first helping verb. || Advérbios no meio: antes do verbo principal, mas depois de be e do primeiro auxiliar.
 ? [Ponha em ordem] nobody / has / ever / been / this early => Nobody has ever been this early. || Ever fica depois do primeiro auxiliar. || Nobody has ever been this early.
 
-Every sentence needs a subject and a verb. Some verbs ask for an object (I need a tie), some refuse one (The bus arrived), and be, seem, look, feel and smell link the subject to an adjective, a noun or a place. || Toda frase tem sujeito e verbo. Uns verbos pedem objeto, outros recusam, e be, seem, look, feel, smell só ligam o sujeito a um adjetivo, um nome ou um lugar.
+Every sentence but an order needs a subject and a verb. Some verbs ask for an object (I need a tie), some refuse one (The bus arrived), and be, seem, look, feel and smell link the subject to an adjective, a noun or a place. || Menos nas ordens, toda frase tem sujeito e verbo. Uns verbos pedem objeto, outros recusam, e be, seem, look, feel, smell só ligam o sujeito a um adjetivo, um nome ou um lugar.
 ? The lobby smells __. :: wonderful | wonderfully | a wonder || Smell aqui liga, como be: o que vem depois descreve o saguão. || The lobby smells wonderful.
 ? [Corrija] We had two importants meetings on Monday at the bank. => We had two important meetings at the bank on Monday. | On Monday we had two important meetings at the bank. || Adjetivo não tem plural, e o lugar vem antes do tempo. || We had two important meetings at the bank on Monday.
 A question moves the first helping verb in front of the subject, or borrows do, does or did. When who or what is the subject, nothing moves. || Na pergunta, o primeiro auxiliar passa para a frente, ou entra do, does, did. Se who ou what já é o sujeito, nada se move.
@@ -46,11 +46,11 @@ Americans happily use the simple past for fresh news: "I just ate", "Did you cal
 
 ~say
 We {had been waiting} for an hour when the guard {told} us that it was Sunday. | Fazia uma hora que esperávamos quando o guarda nos disse que era domingo.
-It's the first time that I {have been} early for anything. | É a primeira vez que chego cedo para alguma coisa.
-She {has been promising} to retire since 1998. | Ela promete se aposentar desde 1998.
-By lunchtime they {will have eaten} everything in the bag. | Até a hora do almoço, eles já terão comido tudo o que há na sacola.
-At this time tomorrow you {will be wearing} somebody else's tie. | Amanhã a esta hora você vai estar usando a gravata de outra pessoa.
-Prices {have been rising} for a year, but wages {have hardly moved}. | Os preços vêm subindo há um ano, mas os salários mal saíram do lugar.
+It's the first time that I {have been} early for anything. | É a primeira vez que chego cedo para alguma coisa. == It's the first time {I've arrived|I've ever arrived|I've ever been|I've been} early for {anything|something}.
+She {has been promising|~has promised} to retire since 1998. | Ela promete se aposentar desde 1998.
+By lunchtime they {will have eaten} everything in the bag. | Até a hora do almoço, eles já terão comido tudo o que há na sacola. == By {lunchtime|lunch|noon}, they {will have eaten|will already have eaten|will have already eaten} everything {in the bag|that's in the bag}.
+At this time tomorrow you {will be wearing} somebody else's tie. | Amanhã a esta hora você vai estar usando a gravata de outra pessoa. == {This time tomorrow|Tomorrow at this time}, you {will be wearing|are going to be wearing} {somebody else's|another person's} tie.
+Prices {have been rising|~have been going up|~have risen} for a year, but wages {have hardly moved|have barely moved}. | Os preços vêm subindo há um ano, mas os salários mal saíram do lugar. == Prices have been {rising|going up|increasing} for a year, but {salaries|wages} have {hardly|barely} moved.
 
 ~words
 eager | adjective | wanting very much to do something | animado, com muita vontade | They were {eager} to start. | eager to; ansioso com medo = anxious
@@ -109,9 +109,9 @@ Choose a photograph of yourself. What did that person not know yet?
 
 ~test
 ? It's the third time that she __ me the same story. :: has told | tells | told || É a terceira vez que ela conta. || It's the third time she has told me.
-? By next June I {will have been studying} here for two years. (study) || De um ponto no futuro, olhando para algo que ainda corre. || I will have been studying.
+? By next June I {will have been studying|~will have studied} here for two years. (study) || De um ponto no futuro, olhando para algo que ainda corre. || I will have been studying.
 ? [Diga em inglês] Eu estou esperando aqui desde as cinco. => I've been waiting here since five. | I've been waiting here since five o'clock.
-? [Corrija] We have arrived last night, and it's the first time we see snow. => We arrived last night, and it's the first time we've seen snow. | We arrived last night, and it's the first time that we've seen snow.
+? [Corrija] We have arrived last night, and it's the first time we see snow. => We arrived last night, and it's the first time we've {seen|ever seen} snow.
 open: Stand in one place, a door, a bench or a bus stop, and tell its story: what happens there every day, what's happening now, what has happened, and what will have happened in a hundred years.
 
 ~covers
@@ -162,7 +162,7 @@ Be + -ing + adjective = behavior, just now, and often a little suspicious: "He's
 Being needs something you can choose. "You're being rude", "careful" or "silly" makes sense, but "tall", "tired" or "Brazilian" doesn't. || Só com o que se escolhe: *rude, careful, silly*. Nunca com tired, tall, hungry.
 ? [Corrija] I'm being hungry. => I'm hungry. || Fome não se escolhe. || I'm hungry.
 Always + -ing complains, or smiles about it: "She's always losing her glasses." Always + simple is just a fact. || Always + -ing = vive fazendo (queixa ou carinho). Always + simples = só o fato.
-? My boss {is always changing} her mind. It's driving me crazy! (always, change) || Queixa: vive mudando. || My boss is always changing her mind.
+? My boss {is always changing|~always changes} her mind. It's driving me crazy! (always, change) || Queixa: vive mudando. || My boss is always changing her mind.
 
 ~form
 a state | an act
@@ -181,12 +181,12 @@ He lives losing my stapler. => He's always losing my stapler. | He's constantly 
 American ads broke the rule on purpose with "I'm lovin' it", and speech followed: "I'm liking this", "I'm not seeing the problem". Fine at lunch, wrong in a report. For possession Americans prefer "Do you have a pen?", and the British also say "Have you got a pen?"
 
 ~say
-Why {are} you {being} so nice to me? What have you broken? | Por que você está sendo tão legal comigo? O que você quebrou?
-She {is always leaving} her keys in the fridge. | Ela vive deixando as chaves na geladeira.
-I {don't mind} the noise. I {mind} the song. | Eu não me importo com o barulho. Eu me importo com a música.
-He {appears} to be asleep, but he {is listening}. | Ele parece estar dormindo, mas está ouvindo.
-This soup {tastes} of rain, and my grandmother {is tasting} it again. | Esta sopa tem gosto de chuva, e minha avó está provando de novo.
-The company {owns} three factories and {owes} money to two banks. | A empresa possui três fábricas e deve dinheiro a dois bancos.
+Why {are} you {being} so nice to me? What have you broken? | Por que você está sendo tão legal comigo? O que você quebrou? == Why are you being so {nice|kind} to me? What {did you break|have you broken}?
+She {is always leaving|is constantly leaving|~always leaves|~keeps leaving} her keys in the fridge. | Ela vive deixando as chaves na geladeira.
+I {don't mind|~don't care about} the noise. I {mind|~care about} the song. | Eu não me importo com o barulho. Eu me importo com a música. == I {don't mind|don't care about} the noise. I {mind|care about} the music.
+He {appears|seems} to be asleep, but he {is listening}. | Ele parece estar dormindo, mas está ouvindo. == He {appears to be sleeping|seems to be sleeping|looks asleep|looks like he's sleeping|looks like he's asleep}, but he's listening.
+This soup {tastes} of rain, and my grandmother {is tasting|~is trying} it again. | Esta sopa tem gosto de chuva, e minha avó está provando de novo. == This soup tastes like rain, and my {grandmother|grandma} is {tasting|trying} it again.
+The company {owns|~has} three factories and {owes} money to two banks. | A empresa possui três fábricas e deve dinheiro a dois bancos. == The company {owns|has} three factories and owes two banks money.
 
 ~words
 colleague | noun | a person you work with | colega de trabalho | My new {colleague} never blinks. | co-worker; colega de aula = classmate
@@ -286,18 +286,18 @@ scene: Ten past eleven at night. A printer the size of a cow is lying on its sid
 Raise, lay and set need an object: you do it to something. Rise, lie and sit don't: they just happen. The sun is the exception: it rises, and then it sets. || Raise, lay, set: com objeto (erguer, pôr, colocar). Rise, lie, sit: sem objeto (subir, estar deitado, sentar). A exceção é o sol: *the sun sets*, sem objeto.
 ? The sun was rising when they finally __ the printer on its feet. :: set | sat | rose || Colocaram a impressora: tem objeto. || set the printer on its feet.
 Lie, lay, lain = be flat. Lay, laid, laid = put something down. Yes, the past of lie is lay. It isn't your fault. || Lie-lay-lain = estar deitado; lay-laid-laid = pôr. O passado de lie é igual ao presente de lay.
-? The body {lay} on the carpet all night. (lie) || Passado de lie. || The body lay on the carpet.
+? The body {lay|~was lying|~had lain} on the carpet all night. (lie) || Passado de lie. || The body lay on the carpet.
 ? She {laid} a blanket over the printer and turned off the light. (lay) || Pôs o cobertor: tem objeto. || She laid a blanket.
 Simple past moves the story. Past progressive paints the room where it happens. || Passado simples empurra a história; o contínuo pinta o cenário.
-? Dev {was adding} up the numbers when he {heard} the crash. (add, hear) || Cenário e depois o acontecimento. || was adding, heard.
+? Dev {was adding|~had been adding} up the numbers when he {heard} the crash. (add, hear) || Cenário e depois o acontecimento. || was adding, heard.
 Two simple pasts = first one, then the other. Progressive + simple = one inside the other. || Dois simples = um depois do outro. Contínuo + simples = um dentro do outro.
 ? When the guard arrived, Rafael __ under the desk. First he heard the steps, and then he disappeared. :: hid | was hiding | had been hiding || Um depois do outro. || Rafael hid.
 Short old verbs do the heavy work in good writing: seek, sought; flee, fled; cling, clung; arise, arose, arisen. || Irregulares curtos fazem o trabalho pesado na boa escrita.
-? A problem {has arisen} on the forty-fourth floor. (arise) || Notícia de agora, com o particípio irregular. || A problem has arisen.
+? A problem {has arisen|~arose} on the forty-fourth floor. (arise) || Notícia de agora, com o particípio irregular. || A problem has arisen.
 
-Every verb has four forms: speak, spoke, spoken, speaking. Regular verbs use -ed twice, and -ed has three sounds: /t/ in asked and laughed, /d/ in called and lied, and a whole extra syllable after T or D, as in wanted and needed. || Quatro formas: base, passado, particípio e -ing. O -ed soa /t/ depois de som surdo, /d/ depois de som sonoro, e só ganha uma sílaba depois de T ou D.
+Learn a verb by its four main forms: speak, spoke, spoken, speaking. Regular verbs use -ed twice, and -ed has three sounds: /t/ in asked and laughed, /d/ in called and lied, and a whole extra syllable after T or D, as in wanted and needed. || Quatro formas principais: base, passado, particípio e -ing. O -ed soa /t/ depois de som surdo, /d/ depois de som sonoro, e só ganha uma sílaba depois de T ou D.
 ? Which word has one more syllable than its base form? :: needed | laughed | called || Procure o T ou o D antes do -ed. || Need, needed. Laughed and called still have one syllable.
-? They {fled} before the police came. (flee) || Verbo irregular curto: flee, fled, fled. || They fled before the police came.
+? They {fled|~had fled} before the police came. (flee) || Verbo irregular curto: flee, fled, fled. || They fled before the police came.
 
 ~form
 base | past | participle | with an object?
@@ -317,12 +317,12 @@ While I was hearing a noise, I dropped the coffee. => I heard a noise, and I dro
 Millions of Americans say "I'm going to lay down", and even good songs do it. In writing it's still a mistake. American doctors ask you to lie down, and American dogs are told to lay down. Dive has two pasts: "dove" in America, "dived" in Britain.
 
 ~say
-He {lay} awake, listening to the printer breathe. | Ele ficou deitado, acordado, ouvindo a impressora respirar.
-She {laid} the baby in the suitcase and {rose} to give her speech. | Ela deitou o bebê na mala e se levantou para fazer o discurso.
+He {lay|~was lying} awake, listening to the printer breathe. | Ele ficou deitado, acordado, ouvindo a impressora respirar. == He {lay|lay there|was lying there|stayed in bed}, awake, listening to the printer {breathe|breathing}.
+She {laid|~put} the baby in the suitcase and {rose|~got up|~stood up} to give her speech. | Ela deitou o bebê na mala e se levantou para fazer o discurso. == She {laid|laid down|put} the baby in the suitcase and {got up|stood up|rose} to {give|make} {the|her} speech.
 We {were looking} for a pen when the lights {went} out. | Estávamos procurando uma caneta quando as luzes se apagaram.
-The hens {fled}, the farmer {wept}, and the fox {slept} like a child. | As galinhas fugiram, o fazendeiro chorou, e a raposa dormiu como uma criança.
-He {clung} to the lamp and {sought} the right word. | Ele se agarrou ao abajur e procurou a palavra certa.
-When interest rates {rose}, the company {raised} its prices. | Quando os juros subiram, a empresa aumentou os preços.
+The hens {fled|~ran away|~escaped}, the farmer {wept|~cried}, and the fox {slept} like a child. | As galinhas fugiram, o fazendeiro chorou, e a raposa dormiu como uma criança. == The {chickens|hens} {fled|ran away|escaped}, the farmer {wept|cried}, and the fox slept like a {child|baby}.
+He {clung|~held on|~hung on} to the lamp and {sought|~looked for|~searched for} the right word. | Ele se agarrou ao abajur e procurou a palavra certa.
+When interest rates {rose|~went up|~increased}, the company {raised|~increased} its prices. | Quando os juros subiram, a empresa aumentou os preços.
 
 ~words
 lay | verb | to put something down flat | pôr, colocar deitado | {Lay} your cards on the table. | laid, laid; lay off = demitir por corte
@@ -383,7 +383,7 @@ Tell a story in which nobody does anything on purpose.
 ~test
 ? The old dog was __ in front of the door, and nobody dared to move. :: lying | laying | lain || Sem objeto. || was lying.
 ? He {laid} his glasses on the newspaper and closed his eyes. (lay) || Pôs os óculos: laid. || He laid his glasses.
-? [Diga em inglês] Eu estava deitado no sofá quando o telefone tocou. => I was lying on the sofa when the phone rang. | I was lying on the couch when the phone rang.
+? [Diga em inglês] Eu estava deitado no sofá quando o telefone tocou. => I was lying {on|down on} the {sofa|couch} when the phone rang.
 ? [Corrija] The sun raised while we were laying on the beach. => The sun rose while we were lying on the beach. | The sun came up while we were lying on the beach.
 open: It's three in the morning, and there's a noise downstairs. Tell what everybody in the house was doing, what they did next, and what was lying on the kitchen floor.
 
@@ -423,9 +423,9 @@ I've done counts the result. I've been doing shows the effort, and its dirty han
 Past perfect is one step further back than the past. Use it when the order isn't clear without it. || Past perfect: um passo antes do passado. Só quando a ordem não estaria clara.
 ? We opened the folder, but somebody {had taken} page nine. (take) || Alguém tirou antes de abrirmos. || somebody had taken page nine.
 With before and after, the order is already clear, so the simple past is enough. || Com before e after a ordem já está clara: basta o passado simples.
-? [Diga em inglês] Eu li antes de assinar. => I read it before I signed it. | I had read it before I signed it. | I read it before signing it. | I read it before I signed. | I read it before signing. || Before já dá a ordem. || I read it before I signed it.
+? [Diga em inglês] Eu li antes de assinar. => I {read|had read} {it|~it all} before {I signed it|signing it|I signed|signing}. || Before já dá a ordem. || I read it before I signed it.
 Had been doing = the background of a past moment. || Had been doing = o que vinha acontecendo até um ponto do passado.
-? Her eyes were red. She {had been reading} numbers since noon. (read) || Vinha lendo até aquele momento. || She had been reading.
+? Her eyes were red. She {had been reading|~had read} numbers since noon. (read) || Vinha lendo até aquele momento. || She had been reading.
 Tell news with the perfect, and then move to the past for the details. || Anuncie com o perfect e conte os detalhes no passado.
 ? "I __ something strange!" "Where did you find it?" :: have found | found out | had found || Primeiro a notícia. || I've found something strange!
 ? [Corrija] I've found it at midnight. => I found it at midnight. || Com hora marcada: passado. || I found it at midnight.
@@ -450,12 +450,12 @@ When I arrived, they had began. => When I arrived, they had begun. | When I arri
 "I've gotten used to it" is American; the British say "I've got used to it". And in America "I've got a letter" means "I have one", while "I've gotten a letter" means that one has arrived.
 
 ~say
-Somebody {has been paying} for this cave since before I was born. | Alguém paga por esta caverna desde antes de eu nascer.
-They {had been married} for forty years when he learned to dance. | Eles estavam casados havia quarenta anos quando ele aprendeu a dançar.
-I {have been looking} for you all my life, and I {have been looking} on the wrong floor. | Passei a vida inteira procurando por você, e no andar errado.
-The snow {had stopped}, and the whole town {was holding} its breath. | A neve tinha parado, e a cidade inteira prendia a respiração.
-She {has written} eleven books, and he {has been writing} his first since 1990. | Ela já escreveu onze livros, e ele está escrevendo o primeiro desde 1990.
-The company {has grown} every year, although it {hasn't been making} any money. | A empresa cresceu todos os anos, embora não venha dando lucro.
+Somebody {has been paying|~has paid} for this cave since before I was born. | Alguém paga por esta caverna desde antes de eu nascer.
+They {had been married} for forty years when he learned to dance. | Eles estavam casados havia quarenta anos quando ele aprendeu a dançar. == They had been married for forty years when he learned how to dance.
+I {have been looking} for you all my life, and I {have been looking} on the wrong floor. | Passei a vida inteira procurando por você, e no andar errado. == {I've been looking for you all my life|I've been looking for you my whole life|I've spent my whole life looking for you|I've spent all my life looking for you|I spent my whole life looking for you|I spent all my life looking for you}, and on the wrong floor.
+The snow {had stopped}, and the whole town {was holding|~held} its breath. | A neve tinha parado, e a cidade inteira prendia a respiração.
+She {has written} eleven books, and he {has been writing} his first since 1990. | Ela já escreveu onze livros, e ele está escrevendo o primeiro desde 1990. == She {has written|has already written} eleven books, and he's been writing {his first|his first one|the first one} since 1990.
+The company {has grown} every year, although it {hasn't been making|~hasn't made|~isn't making} any money. | A empresa cresceu todos os anos, embora não venha dando lucro. == The company {has grown|grew} every year, {although|though|even though} it hasn't been {making a profit|making any profit|making any money|profitable}.
 
 ~words
 ledger | noun | a book, or a file, with all the money that comes in and goes out | livro-razão, livro-caixa | It's written in the {ledger}. | general ledger
@@ -480,7 +480,7 @@ Dev: You did.
 Rafael: I hadn't eaten. I notice everything when I haven't eaten.
 ? What have both companies been paying? => One dollar a year. | A dollar a year. | One dollar every year. | One dollar. | They've been paying one dollar a year.
 ? What's strange about the two companies? :: They're enemies, but they both make the same payment. | They've both lost money. | They both close on Thursdays.
-? Nobody {had noticed} the payment until that night. (notice)
+? Nobody {had noticed|~noticed} the payment until that night. (notice)
 
 ~read Forty-one letters
 After the funeral we went through his desk. We'd been expecting bills. There were forty-one letters in it, and all of them had been opened, and all of them were from the same woman in Lisbon. "He'd been writing to somebody," my brother said. My mother had turned very white. She'd been married to him for forty-one years. I read the first one out loud, because somebody had to. "Dear sir," it said. "You have written to the wrong address again. I'm not Helena, and I don't dance. But my husband has been ill, and your letter made him laugh, so please don't correct it." The others were longer. She'd told him about her garden, and her knees, and the hospital, and then there was nothing more about the husband. The last had arrived that spring. "I've been to the address you asked about," it said. "It's a bakery now. Your wife was right. It was the one on the corner." My mother sat down. "I told him," she said. "I told him on our honeymoon."
@@ -514,7 +514,7 @@ Tell a story that begins, "By the time I understood the joke, everybody had gone
 
 ~test
 ? Sorry about the mess. I __ the kitchen, and I haven't finished. :: have been painting | have painted | had painted || O esforço continua. || I've been painting.
-? She said nothing. She {had heard} the story before. (hear) || Um passo antes do passado. || She had heard it before.
+? She said nothing. She {had heard|~has heard} the story before. (hear) || Um passo antes do passado. || She had heard it before.
 ? [Diga em inglês] Há quanto tempo você mora aqui? => How long have you lived here? | How long have you been living here?
 ? [Corrija] I've been breaking three cups since I've started this job. => I've broken three cups since I started this job.
 open: You find a note in a library book: "I've been waiting here every Thursday since 1974." Tell what had happened, what's been happening, and what you've decided to do.
@@ -550,17 +550,17 @@ scene: Ms. Okafor has asked for a five-year forecast. Dev has brought numbers. R
 
 ~teach
 Will be doing = you're in the middle of it at that moment. || Will be doing = em pleno ato naquele momento do futuro.
-? Don't call at nine. We {will be having} dinner with the clients. (have) || Em plena ação às nove. || We'll be having dinner.
+? Don't call at nine. We {will be having|~are having|~are going to be having} dinner with the clients. (have) || Em plena ação às nove. || We'll be having dinner.
 Will be doing is also a polite way to ask about plans, with no pressure: "Will you be using the car?" || Também é o jeito delicado de sondar planos antes de pedir um favor.
 ? You'd like to borrow a colleague's desk. "__ your desk this afternoon?" :: Will you be using | Do you use | Will you have used || Sondagem delicada. || Will you be using your desk?
 Will have done = finished before a point in the future, often with by or by the time. || Will have done = terminado antes de um ponto do futuro: by (até).
-? By October you {will have learned} to read a contract, or to run from one. (learn) || Até outubro já terá acontecido. || you'll have learned.
+? By October you {will have learned|~will learn} to read a contract, or to run from one. (learn) || Até outubro já terá acontecido. || you'll have learned.
 Will have been doing = how long, seen from that point. || Will have been doing = quanto tempo vai fazer.
-? In May she {will have been working} here for thirty years. (work) || Em maio vai fazer trinta anos. || She'll have been working here for thirty years.
+? In May she {will have been working|~will have worked} here for thirty years. (work) || Em maio vai fazer trinta anos. || She'll have been working here for thirty years.
 After when, before, until, as soon as and by the time, use the present. Will stays in the other half. || Depois de when, before, until, as soon as, by the time: presente, nunca will.
 ? Nobody eats until Mr. Brandt __. :: sits down | will sit down | is going to sit down || Until + presente. || until Mr. Brandt sits down.
 Timetables take the simple present, and the next ten seconds take be about to. || Horários oficiais: presente simples. Prestes a: be about to.
-? [Diga em inglês] Não atenda! Ele está prestes a chorar. => Don't answer it! He's about to cry. | Don't answer! He's about to cry. | Don't pick up! He's about to cry. | Don't answer the phone! He's about to cry. | Don't pick up the phone! He's about to cry. || Prestes a = about to. || He's about to cry.
+? [Diga em inglês] Não atenda! Ele está prestes a chorar. => Don't {answer it|answer|answer the phone|answer that|pick up|pick it up|pick up the phone}! He's {about to cry|going to cry|on the verge of tears}. || Prestes a = about to. || He's about to cry.
 
 ~form
 form | what it shows | example
@@ -578,12 +578,12 @@ In June I complete two years of company. => In June I'll have been with the comp
 "Will you be needing a receipt?" is everyday courtesy on both sides. The British also ask "Shall I open a window?", and Americans keep shall for contracts, where it means that somebody must.
 
 ~say
-By the time you {read} this, I {will have left} the country. | Quando você ler isto, eu já terei saído do país.
-This time next year we {will be living} in a house with too many doors. | No ano que vem, nesta época, vamos estar morando numa casa com portas demais.
-{Will} you {be needing} this ladder tonight? | Você vai precisar desta escada hoje à noite?
-In June they {will have been arguing} for fifty years, and there {will be} cake. | Em junho vai fazer cinquenta anos que eles discutem, e vai ter bolo.
-The orchestra won't begin until the baby {stops}. | A orquestra não vai começar enquanto o bebê não parar.
-By 2040 the population {will have aged}, and somebody {will be paying} for it. | Até 2040 a população terá envelhecido, e alguém vai estar pagando por isso.
+By the time you {read} this, I {will have left} the country. | Quando você ler isto, eu já terei saído do país. == {By the time|When} you read this, I'll {have left|already have left|have already left} the country.
+This time next year we {will be living} in a house with too many doors. | No ano que vem, nesta época, vamos estar morando numa casa com portas demais. == {At this time next year|Next year at this time|Next year, around this time}, we {will be living|are going to be living} in a house with too many doors.
+{Will} you {be needing|~need} this ladder tonight? | Você vai precisar desta escada hoje à noite?
+In June they {will have been arguing} for fifty years, and there {will be} cake. | Em junho vai fazer cinquenta anos que eles discutem, e vai ter bolo. == In June they'll have been {arguing|fighting} for fifty years, and there'll be cake.
+The orchestra won't begin until the baby {stops|~has stopped}. | A orquestra não vai começar enquanto o bebê não parar.
+By 2040 the population {will have aged|~will have gotten older}, and somebody {will be paying} for it. | Até 2040 a população terá envelhecido, e alguém vai estar pagando por isso.
 
 ~words
 projection | noun | a calculation of how something will probably develop | projeção | Our {projection} includes rain. | to project; previsão do tempo = forecast
@@ -609,7 +609,7 @@ Rafael: Will he be needing the page with the cows?
 Okafor: Leave it in. When he gets to it, he'll finally have something to say.
 ? What will have happened by year five, according to Rafael? => Somebody will have apologized. | Somebody will apologize. | One of them will have apologized. | Someone will have apologized.
 ? Where does Dev's four percent come from? :: Everybody always says four. | He's asked the farmers. | He's looked at fifty years of sales.
-? Mr. Whitlock {will be presenting} the projection on Friday. (present)
+? Mr. Whitlock {will be presenting|~will present|~is presenting|~is going to present} the projection on Friday. (present)
 
 ~read The metal box
 In 1976 the children of Room 4 wrote letters to the future and put them in a metal box, and Mr. Hale, their teacher, buried it under the flagpole. He was a man who shouted. Fifty years later they dug it up, and since he was still alive, somebody sent a car for him. He was ninety-three. The new children read the letters out loud. "By the time you read this, we'll be living on the moon." "I'll have married Peter." Then a girl opened a small blue one, and stopped. "Go on," said Mr. Hale. "By the time you read this," she read, "Mr. Hale will be dead, and nobody will be shouting." It was very quiet. The old man held out his hand, and she gave him the letter, and he read it himself, twice. Then he asked for a pencil. "By the time you read this," he wrote at the bottom. He thought for a long while. Then he turned to the girl and asked her, in a very low voice, how to spell "apologize."
@@ -643,8 +643,8 @@ What's about to happen in your city that nobody has noticed?
 
 ~test
 ? Go to sleep. When you wake up, all this __ a bad dream. :: will have been | was being | will being || Visto de depois. || all this will have been a bad dream.
-? As soon as the snow {melts}, we'll find the car. (melt) || As soon as + presente. || As soon as the snow melts.
-? [Diga em inglês] Até sexta eu já terei terminado. => By Friday I'll have finished. | I'll have finished by Friday. | I will already have finished by Friday. | By Friday I'll already have finished. | I'll have already finished by Friday. | By Friday I'll have already finished.
+? As soon as the snow {melts|~has melted}, we'll find the car. (melt) || As soon as + presente. || As soon as the snow melts.
+? [Diga em inglês] Até sexta eu já terei terminado. => By Friday I'll {have finished|already have finished|have already finished}. | I'll {have finished|already have finished|have already finished} by Friday.
 ? [Corrija] When you will come back, we'll have been moving to another office. => When you come back, we'll have moved to another office. | When you come back, we will have moved to another office.
 open: Describe an ordinary Tuesday in your life ten years from now. What will you be doing at ten in the morning, what will you have stopped doing, and who'll be about to call?
 
@@ -685,11 +685,11 @@ scene: Eleven in the morning. An alarm, forty-four floors, one staircase, and ev
 The moment, the minute, as soon as, once: the second thing starts right after the first. || The moment, the minute, as soon as, once = assim que, no instante em que.
 ? __ the alarm went off, everybody looked at Harriet. :: The moment | By the time | Until || No mesmo instante. || The moment the alarm went off.
 By the time = when that happened, something else was already over. || By the time = quando isso aconteceu, a outra coisa já tinha acabado.
-? By the time we reached the lobby, the fire {had gone} out. (go) || Já tinha acontecido. || the fire had gone out.
+? By the time we reached the lobby, the fire {had gone|~went} out. (go) || Já tinha acontecido. || the fire had gone out.
 Since + a finished moment; the rest of the sentence is in the perfect. || Since + passado; o resto no perfect.
 ? I haven't trusted that elevator since it {stopped} between two floors. (stop) || O marco no passado simples. || since it stopped.
 The first time, the last time, the next time and every time work alone. No in, no on. || Da primeira vez que = The first time, sem in.
-? [Diga em inglês] Da primeira vez que eu vi neve, eu chorei. => The first time I saw snow, I cried. | The first time that I saw snow, I cried. | I cried the first time I saw snow. | I cried the first time that I saw snow. || Sem in no começo. || The first time I saw snow, I cried.
+? [Diga em inglês] Da primeira vez que eu vi neve, eu chorei. => The first time I saw snow, I cried. | I cried the first time I saw snow. || Sem in no começo. || The first time I saw snow, I cried.
 As long as = during all that time. Until = up to that point, and then it changes. || As long as = enquanto durar; until = até o ponto em que muda.
 ? I'll remember that sandwich __ I live. :: as long as | as soon as | until || Durante todo o tempo. || as long as I live.
 Time clause first: comma. Time clause second: no comma. || Oração de tempo na frente: vírgula. Atrás: sem vírgula.
@@ -712,12 +712,12 @@ After to run down the stairs, he couldn't speak. => After running down the stair
 American schools and offices practice a fire drill, and so do British ones. But the ground floor in London is the first floor in Chicago, so "Meet me on the first floor" can take all afternoon.
 
 ~say
-{The moment} I saw the bill, I stopped being hungry. | No instante em que vi a conta, parei de sentir fome.
-{By the time} the police came, we {had finished} the crossword. | Quando a polícia chegou, já tínhamos terminado as palavras cruzadas.
-{Every time} she laughs, a dog barks two streets away. | Toda vez que ela ri, um cachorro late a duas ruas daqui.
+{The moment|The minute|As soon as|~When} I saw the bill, I stopped being hungry. | No instante em que vi a conta, parei de sentir fome. == {The moment|The minute|The instant|The second|As soon as} I saw the {bill|check}, I {stopped being hungry|stopped feeling hungry|wasn't hungry anymore}.
+{By the time|~When} the police came, we {had finished} the crossword. | Quando a polícia chegou, já tínhamos terminado as palavras cruzadas. == {By the time|When} the police {arrived|got there|came}, we had {finished|already finished} the {crossword|crossword puzzle}.
+{Every time|~Whenever|~When} she laughs, a dog barks two streets away. | Toda vez que ela ri, um cachorro late a duas ruas daqui. == {Every time|Whenever} she laughs, a dog barks two {streets|blocks} {away|from here}.
 He hasn't smiled {since} they {painted} the kitchen. | Ele não sorri desde que pintaram a cozinha.
-{Once} you {have eaten} alone in Paris, you're not afraid of anything. | Depois que você já comeu sozinho em Paris, não tem medo de mais nada.
-{As long as} interest rates {stay} high, nobody will buy that house. | Enquanto os juros continuarem altos, ninguém vai comprar aquela casa.
+{Once|~After} you {have eaten|~eat} alone in Paris, you're not afraid of anything. | Depois que você já comeu sozinho em Paris, não tem medo de mais nada. == {Once|After} you've eaten {alone|by yourself} in Paris, you're not {afraid|scared} of anything {anymore|else}.
+{As long as|~While} interest rates {stay|remain|~are} high, nobody will buy that house. | Enquanto os juros continuarem altos, ninguém vai comprar aquela casa.
 
 ~words
 fire drill | noun | practice for leaving a building in a fire | simulação de incêndio | It was only a {fire drill}. | drill = treino repetitivo; furadeira
@@ -778,7 +778,7 @@ Tell what you do every time you're nervous, without using the word nervous.
 ~test
 ? __ I saw your handwriting, I knew that something was wrong. :: The moment | Until | During || No instante em que. || The moment I saw your handwriting.
 ? By the time the taxi came, it {had stopped} raining. (stop) || Já tinha parado. || it had stopped raining.
-? [Diga em inglês] Toda vez que eu ligo, ela está dormindo. => Every time I call, she's sleeping. | Whenever I call, she's sleeping. | Every time I call, she's asleep. | Whenever I call, she's asleep.
+? [Diga em inglês] Toda vez que eu ligo, ela está dormindo. => {Every time|Whenever} I call, she's {sleeping|asleep}. | She's {sleeping|asleep} {every time|whenever} I call.
 ? [Corrija] In the last time that we met, you just lost your job. => The last time we met, you had just lost your job. | The last time that we met, you had just lost your job. | The last time we met, you'd just lost your job.
 open: Tell what happened in your building, your school or your family the day the lights went out. Use six different time expressions, and don't use then.
 
