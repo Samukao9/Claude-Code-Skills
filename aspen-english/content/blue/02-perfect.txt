@@ -376,7 +376,7 @@ Continuous: the activity matters, finished or not. "Her clothes are covered in p
 ? Where have you been? You smell like fish. __? :: Have you been fishing | Have you fished it | Do you have been fishing || A atividade explica o cheiro. || Have you been fishing?
 Simple: the result matters, it's complete. "The ceiling was white. Now it's blue. She's painted it." || Foco no resultado pronto.
 ? The bike is OK now. I {have fixed|'ve fixed} it. (fix) || Resultado pronto. || I've fixed it.
-"How much, how many, how many times" → simple. "How long" → continuous. || Quantos, quantas vezes: simples. Há quanto tempo: contínuo.
+With "how much", "how many" and "how many times", use the simple form. With "how long", use the continuous. || Quantos, quantas vezes: simples. Há quanto tempo: contínuo.
 ? I've been reading for two hours. I {have read|'ve read} fifty pages so far. (read) || Quantidade: simples. || I've read fifty pages.
 State verbs (know, like, believe, have) don't take the continuous: "I've known about it for years." || Verbos de estado: sempre simples.
 ? How long __ each other? :: have you known | have you been knowing | do you know || Know é estado. || have you known.
@@ -737,9 +737,9 @@ goal: Use the present perfect for time that isn't finished and the simple past f
 scene: Dev, Lucia and Grace go to the town archive. The archivist has never had visitors before.
 
 ~teach
-Finished time (yesterday, in 2010, last week) → simple past. Never "I have seen him yesterday". || Tempo terminado: passado simples. É o erro número um de quem traduz do português.
+Finished time (yesterday, in 2010, last week): simple past. Never "I have seen him yesterday". || Tempo terminado: passado simples. É o erro número um de quem traduz do português.
 ? What time __ work yesterday? :: did you finish | have you finished | you finished || Yesterday. || did you finish.
-Time until now (today, this week, ever, never, so far) → present perfect. || Período ainda aberto: hoje, este ano, na vida: present perfect.
+Time until now (today, this week, ever, never, so far): present perfect. || Período ainda aberto: hoje, este ano, na vida: present perfect.
 ? {Have} you ever {eaten} octopus? (eat) || Na vida até agora. || Have you ever eaten...?
 "This is the first time I've done it." "It's the best coffee I've ever had." || É a primeira vez que faço: the first time I've done. Nunca "I do".
 ? [Diga em inglês] É a primeira vez que eu dirijo na neve. => This is the first time I've driven in the snow. | It's the first time I've driven in the snow. | This is the first time I've driven in snow. | It's the first time I've driven in snow. || First time + present perfect. || This is the first time I've driven in the snow.
@@ -863,7 +863,7 @@ The story starts in the simple past; the past perfect goes back. "Karen was gone
 ? The house was quiet. Everybody {had gone|'d gone} to bed. (go) || Aconteceu antes daquele silêncio. || had gone to bed.
 Compare: "When I arrived, Dev left" (I arrived, then he left). "When I arrived, Dev had left" (he wasn't there). || Saiu quando cheguei / já tinha saído quando cheguei.
 ? "Was Dev at the party when you got there?" "No, he {had gone|'d gone|had already gone|had left} home." (go) || Ele já não estava. || he had gone home.
-It is the past of the present perfect: "I'm not hungry. I've eaten." → "I wasn't hungry. I'd eaten." || Have eaten vira had eaten quando a cena vai para o passado.
+It is the past of the present perfect: "I'm not hungry. I've eaten." In the past: "I wasn't hungry. I'd eaten." || Have eaten vira had eaten quando a cena vai para o passado.
 ? [Diga em inglês] Eu não estava com fome porque já tinha almoçado. => I wasn't hungry because I had already eaten lunch. | I wasn't hungry because I'd already had lunch. | I wasn't hungry because I had already had lunch. | I wasn't hungry because I'd already eaten lunch. | I wasn't hungry because I'd already eaten. || Antes daquele momento: had. || because I'd already had lunch.
 If the order is clear (after, before), the simple past is fine: "After she left, I cried." || Se a ordem está clara, o passado simples basta.
 ? After the guests {left|had left}, we washed the dishes. (leave) || As duas formas servem aqui. || left / had left.

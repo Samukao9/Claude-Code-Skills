@@ -100,7 +100,7 @@ ess 15B | have, has + particípio, na afirmativa, na negativa e na pergunta | t1
 ess 15C | perdi, comprei, foi embora: o que isso muda agora | t2 t4 w1 w3
 
 ~why
-O nome da forma explica a lógica. O have está no presente, e o particípio diz o que ficou pronto. I have lost my key é quase "eu tenho a chave perdida": a perda foi antes, e o problema é de agora.
+A própria forma explica a lógica. O have está no presente, e o particípio diz o que ficou pronto. I have lost my key é quase "eu tenho a chave perdida": a perda foi antes, e o problema é de agora.
 
 O português não tem um tempo assim. "Eu tenho perdido" quer dizer outra coisa, uma repetição. Por isso traduzimos com o passado: "perdi minha chave". O que decide é a pergunta: estou contando uma história ou mostrando como as coisas estão?
 draw: perdi antes e continuo sem a chave :: dot -3 I lost it ; link -3 0 ; now
@@ -559,7 +559,7 @@ ess 19B, bas 18B | ago com o passado simples e a comparação com for | t3 t4 w3
 ~why
 O português resolve quase tudo com "há" e "desde": há três meses, desde maio. O inglês pergunta uma coisa a mais. Você está medindo um tamanho, marcando um começo ou contando para trás?
 
-For mede. Since marca o começo de uma linha que chega até agora. Ago pega o relógio de agora e volta até o momento em que algo aconteceu. Por isso for e since andam com o have, e ago anda com o passado simples.
+For mede. Since marca o começo de uma linha que chega até agora. Ago pega o relógio de agora e volta até o momento em que algo aconteceu. Por isso since anda com o have, e ago anda com o passado simples. For aceita os dois: com o have o período chega até hoje, e com o passado simples ele já acabou.
 draw: três jeitos de olhar para o mesmo tempo :: dot -4 May ; bar -4 0 for seven months ; now
 = for three days, for a long time | digo o tamanho do período | Depois do for vem uma quantidade: duas horas, dez anos, muito tempo. Se dá para medir com fita, é for. | I've worked here {for seven months}. | Trabalho aqui há sete meses. | We drove {for six hours}.
 = since Monday, since I arrived | digo onde o período começou | Since é um alfinete no calendário: um dia, uma hora, um acontecimento. A linha sai dele e vem até agora. | I've worked here {since May}. | Trabalho aqui desde maio. | She's been sad {since you left}.

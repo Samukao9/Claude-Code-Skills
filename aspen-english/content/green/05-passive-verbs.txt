@@ -226,7 +226,7 @@ draw: o conserto em andamento e o conserto pronto :: wave -1 1 it's being repair
 = it has been repaired | o serviço está pronto, e o resultado vale agora | Been é o particípio do be, e o have liga ao presente. A coisa está diferente por causa disso. | The road {has been cleared}. | A estrada foi liberada. | My bike {has been stolen}!
 = it is repaired every year | é uma rotina | Presente simples do be: sempre, todo ano, em geral. | The skis {are waxed} every night. | Os esquis são encerados toda noite. | Lunch {is served} at noon.
 = it was repaired yesterday | aconteceu em um momento encerrado | A data puxa o passado simples do be. | The window {was broken} on Friday. | A janela foi quebrada na sexta. | We {were told} to wait.
-? Por que The road is been repaired está errado? || Been só anda com o have, e being só anda com o be. Is pede being: is being repaired. Has pede been: has been repaired.
+? Por que The road is been repaired está errado? || Been anda com o have, e being anda com o be. Is pede being: is being repaired. Has pede been: has been repaired.
 ? Por que They haven't been told, se em português eu digo "não avisaram eles"? || O português usa um "eles" sem dono para esconder quem fez. O inglês põe na frente quem recebeu a notícia e usa a passiva. É o jeito mais natural de dizer que ninguém avisou.
 ? Por que My room is cleaning now não funciona? || Assim o quarto é quem limpa. Falta a peça da passiva, being: My room is being cleaned.
 ! O serviço está no meio? Is being. Já ficou pronto? Has been.
@@ -358,7 +358,7 @@ Regular verbs have one ending: work, worked, worked. || Passado e particípio ig
 ? They {texted} me the address, but I {deleted} it. (text / delete) || Verbos regulares: só o -ed. || texted, deleted.
 Some irregular verbs never change: cut, put, let, shut, cost, hurt, hit, quit. || Curtos e terminados em T ou D: iguais nas três formas.
 ? The repair __ me two hundred dollars last week. :: cost | costed | costs || É um dos verbos que não mudam. || cost, cost, cost.
-Some have the same second and third form: buy, bought, bought; keep, kept, kept; send, sent, sent; feel, felt, felt. || Dois sons só. Agrupe por rima: kept, slept, left, felt.
+Some have the same second and third form: buy, bought, bought; keep, kept, kept; send, sent, sent; feel, felt, felt. || Duas formas só. Agrupe pelo som: kept, slept, left e felt têm a mesma vogal.
 ? I {kept} the box, and I've {kept} it for years. (keep) || As duas lacunas têm a mesma forma. || keep, kept, kept.
 Others change twice: drink, drank, drunk; write, wrote, written; know, knew, known; fly, flew, flown. || Agrupe por música: i, a, u; e os que terminam em -n.
 ? Somebody has __ all the hot chocolate. :: drunk | drank | drinked || Depois de has vem a terceira forma. || drink, drank, drunk.

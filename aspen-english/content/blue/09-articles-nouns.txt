@@ -646,7 +646,7 @@ I arrived at the home at six. => I got home at six. | I arrived home at six. :: 
 The children are in the bed. It's nine o'clock. (sleeping) => The children are in bed. It's nine o'clock. :: In bed.
 
 ~usuk
-American: "in the hospital", "at the university". British: "in hospital", "at university". Both: "at school", "in bed".
+American: "in the hospital", "at the university" and, for studies, most often "in college". British: "in hospital", "at university". Both: "at school", "in bed".
 
 ~say
 I met my wife in {jail}. We were both {visiting}. | Conheci minha esposa na cadeia. Nós dois estávamos visitando.
@@ -971,7 +971,7 @@ The old segue outro caminho. O adjetivo perdeu o nome que descrevia, people, e o
 = the whale is a mammal, who invented the wheel? | falo de uma espécie ou de uma invenção | Um exemplar representa todos. | {The computer} changed everything. | O computador mudou tudo. | {The owl} hunts at night.
 = I play the piano | falo de tocar um instrumento | Os americanos muitas vezes deixam o the cair na fala. Esporte nunca leva. | She plays {the violin}. | Ela toca violino. | Do you play {soccer}?
 = the homeless, the rich, the injured | falo de um grupo de pessoas pela condição | Verbo no plural, adjetivo sem -s. | {The young} think they know everything. | Os jovens acham que sabem tudo. | {The sick} were taken first.
-= the French, the Japanese, Brazilians | falo do povo de um país | Os que terminam em -sh, -ch, -ese e -ss ficam sem -s e com the. Os outros ganham -s. | {The British} love tea. | Os britânicos adoram chá. | {Mexicans} speak Spanish.
+= the French, the Japanese, Brazilians | falo do povo de um país | Os que terminam em -ese, e também the British, the French e the Swiss, ficam sem -s e com the. A maioria dos outros ganha -s. | {The British} love tea. | Os britânicos adoram chá. | {Mexicans} speak Spanish.
 ? Por que He's a French está errado, se He's a Brazilian funciona? || French é só adjetivo. Brazilian virou também nome, e nome aceita a. He's French resolve os dois casos.
 ? Por que não digo an old para uma pessoa? || O grupo se chama the old. Uma pessoa precisa do nome de volta: an old man.
 ? I like giraffes ou I like the giraffe? || O gosto da gente é pelos bichos, e não pelo verbete: I like giraffes. O verbete serve para definir e contar a história.
@@ -1216,7 +1216,7 @@ Se o nome é uma descrição que virou título, o the fica: the White House é a
 = Oak Street, Times Square, Central Park | falo de ruas, praças e parques | Em português dizemos "a rua X". Em inglês, nada. | I live on {Pine Street}. | Moro na rua Pine. | Turn left on {Fifth Avenue}.
 = O'Hare Airport, Lou's, St. Peter's | o nome começa por uma pessoa ou um lugar | O dono já determina, como em Tom's car. | We landed at {Kennedy Airport}. | Pousamos no aeroporto Kennedy. | Let's eat at {Mario's}.
 = the Hilton, the Palace Theater, the Art Institute | falo de hotéis, teatros, museus e prédios famosos | Mesmo que a palavra hotel desapareça. | They stayed at {the Ritz}. | Ficaram no Ritz. | Meet me at {the Science Museum}.
-= the University of Chicago, the Bank of England | o nome tem of | O of sempre chama o the. | She studies at {the University of Michigan}. | Ela estuda na Universidade de Michigan. | We saw {the Statue of Liberty}.
+= the University of Chicago, the Bank of England | o nome tem of | O of quase sempre chama o the. Bank of America é uma das poucas que escapam. | She studies at {the University of Michigan}. | Ela estuda na Universidade de Michigan. | We saw {the Statue of Liberty}.
 = the New York Times, the FBI, Google | falo de jornais, órgãos e empresas | Jornal e órgão com the, empresa sem. | He writes for {the Daily News}. | Ele escreve para o Daily News. | She works for {Sony}.
 ? Por que the University of Michigan, mas Michigan State University? || Com of, university é a palavra que se define, e pede the. Sem of, o nome abre com Michigan, que já é próprio.
 ? Por que on Oak Street, e não in? || Para o americano a rua é uma linha, e as casas ficam pousadas nela. O britânico a vê como um espaço e diz in.
@@ -1462,12 +1462,12 @@ int 78E | primeiro nome no singular; a three-hour trip | t2 form w4 x1 x2
 ~why
 O inglês põe a descrição antes. Se um adjetivo faz isso, big store, um nome também pode: shoe store. O último nome é o que a coisa é, e o que vem antes diz de que tipo. Em português a ordem é a contrária, e um "de" explica a relação: loja de sapatos.
 
-Como o primeiro nome está trabalhando de adjetivo, ele se veste de adjetivo: sem plural. A loja vende muitos sapatos, e mesmo assim é a shoe store. Dez dólares, a ten-dollar bill.
+Como o primeiro nome está trabalhando de adjetivo, ele se veste de adjetivo: quase sempre sem plural. A loja vende muitos sapatos, e mesmo assim é a shoe store. Dez dólares, a ten-dollar bill.
 = a shoe store, a bank manager | digo de que tipo é uma coisa | Leia de trás para a frente: loja, de sapatos. | We need a {bus driver}. | Precisamos de um motorista de ônibus. | Where's the {ticket office}?
 = the hotel reception desk | empilho mais nomes | O último continua sendo a coisa. Cada um à esquerda afina a descrição. | I lost my {bike lock key}. | Perdi a chave da trava da bicicleta. | It's a {phone company logo}.
 = a wine glass, a glass of wine | separo o recipiente do conteúdo | Com of, está cheio. | I broke a {coffee cup}. | Quebrei uma xícara de café. | I had a {cup of coffee}.
 = a ten-minute walk, a six-year-old girl | uso um número dentro da descrição | Hífen, e nada de plural. | It's a {two-hour} drive. | São duas horas de carro. | He has a {five-dollar} bill.
-? Por que a shoes store está errado, se há muitos sapatos? || Shoe ali não conta sapatos, só diz o tipo. Adjetivo inglês nunca ganha -s: red cars, shoe stores.
+? Por que a shoes store está errado, se há muitos sapatos? || Shoe ali não conta sapatos, só diz o tipo. Adjetivo inglês nunca ganha -s: red cars, shoe stores. Poucas palavras escapam, e vale guardar três: sports car, clothes store, savings account.
 ? The movie lasted two hours, mas a two-hour movie: por quê? || Na primeira, hours é um nome contado pelo dois, e pede -s. Na segunda, two-hour virou um adjetivo só.
 ? Como sei se escrevo junto ou separado? || Não há regra segura. Os mais antigos e curtos costumam colar: bookstore, headache, notebook. Na dúvida, duas palavras.
 ! O último é a coisa. Os outros são o tipo, no singular.
