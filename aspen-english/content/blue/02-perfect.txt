@@ -277,11 +277,11 @@ Same in both. Americans often answer "How have you been?" with "I've been good",
 
 ~say
 {Have} you {been crying}? | Você andou chorando?
-I{'ve been thinking} about you. | Tenho pensado em você.
+I{'ve been thinking} about you. | Tenho pensado em você. == I've been thinking of you.
 Somebody{'s been sleeping} in my bed. | Alguém andou dormindo na minha cama.
-How long {have} you two {been seeing} each other? | Há quanto tempo vocês dois estão saindo?
-She{'s been trying} to call you since Tuesday. | Ela está tentando te ligar desde terça.
-Prices {have been rising} for a year, and wages {haven't been following} them. | Os preços vêm subindo há um ano, e os salários não os têm acompanhado.
+How long {have} you two {been seeing|been dating} each other? | Há quanto tempo vocês dois estão saindo? == How long have you {two|both} been {dating|going out|seeing each other}? == How long have you been {dating|going out|seeing each other}?
+She{'s been trying} to call you since Tuesday. | Ela está tentando te ligar desde terça. == She's been trying to {reach|phone} you since Tuesday.
+Prices {have been rising|have been going up} for a year, and wages {haven't been following} them. | Os preços vêm subindo há um ano, e os salários não os têm acompanhado. == Prices have been {rising|going up} for a year, and wages {haven't been keeping up|haven't kept up|haven't kept pace}. == Prices have been {rising|going up} for a year, and wages {haven't been keeping up|haven't kept up|haven't kept pace} with them.
 
 ~words
 shovel | verb | to move snow or earth with a tool | tirar neve com pá | I've been {shoveling} since five. | a shovel = pá
@@ -375,13 +375,13 @@ scene: Dev has been reading the town's budget all night. He has filled two noteb
 Continuous: the activity matters, finished or not. "Her clothes are covered in paint. She's been painting the ceiling." || Foco na atividade (terminou ou não, tanto faz).
 ? Where have you been? You smell like fish. __? :: Have you been fishing | Have you fished it | Do you have been fishing || A atividade explica o cheiro. || Have you been fishing?
 Simple: the result matters, it's complete. "The ceiling was white. Now it's blue. She's painted it." || Foco no resultado pronto.
-? The bike is OK now. I {have fixed|'ve fixed} it. (fix) || Resultado pronto. || I've fixed it.
+? The bike is OK now. I {have fixed|'ve fixed|~fixed} it. (fix) || Resultado pronto. || I've fixed it.
 With "how much", "how many" and "how many times", use the simple form. With "how long", use the continuous. || Quantos, quantas vezes: simples. Há quanto tempo: contínuo.
 ? I've been reading for two hours. I {have read|'ve read} fifty pages so far. (read) || Quantidade: simples. || I've read fifty pages.
 State verbs (know, like, believe, have) don't take the continuous: "I've known about it for years." || Verbos de estado: sempre simples.
 ? How long __ each other? :: have you known | have you been knowing | do you know || Know é estado. || have you known.
 Exceptions: "want" and "mean" can: "I've been meaning to call you." || "Faz tempo que quero te ligar": I've been meaning to.
-? [Diga em inglês] Faz tempo que eu quero te perguntar uma coisa. => I've been meaning to ask you something. | I've been wanting to ask you something. | I've been wanting to ask you something for a long time. | I've been meaning to ask you something for a long time. | I've been meaning to ask you something for a while. || Mean ou want + continuous. || I've been meaning to ask you something.
+? [Diga em inglês] Faz tempo que eu quero te perguntar uma coisa. => I've been meaning to ask you something. | I've been wanting to ask you something. | I've been wanting to ask you something for a long time. | I've been {meaning|wanting} to ask you something for {a long time|a while|ages}. | I've wanted to ask you something for {a long time|a while|ages}. | There's something I've been {meaning|wanting} to ask you. || Mean ou want + continuous. || I've been meaning to ask you something.
 
 ~form
 focus | tense | example
@@ -399,12 +399,12 @@ I've read your book for a week and I'm not finished. => I've been reading your b
 Same in both. "So far" (until now) is a favorite American signal for the simple form: "So far I've met three of your cousins."
 
 ~say
-I{'ve been looking} for you everywhere. | Procurei você por toda parte.
-How many times {have} I {told} you? | Quantas vezes eu já te disse?
-You{'ve been eating} my cookies. You{'ve eaten} six. | Você andou comendo meus biscoitos. Comeu seis.
-I{'ve been meaning} to thank you. | Faz tempo que quero te agradecer.
-They{'ve been digging} for a month and {haven't found} anything but a spoon. | Eles estão cavando há um mês e só encontraram uma colher.
-The fund {has been buying} land here since May, and it{'s} already {bought} half the valley. | O fundo vem comprando terras aqui desde maio e já comprou metade do vale.
+I{'ve been looking|~'ve looked|~looked} for you everywhere. | Procurei você por toda parte.
+How many times {have} I {told} you? | Quantas vezes eu já te disse? == How many times did I tell you?
+You{'ve been eating} my cookies. You{'ve eaten|~ate} six. | Você andou comendo meus biscoitos. Comeu seis.
+I{'ve been meaning|'ve been wanting|~'ve wanted} to thank you. | Faz tempo que quero te agradecer. == I've {been meaning|been wanting|wanted} to thank you for {a long time|a while|ages}.
+They{'ve been digging} for a month and {haven't found} anything but a spoon. | Eles estão cavando há um mês e só encontraram uma colher. == They've been digging for a month and {have|they've} only found {a|one} spoon. == They've been digging for a month and {have|they've} found {only|nothing but} a spoon.
+The fund {has been buying} land here since May, and it{'s} already {bought} half the valley. | O fundo vem comprando terras aqui desde maio e já comprou metade do vale. == The fund has been buying land here since May and has already bought {half the|half of the} valley. == The fund has been buying land here since May, and it's already bought half of the valley.
 
 ~words
 so far | phrase | until now | até agora | {So far}, nobody has complained. | so far, so good = até aqui, tudo bem
@@ -462,7 +462,7 @@ What have you been learning this year? How much have you learned?
 What have you been meaning to do for months? Why haven't you done it?
 
 ~test
-? She's a writer. She {has written|'s written} nine novels. (write)
+? She's a writer. She {has written|'s written|~wrote} nine novels. (write)
 ? You're late! I __ here since eight. :: 've been standing | 've stood been | 'm standing
 ? [Diga em inglês] Há quanto tempo você tem este carro? => How long have you had this car?
 ? [Corrija] I've been breaking my glasses. How long have you been having yours? => I've broken my glasses. How long have you had yours? | I broke my glasses. How long have you had yours?
@@ -521,9 +521,9 @@ In negatives Americans prefer "in": "I haven't slept in two days." The British p
 ~say
 How long {have} you {been} standing there? | Há quanto tempo você está parado aí?
 I{'ve known} you too long to believe that. | Conheço você há tempo demais para acreditar nisso.
-We {haven't had} hot water since Friday. | Estamos sem água quente desde sexta.
+We {haven't had} hot water since Friday. | Estamos sem água quente desde sexta. == We haven't had any hot water since Friday. == We've been without hot water since Friday. == We've had no hot water since Friday.
 She{'s been} a doctor longer than I{'ve been} alive. | Ela é médica há mais tempo do que eu tenho de vida.
-I{'ve} always {been} bad at goodbyes. | Sempre fui ruim em despedidas.
+I{'ve} always {been} bad at goodbyes. | Sempre fui ruim em despedidas. == I was always bad at goodbyes. == I've never been good at goodbyes. == I've always been bad at saying goodbye.
 He{'s had} the same bank, the same coat and the same doubts for forty years. | Ele tem o mesmo banco, o mesmo casaco e as mesmas dúvidas há quarenta anos.
 
 ~words
@@ -622,7 +622,7 @@ You can leave out "for" (not usually in negatives): "I've been here six months."
 "When did it start?" (past) and "How long has it been snowing?" (present perfect). || Quando: passado simples. Há quanto tempo: present perfect.
 ? When {did} you last {see} him? (see) || When + passado simples. || When did you last see him?
 "It's been two years since I saw her" = "I haven't seen her for two years." || Faz dois anos que não a vejo: It's been two years since I saw her.
-? [Diga em inglês] Faz muito tempo que não vamos ao cinema. => It's been a long time since we went to the movies. | It's been a long time since we've been to the movies. | We haven't been to the movies in a long time. | We haven't been to the movies for a long time. | It's been a long time since we last went to the movies. | We haven't gone to the movies in a long time. || It's been... since + passado. || It's been a long time since we went to the movies.
+? [Diga em inglês] Faz muito tempo que não vamos ao cinema. => It's been {a long time|a while|ages} since we {went|last went|'ve been|'ve gone} to the movies. | We haven't {been|gone} to the movies {in|for} {a long time|a while|ages}. || It's been... since + passado. || It's been a long time since we went to the movies.
 
 ~form
 question | tense | example
@@ -640,11 +640,11 @@ It's two years that I don't see him. => It's been two years since I saw him. | I
 
 ~say
 It{'s been} too long. | Faz tempo demais.
-How long {has it been} since you {slept}? | Há quanto tempo você não dorme?
-I{'ve loved} you {since} the day you broke my nose. | Eu te amo desde o dia em que você quebrou meu nariz.
-When {did} you last {laugh} until you cried? | Quando foi a última vez que você riu até chorar?
+How long {has it been} since you {slept|last slept}? | Há quanto tempo você não dorme? == When did you last sleep? == When was the last time you slept? == How long have you gone without {sleep|sleeping}?
+I{'ve loved} you {since|ever since} the day you broke my nose. | Eu te amo desde o dia em que você quebrou meu nariz.
+When {did} you last {laugh} until you cried? | Quando foi a última vez que você riu até chorar? == When did you last laugh till you cried? == When was the last time you laughed {until|till} you cried?
 Nobody {has opened} this door {since} the war. | Ninguém abre esta porta desde a guerra.
-It{'s been} ten years {since} the bank {failed}, and they {haven't} paid us back yet. | Faz dez anos que o banco quebrou, e ainda não nos devolveram o dinheiro.
+It{'s been} ten years {since} the bank {failed|collapsed|went under|went bankrupt}, and they {haven't} paid us back yet. | Faz dez anos que o banco quebrou, e ainda não nos devolveram o dinheiro. == It's been ten years since the bank {failed|collapsed|went under|went bankrupt}, and they {still haven't paid us back|haven't given us our money back yet|still haven't given us our money back|haven't returned our money yet|still haven't returned our money|haven't returned the money yet|still haven't returned the money}. == The bank {failed|collapsed|went under|went bankrupt} ten years ago, and they {haven't paid us back yet|still haven't paid us back|still haven't given us our money back|still haven't returned our money|still haven't returned the money}.
 
 ~words
 length | noun | how long something is | duração, comprimento | The {length} of the film is a problem. | long (adjective); pronuncie o G: "lengkth"
@@ -704,7 +704,7 @@ When did you last change your mind about something important?
 ~test
 ? {How long} have you been waiting? (duration, two words)
 ? It's been a month __ I heard from him. :: since | for | that
-? [Diga em inglês] Quando você o conheceu? => When did you meet him?
+? [Diga em inglês] Quando você o conheceu? => When did you meet him? | When did you first meet him?
 ? [Corrija] When have you started to learn? I study since three months. => When did you start to learn? I've been studying for three months. | When did you start learning? I've been studying for three months.
 open: Tell the story of two people who have been apart for a long time: when it began, how long it has lasted, what neither of them has done since, and what happens today.
 
@@ -742,7 +742,7 @@ Finished time (yesterday, in 2010, last week): simple past. Never "I have seen h
 Time until now (today, this week, ever, never, so far): present perfect. || Período ainda aberto: hoje, este ano, na vida: present perfect.
 ? {Have} you ever {eaten} octopus? (eat) || Na vida até agora. || Have you ever eaten...?
 "This is the first time I've done it." "It's the best coffee I've ever had." || É a primeira vez que faço: the first time I've done. Nunca "I do".
-? [Diga em inglês] É a primeira vez que eu dirijo na neve. => This is the first time I've driven in the snow. | It's the first time I've driven in the snow. | This is the first time I've driven in snow. | It's the first time I've driven in snow. || First time + present perfect. || This is the first time I've driven in the snow.
+? [Diga em inglês] É a primeira vez que eu dirijo na neve. => {This is|It's} the first time I've {driven|ever driven} in {the snow|snow}. | {This is|It's} my first time driving in {the snow|snow}. | I'm driving in {the snow|snow} for the first time. || First time + present perfect. || This is the first time I've driven in the snow.
 Somebody alive: "She has written ten books." Dead: "She wrote ten books." || Se a pessoa está viva, a conta continua aberta.
 ? My grandmother, who is ninety, {has never left|'s never left} her village. (never / leave) || Está viva: conta aberta. || has never left.
 "This morning" is open before noon and closed after. || This morning às 10h: aberto. Às 16h: fechado.
@@ -764,12 +764,12 @@ Did you ever been in love? => Have you ever been in love? | Were you ever in lov
 Americans also say "Did you ever...?" in conversation: "Did you ever eat octopus?" In a test, prefer "Have you ever...?"
 
 ~say
-{Have} you ever {told} a secret by mistake? | Você já contou um segredo sem querer?
-I{'ve never been} so happy to be wrong. | Nunca fiquei tão feliz por estar errado.
-We {met} in March, and we{'ve argued} every day since. | Nos conhecemos em março e discutimos todos os dias desde então.
-It{'s} the worst movie I{'ve ever seen}, and I{'ve seen} it twice. | É o pior filme que já vi, e já vi duas vezes.
-She {didn't call} yesterday, and she {hasn't called} today. | Ela não ligou ontem e ainda não ligou hoje.
-The market {fell} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano.
+{Have} you ever {told} a secret by mistake? | Você já contou um segredo sem querer? == {Have you ever told|Did you ever tell} a secret {by mistake|by accident|accidentally|unintentionally|without meaning to}? == Have you ever accidentally {told|let out|revealed} a secret?
+I{'ve never been} so happy to be wrong. | Nunca fiquei tão feliz por estar errado. == I've never been {this|so} {happy|glad} to be wrong. == I was never {this|so} {happy|glad} to be wrong.
+We {met} in March, and we{'ve argued|'ve fought|~'ve been arguing} every day since. | Nos conhecemos em março e discutimos todos os dias desde então. == We met in March, {and we've|and have} {argued|fought|been arguing|been fighting} every day {since|since then|ever since}. == We met in March, and we've had an argument every day {since|since then}.
+It{'s} the worst movie I{'ve ever seen}, and I{'ve seen|~saw} it twice. | É o pior filme que já vi, e já vi duas vezes.
+She {didn't call} yesterday, and she {hasn't called} today. | Ela não ligou ontem e ainda não ligou hoje. == She didn't call yesterday, and she hasn't called {yet today|today yet}. == She didn't call yesterday, and she still hasn't called today.
+The market {fell|dropped|went down} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano. == The market {fell|dropped|went down} five percent last week, but it's already gained seven this year. == The market {fell|dropped|went down} five percent last week, but {it's gained seven|it's already gained seven} percent {so far this year|this year}.
 
 ~words
 archive | noun | a place where old documents are kept | arquivo | The {archive} is under the church. | CH com som de K; archivist = arquivista
@@ -827,7 +827,7 @@ What have you done today that you've never done before? If nothing, what could i
 
 ~test
 ? This is the best soup I __. :: 've ever tasted | ever tasted have | taste ever
-? I {saw} her on Friday, but I {haven't seen|have not seen} her this week. (see, not / see)
+? I {saw} her on Friday, but I {haven't seen|have not seen|~didn't see} her this week. (see, not / see)
 ? [Diga em inglês] Você já esteve no Canadá? => Have you ever been to Canada? | Have you been to Canada?
 ? [Corrija] It's the second time you ask me this. I have answered it yesterday. => It's the second time you've asked me this. I answered it yesterday. | This is the second time you've asked me this. I answered it yesterday.
 open: Two people on a long bus ride play "Have you ever...?" Write or tell the conversation, until one answer changes everything.
@@ -864,7 +864,7 @@ The story starts in the simple past; the past perfect goes back. "Karen was gone
 Compare: "When I arrived, Dev left" (I arrived, then he left). "When I arrived, Dev had left" (he wasn't there). || Saiu quando cheguei / já tinha saído quando cheguei.
 ? "Was Dev at the party when you got there?" "No, he {had gone|'d gone|had already gone|had left} home." (go) || Ele já não estava. || he had gone home.
 It is the past of the present perfect: "I'm not hungry. I've eaten." In the past: "I wasn't hungry. I'd eaten." || Have eaten vira had eaten quando a cena vai para o passado.
-? [Diga em inglês] Eu não estava com fome porque já tinha almoçado. => I wasn't hungry because I had already eaten lunch. | I wasn't hungry because I'd already had lunch. | I wasn't hungry because I had already had lunch. | I wasn't hungry because I'd already eaten lunch. | I wasn't hungry because I'd already eaten. || Antes daquele momento: had. || because I'd already had lunch.
+? [Diga em inglês] Eu não estava com fome porque já tinha almoçado. => I wasn't hungry because I'd already {had lunch|eaten lunch|eaten}. | I wasn't hungry because I'd {had lunch|eaten} already. | I wasn't hungry because I already {had|ate} lunch. || Antes daquele momento: had. || because I'd already had lunch.
 If the order is clear (after, before), the simple past is fine: "After she left, I cried." || Se a ordem está clara, o passado simples basta.
 ? After the guests {left|had left}, we washed the dishes. (leave) || As duas formas servem aqui. || left / had left.
 
@@ -884,11 +884,11 @@ In speech Americans often use the simple past when the order is clear: "I alread
 
 ~say
 I knew I{'d seen} that face before. | Eu sabia que já tinha visto aquele rosto.
-By the time he {apologized}, she{'d learned} to dance without him. | Quando ele pediu desculpas, ela já tinha aprendido a dançar sem ele.
-We {found} the house, but the party {had ended} in 1998. | Encontramos a casa, mas a festa tinha acabado em 1998.
-He{'d never cooked} before, and it {showed}. | Ele nunca tinha cozinhado, e dava para perceber.
-Nobody {told} me you{'d gotten} married! | Ninguém me contou que você tinha se casado!
-When the news {came} out, the directors {had} already {sold} their shares. | Quando a notícia saiu, os diretores já tinham vendido as ações deles.
+By the time he {apologized}, she{'d learned|'d already learned} to dance without him. | Quando ele pediu desculpas, ela já tinha aprendido a dançar sem ele. == {When|By the time} he {apologized|said he was sorry|said sorry}, she'd already learned {to dance|how to dance} without him.
+We {found} the house, but the party {had ended|had finished|~ended} in 1998. | Encontramos a casa, mas a festa tinha acabado em 1998.
+He{'d never cooked} before, and it {showed}. | Ele nunca tinha cozinhado, e dava para perceber. == He'd never {cooked before|cooked}, and {it showed|you could tell|it was obvious|you could see it}.
+Nobody {told} me you{'d gotten|~got} married! | Ninguém me contou que você tinha se casado!
+When the news {came} out, the directors {had} already {sold} their shares. | Quando a notícia saiu, os diretores já tinham vendido as ações deles. == {When|By the time} the news {came out|broke}, the directors had already sold their {shares|stock|stocks}.
 
 ~words
 by the time | phrase | when, at the latest (something has already happened) | quando finalmente | {By the time} we arrived, it was over. | seguido de sujeito + verbo
@@ -949,8 +949,8 @@ What had you already learned by the age of fifteen that nobody had taught you?
 ~test
 ? I was sad when I sold my car. I __ it for a long time. :: 'd had | 've had | have
 ? The clerk said nobody {had opened|'d opened} the box for years. (open)
-? [Diga em inglês] Quando chegamos, a loja já tinha fechado. => When we got there, the store had already closed. | When we arrived, the store had already closed. | By the time we got there, the store had already closed.
-? [Corrija] She was angry because I have forgotten her birthday, and she already ate the cake. => She was angry because I had forgotten her birthday, and she had already eaten the cake. | She was angry because I'd forgotten her birthday, and she'd already eaten the cake.
+? [Diga em inglês] Quando chegamos, a loja já tinha fechado. => {When|By the time} we {got there|arrived}, the {store|shop} had {already closed|closed already}. | {When|By the time} we {got there|arrived}, the {store|shop} was already closed.
+? [Corrija] She was angry because I have forgotten her birthday, and she already ate the cake. => She was angry because I {had forgotten|~forgot} her birthday, and she had already eaten the cake.
 open: A detective enters an empty room: a warm cup, an open window, one shoe. Say what had happened, step by step, before anyone arrived.
 
 ~covers
@@ -1003,12 +1003,12 @@ We had been having the dog for a year. => We had had the dog for a year. | We'd 
 Same in both. In fast American speech "had been" almost disappears: "I'd been" sounds like "I bin". Listen for the D.
 
 ~say
-I{'d been dreaming} about this for months, and it lasted a minute. | Eu vinha sonhando com isso havia meses, e durou um minuto.
-How long {had} you {been hiding} there? | Fazia quanto tempo que você estava escondido ali?
-She {quit} the day they promoted her. She{'d been planning} it for years. | Ela pediu demissão no dia em que a promoveram. Vinha planejando isso havia anos.
-He {hadn't been listening}, so he {said} yes. | Ele não estava escutando, então disse sim.
-They{'d been arguing} about the map when they {drove} into the lake. | Eles vinham discutindo sobre o mapa quando entraram no lago.
-The company {had been losing} money for years before anyone {asked} to see the books. | A empresa vinha perdendo dinheiro havia anos quando alguém pediu para ver as contas.
+I{'d been dreaming} about this for months, and it lasted a minute. | Eu vinha sonhando com isso havia meses, e durou um minuto. == I'd been dreaming {about|of} this for months, and it lasted {a|one} minute.
+How long {had} you {been hiding|~been hidden} there? | Fazia quanto tempo que você estava escondido ali?
+She {quit|resigned} the day they promoted her. She{'d been planning} it for years. | Ela pediu demissão no dia em que a promoveram. Vinha planejando isso havia anos. == She {quit|resigned|quit her job} {the day|on the day} {they promoted her|she was promoted|she got promoted}. She'd been planning {it|this|that} for years.
+He {hadn't been listening|~wasn't listening}, so he {said} yes. | Ele não estava escutando, então disse sim.
+They{'d been arguing|~were arguing} about the map when they {drove} into the lake. | Eles vinham discutindo sobre o mapa quando entraram com o carro no lago.
+The company {had been losing} money for years before anyone {asked} to see the books. | A empresa vinha perdendo dinheiro havia anos quando alguém pediu para ver as contas. == The company had been losing money for years {when|before} {someone|anyone} {asked|finally asked} to see the {books|accounts}.
 
 ~words
 diary | noun | a book where you write about your days | diário | She'd been keeping a {diary}. | keep a diary; journal é comum nos EUA
@@ -1105,7 +1105,7 @@ No continuous for possession: "I have a headache", not "I'm having". || Posse nu
 In phrases "have" is an action: have breakfast, have a party, have a good time, have an argument, have a baby. Here -ing is fine. || Expressões: tomar café, dar uma festa, divertir-se, discutir. Aqui o -ing é normal.
 ? Shh! They {are having|'re having} an argument. (have) || Ação em curso. || They're having an argument.
 Past: "I had", "I didn't have", "Did you have?" Never "I had got" for possession. || Passado: só had. Pergunta com did.
-? [Diga em inglês] Vocês se divertiram ontem à noite? => Did you have a good time last night? | Did you have fun last night? | Did you guys have fun last night? | Did you guys have a good time last night? || Have a good time ou have fun. || Did you have a good time last night?
+? [Diga em inglês] Vocês se divertiram ontem à noite? => Did you have {a good time|fun|a great time} last night? | Did you {guys|all} have {a good time|fun|a great time} last night? | Did you enjoy yourselves last night? || Have a good time ou have fun. || Did you have a good time last night?
 
 ~form
 meaning | present | past
@@ -1122,12 +1122,12 @@ She's having a cold and a fever. => She has a cold and a fever. | She's got a co
 "Have you got...?" is very British. Americans say "Do you have...?", but they love "I've got to go" and "I've got it!"
 
 ~say
-{Do} you {have} a minute? | Você tem um minuto?
-We{'re having} a baby! | Vamos ter um bebê!
-I {had} a dream about you, and you {had} a tail. | Sonhei com você, e você tinha um rabo.
-{Have} a seat. {Have} a cookie. {Have} some respect. | Sente-se. Pegue um biscoito. Tenha respeito.
-I{'ve got} good news and bad news. | Tenho uma notícia boa e uma ruim.
-A company can {have} huge profits and still {not have} any cash. | Uma empresa pode ter lucros enormes e ainda assim não ter dinheiro em caixa.
+{Do} you {have} a minute? | Você tem um minuto? == Have you got a minute? == Got a minute?
+We{'re having} a baby! | Vamos ter um bebê! == We're going to have a baby!
+I {had} a dream about you, and you {had} a tail. | Sonhei com você, e você tinha um rabo. == I {dreamed|dreamt} {about|of} you, and you had a tail.
+{Have|~Take} a seat. {Have|~Take} a cookie. {Have|~Show} some respect. | Sente-se. Pegue um biscoito. Tenha respeito. == {Sit down|Take a seat|Have a seat}. {Take|Have|Grab} a cookie. {Have|Show} {some respect|respect}.
+I{'ve got|have} good news and bad news. | Tenho uma notícia boa e uma ruim. == I {have|'ve got} {some good|good} news and {some bad|bad} news.
+A company can {have} huge profits and still {not have} any cash. | Uma empresa pode ter lucros enormes e ainda assim não ter dinheiro em caixa. == A company can have {huge|enormous} profits and still {not have any cash|not have cash|have no cash}.
 
 ~words
 blackboard | noun | a board for writing with chalk | lousa | She has a {blackboard} in the basement. | chalk = giz; whiteboard
@@ -1189,7 +1189,7 @@ Describe a day when you had no money, no plan and a great time.
 ? We can't talk now. We __ lunch. :: 're having | have | 're have
 ? {Did} they {have} a car when they lived in the city? (have)
 ? [Diga em inglês] Não tenho a menor ideia. => I have no idea. | I don't have a clue. | I have no clue. | I don't have any idea. | I don't have the slightest idea. | I haven't the slightest idea.
-? [Corrija] Yesterday I hadn't money and we made a discussion about it. => Yesterday I didn't have money and we had an argument about it. | Yesterday I didn't have any money and we had an argument about it.
+? [Corrija] Yesterday I hadn't money and we made a discussion about it. => Yesterday I didn't have {money|any money} and we had {an argument|a discussion} about it.
 open: A family has one hour to leave the house and one suitcase. Say what they have, what they take and what conversation they're having while they pack.
 
 ~covers
@@ -1224,7 +1224,7 @@ Negative and question use did: "I didn't use to like coffee." "Did you use to pl
 Not for one action or a number of times: "I went to Lima three times", not "used to go". || Uma vez ou número exato: passado simples.
 ? We {lived} in Peru for ten years. (live, exact period) || Período fechado e contado: passado simples. || We lived in Peru for ten years.
 No present form: for habits now, "I usually go". Never "I use to go". || Costumo hoje: I usually.
-? [Diga em inglês] Eu costumo acordar cedo, mas costumava dormir até o meio-dia. => I usually wake up early, but I used to sleep until noon. | I usually get up early, but I used to sleep until noon. | I usually wake up early, but I used to sleep till noon. || Hoje: usually. Antes: used to. || I usually..., but I used to...
+? [Diga em inglês] Eu costumo acordar cedo, mas costumava dormir até o meio-dia. => I {usually|normally} {wake up|get up} early, but I used to sleep {until|till} {noon|midday}. || Hoje: usually. Antes: used to. || I usually..., but I used to...
 "Would" also works for repeated past actions (not states): "Every summer we would swim here." || Would para ações repetidas em lembranças, nunca para estados.
 ? Which one is wrong? :: I would be fat as a child. | I used to be fat as a child. | Every night he would tell us a story. || Be é estado. || Would não serve para estados.
 
@@ -1244,12 +1244,12 @@ Last year I used to go to Peru twice. => Last year I went to Peru twice. :: Núm
 Same in both. The D and the T merge: "used to" sounds like "yoosta". Even natives write "I use to" by mistake.
 
 ~say
-I {used to} be afraid of the dark. Now I'm afraid of the electric bill. | Eu tinha medo do escuro. Agora tenho medo da conta de luz.
-There {used to} be a river here. | Antigamente havia um rio aqui.
-We {used to} be friends. | Nós éramos amigos.
-He {didn't use to} say please. | Ele não costumava dizer por favor.
-My father {would} sing while he shaved, and the neighbors {would} answer. | Meu pai cantava enquanto fazia a barba, e os vizinhos respondiam.
-People {used to} trust banks more than mattresses. Then came 1929. | As pessoas confiavam mais nos bancos do que nos colchões. Aí veio 1929.
+I {used to} be afraid of the dark. Now I'm afraid of the electric bill. | Eu tinha medo do escuro. Agora tenho medo da conta de luz. == I {used to be|was} {afraid|scared} of the dark. Now I'm {afraid|scared} of the {electric|electricity|power|light} bill.
+There {used to} be a river here. | Antigamente havia um rio aqui. == There was {once a river here|a river here once|a river here before|a river here}.
+We {used to} be friends. | Nós éramos amigos. == We were friends.
+He {didn't use to|never used to} say please. | Ele não costumava dizer por favor.
+My father {would|used to} sing while he shaved, and the neighbors {would|used to} answer. | Meu pai cantava enquanto fazia a barba, e os vizinhos respondiam. == My father {sang|would sing|used to sing} {while he shaved|while shaving|while he was shaving}, and the neighbors {answered|would answer|used to answer}.
+People {used to} trust banks more than mattresses. Then came 1929. | As pessoas confiavam mais nos bancos do que nos colchões. Aí veio 1929. == People {used to trust|trusted} banks more than mattresses. Then {came 1929|1929 came}.
 
 ~words
 factory | noun | a building where things are made | fábrica | That {factory} used to make shoes. | falso amigo: fabric = tecido
@@ -1307,7 +1307,7 @@ Compare your grandparents' lives with yours. What did they use to do that you ne
 
 ~test
 ? I __ like olives, but now I love them. :: didn't use to | don't used to | wasn't used to
-? There {used to be} a school on this corner, but they knocked it down. (be)
+? There {used to be|~was} a school on this corner, but they knocked it down. (be)
 ? [Diga em inglês] Onde você morava antes de vir para cá? => Where did you live before you came here? | Where did you use to live before you came here? | Where did you live before coming here? | Where were you living before you came here? | Where did you live before you moved here? | Where did you live before moving here?
 ? [Corrija] When I was a kid I use to play here, and I would have a red bike. => When I was a kid I used to play here, and I had a red bike. | When I was a kid I used to play here, and I used to have a red bike.
 open: A house that used to be full is empty now. Walk through its rooms: who used to sleep here, what would happen on Sundays, what the walls used to hear.

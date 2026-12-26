@@ -157,7 +157,7 @@ Same in both. "Once" is a natural American alternative to "as soon as": "Once I 
 I'll be happy {when|once} this {is} over. | Vou ficar feliz quando isso acabar.
 {When} I was your age, we {walked}. | Quando eu tinha a sua idade, a gente andava a pé.
 Call me {as soon as} you {know|find out}. | Me ligue assim que souber.
-Don't open your eyes {until} I {say} so. | Não abra os olhos até eu mandar.
+Don't open your eyes {until|till} I {say} so. | Não abra os olhos até eu mandar.
 {When} the music {stops}, somebody {won't have|will be without} a chair. | Quando a música parar, alguém vai ficar sem cadeira.
 {When} rates {fall|drop|go down}, companies {will borrow} more, and {when} they {rise|go up}, somebody {will pay|will have to pay}. | Quando os juros caírem, as empresas vão tomar mais empréstimos, e quando subirem, alguém vai pagar.
 
@@ -374,7 +374,7 @@ No "would" in the "if" part: "If I would have" is a common mistake. || Would só
 situation | if part | result
 possible | If I {have} time, | I{'ll} help.
 unreal now | If I {had} time, | I{'d} help.
-advice | If I {were} you, | I{'d} go.
+advice | If I {were|~was} you, | I{'d} go.
 
 ~watch
 If I would be rich, I would travel. => If I were rich, I would travel. | If I was rich, I would travel. | If I were rich, I'd travel. :: Sem would depois de if.

@@ -37,7 +37,7 @@ If I was a bird, I will fly to you. => If I were a bird, I would fly to you. | I
 "If I would've known" is what you'll hear in every American kitchen, and what you must never write in an American exam. "If I was you" sits next to it, eating pie.
 
 ~say
-{If} I {were} the sea, I{'d be} tired of poets. | Se eu fosse o mar, estaria cansado dos poetas.
+{If} I {were|~was} the sea, I{'d be} tired of poets. | Se eu fosse o mar, estaria cansado dos poetas.
 {If} you {press} that button, a man {comes} out and {shouts}. | Se você aperta aquele botão, sai um homem e grita.
 {If} they {had looked} up, they {would have seen} the piano. | Se tivessem olhado para cima, teriam visto o piano.
 What {would} you {do} {if} your shadow {left} you? | O que você faria se a sua sombra te deixasse?
@@ -119,7 +119,7 @@ O inglês usa o passado para marcar distância, e a distância pode ser de tempo
 Com esse passo na cabeça, os três mundos se montam sozinhos. Real: if it rains, we'll get wet. Irreal agora: if it rained, we'd get wet. Irreal ontem: if it had rained, we'd have gotten wet. O português faz o mesmo com "se chovesse, a gente se molharia". O would mora só na segunda metade, a do resultado.
 = if it rains, the roof leaks | vale sempre que acontece | Presente nas duas metades. When diria quase o mesmo. | If you {mix} blue and yellow, you {get} green. | Se você mistura azul e amarelo, dá verde. | If I {eat} late, I {sleep} badly.
 = if it rains, we'll get wet | é possível, e falo do futuro | Presente depois de if. Na outra metade, will, can, might, should ou uma ordem. | If you {see} her, {tell} her. | Se você a vir, avise. | If it {snows}, we {might stay}.
-= if I were you, if I had time | imagino um presente diferente do que é | Passado depois de if, would no resultado. | If I {had} a key, I{'d open} it. | Se eu tivesse uma chave, abriria. | If he {were} here, he{'d help}.
+= if I were you, if I had time | imagino um presente diferente do que é | Passado depois de if, would no resultado. | If I {had} a key, I{'d open} it. | Se eu tivesse uma chave, abriria. | If he {were|~was} here, he{'d help}.
 = if I had known, I would have come | imagino outro passado | Had + particípio depois de if, would have + particípio no resultado. | If you{'d called}, I{'d have come}. | Se você tivesse ligado, eu teria vindo. | If it {hadn't rained}, we {would have won}.
 = we could go, it might work | o resultado é só uma possibilidade | Could: haveria como. Might: talvez. | If I had a car, we {could go}. | Se eu tivesse um carro, a gente poderia ir. | If you'd asked, she {might have said} yes.
 ? Por que o passado, se falo de agora? || Ele marca distância da realidade. "Se eu tivesse tempo" também usa uma forma de passado, e fala de hoje.
@@ -151,7 +151,7 @@ Use -ing for what would be going on right now. || Would be + -ing: o que estaria
 ~form
 with if | without if
 if I {had} known | {had} I known
-if it {were} true | {were} it true
+if it {were|~was} true | {were} it true
 if you {should} need me | {should} you need me
 if it hadn't been {for} you | {but} for you
 if you {hadn't} helped | {without} your help
@@ -246,7 +246,7 @@ As duas metades de um condicional não precisam morar no mesmo tempo. A causa po
 O if também pode sumir. Num texto formal, o auxiliar pula para a frente e avisa sozinho que é uma hipótese: had I known. Outras vezes a condição inteira se esconde numa palavra, como without ou otherwise, e o would que sobrou denuncia que havia um if.
 draw: A causa ficou em ontem, e o efeito chega até agora :: now ; dot -4 if I had slept ; link -4 0 I'd be fine now
 = if I had slept, I'd be fine now | a causa passou, e o efeito é de agora | Had + particípio de um lado, would + verbo do outro. | If she {hadn't called}, I{'d} still {be} asleep. | Se ela não tivesse ligado, eu ainda estaria dormindo. | If I{'d studied}, I{'d know}.
-= if I were brave, I would have told her | algo que vale sempre teve efeito no passado | Passado de um lado, would have + particípio do outro. | If he {spoke} French, he {would have understood}. | Se ele falasse francês, teria entendido. | If I {weren't} shy, I{'d have asked}.
+= if I were brave, I would have told her | algo que vale sempre teve efeito no passado | Passado de um lado, would have + particípio do outro. | If he {spoke} French, he {would have understood}. | Se ele falasse francês, teria entendido. | If I {weren't|~wasn't} shy, I{'d have asked}.
 = had I known, were it true, should you need me | tiro o if num texto formal | Só had, were e should trocam de lugar com o sujeito. | {Had I known}, I would have come. | Se eu soubesse, teria vindo. | {Should you need} help, call us.
 = without you, but for the rain, otherwise | escondo a condição | Without e but for seguram um nome. Otherwise diz "se não fosse assim". | {Without} your help, I would have failed. | Sem a sua ajuda, eu não teria conseguido. | I ran; {otherwise}, I'd have missed it.
 = if it weren't raining, we'd be skiing | a ação estaria em curso | O -ing entra aqui como em qualquer outra frase. | If you {weren't driving}, I{'d be sleeping}. | Se você não estivesse dirigindo, eu estaria dormindo. | We{'d be eating} by now.
@@ -297,10 +297,10 @@ I wish you have a good trip. => I hope you have a good trip. | I wish you a good
 ~say
 She looked at the cake {as if} it {had insulted} her. | Ela olhou para o bolo como se ele a tivesse insultado.
 I {wish} my dog {could read}. He'd love this. | Queria que o meu cachorro soubesse ler. Ele ia adorar isto.
-He ran {as though} the ground {were} hot. | Ele corria como se o chão estivesse quente.
+He ran {as though} the ground {were|~was} hot. | Ele corria como se o chão estivesse quente.
 {If only} I {hadn't said} yes. {If only} I {had said} it louder. | Quem dera eu não tivesse dito sim. Quem dera eu tivesse dito mais alto.
 I {wish} it {would snow} on the wedding, and only on the wedding. | Queria que nevasse no casamento, e só no casamento.
-People spend {as if} the money {were} somebody else's, and often it is. | As pessoas gastam como se o dinheiro fosse dos outros, e muitas vezes é.
+People spend {as if} the money {were|~was} somebody else's, and often it is. | As pessoas gastam como se o dinheiro fosse dos outros, e muitas vezes é.
 
 ~words
 smug | adjective | too pleased with yourself | presunçoso, cheio de si | He gave a {smug} smile. | smugly
@@ -375,7 +375,7 @@ azar G-1 | revisão das formas verbais, só com exercícios | pdf
 Wish é o verbo do contrário. Quem diz I wish I knew está contando que não sabe. Por isso a oração que vem depois se afasta da realidade com o mesmo passo dos condicionais: o presente vira passado, e o passado vira had done. O português faz igual em "queria que você estivesse aqui", com uma forma de passado para falar de hoje.
 
 As if joga o mesmo jogo na comparação. He talks as if he owned the place: fala como dono, e não é. Se aquilo pode ser verdade, não há distância a marcar, e fica o presente: It looks as if it's going to snow.
-= I wish I knew, I wish I were taller | queria que o presente fosse outro | Wish + passado. Were para todas as pessoas. | I wish it {were} summer. | Queria que fosse verão. | I wish I {had} a dog.
+= I wish I knew, I wish I were taller | queria que o presente fosse outro | Wish + passado. Were para todas as pessoas. | I wish it {were|~was} summer. | Queria que fosse verão. | I wish I {had} a dog.
 = I wish I'd listened, I wish we hadn't sold it | lamento o que passou | Wish + had + particípio. | I wish you {had told} me. | Queria que você tivesse me contado. | I wish I {hadn't gone}.
 = I wish it would stop, I wish he would call | quero uma mudança que não depende de mim | Wish + would. Nunca I wish I would. | I wish he {would turn} it down. | Queria que ele abaixasse isso. | I wish it {would snow}.
 = he acts as if he were the king, as if nothing had happened | comparo com algo que não é verdade | Passado para agora, had + particípio para antes. | She looks {as if she'd seen} a ghost. | Ela está com cara de quem viu um fantasma. | He talks {as though he knew}.

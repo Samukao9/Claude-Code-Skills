@@ -65,7 +65,7 @@ Grace: We'd all rather be somewhere else, Tyler.
 ~read I'd rather not
 There was a clerk in our office who said "I'd rather not." He said it softly, to everything. Would he copy this page? He'd rather not. Would he join us for lunch? He'd rather not, thank you. At first we were angry, and then we were jealous, and then a strange thing happened: other people began to try it. "Could you work on Saturday?" "I'd rather not." The words were like a small door that had always been there. The boss called a meeting. "Would you rather have a job or not have one?" she asked. The clerk thought about it. "I'd rather have a window," he said. He got one. I don't know how. Some mornings, when the phone rings and I know who it is, I practice.
 ? How did the others react in the end? :: They started saying it too. | They fired him. | They ignored him.
-? What did the clerk get? => A window.
+? What did the clerk get? => A window. | He got a window.
 ? He'd rather {not} join us for lunch. (negative)
 
 ~sound
@@ -152,7 +152,7 @@ The British also ask "Shall we go?" Americans usually say "Should we go?", "Want
 {Be} yourself. | Seja você mesmo.
 {Let's not} tell anyone. | Não vamos contar a ninguém.
 {Take} a deep breath and {count} to ten. | Respire fundo e conte até dez.
-{Listen} first, {think} second, {speak} third. | Primeiro ouça, depois pense, por último fale.
+{Listen} first, {think} second, {speak|talk} third. | Primeiro ouça, depois pense, por último fale.
 {Buy} when others are afraid, they say. {Don't forget|~Remember} that you are one of the others. | Compre quando os outros têm medo, dizem. Não esqueça que você é um dos outros.
 
 ~words
