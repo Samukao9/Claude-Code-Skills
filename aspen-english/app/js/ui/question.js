@@ -1,7 +1,7 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
 import { h, icon, button, textbox, coarse, bring, take } from './dom.js';
 import { en, mixed, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
-import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf, ownWords } from '../core/attempt.js';
+import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf, ownWords, fromOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
 import { cluesIn, tongueOf, partsOf, shownOption, NOTHING } from '../core/markup.js';
@@ -16,8 +16,8 @@ const whyOf = a => a.q.why ?? a.why;
 const whyNode = why => why && (typeof why === 'string' ? h('p', {}, mixed(why)) : h('div', { class: 'whybox' }, en(why.en, 'p'), h('p', { class: 'muted' }, mixed(why.pt))));
 
 /** How much of the answer is already in the expected sentence, from 0 to 1. */
-function shared(answer, target) {
-  const d = diffWords(answer, target);
+function shared(answer, target, from) {
+  const d = diffWords(answer, target, { from });
   return d.filter(x => x.op === 'same').length / Math.max(1, d.length);
 }
 
@@ -204,7 +204,7 @@ export function question(a, env, { practice = false } = {}) {
   }
 
   /** An answer goes to the notebook when it was a try at this very sentence. The app cannot tell whether it is wrong or only another way to say it, so that is up to Aspen or to the learner. */
-  const worthKeeping = () => miss && !practice && ownWords(q) && !a.settle && !a.ctx.audio && shared(miss.answer, miss.target) >= 0.5;
+  const worthKeeping = () => miss && !practice && ownWords(q) && !a.settle && !a.ctx.audio && shared(miss.answer, miss.target, fromOf(q)) >= 0.5;
   function keepMistake() {
     const why = miss.why ?? whyOf(a);
     env.miss({ mine: miss.answer, fix: miss.target, why: typeof why === 'string' ? why : why?.pt ?? '', tag: a.mem ?? a.id });
@@ -242,9 +242,9 @@ export function question(a, env, { practice = false } = {}) {
     const solution = solutionOf(q), last = at.last, own = typeof at.answer === 'string' ? at.answer : '';
     const over = at.status === 'revealed', nearest = q.k === 'full' && last?.target ? last.target : solution, why = whyOf(a);
     return [
-      over && q.k !== 'pick' && !a.ctx.table && fixList([['Seu texto', q.k === 'full' && own ? marked(own, nearest, 'a') : ''], ['Resposta', nearest]]),
+      over && q.k !== 'pick' && !a.ctx.table && fixList([['Seu texto', q.k === 'full' && own ? marked(own, nearest, 'a', fromOf(q)) : ''], ['Resposta', nearest]]),
       a.ctx.table && over && h('p', {}, 'A resposta de cada lacuna está embaixo dela.'),
-      q.k === 'full' && nearest !== solution && fixList([['Também se diz', solution]]),
+      q.k === 'full' && (nearest !== solution || last?.alike) && fixList([['Também se diz', solution]]),
       a.ctx.item && h('p', {}, en(a.ctx.item.en, 'strong'), mixed(`: ${a.ctx.item.pt}${/[.?!]\*?$/.test(a.ctx.item.pt) ? '' : '.'}`)),
       whyNode(why),
       a.say && !noVoice() && h('div', { class: 'row' }, hear(a.say, { label: 'Ouvir a frase' })),
@@ -277,18 +277,18 @@ export function question(a, env, { practice = false } = {}) {
       if (last?.verdict === 'aside') { tell(verdict('near', 'Também é inglês certo', h('p', {}, test ? 'Aqui a pergunta é sobre a forma que a unidade treina: escreva de novo com ela.' : 'Não conta como erro. Aqui o treino é com outra forma: tente de novo.'), tally())); return; }
       if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, mixed(t))), at.hints.some(x => x.masks) && tally())] : [])); return; }
       top.forEach(t => t.explain?.());
-      const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target) >= 0.4, own = ownWords(q);
+      const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target, fromOf(q)) >= 0.4, own = ownWords(q);
       tell(verdict(last.close ? 'near' : own ? '' : 'miss', last.close ? 'Quase: só uma palavra difere' : own ? 'Ainda não bate com a resposta esperada' : 'Ainda não',
-        near && h('p', {}, marked(at.answer, last.target, 'a')),
+        near && h('p', {}, marked(at.answer, last.target, 'a', fromOf(q))),
         near && h('p', { class: 'small muted' }, 'O sublinhado é o que difere da resposta esperada. O traço mostra onde falta uma palavra.'),
         own && h('p', { class: 'small muted' }, 'Se a sua frase também está certa, toque em "Minha resposta também vale".'), tally(), hints));
       return;
     }
     if (test) { tell(verdict('', 'Resposta registrada. O resultado aparece no fim.')); close(evidence(at)); return; }
     if (at.status === 'right') {
-      const typo = last.verdict === 'typo';
-      tell(verdict(typo ? 'near' : 'right', typo ? 'Certo, com um deslize de grafia' : PRAISE[a.id.length % PRAISE.length],
-        typo && fixList(last.typos.map(t => [t.got, t.want])), last.caps && h('p', {}, mixed(`Com maiúscula em inglês: ${last.caps.map(w => `*${w}*`).join(', ')}.`)), after()));
+      const typo = last.verdict === 'typo', rows = new Map(last.typos?.map(t => [t.got, t.want]));
+      tell(verdict(typo ? 'near' : 'right', !typo ? PRAISE[a.id.length % PRAISE.length] : last.typos.every(t => t.spoken) ? 'Certo, do jeito que se fala' : 'Certo, com um deslize de grafia',
+        typo && fixList([...rows]), last.caps && h('p', {}, mixed(`Com maiúscula em inglês: ${last.caps.map(w => `*${w}*`).join(', ')}.`)), after()));
     } else tell(verdict(ownWords(q) ? '' : 'miss', q.k === 'pick' ? 'A resposta era a outra' : ownWords(q) ? 'Compare com a resposta esperada' : 'Esta ainda não saiu', after()));
     if (evidence(at) === '1') leaffall(feedback.firstChild);
     close(evidence(at));

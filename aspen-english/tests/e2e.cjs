@@ -476,6 +476,22 @@ async function run() {
       await press(test, 'Responder');
       await test.waitForSelector('text=Resposta registrada');
     },
+    async 'a translation in other words for the same thing is right, with the expected sentence beside it, and only what is wrong is underlined'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g052', step: 'translation', i: 0 } }) });
+      const write = async s => { await page.locator('.stage textarea').first().fill(s); await page.locator('.stage').getByRole('button', { name: /^Conferir/ }).click(); return page.locator('.stage .fb').innerText(); };
+      await page.go('aula');
+      await write('I want you meet my mom.');
+      assert.deepEqual(await page.locator('.stage .fb .mine u').allInnerTexts(), [], '"mom" is not what is missing');
+      assert.equal(await page.locator('.stage .fb .mine .hole').count(), 1);
+      assert.match(await write('I want you to meet my mom.'), /Também se diz\s+I want you to meet my mother\./);
+
+      const spoken = await screen({ storage: await here({ clock: 9, pos: { unit: 'g027', step: 'translation', i: 0 } }) });
+      await spoken.go('aula');
+      await spoken.locator('.stage textarea').first().fill("I'm gonna tell you something, and you're not gonna like it.");
+      await press(spoken, 'Conferir');
+      assert.match(await spoken.locator('.stage .fb').innerText(), /Certo, do jeito que se fala\s+gonna\s+going to\s/, 'once for each word');
+      assert.equal(await spoken.locator('.stage .fb .fix dt').filter({ hasText: 'gonna' }).count(), 1);
+    },
     async 'a sentence the app does not recognise is compared, not condemned, and it is the learner or Aspen who calls it a mistake'() {
       const at = await here({ clock: 9, pos: { unit: 'g015', step: 'translation', i: 0 } });
       const said = page => page.locator('.stage .fb').innerText(), write = async (page, s) => { await page.locator('.stage textarea').first().fill(s); await page.locator('.stage').getByRole('button', { name: /^Conferir/ }).click(); };

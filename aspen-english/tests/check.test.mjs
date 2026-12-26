@@ -286,3 +286,122 @@ test('an answer marked with "~" is right English that is not what is asked: it i
   assert.equal(wrong.verdict, 'wrong');
   assert.equal(wrong.target, 'have sold', 'what is wrong is compared with the form in training');
 });
+
+const free = (answer, accepted, from = 'Uma frase.') => checkAnswer(answer, [].concat(accepted), { from }).verdict;
+
+test('a sentence put into English: "that" may stay or go before a subject', () => {
+  for (const [mine, theirs] of [
+    ['I think he is right', 'I think that he is right.'], ['I hope that you like it', 'I hope you like it.'], ['The movie that we saw was long', 'The movie we saw was long.'],
+    ['Tell her I called', 'Tell her that I called.'], ["I'm glad that the snow is back", "I'm glad the snow is back."], ["The people I work with are funny", 'The people who I work with are funny.'],
+    ['He ran so fast nobody saw him', 'He ran so fast that nobody saw him.'],
+  ]) assert.equal(free(mine, theirs), 'right', mine);
+  assert.equal(verdict('I think he is right', 'I think that he is right.'), 'wrong', 'an exercise about the form keeps its words');
+  assert.equal(free('The woman works here is my aunt', 'The woman that works here is my aunt.'), 'wrong');
+  assert.equal(free('Is you?', 'Is that you?'), 'wrong');
+  assert.equal(free('Now you are here we can start', 'Now that you are here, we can start.'), 'wrong');
+  assert.equal(free("That's my brother", 'My brother.'), 'wrong');
+});
+
+test('a sentence put into English: "that", "who" and "which" change places only where the clause picks somebody out', () => {
+  assert.equal(free("I don't trust people that don't like dogs", "I don't trust people who don't like dogs."), 'right');
+  assert.equal(free('The key which opens this door is lost', 'The key that opens this door is lost.'), 'right');
+  assert.equal(free('I know that did it', 'I know who did it.'), 'wrong');
+  assert.equal(free("I don't know that you are", "I don't know who you are."), 'wrong');
+  assert.equal(free('The guy to that I spoke left', 'The guy to whom I spoke left.'), 'wrong');
+  assert.equal(free('My brother, that lives in Recife, is a cook', 'My brother, who lives in Recife, is a cook.'), 'wrong');
+});
+
+test('a sentence put into English: two words for one thing are the same answer', () => {
+  for (const [mine, theirs] of [
+    ['Thank you for coming', 'Thanks for coming.'], ['The children are asleep', 'The kids are asleep.'], ["My mother's car is old", "My mom's car is old."], ['The film was long', 'The movie was long.'],
+    ['Perhaps she will come', 'Maybe she will come.'], ['Someday I will tell you', 'Some day I will tell you.'], ['There are lots of people here', 'There are a lot of people here.'],
+    ['All of my socks have holes', 'All my socks have holes.'], ['Half the coffee is cold', 'Half of the coffee is cold.'], ['We love one another', 'We love each other.'], ["I'm scared of dogs", "I'm afraid of dogs."],
+    ["I've got two sisters", 'I have two sisters.'], ['We have got to go', 'We have to go.'], ['My cell phone fell', 'My phone fell.'], ['It took around ten days', 'It took about ten days.'],
+    ['You do not need to wait', "You don't have to wait."], ['She helped me to carry the skis', 'She helped me carry the skis.'], ['I like it as well', 'I like it too.'], ["It's near the station", "It's close to the station."],
+    ['It took an entire week', 'It took a whole week.'], ['I need one hour', 'I need an hour.'], ['I am a bit tired', "I'm a little tired."],
+  ]) for (const [a, b] of [[mine, theirs], [theirs, mine]]) assert.equal(free(a, b), 'right', `${a} / ${b}`);
+  assert.equal(free('When did the film start?', 'When did the movie begin?'), 'right');
+  assert.equal(free('Begin the car', 'Start the car.'), 'wrong', '"begin" does not do everything "start" does');
+  assert.equal(free('Each season has its problems', 'Every season has its problems.'), 'right');
+  assert.equal(free('I go each two days', 'I go every two days.'), 'wrong');
+  assert.equal(free('I have a bit of sugar', 'I have a little of sugar.'), 'wrong');
+  assert.equal(free('Thanks you for coming', 'Thank you for coming.'), 'wrong');
+});
+
+test('"esse" and "isso" are both "this" and "that"', () => {
+  assert.equal(free('How much is that sweater?', 'How much is this sweater?', 'Quanto custa esse suéter?'), 'right');
+  assert.equal(free('Whose are those gloves?', 'Whose are these gloves?', 'De quem são essas luvas?'), 'right');
+  assert.equal(free('How much is that sweater?', 'How much is this sweater?', 'Quanto custa este suéter?'), 'wrong');
+  assert.equal(free('How much is this sweater?', 'How much is that sweater?', 'Quanto custa aquele suéter?'), 'wrong');
+  assert.equal(free('That is mine and this is yours', 'This is mine and that is yours.', 'Este é meu e esse é seu.'), 'wrong');
+  assert.equal(free('How much is these sweater?', 'How much is this sweater?', 'Quanto custa esse suéter?'), 'wrong');
+});
+
+test('the spelling of fast speech is right, and the full form is shown', () => {
+  const said = (answer, accepted, opts) => { const r = checkAnswer(answer, [].concat(accepted), { isWord, ...opts }); return [r.verdict, (r.typos ?? []).map(t => `${t.got} > ${t.want}`).join(', ')]; };
+  assert.deepEqual(said("I'm gonna call her", "I'm going to call her."), ['typo', 'gonna > going to']);
+  assert.deepEqual(said('Do you wanna dance?', 'Do you want to dance?'), ['typo', 'wanna > want to']);
+  assert.deepEqual(said('I gotta go', "I've got to go."), ['typo', 'gotta > have got to']);
+  assert.deepEqual(said("I've gotta go", "I've got to go."), ['typo', 'gotta > got to']);
+  assert.deepEqual(said('She gotta go', "She's got to go."), ['typo', 'gotta > has got to']);
+  assert.deepEqual(said('gonna', 'going to'), ['typo', 'gonna > going to'], 'in a gap too');
+  assert.deepEqual(said("I'm gonna call you", "I'm gonna call you."), ['right', '']);
+  assert.equal(checkAnswer("I'm gonna call her", ["I'm going to call her."]).typos[0].spoken, true);
+  assert.equal(said("I'm gonna the store", "I'm going to the store.")[0], 'wrong', 'before a place it does not exist');
+  assert.equal(said('She gonna call him', 'She is going to call him.')[0], 'wrong');
+});
+
+test('after a question word, \'d can be "did"', () => {
+  assert.equal(verdict("How'd you do that?", 'How did you do that?'), 'right');
+  assert.equal(verdict("What'd she say?", 'What did she say?'), 'right');
+  assert.equal(verdict("What'd you do if you were me?", 'What would you do if you were me?'), 'right');
+  assert.equal(verdict("He'd you see?", 'He did you see?'), 'wrong');
+});
+
+test('a slip of spelling is still a slip when the sentence goes another right way', () => {
+  const r = checkAnswer('I hope that the wether is good', ['I hope the weather is good.'], { from: 'Tomara que o tempo esteja bom.', isWord: w => w !== 'wether' });
+  assert.equal(r.verdict, 'typo');
+  assert.deepEqual(r.typos, [{ got: 'wether', want: 'weather' }]);
+});
+
+test('what differs is only what is wrong: another word for the same thing is not marked, and stays in the hint', () => {
+  const from = 'As crianças adoram neve.', r = checkAnswer('Kids loves snow', ['Children love snow.'], { from });
+  assert.deepEqual(r.diff.map(d => d.op), ['same', 'changed', 'same']);
+  assert.equal(maskHint('Kids loves snow', 'Children love snow.', { from }), 'Kids l___ snow');
+  assert.equal(checkAnswer('I think the man is a spi', ['I think that the man is a spy.'], { from }).target, 'I think the man is a spy.');
+});
+
+test('"vou fazer" is "I\'m going to do" and "I\'ll do", and an arrangement takes both', () => {
+  const said = (from, theirs, ...mine) => mine.map(s => free(s, theirs, from));
+  assert.deepEqual(said('Você vai adorar ela.', "You'll love her.", "You're going to love her.", 'You will love her', "You're gonna love her", 'You love her.', "You're loving her."), ['right', 'right', 'typo', 'wrong', 'wrong']);
+  assert.deepEqual(said('O que você vai fazer no sábado?', 'What are you doing on Saturday?', 'What are you going to do on Saturday?', 'What will you do on Saturday?', 'What do you do on Saturday?'), ['right', 'right', 'wrong']);
+  assert.deepEqual(said('Não vou sair hoje à noite.', "I'm not going out tonight.", "I won't go out tonight.", "I'm not going to go out tonight."), ['right', 'right']);
+  assert.deepEqual(said('A empresa vai anunciar os resultados na quinta.', 'Is the company going to announce its results on Thursday?', 'Will the company announce its results on Thursday?'), ['right']);
+  assert.deepEqual(said('Vai chover.', "It's going to rain.", "It'll rain.", "It's raining."), ['right', 'wrong'], '"it\'s raining" is now');
+  assert.deepEqual(said('Eu atendo!', "I'll get it!", "I'm going to get it!"), ['wrong'], 'a decision of this moment');
+  assert.deepEqual(said('Vamos ter que contar para ela.', "We'll have to tell her.", "We're going to have to tell her."), ['right']);
+  assert.deepEqual(said('Vou à praia amanhã e vou nadar.', "I'm going to the beach tomorrow, and I'm going to swim.", "I'll go to the beach tomorrow, and I'll swim.", "I'm going to go to the beach tomorrow, and I'm going to swim.", "I'm going to the beach tomorrow, and I'm gonna swim."), ['right', 'right', 'typo']);
+  assert.deepEqual(said('Os preços cairão em junho.', 'Prices will fall in June.', 'Prices are going to fall in June.'), ['right']);
+});
+
+test('the other way to say it has to be right too: the verb agrees with its subject', () => {
+  const said = (from, theirs, ...mine) => mine.map(s => free(s, theirs, from));
+  assert.deepEqual(said('Os preços vão cair.', 'Prices will fall.', 'Prices are going to fall.', 'Prices is going to fall.'), ['right', 'wrong']);
+  assert.deepEqual(said('Eles vão adorar.', "They'll love it.", "They're going to love it.", 'They is going to love it.'), ['right', 'wrong']);
+  assert.deepEqual(said('Ele vai ligar.', "He'll call.", "He's going to call.", 'He are going to call.', 'I am going to call.'), ['right', 'wrong', 'wrong']);
+  assert.deepEqual(said('A empresa vai publicar?', 'Will the company publish it?', 'Is the company going to publish it?', 'Are the company going to publish it?'), ['right', 'wrong']);
+  assert.deepEqual(said('O Tyler e a Grace vão ligar.', 'Tyler and Grace will call.', 'Tyler and Grace are going to call.'), ['right']);
+  assert.deepEqual(said('Vai ter uma festa.', 'There will be a party.', "There's going to be a party."), ['right']);
+  assert.deepEqual(said('Todo mundo vai rir.', 'Everybody will laugh.', "Everyone's going to laugh.", 'Everyone are going to laugh.'), ['right', 'wrong']);
+  assert.deepEqual(said('Meus pais não vão ligar.', "My parents won't call.", "My parents aren't going to call.", "My parents isn't going to call."), ['right', 'wrong']);
+});
+
+test('"who" is for people and "which" for things, even where "that" does for both', () => {
+  assert.equal(free('The man which lives here is a cook', 'The man who lives here is a cook.'), 'wrong');
+  assert.equal(free('The key who opens this door is lost', 'The key that opens this door is lost.'), 'wrong');
+  assert.equal(free('The goalie that lives here is a cook', 'The goalie who lives here is a cook.'), 'right');
+  assert.equal(free('The guy who lives here is a cook', 'The guy that lives here is a cook.'), 'right');
+  assert.equal(free('The car who I bought is red', 'The car I bought is red.'), 'wrong');
+  assert.equal(free('The car which I bought is red', 'The car I bought is red.'), 'right');
+  assert.equal(free('The people which I know are kind', 'The people I know are kind.'), 'wrong');
+});

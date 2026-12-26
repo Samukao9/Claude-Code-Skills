@@ -119,7 +119,7 @@ Uma tradução que aceita vários caminhos e quer um só leva a pista entre par�
 
 ### Mais de uma resposta certa
 
-Recusar uma resposta certa é defeito. Antes de escrever a única resposta, procure sinônimos, outra ordem das palavras, *that* a mais ou a menos e a forma que o americano também usa.
+Recusar uma resposta certa é defeito. Antes de escrever a única resposta, procure sinônimos, outra ordem das palavras e a forma que o americano também usa.
 
 | Onde | Como escrever |
 |---|---|
@@ -129,7 +129,10 @@ Recusar uma resposta certa é defeito. Antes de escrever a única resposta, proc
 
 O til abre uma opção que é inglês certo e não é a forma em treino: `They {have sold\|~sold} the house.` numa unidade de present perfect. Na lacuna, o app responde "Também é inglês certo", não conta a tentativa e pede a outra forma. Na frase inteira, ela é aceita. O til só existe dentro das chaves e nunca na primeira opção.
 
-Contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, e a posição de *yesterday* ou de uma oração com *if* e *when* o app já resolve sozinho: não repita a frase por causa disso.
+O app já resolve sozinho, e a frase não se repete por causa disso:
+
+- em qualquer resposta: contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, a posição de *yesterday* ou de uma oração com *if* e *when*, e a grafia da fala (*gonna*, *wanna*, *gotta*), que é aceita com a forma escrita ao lado;
+- numa tradução e na resposta a uma pergunta sobre o texto: *that* a mais ou a menos antes de um sujeito, *that* no lugar de *who* ou *which*, *kids* e *children*, *movie* e *film*, *I have* e *I've got*, *all my* e *all of my*, *don't need to* e *don't have to* e os outros pares de `app/js/core/alike.js`. Com "esse" ou "isso" no português valem *this* e *that*; com "vou fazer", valem *will* e *be going to*.
 
 ## O guia
 

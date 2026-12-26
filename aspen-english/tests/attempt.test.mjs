@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { startAttempt, submit, askHint, hintLeft, reveal, evidence, ownWords } from '../app/js/core/attempt.js';
+import { startAttempt, submit, askHint, hintLeft, reveal, evidence, ownWords, fromOf } from '../app/js/core/attempt.js';
 
 const full = { k: 'full', stem: 'She is late. (negative)', answers: ["She isn't late.", "She's not late."], hint: 'Use "not".', why: 'O "not" vem depois do be.' };
 const pick = { k: 'pick', stem: 'My boots __ wet.', options: ['are', 'is', 'am'], hint: 'Boots é plural.' };
@@ -191,4 +191,17 @@ test('a sentence of the learner is never closed for them: there is more than one
   assert.equal(four({ ...q, lang: undefined, stem: 'She sat in my side.' }).status, 'open', 'a correction');
   assert.equal(submit(startAttempt(q, { mode: 'test' }), 'She sat with me.').status, 'answered');
   assert.deepEqual([q, { ...q, stem: '' }, { ...q, stem: 'sit', spell: true }, gap].map(ownWords), [true, false, false, false], 'what was dictated and the spelling of a word have one answer');
+});
+
+test('a sentence of the learner may use another word for the same thing, unless the exercise is about the words', () => {
+  const said = (q, answer) => submit(startAttempt({ k: 'full', ...q }), answer);
+  const pt = { lang: 'pt', stem: 'As crianças acham que ele tem razão.', answers: ["The kids think that he's right."] };
+  assert.equal(said(pt, 'The children think he is right').status, 'right');
+  assert.equal(said(pt, 'The children think he is right').last.alike, true, 'the screen shows the expected sentence too');
+  assert.equal(said(pt, "The kids think that he's right").last.alike, undefined);
+  assert.equal(said({ stem: 'Who is asleep?', answers: ['The kids are asleep.'] }, 'The children are asleep.').status, 'right', 'an answer to a question');
+  assert.equal(said({ instr: 'Reescreva com *that*', stem: 'I think he is right.', answers: ['I think that he is right.'] }, 'I think he is right.').status, 'open');
+  assert.equal(said({ stem: 'I saw a film yesterday.', answers: ['I saw a movie yesterday.'] }, 'I saw a film yesterday.').status, 'open', 'the sentence to correct is never its own correction');
+  assert.equal(said({ lang: 'pt', stem: 'As crianças adoram neve.', answers: ['Children love snow.'] }, 'Kids loves snow').hints[0], 'Kids l___ snow');
+  assert.deepEqual([pt, { stem: 'Who is asleep?', answers: ['The kids.'] }, { ...pt, instr: 'Diga em inglês' }, { ...pt, lang: undefined, instr: 'Passe para a negativa' }, { ...pt, stem: '' }].map(q => fromOf({ k: 'full', ...q }) !== ''), [true, true, true, false, false]);
 });

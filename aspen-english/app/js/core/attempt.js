@@ -3,6 +3,8 @@ import { checkAnswer, maskHint } from './check.js';
 
 /** A sentence that the learner writes. No list has all the right ways to say it, so the app never closes it: the learner asks for the answer. What was dictated and the spelling of a word have only one. */
 export const ownWords = q => q.k === 'full' && !!q.stem && !q.spell;
+/** What the learner puts into words of their own: a sentence in Portuguese, or a question about a text. An exercise about a form ("Passe para a negativa") keeps its words, and the sentence to correct is never its own correction. */
+export const fromOf = q => (ownWords(q) && (q.lang === 'pt' || (!q.instr && checkAnswer(q.stem, q.answers, { from: q.stem }).verdict !== 'right')) ? q.stem : '');
 const accepted = q => (q.k === 'pick' ? [q.options[0]] : q.k === 'gap' ? null : q.answers);
 const gapsOf = q => q.stem.filter(Array.isArray);
 /** What a gap is read with: the words right after it and after its clue, or nothing when a comma or the end of the sentence closes it. */
@@ -31,7 +33,7 @@ const nextHint = (a, answer) => {
   if (a.q.k === 'pick') return null;
   if (a.q.k === 'gap') { const masks = gapsOf(a.q).map((g, i) => (a.gaps?.[i] === 'right' ? null : maskHint('', g[0]))); return masks.length > 1 ? { masks } : masks[0]; }
   const near = a.last?.diff?.some(d => d.op === 'same') && a.last.target;
-  return maskHint(answer ?? '', near || a.q.answers[0]);
+  return maskHint(answer ?? '', near || a.q.answers[0], { from: fromOf(a.q) });
 };
 
 /** `masks` has the letters of each gap that is not right yet. The new ones take the place of the old ones. */
@@ -48,7 +50,7 @@ function judge(a, answer) {
   if (q.inWords && answer.some(s => /\d/.test(s))) return { last: { verdict: 'digits', diff: [] } };
   const opts = { strictContractions: q.strict, exactSpelling: q.spell, isWord: a.isWord };
   if (q.k === 'pick') return { last: { verdict: answer ? (answer === q.options[0] ? 'right' : 'wrong') : 'empty', target: q.options[0], diff: [] } };
-  if (q.k !== 'gap') return { last: checkAnswer(answer, q.answers, opts) };
+  if (q.k !== 'gap') return { last: checkAnswer(answer, q.answers, { ...opts, from: fromOf(q) }) };
   const after = afterGaps(q), inside = insideOf(q), results = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i], inside: inside[i] }));
   const all = v => results.every(r => r.verdict === v);
   const good = r => r.verdict === 'right' || r.verdict === 'typo';

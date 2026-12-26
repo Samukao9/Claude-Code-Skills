@@ -100,9 +100,9 @@ export function compare(text, { onRefused } = {}) {
   return box;
 }
 
-/** The learner's text with the wrong words underlined, or the corrected one with the new words marked. */
-export function marked(text, other, side) {
-  const diff = side === 'a' ? diffWords(text, other) : diffWords(other, text);
+/** The learner's text with the wrong words underlined, or the corrected one with the new words marked. `from`: as in core/check.js. */
+export function marked(text, other, side, from) {
+  const diff = side === 'a' ? diffWords(text, other, { from }) : diffWords(other, text);
   return h('span', { class: side === 'a' ? 'mine' : 'en', lang: 'en', style: 'white-space:pre-wrap' },
     marks(text, diff, side).map(m => (m.hole ? h('span', { class: 'hole', role: 'img', 'aria-label': 'falta uma palavra' }) : m.off ? h(side === 'a' ? 'u' : 'ins', {}, m.text) : m.text)));
 }
