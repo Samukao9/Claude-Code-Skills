@@ -302,8 +302,6 @@ recife | R EH0 S IY1 F EY0
 novak | N OW1 V AE2 K
 ser | -
 estar | -
-a.m | EY1 EH1 M
-p.m | P IY1 EH1 M
 rafa | -
 résumé | R EH1 Z AH0 M EY2
 résumés | R EH1 Z AH0 M EY2 Z
@@ -328,22 +326,14 @@ rialto | R IY0 AA1 L T OW0
 emeka | EH0 M EH1 K AH0
 okafor | OW0 K AA1 F AO0 R
 okafor's | OW0 K AA1 F AO0 R Z
-rsvp | AA1 R EH2 S V IY2 P IY1
 célia | S EH1 L Y AH0
 inês | IY0 N EH1 S
 tudo | T UW1 D UW0
 ebitda | IY1 B IH0 T D AA0
-d.k | D IY1 K EY1
-t.b | T IY1 B IY1
 pym | P IH1 M
 pym's | P IH1 M Z
 phrasal | F R EY1 Z AH0 L
-t.h | T IY1 EY1 CH
-g.b.c | JH IY1 B IY1 S IY1
-j.s | JH EY1 EH1 S
-h.c | EY1 CH S IY1
 hask | HH AE1 S K
-dcf | D IY1 S IY1 EH1 F
 whaddaya | W AH1 D AH0 Y AH0
 didja | D IH1 JH AH0
 wouldja | W UH1 JH AH0
@@ -372,6 +362,7 @@ ok | OW2 K EY1
 rsvp | AA2 R EH2 S V IY2 P IY1
 t.b | T IY2 B IY1
 t.h | T IY2 EY1 CH
+t.h.'s | T IY2 EY1 CH IH0 Z
 tv | T IY2 V IY1
 uv | Y UW2 V IY1
 // Strong at the end.

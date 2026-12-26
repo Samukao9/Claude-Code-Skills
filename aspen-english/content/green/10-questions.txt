@@ -57,14 +57,14 @@ Skier: I ask myself a question: what's the worst thing that can happen?
 Dev: And what's the answer?
 Skier: Usually a hospital. What's yours?
 Dev: Usually "We'll call you."
-? How long has she been skiing? => Since she was three. | Since she was 3.
+? How long has she been skiing? => Since she was three. | Since she was 3. | She's been skiing since she was three.
 ? What does Dev fear? :: job interviews | hospitals | skiing
 ? Why is "We'll call you" the worst thing for Dev? :: It usually means "no". | He doesn't have a phone. | He hates phone calls.
 
 ~read The girl with a hundred questions
 Mia is six, and she never walks. She floats behind you and asks. "Why is snow white? Does the moon follow our car? Have you ever eaten a crayon? What will happen if I don't blink?" Her father is a quiet man. "How do you answer all of them?" I asked him. "I don't," he said. "I ask her one back." Then he turned to her. "Mia, what do you think is under the snow?" She stopped. She was silent for eleven minutes. "Summer," she said at last.
 ? How does the father deal with the questions? :: He asks her a question. | He answers all of them. | He walks away.
-? What is under the snow, according to Mia? => Summer. | The summer.
+? What is under the snow, according to Mia? => Summer. | The summer. | {Summer|The summer} is under the snow.
 ? [Faça a pergunta] The moon follows our car. => Does the moon follow our car?
 
 ~sound
@@ -171,13 +171,13 @@ Tyler: Your grandmother.
 Grace: Who else saw this?
 Tyler: Everybody saw it. She's a great dancer.
 Grace: Tyler. What color is my grandmother's lipstick?
-? Who did Tyler dance with? => Grace's grandmother. | With Grace's grandmother. | Her grandmother. | He danced with Grace's grandmother.
+? Who did Tyler dance with? => Grace's grandmother. | With Grace's grandmother. | Her grandmother. | He danced with Grace's grandmother. | {Tyler|He} danced with {Grace's grandmother|her grandmother|Grace's grandma}.
 ? Who probably kissed Tyler? :: Grace's grandmother | Grace | the elf
 ? "Everybody saw it." Which question does this answer? :: Who saw it? | Who did you see? | Who did see it?
 
 ~read Who called whom?
 At 6:01 Dev's phone rang. It was his mother. She had called because his aunt had called her. His aunt had called because a neighbor had seen him on television. "Who saw me?" "Mrs. Pike." "Who did she tell?" "Everyone." "What was I doing?" "Falling, dear. In the background. Behind the weatherman." So who made Dev famous? Nobody. The wind did. It pushed a woman, the woman pushed a tree, and the tree said hello to Dev.
-? Who saw Dev on television? => Mrs. Pike. | A neighbor. | Mrs. Pike did. | The neighbor.
+? Who saw Dev on television? => Mrs. Pike. | A neighbor. | Mrs. Pike did. | The neighbor. | {Mrs. Pike|A neighbor|The neighbor|Her neighbor} saw {Dev|him} on {television|TV}. | A neighbor did.
 ? What was Dev doing? :: falling | dancing | talking to the weatherman
 ? Who told Dev the news? :: his mother | his aunt | the weatherman
 
@@ -288,7 +288,7 @@ Dev: What did you talk about?
 Lucia: Cows, mostly.
 Dev: Cows? What's there to say about cows?
 Lucia: A lot, Dev. What are you smiling about?
-? What did Lucia and her friend mostly talk about? => Cows. | About cows. | They talked about cows.
+? What did Lucia and her friend mostly talk about? => Cows. | About cows. | They talked about cows. | {They|Lucia and her friend} mostly talked about cows. | {They|Lucia and her friend} talked mostly about cows. | Lucia and her friend talked about cows.
 ? "What's he like?" Which answer fits? :: Quiet and kind. | Tall, with a beard. | He likes cows.
 ? Why is Dev smiling? :: He thinks Lucia likes the man. | He loves cows. | He is from Iowa.
 
@@ -405,7 +405,7 @@ Guest: Every year. In my dreams.
 Lucia: And which is your stronger leg?
 Guest: Which one falls last?
 ? Why does Lucia need his weight? :: for his safety | for the price | for a race
-? How much does he really weigh? => Two hundred pounds. | Two hundred. | 200 pounds. | 200. | He weighs two hundred pounds.
+? How much does he really weigh? => Two hundred pounds. | Two hundred. | 200 pounds. | 200. | He weighs two hundred pounds. | He really weighs two hundred pounds.
 ? How often has he probably skied? :: almost never | every weekend | every day
 
 ~read Numbers
@@ -522,7 +522,7 @@ Dad: And how long does it take to ski down?
 Lucia: The green run? About three minutes.
 Dad: So we'll ski for three minutes.
 Lucia: It'll take them all year to forget it, though.
-? How long does it take to ski down the green run? => About three minutes. | Three minutes. | It takes about three minutes. | 3 minutes.
+? How long does it take to ski down the green run? => About three minutes. | Three minutes. | It takes about three minutes. | 3 minutes. | It takes {about three|three} minutes to ski {down the green run|down it}. | It takes three minutes.
 ? Why does Lucia mention the bathroom? :: It's a real part of the time you need. | She needs to go. | The bathroom is closed.
 ? What does her last line mean? :: The kids will remember it for a long time. | The kids will be angry. | The run is very long.
 
@@ -637,7 +637,7 @@ Rafael: It does. Can you tell me what time your lesson starts?
 Guest: Do you happen to know what time it is now?
 Rafael: Ten twenty.
 Guest: Then it started twenty minutes ago. I didn't want to bother anyone.
-? What time did his lesson start? => At ten. | Ten. | At ten o'clock. | At 10. | Ten o'clock.
+? What time did his lesson start? => At ten. | Ten. | At ten o'clock. | At 10. | Ten o'clock. | {His lesson|The lesson|It} started at {ten|ten o'clock}.
 ? Why is he late? :: He was too polite to ask for help. | He got up late. | He didn't know the date.
 ? [Diga em inglês] Você sabe a que horas começa? => Do you know what time it starts? | Do you know when it starts?
 

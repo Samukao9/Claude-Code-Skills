@@ -64,13 +64,13 @@ Mrs. Novak: Then the speeches will be short.
 Jim: I've been thinking about this since the nineties.
 Mrs. Novak: And in thirty years you wrote two words.
 Jim: I wanted to get them right.
-? On what day is the wedding? => On February 15th. | February 15th. | On the fifteenth. | On Monday. | The fifteenth of February. | On Monday, February 15th. | On a Monday.
+? On what day is the wedding? => On February 15th. | February 15th. | On the fifteenth. | On Monday. | The fifteenth of February. | On Monday, February 15th. | On a Monday. | {The wedding|It} is on {February 15th|the fifteenth|Monday|the fifteenth of February|Monday, February 15th|a Monday}. | February 15. | Monday, February 15th. | Monday.
 ? Why is the date good? :: The flowers will be cheaper. | It's Valentine's Day. | It'll be warmer.
-? What were Jim's two words? => Your move. | "Your move."
+? What were Jim's two words? => Your move. | "Your move." | {Jim's|His} two words were {your move|"your move"}. | {Jim|He} said, "Your move."
 
 ~read Four minutes
 She gets up at ten to three in the morning, because bread does. He guards a bank at night and gets home at five to three. They meet on the stairs. In winter they keep their coats on; in summer they sit down on the third step. They have four minutes. He tells her what happened on his shift, which is nothing, and she tells him what she dreamed. On Sundays they have the whole day, and they're a little shy. On Sundays there are things to decide, like curtains. At Christmas the bank offered him a better job: in the daytime, from nine to five, like other people, with his evenings free. They talked about it on a Sunday in January, at opposite ends of the sofa, and it was clearly a good idea. On Monday, at five to three, she heard his key. He was a little out of breath. "I've said no," he told her, and he sat down on the third step.
-? Where do they meet every night? => On the stairs. | On the third step.
+? Where do they meet every night? => On the stairs. | On the third step. | They {meet|sit} {on the stairs|on the third step} every night. | They {meet|sit} {on the stairs|on the third step}. | {On|At} the third stair.
 ? Why does he say no to the better job? :: He'd lose the four minutes on the stairs. | He doesn't like the money. | He hates mornings.
 ? She gets up {at} ten to three {in} the morning.
 
@@ -189,13 +189,13 @@ Lucia: At first there were thirty names on that list.
 Dev: She tried to choose. In the end, she couldn't. "They all own the hill," she said.
 Lucia: And what if the bride isn't on time?
 Dev: Then everybody else is early.
-? How many guests are there? => 611. | Six hundred and eleven. | Six hundred eleven. | 611 guests.
+? How many guests are there? => 611. | Six hundred and eleven. | Six hundred eleven. | 611 guests. | There are {six hundred eleven|six hundred and eleven} guests. | There are {six hundred eleven|six hundred and eleven}. | Six hundred {eleven|and eleven} guests.
 ? Why did Mrs. Novak invite everybody? :: She couldn't choose, because they all own the hill. | She wants six hundred presents. | Dev made a mistake.
 ? They have to start early if they want to get there {in} {time} for the ceremony.
 
 ~read Only the end
 I've seen the end of four thousand movies. I come in at ten to eleven, and I wait by the door with my broom. So I know that the ship goes down, and that the dog comes home. I know that in the end he runs after her in the rain. I don't know who she is or what he did. I used to make up the beginnings while I swept. At first they were terrible, my beginnings; after some years I got better, and people seemed to deserve what happened to them. On my last night the owner said I could watch one from the start. I got there in time. I sat in the front row. A young woman was standing on a platform with a suitcase, and she hadn't met anybody yet. She looked so worried. I wanted to tell her. I stayed for twenty minutes, and then I went and got my broom. I didn't need to see the rest. I knew that she'd be all right in the end.
-? What is the narrator's job? => Cleaner. | A cleaner. | He cleans the theater. | He sweeps the theater. | She cleans the theater. | Cleaning a movie theater. | He's a cleaner. | She's a cleaner. | A cleaner at a movie theater. | Janitor. | A janitor. | He's a janitor. | She's a janitor.
+? What is the narrator's job? => Cleaner. | A cleaner. | He cleans the theater. | He sweeps the theater. | She cleans the theater. | Cleaning a movie theater. | He's a cleaner. | She's a cleaner. | A cleaner at a movie theater. | Janitor. | A janitor. | He's a janitor. | She's a janitor. | {The narrator|He|She} {cleans|sweeps} {the theater|the movie theater|a movie theater|movie theaters}. | {The narrator|He|She} is a {cleaner|janitor} {at a movie theater|in a movie theater}. | {The narrator|He|She} is a {cleaner|janitor}. | {Cleaning|Sweeping} {the|a} {theater|movie theater}. | {The narrator|He|She} works as a {cleaner|janitor}.
 ? Why does the narrator leave the movie? :: The end is already known. | The movie is boring. | There's no broom.
 ? I got there {in} {time} to see the beginning. (soon enough)
 
@@ -311,13 +311,13 @@ Tyler: What was she doing at the table?
 Rafael: Making a cake.
 Tyler: And where's the cake now?
 Rafael: In the oven.
-? What was the ring in? => A small white box. | In a small white box. | A box. | A white box. | In a box.
+? What was the ring in? => A small white box. | In a small white box. | A box. | A white box. | In a box. | {The ring|It} was in {a box|a white box|a small box|a small white box|a little white box}. | A small box. | In a white box.
 ? Where is the ring now, probably? :: in the cake | in Tyler's pocket | under the rug
 ? The box was {on} the table, next to the sugar.
 
 ~read Warmer
 My grandmother didn't trust banks. She kept her money in the house, and she told each of us, separately, where it wasn't. After the funeral we looked. There was nothing in the flour. There was nothing on top of the wardrobe or at the bottom of the piano. In the freezer, under the peas, there was a card in her handwriting. "Cold," it said. We laughed. We hadn't all been in the same room for six years, and we stood there with the freezer open and laughed. There was another card on the lamp: "Warmer." My brother, who wasn't speaking to my cousin, held the ladder for her. We found cards on the backs of pictures and in the clock. At two in the morning we were sitting on the kitchen floor with a loaf of bread between us. The last card was stuck to the bottom of the table. You could only read it from where we were. "Here," it said.
-? What was in the freezer? => A card. | A card in her handwriting. | A note. | A card that said "Cold". | Peas and a card.
+? What was in the freezer? => A card. | A card in her handwriting. | A note. | A card that said "Cold". | Peas and a card. | There was a {card|note} {in the freezer|in it|in her handwriting}. | There was a {card|note}. | There were peas and a card. | It was a card in her handwriting. | A {note|card} from {her|the|his|their} grandmother. | A note in her handwriting.
 ? What had the grandmother really hidden? :: a reason for them to be together | a lot of money under the floor | nothing, because she'd forgotten
 ? The last card was {on} the bottom of the table, and they were sitting {on} the floor.
 
@@ -434,8 +434,8 @@ Grace: Eleanor, that isn't the bottom. You've drawn it upside down.
 Eleanor: Oh. Then who have I put in the last row?
 Grace: The bride and groom.
 Eleanor: Well, they'll have a good view of everybody.
-? Who is sitting between Mr. Shaw and the mayor? => The goat. | The goat is. | A goat.
-? What's wrong with the plan? => It's upside down. | She's drawn it upside down. | It is upside down. | She drew it upside down.
+? Who is sitting between Mr. Shaw and the mayor? => The goat. | The goat is. | A goat. | {The|A} goat is sitting between them. | It's {the|a} goat.
+? What's wrong with the plan? => It's upside down. | She's drawn it upside down. | It is upside down. | She drew it upside down. | {The plan|It} is upside down. | {She|Eleanor} drew {it|the plan} upside down. | {She has|Eleanor has} drawn {it|the plan} upside down.
 ? The bride and groom are {in} the last row, {at} the bottom of the page.
 
 ~read The man in the back row
@@ -559,13 +559,13 @@ Maya: Well?
 Rafael: "Orlando." She's at the airport in Orlando.
 Maya: Rafael, that's in Florida!
 Rafael: She says that the weather's very good for February.
-? Where is Tyler waiting? => At the exit. | In front of a giant cheese. | At the exit, in front of a giant cheese. | At the airport. | In Milwaukee. | At the airport in Milwaukee.
+? Where is Tyler waiting? => At the exit. | In front of a giant cheese. | At the exit, in front of a giant cheese. | At the airport. | In Milwaukee. | At the airport in Milwaukee. | {Tyler|He} is waiting {at the exit|in front of a giant cheese|at the airport|in Milwaukee|at the exit, in front of a giant cheese|at the airport in Milwaukee|at the Milwaukee airport}. | At the Milwaukee airport.
 ? What has happened? :: She's flown to the wrong city. | She's lost her passport. | Her plane is late.
 ? She's {at} baggage claim, {in} front of a giant orange.
 
 ~read At the office
 For seven months my father was at the office. He left at eight with his briefcase and got home at six. If we called, he was at a meeting, or he was in the elevator. In fact he was at the library. The office had closed in March, and he hadn't known how to say it. He sat at the table by the window and read, in alphabetical order, and by October he'd gotten to M. "How was it at work?" my mother asked every evening. "Busy," said my father. "We're in the middle of something." She made him a sandwich every morning, and she put it in the briefcase herself. Then he found a job, a small one, at the station, and that night, at dinner, he told us everything. My mother was at the sink. She didn't turn around. "You left your umbrella there in April," she said. "It's in the hall. I went and got it."
-? Where was the father really? => At the library. | In the library. | He was at the library.
+? Where was the father really? => At the library. | In the library. | He was at the library. | The father was really {at|in} the library. | The father was {at|in} the library. | {He|In fact, he} was really {at|in} the library. | {He|In fact, he} was {at|in} the library.
 ? How long had the mother known? :: since April | since that evening | since October
 ? For seven months he said he was {at|~in} the office, but he was {at|~in} the library.
 
@@ -685,13 +685,13 @@ Mrs. Novak: Soup.
 Célia: May I look into it? Hmm. It needs something.
 Mrs. Novak: In sixty years, nobody has ever said that to me.
 Célia: I know what it needs. I brought it from home, in my coat.
-? How did Célia get to Wisconsin? => In a truck. | By truck. | In a truck with oranges. | In a truck full of oranges.
-? What does she say about the soup? => It needs something. | That it needs something. | Something's missing.
+? How did Célia get to Wisconsin? => In a truck. | By truck. | In a truck with oranges. | In a truck full of oranges. | {Célia|She} {got there|got to Wisconsin|got here|came} {in a truck|by truck|in a truck with oranges|in a truck full of oranges}.
+? What does she say about the soup? => It needs something. | That it needs something. | Something's missing. | {Célia|She} says {it|that it|the soup|that the soup} needs {something|something else}. | {Célia|She} says {something's|that something's|something is|that something is} missing.
 ? She walked {into} the first kitchen that had a light.
 
 ~read The wrong funeral
 I got to the church late and went in through the side door. It wasn't until the second hymn that I realized it was the wrong funeral. There were four of us. If I'd walked out, there would have been three. So I stayed. I went to the cemetery with them, in somebody's car, and afterward we all went back to a small house by the railroad. A woman came up to me with a cake and put a piece of it into my hand. She was the sister. The other two were a mailman and a boy of about sixteen, who had burst into tears twice. "And how did you get to know Arthur?" she asked. I looked into my cup. I've never been good at lying. "I just walked in," I said. "I came in out of the rain." The mailman nodded. The boy moved over, to make room for me on the sofa. "Yes," said the sister. "That's how we all did."
-? Why did the narrator stay? => There were only four people. | There were only four of them. | Because there were only four people. | If he left, there would be only three. | If she left, there would be only three. | There would have been only three.
+? Why did the narrator stay? => There were only four people. | There were only four of them. | Because there were only four people. | If he left, there would be only three. | If she left, there would be only three. | There would have been only three. | Because there {were only four of them|would have been only three|would be only three of them}. | {The narrator|He|She} stayed because there were only four {people|of them}. | If {he'd|she'd} left, there would have been only three.
 ? What kind of man was Arthur? :: one whose door was always open | one who had many relatives | one who hated rain
 ? I looked {into} my cup, because I've never been good at lying.
 
@@ -809,13 +809,13 @@ Reporter: And are you nervous about being on TV?
 Mrs. Novak: Are we on TV? Now?
 Reporter: We've been live for five minutes.
 Mrs. Novak: Then listen, Wisconsin. The soup's on sale. At half price, on Saturday, and you can pay in cash.
-? Was it love at first sight? => No. | No, it wasn't.
+? Was it love at first sight? => No. | No, it wasn't. | No, {it|that} {wasn't|was not} love at first sight.
 ? How does Mrs. Novak use her five minutes on TV? :: to sell soup | to thank Jim | to complain about the snow
 ? She beat him {on} {purpose} for thirty years. (two words)
 
 ~read On strike
 At the age of seventy, my grandmother went on strike. She sat down on the sofa in her coat, in the dark, and she wouldn't get up. There was a sign on her knees. It was in ink. My grandfather thought that she was in a bad mood. By noon he understood that she was in love with the idea. She wanted everything in writing. She wanted one free day a week, in advance. "In my opinion," said my grandfather, "it's nearly lunchtime." On the second day he burned an egg. On the fourth he was on the phone to his sister, writing things down. On the ninth he made a soup that was, in everybody's opinion, as good as hers. He brought it to the sofa, a little out of breath. She ate it in silence, in her coat, down to the last spoonful. "Good," said my grandmother. "Now I can die." She didn't. She went on a cruise.
-? What did the grandfather learn to make? => Soup. | A soup. | A good soup. | He learned to make soup.
+? What did the grandfather learn to make? => Soup. | A soup. | A good soup. | He learned to make soup. | {The grandfather|He} learned to {make|cook} a good soup. | {The grandfather|He} learned to {make|cook} a soup. | {The grandfather|He} learned to {make|cook} good soup. | {The grandfather|He} learned to {make|cook} soup. | He learned how to make a good soup. | He learned how to make a soup. | He learned how to make good soup. | He learned how to make soup.
 ? Why had she really gone on strike? :: so that he'd learn to live without her help | because she hated the sofa | to get more money
 ? She went {on} strike {at} the age of seventy.
 
@@ -935,13 +935,13 @@ Walt: Does Jim know his words?
 Dev: He knows them by heart. He's been saying them to the engine since Christmas.
 Walt: And the ring?
 Dev: Look, Walt! There she is, by the big tree. She's just passed the sheriff.
-? Who is driving the snowplow? => The bride. | Mrs. Novak. | Mrs. Novak is. | The bride is.
+? Who is driving the snowplow? => The bride. | Mrs. Novak. | Mrs. Novak is. | The bride is. | {The bride|Mrs. Novak} is driving {it|the snowplow}. | It's {the bride|Mrs. Novak}.
 ? What does Dev do when Walt asks about the ring? :: He changes the subject. | He shows it to him. | He starts to cry.
 ? They're late {by} nine minutes.
 
 ~read By Rosa
 The label said "By an unknown artist". It was a small picture of a blue chair by a window, and it had come to the museum by mistake, in a box with something valuable. I was the guard in that room. Every April an old lady came by bus, three hours each way, and stood by it for a while. She knew it by heart; I saw her finger moving. Then the museum needed a roof. People began to call about the blue chair, and the price went up by a little, and then by a lot. I wrote to her, by hand. She came by taxi, which must have cost her a month. She took a pen out of her bag. By chance, I was looking at the ceiling. Nobody wants a picture that somebody has written on, and the price went down by nine tenths. I paid in cash. It hangs by her bed now. In the corner, in a very old child's handwriting, it says, "By Rosa, age nine."
-? Who painted the blue chair? => The old lady. | Rosa. | The old lady, when she was nine. | The old lady did. | Rosa, when she was nine.
+? Who painted the blue chair? => The old lady. | Rosa. | The old lady, when she was nine. | The old lady did. | Rosa, when she was nine. | {The old lady|Rosa} painted it when she was nine. | {The old lady|Rosa} painted it. | {Rosa|The old lady} did. | {The old lady, Rosa|Rosa, the old lady}.
 ? How did the guard help? :: He pretended not to see. | He stole the picture. | He painted a copy.
 ? The price went down {by} nine tenths.
 
@@ -1063,13 +1063,13 @@ Maya: What was Mrs. Novak's reaction?
 Rafael: She doesn't know yet. And Maya, there's one more problem with the cake.
 Maya: Worse than a goat?
 Rafael: There was a ring in it.
-? Who ate the bottom of the cake? => The goat. | The goat did. | The goat ate it.
-? What's under the top of the cake now? => A drum. | A drum is. | It's on a drum.
+? Who ate the bottom of the cake? => The goat. | The goat did. | The goat ate it. | {The|A} goat ate {it|the bottom of the cake|the bottom}.
+? What's under the top of the cake now? => A drum. | A drum is. | It's on a drum. | {There's|It's} a drum now. | {There's|It's} a drum. | {There's a drum|A drum is} under it.
 ? What was Célia's solution {to|~for} the problem? (one preposition)
 
 ~read About the ceiling
 Dear Ms. Hall, Thank you for your letter about the damage to our kitchen ceiling. You ask about the cause of the damage. It was water. The cause of the water was a bath, and the reason for the bath was my husband's back. He'd just turned on the water when the phone rang. It was our daughter. There had been no contact between them for six years, because of a difference of opinion about a man. I won't give you my opinion of the man. My husband stood in the hall in a towel for an hour and forty minutes. I was in the kitchen, with a good view of what was happening. With this letter you'll find a photograph of the ceiling, which is now on the floor, and a list of the things we lost: a clock, two chairs, the rice. You also ask why nothing was done to stop it. There was a solution to the problem, of course. I only had to say something.
-? Who was the husband talking to? => His daughter. | Their daughter. | Our daughter. | His daughter, on the phone.
+? Who was the husband talking to? => His daughter. | Their daughter. | Our daughter. | His daughter, on the phone. | {The husband|He|Her husband} was talking to {his|their} daughter on the phone. | {The husband|He|Her husband} was talking to {his|their} daughter. | It was {his|their} daughter. | Their daughter, on the phone.
 ? Why didn't the wife say anything? :: She didn't want to interrupt the call. | She was angry with the ceiling. | She didn't notice the water.
 ? There had been no contact {between} them for six years.
 
@@ -1193,7 +1193,7 @@ Jim: It's a piece of an old lift!
 Walt: It held the two of you up there for two and a half hours.
 Jim: That's nice of you, Walt.
 Walt: Now stop being nervous about it, and let me fix that tie.
-? What is Jim going to use as a ring? => A nut. | The nut. | A nut from chair nine. | The nut from chair nine.
+? What is Jim going to use as a ring? => A nut. | The nut. | A nut from chair nine. | The nut from chair nine. | {Jim|He} is going to use {a nut|the nut|a nut from chair nine|the nut from chair nine}.
 ? Why is the nut a good idea? :: It comes from the place where she said yes. | It's made of gold. | It belonged to Walt.
 ? Jim's furious {with|~at} Rafael and worried {about} the wind.
 
@@ -1210,7 +1210,7 @@ Then there was nothing for nine days.
 "That's kind of you. Number 5."
 "What exactly do you mean by that? Number 4."
 "I'm not sure. I've never said it before. Number 5."
-? Why was there nothing for nine days? => Number 5 was in the hospital. | Number 5 fell on the stairs. | Number 5 had fallen on the stairs. | Number 5 had an accident. | The neighbor was in the hospital. | He was in the hospital. | She was in the hospital.
+? Why was there nothing for nine days? => Number 5 was in the hospital. | Number 5 fell on the stairs. | Number 5 had fallen on the stairs. | Number 5 had an accident. | The neighbor was in the hospital. | He was in the hospital. | She was in the hospital. | Because {Number 5|the neighbor|he|she} {was in the hospital|fell on the stairs|had fallen on the stairs|had an accident}. | Number 5 {had fallen|fell} and was in the hospital.
 ? The first note says "It was very kind of you". It means that Number 4 is... :: annoyed | grateful | worried
 ? "Not that I'm worried {about} you," wrote Number 4.
 
@@ -1330,13 +1330,13 @@ Mrs. Novak: But I'm tired of winning with nobody there to see it. So, yes.
 Judge: That's very typical of both of you. The ring?
 Jim: It's a nut. From chair nine.
 Mrs. Novak: It fits. Don't look so surprised, Jim. I'm interested in engines, too.
-? What does Jim want to do every morning? => Light the stove. | Be responsible for the stove. | Look after the stove. | Take care of the stove. | He wants to be responsible for the stove.
+? What does Jim want to do every morning? => Light the stove. | Be responsible for the stove. | Look after the stove. | Take care of the stove. | He wants to be responsible for the stove. | {Jim|He} wants to {light|look after|take care of|be responsible for} the stove every morning. | {Jim|He} wants to {light|look after|take care of|be responsible for} the stove. | {To|He wants to} light the stove.
 ? Why does Mrs. Novak say yes? :: She'd like somebody to share her victories with. | She can't live alone. | She wants a new stove.
 ? She's tired {of} winning with nobody there to see it.
 
 ~read Famous for nothing
 Our village was famous for nothing. We were proud of it; it was on the sign, "Famous for nothing since 1431". The other towns in the valley were full of castles and short of bread. We were short of doctors, and of young people, but not of time. Then a journalist who was tired of castles wrote a page about us. By June the square was crowded with people who were interested in nothing. They took pictures of it. They were amazed at how much of it there was. They were very fond of us. The mayor was aware of the danger: we were becoming famous for it. We're a small place, but we're capable of thinking. In the winter we built a tower. It's made of concrete, it's similar to a tooth, and any other town would be ashamed of it. In June the buses came, looked, and turned around. It's quiet again. We're very fond of the tower.
-? What was the village famous for at first? => Nothing. | For nothing.
+? What was the village famous for at first? => Nothing. | For nothing. | {The village|It} was famous for {nothing|nothing at first}. | At first, it was famous for nothing.
 ? Why did they build the tower? :: to make the tourists go away | to attract more tourists | to see the castles
 ? By June the square was crowded {with} people who were interested {in} nothing.
 
@@ -1455,13 +1455,13 @@ Lucia: To whom? I'm not even talking to anybody!
 Grace: Tyler's turned red. He's been staring at his shoes for a minute.
 Lucia: Explain to him that it was an accident!
 Grace: Explain it to him yourself.
-? Where did the bouquet hit Lucia? => In the eye. | Her eye. | It hit her in the eye.
+? Where did the bouquet hit Lucia? => In the eye. | Her eye. | It hit her in the eye. | {The bouquet|It} hit {Lucia|her} in the eye. | In her eye. | In eye.
 ? Why did Tyler turn red? :: He likes Lucia. | He's angry with Grace. | He was cold.
 ? She threw it {to} you, not {at} you.
 
 ~read The train
 We used to throw stones at the train. It came past our wall at ten to six, and there was nothing else to do. We aimed at the windows, and we shouted at them, and nobody ever answered. One evening in February a window was open. A man was looking out. He looked at my brother, and my brother looked at him, and threw. He missed. The man didn't shout at us. He smiled at my brother, a small, tired smile, and he put his hand into his coat, and he threw something back. It came straight at us, very fast. My brother caught it so that it wouldn't hit him in the face. "He threw it at me!" he said. "Did you see that? He threw it at me!" The train was gone. He opened his hands. It was 1946, and I'd never seen one before, except in a book. We smelled it. We didn't say anything to each other for a long time. "He threw it to me," said my brother. It was an orange.
-? What did the man throw? => An orange. | It was an orange.
+? What did the man throw? => An orange. | It was an orange. | {The man|He} threw an orange.
 ? Why does the brother change "at" to "to"? :: He understands that it was a present. | He forgets his English. | The man has come back.
 ? We aimed {at} the windows, and we shouted {at} them.
 
@@ -1583,13 +1583,13 @@ Dev: He cares about articles. And lunch.
 Okafor: Good. The last person who cared about articles left us in 1998.
 Dev: When would we leave for Chicago?
 Okafor: Discuss it with your landlady. She's already asked me for a discount.
-? How long is the internship? => Six months. | For six months. | 6 months.
+? How long is the internship? => Six months. | For six months. | 6 months. | {The internship|It} {is|lasts|is for} six months. | {The internship|It} is six months long. | Six months long.
 ? Why does Ms. Okafor want Rafael? :: He noticed a tiny mistake in a contract. | He's good at cooking. | He knows a lot about money.
 ? She's looking {for} two interns, and she doesn't care {about} résumés.
 
 ~read The search party
 At six they asked for volunteers. A woman had left the bus to look at the falls, and she hadn't come back. We were looking for a red coat. I took a flashlight and walked along the river with the driver and two Germans, and we shouted a name, and it was so windy that I couldn't hear what it was. "What do we know about her?" I asked. "Not much," said the driver. "She was quiet. She sat at the back. Nobody talked to her." I began to care about her. By ten I was calling louder than anybody. I thought about her in the dark, waiting for somebody, not knowing how many of us there were. Then the rain stopped, and I took off my coat to shake it. I'd turned it inside out in the afternoon, because of the wind. It's blue on that side. I stood there holding it for a while. I should have said something at once. But nobody had ever looked for me before.
-? What were they looking for? => A red coat. | A woman in a red coat. | A woman. | A woman with a red coat. | A missing woman.
+? What were they looking for? => A red coat. | A woman in a red coat. | A woman. | A woman with a red coat. | A missing woman. | They were looking for {a red coat|a woman in a red coat|a woman|a woman with a red coat|a missing woman}. | A woman who {was missing|hadn't come back}.
 ? Who was the missing woman? :: the narrator | the driver's wife | a German tourist
 ? Nobody had ever looked {for} me before.
 
@@ -1710,13 +1710,13 @@ Rafael: No. I dream about home in Portuguese, and I dream about articles in Engl
 Célia: And who do you dream about in both?
 Rafael: You. You're always telling me to eat.
 Célia: Then go. I'll call you every Sunday, to remind you.
-? What do the bridges remind Rafael of? => Recife. | Of Recife. | Home. | His city.
-? What will Célia remind him to do? => Eat. | To eat. | To eat something.
+? What do the bridges remind Rafael of? => Recife. | Of Recife. | Home. | His city. | {The bridges|They} remind {him|Rafael} of {Recife|home|his city}. | Of {home|his city}.
+? What will Célia remind him to do? => Eat. | To eat. | To eat something. | {Célia|She|His mother} will remind him to {eat|eat something}.
 ? Rafael's heard {from} Ms. Okafor {about} an internship.
 
 ~read Gasoline and oranges
 She came into the shop and asked for something that smelled of gasoline, oranges and rain. I make perfumes; I've heard of stranger things. "What do you think of when you think about him?" I asked. It's always about a him. She thought about it. "Buttons," she said. "A coat against my face." I worked on it for nine days. I dreamed about garages. When she came back, I put a drop on a piece of paper, and she complained about it at once: there was too much orange. He'd only ever had one. It was in his pocket, and it was for her. I took some out. "It still doesn't remind me of him," she said. I warned her about memory. I told her that it isn't a chemist. Then it began to rain, and she held the paper to the wool of her own wet sleeve, and closed her eyes, and she stood there in the middle of my shop, about as tall as a child. I've never heard from her again. She left the bottle. She took the paper.
-? What was in the man's pocket? => An orange. | One orange. | One orange, for her.
+? What was in the man's pocket? => An orange. | One orange. | One orange, for her. | There was {an|one} orange {in it|in his pocket|for her}. | There was {an|one} orange. | An orange for her.
 ? Who was the man, probably? :: her father | the narrator | a chemist
 ? It still didn't remind her {of} him.
 
@@ -1836,14 +1836,14 @@ Rafael: It depends on how well my mother mixed it.
 Judge: Has the bride forgiven you?
 Rafael: She's thanked me for the nut.
 Judge: Then I congratulate you on your defense. Now pass me a piece of the evidence.
-? What does Rafael blame the goat for? => The bottom of the cake. | Eating the bottom of the cake. | The bottom. | For the bottom of the cake. | Eating the bottom half.
-? What is "the evidence"? => The cake. | A piece of cake. | The cake is.
+? What does Rafael blame the goat for? => The bottom of the cake. | Eating the bottom of the cake. | The bottom. | For the bottom of the cake. | Eating the bottom half. | {Rafael|He} blames {the goat|it} for {the bottom of the cake|eating the bottom of the cake|the bottom}. | For eating the bottom {of the cake|half}. | For eating the bottom.
+? What is "the evidence"? => The cake. | A piece of cake. | The cake is. | {"The evidence"|The evidence|It} is {the cake|a piece of cake|a piece of the cake}. | {It's|A piece of} the cake.
 ? The judge congratulated him {on|~for} his defense.
 
 ~read The saint
 When it didn't rain, we blamed the saint. We'd paid for his gold and his new nose, and we depended on him. So in dry years he was carried out of the church and put in the middle of the field without his hat, so that he'd suffer from the sun as we did. The priest didn't approve of it. The saint said nothing. That summer he'd been out there for forty days. The river consisted of stones. We apologized to him for the hat; we didn't give it back. Now, old Marta suffered from nothing but kindness. One night she took her umbrella and walked out to the field, and she opened it, and tied it to his hand, to protect him from the morning. At dawn we found him. The whole village accused her of helping him. The mayor was still shouting when something fell on his hat, and then on mine. That was in 1911. We still can't agree on who to thank for it.
-? What did they do to the saint in dry years? => They put him in the field. | They put him in the middle of the field. | They carried him out of the church. | They left him in the sun. | They put him in the sun. | They put him in the field without his hat.
-? What fell on the mayor's hat? => Rain. | The rain. | A drop of rain. | Water. | Raindrops.
+? What did they do to the saint in dry years? => They put him in the field. | They put him in the middle of the field. | They carried him out of the church. | They left him in the sun. | They put him in the sun. | They put him in the field without his hat. | In dry years, they {put|left} him in {the field|the middle of the field|the sun}. | They {took|carried} him {out of|from} the church and put him in the field. | They {took|carried} him {out of|from} the church. | They put {the saint|him} in the {field|middle of the field} without his hat. | They put {the saint|him} in the {field|middle of the field}. | They made him suffer from the sun.
+? What fell on the mayor's hat? => Rain. | The rain. | A drop of rain. | Water. | Raindrops. | {Rain|The rain|A drop of rain|Water|A raindrop} fell on {it|his hat|the mayor's hat}. | {A|It was a} raindrop. | {It|It had} started to rain.
 ? They accused Marta {of} helping the saint.
 
 ~sound
@@ -1965,13 +1965,13 @@ Tyler: Oh. Whoa. I can explain it to them.
 Lucia: Or you could ask me to dance, and we'll turn it into a waltz.
 Tyler: I don't know how to waltz.
 Lucia: Believe in yourself. And don't step on me.
-? What did Tyler bite into? => The ring. | A ring. | The wedding ring. | Something hard. | Something hard, the ring.
+? What did Tyler bite into? => The ring. | A ring. | The wedding ring. | Something hard. | Something hard, the ring. | {Tyler|He} bit into {the ring|the wedding ring|something hard|a ring}. | {Something metal|It was the ring}.
 ? What do the guests believe? :: that Tyler is proposing to Lucia | that Tyler has broken a tooth | that the party's over
 ? "What's happening {to|~with} the music?"
 
 ~read My grandfather in English
 My grandfather never learned English. He insisted on that. My grandmother translated him for forty years, at banks, at doctors', at school, and she believed in translating freely. "What did he say?" asked my teacher. My grandfather had just said that the school looked like a prison. "He's very happy with everything," said my grandmother. He used to concentrate on her face while she spoke. He could tell that something had happened to his sentence. When she died, I did it. I divided him into short pieces, as you're supposed to, and I was exact. I translated every word into the right word. People were surprised by him, and he lost some friends. One morning, in the bakery, he said something about the bread. I turned it into English, and the baker's face fell. My grandfather looked at him, and he looked at me. "No," he said, slowly. It was the first English that I'd ever heard from him. "Like her."
-? Who translated for the grandfather at first? => His wife. | The grandmother. | My grandmother. | The narrator's grandmother.
+? Who translated for the grandfather at first? => His wife. | The grandmother. | My grandmother. | The narrator's grandmother. | {His wife|The grandmother|The narrator's grandmother|His grandmother|Her grandmother} {did|translated for him}. | {His|Her} grandmother.
 ? What does "Like her" mean? :: Translate me kindly, as she did. | Speak like the teacher. | Buy the bread she liked.
 ? He could tell that something had happened {to} his sentence.
 

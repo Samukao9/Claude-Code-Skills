@@ -58,14 +58,14 @@ Dev: "At the age of twelve I drove a tractor at sixty miles an hour."
 Tyler: That's about my experience.
 Dev: That's about your childhood, Tyler. Is the job on a farm?
 Tyler: It's in a bank.
-? What did Tyler do in 2019? => He sold ninety pairs of skis in a day. | He sold ninety pairs of skis. | Sold ninety pairs of skis in one day.
-? What should "without shoes" be? => Without problems. | Without any problems.
+? What did Tyler do in 2019? => He sold ninety pairs of skis in a day. | He sold ninety pairs of skis. | Sold ninety pairs of skis in one day. | {Tyler|He} sold ninety pairs of skis in {a|one} day. | {In 2019, Tyler|In 2019, he} sold ninety pairs of {skis|skis in a day}.
+? What should "without shoes" be? => Without problems. | Without any problems. | {"Without shoes"|It} should be "without problems".
 ? Why is the résumé a problem? :: It's for a job in a bank. | It's too short. | It's written by hand.
 
 ~read On the phone
 My father was always on the phone and never on time. He sold ladders by telephone to people without houses. "It's not about the ladder," he used to say. He spoke with his hands, although nobody could see them. We went everywhere by bus, because he had lost the car in a bet about the weather. At the age of ten I could answer calls in his voice. One night, when he was in the shower, a woman called about a ladder, and I sold her two. "With or without delivery?" I asked. When he came out, he looked at the paper for a long time. "Two," he said. "What did you tell her?" "That she'd be able to see the lake," I said. He sat down. "By yourself," he said. He was talking about something else.
 ? What did the child discover? :: how to sell like the father | how to swim | how to fix ladders
-? How did the family travel? => By bus. | They traveled by bus. | They went by bus.
+? How did the family travel? => By bus. | They traveled by bus. | They went by bus. | {The family|They} {traveled|went everywhere} by bus.
 ? He sold ladders {by} telephone. (by / with / on)
 
 ~sound
@@ -179,14 +179,14 @@ Maya: Dev?
 Dev: I'm worried about this question. I'm tired of hearing it at interviews.
 Maya: And you, Tyler?
 Tyler: I'm not afraid of anything. Is that a spider? Is that a SPIDER?
-? What is Rafael afraid of? => Silence. | Of silence. | He's afraid of silence.
-? What is Lucia really good at? => Chess. | She's good at chess. | At chess.
+? What is Rafael afraid of? => Silence. | Of silence. | He's afraid of silence. | Rafael is afraid of silence.
+? What is Lucia really good at? => Chess. | She's good at chess. | At chess. | {Lucia|She} is {really good|good} at chess.
 ? What do we discover about Tyler? :: He's afraid of spiders. | He's good at interviews. | He likes silence.
 
 ~read The fear collector
 My neighbor collects fears. He's a quiet man, good with plants and fond of dark chocolate, and people tell him things. "What are you afraid of?" he asks, and he's so interested in the answer that nobody is angry with him for asking. He writes it on a card. He has drawers full of them: dogs, the dark, being forgotten, being remembered for the wrong thing. "Aren't you tired of listening to this?" I asked him. "I'm not tired of it," he said. "I'm grateful for it. I was afraid of everything, and I thought I was the only one." I gave him mine that day. He read it, and he got up, and he was slow at finding the right drawer. "Don't worry about it," he said. "You're in very good company."
 ? Why does the neighbor collect fears? :: They showed him he wasn't alone. | He sells them. | He is a doctor.
-? What is he fond of? => Dark chocolate. | Chocolate. | He's fond of dark chocolate.
+? What is he fond of? => Dark chocolate. | Chocolate. | He's fond of dark chocolate. | {He's|The neighbor is|Her neighbor is|His neighbor is} fond of {dark chocolate|chocolate}.
 ? Are you tired of {listening}? (listen)
 
 ~sound
@@ -297,12 +297,12 @@ Mrs. Novak: Bruno! He's looking at the cakes.
 Lucia: He isn't looking at the cakes. He's waiting for the baker's dog.
 Mrs. Novak: Oh. Well. Nobody thought about that.
 ? What is Bruno doing at the bakery? :: waiting for another dog | eating cakes | hiding from the mailman
-? Does Bruno listen to people? => No. | No, he doesn't. | No, he doesn't listen to anybody.
-? What does Bruno answer to? => Food. | It depends on the food. | To food.
+? Does Bruno listen to people? => No. | No, he doesn't. | No, he doesn't listen to anybody. | {No, Bruno|Bruno|He} doesn't listen to {people|anybody}. | No, he doesn't listen to people.
+? What does Bruno answer to? => Food. | It depends on the food. | To food. | {Bruno|He} answers to food.
 
 ~read The listener
 On the corner of my street there was a man with two chairs and a sign: "I'll listen to you." He didn't ask for money. He didn't look at his phone. People laughed at him in the first week. In the second week a woman sat down and talked about her knee, and then about her son. He never looked for the right words. He waited for hers. "Doesn't it depend on the problem?" I asked him. "Some people need a doctor." "Some do," he said. "I don't fix things. I listen to them until they belong to somebody." I thought about that for days. When winter came he disappeared, and the chairs stayed. Yesterday I sat on one of them, to wait for the bus. A boy came up and looked at me, and then at the sign, and he sat down.
-? What does the man offer people? => He listens to them. | He listens. | Listening. | To listen to them.
+? What does the man offer people? => He listens to them. | He listens. | Listening. | To listen to them. | {The man|He} offers to listen to {them|people}. | {The man|He} listens to {people|them}.
 ? What will probably happen at the end? :: The writer will listen to the boy. | The bus will arrive early. | The boy will take the chair.
 ? The man waited {for} people to find their words. (preposition)
 

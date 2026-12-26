@@ -62,13 +62,13 @@ Lucia: Rafael, sit down. You've been running around all day. What's going on?
 Rafael: I've found out that I can keep a secret.
 Lucia: You? Which one?
 Rafael: Walt's trail. Nine months! And now I'm going away on Sunday, and it wants to get out.
-? What can't Rafael do with his old things? => Throw them away. | Throw anything away. | He can't throw them away. | He can't throw anything away.
+? What can't Rafael do with his old things? => Throw them away. | Throw anything away. | He can't throw them away. | He can't throw anything away. | {Rafael|He} can't {throw them away|throw anything away|throw away his old things|throw his old things away}. | {Throw|Throwing} {them|anything} away. | Get rid of them.
 ? What's really bothering him? :: a secret he's kept for nine months | a bus that's too small | a missing suitcase
 ? "What's going {on}?" (happening)
 
 ~read Twenty-eight days
 I work at a small airport, and my job is to make the birds go away. At five in the morning I drive around the runway with a horn and a flag. The birds look up, think it over and take off, and then the planes can take off, too. One morning in April a goose didn't get up. I got out of the truck and walked over to her. She stood up, turned around and sat down again. There were five eggs under her. The six-ten to Denver was waiting, with ninety people in it. I put down my flag. "There's something wrong with the lights on two," I told the tower. "How long will it take?" they asked. I'd looked it up. "Twenty-eight days," I said. They got by with the other runway, the short one, and nobody found out until May, when the six-ten slowed down, stopped and turned on all its lights. Six geese were going across, in a line. They didn't hurry up.
-? What is the narrator's job? => To make the birds go away. | Making the birds go away. | To scare the birds away. | Scaring birds away. | Scaring the birds away. | Keeping birds off the runway. | To keep the birds off the runway. | Keeping the birds off the runway.
+? What is the narrator's job? => To make the birds go away. | Making the birds go away. | To scare the birds away. | Scaring birds away. | Scaring the birds away. | Keeping birds off the runway. | To keep the birds off the runway. | Keeping the birds off the runway. | {The narrator's|His|Her} job is to {make the birds go away|scare the birds away|scare away the birds|keep the birds off the runway|scare birds away|keep birds away from the runway}. | {He|She|The narrator} {scares|keeps} {birds|the birds} away from the runway. | {He|She|The narrator} {scares|keeps} {birds|the birds} away. | To {keep|scare} {birds|the birds} away from the runway. | To {keep|scare} {birds|the birds} away. | {He|She} works at {an|a small} airport.
 ? What takes twenty-eight days? :: goose eggs | repairing the lights | the trip to Denver
 ? They got {by} with the other runway, the short one. (they managed)
 
@@ -187,13 +187,13 @@ Dev: Rafael!
 Rafael: I'm crossing it out. "Weaknesses." I let secrets out.
 Dev: You can't put that on a bank's form!
 Rafael: But if I leave it out, that's another secret.
-? What did Rafael drop out of? => A choir. | The choir. | He dropped out of a choir. | Out of a choir.
+? What did Rafael drop out of? => A choir. | The choir. | He dropped out of a choir. | Out of a choir. | {Rafael|He} dropped out of {a|the} choir. | Out of the choir.
 ? Why doesn't he want to leave out his weakness? :: Then he'd have one more secret to keep. | The form's too short. | He's proud of it.
 ? "Leave it {out}," said Dev, about the choir.
 
 ~read Section C
 The form was eleven pages long, and my father and I filled it out at the kitchen table. I was nine. He said the answers, and I wrote them in, because I could spell. How many rooms? Did we eat out? Did anybody smoke? He left out the smoking. Section C said, "Reasons." My father got up and went out. I watched him through the window, walking in and out of the garage. When he came in, he said, "Put in the garden." I put in the garden. "Put in the dog." We handed it in on Monday, and a lady read it while we sat there with our hands on our knees. She got to section C, and she took off her glasses. I'd crossed out the garden. I'd crossed out the dog. "There are two of us and four chairs," I'd written. She moved in at Easter, with a plastic bag and a plant. She was seven. She didn't come out of her room until Wednesday. Then she came down, looked at the table and asked which one was hers.
-? What did the child write in section C? => There are two of us and four chairs. | That there were two of them and four chairs. | "There are two of us and four chairs."
+? What did the child write in section C? => There are two of us and four chairs. | That there were two of them and four chairs. | "There are two of us and four chairs." | {The child|He|She|The narrator} wrote {that there were|there are} two of {them|us} and four chairs.
 ? What was the form for? :: taking a child into their home | selling the house | getting a dog
 ? The father left {out} the smoking. (he didn't mention it)
 
@@ -312,12 +312,12 @@ Walt: Did they tell you not to point?
 Rafael: No. Nobody ruled that out.
 Walt: Then put down your cup, son, and point.
 ? Why has Rafael been eating so much cheese? :: to stop himself from telling the secret | because he skips breakfast | because it's free
-? What does Walt ask him to do? => Point. | To point. | Put down his cup and point. | Put down the cup and point. | He asks him to point.
+? What does Walt ask him to do? => Point. | To point. | Put down his cup and point. | Put down the cup and point. | He asks him to point. | {Walt|He} asks {him|Rafael} to {point|put down his cup and point}. | {Walt|He} tells {him|Rafael} to {point|put down his cup and point}.
 ? He promised not to blurt it {out}.
 
 ~read Eight bars
 Every Thursday a man came in to try out the pianos. He tried out the brown one and the black one, and he always played the same eight bars, and stopped. He never bought anything. My boss wanted to throw him out. "He'll run out of pianos," I pointed out. "Give him time." But I couldn't figure out why he stopped there. It was a lovely tune, and it had no end. I lay awake trying to work it out. Then I noticed the woman at the bus stop across the street. She was there every Thursday, and she let every bus go by. One day I'd had enough. When he got to the eighth bar, I opened the door, so that all the heat went out, and I whistled the rest, as I'd worked it out in bed. The woman put down her bag. "It doesn't go like that," she said. She crossed the street, took off one glove and showed us. It turned out that he'd only ever known his half.
-? What did the man play every Thursday? => The same eight bars. | Eight bars. | The same tune. | He played the same eight bars.
+? What did the man play every Thursday? => The same eight bars. | Eight bars. | The same tune. | He played the same eight bars. | {The man|He} played {the same eight bars|eight bars|the same tune} every Thursday. | {The man|He} played {the same eight bars|eight bars|the same tune}. | Every Thursday, {the man|he} played the same eight bars.
 ? Why did he always stop after eight bars? :: The rest of the tune was hers. | The piano was broken. | The boss threw him out.
 ? The narrator couldn't figure {out} why he stopped there.
 
@@ -434,13 +434,13 @@ Grace: You will fall. Then you'll take off your hat, shake it and put it on agai
 Walt: This boot won't go on.
 Grace: Walt, take off your slippers first.
 Walt: Oh. I'd forgotten I had them on.
-? What has Walt been putting off since 1987? => Learning to ski. | Skiing. | He's been putting off learning to ski. | Learning how to ski.
-? Why won't the boot go on? => He's still wearing his slippers. | He has his slippers on. | He's wearing slippers. | He still has his slippers on. | Because he has his slippers on. | Because he's still wearing his slippers. | He has slippers on.
+? What has Walt been putting off since 1987? => Learning to ski. | Skiing. | He's been putting off learning to ski. | Learning how to ski. | {Walt|He} has been putting off {learning to ski|learning how to ski|skiing} since 1987. | {Walt|He} has been putting off {learning to ski|learning how to ski|skiing}.
+? Why won't the boot go on? => He's still wearing his slippers. | He has his slippers on. | He's wearing slippers. | He still has his slippers on. | Because he has his slippers on. | Because he's still wearing his slippers. | He has slippers on. | Because he's wearing his slippers. | Because he's wearing slippers. | {The boot|It} won't go on because {he's still wearing his slippers|he has his slippers on}. | {Walt|He} is still wearing his slippers. | {Walt|He} is wearing his slippers. | {He|Walt} {hasn't taken|didn't take} his slippers off.
 ? "The snow's setting {off|~out} without you" means that it's melting.
 
 ~read Leave it on
 Mrs. Aldridge left a light on in her front window every night for thirty-one years. It was for her son, who'd set off for the coast one morning after an argument about his hair. People pointed out that by now he probably didn't have any. "I'll turn it off when he comes in," she said. When she died, the house was sold to a nice young couple who worried about electricity. They put on the heat, took off the old wallpaper and, at eleven o'clock, turned off the light. At ten past eleven the last bus from the station drove straight across the road, through the fence and into their roses. Nobody was hurt. The driver got off, with his hat still on, and stood looking at the dark window. "But that's where I turn," he said. "That's where everybody turns." The light's on again now. It's in the contract of the house. There's a line about the son, too, just in case.
-? Why did Mrs. Aldridge leave the light on? => For her son. | It was for her son. | She was waiting for her son. | Because she was waiting for her son. | Because of her son. | So her son could find his way home.
+? Why did Mrs. Aldridge leave the light on? => For her son. | It was for her son. | She was waiting for her son. | Because she was waiting for her son. | Because of her son. | So her son could find his way home. | {Mrs. Aldridge|She} left {it|the light|a light} on for her son to come home. | {Mrs. Aldridge|She} left {it|the light|a light} on for her son. | In case her son {came back|came home}. | So her son {could|would} {come back|come home|find his way home}. | {Because she|She} wanted her son to {come back|come home|find his way home}. | {Mrs. Aldridge|She} was waiting for her son to come {back|home}.
 ? Why did the bus end up in the roses? :: The driver used the light to know where to turn. | The driver had fallen asleep. | The couple had called him.
 ? The new couple turned {off|~out} the light at eleven.
 
@@ -559,13 +559,13 @@ Tyler: Whoa! That was a turn! You turned!
 Walt: I was trying to get away from the singing.
 Tyler: Now don't show off. There are thirty more.
 Walt: Then let's get on with it, son. My legs are older than this hill.
-? How many turns are left? => Thirty. | 30. | Thirty turns. | Thirty more.
+? How many turns are left? => Thirty. | 30. | Thirty turns. | Thirty more. | There are thirty turns {left|more}. | There are thirty turns. | There are thirty {left|more}. | There are thirty. | {Thirty|There are thirty} more turns. | Thirty turns left.
 ? Why did Walt turn? :: He wanted to escape from Tyler's singing. | Grace told him off. | He saw a goat.
 ? Walt had been up there a hundred times, but he'd never gotten {off}.
 
 ~read This is you
 I doze off on trains. I doze off on the 6:14 every evening, and for two years somebody has said, "This is you." She's a woman with a blue bag. I wake up, I get off, the doors close, and the train goes on with her in it. I've never said anything but "Thanks." We get along very well. Once I kept on sleeping, and she told me off, in a whisper, and I was proud of it all night. Last month an alarm went off in the tunnel, and we stood there for an hour. People got on with their newspapers. "Do you still have far to go?" I asked her. She looked down at her bag. She isn't a person who shows off. "Not really," she said. "I'm on Mill Street." When the lights came back on, I looked at the map above the door. Mill Street is nine stops before mine.
-? What does the woman do for the narrator every evening? => She wakes him up. | She wakes the narrator up. | She wakes him. | She wakes the narrator. | She tells him when to get off. | She tells him it's his stop. | She wakes her up.
+? What does the woman do for the narrator every evening? => She wakes him up. | She wakes the narrator up. | She wakes him. | She wakes the narrator. | She tells him when to get off. | She tells him it's his stop. | She wakes her up. | {Every evening, she|The woman|She|Every evening, the woman} {wakes him up|wakes her up|wakes the narrator up|wakes up the narrator|wakes him|wakes the narrator}. | {The woman|She} tells {him|the narrator|her} {when to get off|that it's his stop|that it's her stop|it's his stop|it's her stop}. | She wakes {him|her} up at {his|her} stop.
 ? What does the narrator find out? :: She stays on the train nine extra stops to do it. | She lives on the same street. | She's afraid of tunnels.
 ? An alarm went {off} in the tunnel.
 
@@ -683,13 +683,13 @@ Maya: Is there? Look at that.
 Walt: Somebody cut down these trees by hand. You know, Joan came home from her sister's one summer with terrible blisters. "Gardening," she said.
 Maya: And?
 Walt: Her sister lived on the fourth floor.
-? How many times has Walt fallen down? => Eleven. | 11. | Eleven times. | 11 times.
+? How many times has Walt fallen down? => Eleven. | 11. | Eleven times. | 11 times. | {Walt|He} has fallen down eleven times. | {Walt|He} has fallen eleven times. | {Walt|He} fell down eleven times. | {Walt|He} fell eleven times.
 ? Why does the fourth floor matter? :: There was no garden up there, so Joan had been somewhere else. | Joan was afraid of heights. | The elevator had broken down.
 ? Tyler's writing {down} every fall.
 
 ~read The right way up
 At six every morning I put up my flag, and forty yards away he put up his. At dusk we took them down. We weren't allowed to speak to each other; it was written down somewhere. In eleven years nothing bigger than a goat had crossed that border. When there was a game on, I turned up my radio so that he could hear it, too, and if my side scored, I turned it down, to be polite. One January the snow came down for nine days, and on the tenth morning there was only one flag. I sat down. I stood up. The rule was up on the wall. I took it down, to read it better, and then I walked over. He was lying on the floor with his boots on. I lit his stove, warmed up some soup and put up his flag. By noon he could sit up. We looked at it through the window, and nobody said a word, as we'd been told. Then he got up, went out in his blanket, took it down and put it up again, the right way up.
-? What did the two men do at dusk? => They took down their flags. | They took their flags down. | They took down the flags. | They took the flags down. | They took them down.
+? What did the two men do at dusk? => They took down their flags. | They took their flags down. | They took down the flags. | They took the flags down. | They took them down. | At dusk, {they|the two men} took {down their flags|their flags down|down the flags|the flags down|them down}. | {Every day, they|The two men} {lowered|took down} their flags. | They lowered {the|their} flags.
 ? Why did the narrator turn down the radio? :: He didn't want to hurt the other man's feelings. | He wanted to save the battery. | He hated the game.
 ? One morning the other man hadn't put {up} his flag.
 
@@ -809,13 +809,13 @@ Maya: Thirty-nine years.
 Walt: I was waiting for a good moment. What's in there?
 Maya: Two cups, and some hot chocolate from 1988.
 Walt: She always said I'd show up late.
-? What does Walt finally tell Joan? => That he can't ski. | He can't ski. | "I can't ski." | I can't ski. | That he could never ski. | That he couldn't ski.
+? What does Walt finally tell Joan? => That he can't ski. | He can't ski. | "I can't ski." | I can't ski. | That he could never ski. | That he couldn't ski. | {Walt|He} finally tells {her|Joan} {that he can't ski|he can't ski|the truth|that he couldn't ski|that he could never ski|that he never could ski}. | {Walt|He} tells {her|Joan} {that he can't ski|he can't ski|the truth|that he couldn't ski|that he could never ski|that he never could ski}. | The truth.
 ? Who had Walt already told? :: everybody except Joan | only Joan's sister | only Maya
 ? He'd told a lie, and he couldn't keep up {with} it.
 
 ~read Shoelaces
 My father was a fast walker, and on Sundays I had to run to keep up with him. But he had bad shoelaces. Every hundred yards or so one of them came undone, and he'd kneel down and tie it, grumbling, and I'd catch up. "These shoes will be the end of me," he'd say. I felt sorry for him. We always ended up at the top together. I grew up. I took up running. Last Sunday we went up there again. He's eighty-three. He won't use a cane, and he'd told me in the car that he didn't want anybody slowing down for him. After a hundred yards I looked back, and he was a long way behind. I stopped. I knelt down. "What's the matter?" he called. "These shoes," I said. He came up to me, breathing hard. He looked at my shoelaces, which were perfectly all right, and then he looked at me. "Well," said my father, "it took you long enough."
-? How old is the father now? => Eighty-three. | 83. | He's eighty-three. | Eighty-three years old. | He is 83.
+? How old is the father now? => Eighty-three. | 83. | He's eighty-three. | Eighty-three years old. | He is 83. | {The father|He|His father|Her father} is eighty-three {years old|now}. | {The father|He|His father|Her father} is eighty-three.
 ? Why did the father stop so often in the old days? :: so that the child could catch up | because his shoes were old | because he was tired
 ? On Sundays I had to run to keep up {with} him.
 
@@ -938,12 +938,12 @@ Mrs. Novak: It's taken. She moved in this morning.
 Rafael: Who did?
 Mrs. Novak: Your mother.
 ? Why does Mrs. Novak tear up the bill? :: She feels that she owes him for his company. | She can't read her own writing. | He's already paid it.
-? Who has moved into Rafael's room? => His mother. | His mother has. | Rafael's mother. | Célia. | Rafael's mother has.
+? Who has moved into Rafael's room? => His mother. | His mother has. | Rafael's mother. | Célia. | Rafael's mother has. | {His mother|Rafael's mother|Célia} has moved {in|into it|into his room|into Rafael's room}. | {Célia|Rafael's mother|His mother} {has|is living there now}.
 ? She's put up {with} him for two winters.
 
 ~read The national soup
 My uncle came from a country that he'd made up. He'd shown up at the border in 1951 with no papers, and when the officer asked him where he was from, he came up with a word. The officer looked it up. He looked it up twice. He didn't want to admit that he couldn't find it. So my uncle got in, and then he was stuck with it. He had to come up with a flag, and a king, and a soup that people ate on the first Monday in May. We children mixed up the rivers, and he told us off. My aunt put up with all of it, even the song, which had nine verses. When somebody brought up the truth, he looked so sad that they dropped it. At his funeral a very old man whom nobody knew came up to my aunt. He took a small paper flag out of his hat. It was the right one. "It's Monday," he said. "Would it be all right if I came for the soup?"
-? Why couldn't the officer find the country? => It didn't exist. | It wasn't real. | He'd made it up. | The uncle had made it up. | Because it didn't exist. | It was made up. | The uncle made it up. | It doesn't exist.
+? Why couldn't the officer find the country? => It didn't exist. | It wasn't real. | He'd made it up. | The uncle had made it up. | Because it didn't exist. | It was made up. | The uncle made it up. | It doesn't exist. | Because {it wasn't real|he'd made it up|the uncle had made it up|the uncle made it up|there was no such country|it doesn't exist}. | {The country|It} {didn't exist|wasn't real|was invented}. | There was no such {country|place}. | {The uncle|He} invented it. | {The|His|Her} uncle had {made it up|invented it}.
 ? What's surprising about the old man's flag? :: It belongs to a country that was never real. | It's too small for a funeral. | It's upside down.
 ? My aunt put up {with} all of it, even the song.
 
@@ -1063,13 +1063,13 @@ Walt: I know. People come back here. They can't even ski, and they come back.
 Rafael: I don't know how to say goodbye.
 Walt: Nobody does. Say "See you."
 Rafael: See you. Slowly.
-? What does Walt give Rafael? => A cup. | Joan's cup. | One of the two cups. | One of the cups. | The second cup. | His wife's cup. | He gives him a cup. | He gives him Joan's cup.
+? What does Walt give Rafael? => A cup. | Joan's cup. | One of the two cups. | One of the cups. | The second cup. | His wife's cup. | He gives him a cup. | He gives him Joan's cup. | {Walt|He} gives {him|Rafael} {a cup|one of the two cups|one of the cups|Joan's cup|the second cup|his wife's cup}.
 ? What's the cup for? :: the day he has something important to say | his coffee on the bus | the bank's kitchen
 ? "I'll bring it {back}, Walt."
 
 ~read Room for two
 An old man is sitting on a bench at the bottom of a ski hill. Most of the snow has gone away. A bus has just driven away, too, and he's waved, and somebody has waved back, all the way to the corner. He puts his cup away in his coat. Then a young woman comes up the road in new ski boots. They're so new that the price is still on them. "Are you closed?" she asks. "Since Friday." "Oh, what a pity!" she says, and she sits down rather fast. "I would have loved to ski." The old man looks at her boots. They're on the wrong feet. "You ski?" "Of course." She doesn't look at him. "My boyfriend's just parking the car. I told him... I mean, he knows. I've skied all my life." Behind the trees there's a trail with thirty-one turns, none of which is steep. The old man looks back at it for a moment. Then he moves over. "Sit back," he says. "Before he gets back, I'll tell you about my wife."
-? What's wrong with the woman's boots? => They're on the wrong feet. | They are on the wrong feet. | The boots are on the wrong feet.
+? What's wrong with the woman's boots? => They're on the wrong feet. | They are on the wrong feet. | The boots are on the wrong feet. | {The boots|The woman's boots|They|Her boots} are on the wrong feet. | {She|The woman} has them on the wrong feet. | {She|The woman} is wearing them on the wrong feet.
 ? Can she ski? :: No, but she's told her boyfriend that she can. | Yes, she's skied all her life. | Yes, but she's hurt her foot.
 ? Why does the old man want to tell her about his wife? :: He once told the same lie. | He's forgotten her question. | He wants her to go away.
 

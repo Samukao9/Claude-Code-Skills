@@ -56,13 +56,13 @@ Mrs. Novak: Good. When I came here, I said "I want very much a job". A man gave 
 Rafael: What did you do?
 Mrs. Novak: I sat down. I was tired.
 ? What was wrong with Rafael's first sentence? :: The object was far from the verb. | He forgot the time. | He didn't eat soup.
-? What did the man give Mrs. Novak? => A chair.
+? What did the man give Mrs. Novak? => A chair. | {The man|He} gave {her|Mrs. Novak} a chair.
 ? [Corrija] I want very much a job. => I want a job very much. | I very much want a job. | I really want a job.
 
 ~read The letter that arrived late
 My great-grandfather wrote letters slowly, in English, at the kitchen table, after work. He put every word in its place like a man who lays bricks. "I send you my love from Wisconsin in winter." He sent one letter to his brother in 1931. It went to the wrong town, slept in a post office for ninety years, and came to our house by mistake last spring. We opened it carefully at the same table. "I have learned the language well," it said. "I can say everything here now, in the correct order, to everyone, except the things I want to say to you."
 ? Why is the letter sad? :: The language didn't help him say what mattered. | He had no paper. | His English was bad.
-? How long was the letter lost? => Ninety years. | About ninety years. | For ninety years. | 90 years. | For about ninety years.
+? How long was the letter lost? => Ninety years. | About ninety years. | For ninety years. | 90 years. | For about ninety years. | {The letter|It} was lost for {ninety years|about ninety years}.
 ? [Ponha em ordem] slowly / wrote / he / table / at / letters / the => He wrote letters slowly at the table. | He wrote letters at the table slowly. | He slowly wrote letters at the table. | Slowly he wrote letters at the table.
 
 ~sound
@@ -168,14 +168,14 @@ Dev: I'm usually very funny in the morning.
 Lucia: You're usually asleep.
 Rafael: Can I also write one? "Rule four: we will probably break all the rules."
 Mrs. Novak: I have always liked that one.
-? What does Rafael always do? => He sings in the shower. | Sings in the shower. | He always sings in the shower.
+? What does Rafael always do? => He sings in the shower. | Sings in the shower. | He always sings in the shower. | {Rafael|He} always sings in the shower.
 ? What does Lucia say about Dev's mornings? :: He's usually asleep. | He's always funny. | He sings.
 ? [Ponha em ordem] break / will / probably / we / rules / the => We will probably break the rules. | We probably will break the rules. | Probably we will break the rules.
 
 ~read Never, usually, always
 My father never says "I love you." He usually says, "Did you check the oil?" When I moved away, he didn't cry; he also didn't let go of my car door. We talk on Sundays. He always asks about the weather first, and he has often been wrong about it, and he has never admitted it. Last Sunday there was a long silence. "I just wanted to say something," he said. "I've always..." I waited. I could hear the kitchen clock in the house where I had once been small. "I've always checked your oil," he said, "every time you came home, before you got up." I had never known that. I'm still thinking about it. I also checked. It was full.
 ? How does the father show love? :: He takes care of the car. | He writes letters. | He says it on Sundays.
-? What had the writer never known? => The father always checked the oil. | He always checked the oil. | That he checked the oil. | That his father checked the oil. | That her father checked the oil.
+? What had the writer never known? => The father always checked the oil. | He always checked the oil. | That he checked the oil. | That his father checked the oil. | That her father checked the oil. | {The writer|He|She} had never known {that|that his father had always checked the oil|that her father had always checked the oil|that his father always checked the oil|that her father always checked the oil}. | {That his|That her|His|Her} father always checked {the oil|his oil|her oil}. | {The|His|Her} father checked the oil every time {he|she|the writer} came home.
 ? He {usually|normally|generally} says, "Did you check the oil?" (most of the time)
 
 ~sound
@@ -286,13 +286,13 @@ Maya: And the guests?
 Rafael: There's one outside. She's been there since five thirty. She's still smiling.
 Maya: That's Eleanor. Open the door!
 ? What happened to the coffee? :: Tyler drank it. | It hasn't arrived yet. | Rafael forgot it.
-? Has Lucia arrived? => Not yet. | No, not yet. | No, she hasn't. | No.
+? Has Lucia arrived? => Not yet. | No, not yet. | No, she hasn't. | No. | {No, Lucia|No, she|Lucia|She} hasn't arrived yet. | {No, Lucia|Lucia} hasn't arrived. | No, she hasn't arrived.
 ? Why is it urgent to open the door? :: An old lady is waiting in the cold. | The coffee is outside. | Tyler is angry.
 
 ~read The light is still on
 It's two in the morning, and the light in the window across the street is still on. I've already counted the cars, the stars and my mistakes. The baby hasn't slept yet, and neither have I. Across the street somebody is walking up and down with something small in their arms. We've never spoken. In the first week I lifted one hand, and the shape in the window lifted one too. It's already been two months. The person still doesn't know my name, and I haven't learned theirs yet. "Are you asleep yet?" I ask the baby. She isn't. But she's stopped crying, and she's still looking at the light.
 ? Who is the person across the street? :: another parent with a baby | a thief | an old friend
-? How long has this been happening? => Two months. | For two months. | About two months.
+? How long has this been happening? => Two months. | For two months. | About two months. | {This|It} has been happening for {two months|about two months}.
 ? The baby hasn't slept {yet}. (until now)
 
 ~sound
@@ -403,12 +403,12 @@ Rafael: All of us.
 Mrs. Novak: Hmm. Bring me the hammer. And a nail.
 ? What did Dev give Lucia? :: half a dictionary | a brick | a photo
 ? What does Mrs. Novak want to do with the photo? :: hang it on the wall | throw it away | give it back
-? Who gave the photo to Mrs. Novak? => All of them. | They all did. | Everybody. | Everyone. | All of us.
+? Who gave the photo to Mrs. Novak? => All of them. | They all did. | Everybody. | Everyone. | All of us. | {All of them|They all|Everybody|They} gave {it to her|her the photo|the photo to Mrs. Novak|the photo to her}. | {Everybody|All of them} did.
 
 ~read The chain
 In 1962 a woman on a train gave my grandfather a coat. He was seventeen, it was January, and he had a shirt. "I can't pay you," he told her. "Give it to somebody," she said. "Not now. When you don't need it." He wore it for eleven years. Then he gave it to a man at a bus station, and he told him the same thing. That's the whole story; he told it to us every winter. Last month I showed a photo of the coat to a friend. She looked at it for a long time. She sent it to her mother. Her mother sent us a photo back: a boy, a snowman, and on the snowman, the coat.
 ? What was the price of the coat? :: to give it to somebody else one day | eleven dollars | a shirt
-? Who did the grandfather give it to? => A man at a bus station. | To a man at a bus station. | A man at the bus station.
+? Who did the grandfather give it to? => A man at a bus station. | To a man at a bus station. | A man at the bus station. | {The grandfather|He|His grandfather|Her grandfather} gave it to a man at {a|the} bus station.
 ? What do we discover at the end? :: The coat continued its journey. | The coat was stolen. | The friend's mother was on the train.
 
 ~sound

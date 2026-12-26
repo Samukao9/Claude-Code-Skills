@@ -56,14 +56,14 @@ Rafael: A potato with a hat?
 Dev: It's a rabbit, Rafael. A rabbit in a hat.
 Rafael: That's an ear? I thought it was an arm.
 Dev: You're an economist. Don't be an art critic.
-? What did Dev draw? => A rabbit in a hat. | A rabbit. | A rabbit with a hat.
+? What did Dev draw? => A rabbit in a hat. | A rabbit. | A rabbit with a hat. | {Dev|He} drew {a rabbit in a hat|a rabbit|a rabbit with a hat}.
 ? Why couldn't Rafael guess? :: The drawing was bad. | He didn't know the word. | It was dark.
 ? A rabbit is {an} animal. (a / an)
 
 ~read What are you?
 "What are you?" the child asked. "I'm a teacher," I said. "No. What ARE you?" I thought about it. "I'm a woman. A daughter. An aunt." She waited. "I'm a person who can't swim," I said. "I'm an early bird. I'm a Capricorn." "A what?" "A kind of goat." She nodded, as if that explained a lot. "And you?" I asked. She put down her ice cream. "I'm a pirate," she said, "but it's a secret, and I'm on a break."
 ? Why wasn't "I'm a teacher" enough for the child? :: She wanted to know more than a job. | She hates school. | She didn't hear.
-? What is the child, in her own words? => A pirate. | She's a pirate. | She is a pirate.
+? What is the child, in her own words? => A pirate. | She's a pirate. | She is a pirate. | {The child|She} is a pirate. | She says she's a pirate.
 ? What is a Capricorn here? :: a kind of goat, a sign | a kind of bird | a job
 
 ~sound
@@ -174,7 +174,7 @@ Maya: Benches?
 Rafael: Six benches, four shelves, two ladders and nine people asking me when we open.
 Maya: Tyler, what's the mouse's name?
 Tyler: Total.
-? How many helmets have mice in them? => Three. | 3. | Three helmets. | Three of them.
+? How many helmets have mice in them? => Three. | 3. | Three helmets. | Three of them. | {Three|Three helmets|Three of them} have mice in them. | There are mice in three helmets.
 ? How many poles are there in all? :: 599 | 300 | 299
 ? What does Tyler do with the mouse? :: He gives it a name. | He sells it. | He puts it outside.
 
@@ -291,14 +291,14 @@ Lucia: Two loaves of bread, a bottle of oil, some patience.
 Dev: Where do they sell that?
 Lucia: Next to the correct English. It's very expensive.
 ? What's the difference between "a chicken" and "some chicken"? :: the whole animal or a quantity of meat | the price | the color
-? How much bread do they need? => Two loaves. | Two loaves of bread. | 2 loaves.
+? How much bread do they need? => Two loaves. | Two loaves of bread. | 2 loaves. | They need two loaves of bread. | They need two loaves.
 ? Why does Lucia ask for patience? :: Dev corrects her too much. | It's cheap. | They have no money.
 
 ~read Salt
 My grandmother never measured anything. "Some salt," she said. How much? "Some." A little water, some flour, butter, but not too much butter. When she died, my mother found a notebook with one recipe in it. It said: "Flour. Water. Salt. Time." We tried. We used a cup of flour, then two cups. We used cold water, warm water, a different oven. It was bread, but it wasn't hers. Last Sunday my daughter, who is five, put her small hand in the salt and threw it in. "How much was that?" I asked. "Some," she said. It was perfect.
 ? Why couldn't they repeat the recipe? :: It didn't give quantities. | It was in another language. | They had no salt.
 ? What did the daughter do like her great-grandmother? :: She didn't measure. | She burned the bread. | She wrote it down.
-? How much salt did she use? => Some. | "Some." | Some salt. | A handful.
+? How much salt did she use? => Some. | "Some." | Some salt. | A handful. | She used {some|some salt|a handful|a handful of salt}.
 
 ~sound
 use: weak-forms, final-consonants
@@ -409,12 +409,12 @@ Agent: The computer says it's in "MKX". That's not an airport.
 Rafael: So what do I do?
 Agent: Can I give you some advice? Buy a toothbrush. And hope.
 ? What is the problem? :: They don't know where the luggage is. | The luggage is too heavy. | The computer is broken.
-? What does the agent advise him to buy? => A toothbrush.
+? What does the agent advise him to buy? => A toothbrush. | {The agent|He|She} advises him to buy a toothbrush. | To buy a toothbrush. | Buy a toothbrush.
 ? How much information does the agent have? :: almost none | a lot | exactly what he needs
 
 ~read A piece of furniture
 In my first apartment there was one piece of furniture: a door. It lay on four boxes, and it was the table, the desk and, when my brother visited, the bed. I had no money, no hot water and a lot of work. Everybody gave me advice. "Get a rug." "Get a job with a view." The best piece of advice came from the old man downstairs. "Don't buy anything for a year," he said. "Then you'll know what you need." After a year I needed a chair. One. I've had a lot of furniture since then, and beautiful light, and good soap. I've never again known what I needed.
-? What did the writer use as a table? => A door. | A door on four boxes. | An old door.
+? What did the writer use as a table? => A door. | A door on four boxes. | An old door. | {The writer|He|She|They} used {a door|an old door|a door on four boxes} as a table. | {He|She|The writer} used {a door|an old door}.
 ? What was the old man's advice? :: wait before you buy | buy a rug | change your job
 ? What does the last sentence suggest? :: Life was clearer with less. | The furniture was bad. | The writer is poor now.
 
@@ -530,7 +530,7 @@ Tyler: It's the only one with a duck.
 
 ~read A key
 I found a key in a coat. The coat was from a secondhand store, and the key was small, for a box or a diary. I tried it at home: the desk, the window, the old piano. Nothing. I put an ad in the paper: "Found: a key." I got a letter, two phone calls and a visit. The visitor was a woman of about eighty. She looked at the key, but she didn't take it. "It's the right one," she said. "Do you want it?" I asked. "No, dear," she said. "I have the box. I just wanted to know that the key was with somebody nice."
-? Where did the writer find the key? => In a coat. | In a secondhand coat. | In the coat.
+? Where did the writer find the key? => In a coat. | In a secondhand coat. | In the coat. | {The writer|He|She} found {the key|it} in {a coat|a secondhand coat|the coat}. | It was in {a coat|a secondhand coat}.
 ? Why doesn't the woman take the key? :: She prefers to leave the box closed. | It's the wrong key. | She lost the box.
 ? The writer found {a} key in {a} coat. (a / the)
 
@@ -641,11 +641,11 @@ Dev: Is that skiing advice or life advice?
 Eleanor: It's the same thing.
 ? Why did Dev think the sky was orange? :: City lights hide the stars. | He is color-blind. | It was sunset.
 ? What does Eleanor mean by "the next ten feet"? :: Think about the next step, not the whole way. | The run is ten feet long. | She has big feet.
-? How old was she the first time? => Six. | 6. | She was six. | Six years old.
+? How old was she the first time? => Six. | 6. | She was six. | Six years old. | She was {six|six years old} {the first time|at the time}. | She was six years old.
 
 ~read The piano on the ice
 In the middle of the lake there was a piano. Nobody knew how it got there. In the morning the first person to see it was the mailman, and by noon the whole town was on the ice. A boy who had never played in front of anyone sat down. He played with gloves on. The sound went up into the sky and came back later, from the trees. The newspaper said it was a joke. The radio said it was art. In the evening the piano was still there, black, with snow on the top. In April it went down, very slowly, and for a second, people say, you could hear the sea.
-? When did the piano disappear? => In April. | April. | In the spring.
+? When did the piano disappear? => In April. | April. | In the spring. | {The piano|It} disappeared {in April|in the spring}.
 ? What happened to it? :: It sank when the ice melted. | Somebody stole it. | The boy took it home.
 ? The newspaper and the radio had __ opinions. :: different | the same | no
 
@@ -758,12 +758,12 @@ Rafael: Why? She works there. She sells coffee.
 Dev: And who's that man behind bars?
 Rafael: That's my uncle. He's at the zoo. He cleans it.
 ? Why is Rafael's grandmother in the hospital? :: She works there. | She is sick. | She is visiting a friend.
-? Where is his uncle? => At the zoo. | The zoo. | He's at the zoo.
+? Where is his uncle? => At the zoo. | The zoo. | He's at the zoo. | {His uncle|He} is at the zoo.
 ? "He's in school" means... :: he is a student | he is a teacher | he is in the building now
 
 ~read Places
 When my father says "I'm going to church," he means he's going fishing. The lake is quiet, he says, and you have to get up early, and most of the time you don't get an answer. When my mother says "I'm going to bed," she means she's going to read until two. My brother went to prison every Thursday for ten years; he taught painting there. And when I say "I'm going home," I never know which one I mean: the house with the green door, the city where I work or the kitchen where all of them are talking at the same time, in a language I've started to forget.
-? What does the father do instead of going to church? => He goes fishing. | He fishes. | Fishing. | He's going fishing.
+? What does the father do instead of going to church? => He goes fishing. | He fishes. | Fishing. | He's going fishing. | The father {goes fishing|fishes}. | {The father|He} goes fishing instead of going to church.
 ? Why did the brother go to prison? :: He was a painting teacher there. | He stole a painting. | He was a police officer.
 ? How does the writer feel about "home"? :: It's more than one place. | It's a boring word. | It's the office.
 
@@ -870,7 +870,7 @@ Rafael: That's beautiful.
 Mrs. Novak: It's not beautiful, it's one in the morning. Is that the cheese I was saving?
 Rafael: Cheese is for sharing, Mrs. Novak.
 Mrs. Novak: Cheese is. That cheese isn't.
-? How much is the rent? => Ninety dollars. | $90. | 90 dollars.
+? How much is the rent? => Ninety dollars. | $90. | 90 dollars. | {The rent|It} is {ninety dollars|$90}. | It costs ninety dollars.
 ? What did Rafael do? :: He ate her special cheese. | He paid the rent. | He made dinner.
 ? What's the difference in "Cheese is. That cheese isn't"? :: all cheese and one specific cheese | good and bad cheese | cheap and expensive cheese
 
@@ -878,7 +878,7 @@ Mrs. Novak: Cheese is. That cheese isn't.
 I don't understand golf. I don't understand why people clap when a plane lands; the pilots don't clap when we eat. Children are honest, and adults are polite, and I don't know when the change happens. Cats own houses. Time is slow in dentists' offices and fast in kitchens. Most people are afraid of silence, but the silence after a good song is the best part of the music. I understand cheese. I understand rain. And I understand my mother, now, when she says that life is short, because she says it while she's doing the dishes, slowly, at the window.
 ? What does the writer say about silence? :: It can be the best part of music. | It's always scary. | It's only for dentists.
 ? Which sentence talks about something specific? :: the silence after a good song | life is short | children are honest
-? According to the writer, who are honest? => Children. | Children are. | Kids.
+? According to the writer, who are honest? => Children. | Children are. | Kids. | {Children|Kids} are honest. | {According to the writer, children|According to the writer, kids} are honest. | {Children|Kids} are.
 
 ~sound
 use: thought-groups, ship-sheep
@@ -985,13 +985,13 @@ Tyler: Sydney.
 Walt: Canberra! Tyler, sit on your hands.
 Host: Last one: what's the biggest lake in Wisconsin that's completely inside Wisconsin?
 Walt: Lake Winnebago. I fell in it twice.
-? Which river is longer: the Missouri or the Mississippi? => The Missouri. | The Missouri River. | Missouri.
-? Who gives a wrong answer? => Tyler. | Tyler does.
+? Which river is longer: the Missouri or the Mississippi? => The Missouri. | The Missouri River. | Missouri. | {The Missouri|The Missouri River} is longer. | The Missouri is.
+? Who gives a wrong answer? => Tyler. | Tyler does. | Tyler gives {a|the} wrong answer.
 ? How does Walt know Lake Winnebago so well? :: He fell in it. | He was born on it. | He read about it.
 
 ~read The wrong Paris
 There are more than twenty towns called Paris in the United States. My mother bought us tickets to one of them. "Paris!" she had said for months. We landed in Texas. There was a tower, with a red cowboy hat on the top. She looked at it for a long time. We had lunch at a place called the Louvre. We walked along the river, which was a small one without a name. In the evening, on Main Street, a man was playing the accordion, badly. "Is it like the other one?" I asked. "I've never been to France," my mother said. "I've never been to Texas either." She was dancing.
-? Where did they really go? => To Paris, Texas. | Paris, Texas. | Texas. | To Texas. | They went to Paris, Texas.
+? Where did they really go? => To Paris, Texas. | Paris, Texas. | Texas. | To Texas. | They went to Paris, Texas. | They {really went|went} to Paris, Texas. | They went to Texas.
 ? How does the mother feel in the end? :: She is enjoying it anyway. | She is furious. | She wants to go home.
 ? There are many towns called Paris in {the} United States. (the / -)
 

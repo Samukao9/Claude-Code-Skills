@@ -62,12 +62,12 @@ Tyler: Me? I work here in spite of the lift. I like the ground.
 Reporter: But you climbed a tower in March!
 Tyler: Even though I was scared to death. Never again.
 ? Why have so many people come? :: The lift is slow. | The soup is free. | There's a new restaurant.
-? What did Tyler do in March? => He climbed a tower. | He climbed the tower. | He climbed a tower of the lift.
-? Where had the couple made up? => At the fourth tower. | By the fourth tower. | Before the fourth tower.
+? What did Tyler do in March? => He climbed a tower. | He climbed the tower. | He climbed a tower of the lift. | {In March, Tyler|In March, he|Tyler} climbed {a|the} {tower|tower of the lift|lift tower}. | He climbed {a|the} lift tower.
+? Where had the couple made up? => At the fourth tower. | By the fourth tower. | Before the fourth tower. | {The couple|They} had made up {at|by|before} the fourth tower. | {They|The couple} made up {at|by|before} the fourth tower.
 
 ~read The dark side of the street
 Although it was on the dark side of the street, and in spite of the coffee, the Café Sol was never empty. People sat by the window with their coats on, even though there was nothing to see: a gray building, four rows of windows. They hardly spoke. I worked there one winter. "Why don't they go across the street?" I asked. "There's sun, and the coffee's better." "They've come from across the street," said the owner, and he gave me a cloth. It took me a week. Despite the rules, somebody up there would sometimes lift a lamp: third row, fifth window; on, off, on. A man at table two would stand up so fast that his chair fell. "It's a girl!" he'd shout, and he'd forget to pay, or he'd pay for everybody. And some evenings, though not often, a light went out and nothing was said. Then the owner, who charged for sugar, would bring a second cup without being asked.
-? What is the gray building? => A hospital. | The hospital. | It's a hospital. | A maternity hospital.
+? What is the gray building? => A hospital. | The hospital. | It's a hospital. | A maternity hospital. | {The gray building|It} is {a hospital|the hospital|a maternity hospital}.
 ? "Who charged for sugar" tells us that the owner... :: wasn't usually generous | was very rich | hated the customers
 ? The café was never empty {in} {spite} {of} the coffee. (three words)
 
@@ -185,13 +185,13 @@ Lucia: And what's in this envelope?
 Mrs. Novak: An answer. In case he asks.
 Lucia: He asked you in May!
 Mrs. Novak: In case he asks again.
-? Who is the second blanket for? => Jim. | For Jim. | It's for Jim.
+? Who is the second blanket for? => Jim. | For Jim. | It's for Jim. | The second blanket is for Jim.
 ? What will probably be in the envelope? :: the answer to Jim's proposal | money for the ticket | a letter to the Gazette
 ? She's taking a thermos {in} {case} they're hungry. (two words)
 
 ~read The other life
 My father read manuals. He'd learned how to land a plane, in case the pilot got sick, and how to deliver a baby, in case there was snow. He could say "Don't shoot" in eleven languages. He carried string. He carried a candle, and a spare candle. Nothing ever happened to us. We were the safest family in Ohio, and a little disappointed. My mother, who had only ever wanted to dance, called it "your father's other life". She died on an ordinary Wednesday, suddenly, between two sentences. He stood in the kitchen with his hands open. There was no manual. I looked in his coat for a handkerchief, and there was the string, and there were the candles, and behind them was a small card, soft from being carried. He'd never noticed it. It was in her handwriting, and the date was 1979. "In case it's me first," it said. "Eat something. Then call Helen. Then dance."
-? Whose handwriting was on the card? => His wife's. | The mother's. | My mother's. | The narrator's mother's. | Her handwriting. | His mother's.
+? Whose handwriting was on the card? => His wife's. | The mother's. | My mother's. | The narrator's mother's. | Her handwriting. | His mother's. | It was {his wife's|the mother's|my mother's|the narrator's mother's|his mother's|her mother's|hers}. | {It was|It was in} {his wife's|the mother's|my mother's|the narrator's mother's|his mother's|her mother's|her} handwriting. | {Her mother's|The mother's handwriting|His wife's handwriting}.
 ? What does the card show? :: The mother had been prepared, too. | The mother didn't trust him. | The father had written it himself.
 ? He carried a spare candle {in} {case} the first one didn't work. (two words)
 
@@ -309,13 +309,13 @@ Man: And what do we do for nineteen minutes?
 Walt: You talk, as long as it isn't about money. I'll listen, unless it's boring.
 Man: And if I have nothing to say?
 Walt: Then it'll be the best nineteen minutes of my day.
-? What does the man have to put away? => His phone. | The phone.
+? What does the man have to put away? => His phone. | The phone. | {The man|He} has to put away {his|the} phone. | {The man|He} has to put {his|the} phone away.
 ? Why can't he ride alone? :: He hasn't given a good reason. | He doesn't have any money. | The lift is full.
 ? Walt will listen {unless} it's boring.
 
 ~read Thunder
 My grandfather's will was one page long. The house was mine, provided that I sat in the green chair behind it every day at four, for ten minutes, unless there was thunder. The lawyer said that he'd never seen anything like it. "As long as you do it for a year," he said, "it's legal." So I sat. There was nothing there: a wall, a tree, the backs of other houses. I took my phone. In the second week I looked up. In a high window across the yards there was a hand, and it was moving slowly from side to side. I couldn't see whose it was. I looked behind me, but unless it was for the tree, it was for me. I waved. The hand stopped. Then it went on, a little faster. That was nine years ago. The house is mine now, and nobody checks. I've never found out who it is. I'm never away at four, unless there's thunder.
-? What did the narrator have to do every day? => Sit in the green chair. | Sit in the green chair at four. | Sit in the green chair for ten minutes. | Sit in a chair. | Sit in the green chair every day at four.
+? What did the narrator have to do every day? => Sit in the green chair. | Sit in the green chair at four. | Sit in the green chair for ten minutes. | Sit in a chair. | Sit in the green chair every day at four. | {The narrator|He|She} had to sit in {the green chair|a green chair|a chair} {every day|at four|for ten minutes|every day at four|at four every day|every day for ten minutes}. | {The narrator|He|She} had to sit in {the green chair|a green chair|a chair}. | {To sit|Sit} in {the|a} green chair {every day|for ten minutes every day|at four every day|at four for ten minutes}. | {To sit|Sit} in {the|a} green chair.
 ? Why had the grandfather written this condition? :: He didn't want the person in the window to be alone. | He loved the chair. | He wanted to punish his grandson.
 ? The narrator is never away at four {unless} there's thunder.
 
@@ -432,13 +432,13 @@ Jim: As you know, I wrote a note in May ...
 Mrs. Novak: Jim.
 Jim: Let me finish, please.
 Mrs. Novak: Jim. We've stopped.
-? What's Mrs. Novak's first name? => Anna. | It's Anna.
-? What happens just as Jim begins to ask? => The lift stops. | They stop. | The chair stops. | It stops.
+? What's Mrs. Novak's first name? => Anna. | It's Anna. | {Her|Mrs. Novak's} first name is Anna. | Her name is Anna.
+? What happens just as Jim begins to ask? => The lift stops. | They stop. | The chair stops. | It stops. | {Just as Jim begins to ask, the|Just as he begins to ask, the|The} {lift|chair} stops.
 ? Why is it bad news that Jim is on the lift? :: He's the only one who can fix it. | He's afraid of heights. | He doesn't have a ticket.
 
 ~read The last letter
 As my aunt got older, her handwriting got smaller. In 1980 a letter from her filled six pages. As the years passed, it filled four, and then two, and then a card. She wasn't saying less. We read her with a magnifying glass, and we took turns. As I had the best eyes, I always did the last lines. "Why don't you write bigger?" my mother asked her on the phone. "Paper's expensive," said my aunt, who owned eleven houses. My mother laughed as she told us. She hadn't gone to see her since the argument, and nobody remembered the argument. The last letter came in March. It was a white card, and in the middle of it there was a dot. My mother held it for a long time. "That's all?" she said. I took it to the window, and just as the sun came out from behind the church, I put the glass to it. It wasn't a dot. It was two words. "Come closer," it said.
-? What did they need to read the aunt's letters? => A magnifying glass. | A glass. | Good eyes.
+? What did they need to read the aunt's letters? => A magnifying glass. | A glass. | Good eyes. | They needed {a magnifying glass|good eyes|a glass}.
 ? Why was the handwriting really getting smaller, perhaps? :: She wanted them to come nearer. | She wanted to save paper. | She had bad eyes.
 ? {As} my aunt got older, her handwriting got smaller. (little by little, two letters)
 
@@ -554,13 +554,13 @@ Tyler: Can't you climb down? Like in the movies?
 Jim: In the movies they use a double.
 Tyler: I'm shaking like a leaf.
 Jim: Good. It'll keep the snow off you.
-? What's wrong with the lift? => The cable has come off a wheel. | The cable's come off a wheel. | The cable came off a wheel. | The cable came off.
+? What's wrong with the lift? => The cable has come off a wheel. | The cable's come off a wheel. | The cable came off a wheel. | The cable came off. | A cable {came|has come} off a wheel. | {The|Its} cable {has come off|is off|came off its wheel|has come off its wheel}. | It has stopped because the cable came off a wheel.
 ? "I work as a guy who stays on the ground" means that Tyler... :: doesn't want to climb | is a mechanic | is a gardener
 ? It's {like} sitting in a fridge with a view.
 
 ~read The statue
 He worked as a statue. He stood on a box in front of the station, gray from hat to shoes, and people dropped coins as they passed. He was very good. Birds used him as a tree, and an old lady used him as a friend. She came at four, like a train. She told him about her knees and her son in Perth. It was easy, she said, like talking in a church. He never moved. As a statue, he had his pride. As a man, he'd begun to look forward to four o'clock. One afternoon she told him about the hospital, and that it was tomorrow. "I'm not frightened," she said, and her hand was shaking like paper. She went away. She was halfway across the square when the children screamed. The statue, who hadn't moved in public for eleven years, had gotten down off his box. He was coming after her, gray as rain, leaving footprints. "What time tomorrow?" said the statue.
-? What was the man's job? => He was a statue. | He worked as a statue. | A statue. | He was a living statue. | A living statue.
+? What was the man's job? => He was a statue. | He worked as a statue. | A statue. | He was a living statue. | A living statue. | {The man|He} {was|worked as} a {statue|living statue|human statue}. | {His|The man's} job was {to be|being} a {statue|living statue}. | A human statue.
 ? Why did the children scream? :: The statue moved. | The old lady fell. | They wanted coins.
 ? Birds used him {as} a tree, and she came at four, {like} a train.
 
@@ -677,13 +677,13 @@ Mrs. Novak: It's Jim. Go on.
 Jim: Anna, will you ...
 Mrs. Novak: Wait. Did you hear that? It sounded like somebody screaming.
 Jim: That's Tyler. He's started climbing.
-? What are they doing while they wait? => Playing chess. | They're playing chess. | Chess.
+? What are they doing while they wait? => Playing chess. | They're playing chess. | Chess. | While they wait, they're playing chess. | They're playing chess while they wait.
 ? What does Jim feel like? :: a nervous boy | a tired old man | a chess champion
 ? You're acting as if this {were|was} a normal Wednesday.
 
 ~read The third of June
 Every year, on the third of June, my parents met for the first time. They went to the same café, separately. She'd be reading. He'd stop at her table as if he'd never seen her before. "Is this seat taken?" "It looks like it's yours," she'd say. He asked her name, and he was surprised by it. She laughed as though the jokes were new. We children thought it was embarrassing. This June I drove him there. He'd dressed carefully, and he smelled like a wedding. He stood in the door for a while, as if he were looking for something he'd put down. Then he saw her. "Is this seat taken?" said my father. "It looks like it's yours." He asked her name. He'd never asked it like that, so carefully, as if it might break. My mother told him. "What a beautiful name," he said. She turned her face to the window for a second. And then she laughed, as though it were new.
-? What did the parents do every third of June? => They met for the first time. | They pretended to meet. | They went to the same café. | They pretended to meet for the first time. | They acted as if they'd never met.
+? What did the parents do every third of June? => They met for the first time. | They pretended to meet. | They went to the same café. | They pretended to meet for the first time. | They acted as if they'd never met. | {The parents|They|His parents|Her parents|Every year, they} {pretended to meet|met|pretended to meet|acted as if they were meeting|pretended they were meeting} for the first time. | {The parents|They} {went to|met at} {the same|a} café. | {The parents|They} {acted as if|acted as though|pretended} they {had never met|didn't know each other|were meeting for the first time}.
 ? What is different this year? :: The father really doesn't remember her. | The mother is angry. | The café has closed.
 ? He stood in the door as {if|though} he {were|was} looking for something.
 
@@ -802,13 +802,13 @@ Lucia: You can tell her yourself, during dinner.
 Tyler: Whoa. I can see the wheel. Lucia? I can see the whole valley.
 Lucia: Are you okay?
 Tyler: I haven't been scared for, like, a minute.
-? How many rungs has Tyler climbed in twenty minutes? => Four. | 4. | Four rungs.
-? What is "the ball" for Tyler? => The wheel. | It's the wheel.
+? How many rungs has Tyler climbed in twenty minutes? => Four. | 4. | Four rungs. | {Tyler|He} has climbed four rungs. | {Tyler|He} has climbed four.
+? What is "the ball" for Tyler? => The wheel. | It's the wheel. | {For Tyler, "the ball"|For him, the ball|"The ball"|The ball} is the wheel.
 ? How does Tyler feel at the end? :: surprised, because he isn't afraid | angry with Lucia | more afraid than before
 
 ~read Three minutes
 The 8:14 stopped at our station for three minutes. For eleven years, during those three minutes, the stationmaster and a woman in the second car did the crossword. She put down her window, and he held up the paper. "River in Spain," he'd say, and she'd tell him, and while he was writing it down, the train left. When she was away, one summer, he didn't open the paper at all. Then the railroad discovered that it could save a fortune if the 8:14 didn't stop with us anymore. On the last morning the whole village happened to be on the platform. She put down her window. He looked at the paper for a long while. "It's been three minutes," called the conductor. It had been five. During the next half hour, eleven trains stopped behind it, all the way to the capital, because the signal was red. The key was in the stationmaster's pocket. "Four letters," he said to the conductor. "Don't rush us."
-? How long did the 8:14 usually stop? => Three minutes. | For three minutes. | 3 minutes.
+? How long did the 8:14 usually stop? => Three minutes. | For three minutes. | 3 minutes. | {The 8:14|The train|It} usually stopped for three minutes.
 ? Why was the signal red? :: The stationmaster didn't want the train to leave. | There was an accident. | The conductor had fallen asleep.
 ? The train left {while|as|when} he was writing it down.
 
@@ -925,13 +925,13 @@ Jim: Then why did I have to wait until December?
 Mrs. Novak: You wrote "Your move". You never said there was a time limit.
 Jim: Checkmate.
 Mrs. Novak: Now smile, and wave. They think we're cold.
-? When had Mrs. Novak written her answer? => In May. | On the tenth of May. | The tenth of May. | On May 10. | On May tenth. | May 10.
+? When had Mrs. Novak written her answer? => In May. | On the tenth of May. | The tenth of May. | On May 10. | On May tenth. | May 10. | {Mrs. Novak|She} had written it {in May|on the tenth of May|on May tenth}. | {Mrs. Novak|She} wrote {it|her answer} {in May|on the tenth of May|on May tenth}. | May {10th|tenth}.
 ? Why does she tell him to smile? :: She doesn't want the town to know yet. | She's afraid of the crowd. | Somebody's painting them.
 ? By the time she'd finished reading the note, she {had} decided.
 
 ~read Found you
 "Don't come out until I find you," said my brother, and he began to count. I was six. I got into the big wardrobe in the spare room, behind the coats. By a hundred, I was comfortable. By dinner time, I was very proud. I could hear them calling me, but it was my mother, and then the neighbors, and they weren't playing. By nine, there was a policeman in the hall. I didn't make a sound until I fell asleep. My brother had met a friend with a ball, and he'd forgotten. By the time he remembered, it was dark, and he looked for me all around the yard with a lamp, and he didn't tell anybody why he was crying. He opened the wardrobe at ten to eleven. "Found you," he said. We're old now. He's in a bed by a window, and he won't be there until spring. "I'm going to hide," he told me last night. "Count slowly. Don't come looking until you've finished."
-? Where did the narrator hide? => In the wardrobe. | In a wardrobe. | In the big wardrobe. | Behind the coats. | In the spare room. | In the wardrobe behind the coats.
+? Where did the narrator hide? => In the wardrobe. | In a wardrobe. | In the big wardrobe. | Behind the coats. | In the spare room. | In the wardrobe behind the coats. | {The narrator|He|She} hid in {the wardrobe|a wardrobe|the big wardrobe|the spare room|the wardrobe behind the coats}. | {The narrator|He|She} hid behind the coats. | {In|Inside} the wardrobe in the spare room.
 ? What does the brother mean at the end? :: Live a long life before you follow me. | Visit me tomorrow. | Let's play in the hospital.
 ? {By} nine, there was a policeman in the hall. (not later than nine)
 

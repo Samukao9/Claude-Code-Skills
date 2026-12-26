@@ -63,13 +63,13 @@ Rafael: I just heard something. Behind us.
 Lindgren: Do you enjoy swimming, son?
 Rafael: No, sir.
 Lindgren: Then I suggest not looking back.
-? Where is Mr. Lindgren's phone? => In the hole. | In the lake. | At the bottom of the lake. | He dropped it in the hole.
+? Where is Mr. Lindgren's phone? => In the hole. | In the lake. | At the bottom of the lake. | He dropped it in the hole. | {Mr. Lindgren's phone|His phone|It|The phone} is {in the hole|in the lake|at the bottom of the lake|under the ice}. | He dropped it {in|into} the {hole|lake}. | Under the ice.
 ? Did he drop it by accident? :: No, he almost admits it. | Yes, he slipped. | He never had a phone.
 ? "I suggest {not looking} back." (not / look)
 
 ~read Giving up
 I gave up smoking first, because everyone suggested starting there. Then I gave up reading the news at breakfast. I stopped correcting people who say "nucular". I quit running, which I'd never enjoyed; I'd enjoyed having run. My doctor recommended avoiding salt, and my sister recommended avoiding my doctor. It becomes a habit, giving up; you go through your life like a house, turning off lights. I considered giving up you. I practiced: I practiced not looking at the time when your train came in. I finished eating what you'd left in the fridge. The jar of olives I put off throwing away until March, and then I couldn't imagine the fridge not having it. On the stairs I heard somebody coming up, slowly, with something heavy, stopping at each floor. I kept standing there with the jar. If it was you, I thought, I wouldn't mind being wrong.
-? What was the hardest thing to give up? => The person. | A person. | "You". | The person who left. | You. | The person he loved.
+? What was the hardest thing to give up? => The person. | A person. | "You". | The person who left. | You. | The person he loved. | The hardest thing to give up was {the person|a person|you|the person who left|the person he loved|the person she loved}. | The person she loved.
 ? How does the story end? :: Someone who may be that person is arriving. | The writer moves to another house. | The writer begins smoking again.
 ? I {stopped|quit|~gave up} correcting people. (what the writer no longer does)
 
@@ -187,13 +187,13 @@ Lindgren: I didn't know how to tell her. So I decided to go fishing.
 Mrs. Lindgren: Coward.
 Rafael: Did the cat just...?
 Mrs. Lindgren: Come here, girl. Show me where to put my name.
-? What had Mr. Lindgren promised his mother? => Never to sell the hill. | Not to sell the hill. | That he would never sell the hill. | To never sell the hill.
-? Is Mrs. Lindgren asleep? => No. | No, she isn't. | No, she's pretending. | No, she's pretending to be asleep.
+? What had Mr. Lindgren promised his mother? => Never to sell the hill. | Not to sell the hill. | That he would never sell the hill. | To never sell the hill. | {Mr. Lindgren|He} had promised {her|his mother} {never to sell the hill|not to sell the hill|that he would never sell the hill}. | {Mr. Lindgren|He} had promised never to sell the hill. | That he'd never sell {it|the hill}.
+? Is Mrs. Lindgren asleep? => No. | No, she isn't. | No, she's pretending. | No, she's pretending to be asleep. | {No, Mrs. Lindgren|No, she} isn't asleep. | {No, she|She} is pretending to {sleep|be asleep}. | No, she's awake.
 ? Why did he go fishing? :: He was afraid to tell his mother. | He was hungry. | He needed money.
 
 ~read The elevator man
 For forty years my uncle ran the elevator in the tallest building in Cleveland. He'd learned to stop it exactly at the floor with his eyes closed, and he refused to wear the hat. In an elevator, he said, people pretend to be alone. He'd agreed to pretend, too, and so they told each other everything behind his back. He knew who had decided to leave, and who had promised not to. He never offered to give advice. One man used to ride up to the thirtieth floor every Friday with a ring in a small box, and every Friday he failed to get out. "He doesn't know what to say," my uncle told us. There was a woman on thirty who seemed to be working late on Fridays, too. In the end my uncle did the one thing that he'd promised the building never to do. He stopped between two floors, with both of them inside. "It tends to happen," he said to the door. "They'll need an hour to fix it." They needed ten minutes. He managed not to turn around. "How did you know that she'd say yes?" I asked him. "I didn't," said my uncle. "I'd brought a sandwich."
-? What did the man have in the small box? => A ring. | The ring. | A ring for the woman. | An engagement ring. | A ring for the woman on thirty.
+? What did the man have in the small box? => A ring. | The ring. | A ring for the woman. | An engagement ring. | A ring for the woman on thirty. | {The man|He} had {a|an engagement} ring {in the small box|in it|in the box}. | {The man|He} had a ring. | There was a ring in {it|the box}.
 ? Why did the uncle stop the elevator? :: to give the man time to ask her | because it was broken | to eat his sandwich
 ? He managed {not to turn} around. (not / turn)
 
@@ -310,13 +310,13 @@ Rafael: You want us to use a goat?
 Mrs. Lindgren: The goat died in 1951. I expect you to pull it.
 Lucia: Who, me?
 Mrs. Lindgren: I'd advise you to take turns.
-? How will Mrs. Lindgren travel? => On a sled. | By sled. | On the sled. | They'll pull her on a sled.
-? Who will pull it? => Lucia and Rafael. | Rafael and Lucia. | They will. | Lucia, Rafael and her son.
+? How will Mrs. Lindgren travel? => On a sled. | By sled. | On the sled. | They'll pull her on a sled. | {Mrs. Lindgren|She} will travel {on|by} {a sled|sled}. | {Mrs. Lindgren|She} is going to travel on a sled.
+? Who will pull it? => Lucia and Rafael. | Rafael and Lucia. | They will. | Lucia, Rafael and her son. | {Lucia and Rafael|Rafael and Lucia} {will|will pull it}. | Lucia, Rafael and Mr. Lindgren.
 ? Mrs. Lindgren {wants|wanted} them {to take} her to the hill. (want / take)
 
 ~read What my father wanted me to be
 He wanted me to be tall. He wanted me to like boats. He never told me to do anything; he let me find it, the disappointment, by myself, like a light switch in a strange room. My mother made me practice the piano, and he'd sit on the stairs, where he thought nobody could see him, and he let the soup burn. I'd have liked him to say something. When I was fifteen, I asked him to come to a concert. I warned him not to expect too much. There were six of us, and I was made to go last. I made two mistakes. In the car he let the engine run and didn't drive. "Your mother wanted me to be a dentist," he said. It was raining on both sides. "What did you want?" "I wanted somebody to ask," said my father. He put the car in gear. "Play me the one with the mistakes," he said, and he took me home.
-? What does the father reveal about himself? => Nobody asked him what he wanted. | He never got to choose. | He wanted somebody to ask him what he wanted. | He didn't want to be a dentist.
+? What does the father reveal about himself? => Nobody asked him what he wanted. | He never got to choose. | He wanted somebody to ask him what he wanted. | He didn't want to be a dentist. | {He|The father} reveals that {nobody asked him what he wanted|he didn't want to be a dentist|he wanted somebody to ask him what he wanted}. | That {nobody asked him what he wanted|he didn't want to be a dentist|he never got to choose|he wanted somebody to ask him what he wanted}. | {Nobody|No one} ever asked him what he wanted. | His mother wanted him to be a dentist.
 ? Why did he let the soup burn? :: He was listening to the piano. | He couldn't cook. | He was angry.
 ? She {made} me practice the piano. (she forced me)
 
@@ -430,13 +430,13 @@ Lucia: You were there?
 Mrs. Lindgren: Three girls and nine farmers. The men forgot to put us in the picture.
 Rafael: Do you regret not telling anyone?
 Mrs. Lindgren: I went on to tell everybody. Nobody remembered to listen.
-? What was Mrs. Lindgren's job on the night of the agreement? => She held the lamp. | Holding the lamp. | To hold the lamp.
+? What was Mrs. Lindgren's job on the night of the agreement? => She held the lamp. | Holding the lamp. | To hold the lamp. | {Mrs. Lindgren|She} {held|had to hold} the lamp. | Her job was to hold the lamp. | {Mrs. Lindgren's|Her} job was holding the lamp.
 ? What did the men forget to do? :: put the women in the picture | sign the paper | bring the coffee
 ? I remember {holding|having held} the lamp. (hold)
 
 ~read I regret to inform you
 I've written eleven thousand letters that begin with "We regret". I remember writing the first one; my hand shook. We regret to inform you that your poem, your photograph, your plan for a bridge. After a while I stopped seeing the names. I went on typing, and I went on to become head of the department, and I remembered to water the plant. Then one came back. Somebody had written on it, in green ink, "I don't regret sending it." That was all. I looked for the poem; I'd forgotten to throw it away. It was about a man who's paid to close doors, and at night he remembers leaving one of them open. It wasn't good. I read it nine times. Dear Miss Aldous, I wrote, and I stopped, with the cursor going on and off like something breathing. I've never regretted anything so carefully. I regret to inform you, I wrote, that I made a mistake.
-? What does the writer decide to do? => Accept the poem. | Admit the mistake and accept the poem. | Admit that he made a mistake. | Admit he was wrong. | To accept the poem. | Publish the poem.
+? What does the writer decide to do? => Accept the poem. | Admit the mistake and accept the poem. | Admit that he made a mistake. | Admit he was wrong. | To accept the poem. | Publish the poem. | {The writer|He|She} decides to {accept the poem|admit the mistake|admit his mistake|admit her mistake|accept it|write that he made a mistake|write that she made a mistake}. | To {admit the mistake|admit his mistake|admit her mistake|publish the poem}. | Admit {his|her} mistake. | Admit that she made a mistake.
 ? "I don't regret sending it" means Miss Aldous... :: is glad she sent the poem | is sorry she sent it | wants her poem back
 ? I went on {typing} for years. (type, continue)
 
@@ -551,13 +551,13 @@ Lucia: What?
 Mrs. Lindgren: The fence fell down years ago, dear. There's only the gate.
 Rafael: We've been trying to open it for ten minutes.
 Mrs. Lindgren: I know. I didn't want to interrupt.
-? What was wrong with their plan? => There's no fence. | There was no fence. | They could walk around the gate. | They could go around it. | There is no fence, only a gate.
+? What was wrong with their plan? => There's no fence. | There was no fence. | They could walk around the gate. | They could go around it. | There is no fence, only a gate. | {There was|There's} only {a|the} gate. | {There was|There is} no fence, only {a|the} gate. | The gate had no fence. | There {isn't|wasn't} a fence. | {The fence|It} {fell down years ago|had fallen down}.
 ? "Try pulling it" means... :: do it and see if it works | make a great effort | don't do it
 ? The gate needs {oiling|to be oiled}. (oil)
 
 ~read Needs watering
 There was a note on the kitchen table. "Fern needs watering. Faucet needs fixing. Try not to worry." I'd never been alone in a house for more than a night. I tried opening all the windows; I tried singing. I tried to sleep in her bed and couldn't, and then I tried sleeping in the bath, with a pillow, and that worked. The faucet went on dripping. I tried to fix it with string. Everything needed something. The clock needed winding, and the cat needed letting out and then, immediately, letting in. On the fourth day I couldn't help reading the note again. The hand was hers, but it shook on the "worry". I tried calling the hospital, and they said, "Who is this?" and I had to try to remember. I watered the fern. I watered it again. When she came back, thin as a coat, she stood in the door and looked: the string, the bath, the lake around the fern. "Well," she said, "somebody's been trying."
-? Where had she been? => In the hospital. | At the hospital.
+? Where had she been? => In the hospital. | At the hospital. | She'd been {in the hospital|at the hospital}. | She had been in {the|a} hospital. | In a hospital.
 ? What does the last line mean? :: She sees the effort behind the mess. | She's angry about the water. | She wants a new house.
 ? I tried {to sleep} in her bed, and I couldn't. (sleep, effort)
 
@@ -676,13 +676,13 @@ Maya: Dev, what's the total?
 Dev: I'd hate to say it out loud.
 Maya: Whisper it.
 Dev: We're nine hundred and four shares short.
-? How many shares are missing? => Nine hundred and four. | 904. | Nine hundred four.
-? How does Mrs. Novak like to count? => In dozens. | By the dozen. | She likes to count in dozens.
+? How many shares are missing? => Nine hundred and four. | 904. | Nine hundred four. | {They're missing|They still need} nine hundred and four shares. | Nine hundred and four shares. | Nine hundred and four shares are missing.
+? How does Mrs. Novak like to count? => In dozens. | By the dozen. | She likes to count in dozens. | Mrs. Novak likes to count in dozens. | {Mrs. Novak|She} likes {to count|counting} by the dozen. | {Mrs. Novak|She} likes counting in dozens.
 ? "I'd like to have done this with Joan" means... :: it isn't possible anymore | they'll do it tomorrow | Joan is late
 
 ~read What she liked
 She liked to arrive early and hide. She liked things that came in pairs, salt and pepper, gloves; she hated being asked which was which. She'd have liked to be asked to dance, just once, by someone who knew how. She liked opening other people's letters, and she liked to put them back exactly as they were, and in thirty years at the post office only one person ever noticed. He'd started writing at the bottom, very small, "Good morning, Helen." She'd have hated him to stop. "I'd like to live by the sea," he wrote to his sister, "but I'd hate to leave the mail." He liked describing the weather. He liked, she read, a woman who hummed. Well, she hummed. It took them another four years, because neither of them liked to interrupt. I'd like to have seen it: the morning he came to the window with no letter in his hand. I'd like to tell you what she said. She only told me she'd liked his hands.
-? How did the man send messages to Helen? => In letters to other people. | At the bottom of his letters. | At the bottom of his letters to other people. | He wrote at the bottom of his letters.
+? How did the man send messages to Helen? => In letters to other people. | At the bottom of his letters. | At the bottom of his letters to other people. | He wrote at the bottom of his letters. | {The man|He} wrote {them|messages|to her} at the bottom of {his|other people's} letters. | {The man|He} wrote to her in {his letters to other people|letters to other people|his letters to his sister}. | In his letters to {his sister|other people}. | At the bottom of {the letters|other letters}.
 ? What was special about the morning at the window? :: He came to speak to her, without a letter. | He was angry about the letters. | He wanted to buy stamps.
 ? I'd like {to have seen} it, but I wasn't born yet. (see)
 
@@ -797,13 +797,13 @@ Maya: What do you think?
 Margaret: Thirty years in this business, and nobody's ever offered me boots.
 Maya: Would you rather I hadn't?
 Margaret: I'd rather you'd offered them two hours ago.
-? Why did Margaret walk? => Her helicopter couldn't land. | The helicopter couldn't land. | Her helicopter couldn't land there.
+? Why did Margaret walk? => Her helicopter couldn't land. | The helicopter couldn't land. | Her helicopter couldn't land there. | Because {her|the} helicopter couldn't land there. | Because {her|the} helicopter couldn't land.
 ? "I'd rather not. What size?" shows that she... :: changes her mind | is angry | doesn't understand
 ? I'd rather you {didn't}. (wait, negative, one word)
 
 ~read Would you rather
 It was the game we played in the car. Would you rather be able to fly, or be invisible? Would you rather know the date, or the reason? My brother always asked the worst ones. He preferred them to music. "Would you rather lose your legs or your name?" "I'd rather you watched the road," said my mother. He was eleven; I was nine. In the hospital, that winter, he went on. Would you rather have one more day with everybody, or a hundred by yourself? I said I'd rather not play. "You have to," he said. "I'd rather you did." So I said one day. He thought about it for a long time, with his cold hand on the sheet. "I'd rather have fries," he said. I ran. It was four floors and a street. I ran back with them under my coat, against my skin, so that they'd be hot, and they were, they were too hot, I've still got the mark. I'd rather have it than not.
-? What does the writer still have? => A mark. | A burn mark. | A mark on his skin. | A mark from the fries. | A mark on her skin.
+? What does the writer still have? => A mark. | A burn mark. | A mark on his skin. | A mark from the fries. | A mark on her skin. | {The writer|He|She} still has {a mark|the mark|a burn mark|a mark from the fries|the mark from the fries|a burn}. | {The writer|He|She} still has a mark on {his|her} skin.
 ? Why did the brother say "fries"? :: to turn something sad into something simple | because he didn't understand | because he hated the hospital
 ? I'd rather you {watched} the road. (watch)
 
@@ -919,13 +919,13 @@ Maya: You? Why would you help us?
 Margaret: After walking an hour in the snow, I'm tired of winning.
 Dev: So you're not here to stop us?
 Margaret: I'm here to buy a mountain. I'm just not interested in doing it because of a power cut.
-? How will Jim make the lamps work? => By connecting them to the tractor. | By connecting them to a tractor. | With the tractor.
+? How will Jim make the lamps work? => By connecting them to the tractor. | By connecting them to a tractor. | With the tractor. | {Jim|He} will {make them work by connecting|connect} them to {the|a} tractor. | He'll make them work with the tractor.
 ? Why does Margaret help? :: She wants to win fairly. | She has nothing to do. | She's been paid.
 ? Instead of {telling} us, go! (tell)
 
 ~read Without
 She taught me to cook without measuring, and to leave without looking back, and to say no without saying it. She could tell the time by smelling the bread. She was interested in hearing about your day, provided it didn't take one. After losing the farm, and before losing my grandfather, she'd planted an apple tree by the road instead of crying; that's how she told it. "It takes seven years," people said, "and you'll be eighty." "I'll be eighty without planting it, too," she said. I used to be ashamed of being seen with her on the bus. She paid in coins. She spoke to people. In spite of never having learned to read, she carried a book; she was fond of holding it. I found it when we were clearing the house. By opening it anywhere you could see what it was for: between the pages, flat and brown, without having lost their shape, were the first leaves of every spring.
-? What did she use the book for? => To keep leaves. | For keeping leaves. | To press leaves. | For pressing leaves. | To save leaves in it.
+? What did she use the book for? => To keep leaves. | For keeping leaves. | To press leaves. | For pressing leaves. | To save leaves in it. | {She|The grandmother} used {it|the book} to {keep leaves|press leaves|keep the first leaves of spring|save leaves}. | {She|The grandmother} used {it|the book} for {keeping|pressing} leaves. | She {kept|pressed} leaves in it. | To keep the first leaves of {spring|every spring}.
 ? What does she mean by "I'll be eighty without planting it, too"? :: Time passes anyway, so do it. | She's too old to plant. | The tree is too expensive.
 ? She could tell the time by {smelling} the bread. (smell)
 
@@ -1036,13 +1036,13 @@ Mrs. Lindgren: I'm not used to apologizing.
 Eleanor: I know. I waited sixty years. I got used to waiting.
 Mrs. Lindgren: Where do I sign?
 Eleanor: Sit down first. You're not used to stairs.
-? How long has Eleanor waited for an apology? => Sixty years. | 60 years. | For sixty years.
+? How long has Eleanor waited for an apology? => Sixty years. | 60 years. | For sixty years. | {Eleanor|She} has {waited|been waiting} for {an apology|it} for sixty years. | {Eleanor|She} has {waited|been waiting} for sixty years. | {Eleanor|She} waited sixty years.
 ? "I'm still getting used to it" means Mrs. Lindgren... :: is slowly accepting her age | was old before | loves dancing
 ? She used to {dance} in this basement. (dance)
 
 ~read The quiet house
 It took us a year to get used to the noise. The house was under the flight path, and every four minutes the cups moved. We used to stop in the middle of a sentence, like people in a photograph, and wait, and go on. Guests thought we were very thoughtful. My daughter learned to speak there; she still leaves holes. You get used to anything. We were used to shouting "I love you" and "pass the butter" in the same voice. Then they closed the runway. The first night nobody slept. It was as if somebody had stopped breathing. We sat on the stairs in our coats, not used to hearing it: the clock, the river (there was a river!), your stomach. "What did you use to say," you asked me, "in the gaps?" "Nothing," I said. "I just moved my mouth." I'd never told you. "Say it now," you said. I wasn't used to it. I cleared my throat.
-? Why did the family stop in the middle of sentences? => Because of the planes. | Planes were passing. | Because planes were flying over the house. | Because of the noise of the planes. | A plane was passing.
+? Why did the family stop in the middle of sentences? => Because of the planes. | Planes were passing. | Because planes were flying over the house. | Because of the noise of the planes. | A plane was passing. | {Because of|It was because of} {the noise|the noise of the planes|the planes|the noise from the planes}. | They stopped because {planes were passing|a plane was passing|of the planes|of the noise|it was too noisy}. | {Planes were|A plane was} flying over the house.
 ? What was the river to them? :: something new that had always been there | the reason they moved | a danger
 ? We were used to {shouting}. (shout)
 
@@ -1158,13 +1158,13 @@ Dev: Can we stop people from apologizing? We've got three hours, and nobody's se
 Grace: He's right. I insist on going out there.
 Dev: In a blizzard?
 Grace: I didn't succeed in teaching four hundred children to ski by staying home.
-? What does Tyler apologize for? => The vampire poster. | The poster. | For the vampire poster. | Making the vampire poster.
-? Whose car is on the lake? => Maya's. | Maya's car. | It's Maya's.
+? What does Tyler apologize for? => The vampire poster. | The poster. | For the vampire poster. | Making the vampire poster. | {Tyler|He} apologizes for {the vampire poster|the poster|making the vampire poster}. | {For|He apologizes for} drawing {him|Mr. Shaw} as a vampire.
+? Whose car is on the lake? => Maya's. | Maya's car. | It's Maya's. | {It's|The car is} {Maya's|Maya's car}. | Maya's car is.
 ? Dev wants to stop people {from} apologizing.
 
 ~read The Department of Apologies
 People think it's sad work, but you get tea. A man comes in who wants to apologize for being born on his sister's birthday. I write it down. There's a form for having been right, and one for not having listened; the second one's thicker. We don't believe in forgiving here, that's upstairs. We only make sure that it's said. A girl was accused of laughing at a funeral. She'd succeeded in not laughing until the priest thanked everybody for coming. A woman insisted on apologizing to a tree. "Do you want to tell me what for?" I asked. "It isn't used to being asked," she said. I've been here thirty years, and nobody can prevent you from going home at five and lying awake. Tonight, before closing, I took a form and sat down on the other side of my own desk. It has a line for the name. It has eleven lines for the rest. I couldn't stop myself from pouring two cups.
-? What does the clerk do at the end? => He begins to fill out a form. | Fill out a form. | He fills out a form for himself. | He takes a form for himself. | The clerk has something to apologize for.
+? What does the clerk do at the end? => He begins to fill out a form. | Fill out a form. | He fills out a form for himself. | He takes a form for himself. | The clerk has something to apologize for. | {The clerk|He|She} {fills|begins to fill|starts to fill|starts filling} out a form. | {The clerk|He} takes a form for himself. | {The clerk|He} takes a form. | She takes a form for herself. | She takes a form. | {The clerk|He} fills out a form for himself. | {The clerk|She} fills out a form for herself.
 ? Why two cups of tea? :: One for each side of the desk, both his | A visitor has arrived | The tea is cold
 ? She was accused {of} laughing at a funeral.
 
@@ -1278,13 +1278,13 @@ Dev: I had a hard time sleeping, eating, studying. I failed an exam. In economic
 Mrs. Novak: And?
 Dev: And I'd never been so busy being happy.
 Mrs. Novak: Then stop wasting my tea.
-? What has Dev been building for four months? => A table with nineteen thousand names. | A table of names. | A table with 19,000 names. | A spreadsheet with nineteen thousand names. | A table.
+? What has Dev been building for four months? => A table with nineteen thousand names. | A table of names. | A table with 19,000 names. | A spreadsheet with nineteen thousand names. | A table. | {Dev|He} has been building {a table|a spreadsheet} with nineteen thousand names. | {Dev|He} has been building {a table|a table of names|a spreadsheet}.
 ? What does he discover while he's talking? :: It was worth it even if they lose. | He hates tea. | Mrs. Novak can count.
 ? It's no {use|good} counting again. (it won't help, one word)
 
 ~read Worth keeping
 I'd had trouble throwing things away, so my sister came. She spent the morning making three piles: Keep, Give, Why. It's no use arguing with my sister. "Is it worth keeping a key," she said, "if you don't know what it opens?" There was no point in explaining. She was busy being right. The tickets went; the tie went; I had a hard time letting go of a jar of buttons, and she waited, like a dentist. Then she stopped talking. She'd found the box with the tapes. It wasn't worth playing them, I told her, the machine's been broken for years; there's nothing on them but me practicing. "You practiced all summer," she said. "I used to lie on the floor above, listening to you go wrong." She held one up to the light, as if you could see it. "Do you know how much time I wasted that summer, hoping you wouldn't get it right?" "Why?" "You'd have stopped," said my sister. She put it, very gently, on Keep. Then she went back for the key.
-? What did the sister love that summer? => Listening to the writer practice. | Hearing the writer practice. | Listening to the music. | Listening to the mistakes. | Hearing him practice. | Hearing her practice.
+? What did the sister love that summer? => Listening to the writer practice. | Hearing the writer practice. | Listening to the music. | Listening to the mistakes. | Hearing him practice. | Hearing her practice. | {The sister|She|His sister|Her sister} loved {listening to|hearing} {the writer practice|him practice|her practice|the music|the mistakes}. | {The sister|She|His sister|Her sister} loved {hearing|listening to} {the writer|him|her} {play|go wrong}. | Listening to {him practice|her practice|him play|her play|the writer play}.
 ? Why does she go back for the key? :: She understands why useless things are kept. | She knows what it opens. | She wants to sell it.
 ? I had trouble {throwing} things away. (throw)
 
@@ -1401,13 +1401,13 @@ Maya: And they came? In a storm? To buy a piece of paper?
 Grace: They came to finish the tournament. I promised them your hallway.
 Maya: My hallway?
 Grace: It's long enough for them to play in. Dev, have you got a pen for me to lend these gentlemen?
-? Why is the snowplow full of people? => So that they won't be cold. | Grace brought them to buy shares. | They came to buy shares. | To buy the last shares. | Grace brought them from the bowling alley.
-? What will the bowlers use the hallway for? => To finish the tournament. | For bowling. | To play. | For the tournament. | To bowl.
+? Why is the snowplow full of people? => So that they won't be cold. | Grace brought them to buy shares. | They came to buy shares. | To buy the last shares. | Grace brought them from the bowling alley. | Because {Grace brought them|they came to buy shares|they came to buy the last shares|Grace needed people to buy the last shares}. | So {they won't|they wouldn't|that they wouldn't} be cold.
+? What will the bowlers use the hallway for? => To finish the tournament. | For bowling. | To play. | For the tournament. | To bowl. | {The bowlers|They} will use {it|the hallway} {to finish the tournament|to bowl|to play|for the tournament|for bowling}. | They'll finish the tournament {there|in it}.
 ? Grace stopped at the bowling alley {for} help.
 
 ~read What the drawers were for
 The first drawer was for forks, the second for knives, and the third was for things that didn't have a drawer. Every kitchen has one. In it there was string too short to use, a candle for the next storm, a key, a tooth. My grandmother kept a pencil there so that she'd never have to look for one, and she could never find it. "What's this for?" I'd ask. "For later," she'd say. When they came to take her to a room with a smaller window, they told her to bring what she needed. She asked for time to think. We thought she'd gone upstairs for her coat. She was standing in front of the third drawer with a paper bag for me to hold. She took the string. She took the candle, and the thing for taking stones out of horses. "But, Nana, what for?" I said. She put the pencil in my pocket. "So that somebody will ask me," she said.
-? What was the third drawer for? => Things that didn't have a drawer. | For things that didn't have a drawer. | Things without a drawer. | For things that had no drawer.
+? What was the third drawer for? => Things that didn't have a drawer. | For things that didn't have a drawer. | Things without a drawer. | For things that had no drawer. | {It|The third drawer} was for things that {didn't have a|had no} drawer. | {It|The third drawer} was for things without a drawer.
 ? Why does she take useless things? :: so that people will still talk to her | to sell them | because she's confused
 ? She kept a pencil there {so} {that} she'd never have to look for one. (two words)
 
@@ -1526,13 +1526,13 @@ Bowler: And who's going to be the last?
 Dev: That's impossible to say.
 Bowler: Hey, is that lady in the suit wearing rental boots?
 Margaret: They're surprisingly easy to walk in.
-? Who was the first person to buy a share? => Eleanor. | Miss Pratt. | Eleanor Pratt. | Ms. Pratt. | Mrs. Pratt.
+? Who was the first person to buy a share? => Eleanor. | Miss Pratt. | Eleanor Pratt. | Ms. Pratt. | Mrs. Pratt. | {Eleanor|Miss Pratt|Eleanor Pratt} {was|bought the first one|bought the first share}. | The first person was Eleanor. | Eleanor was the {first person|first person to buy a share}.
 ? Is Dev crying? :: Yes, with relief, but he denies it. | No, he's laughing at them. | No, he has an allergy.
 ? "It's hard {to say} no to a man who's crying." (say)
 
 ~read The easiest thing in the world to lose
 An umbrella is the easiest thing in the world to lose. I should know; I sell them back. The office is small and difficult to find, which is unfair of the city, since the people who come here have already spent the day looking. "It's silly of me to ask," they begin. It isn't. It's silly to have only one of anything. I've been surprised to find a violin, a wedding cake, a leg. Nobody was glad to see the leg. The hardest things to give back are the small ones. A glove is almost impossible to describe. "It's blue," they say, "it's, it was hers," and they hold up the other one, and there's nothing for me to do but look. Yesterday I was about to close, and a boy came in, the last to come and the first all day to say good evening. "What have you lost?" I said. "Nothing," he said. "Somebody lost me." It was raining. It was kind of the rain to go on. I gave him the violin to hold.
-? Where does the writer work? => In a lost and found office. | At the lost and found. | In a lost property office. | The lost and found. | In a lost and found.
+? Where does the writer work? => In a lost and found office. | At the lost and found. | In a lost property office. | The lost and found. | In a lost and found. | {The writer|He|She} works {in|at} {a|the} lost and {found|found office}.
 ? Why is a glove hard to give back? :: It's hard to describe and full of memories. | It's expensive. | Nobody wants it.
 ? An umbrella is easy {to lose}. (lose)
 
@@ -1651,13 +1651,13 @@ Maya: And if the tower's frozen?
 Tyler: Then I'd be interested to know that before I start.
 Maya: Tyler, I can't allow you to do this.
 Tyler: I know. That's why I'm not interested in hearing it.
-? What is Tyler really afraid of? => Falling. | He's afraid of falling.
+? What is Tyler really afraid of? => Falling. | He's afraid of falling. | Tyler is {afraid|really afraid} of falling. | He's {really|actually} afraid of falling.
 ? Why does Jim want the lift to run at midnight? :: So that people will see the lights | To test the motor | To go home
 ? Tyler isn't afraid {to climb}. (climb)
 
 ~read Afraid of the dog
 I wasn't afraid to go in. I'd like that written down. I was afraid of making a noise, that's different, and of the dog waking, and of what the dog would do to the quiet. The lamp was on the table where it had been when I was six. I was interested to see that they still had the green chair. I'm sorry for breaking the glass; I'll come to that. My brother had said, "You're not allowed to go near them," and for twelve years that had prevented me from going near them, and also from sleeping, from having children, from eating soup. I dreamed of ringing the bell. I hoped, each time, to be the kind of person who rings it. So: the window, the glass, my hand. And the dog came, and it was old, it was so old, it had to stop on the way. I was afraid to breathe. It put its whole head into the hand that was bleeding. "Who's there?" said a voice on the stairs. She wasn't afraid of asking. She was afraid to turn on the light.
-? Whose house is it, probably? => The family's. | The writer's family's house. | The parents' house. | The writer's parents' house. | Her parents' house. | His parents' house. | The mother's.
+? Whose house is it, probably? => The family's. | The writer's family's house. | The parents' house. | The writer's parents' house. | Her parents' house. | His parents' house. | The mother's. | {It's|It's probably} {the family's|the writer's family's house|the writer's parents' house|his parents' house|her parents' house|the mother's|his mother's|her mother's|the mother's house|his family's house|her family's house}. | {His|Her} {mother's|family's} house.
 ? "She was afraid to turn on the light" means she... :: didn't dare, because of what she might see | couldn't find it | was afraid of the dog
 ? I was afraid of {making} a noise. (make)
 
@@ -1772,13 +1772,13 @@ Maya: I felt the ground move.
 Lucia: Maya, open your eyes.
 Maya: Is it running?
 Lucia: Look at the road. Look at all those lights coming.
-? Why is Tyler singing? => He's terrified. | He's afraid. | He sings when he's terrified. | Because he's terrified. | Because he's afraid.
+? Why is Tyler singing? => He's terrified. | He's afraid. | He sings when he's terrified. | Because he's terrified. | Because he's afraid. | {Tyler|He} is singing because he's {terrified|afraid|scared}. | {Because he's|He's} scared. | Because he sings when he's terrified.
 ? "I saw him slip" means that Lucia... :: saw the whole action | saw a photo of it | heard about it
-? What can they see on the road? => Lights. | Lights coming. | Cars. | Cars coming. | A lot of lights.
+? What can they see on the road? => Lights. | Lights coming. | Cars. | Cars coming. | A lot of lights. | They can see {lights|lights coming|a lot of lights|cars coming|cars}.
 
 ~read What the neighbors heard
 We heard them move in. We heard a piano come up the stairs, and we heard it nearly not. In the summer, with the windows open, you could hear him practicing the same four notes, and her counting. I once saw her standing in the yard at two in the morning with a glass of milk, watching the moon do nothing. We heard a door close, not loudly. After that there were only the four notes. My wife said she'd felt him walking up and down, through the ceiling, felt it in her teeth. You get used to hearing people. In October we heard the piano leave; I looked down and saw four men carrying it and a fifth walking behind, with his hat off, as if it were somebody. That night we lay listening to the pipes. "Do you hear that?" said my wife. I heard her get up. I found her standing on a chair with her ear to the ceiling and her hand on the wall, playing, with one finger, four notes.
-? What does the writer's wife miss? => The music. | The four notes. | The neighbor's music. | Hearing the neighbors. | The neighbors. | The piano.
+? What does the writer's wife miss? => The music. | The four notes. | The neighbor's music. | Hearing the neighbors. | The neighbors. | The piano. | {The writer's wife|His wife|She} misses {the music|the piano|the neighbors|the neighbor's music|hearing the neighbors|the four notes|hearing the piano}. | Hearing {the piano|the music}.
 ? "I saw four men carrying it" shows... :: part of a longer action | the complete action | a plan
 ? We heard a door {close}. (close, whole action)
 
@@ -1893,13 +1893,13 @@ Dev: You're helping us buy it?
 Margaret: Having lost already, I'd like to lose well. Ninety-eight, ninety-nine...
 Judge: Being a judge, I should mention that this clock is two minutes slow.
 Eleanor: Then it's a good thing I sat on it, dear. Sold.
-? How many shares were missing at 11:58? => One. | One share. | Just one.
-? What had Mr. Lindgren been saving for when he was nine? => A horse. | For a horse. | He'd been saving for a horse.
+? How many shares were missing at 11:58? => One. | One share. | Just one. | {One share was|Only one share was|There was one share} missing. | {Only|Just} one share.
+? What had Mr. Lindgren been saving for when he was nine? => A horse. | For a horse. | He'd been saving for a horse. | {Mr. Lindgren|He} had been saving for a horse. | {To|He had been saving to} buy a horse.
 ? Why does Margaret help them count? :: Having lost, she wants to lose well. | She works for Dev. | She wants the pennies.
 
 ~read Coming home by the wrong road
 Driving home through the snow, not having spoken for an hour, they missed the turn. He noticed, and said nothing. She noticed him noticing. Having lived forty years at the end of one road, they had never seen the other, and it went on, opening, between two walls of white: a church with its light left on, a dog standing like a man, a swing. "We could go back," he said. She was drawing something on the window. Being tired, and being a little afraid of the house, of the coats still hanging in the hall, she shook her head. They came to a bridge. They came to a diner with one car. Sitting side by side at the counter, as you do when you're young, they ordered pie. "Where are you folks coming from?" asked the waitress, wiping a cup. He looked at his wife. Not wanting to say it, not wanting not to, she took his hand and turned it over, as if it might be written there. "From the wrong direction," said my father, smiling, for the first time since the hospital.
-? What has happened to the couple, probably? => They've lost someone. | Someone has died. | They lost someone at the hospital. | Someone they loved has died. | They have lost a child.
+? What has happened to the couple, probably? => They've lost someone. | Someone has died. | They lost someone at the hospital. | Someone they loved has died. | They have lost a child. | {Probably, somebody|Somebody|Someone|Somebody they loved|Someone close to them} has {probably died|died}. | They've {probably lost|just lost|lost} {someone|somebody|a child|somebody they loved|someone they loved}. | {Somebody|Someone} died {at|in} the hospital.
 ? Whose coats are hanging in the hall? :: the person's who won't come back | the neighbors' | the waitress's
 ? {Not} {wanting} to say it, she took his hand. (want, negative)
 

@@ -54,7 +54,7 @@ Mom: Is there a heater in your room?
 Rafael: There is a heater. There isn't any heat.
 Mom: Rafael! Are there blankets?
 Rafael: There are nine. I can't move, Mom, but I'm warm.
-? How many people live in the house? => Four. | 4. | Four people. | There are four.
+? How many people live in the house? => Four. | 4. | Four people. | There are four. | {Four|Four people} live {in the house|there|in it}. | There are four people {in the house|living in the house|living there}.
 ? What is wrong with the heater? :: It exists, but it doesn't work. | There isn't one. | It's too hot.
 ? Why can't Rafael move? :: He is under nine blankets. | The dog is on his bed. | He is sick.
 
@@ -169,13 +169,13 @@ Man: So? What do you want there to be?
 Walt: A chair at every meeting that doesn't hurt my back.
 ? What does the man promise? :: a hotel and new jobs | a free lake | a new school
 ? What is Walt's opinion? :: He doesn't trust big promises. | He loves the hotel. | He doesn't understand.
-? What did there use to be in the town? => A lake. | A free lake. | There used to be a lake.
+? What did there use to be in the town? => A lake. | A free lake. | There used to be a lake. | There used to be a lake in the town. | There used to be a free lake.
 
 ~read The night there was no wind
 There was no wind that night, and that was strange, because there is always wind here. There weren't any stars. At ten there was a light on the hill, then there were two, then five. "There must be hikers up there," said Grace. "There can't be," said Tyler. "I locked the gate." Nobody spoke. In the morning there were footprints in the snow, going up. There weren't any coming down. There has been a lot of talk since then, and there will be more.
 ? What is the mystery? :: Somebody went up the hill and didn't come down. | The wind was very strong. | Tyler lost his key.
 ? Why does Tyler say "There can't be"? :: He closed the gate. | He was on the hill. | He doesn't like hikers.
-? How many lights were there at the end? => Five. | 5. | There were five.
+? How many lights were there at the end? => Five. | 5. | There were five. | There were five lights {at the end|there at the end}. | There were five lights.
 
 ~sound
 use: weak-forms, r-final

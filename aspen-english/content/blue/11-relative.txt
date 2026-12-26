@@ -60,12 +60,12 @@ Maya: Somebody who had a chainsaw and a secret.
 Tyler: Dude, there's a sign under the moss! It says "SLOWLY".
 Maya: That isn't a warning, Tyler. That's what somebody used to say to somebody.
 ? Why isn't the trail on the map? :: Someone left it out on purpose, it seems. | It's too new. | It's too dangerous.
-? What does the sign say? => Slowly. | It says "slowly". | "SLOWLY".
+? What does the sign say? => Slowly. | It says "slowly". | "SLOWLY". | {The sign|It} says {slowly|"slowly"}.
 ? The person {who|that} cut the trail did it a long time ago.
 
 ~read The woman who took packages
 There's a woman on the first floor who is always home. The people who live above her aren't, and so the packages that come for them go to her. She keeps them in the hall, in rows. She knows the man who orders two boots and sends back the left one. The boy who brings the packages used to leave them on the stairs. Now he knocks, because she's the only person who asks him if he's eaten. In December there was a box that had her own name on it. "That's a mistake," she said. "I don't know anybody who'd send me anything." She put it in the row with the others, in case somebody came. All week the boy looked at it. He's not a person who talks much. On Friday he stood at the door a little longer than usual, holding something that wasn't for anyone. "You could open it," he said. "I mean, some people who get packages do."
-? Why do packages go to the woman? => She's always home. | Because she's always home. | The others aren't home. | The people upstairs aren't home.
+? Why do packages go to the woman? => She's always home. | Because she's always home. | The others aren't home. | The people upstairs aren't home. | Because {the others|the people above her|the people upstairs|the neighbors|her neighbors} {aren't|are never} home. | {She's|Because she's} {the only one at home|the only one who's always home}. | {The woman|She} is always {home|at home}. | Because she's always at home.
 ? Who probably sent her the box? :: the boy | the man with the boots | nobody knows her address
 ? She's the only person {who|that} asks him if he's eaten.
 
@@ -179,14 +179,14 @@ Maya: Fine. Who?
 Jim: The man you call every Sunday.
 Maya: My dad?
 Jim: I didn't say anything. I'm looking at a tree.
-? Who should Maya ask? => Her father. | Her dad. | The man she calls every Sunday. | Her own father.
+? Who should Maya ask? => Her father. | Her dad. | The man she calls every Sunday. | Her own father. | {Maya|She} should ask {her father|her dad|the man she calls every Sunday}. | Her father, the man she calls every Sunday.
 ? Why won't Jim tell her? :: He promised someone to keep it secret. | He's forgotten. | He's angry with her.
 ? Jim is the mechanic she depends {on}.
 
 ~read The house we didn't buy
 On Sundays we drive past the house we didn't buy. It has the door you liked and the tree I was afraid of. The people we'd have been are out in the yard, or they've gone in and left the hose on. The mailbox they've put up is the red one, the one you wanted. I know the noise the third stair makes; it's the only thing I remember. "They've cut the tree," you say. "It's the light they wanted," I say. We slow down, but we don't stop. Everything we have is somewhere else: the children we had, the walls we painted and painted. Once there was a woman at the window. She was holding something I couldn't see. She looked at the car, and at the two people she saw every Sunday, the way you look at a thing you almost bought. Then she turned around and said something to someone. "Drive," you said.
 ? Why do the couple drive past the house? :: They imagine another life there. | They want to sell it. | They've lost something there.
-? What does the narrator remember about the house? => The noise the third stair makes. | The noise of the third stair. | The third stair's noise. | The sound the third stair makes.
+? What does the narrator remember about the house? => The noise the third stair makes. | The noise of the third stair. | The third stair's noise. | The sound the third stair makes. | {The narrator|He|She} {remembers|only remembers} {the noise|the sound} {the third stair makes|of the third stair}. | The {noise|sound} that the third stair makes. | The sound of the third stair.
 ? It has the tree I was afraid {of}.
 
 ~sound
@@ -301,13 +301,13 @@ Maya: Dad, the woman whose husband didn't ski. Was it Joan Hanson?
 Dad: I promised her I'd never tell the man who sits on the bench.
 Maya: And have you?
 Dad: No. But you're not a man, and you never sit down.
-? Whose thumb is in the picture? => Maya's father's. | Her father's. | Maya's dad's. | Her dad's. | Dad's. | The father's.
-? Whom did he promise not to tell? => Walt. | Walt Hanson. | Joan's husband. | The man who sits on the bench. | The man on the bench.
+? Whose thumb is in the picture? => Maya's father's. | Her father's. | Maya's dad's. | Her dad's. | Dad's. | The father's. | {It's|It is} {Maya's father's|her father's|Maya's father's thumb|her father's thumb|Maya's dad's}. | {Her|Maya's} father's thumb.
+? Whom did he promise not to tell? => Walt. | Walt Hanson. | Joan's husband. | The man who sits on the bench. | The man on the bench. | {He|Maya's father|Her father} promised not to tell Walt. | {He|Her dad} promised he wouldn't tell Walt. | Joan's husband, Walt.
 ? She was a bookkeeper {whose} husband didn't ski.
 
 ~read The man whose coat it was
 The man whose coat I'm wearing was taller than I am. I bought it in a shop where everything has belonged to somebody. In the inside pocket there was a ticket from a theater I'd never heard of, for the year I was nine. Row F, seat twelve. It's as good a reason to go somewhere as any. The street where the theater had been was still a street, and the place where it had stood was a place where you could leave your car. I found the spot where row F might have been, and stood in it, between a van and a small blue Ford. There was a woman there. She was one of those people whose age you can't guess. She was standing in seat eleven, more or less, with her collar up, a woman whose feet hurt. She didn't look at my face. She looked at the coat, for some time, and at its buttons, one of which was new. "You're late," she said.
-? Where does the narrator go? => To the place where the theater was. | To the theater. | To the street where the theater was. | To a parking lot where the theater used to be. | To the place where the theater used to be.
+? Where does the narrator go? => To the place where the theater was. | To the theater. | To the street where the theater was. | To a parking lot where the theater used to be. | To the place where the theater used to be. | {The narrator|He|She} goes to {the place|the street} where the theater {was|had been|used to be|stood}. | {The narrator|He|She} goes to {the theater|a parking lot|the place where the theater had stood}. | To {the|a} place where a theater {was|had been|used to be}. | To a parking lot.
 ? Who might the woman be? :: someone who was waiting for the coat's owner | the owner of the shop | a parking officer
 ? The shop is a place {where} everything has belonged to somebody.
 
@@ -419,13 +419,13 @@ Lucia: And the sign?
 Maya: The sign, which everybody would take for a warning, is just what she used to say to him. "Slowly, Walt."
 Lucia: I need a minute.
 Maya: Take mine, too.
-? What was Joan waiting for? => For Walt to tell her the truth. | For Walt to say he couldn't ski. | She was waiting for him to tell her he couldn't ski. | For him to say "I can't ski". | For Walt to say "I can't ski". | For Walt to confess.
-? Where did Walt think she was that summer? => At her sister's. | With her sister. | At her sister's house. | Visiting her sister.
+? What was Joan waiting for? => For Walt to tell her the truth. | For Walt to say he couldn't ski. | She was waiting for him to tell her he couldn't ski. | For him to say "I can't ski". | For Walt to say "I can't ski". | For Walt to confess. | {Joan|She} was waiting for {Walt|him} to {tell her the truth|say he couldn't ski|say "I can't ski"|tell her that he couldn't ski|confess|say that he couldn't ski|tell the truth}. | For {Walt|him} to {tell her that he couldn't ski|tell her he couldn't ski|say that he couldn't ski|confess|tell the truth|tell her the truth}.
+? Where did Walt think she was that summer? => At her sister's. | With her sister. | At her sister's house. | Visiting her sister. | {Walt|He} thought {she was|that she was} {at her sister's|with her sister|at her sister's house|visiting her sister}.
 ? The sign, {which} looks like a warning, is something else.
 
 ~read The general
 In the middle of our square stands General Ortega, who was never here. The sculptor, whose check was late, gave him the face of our baker. The horse, which is excellent, was made for another general. On the day of the ceremony the mayor, who hadn't been told, pulled off the cloth, and the band stopped. The baker, who was in the front row, took off his hat. Nobody said a word. The general's widow, who had come all the way from the capital, looked up for a long time. She was a small woman in gray, whose shoes had walked behind a lot of flags. "That's him," she said. She came back the next spring, and the spring after that. She stays at the Hotel Central, where she always has the same room, which has no view of the square. She buys her bread at the baker's, who is a widower, and who has begun, people say, to sit very straight.
-? Whose face does the statue have? => The baker's. | The baker's face. | It has the baker's face. | Their baker's.
+? Whose face does the statue have? => The baker's. | The baker's face. | It has the baker's face. | Their baker's. | {The statue|It} has {the baker's face|the face of the baker|the face of their baker|their baker's face}.
 ? Why does the widow come back every spring? :: She's interested in the baker. | She loves statues. | She wants to correct the mistake.
 ? The horse, {which} is excellent, was made for another general.
 
@@ -539,13 +539,13 @@ Grace: So what do we tell Walt?
 Eleanor: Nothing. There's no snow till December, which gives us five months to be quiet.
 Grace: Eleanor, Rafael knows.
 Eleanor: Oh dear.
-? How many turns does the trail have? => Thirty-one. | 31. | Thirty-one turns.
-? What did Joan say when Eleanor asked about her hands? => Gardening. | That she'd been gardening. | She said it was gardening. | That it was gardening.
+? How many turns does the trail have? => Thirty-one. | 31. | Thirty-one turns. | {The trail|It} has thirty-one turns. | {The trail|It} has thirty-one.
+? What did Joan say when Eleanor asked about her hands? => Gardening. | That she'd been gardening. | She said it was gardening. | That it was gardening. | {Joan|She} said {that it was|it was|she'd been|that she'd been} gardening. | {Joan|She} said, "Gardening."
 ? What's the problem at the end? :: Rafael can't keep a secret. | Rafael can't ski. | Rafael wants to tell the owner.
 
 ~read None of which agreed
 My aunt had nine clocks, none of which agreed. This meant that it was always a good time for something, which she liked. She also had three sisters, all of whom wore watches. They came on Sundays at two, which at my aunt's could be lunch or bedtime. "Which one is right?" they'd ask her, and she'd say that they all were, once. She left me the house, a cat to whom nothing had ever been explained, and the clocks, every one of which had stopped, which didn't surprise the lawyer. I wound them up in the order in which they hung. It took most of a day. And at four, or at some of the fours, while I was standing on a chair with the key in my hand, they struck, all nine of them, together, for the first time in their lives. The cat, who had been asleep, got up and went to the door. I opened it. There was nobody there, which is what I'd expected. "Come in," I said. "You're early."
-? What was unusual about the clocks? => None of them agreed. | They all showed different times. | They never agreed. | None of which agreed.
+? What was unusual about the clocks? => None of them agreed. | They all showed different times. | They never agreed. | None of which agreed. | {None of them|The clocks never|They never} {agreed|showed the same time}. | They {didn't agree|didn't show the same time|were all different|showed different times}. | {Each one|Each of them|Every one of them} showed a different time.
 ? Whom does the narrator seem to welcome? :: the aunt | one of the sisters | the lawyer
 ? She had three sisters, all of {whom} wore watches.
 
@@ -660,14 +660,14 @@ Tyler: Why?
 Lucia: There's somebody coming up the path.
 Tyler: It's Walt! He's carrying a shovel and a cherry seed!
 Lucia: Sit on the box, Tyler. And smile.
-? What is in the box? => Two cups and a can of chocolate. | Two cups and a can of hot chocolate. | Two cups and some chocolate. | Cups and chocolate. | Two cups and chocolate.
-? What is Walt going to do there, probably? => Plant his cherry seed. | Plant a cherry seed. | Plant his seed. | He's going to plant a cherry seed. | He's going to plant his seed.
+? What is in the box? => Two cups and a can of chocolate. | Two cups and a can of hot chocolate. | Two cups and some chocolate. | Cups and chocolate. | Two cups and chocolate. | There are two cups and {a can of chocolate|a can of hot chocolate|some chocolate|chocolate} in {it|the box|there}. | There are two cups and a can of {chocolate|hot chocolate}. | A can of {hot chocolate|chocolate} and two cups.
+? What is Walt going to do there, probably? => Plant his cherry seed. | Plant a cherry seed. | Plant his seed. | He's going to plant a cherry seed. | He's going to plant his seed. | {Walt|He} is probably going to plant {his|a|the} {cherry seed|seed}. | {Walt|He} is going to plant {his|a|the} {cherry seed|seed}. | {He'll|He will} probably plant his {seed|cherry seed}. | {He'll|He will} plant his {seed|cherry seed}.
 ? There's a box {buried} under the sign. (bury)
 
 ~read The guard
 In the picture there's a woman sitting at a table set for two. There's a cup filled to the top, a chair pushed back, a door left open. The light coming through the window is the light you get at four. People standing in front of it always say how calm it is. I'm the guard. I've had my own stool, placed in the corner, for eleven years. The hand resting on the tablecloth isn't resting. The dog lying under the table is looking at something. And there's something burning: look at the pan, painted very small, with a gray thread rising from it. "She's daydreaming," said a girl sent by her school to look at art. "She's listening," I said. There's someone walking away, on a road covered by the frame. You can hear him if you come at closing time. The steps get smaller and smaller. Then, some evenings, not all, they stop.
 ? What does the guard notice that visitors don't? :: signs that someone has just left | that the painting is fake | the painter's name
-? What is the woman doing, according to the guard? => Listening. | She's listening. | She's listening to footsteps.
+? What is the woman doing, according to the guard? => Listening. | She's listening. | She's listening to footsteps. | {She's|The woman is} listening {to footsteps|to someone walking away|to somebody walking away}. | {She's|The woman is} listening. | According to the guard, she's listening.
 ? There's a chair {pushed} back and a door {left} open. (push / leave)
 
 ~sound

@@ -58,14 +58,14 @@ Dad: It's not ours.
 Lucia: It isn't yours?
 Dad: He was next to us in the parking lot. My wife's holding him for somebody.
 Mom: She said, "Can you take him for a second?" That was an hour ago.
-? What does Grandma want? => A chair. | A seat.
+? What does Grandma want? => A chair. | A seat. | {Grandma|She} wants {a chair|a seat}.
 ? Whose baby is it? :: It belongs to a stranger. | It's Dad's. | It's Lucia's.
-? What size is she? => A six. | Six. | 6. | She's a six.
+? What size is she? => A six. | Six. | 6. | She's a six. | She's a size six. | She's size six. | Size six.
 
 ~read The photo
 In the photo there are three of us. That's me, on the left, with the hat. That's my brother; I'm holding him because he hated cameras. The woman behind us is not our mother. We don't know her. She was walking past, and my father asked her to take the picture, but she didn't understand him. She came and stood with us, and she smiled. He took it anyway. Every Christmas my mother puts it on the table. "Who is she?" the children ask. "That's her," my mother says. "She's always with us."
 ? Why is the woman in the photo? :: She misunderstood the father. | She is a relative. | She was selling cameras.
-? Why was the writer holding the brother? => He hated cameras. | He didn't like cameras. | Because he hated cameras. | He hates cameras.
+? Why was the writer holding the brother? => He hated cameras. | He didn't like cameras. | Because he hated cameras. | He hates cameras. | {The writer|He|She} was holding {the brother|him|his brother|her brother} because he {hated|didn't like} cameras. | {The|His|Her} brother {hated|hates|didn't like} cameras. | Because he {didn't like|hates} cameras.
 ? My father asked {her} to take the picture. (she)
 
 ~sound
@@ -178,7 +178,7 @@ Tyler: And this phone? It has my photo on it!
 Lucia: That's your phone, Tyler.
 Tyler: Oh. Good old Gary.
 ? What is Gary? :: the lost-and-found box | the owner of the ring | Walt's dog
-? Whose teeth are they? => Walt's. | They're Walt's. | Walt's teeth.
+? Whose teeth are they? => Walt's. | They're Walt's. | Walt's teeth. | {They are|These are|Those are|The teeth are} {Walt's|Walt's teeth}.
 ? Whose phone is it? :: Tyler's own phone | Lucia's | R's
 
 ~read Two houses
@@ -295,7 +295,7 @@ Dev: Was it a nice pizza?
 Rafael: It was great.
 Dev: Then it was mine.
 ? What is in the box that is moving? :: bread that is growing | an animal | pizza
-? Who ate Dev's pizza? => Rafael. | Rafael did. | Rafael ate it.
+? Who ate Dev's pizza? => Rafael. | Rafael did. | Rafael ate it. | Rafael ate {Dev's pizza|his pizza|the pizza}.
 ? How does Dev know the pizza was his? :: Because it was good. | Because of the label. | Because Rafael told him.
 
 ~read The umbrella
@@ -413,8 +413,8 @@ Lucia: Because Marco gave Carla his jacket, and she wore it to their party.
 Dev: Whose party?
 Lucia: Rosa and Marco's! Are you listening to me?
 Dev: I'm listening. I need a map.
-? Who called Carla? => Rosa. | Rosa did. | Rosa called her.
-? What did Marco give Carla? => His jacket. | A jacket. | He gave her his jacket.
+? Who called Carla? => Rosa. | Rosa did. | Rosa called her. | Rosa called Carla.
+? What did Marco give Carla? => His jacket. | A jacket. | He gave her his jacket. | {Marco|He} gave {her|Carla} {his|a} jacket.
 ? Why is Dev confused? :: Lucia uses pronouns without names. | He isn't listening. | He knows Marco.
 
 ~read Mine and theirs
@@ -530,7 +530,7 @@ Tyler: We're going to teach them by ourselves. Ready?
 Lucia: No!
 Rafael: Wow. They really did fall on each other.
 ? What did Lucia do yesterday? :: She hurt herself. | She bought a mirror. | She taught a class.
-? What should you not use to stop yourself? => Your hands. | Hands.
+? What should you not use to stop yourself? => Your hands. | Hands. | {You shouldn't use|You should not use|Don't use} your hands. | You shouldn't use your hands to stop yourself.
 ? What happens at the end? :: Tyler and Lucia fall together. | Rafael falls by himself. | Everyone goes home.
 
 ~read The man who wrote to himself
@@ -647,12 +647,12 @@ Rafael: What's Grace's boyfriend's phone doing at the bottom of my bag?
 Lucia: Hmm. What's the name of the person who's calling?
 Rafael: It says "Grace". And there are nine messages.
 ? Whose phone is it? :: Grace's boyfriend's | Maya's | Tyler's
-? What does Maya's phone sound like? => A cow. | Like a cow. | It sounds like a cow.
+? What does Maya's phone sound like? => A cow. | Like a cow. | It sounds like a cow. | {Maya's phone|Her phone|The phone} sounds like a cow.
 ? Where is the phone? :: at the bottom of Rafael's bag | on Maya's table | in Grace's car
 
 ~read My grandfather's hammer
 This is my grandfather's hammer. My father changed the handle. Then my brother changed the head. The color of the handle isn't my grandfather's, and the weight of the head isn't either. "So it isn't his," my son said. We were on the roof of my parents' house, repairing last winter's damage. I gave it to him. "Hold it at the end," I said, "not in the middle." He hit a nail, and another. My mother's voice came up from the garden: "Is Grandpa up there? It sounds like him."
-? Is any original part of the hammer left? => No. | No, there isn't. | None. | No, both parts are new.
+? Is any original part of the hammer left? => No. | No, there isn't. | None. | No, both parts are new. | {No, no original part|No original part} is left. | No, there isn't any original part left. | {No, both|Both} parts {are new|have been replaced|have been changed|were changed}. | No, nothing {is|is original}. | No, there's nothing original left.
 ? What do the grandmother's words mean? :: The boy's work sounds like his great-grandfather's. | She can see a ghost. | She wants them to stop.
 ? They were on the roof of the writer's {parents'} house. (parents)
 

@@ -60,13 +60,13 @@ Maya: How much money have we got?
 Dev: Four million dollars and thirty-one cents.
 Rafael: Where?
 Dev: In the bank, Rafael. This is a sandwich.
-? How many loaves of bread are there? => Three. | Three loaves. | 3.
-? What advice did Mrs. Novak give Lucia? => Don't sit next to a man with no luggage. | Not to sit next to a man with no luggage.
+? How many loaves of bread are there? => Three. | Three loaves. | 3. | There are {three|three loaves|three loaves of bread}. | Three loaves of bread.
+? What advice did Mrs. Novak give Lucia? => Don't sit next to a man with no luggage. | Not to sit next to a man with no luggage. | {Mrs. Novak|She} {told|advised|warned} {her|Lucia} not to sit next to a man {with no|without} luggage. | {Don't|Not to} sit next to a man without luggage.
 ? How {much} money have they got?
 
 ~read One grain
 A man who counted sand came to our beach. He wasn't mad; he was from the university. There is water, he explained, and there is a glass; there is time, and there is a minute. Everything too big to count is given a little cup. He had a cup. He worked on his knees in the good light, and children brought him things: a stone, a tooth, some news. By August he had a jar the size of a shoe. "How much is that?" my mother asked him. "Not much," he said. "How many?" said my sister. He told her. It was a very long number, and it took him most of the way to the hotel, and she walked beside him, listening. She's a judge now. She says that's where she learned it, that you have to ask the right one. "How much pain," the lawyers say. She takes off her glasses. "How many nights?" says my sister.
-? What did the man do on the beach? => He counted sand. | Count sand. | He counted grains of sand. | He was counting sand.
+? What did the man do on the beach? => He counted sand. | Count sand. | He counted grains of sand. | He was counting sand. | {The man|He} {counted|was counting} {sand|sand on the beach|the sand|grains of sand}. | Counted sand.
 ? What did the sister learn? :: Counting makes something real. | Sand is expensive. | Lawyers are bad at math.
 ? "How {many} nights?" says my sister.
 
@@ -183,13 +183,13 @@ Dev: "Because I love work."
 Lucia: Nobody loves work. Say you're looking for a job where you'll learn something.
 Dev: "Is there room for me in your company?"
 Lucia: You sound like a couch.
-? Whose hair is on Dev's sleeve? => The cat's. | The cat's hair. | A cat's. | Mrs. Lindgren's cat's.
+? Whose hair is on Dev's sleeve? => The cat's. | The cat's hair. | A cat's. | Mrs. Lindgren's cat's. | {It's|It is|The hair is} {the cat's|the cat's hair|Mrs. Lindgren's cat's}. | {It's|It is} cat hair.
 ? What does Lucia think Dev should say? :: that he wants to learn | that he loves work | that he needs money
 ? It was {a} wonderful experience.
 
 ~read A room with a view of a room
 The ad said "Room". When I rang, a woman said yes, there was room. "How many rooms?" I asked. "No," she said, "room." It was an apartment about the size of a good idea. She had moved everything against one wall: a bed, a life. In the middle was nothing, swept clean, with some light in it. "That's what I'm renting," she said. I had experience of apartments. I'd had some experiences. "And what would I do in it?" She was knitting; there was wool everywhere, and one red hair, not hers, on the arm of the chair. "He used to pace," she said. "He was a man who needed room. He wrote papers on birds." I paid for a month. I went on Thursdays, after work, and stood in it. I never spoke, and she never looked up, and I've lived in houses with eleven rooms and never had so much. Some nights there's paper on the floor, just a sheet, with nothing on it. I leave it there. It isn't for me.
-? What does the woman rent? => Space. | Room, not a room. | Empty space. | An empty space. | The empty space in the middle.
+? What does the woman rent? => Space. | Room, not a room. | Empty space. | An empty space. | The empty space in the middle. | {The woman|She} rents {space|an empty space|empty space|the empty space in the middle|room|room, not a room}. | {The|She rents the} middle of {the|her} apartment.
 ? Who does the paper belong to, in a way? :: the man who used to write there | the writer | the landlord
 ? Yes, there's {room}. (space)
 
@@ -303,14 +303,14 @@ Rafael: It's in the sandwich.
 Conductor: See? I'm good. I used to be a psychiatrist.
 Rafael: Really?
 Conductor: No. I was a patient. You learn a lot.
-? What does the conductor think Dev is? => An accountant. | He thinks Dev is an accountant.
-? Where is Rafael's ticket? => In the sandwich. | In a sandwich. | Inside the sandwich.
+? What does the conductor think Dev is? => An accountant. | He thinks Dev is an accountant. | {The conductor|He|She} thinks {Dev is|he's|that Dev is|that he's} an accountant.
+? Where is Rafael's ticket? => In the sandwich. | In a sandwich. | Inside the sandwich. | {Rafael's ticket|His ticket|It} is {in|inside} {the|his|a} sandwich. | In his sandwich.
 ? The conductor used to be {a} patient.
 
 ~read What are you
 "Occupation?" said the form. My mother wrote "Housewife", and then she crossed it out. She wrote "Cook". She wrote "Nurse, driver, witness, clown". There wasn't room. The man behind the glass had a small mustache and a big stamp. "One," he said. There were people behind us; some of them were soldiers, some were just tall. "She's a singer," I said. I was seven; I'd heard her in the bath. My mother looked at me as you look at a stranger who has picked up your glove. "Is that right?" said the man. "Are you a singer, madam?" It was a gray hall with an echo in it. I've thought about that echo. "I'm a singer," said my mother, and he stamped it. For ten years it was true in every country in the world. She was a singer at borders, in hotels, at the dentist's. People asked, and she said, "Not today." Some lies are only early. She was fifty-three. It was an ordinary Thursday; there was a microphone; I held her glasses.
 ? What does "Some lies are only early" mean? :: Some lies become true later. | Lies are told in the morning. | Children lie.
-? Who told the man that she was a singer? => The child. | Her child. | The writer. | The seven-year-old. | Her son. | Her daughter.
+? Who told the man that she was a singer? => The child. | Her child. | The writer. | The seven-year-old. | Her son. | Her daughter. | {The child|The writer|The seven-year-old|Her child|Her son|Her daughter} {did|told him|told the man|said it}.
 ? She was {an} ordinary woman with {a} secret. || Som de vogal, som de consoante
 
 ~sound
@@ -425,14 +425,14 @@ Driver: There's a buffet, ma'am.
 Eleanor: Then we're the group.
 Maya: Eleanor, somewhere in this station there's a real Mr. Owl.
 Eleanor: Then he'll have an adventure, dear.
-? What does the sign say? => Mr. Owl and party. | "Mr. Owl and party". | Mr. Owl.
-? Why does Rafael want to go with the driver? => His feet hurt. | The man has a car. | He's tired. | His feet are tired. | He doesn't want to walk.
+? What does the sign say? => Mr. Owl and party. | "Mr. Owl and party". | Mr. Owl. | {The sign|It} says {"Mr. Owl and party"|"Mr. Owl"}.
+? Why does Rafael want to go with the driver? => His feet hurt. | The man has a car. | He's tired. | His feet are tired. | He doesn't want to walk. | {Because his|He wants to go because his} feet {hurt|are tired}. | {Because the man|He wants to go because the man} has a car. | Because {he's tired|he doesn't want to walk|the driver has a car}. | The driver has a car.
 ? There's {a} man with {a} sign. What does {the} sign say?
 
 ~read A key
 A man found a key on a beach. The key was small, and the beach was in winter. He took the key home to a wife, and the wife put it in a drawer, with a button and a map. The years did what they do. A child came, a dog, a war. The child tried the key in the cupboard, in the piano, in the ear of the dog. One day a letter arrived, addressed to a house that had been where the house was now. The letter said, "Do you still have the box?" There had been no box. There had been a key. The man was the only one left by then, and he sat with the letter on one knee and the key on the other, and he thought: somewhere there's a person who has the box, and wonders. He was an honest man. He found a pen. "I don't have the box," he wrote. "I have the rest of it."
 ? Why does the story use "the" for the key after the first sentence? :: Now we know which key. | There are many keys. | It's an expensive key.
-? What does he offer in his letter? => The key. | He has the key. | The key to the box. | He's got the key.
+? What does he offer in his letter? => The key. | He has the key. | The key to the box. | He's got the key. | {He|The man} offers {the key|him the key|her the key|to give the key}. | {He|The man} {writes|says} that he has {the key|the rest of it}. | The rest of it.
 ? {A} man found {a} key on {a} beach. {The} key was small.
 
 ~sound
@@ -549,14 +549,14 @@ Dev: Is anybody else's ear... closed?
 Rafael: What?
 Dev: The sky's right there.
 Eleanor: I like this elevator. It has the right attitude.
-? Which floor is the bank on? => The forty-fourth. | The forty-fourth floor. | 44. | The 44th floor. | Forty-four.
-? What does Eleanor like about the elevator? => It's fast. | Its speed. | The speed. | It has the right attitude.
+? Which floor is the bank on? => The forty-fourth. | The forty-fourth floor. | 44. | The 44th floor. | Forty-four. | {The bank|It} is on the {forty-fourth|44th} floor. | {It's|The bank is} on the forty-fourth. | On the {forty-fourth floor|44th floor}.
+? What does Eleanor like about the elevator? => It's fast. | Its speed. | The speed. | It has the right attitude. | {Eleanor|She} likes {its speed|the speed|its attitude|that it's fast|that it has the right attitude|how fast it is}. | {It|The elevator} has the right attitude. | Its attitude. | The attitude.
 ? They had {breakfast} at the hotel. (first meal)
 
 ~read The last bus to the moon
 On the first night of the vacation the radio said that the moon was going to be closer than at any time in the next eighteen years. We were in the country, in the middle of the week. After dinner (the dinner had been soup; it was the same soup) my uncle got the truck, and we drove to the top of the only hill. The ocean was on the left, and the sky was everywhere else. "Is it the same moon as in the city?" asked my cousin. She was the youngest, and she was allowed the front seat. "It's the very same one," said my uncle. "They bring it out here at the end of the day, when they've finished with it." It came up. Nobody said anything about the size. It looked like the inside of something. "I want to go home," my cousin said, and she began to cry, and it was the right thing to do; I wish I'd thought of it. The next day at breakfast it was still there, in the blue, very thin, as if somebody had forgotten to turn off the light.
 ? Why does the cousin cry? :: It's too beautiful and too big for her. | She's hungry. | She's cold.
-? Where did they see the moon from? => The top of a hill. | From the top of the only hill. | The top of the only hill. | A hill. | From a hill.
+? Where did they see the moon from? => The top of a hill. | From the top of the only hill. | The top of the only hill. | A hill. | From a hill. | They saw {it|the moon} from {the top of a hill|the top of the only hill|a hill}. | From the top of a hill.
 ? The ocean was on {the} left.
 
 ~sound
@@ -676,13 +676,13 @@ Maya: You said you were at the hospital!
 Eleanor: I am. I came to see a friend. She went to school with me in 1946.
 Lucia: Eleanor, when people say "I'm in the hospital"...
 Eleanor: I said "at". You people should go home, or go to bed, or go back to school.
-? Why is Eleanor at the hospital? => To see a friend. | She's visiting a friend. | To visit a friend. | She came to see a friend.
-? How did Eleanor and her friend meet? => At school. | They went to school together. | In school. | They were at school together.
+? Why is Eleanor at the hospital? => To see a friend. | She's visiting a friend. | To visit a friend. | She came to see a friend. | {Eleanor|She} is there to {see|visit} a friend. | {Because she's|Eleanor is} visiting a friend. | {Because she|She} came to {see|visit} a friend.
+? How did Eleanor and her friend meet? => At school. | They went to school together. | In school. | They were at school together. | {They|Eleanor and her friend} met {at|in} school. | They met when they {were at school|went to school|were in school}.
 ? "She was on a bed" means she... :: was sitting on it | was ill | was asleep
 
 ~read Visiting hours
 My grandfather went to prison every Sunday, and in the evening he came home. That's how we said it, and at school I had some trouble. He'd get out of bed before it was light and iron a shirt. He was a barber. He cut the hair of men who'd be in prison until I was old. "What are they like?" I asked. "They need a haircut," he said. He never went to church; he said he'd been in it, once, for the roof. One Sunday he was in the hospital himself, and I took the bag to the prison instead of him: the scissors, the brush, the white cloth. I was nineteen. The guard looked in the bag for a long time. There was one man left at the end, very big, with his hands under the cloth. "He always asks me about you," he said, to the mirror. "How you're doing in college." I hadn't gone to college. I was at work by seven, in a factory, putting lids on things. "What did he tell you?" I said. The man closed his eyes. "That you were going," he said.
-? What did the grandfather do in the prison? => He cut the prisoners' hair. | He cut hair. | He was the barber. | He cut the men's hair. | He was a barber.
+? What did the grandfather do in the prison? => He cut the prisoners' hair. | He cut hair. | He was the barber. | He cut the men's hair. | He was a barber. | {The grandfather|He|His grandfather|Her grandfather} {cut the prisoners' hair|cut hair|was the barber|was a barber|cut the men's hair}. | {He|The grandfather} worked as {a|the} barber.
 ? What was the grandfather's lie really? :: a wish for his grandchild | a joke about prisoners | a mistake
 ? He never went to {church}. (for its purpose)
 
@@ -797,14 +797,14 @@ Dev: Are they nice?
 Waiter: Success is quiet and failure tips well. That's what I know about bankers.
 Rafael: That's wisdom.
 Waiter: That's lunch. Wisdom is extra.
-? How much is the potato? => Forty dollars. | $40. | 40 dollars.
-? What do the bankers from across the street eat? => Salad. | They eat salad. | They send out for salad.
+? How much is the potato? => Forty dollars. | $40. | 40 dollars. | {The potato|It} is {forty dollars|$40}. | {The potato|It} costs {forty dollars|$40}.
+? What do the bankers from across the street eat? => Salad. | They eat salad. | They send out for salad. | {The bankers|The bankers from across the street} eat salad.
 ? What does "failure tips well" suggest? :: People in trouble are more generous. | Rich people tip more. | The food is bad.
 
 ~read What the old map said about people
 It was drawn by a man who had never left his table. "In the north," he wrote, "people have tails. In the south, fish climb trees, and women rule, and bread grows." We laughed at that, the bread. We were cleaning out the library, the four of us, for ten dollars an hour. Children who grow up near libraries become criminals or librarians, said Mrs. Gold; the children who'd grown up near this one were us. History was going to the third floor, love to the basement. Around the edge, where the paper was torn, he'd drawn the town. He'd drawn the river, the mill, the school with its small flag. "Here," he had written, "life is hard, and people are kind, and there is nothing to report." That was all there was about it. He'd put a tail on everybody else. Mrs. Gold read it, holding it up, moving her mouth. People had been asking her for thirty years why she didn't travel. "Put that one in my office," she said.
 ? How did the mapmaker describe his own town? :: as ordinary and kind | as full of monsters | as rich
-? Why does Mrs. Gold want the map? => She feels the same about her town. | She also stayed in one place. | It explains why she never left. | She loves her town. | She never traveled, like the man.
+? Why does Mrs. Gold want the map? => She feels the same about her town. | She also stayed in one place. | It explains why she never left. | She loves her town. | She never traveled, like the man. | Because {she feels the same about her town|she also stayed in one place|it explains why she never left|she never left either|she loves her town|she never traveled}. | {She|Mrs. Gold} {never left her town|stayed in one place, too|wants it because she stayed in one place, too}.
 ? In the north, {people} have tails. (in general)
 
 ~sound
@@ -918,13 +918,13 @@ Lucia: Do you play anything, Eleanor? An instrument?
 Eleanor: The accordion. Badly. The neighbors moved.
 Lucia: I play soccer.
 Eleanor: Good. A mountain needs a goalkeeper.
-? What instrument does Eleanor play? => The accordion. | The accordion, badly. | Accordion.
-? What is the giraffe looking at? => The lake.
+? What instrument does Eleanor play? => The accordion. | The accordion, badly. | Accordion. | {Eleanor|She} plays {the accordion|the accordion, badly|accordion}.
+? What is the giraffe looking at? => The lake. | {The giraffe|It} is looking at the lake. | {At the|Lake Michigan and the} lake.
 ? What does Eleanor mean by "seeing over things"? :: having a long view of life | being tall | looking at animals
 
 ~read The last piano tuner
 The piano has two hundred and thirty strings. The human being has about the same number, my teacher said, and nobody tunes them. I go to the houses of the rich, where the piano is furniture, and to a school for the blind, where it's a room. The deaf come, too; they put their hands on the wood. The telephone doesn't ring as it used to. The young play the guitar, or they play the telephone. On Mondays I tune the piano in the hospital, on the floor where the very ill are, and nobody plays it. "Why do you want it tuned?" I asked the nurse. She was English; the English don't like to be asked. "In case," she said. I hit the A, and I listened, and I turned the key by the width of a hair. Down the corridor somebody was coughing. I hit it again. Then, from one of the rooms, thin as a thread, perfectly in tune, somebody sang it back.
-? Why does the nurse keep the piano tuned? => In case someone wants to play. | In case. | In case somebody plays it. | In case a patient wants to play it.
+? Why does the nurse keep the piano tuned? => In case someone wants to play. | In case. | In case somebody plays it. | In case a patient wants to play it. | {In case|The nurse keeps it tuned in case|She keeps it tuned in case|He keeps it tuned in case} {someone wants to play|somebody wants to play|somebody plays it|a patient wants to play}. | Because {a patient|somebody|someone} might want to play it.
 ? What happens at the end? :: A patient sings the note. | The piano breaks. | The nurse plays.
 ? {The} deaf put their hands on the wood.
 
@@ -1038,13 +1038,13 @@ Maya: The Netherlands? When?
 Eleanor: In 1964. There were no hills. I came home.
 Dev: How far is the United Kingdom from here?
 Receptionist: Ms. Okafor will see you now. And please don't put pins in the Sahara.
-? Where are Dev's grandparents from? => Gujarat. | India. | From Gujarat. | Gujarat, in India. | The west of India. | From India.
-? Why did Eleanor leave the Netherlands? => There were no hills. | It has no hills. | Because there were no hills.
+? Where are Dev's grandparents from? => Gujarat. | India. | From Gujarat. | Gujarat, in India. | The west of India. | From India. | {Dev's grandparents|They|His grandparents} are from {Gujarat|India|Gujarat, in India|the west of India}. | From {Gujarat, in India|the west of India}.
+? Why did Eleanor leave the Netherlands? => There were no hills. | It has no hills. | Because there were no hills. | {Eleanor|She} left because there {were no|weren't any|are no} hills. | Because {it|the Netherlands} has no hills. | {Because there|There} aren't any hills. | There weren't any hills.
 ? Wisconsin is between __ and the Mississippi. :: Lake Michigan | the Lake Michigan | a Lake Michigan
 
 ~read The man who corrected maps
 He worked for an atlas, in Scotland, in a room over a fish shop. Rivers move. The Rhine doesn't ask. He moved the Danube a hair to the left, he dried a lake in Chad, and he gave the Philippines an island that had come up out of the Pacific on a Tuesday. He'd never been farther than the north of England. Letters reached him from ship captains, from nuns, from a boy in Bolivia, which has no sea and wanted one. He answered them all. "I regret," he wrote to the boy, "that I can't give you the Pacific. However, I've drawn Lake Titicaca a little larger than it is." In 1978 a new chief arrived from the United States with a machine. It was the best atlas they ever made. In La Paz, they say, there's a man who sells boats. He'll tell you that the lake used to be bigger. He's seen it. He'll take down a book from the shelf over the engine oil, and he'll show you, on page sixty, with his thumb, how far you could once go.
-? What did the mapmaker give the boy? => A bigger lake. | A larger lake. | He made Lake Titicaca larger. | He drew the lake larger. | A larger Lake Titicaca on the map.
+? What did the mapmaker give the boy? => A bigger lake. | A larger lake. | He made Lake Titicaca larger. | He drew the lake larger. | A larger Lake Titicaca on the map. | {The mapmaker|He} gave {the boy|him} a {bigger|larger} {lake|Lake Titicaca}. | {The mapmaker|He} {made|drew} {the lake|Lake Titicaca} {bigger|larger}.
 ? What did the boy become? :: a man who sells boats | a ship captain | a teacher
 ? He had never been farther than {the} north of England.
 
@@ -1161,14 +1161,14 @@ Lucia: Rafael, the bank is right behind Murray's.
 Rafael: The building with the revolving door?
 Lucia: Yes! Go in!
 Rafael: I've been in. That's how I got here.
-? What is Rafael standing in front of? => Two lions. | Two green lions. | The Art Institute. | The lions of the Art Institute.
+? What is Rafael standing in front of? => Two lions. | Two green lions. | The Art Institute. | The lions of the Art Institute. | {Rafael|He} is standing in front of {two lions|the two lions|two green lions|the Art Institute|the lions of the Art Institute}. | The lions. | The two lions.
 ? Why is he lost? :: The revolving door sent him out again. | He took a bus. | His phone is dead.
 ? The bank is behind {Murray's}. (the hot dog stand, one word)
 
 ~read Directions
 From Union Station take Canal Street, said the old man, and turn left at the Rialto. It isn't there anymore. Pass the Palace Hotel, where I carried bags; it's a bank. On Dearborn there was a tailor, and over the tailor there was a girl with a trumpet. At Harrison Park (it's not a park), look for a statue of a man looking for something. I bought the Tribune there every morning, from a fellow who couldn't read it. You'll come to Saint Mary's. You'll come to Lou's; order the soup and sit by the door. You're looking for Mercy Hospital? It's just across the square. You can't miss it. "Thank you," I said. I had the map open on my phone the whole time, the little blue point, the straight blue line: nine minutes. I put it in my pocket. It took me an hour and a half. There was a man in the square who was looking for something, and I looked, too. "It's a boy," I told my wife, when I called her. "I'm at Lou's. By the door. I'll explain."
 ? Why does it take the narrator so long? :: He follows the old man's memories. | The bus is late. | His phone is dead.
-? What news does he have for his wife? => It's a boy. | A baby boy. | They have a grandson. | A boy was born. | The baby is a boy.
+? What news does he have for his wife? => It's a boy. | A baby boy. | They have a grandson. | A boy was born. | The baby is a boy. | {That it's|He's going to tell her that it's|The news is that it's|The news is that the baby is} a boy. | {That they|They} have a {grandson|new grandson}. | {The baby|Their grandchild} {has been|was} born. | A grandson.
 ? I bought {the} Tribune there every morning.
 
 ~sound
@@ -1287,13 +1287,13 @@ Maya: Is the news on? We were on the news on Tuesday.
 Guard: Wait. You're the mountain people! My wife bought a share. Two hundred dollars is a lot of money, I told her.
 Maya: And what did she say?
 Guard: She said, "Where are your glasses? Look at it."
-? Whose scissors are they? => Mrs. Novak's. | Their landlady's. | The landlady's.
-? Where are the police? => Downstairs. | They're downstairs.
+? Whose scissors are they? => Mrs. Novak's. | Their landlady's. | The landlady's. | {They're|The scissors are} {Mrs. Novak's|the landlady's|their landlady's}. | Mrs. Novak's scissors.
+? Where are the police? => Downstairs. | They're downstairs. | The police are downstairs.
 ? The guard recognizes them because... :: they were on the news | they look dangerous | he's from Wisconsin
 
 ~read My father's pants
 My father's pants are hanging on the back of the door. They're brown; they were always brown. There's a pair of scissors on the table and a pair of glasses beside it, which are his, and which I'm wearing. Two inches is nothing. Two inches is what there is between us, now that he's gone down and I've stopped going up. "Economics," he used to say, holding the needle to the light, "is who gets the big pants." There were four of us. The news was always on. The police were looking for somebody, politics was somebody else's, and every September a series of brothers stood on this chair. Ten minutes was all it took. He had pins in his mouth, so nobody lied. I've never done this before. Thirty-one years is a long time to watch a man do something without asking him how. My son gets on the chair. "Are they Grandpa's?" he says. "They were," I say, with a pin in my mouth. "Stand still." And the scissors, which know the way, begin.
-? What is the narrator doing? => Making his father's pants shorter for his son. | Making the pants shorter for his son. | Shortening his father's pants for his son. | He's making the pants shorter. | Altering the pants for his son. | Cutting his father's pants for his son.
+? What is the narrator doing? => Making his father's pants shorter for his son. | Making the pants shorter for his son. | Shortening his father's pants for his son. | He's making the pants shorter. | Altering the pants for his son. | Cutting his father's pants for his son. | {The narrator|He|She} is {shortening|altering|cutting} {his|her} father's {pants|trousers} for {his|her} son. | {The narrator|He|She} is making {his father's pants|her father's pants|the pants|a pair of pants} shorter {for his son|for her son}. | {The narrator|He|She} is making {his father's pants|her father's pants|the pants|a pair of pants} shorter. | {Shortening|Altering|Cutting} {a pair of pants|the pants}.
 ? "so nobody lied" suggests that... :: it was a moment for truth | the father was silent | pins are dangerous
 ? Two inches {is} nothing. (be)
 
@@ -1411,13 +1411,13 @@ Rafael: I've been studying a, an and the for two years, Lucia. I dream about the
 Okafor: May I see that?
 Rafael: And on page twelve it says "land". Not "the land". Which land?
 Okafor: Mr. ... what did you say your name was?
-? How many lifts would they get, according to the contract? => One. | Only one. | Just one. | A chair lift.
-? Why does Rafael notice the mistake? => He's been studying articles. | He's been studying articles for two years. | He studies a, an and the. | He's been studying a, an and the for two years.
+? How many lifts would they get, according to the contract? => One. | Only one. | Just one. | A chair lift. | {According to the contract, they|They} would get {only one|one|just one|one lift|only one lift|one chair lift|only one chair lift}. | {One|Only one|A} {lift|chair lift}.
+? Why does Rafael notice the mistake? => He's been studying articles. | He's been studying articles for two years. | He studies a, an and the. | He's been studying a, an and the for two years. | {Rafael|He} has been studying articles for two years. | {Because he|He} dreams about articles. | Because {he's been studying|he studies} articles.
 ? Which phrase would be correct in the contract? :: the chair lifts | a chair lift | chair lift
 
 ~read The language of signs
 I learned English from doors. "Fire door", it said, and I looked for the fire. "Staff entrance." "Baby changing room": I imagined going in with one and coming out with another. I had a night job in a parking garage, a twelve-hour job, in a glass box with a space heater, and I'd understood that it was for heating space. My notebook was a school notebook, my dictionary was a pocket dictionary; my pockets were bigger then. In this language you say everything before you say the thing. You wait. A truck, a truck driver, a truck driver's lunch box: you don't know till the end what you've got in your hand. One night a car stopped, a woman, and a child asleep in the back. She read my notebook through the glass, upside down. "Lost luggage office," I'd written. "Night train. Sea wall. Heart." I hadn't finished that one. "Heart what?" she asked. I shrugged. "It could be attack," she said, "or it could be beat." She drove a small gray car. It took me a month to learn "coffee date".
-? Why does the narrator say you have to wait in English? => The main word comes last. | The main noun comes at the end. | The thing comes at the end. | The most important word comes last. | You only know the thing at the end.
+? Why does the narrator say you have to wait in English? => The main word comes last. | The main noun comes at the end. | The thing comes at the end. | The most important word comes last. | You only know the thing at the end. | Because {the main word|the main noun|the most important word|the noun|the thing} comes {last|at the end}. | The noun comes {last|at the end}. | You {say|have to say} everything before you say the thing. | You {say|have to say} everything before the thing. | Because you don't know what it is until the end.
 ? What happened between the narrator and the woman? :: They began to go out together. | They had an accident. | She became his teacher.
 ? a job of twelve hours = a {twelve-hour|12-hour} job
 
@@ -1538,13 +1538,13 @@ Eleanor: The name of the hill's first owner was Pratt. That's my father's name. 
 Okafor: Write the name of its owner today.
 Eleanor: There are almost twenty thousand of them.
 Okafor: I know. One of those names is mine. I bought a share on the last night.
-? What did Ms. Okafor's father do? => He cleaned the building. | He was a cleaner. | He cleaned the bank. | He cleaned this building for twenty-two years. | He cleaned the floors.
+? What did Ms. Okafor's father do? => He cleaned the building. | He was a cleaner. | He cleaned the bank. | He cleaned this building for twenty-two years. | He cleaned the floors. | {Ms. Okafor's father|Her father|He} {cleaned|used to clean} {the building|the bank|this building|the floors}. | {Ms. Okafor's father|Her father} was a {cleaner|janitor}. | He was a janitor.
 ? Whose name was on the hill at first? :: Eleanor's father's | Mr. Lindgren's | Joan's
 ? It was my {father's} pen. (father)
 
 ~read Its name
 The name of the boat was my mother's name, and the owner of the boat was a man we didn't talk about. It lay on its side in Mr. Fuller's field, two hours' walk from any water. A week's rain had filled it, and the farmer's ducks had moved in. My brothers and I went to look at it every Sunday. Our parents' bedroom window faced the other way. "Whose is it?" we asked Mr. Fuller. "Nobody's," he said. "It's the winter's." The letters were blue. The tail of the R was as long as a girl's arm. At my mother's eightieth birthday, at the end of the evening, when the children's children were asleep on the coats, I asked her. She looked at the bottom of her glass. "He asked me what color," she said. That was all that was left: a day's work, a brush. My father was across the room, telling somebody's wife about the price of milk. "It was your father's field first," she said. "He sold it to Fuller that spring. He said it was the ducks."
-? What did the man do for the writer's mother? => He named his boat after her. | He painted her name on a boat. | He gave her name to his boat. | He put her name on his boat. | He painted her name on his boat.
+? What did the man do for the writer's mother? => He named his boat after her. | He painted her name on a boat. | He gave her name to his boat. | He put her name on his boat. | He painted her name on his boat. | {The man|He} {named his boat after her|painted her name on his boat}. | {The man|He} {gave his boat her name|gave the boat her name|named the boat after her|put her name on a boat}.
 ? Why did the father sell the field? :: He couldn't bear to see the boat. | He hated ducks. | He needed a bigger house.
 ? our {parents'} bedroom window (two parents)
 

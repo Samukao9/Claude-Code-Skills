@@ -69,13 +69,13 @@ Walt: I couldn't tell you. The snow was coming in sideways, and they were always
 Rafael: That sounds nice.
 Walt: It was. At the end she got up and wrote something in a big book. She was always writing things down.
 ? What's been bothering Rafael? :: He doesn't feel like himself. | He's lost the cup. | He'd like to learn to ski.
-? What was Joan always doing? => Writing things down. | She was always writing things down. | Writing. | She was always writing. | Writing things down in a book.
+? What was Joan always doing? => Writing things down. | She was always writing things down. | Writing. | She was always writing. | Writing things down in a book. | {Joan|She} was always {writing|writing things down|writing things down in a book|writing in a big book|writing something down}. | {Writing|She was always writing} {in a big book|in a book|things in a book|something down}.
 ? "I was {about} to, a few times." (one word)
 
 ~read Always leaving
 My father was always leaving. He'd been leaving since 1979. There was a bag by the front door, brown, with a strap, and we dusted it on Saturdays along with the clock. "I was just about to go," he'd say, when my mother found him in the hall with his coat on. They'd been shouting, or else they hadn't been, which was worse. He would stand there, turning the doorknob a little to the left and a little to the right. Then somebody would call him to look at a leak, or it would be raining, or there'd be pie. We grew up. We left, all three of us, with no bag to speak of. He went on being about to. This spring, after the funeral, I put it on the kitchen table to see what a man takes with him when he goes, and my mother came and stood behind me. She'd never asked. I undid the strap. There were two shirts, a road map, and a flashlight that had leaked. There was the blue sweater that she'd been hunting for since the eighties. There were her good shoes. There were two toothbrushes, in one glass. She had to sit down. "Then what was he waiting for?" she said. "I was always ready."
 ? What had the mother never known? :: He'd meant to take her with him. | He'd wanted to leave. | There was a bag in the hall.
-? How long had the father been leaving? => Since 1979. | For decades. | For years. | All their lives. | He'd been leaving since 1979.
+? How long had the father been leaving? => Since 1979. | For decades. | For years. | All their lives. | He'd been leaving since 1979. | {The father|He|His father|Her father} had been leaving {since 1979|for decades|for years|all their lives}. | For {forty|more than forty|about fifty|almost fifty|over forty} years.
 ? "He {would} stand there, turning the doorknob." (one word)
 
 ~sound
@@ -193,13 +193,13 @@ Dev: So what are our prospects?
 Harriet: Slim. Then again, those people have never once done the reasonable thing.
 Rafael: Is that good?
 Harriet: Put me down for a dozen, Gus. On the hill.
-? Who's betting against the hill? => Mr. Whitlock. | Whitlock. | Mr. Whitlock is. | Whitlock is.
+? Who's betting against the hill? => Mr. Whitlock. | Whitlock. | Mr. Whitlock is. | Whitlock is. | {Mr. Whitlock|Whitlock|He} is {betting against it|betting against the hill}. | {It's|It is} {Mr. Whitlock|Whitlock}.
 ? What does Harriet think about their chances? :: They're small, but she bets on the hill. | They've already won. | There's no hope at all.
 ? "It's {liable} to be at the bottom of a lake." (l...)
 
 ~read Room 4
 This way, please. Room 4 may well be the one that you've come for. Nobody can say for certain what these people believed, but we can make a good guess. Every one of them carried this. It's flat, it's black, and it would seem to have been a god: they held it in both hands, and they bowed their heads to it, and at night it lay beside them. That's a necktie. It can't possibly have had a use, so it must have been a punishment. The next one is, to us, inconceivable: a machine on which you ran for an hour without ever getting anywhere, and for which you paid. They were bound to die out, you might say. We used to say so, too. And then, about a century ago, somebody dug this up. It's all right. People do tend to go quiet. It's the side of a door, in pine, painted white, and it's worth nothing. But look here, at the height of my knee: a line in pencil, and a name, and a date. Then another, a finger higher, and another, and so on, as far as my chin. There are eleven theories about the black stone. About this one we've never needed any. Watch your step, please.
-? What's the flat black object? => A phone. | A cell phone. | A smartphone. | A cellphone. | A mobile phone. | It's a phone. | It's a cell phone. | A telephone.
+? What's the flat black object? => A phone. | A cell phone. | A smartphone. | A cellphone. | A mobile phone. | It's a phone. | It's a cell phone. | A telephone. | {The flat black object|It} is a {phone|cell phone|smartphone|cellphone|mobile phone|telephone}.
 ? What do the pencil marks show? :: how a child grew | how much was paid | who had died
 ? "It can't {possibly} have had a use." (possible)
 

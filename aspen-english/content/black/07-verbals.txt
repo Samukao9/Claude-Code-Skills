@@ -77,13 +77,13 @@ Dev: Are you trying to bribe us?
 Trudy: Yes. Have you tried eating it with honey?
 Rafael: I'd like to say no. I really would.
 Dolores: Then we're agreed. Rafael, stop showing Trudy your cards.
-? What do the wives want the boys to do? => To say nothing. | Say nothing for a while. | To keep quiet. | To keep it a secret. | To keep the secret until the husbands talk to each other. | They want them to say nothing for a while. | Nothing.
+? What do the wives want the boys to do? => To say nothing. | Say nothing for a while. | To keep quiet. | To keep it a secret. | To keep the secret until the husbands talk to each other. | They want them to say nothing for a while. | Nothing. | {The wives|They} want {the boys|them} to {say nothing|keep quiet|keep it a secret|keep the secret|say nothing for a while|not say anything}. | {Not|They want them not} to {say anything|tell anybody|tell anyone}. | {Keep|To keep} {quiet|it a secret|the secret} for a while. | {Keep|To keep} {quiet|it a secret|the secret}.
 ? What do they play for? :: toothpicks | crackers | the company
 ? "Stan stopped __ in 1961, and he hasn't finished." :: to think | thinking | think
 
 ~read The letter in the coat
 I found it in the lining of his winter coat when I took it to be mended: an envelope, addressed and stamped, in my own handwriting. "Don't forget to mail this," I'd told him, and I remembered telling him. That was in October, thirty years ago. He'd promised to do it on his way to work. I sat down on the stairs. It was to a man in Buenos Aires, and it said that yes, I'd decided to come. I waited for an answer all that winter. I'd stopped waiting by April, and in June I agreed to marry the neighbor who used to carry my letters to the post office. He came in from the garden while I was still sitting there. He saw what I had in my hand. He's never been good at pretending. "I meant to mail it," he said. "I tried. I stood in front of that mailbox every morning for a week." I asked him what he'd been waiting for. He rubbed his hands on his pants for some time. "I kept hoping," he said, "that you'd remember to ask."
-? What had the narrator asked him to do? => To mail a letter. | To mail the letter. | She asked him to mail a letter. | To post a letter. | Mail a letter.
+? What had the narrator asked him to do? => To mail a letter. | To mail the letter. | She asked him to mail a letter. | To post a letter. | Mail a letter. | {The narrator|He|She} had asked him to {mail|post} {a|the} letter. | {Post|To post} {a|the} letter.
 ? Why didn't he do it? :: He didn't want her to leave. | He lost it. | He forgot to buy a stamp.
 ? He'd stood in front of the mailbox, trying {to} make himself do it.
 
@@ -221,13 +221,13 @@ Rafael: Does it ever get easier to say so?
 Trudy: Say what, dear?
 Rafael: That you don't know what a word means.
 Dolores: It gets easier the moment you've done it. In order to win, you have to be willing to be laughed at.
-? What gave Rafael away? => He was too calm. | He was far too calm. | His calm. | He was too calm to be telling the truth. | He looked too calm.
+? What gave Rafael away? => He was too calm. | He was far too calm. | His calm. | He was too calm to be telling the truth. | He looked too calm. | It was {his calm|that he was too calm}. | The fact that he was too calm. | {Being|He was} {too calm|so calm}. | {Rafael|He} {was|looked|seemed} {too|far too|much too} calm. | {His|The} calm {did|gave him away}.
 ? What is Rafael really talking about? :: the word that he pretended to know | the rules of the game | his mother
 ? "People who nod want {to be believed}." (believe)
 
 ~read The expert
 He was invited in order to choose the wine. That was how it began. Somebody seemed to have heard that he knew about wine, and he was too polite to say no, and too poor to refuse a dinner. He held his glass up to the candle, so as to have time to think. "It's a shy wine," he said. They wrote it down. Within a year he was in the newspapers. He was careful never to say anything that could be checked. A white had been "told too much." A red was "old enough to forgive you." In March they flew him to France, to be shown to a very old man who was said to have the best nose in the world. The old man smelled, and drank, and shut his eyes. The whole room waited. Then he leaned over and put his mouth close to the expert's ear. "I lost my sense of smell in 1971," he said. "What are we supposed to say about this one?" The expert took a long, slow breath. It was the happiest moment of his life. "I thought it was a little shy," he said.
-? Why did he accept the invitation? => He was too polite to say no. | He was too poor to refuse a dinner. | He was too polite to refuse and too poor. | He was too polite to say no and too poor to refuse. | He wanted a free dinner. | He was too poor and too polite to refuse.
+? Why did he accept the invitation? => He was too polite to say no. | He was too poor to refuse a dinner. | He was too polite to refuse and too poor. | He was too polite to say no and too poor to refuse. | He wanted a free dinner. | He was too poor and too polite to refuse. | Because he was too {polite to say no|poor to refuse|polite to refuse|poor to say no|poor to refuse a dinner|polite to say no and too poor to refuse}. | He was too {poor|polite} to {say no|refuse|refuse it}. | {Because he|He} {was hungry|wanted a free meal|wanted a free dinner|wanted dinner|had no money}.
 ? What do the two men have in common? :: Neither of them can really judge wine. | Both of them were born in France. | Both of them hate shy people.
 ? The old man was believed {to have} the best nose in the world.
 
@@ -350,13 +350,13 @@ Rafael: Nobody made us do anything. We were coaxed.
 Harriet: With what?
 Dev: With honey.
 Harriet: I'll get it out of you. I once got Mr. Whitlock to cry.
-? How did Harriet know that they'd gone down? => She had somebody watch the farm. | She had Murray's cousin watch the farm. | Murray's cousin saw them. | Somebody saw them. | She'd had Murray's cousin watch the farm.
+? How did Harriet know that they'd gone down? => She had somebody watch the farm. | She had Murray's cousin watch the farm. | Murray's cousin saw them. | Somebody saw them. | She'd had Murray's cousin watch the farm. | {Harriet|She} had {Murray's cousin|somebody|someone} watch the farm. | {Harriet|She} got {Murray's cousin|somebody|someone} to watch the farm. | {Murray's cousin|Somebody|Someone} {told her|was watching the farm|saw them}.
 ? What does Rafael offer? :: to let her guess | to tell her everything | to bring her some honey
 ? "Nobody made us {do} anything." (do)
 
 ~read The noise next door
 The walls in our building were like paper, and for years we listened to the Bergs dance. We'd hear the needle go down on the record, and then we'd hear their feet. They had the same song. They had their knees done, first his and then hers, and after each operation we'd lie there and wait, and one night we'd hear them start again, a little slower. My wife used to make me turn off our television. When Mrs. Berg died, the building went very quiet. He let the paint peel. The girl on the second floor had her mother send him soup, and I got him to sit in the yard once, and he watched the children play and went in. In November I was woken by the needle going down. My wife was already sitting up. We heard one pair of feet cross the floor, and turn, and stop. We heard him stand there. "Go on," said my wife, in the dark, not to me. I've never danced. She made me get up. She made me put my shoes on. She said that he'd want to hear them.
-? What did the neighbors hear every night? => The Bergs dancing. | The Bergs dance. | They heard them dancing. | They heard the Bergs dance. | Music and dancing. | Dancing. | The Bergs' feet.
+? What did the neighbors hear every night? => The Bergs dancing. | The Bergs dance. | They heard them dancing. | They heard the Bergs dance. | Music and dancing. | Dancing. | The Bergs' feet. | {Every night, the neighbors|The neighbors|Every night, they|They} heard {the Bergs dancing|the Bergs dance|music and dancing|music|them dance|them dancing|dancing|the Bergs' feet}. | The {dancing|Bergs dancing|sound of the Bergs dancing|sound of dancing}. | {dancing|Bergs dancing|sound of the Bergs dancing|sound of dancing}.
 ? Why does the narrator put his shoes on? :: to dance, so that Mr. Berg can hear them | to go upstairs and complain | to go for a walk
 ? She made him {get} up. (get)
 

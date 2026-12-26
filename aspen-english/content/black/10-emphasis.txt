@@ -67,13 +67,13 @@ Whitlock: Twenty-six years. Never has anybody asked me, and never did I dare to 
 Gus: It's earnings before interest, taxes, depreciation and amortization.
 Okafor: Gus!
 Gus: Thirty-one years of nights, Ms. Okafor. There's not much to read down there but the garbage.
-? What does Rafael confess? => That he doesn't know what EBITDA means. | He doesn't know what EBITDA means. | That he doesn't know what EBITDA is. | He never knew what EBITDA meant. | That he never knew what EBITDA was.
+? What does Rafael confess? => That he doesn't know what EBITDA means. | He doesn't know what EBITDA means. | That he doesn't know what EBITDA is. | He never knew what EBITDA meant. | That he never knew what EBITDA was. | {Rafael|He} confesses {that he doesn't know what EBITDA means|that he doesn't know what EBITDA is|he doesn't know what EBITDA means|that he never knew what EBITDA meant|that he's been nodding for six months}. | That he's been nodding for six months without understanding. | That he's been nodding for six months. | {That he|He} {nodded without understanding|only nodded|pretended to know|pretended to understand}.
 ? Who really knows what EBITDA means? :: Gus | Mr. Whitlock | Rafael's mother
 ? "I don't know what EBITDA means." "{Neither|Nor} {do} I."
 
 ~read Not once
 "Not once did you turn around," my mother used to say. She said it to him on the phone at Christmas, and she said it to the soup. My brother had left on the six o'clock bus with one bag and my father's good shoes, and she'd stood at the gate, and he'd walked the whole length of the street without looking back. Never had she seen a person with so little neck, she said. Forty years went by. He came home last week, for good, with a cane. She put his plate in front of him, and hardly had he picked up his fork when she started. "Not once," she said. He chewed for a while. "I turned around at the corner," said my brother. "There was a corner after the corner. You'd gone in." There was a silence at that table such as I've seldom heard. My mother got up and moved a pot from one side of the stove to the other. She has a beautiful straight back. "Nor would I have told you this," she said to the pot, "if you hadn't come back with that cane. I hadn't gone in. I'd gone up on the roof."
-? What did the mother complain about for forty years? => That he never turned around. | That he didn't look back. | He hadn't looked back. | He never looked back. | That he left without looking back. | Her son hadn't turned around. | That he hadn't turned around.
+? What did the mother complain about for forty years? => That he never turned around. | That he didn't look back. | He hadn't looked back. | He never looked back. | That he left without looking back. | Her son hadn't turned around. | That he hadn't turned around. | {The mother|She|His mother|Their mother} complained that {her son|he} {never turned around|didn't turn around|hadn't turned around|never looked back|hadn't looked back|didn't look back|had left without looking back}. | That {her son|he|my brother} {never looked back|hadn't looked back|didn't turn around}. | {He|Her son} {didn't turn|never turned} around when he left. | {He|Her son} {didn't turn|never turned} around.
 ? Why was she on the roof? :: to see him for longer | to repair it | because she was angry
 ? Not once {did} he tell her that he'd looked back.
 
@@ -193,13 +193,13 @@ Dev: She'll insist on bringing her own pickle.
 Trudy: I'm already jealous of her. And the other chair?
 Rafael: Somebody who's tired of sleeping under her desk.
 Harriet: I'm opposed to games. I adhere to a schedule. What time on Thursday?
-? What two people will join the game? => Dev's grandmother and Harriet. | Harriet and Dev's grandmother. | Harriet and Ba. | Dev's grandmother and Harriet will.
+? What two people will join the game? => Dev's grandmother and Harriet. | Harriet and Dev's grandmother. | Harriet and Ba. | Dev's grandmother and Harriet will. | {Harriet and Dev's grandmother|Dev's grandmother and Harriet|Harriet and Ba|Ba and Harriet} {will|will join it|will join the game|will join them}. | Ba and Harriet. | {Dev's|His} grandmother and Harriet.
 ? What do we know about Dev's grandmother? :: She's banned from two temples. | She's allergic to cheese. | She's bored with cards.
 ? "She'll insist {on} {bringing} her own pickle." (bring)
 
 ~read Room 12
 I'm not opposed to guests. I'm accustomed to them, and I believe that a hotel is entitled to have some. I only ask them to adhere to a few simple rules. They should refrain from singing in the bath. They should not move the chair. I'm devoted to that chair. I've always been prone to colds, and I object to the window being opened in winter, so I close it, and in the morning they accuse each other of closing it. I've no wish to be a trouble to anybody. When a couple argues, I turn down the lamp. When a child is afraid of the dark, I sit on the end of the bed until it isn't. I've been complimented on that, though not to my face. The young man at the desk apologizes for me. "Room 12 has character," he says. He's incapable of a lie, and it does him credit. Last week a woman came who'd asked for this room by letter. She put her bag down, and she looked straight at the chair. She must be ninety. "I hope that you've forgiven me for dancing at the wedding," she said. "They told me that you were lost at sea." It had been, I believe, seventy-one years. I got up, and I opened the window for her.
-? Who's the narrator? => A ghost. | The ghost of Room 12. | A ghost who lives in Room 12. | The hotel's ghost. | The ghost in Room 12. | The ghost.
+? Who's the narrator? => A ghost. | The ghost of Room 12. | A ghost who lives in Room 12. | The hotel's ghost. | The ghost in Room 12. | The ghost. | {The narrator|He|It|She} is {a ghost|the ghost of Room 12|the ghost in Room 12|the hotel's ghost|a ghost who lives in Room 12|the ghost}. | {A|The} ghost who lives in {the hotel|the room}. | {A|The} hotel ghost. | {It's|He's} a ghost who lives in {the hotel|the room}.
 ? What does the woman apologize for? :: dancing with somebody else, at a wedding | moving the chair | being late
 ? "I object {to} the window {being} opened in winter." (be)
 
@@ -321,13 +321,13 @@ Okafor: You haven't finished your degree. Go home, finish it, and besides, your 
 Rafael: She called you?
 Okafor: Four times. The offer's good for a year and a half. In addition, I've written something on the back.
 Rafael: "It's all right not to know. Ask."
-? What's in the envelopes? => Job offers. | Offers. | Two offers. | Two job offers. | Offers to work as analysts. | Job offers for two years.
+? What's in the envelopes? => Job offers. | Offers. | Two offers. | Two job offers. | Offers to work as analysts. | Job offers for two years. | There are two {job offers|offers} in {them|the envelopes}. | There are {job offers|offers} in {them|the envelopes}. | {Offers|Job offers|Offers to work as analysts} are. | {They're|There are} {job offers|offers}. | {They're|There are} offers {to work as analysts|for two years|for a job}. | Two {jobs|contracts}. | {jobs|contracts}.
 ? What does Rafael have to do before he starts? :: finish his degree | call his mother | repair the printer
 ? "I have one question, {namely} this."
 
 ~read A letter of recommendation
 To whom it may concern. I have known Mr. Harold Pym for thirty-four years, twenty-nine of them as his wife, and I am happy to recommend him. He is honest, punctual and clean. He is good with animals, such as he can catch, and likewise with children, who take him for one of their own. In addition, he sings, though you may ask him not to. He has several small faults, for instance the matter of the wet towels. He has one large one, namely that he will not tell you what he feels, and I spent some years, I am sorry to say, waiting for him to do so. I should have been looking at his hands. He will peel your orange, and leave it where you will find it. He will go out and sit in the cold car until it is warm. Furthermore, he will deny it. I understand that you met at the library, and that he has told you nothing about me except that I was right about the curtains. I was. To conclude, I left him for reasons that seemed good to me at the time, and I cannot recommend him too highly. Should you ever have no further use for him, I would be grateful if you would let me know first.
-? Who's writing the letter? => His ex-wife. | Harold's ex-wife. | Mr. Pym's ex-wife. | His former wife. | The woman who used to be his wife. | His first wife.
+? Who's writing the letter? => His ex-wife. | Harold's ex-wife. | Mr. Pym's ex-wife. | His former wife. | The woman who used to be his wife. | His first wife. | {His|Harold's|Harold Pym's|Mr. Pym's} {ex-wife|former wife|first wife} {is|is writing it|is writing the letter}. | {Harold|Mr. Pym|Harold Pym}'s {former|first} wife. | {It's|She's} {his|Harold's|Mr. Pym's} {ex-wife|former wife}. | {The woman|A woman} who was married to him.
 ? Whom is it for? :: the new woman in his life | his next boss | a judge
 ? He has one large fault, {namely} that he won't say what he feels.
 

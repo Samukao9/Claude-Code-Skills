@@ -57,8 +57,8 @@ Tyler: That's not fair. It's a short joke.
 Maya: "It was the best day of our winter. Five stars."
 Lucia: Aw. Who wrote that?
 Maya: It doesn't say. It sounds like someone from Milwaukee.
-? What did the customers say about the coffee? => It was terrible. | Terrible. | It's terrible. | Terrible coffee.
-? What did the boots smell like? => Old cheese. | Like old cheese. | Cheese.
+? What did the customers say about the coffee? => It was terrible. | Terrible. | It's terrible. | Terrible coffee. | {The customers|They} said {it|the coffee} was {terrible|awful|bad}. | {The customers|They} said that {it|the coffee} was terrible.
+? What did the boots smell like? => Old cheese. | Like old cheese. | Cheese. | {The boots|They} smelled like {old cheese|cheese}. | They smell like {old cheese|cheese}.
 ? What do the reviews have in common? :: The place isn't perfect, but people like it. | Everyone hates it. | Nobody talks about the staff.
 
 ~read The ugly chair
@@ -176,7 +176,7 @@ Judge: That wasn't his act. That was an accident.
 Grace: Then he had an accident very well.
 ? How did number four play? :: loudly and badly, but happily | quietly and well | beautifully and slowly
 ? Why didn't the judge hear the girl well? :: He was eating. | She spoke too fast. | He was outside.
-? What was Tyler's "act"? => He fell. | A fall. | An accident. | Falling. | It was an accident.
+? What was Tyler's "act"? => He fell. | A fall. | An accident. | Falling. | It was an accident. | {Tyler's "act"|His "act"|His act|Tyler's act|It} was {a fall|an accident}. | {He|Tyler} {fell|fell down}.
 
 ~read Slowly
 My uncle does everything slowly. He eats slowly, he walks slowly, and he answers so slowly that people often leave before the end. "Is he well?" they ask my aunt quietly. "He's fine," she says. "He's careful." Last winter there was a fire in the building. People ran quickly to the stairs, and they pushed, and they shouted loudly at each other. My uncle got up. He put on his shoes. He wet a towel. He touched the door with his hand, and it was hot, so he sat down by the window and waited, patiently. "The stairs were full of smoke," the firefighter told us later. "He did very well." "Yes," said my uncle, eventually.
@@ -291,14 +291,14 @@ Guest: Ha! Are the new ones really better?
 Lucia: They're better for better skiers. For you, slower is safer.
 Guest: You're more honest than the guy in the other shop.
 Lucia: I'm also cheaper.
-? Which skis are lighter? => The new ones. | The new skis. | This year's. | This year's skis.
+? Which skis are lighter? => The new ones. | The new skis. | This year's. | This year's skis. | {The new ones|The new skis|This year's skis|This year's} are lighter. | {The new ones|The new skis} are.
 ? Why does Lucia recommend slower skis? :: He isn't an expert. | They're new. | They're more expensive.
 ? What does "That's a sock, sir" mean? :: What he wants doesn't exist. | He should buy socks. | He is wearing one sock.
 
 ~read My brother's shadow
 My brother is two years older, and for a long time he was more everything. Taller, faster, louder. His handwriting was better and his jokes were worse, but people laughed harder at them. When he learned to swim, I learned to be more careful. When he moved to a bigger city, our house got quieter, and I got a little louder, to help. Last month he came home. He is thinner now, and he walks more slowly, because of the accident. We went to the lake. The water was colder than I remembered. "You first," he said. He had never said that before. I'm a stronger swimmer than he is now. I wish it were harder to notice.
 ? How has their relationship changed? :: The younger one is now the stronger one. | They no longer speak. | The older brother is still faster.
-? Why does he walk more slowly? => Because of the accident. | Because of an accident. | He had an accident.
+? Why does he walk more slowly? => Because of the accident. | Because of an accident. | He had an accident. | {Because he|He} had an accident. | He walks more slowly because of {the|an} accident. | He walks more slowly because he had an accident.
 ? His jokes were {worse}, but people laughed harder. (bad)
 
 ~sound
@@ -409,13 +409,13 @@ Ruth: Mine calls me more often than his mother.
 Opal: Hmm. Mine calls me once a month.
 Ruth: That's better than nothing, dear. Here, have one of my cookies. They're better than yours.
 Opal: They're a little drier than mine.
-? How often does Opal's grandson call? => Once a month. | Every month.
+? How often does Opal's grandson call? => Once a month. | Every month. | {Opal's grandson|Her grandson|He} calls {once a month|every month|her once a month|her every month}.
 ? How does the competition change at the end? :: Ruth is kind, and then they compete about cookies. | Opal leaves angry. | They call their grandsons.
-? How many languages does Ruth's grandson speak? => Two. | 2. | Two languages.
+? How many languages does Ruth's grandson speak? => Two. | 2. | Two languages. | {Ruth's grandson|Her grandson|He} speaks two languages.
 
 ~read Heavier than a letter
 The box was heavier than it looked. It had been in my father's closet for longer than I had been alive. "Older than you, younger than me," he used to say when I asked. After he died I opened it. Inside there were more than four hundred stones, each one smaller than an egg, each with a date. I recognized some of them. The day I was born was white and smoother than the others. There were a lot more gray ones than I expected. My sister thinks he was sadder than he told us. I think it's simpler than that. Every day he picked up a stone. It's harder than it sounds.
-? What did the box contain? => Stones. | More than four hundred stones. | Four hundred stones. | Over four hundred stones.
+? What did the box contain? => Stones. | More than four hundred stones. | Four hundred stones. | Over four hundred stones. | {The box|It} contained {stones|four hundred stones|more than four hundred stones}. | There were {stones|four hundred stones|more than four hundred stones} in {the box|it}.
 ? How do the two children explain the gray stones? :: differently: sadness or simple habit | in the same way | They don't explain them.
 ? The box was heavier {than} it looked.
 
@@ -526,7 +526,7 @@ Rafael: Mrs. Novak makes a soup that's almost as good as your soup.
 Mom: Almost.
 Rafael: Not nearly as good. Not half as good.
 Mom: Good. Send me the recipe.
-? Which is colder: the freezer or the bathroom? => The bathroom. | Rafael's bathroom. | His bathroom.
+? Which is colder: the freezer or the bathroom? => The bathroom. | Rafael's bathroom. | His bathroom. | {The bathroom|Rafael's bathroom|His bathroom} is {colder|colder than the freezer}. | {The bathroom|Rafael's bathroom|His bathroom} is.
 ? Why does Rafael change "almost as good" to "not half as good"? :: He doesn't want to hurt his mother. | He hates the soup. | He forgot the soup.
 ? Why does she want the recipe? :: She wants to know her competition. | She can't cook. | Rafael asked her.
 
@@ -647,12 +647,12 @@ Walt: Tyler won't let us write it. He says his doctor might see it.
 Eleanor: What do you want to be, young man? The best at what?
 Rafael: The happiest foreigner.
 ? What is Walt's oldest record? :: the longest fall | the worst haircut | the most coffees
-? How old is Eleanor now? => Eighty-five. | 85. | She's 85.
-? Which record would Rafael like to have? => The happiest foreigner. | Happiest foreigner. | To be the happiest foreigner.
+? How old is Eleanor now? => Eighty-five. | 85. | She's 85. | {Eleanor|She} is {eighty-five|eighty-five years old} now. | {Eleanor|She} is {eighty-five|eighty-five years old}. | Eighty-five years old.
+? Which record would Rafael like to have? => The happiest foreigner. | Happiest foreigner. | To be the happiest foreigner. | {Rafael|He} would like to {be|have the record for} the happiest foreigner.
 
 ~read The smallest museum
 The smallest museum in the state is in a phone booth. It's open day and night, and it's the least crowded place in town. The oldest object is a button. The newest is a bus ticket from last Tuesday. The most valuable thing is the notebook, where visitors write their best and worst: the kindest thing a stranger did, the silliest fight, the longest night. I read it for an hour in the coldest week of the year. "The hardest word was sorry," somebody had written, "and the most useful one too." Under it, in the worst handwriting I've ever seen, there was an answer: "Mom? Is that you?"
-? What is the most valuable thing in the museum? => The notebook. | A notebook. | The visitors' notebook.
+? What is the most valuable thing in the museum? => The notebook. | A notebook. | The visitors' notebook. | {The most valuable thing is|It's|The most valuable thing in the museum is} {the notebook|the visitors' notebook|a notebook}. | {The notebook|The visitors' notebook} is the most valuable thing {in the museum|there}. | The notebook is.
 ? What does the end suggest? :: A child found a parent's words. | The museum is closing. | The writer made a mistake.
 ? It's the {least} crowded place in town. (opposite of most)
 
@@ -763,14 +763,14 @@ Jim: We have enough water, enough power and not enough Tyler.
 Grace: He's asleep?
 Jim: He worked all night. He's tired enough to sleep on a snow gun.
 Grace: Let him sleep. He's done enough.
-? How deep does the snow have to be? => Twelve inches. | 12 inches. | Twelve.
+? How deep does the snow have to be? => Twelve inches. | 12 inches. | Twelve. | {The snow|It} has to be {twelve inches|twelve inches deep|at least twelve inches|at least twelve inches deep}. | Twelve inches deep. | At least twelve inches.
 ? Is it possible to make more snow? :: Yes, it's cold enough. | No, there isn't enough water. | No, the machines are broken.
-? How does Grace show that she cares about Tyler? => She lets him sleep. | She says he's done enough. | She lets him rest.
+? How does Grace show that she cares about Tyler? => She lets him sleep. | She says he's done enough. | She lets him rest. | {Grace|She} lets {Tyler|him} {sleep|rest}. | By letting {him|Tyler} {sleep|rest}. | {Grace|She} says {Tyler|he} has done enough.
 
 ~read Tall enough
 There was a line on the wall by the roller coaster, and a wooden clown with a hand at the height of my dreams. "If you're not this tall, you can't ride." I was seven, and I wasn't tall enough. I was brave enough; nobody measured that. Every summer I stood next to the clown, and every summer it wasn't quite enough. The year I finally was, my father had moved out, my mother was working two jobs, and there wasn't enough money for the park. I'm thirty now. Last week I took my son. He stood by the clown and looked at me. He was an inch too short. "Next year," I said. "How long is that?" he asked. "Long enough," I said, and we went to look for ice cream.
 ? Why didn't the writer ride the year he or she was tall enough? :: The family didn't have enough money. | The clown was gone. | The writer was afraid.
-? What did nobody measure? => Bravery. | How brave the writer was. | Courage. | If the writer was brave. | How brave the child was.
+? What did nobody measure? => Bravery. | How brave the writer was. | Courage. | If the writer was brave. | How brave the child was. | Nobody measured {bravery|courage|how brave the writer was|how brave the child was|how brave he was|how brave she was}.
 ? The son isn't {tall enough} yet. (tall)
 
 ~sound
@@ -880,14 +880,14 @@ Rafael: That's how boots work, ma'am.
 Guest: But they're too heavy to walk in.
 Rafael: They're not for walking. They're for skiing.
 Guest: Skiing? Oh no. I'm much too smart to ski. I just wanted the photo.
-? What's wrong with the size seven? => They're too tight. | Too tight. | It's too tight. | They are too tight.
+? What's wrong with the size seven? => They're too tight. | Too tight. | It's too tight. | They are too tight. | {The size seven is|They're|The boots are|The size sevens are} too tight.
 ? Why did she really want the boots? :: for a photo | to go skiing | to go walking
 ? What does "I'm much too smart to ski" suggest? :: She thinks skiing is stupid. | She is a teacher. | She can ski well.
 
 ~read Too much
 There was too much of everything in my aunt's house. Too many plates, too many cushions, too many cats, too much perfume. She talked too loudly and drove too fast, and she loved us too much, with both hands. "It's too hot," we said. She opened all the windows. "It's too cold." She closed them. We were too young to be polite. After the funeral we went to clean the house, and it took us only one afternoon. That surprised me. There had never been that many plates. There were nine. The cushions fit in one bag. It was too quiet to be the same place, and much too small.
 ? What did the writer discover? :: The house was full because of the aunt, not the things. | Somebody had stolen the plates. | The aunt was rich.
-? How many plates were there? => Nine. | 9. | Nine plates.
+? How many plates were there? => Nine. | 9. | Nine plates. | There were {nine|nine plates}.
 ? We were {too young} to be polite. (young)
 
 ~sound

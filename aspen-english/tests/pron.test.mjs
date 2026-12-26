@@ -57,6 +57,9 @@ test('one line settles a word and its regular forms', () => {
     record: { arpa: 'R EH1 K ER0 D', other: 'R IH0 K AO1 R D', note: 'verbo: gravar', own: 'substantivo: disco' }, records: { arpa: 'R EH1 K ER0 D Z', other: 'R IH0 K AO1 R D Z', note: 'verbo: gravar', own: 'substantivo: disco' },
   });
   assert.throws(() => parsePronunciation('skier, houses | S K IY1 ER0\n'), /houses/);
+  // The last line of two used to win in silence, and whoever read the first one was deceived.
+  assert.throws(() => parsePronunciation('ok | OW1 K EY1\nwelp | W EH1 L P\nok | OW2 K EY1\n'), /"ok" is given twice/);
+  assert.throws(() => parsePronunciation('ski, skis | S K IY1\nskis | S K IY1 Z\n'), /"skis" is given twice/);
 });
 
 test('the dictionary writes the same sound in several ways, and the learner reads only one', () => {

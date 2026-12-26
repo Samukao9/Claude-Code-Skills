@@ -60,7 +60,7 @@ Rafael: Then why is he wearing ski boots with the suit?
 ~read The phone call
 Mrs. Novak is standing in the hall with the phone in her hand. "Are you boys having a party up there?" she is asking. "No, Mrs. Novak." "Then who's jumping?" Rafael looks at the ceiling. Dev is upstairs. He is following an exercise video, and the whole house is shaking. "Are you moving the furniture?" she asks. "Sort of," says Rafael. "We're moving Dev."
 ? Why is Mrs. Novak calling? :: The house is shaking and it is noisy. | She is having a party. | She is selling her furniture.
-? What is Dev doing upstairs? => He's following an exercise video. | He's exercising. | Exercising. | He's doing exercises. | He is jumping.
+? What is Dev doing upstairs? => He's following an exercise video. | He's exercising. | Exercising. | He's doing exercises. | He is jumping. | {Dev|He} is {exercising|doing exercises|jumping|following an exercise video} upstairs. | Dev is {exercising|doing exercises|jumping|following an exercise video}.
 ? What does "Sort of" mean here? :: more or less | of course | never
 
 ~sound
@@ -168,7 +168,7 @@ Lucia: Never. Then the buses arrive, and nobody sits down until three.
 Rafael: And who closes?
 Lucia: Tyler. He says he hates it, but he sings the whole time.
 ? What do people think about Maya's coffee? :: It's bad, but they drink it. | It's the best part of the day. | Nobody drinks it.
-? What time does Walt arrive? => At seven ten. | Seven ten. | At 7:10. | 7:10. | He arrives at seven ten. | He comes at seven ten.
+? What time does Walt arrive? => At seven ten. | Seven ten. | At 7:10. | 7:10. | He arrives at seven ten. | He comes at seven ten. | Walt {arrives|comes} at seven ten.
 ? What does Lucia's last line tell us about Tyler? :: He probably likes the job more than he says. | He hates music. | He never closes the shop.
 
 ~read The man who never skis
@@ -397,7 +397,7 @@ Guest: Does it! Why do you think I'm hiding here?
 Grace: So your office doesn't know where you are?
 Guest: My office thinks I have a bad back. Do you take cash?
 ? Who skis more, the guest or his wife? :: his wife | the guest | they both ski a lot
-? What does the guest do? => He's an accountant. | He is an accountant. | An accountant. | Accountant.
+? What does the guest do? => He's an accountant. | He is an accountant. | An accountant. | Accountant. | The guest is an accountant. | He works as an accountant.
 ? Why does he ask to pay in cash? :: He doesn't want his office to know where he is. | He doesn't have a wallet. | Cards don't work there.
 
 ~read Questions people ask at a party
@@ -629,7 +629,7 @@ Dev: Rafa, it's twenty below. You don't have real gloves?
 Rafael: I'm from Recife! I have six pairs of sunglasses.
 Dev: Okay. Does your bag have any space?
 Rafael: No. It has a guitar.
-? How many gloves does Rafael have? => One. | He has one. | He's got one. | Only one. | Just one.
+? How many gloves does Rafael have? => One. | He has one. | He's got one. | Only one. | Just one. | {Rafael|He} {has|only has|has only} one glove. | Rafael {has|only has|has only} one.
 ? What does he have a lot of? :: sunglasses | hats | guitars
 ? Why doesn't his bag have space? :: There's a guitar in it. | It has six pairs of gloves. | It's a very small bag.
 

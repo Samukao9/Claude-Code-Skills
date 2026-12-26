@@ -54,7 +54,7 @@ Grace: And the interview?
 Dev: It was on the forty-second floor. The people were nice, but the chair was so low that my knees were next to my ears.
 Grace: Were you nervous?
 Dev: I was fine until the elevator.
-? Where was Dev on the weekend? => In Chicago. | Chicago. | He was in Chicago.
+? Where was Dev on the weekend? => In Chicago. | Chicago. | He was in Chicago. | {Dev|He} was in Chicago on the weekend. | Dev was in Chicago.
 ? What was the problem with the chair? :: It was too low. | It was broken. | It was cold.
 ? What does "I was fine until the elevator" mean? :: He started to feel nervous in the elevator. | The elevator was broken. | He was late because of the elevator.
 
@@ -62,7 +62,7 @@ Dev: I was fine until the elevator.
 In the photo there are four people in front of a small wooden house. Mrs. Novak was nineteen. Her hair was long and black, and her dress was homemade. The man next to her was a stranger. "He was on my train," she says. "I was hungry, and he was the only person with a sandwich." They were married for forty-one years. "Was it love?" asks Lucia. "First it was cheese," says Mrs. Novak. "Then it was love."
 ? Who was the man in the photo? :: her future husband | her brother | the owner of the house
 ? Why was he interesting to her at first? :: He had food. | He had money. | He was from her town.
-? How long were they married? => Forty-one years. | For forty-one years. | They were married for forty-one years. | 41 years. | For 41 years.
+? How long were they married? => Forty-one years. | For forty-one years. | They were married for forty-one years. | 41 years. | For 41 years. | {They were|They had been|The couple was} married for forty-one years.
 
 ~sound
 use: weak-forms, w
@@ -174,7 +174,7 @@ Walt: I like him. Did he leave a tip?
 ~read Last bus
 Rafael left work at ten. The last bus came at ten fifteen, and he saw it from across the street. He ran. He waved. The driver smiled, waved back and drove away. So Rafael walked. It took fifty minutes. He counted eleven deer, fell twice and learned three new words from the signs. When he finally got home, there was a note on the door from Mrs. Novak: "I made soup. It is on the stove. You missed the bus, didn't you?"
 ? Why didn't the driver stop? :: He thought Rafael was only saying hello. | The bus was full. | He was angry.
-? How did Rafael get home? => He walked. | On foot. | He walked home. | Walking.
+? How did Rafael get home? => He walked. | On foot. | He walked home. | Walking. | {Rafael|He} {walked home|went home on foot|got home on foot|walked}.
 ? What did Mrs. Novak understand before he arrived? :: that he had no bus | that he was sick | that he didn't like soup
 
 ~sound
@@ -285,7 +285,7 @@ Lucia: What did the guy look like?
 Guest: Tall, red hat. He said "Thanks, buddy" and got on the bus with them.
 Lucia: Sir, our hats are green.
 ? What probably happened to the skis? :: A stranger took them. | Lucia forgot them. | They are still on the slope.
-? Did the guest get a receipt? => No, he didn't. | No.
+? Did the guest get a receipt? => No, he didn't. | No. | {No, the guest|No, he|The guest|He} didn't get {a|the|any} receipt. | No, the guest didn't.
 ? How does Lucia know the man wasn't a worker? :: His hat was the wrong color. | He was tall. | He got on the bus.
 
 ~read What the detective asked
@@ -523,7 +523,7 @@ Tyler: Please tell people it was a tree.
 Jim was fixing the lift when he found the ring. It was shining in the snow, small and old, with a date inside: June 6, 1981. He put up a sign and forgot about it. Three weeks later he was eating lunch when an old woman sat down next to him. "I was skiing with my husband in 1994," she said. "I took off my glove to wave at him, and it flew away. We looked for two days." Jim didn't say anything. He was already opening his locker.
 ? How did the woman lose the ring? :: It came off when she took off her glove to wave. | Somebody stole it. | She sold it.
 ? What is Jim going to do? :: give her the ring | finish his lunch and leave | call her husband
-? What was Jim doing when he found it? => He was fixing the lift. | Fixing the lift. | He was fixing a lift.
+? What was Jim doing when he found it? => He was fixing the lift. | Fixing the lift. | He was fixing a lift. | Jim was fixing {the|a} lift. | {Jim|He} was fixing the lift when he found it.
 
 ~sound
 use: thought-groups, linking

@@ -66,13 +66,13 @@ Harriet: What on earth is that?
 Dev: A faster ski lift.
 Rafael: A faster... Harriet, what's the facility called?
 Harriet: It's on page two. Some hill in Wisconsin. Why are you sitting on the floor?
-? What do the new owners want to do with the soup? => Stop selling it. | Stop serving it. | Stop it. | Get rid of it. | They want to stop selling it. | They want to stop serving it. | Discontinue it. | Take it off the menu. | End it.
+? What do the new owners want to do with the soup? => Stop selling it. | Stop serving it. | Stop it. | Get rid of it. | They want to stop selling it. | They want to stop serving it. | Discontinue it. | Take it off the menu. | End it. | {The new owners|They} want to {stop selling it|stop serving it|get rid of it|discontinue it|stop it|take it off the menu|stop selling the soup|discontinue the soup|end it}. | {To stop|They want to stop} {selling|serving} {it|the soup}. | {Get|To get} rid of {the soup|it}.
 ? What's "vertical transportation"? :: the ski lift | the elevator at the bank | a helicopter
 ? "The {optimization} of the workforce" means that people will be fired. (optimize)
 
 ~read Put it in verbs
 My husband works at the Ministry, and he can't help it. On Wednesday I found this under the sugar. "Further to our discussion of Tuesday, an examination of my conduct has been carried out. A failure of attention has been identified in connection with a certain anniversary. Regret has been expressed." I took a pencil, and I wrote in the margin: "By whom? Put it in verbs." On Thursday there was a second draft. "Full recognition is given to the importance of the date. The purchase of flowers is under consideration." I wrote: "Who's considering? Verbs, Edmund." On Friday I could see from the paper that he'd been up late. Half of it was crossed out. "I forgot," it said. "I was tired, and I was late, and I forgot." Below that there'd been a long sentence with the word implementation in it, and he'd gone over it until the pen went through. Then, very small: "I saw your face. I'm sorry. I'm scared that you'll stop minding." I read it standing up. I looked for something to correct. In the end I wrote "Approved" in the margin, and the date, and I made sure that I got the year right.
-? What had Edmund forgotten? => Their anniversary. | Their wedding anniversary. | An anniversary. | The anniversary. | He'd forgotten their anniversary. | He had forgotten their anniversary.
+? What had Edmund forgotten? => Their anniversary. | Their wedding anniversary. | An anniversary. | The anniversary. | He'd forgotten their anniversary. | He had forgotten their anniversary. | {Edmund|He} had forgotten {their anniversary|their wedding anniversary|the anniversary|an anniversary|his wedding anniversary}. | {His|Their} wedding anniversary. | The date of their anniversary. | The date.
 ? What does the wife want from him? :: a person and a verb in every sentence | a much longer letter | more expensive flowers
 ? "A {failure} of attention has been identified." (fail)
 
@@ -189,13 +189,13 @@ Dev: It would be premature to speculate.
 Rafael: She said that it was for a movie. And she doesn't answer the phone anymore.
 Okafor: Dev, off the record. What do you think?
 Dev: Off the record? It stinks.
-? What does the certificate say? => That Harold Pratt sold fifty-one percent of the hill. | Harold Pratt sold fifty-one percent of the hill. | That Harold Pratt sold most of the hill to Mr. Pike's grandfather. | That Mr. Pike's grandfather bought fifty-one percent of the hill. | That Mr. Pike's grandfather bought the hill. | Harold Pratt sold most of the hill.
+? What does the certificate say? => That Harold Pratt sold fifty-one percent of the hill. | Harold Pratt sold fifty-one percent of the hill. | That Harold Pratt sold most of the hill to Mr. Pike's grandfather. | That Mr. Pike's grandfather bought fifty-one percent of the hill. | That Mr. Pike's grandfather bought the hill. | Harold Pratt sold most of the hill. | {The certificate|It} says that Harold Pratt sold {fifty-one percent|most} of the hill to Mr. Pike's grandfather. | {The certificate|It} says that Harold Pratt sold {fifty-one percent|most} of the hill. | {The certificate|It} says Harold Pratt sold {fifty-one percent|most} of the hill to Mr. Pike's grandfather. | {The certificate|It} says Harold Pratt sold {fifty-one percent|most} of the hill. | {It says that|That} {Mr. Pike's grandfather|Pike's grandfather} {bought|owned} {fifty-one percent|most} of the hill. | {It says|That} {he|Harold} sold {fifty-one percent|most} of the hill in 1961. | {It says|That} {he|Harold} sold {fifty-one percent|most} of the hill. | Harold Pratt sold {fifty-one percent|most} of the hill to Mr. Pike's grandfather.
 ? What could the eleven papers mean, according to Dev? :: Somebody copied it, or somebody was practicing. | The certificate is certainly real. | Nothing at all.
 ? "It would {appear} to be genuine."
 
 ~read Preliminary findings
 "I've been asked to say a few words about my daughter. I should begin with a caveat. The sample is small. There's only one of her, and I've been observing her for a mere thirty-one years, so the findings are preliminary. It would appear that she's happy. This is suggested by the singing, although the singing may have other causes. She tends to leave the room when she's about to cry; I'd ask you to keep an eye on the doors. As for the young man, the evidence is still coming in. He seems to listen. He's been seen washing a pot that wasn't his. It would be premature to draw conclusions, but I'm inclined to be cautiously optimistic. There's been some speculation as to whether I'd get through this without taking off my glasses. I'd rather not comment." He turned the page over, and we could all see that there was nothing on the other side. He looked at it for some time. Then he took off his glasses. "I've never been certain of anything in my life," he said. "It's my job not to be. I was certain of her in four seconds."
-? What does the speaker probably do for a living? => He's a scientist. | He's probably a scientist. | He may be a scientist. | A scientist. | He seems to be a scientist. | He's a researcher.
+? What does the speaker probably do for a living? => He's a scientist. | He's probably a scientist. | He may be a scientist. | A scientist. | He seems to be a scientist. | He's a researcher. | {The speaker|He} is probably {a scientist|a researcher}. | {The speaker|He} is {a scientist|a researcher}. | {The speaker|He} {probably works|works} as a {scientist|researcher}. | {He|The speaker} {does|probably does} {research|scientific research}. | {Probably a|Maybe a|A} {scientist|researcher}.
 ? When does he stop being careful? :: when he takes off his glasses | when he talks about the young man | He never does.
 ? "She {tends} to leave the room when she's about to cry." (tend)
 
@@ -309,13 +309,13 @@ Rafael: Mm-hm.
 Mrs. Novak: And the state of her fingers! Not that I'm nosy. Anyway, to make a long story short... what was I saying?
 Rafael: That Jim snores?
 Mrs. Novak: No, no. Oh, well. It can't have been important. Eat something, dear.
-? What did Mrs. Novak's guest buy? => Tea. | Eleven boxes of tea. | Earl Grey. | Earl Grey tea. | All the Earl Grey in the store. | All the tea in the store. | Eleven boxes of Earl Grey.
+? What did Mrs. Novak's guest buy? => Tea. | Eleven boxes of tea. | Earl Grey. | Earl Grey tea. | All the Earl Grey in the store. | All the tea in the store. | Eleven boxes of Earl Grey. | {Mrs. Novak's guest|She|The guest|Her guest} bought {tea|eleven boxes of tea|all the Earl Grey in the store|Earl Grey tea|eleven boxes of Earl Grey|all the tea in the store}. | {All|She bought all} the Earl Grey tea in the store.
 ? What should have made Rafael sit up? :: a tiny woman with dirty fingers in the archive | Jim's snoring | the package
 ? "{Speaking} of eating, she never touched my soup." (speak)
 
 ~read As I was saying
 "Well, officer, so, what happened was, I was in the kitchen. You'll have some tea? Anyway, I heard a noise. Mind you, it's an old house. My wife used to say that it talked in its sleep. Speaking of which, she'd have liked you. You've got a listening sort of face. Where was I? The noise. So I took the poker, I mean, it isn't really a poker, it's her walking stick, and I went to the door. Sugar? And there was nobody there. I know. I know, it was the same last Thursday. Then again, you can't be too careful, can you? Have another. I only bake them because the recipe's for twelve." The young officer looks at his notebook, in which there's nothing but the date. He's got two fights and a stolen bus waiting for him. He closes it. "Now, this burglar," he says. "Would you know him if you saw him again?" The old man looks into his cup. It's quiet enough to hear the house. "Well," he says, "he never actually takes anything, you see." "No," says the officer. "They're the worst. I'd better stop by next Thursday."
-? Why does the old man call the police? => He's lonely. | Because he's lonely. | He wants company. | He wants somebody to talk to. | He needs company. | He needs somebody to talk to. | He misses his wife.
+? Why does the old man call the police? => He's lonely. | Because he's lonely. | He wants company. | He wants somebody to talk to. | He needs company. | He needs somebody to talk to. | He misses his wife. | {The old man|He|Because he} {wants company|wants somebody to talk to|wants someone to talk to|misses his wife|needs someone to talk to|feels lonely|feels alone}. | {The old man|He} calls because he's lonely. | {To|He wants to} {have company|talk to somebody|talk to someone}. | Because {he needs company|he wants company|he misses his wife|he needs somebody to talk to}. | Loneliness.
 ? Does the officer believe in the burglar? :: No, but he'll come back anyway. | Yes, and he's afraid of him. | Yes, he's seen him before.
 ? "{Mind} you, it's an old house."
 
@@ -431,12 +431,12 @@ Pike: Admittedly, it's a deep drawer.
 Reporter: To be blunt, Mr. Pike, is it real?
 Pike: Honestly, what is real? Would you like a photograph? This is my better side.
 ? What does "the sloping one" tell us about Mr. Pike? :: He's never been on the hill. | He skis very well. | He likes easy runs.
-? Where does Mr. Pike say that the certificate was? => In a drawer. | It was in a drawer. | In his grandfather's drawer. | In a deep drawer. | His grandfather kept it in a drawer.
+? Where does Mr. Pike say that the certificate was? => In a drawer. | It was in a drawer. | In his grandfather's drawer. | In a deep drawer. | His grandfather kept it in a drawer. | {He|Mr. Pike} {says|says that} {it|the certificate} was in {a drawer|his grandfather's drawer|a deep drawer}. | {In|He says it was in} {one of his grandfather's drawers|his grandfather's desk drawer}.
 ? "{Admittedly}, it's a deep drawer." (admit)
 
 ~read Three stars
 Frankly, the coffee at the Regal is bad. Admittedly, I've been drinking it for nineteen years, so I may be partly to blame. The soup is reportedly homemade; mercifully, nobody has ever said in whose home. The chairs were ostensibly repaired in 2011. Surprisingly, the place is never empty. The service is another matter. There's a waitress called Dot, who's seventy if she's a day, and who seldom, if ever, smiles. In nineteen years she's never once asked me what I'd like. She brings two coffees, one black, and one with milk and three sugars, and she puts the second one down across from me, where there's nobody, and she turns the handle to the left. Understandably, it's always cold by the time I leave. She's never mentioned it, and neither have I. To be fair, it isn't on the menu, and you shouldn't expect it if you go. My wife was left-handed. The editor has asked me for a number of stars. Regrettably, I can't go higher than three. The coffee really is very bad.
-? Who's the second coffee for? => His wife. | His late wife. | His dead wife. | For his wife. | It's for his wife. | The writer's wife. | For his late wife.
+? Who's the second coffee for? => His wife. | His late wife. | His dead wife. | For his wife. | It's for his wife. | The writer's wife. | For his late wife. | {The second coffee|It} is for {his|the writer's} {late wife|dead wife|wife|wife, who died|wife, who's dead}. | {For|It's for} {the writer's wife|his dead wife}.
 ? Why has the writer been going there for nineteen years? :: because of what Dot does | because the coffee's good | because he's paid to
 ? "{Understandably}, it's always cold by the time I leave." (understandable)
 
@@ -551,7 +551,7 @@ Rafael: And a heart.
 Harriet: Rafael, the heart is on letter one.
 Rafael: Has it gone out?
 Harriet: At nine.
-? Why can't the bank work for Mr. Pike? => Its employees own shares of the hill. | Because of a conflict of interest. | There's a conflict of interest. | Twenty-nine employees own a share of the hill. | Twenty-nine of its employees own a share. | Its employees own shares in the hill. | Its people own shares of the hill.
+? Why can't the bank work for Mr. Pike? => Its employees own shares of the hill. | Because of a conflict of interest. | There's a conflict of interest. | Twenty-nine employees own a share of the hill. | Twenty-nine of its employees own a share. | Its employees own shares in the hill. | Its people own shares of the hill. | Because {its employees own shares|its employees own shares in the hill|twenty-nine employees own a share|there's a conflict of interest|twenty-nine of its employees own shares|its employees own part of the hill|some of its employees own shares}. | {A|It's a|It would be a} conflict of interest. | {The bank|It} can't {represent him|work for him} because {of a conflict of interest|its employees own shares of the hill|there's a conflict of interest}. | {Some|Twenty-nine} {of its employees|employees} own {shares|a share each}.
 ? What went wrong with the first letter? :: There's a heart on it. | It's much too long. | It went to the judge.
 ? "We {regret} that we are unable to represent you."
 
@@ -567,7 +567,7 @@ Harriet: At nine.
 "Dear Sir, I regret to inform you that I no longer require the kite. I have a bicycle. I remain at your disposal, Leo, 9."
 "Hey, Leo! No worries. Found a red one in a store and ran the whole length of the roof with it. You should have SEEN it. They've all come up to look. Stop by any time! P."
 ? What changes during the letters? :: Leo grows formal, and the office grows friendly. | They both grow angry. | They both grow formal.
-? Where does the man from the office go for the first time in twenty-six years? => To the roof. | Up on the roof. | On the roof. | Onto the roof. | The roof. | Up to the roof. | He goes up on the roof. | He goes to the roof. | He goes up to the roof.
+? Where does the man from the office go for the first time in twenty-six years? => To the roof. | Up on the roof. | On the roof. | Onto the roof. | The roof. | Up to the roof. | He goes up on the roof. | He goes to the roof. | He goes up to the roof. | {He|The man|The man from the office} {goes|goes up} {to|on|onto} the roof of the office. | {He|The man|The man from the office} {goes|goes up} {to|on|onto} the roof. | {The|To the} roof of {the building|his office|the office}.
 ? "I {regret} to inform you that I no longer require the kite."
 
 ~sound

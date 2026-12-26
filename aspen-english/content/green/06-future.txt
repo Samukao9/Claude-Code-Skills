@@ -56,7 +56,7 @@ Maya: All day?
 Rafael: It's getting longer.
 Maya: Wonderful. The first bus gets here at eight, and you're opening the door for it.
 ? Why can't Lucia work? :: Her cousin is arriving. | She is playing hockey. | She is going to Lima.
-? What time does the first bus arrive? => At eight. | Eight. | It gets here at eight. | It arrives at eight. | At 8.
+? What time does the first bus arrive? => At eight. | Eight. | It gets here at eight. | It arrives at eight. | At 8. | The first bus {arrives|gets there|gets here|comes} at eight.
 ? What does Rafael's answer tell Maya? :: He has no real plan. | He is sick. | He is going to a wedding.
 
 ~read A very full week
@@ -170,14 +170,14 @@ Lucia: I'm going to dream in English.
 Dev: I'm going to get a job in a building with an elevator.
 Grace: Rafael?
 Rafael: I was going to say "learn to ski", but I'm going to be honest. I'm going to buy better socks.
-? What is Tyler's big plan? => To read a book. | He's going to read a book. | Read a book.
+? What is Tyler's big plan? => To read a book. | He's going to read a book. | Read a book. | {Tyler|He} is going to read a book. | {Tyler's|His} big plan is to read a book. | {Tyler|He} plans to read a book.
 ? Why does Tyler say "One step at a time"? :: He hasn't chosen a book yet. | He is learning to walk. | He has read too many books.
 ? What did Rafael plan to say first? :: that he was going to learn to ski | that he needed socks | that he was going home
 
 ~read The sign on the ice
 There is a sign next to the lake: "Thin ice." A young man in a new jacket is walking past it. Three people stop. "He's going to fall in," says a woman. "He's not going to listen," says a man, and he shouts anyway. The young man turns, smiles and takes one more step. You can hear a small sound, like a glass on a table. Now everyone knows what's going to happen, except the jacket. "Somebody's going to have to get a rope," says Walt. He is already holding one.
 ? What is going to happen? :: The ice is going to break. | The young man is going to skate. | Walt is going to walk on the ice.
-? Who is ready for the problem? => Walt. | Walt is.
+? Who is ready for the problem? => Walt. | Walt is. | Walt is ready for the {problem|big problem}.
 ? What is "a small sound, like a glass on a table"? :: the ice starting to crack | somebody drinking | Walt's rope
 
 ~sound
@@ -286,12 +286,12 @@ Lucia: Will I pass my exam?
 Grace: That'll be another dollar.
 ? What kind of man will Lucia meet? :: kind, but not rich | rich and tall | someone who hates cheese
 ? How will Lucia feel about the city? :: She'll hate it first and then love it. | She'll leave after a month. | She'll never go there.
-? Will Grace answer the last question for free? => No, she won't. | No.
+? Will Grace answer the last question for free? => No, she won't. | No. | {No, Grace|No, she|Grace|She} won't answer {the last question|it} for free. | No, Grace won't.
 
 ~read A letter from 1965
 In 1965 the children of Badger Bluff wrote letters to the future and put them in a metal box. Last week we opened it. "There will be no snow, only machines," wrote a boy called Jim. "People will live on the moon and they will miss their dogs." Another child wrote, "We will have phones in our pockets, but we won't have anything to say." She was nine. Jim fixes our lift now. He read his letter twice. "Well," he said, "I was right about the snow machines."
 ? What did Jim get right? :: There are machines that make snow. | People live on the moon. | There are no dogs.
-? What did the nine-year-old girl imagine? => Phones in our pockets. | People will have phones in their pockets. | Phones in people's pockets. | That we would have phones in our pockets.
+? What did the nine-year-old girl imagine? => Phones in our pockets. | People will have phones in their pockets. | Phones in people's pockets. | That we would have phones in our pockets. | {She|The girl} imagined {phones in our pockets|phones in people's pockets}. | {She|The girl} imagined that {people|we} would have phones in {their|our} pockets.
 ? Which prediction is also a criticism? :: "We won't have anything to say." | "There will be no snow." | "People will live on the moon."
 
 ~sound
@@ -409,7 +409,7 @@ Rafael: Too late. She heard you.
 ~read The promise
 "I'll be back in an hour," my father said, and he took his hat. My mother looked at the clock. "He'll be back in three," she told me, "and he'll bring fish." Three hours later he came in with a fish. "I'll cook," he said. "He won't cook," she told me quietly. "He'll start." At eight she was cooking the fish, and he was telling the story of how he caught it. "I'll never do that again," he said. She smiled at me. "Now that," she said, "is true until Sunday."
 ? What does the mother understand better than the father? :: what he will really do | how to fish | how to cook
-? Who cooked the fish? => The mother. | Mom. | The mother did. | His mother. | The writer's mother. | Her mother.
+? Who cooked the fish? => The mother. | Mom. | The mother did. | His mother. | The writer's mother. | Her mother. | {The mother|His mother|Her mother|The writer's mother} {cooked|made} {the fish|it}.
 ? What does "true until Sunday" mean? :: He'll do it again on Sunday. | Sunday is his birthday. | He never lies.
 
 ~sound
@@ -518,7 +518,7 @@ Dev: Ha. Then I might faint.
 Lucia: Dev, your phone.
 Dev: It might be my mom.
 Lucia: It says "Lakeshore Bank".
-? How many companies is Dev waiting for? => Three. | 3. | Three companies.
+? How many companies is Dev waiting for? => Three. | 3. | Three companies. | {Dev|He} is waiting for three companies. | {Dev|He} is waiting for three.
 ? How does Dev feel? :: nervous and unsure | bored | angry with Lucia
 ? Who is calling? :: a bank | his mother | his father
 

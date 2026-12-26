@@ -63,14 +63,14 @@ Lucia: Gone, or been?
 Maya: Gone. His car isn't there. And Mr. Shaw's room is empty.
 Tyler: So they've gone together.
 Mrs. Novak: He paid for the whole week and left on Tuesday. In my life I've met two kinds of men who do that, and I've married one of them.
-? What has Mr. Lindgren received, according to Dev? => An offer. | He has received an offer. | An offer for the mountain.
-? Where is Mr. Lindgren? => In Milwaukee. | He's in Milwaukee. | He has gone to Milwaukee. | He's gone to Milwaukee.
+? What has Mr. Lindgren received, according to Dev? => An offer. | He has received an offer. | An offer for the mountain. | Mr. Lindgren has received an {offer|offer for the mountain}. | He has received an offer for the {mountain|hill}. | An offer for the hill.
+? Where is Mr. Lindgren? => In Milwaukee. | He's in Milwaukee. | He has gone to Milwaukee. | He's gone to Milwaukee. | {Mr. Lindgren|He} {is in|has gone to|went to} Milwaukee.
 ? Why does Lucia ask "Gone, or been?" :: She wants to know if he is still there. | She doesn't speak English. | She's correcting Maya's spelling.
 
 ~read Lost and found
 I've lost my keys. I've looked in the usual places: the bag, the coat, the lock. My neighbor has come up with a flashlight, and the man from the first floor has brought a chair, for some reason, and sat down on it. "Have you checked the fridge?" he asks. In eleven years we've never spoken. Now I know that he's been to Alaska, that she's written half a novel, and that they've both heard me sing. The locksmith hasn't arrived yet. She's made tea. He's told us about the bears. "I've found them," I say, much later. They were in my hand, or in my shoe, or I had never lost them; it doesn't matter. Nobody has moved. "That's great," says the man from the first floor. He's just poured himself another cup.
-? What has the writer really found? => Friends. | Neighbors. | New friends. | Company. | His neighbors. | Her neighbors.
-? How long have they lived in the same building without speaking? => Eleven years. | For eleven years. | 11 years.
+? What has the writer really found? => Friends. | Neighbors. | New friends. | Company. | His neighbors. | Her neighbors. | {The writer|He|She} has really found {friends|new friends|company|neighbors|his neighbors|her neighbors}.
+? How long have they lived in the same building without speaking? => Eleven years. | For eleven years. | 11 years. | They've lived in {the same building|the same building without speaking} for eleven years. | They have lived there for eleven years.
 ? He {has been|'s been} to Alaska. (He came back. gone / been)
 
 ~sound
@@ -184,14 +184,14 @@ Maya: How much did they offer?
 Mr. Lindgren: Enough to pay every debt I've made since 2008. They've given me until March 31.
 Walt: And what have you told them?
 Mr. Lindgren: I told them I had to talk to my family. So. I'm talking to my family.
-? Has Mr. Lindgren signed the offer? => No. | No, he hasn't. | No, not yet. | Not yet.
-? When did the offer arrive? => On Monday. | Monday.
+? Has Mr. Lindgren signed the offer? => No. | No, he hasn't. | No, not yet. | Not yet. | {No, Mr. Lindgren|No, he|Mr. Lindgren|He} hasn't signed {it|the offer} yet. | {No, Mr. Lindgren|No, he} hasn't signed {it|the offer}.
+? When did the offer arrive? => On Monday. | Monday. | {The offer|It} arrived on Monday.
 ? What does the last line mean? :: He considers the staff his family. | His family is in the room upstairs. | He is alone.
 
 ~read Breaking news
 "The river has reached the first houses," said the radio, and then it stopped being the radio and was a man I went to school with. He read the names of the streets slowly. Ours was the fourth. My father had said it for thirty years: the river has never come this far. We carried the photographs upstairs, and then the chairs, and then a cake, because it was my sister's birthday and nobody had cut it yet. We ate it on the stairs. We watched the water come in politely under the door, like someone who has arrived too early. It touched the piano. It went around it. "Well," said my father, "now it has." It stayed for two days, and it left a line on the wall. He never painted over it. He wrote the date next to it, and under the date, "Good cake."
 ? What did the father mean by "now it has"? :: The river has come this far for the first time. | The cake is finished. | The radio has stopped.
-? How long did the water stay? => Two days. | For two days.
+? How long did the water stay? => Two days. | For two days. | {The water|It} stayed for {two days|2 days}.
 ? The river {has reached|~reached} the first houses. (reach, news)
 
 ~sound
@@ -305,14 +305,14 @@ Tyler: Emotionally. What's that noise?
 Lucia: Dev and Grace. They've been arguing in the kitchen since breakfast.
 Tyler: About what?
 Lucia: About whether a town can buy a mountain.
-? How long has Jim been digging? => For six hours. | Six hours. | 6 hours.
-? What has Eleanor been doing? => Carrying hot water up the hill. | She's been carrying hot water up the hill. | Carrying hot water.
+? How long has Jim been digging? => For six hours. | Six hours. | 6 hours. | {Jim|He} has been digging for six hours.
+? What has Eleanor been doing? => Carrying hot water up the hill. | She's been carrying hot water up the hill. | Carrying hot water. | Eleanor has been carrying hot water up the hill. | {Eleanor|She} has been carrying hot water.
 ? What are Dev and Grace discussing? :: if the town could buy the hill | who will cook | the weather
 
 ~read The violin next door
 Someone has been learning the violin in the apartment next to mine. It's been going on since September. At first I put a pillow over my head; then I put it over the phone, so my friends wouldn't hear. It's always the same eleven notes. They climb, and they slip on the ninth. I've been getting up earlier. I've been standing with my coffee at the wall, waiting for the ninth note like a man watching someone cross a frozen lake. I haven't been sleeping well. My wife moved out in August; I've been meaning to say that. This morning the notes went up, and I stopped breathing, and the ninth one held, and so did the tenth, and the eleventh opened like a door. There was silence on both sides of the wall. Then I heard two people clapping. One of them was me.
 ? Why does the violin matter to the writer? :: It has kept him company in a hard time. | He is a teacher. | He wants to complain to the police.
-? How long has the neighbor been practicing? => Since September.
+? How long has the neighbor been practicing? => Since September. | {The neighbor|He|She} has been practicing since September.
 ? I {haven't been sleeping|have not been sleeping} well. (not / sleep)
 
 ~sound
@@ -427,13 +427,13 @@ Lucia: Dev, how many coffees have you had?
 Dev: Coffee isn't a number, it's a feeling. Lucia, somebody has torn it out. Look at the edge. The paper is still white.
 Lucia: White?
 Dev: Old paper turns yellow. This was torn this week.
-? How many pages has Dev read? => Four hundred. | 400. | Four hundred pages. | 400 pages.
+? How many pages has Dev read? => Four hundred. | 400. | Four hundred pages. | 400 pages. | {Dev|He} has read four hundred {pages|pages of it}. | {Dev|He} has read four hundred.
 ? Why is the white paper important? :: The page was torn out very recently. | The paper is cheap. | The budget is new.
 ? Which question asks about the activity? :: What have you been doing? | How many coffees have you had? | Have you found anything?
 
 ~read What the carpenter has been making
 My grandfather has been making something in the garage. He's been making it since my grandmother went into the hospital, and he won't say what it is. He's used forty pounds of nails. He's bought wood, and he's sent some of it back, "because it lied." We've been bringing him sandwiches and trying to look past his shoulder. "Is it a boat?" "I've been asking myself that," he says. She's been gone for five weeks. She's had two operations and she's beaten every nurse at cards. Today he opened the doors. It was a staircase. It had only four steps, very wide and very low, with a rail on both sides, and it had flowers cut into the wood. "The old ones are too high," he said. "I've measured her." He'd been up all night. He'd painted it the color of her good coat.
-? What was the grandfather making, and for whom? => Stairs for the grandmother. | A staircase for the grandmother. | A staircase for his wife. | Stairs for his wife. | A staircase for the writer's grandmother.
+? What was the grandfather making, and for whom? => Stairs for the grandmother. | A staircase for the grandmother. | A staircase for his wife. | Stairs for his wife. | A staircase for the writer's grandmother. | {The grandfather|He} was making {stairs|a staircase} for {the grandmother|his wife|her|the writer's grandmother}.
 ? He sent some wood back "because it lied." What does this show? :: He cared about every detail. | He was angry with the seller. | The wood was expensive.
 ? He {has used|'s used} forty pounds of nails. (use, quantity)
 
@@ -547,14 +547,14 @@ Jim: Officially? Since Monday.
 Reporter: And unofficially?
 Mrs. Novak: Young lady, how long have you been a reporter?
 Reporter: Since this morning.
-? How long has Mrs. Novak lived there? => Forty-one years. | For forty-one years. | 41 years. | For 41 years.
+? How long has Mrs. Novak lived there? => Forty-one years. | For forty-one years. | 41 years. | For 41 years. | {Mrs. Novak|She} has {lived|been living} there for forty-one years.
 ? "I've been leaving for forty" means she... :: has always planned to go and never has | leaves every year | is leaving tomorrow
-? When did Jim last beat Mrs. Novak? => In 1994. | 1994.
+? When did Jim last beat Mrs. Novak? => In 1994. | 1994. | {Jim|He} last beat {her|Mrs. Novak} in 1994.
 
 ~read The oldest thing in the house
 "How long have you had this?" people ask, and they mean the clock, or the scar, or the silence at Sunday lunch. The clock has been in the family since 1888. It has been wrong since 1902. My uncle has known how to fix it since he was fifteen, and he's never said so; he told me at a wedding, by the coats. "Everybody's been setting their lives by it for a century," he said. "If I fix it, we'll all be nineteen minutes late." He's been a widower for six years. He's been in love with the woman who sells eggs for five and a half. "How long has she known?" I asked. "She hasn't," he said. He looked at the clock. It said ten to four. "I've got time," he said. He's been saying that, too, as long as I've known him.
 ? What is the real "nineteen minutes" in the uncle's life? :: He's late in telling the woman he loves her. | He's late for lunch. | He can't read clocks.
-? How long has the clock been wrong? => Since 1902.
+? How long has the clock been wrong? => Since 1902. | {The clock|It} has been wrong since 1902.
 ? He {has been|'s been} a widower for six years. (be)
 
 ~sound
@@ -667,14 +667,14 @@ Lucia: T. Who was working here in 2006?
 Maya: I was in fifth grade. Jim, of course. The old cook. And Tyler's dad.
 Dev: What was his name?
 Maya: Todd.
-? How long has the letter been in the jacket? => Nineteen years. | For nineteen years. | 19 years. | For 19 years.
-? Who might "T." be? => Todd. | Tyler's dad. | Tyler's father. | Todd, Tyler's dad.
+? How long has the letter been in the jacket? => Nineteen years. | For nineteen years. | 19 years. | For 19 years. | {The letter|It} has been {in the jacket|there|in there} for nineteen years.
+? Who might "T." be? => Todd. | Tyler's dad. | Tyler's father. | Todd, Tyler's dad. | {It|He|T.|"T."} {might|could|may} be {Todd|Tyler's dad|Tyler's father}.
 ? How does the writer of the letter feel? :: more sad than angry | furious | bored
 
 ~read Eleven o'clock
 It's been one thousand days since the clock on the tower stopped. I know because I count; it's my job, or it was. For two hundred years somebody in my family climbed those stairs every morning. When did it stop? At eleven, on a Tuesday. How long has it been eleven? Since then. The town got used to it. People meet "at eleven". They fall in love at eleven, and they are never late. The mayor has been promising a new motor since the summer before last. I haven't been up there for months. My knees are the same age as the stairs. But last night I couldn't sleep, and I went, and I sat beside it in the dark. I put my hand on the big wheel. "It's been a while," I said. I don't know which of us moved first.
 ? What has the town done since the clock stopped? :: It has learned to live with one hour. | It has bought a new clock. | It has moved away.
-? When did the clock stop? => At eleven on a Tuesday. | At eleven, on a Tuesday. | On a Tuesday at eleven. | On a Tuesday, at eleven.
+? When did the clock stop? => At eleven on a Tuesday. | At eleven, on a Tuesday. | On a Tuesday at eleven. | On a Tuesday, at eleven. | {The clock|It} stopped {at eleven on a Tuesday|on a Tuesday at eleven}. | It stopped at eleven.
 ? It's been one thousand days {since} the clock stopped. (since / for)
 
 ~sound
@@ -791,13 +791,13 @@ Dev: You've lost page 212.
 Archivist: That's impossible. I made a copy of that book in 2003.
 Grace: You've had a copy this whole time?
 Archivist: Nobody ever asked.
-? How many people have asked for the 1961 papers? => Two. | 2. | Two people.
-? When did Mr. Shaw visit the archive? => Last Tuesday. | On Tuesday.
+? How many people have asked for the 1961 papers? => Two. | 2. | Two people. | {Two|Two people} have asked for {the 1961 papers|them}.
+? When did Mr. Shaw visit the archive? => Last Tuesday. | On Tuesday. | {Mr. Shaw|He} visited {the archive|it} {last Tuesday|on Tuesday}.
 ? What good news does the archivist have? :: There is a copy of the book. | Mr. Shaw gave the page back. | The archive is closing.
 
 ~read Never have I ever
 On our last night we played a game. "Never have I ever," says someone, and if you have, you drink. Never have I ever flown a plane. Two people drank. Never have I ever broken a bone, stolen a flower, eaten snow. We'd been together for a whole summer, and we thought we knew each other. "Never have I ever told my father I loved him," said the quiet one, the one who had fixed the boat. Nobody lifted a glass. We heard the lake for a while. "I did once," somebody said. "On the phone. He asked if I was sick." We laughed, and then we didn't. It has been nine years. I've forgotten the names of half of them. But that night, after everyone had gone to bed, I stood on the dock and called home. It was four in the morning there. "What's happened?" said my father. "Are you sick?"
-? What did the writer probably tell his or her father? => I love you. | That he loved him. | That she loved him. | "I love you." | That he or she loved him.
+? What did the writer probably tell his or her father? => I love you. | That he loved him. | That she loved him. | "I love you." | That he or she loved him. | {The writer|He|She} probably {said|told him} "I love you." | {The writer|He|She} probably told {his father|her father|him} that {he loved him|she loved him}.
 ? What's the joke in the last line? :: The father reacts exactly like the other one. | The father was really a doctor. | The phone was broken.
 ? Never have I ever {told} my father I loved him. (tell)
 
@@ -912,14 +912,14 @@ Clerk: No. But he'd left a tip for the plant.
 Grace: And the box?
 Clerk: He looked at it for a minute, and he left. He hadn't taken anything. I checked.
 Lucia: Had he brought anything?
-? What had the man brought with him? => A letter from Mr. Lindgren. | A letter.
-? Was the man at the bank before or after the clerk? => Before. | Before the clerk. | He was there before the clerk.
+? What had the man brought with him? => A letter from Mr. Lindgren. | A letter. | {The man|He} had brought {a letter|a letter from Mr. Lindgren} {with him|to the bank}. | {The man|He} had brought {a letter|a letter from Mr. Lindgren}.
+? Was the man at the bank before or after the clerk? => Before. | Before the clerk. | He was there before the clerk. | {The man|He} was {there|at the bank} before {the clerk|her|him}. | {The man|He} was there before.
 ? What is Lucia's idea at the end? :: The man may have put something in the box. | The man had stolen the plant. | The clerk is lying.
 
 ~read The dress
 By the time I found the dress, my grandmother had been dead for a year. It was at the back of a closet that nobody had opened. It was red. She had never worn red; she had told us so a hundred times, at every wedding, in her gray. There was a ticket in the pocket for a dance in another city, and the date was a week before she'd met my grandfather. Somebody had danced in it: the hem was torn, and someone had sewn it badly, in a hurry, with blue thread. I sat on the floor. I thought about everything I hadn't asked. My daughter came in. "Whose is it?" she said. "It's your great-grandmother's," I said. "Did she like it?" The knees had gone soft, the way things do when they've been held. "I think," I said, "that she had."
 ? How do we know that somebody had danced in the dress? :: The hem was torn and sewn in a hurry. | There was a photo. | The grandmother had said so.
-? What had the grandmother told the family? => That she had never worn red. | That she never wore red. | She had never worn red. | That she'd never worn red.
+? What had the grandmother told the family? => That she had never worn red. | That she never wore red. | She had never worn red. | That she'd never worn red. | {The grandmother|She} had told {the family|them} that she had never worn red. | {The grandmother|She} had told {the family|them} she had never worn red.
 ? She {had met|'d met} my grandfather a week later. (meet; the story looks back)
 
 ~sound
@@ -1030,14 +1030,14 @@ Lucia: Sorry, the ink ran. "...in return, if the hill is ever sold, the town mus
 Grace: Say that again.
 Dev: The town goes first. He'd been looking for this. He'd been trying to make sure nobody else found it.
 Lucia: Then why did he leave the box here?
-? Whose diary is it? => Eleanor's. | Eleanor Pratt's. | It's Eleanor's. | It's Eleanor Pratt's.
+? Whose diary is it? => Eleanor's. | Eleanor Pratt's. | It's Eleanor's. | It's Eleanor Pratt's. | The diary is {Eleanor's|Eleanor Pratt's}. | {It's|The diary is} Miss Pratt's.
 ? What does the 1961 agreement say? :: The town has the right to buy first. | The town can never sell. | The bank owns the hill.
 ? Why had Mr. Shaw been searching the archive? :: to hide the town's right | to write a book | to find Eleanor
 
 ~read The last car of the train
 I'd been traveling for thirty hours when she sat down across from me. I had been talking to myself, I think, because she said, "Go on, I'm interested." She'd been working on the trains for twenty years, she told me; she had been waiting for her break since Omaha. She took off her shoes. "Where are you going?" I had been dreading that question. I'd been running from a wedding, mine, and I still had rice in my hair from the practice. "East," I said. She looked at the rice. She'd been looking at it for some time. "I had a passenger once," she said, "who'd been going back and forth for a week. He said he hadn't been running away. He'd been giving someone time to catch up." We stopped at a station with no name. On the platform, in the blue light, a man had been sleeping on a suitcase, in a suit.
 ? Who is the man on the platform, probably? :: the person the writer was going to marry | a train worker | the passenger from the old story
-? How long had the writer been traveling? => For thirty hours. | Thirty hours. | 30 hours. | For 30 hours.
+? How long had the writer been traveling? => For thirty hours. | Thirty hours. | 30 hours. | For 30 hours. | {The writer|He|She} had been traveling for thirty hours.
 ? She {had been working|'d been working} on the trains for twenty years. (work)
 
 ~sound
@@ -1151,13 +1151,13 @@ Rafael: So what do we have?
 Eleanor: You have me. I had nothing in 1961 but a shovel and a bad temper. I've still got one of them.
 Jim: The shovel?
 Eleanor: Have another cookie, Jim.
-? What does the town have? => A debt, a museum and a broken snowplow. | A debt, a museum, and a broken snowplow.
-? How long do they have to find the money? => Until March 31. | Until March 31st. | Until the 31st of March.
+? What does the town have? => A debt, a museum and a broken snowplow. | A debt, a museum, and a broken snowplow. | {The town|It} has {a debt, a museum and a broken snowplow|a museum, a debt and a broken snowplow}.
+? How long do they have to find the money? => Until March 31. | Until March 31st. | Until the 31st of March. | They have until {March 31|the 31st of March|the end of March}. | They have until March 31 to find {it|the money}. | Until the end of March.
 ? What does Eleanor still have? :: her bad temper | the shovel | the money
 
 ~read What we had
 We had a car with one door that opened. We had a dog who had opinions. On Fridays we had soup, and on other days we had soup and a story about meat. My brother had the bed by the window; I had the warm wall. "What do you want to be?" they asked us at school, and I didn't have an answer, so I had a stomachache. My mother had a way of having nothing: she did it with a tablecloth. When people came, she said, "Have some more," and there was always, by some trick, some more. Now I have a house with eleven doors. I have three kinds of salt. Last night my daughter had a friend over, and the friend looked at the table and said, "You guys have everything." We were having soup. I had put the tablecloth on.
-? How did the mother hide that they were poor? => With a tablecloth. | She used a tablecloth. | She put a tablecloth on the table. | She offered more food.
+? How did the mother hide that they were poor? => With a tablecloth. | She used a tablecloth. | She put a tablecloth on the table. | She offered more food. | {The mother|She|His mother|Her mother} hid it with a tablecloth. | {The mother|She|His mother|Her mother} {used|put} a tablecloth on the table. | {She|The mother} {hid it by putting|put} a tablecloth on the table. | {The mother|She} hid that they were poor with a tablecloth.
 ? What does the last sentence show? :: The writer has kept the mother's dignity. | The writer has no money now. | The writer dislikes soup.
 ? We {were having} soup. (have, in the middle of it)
 
@@ -1271,14 +1271,14 @@ Eleanor: Nobody did. We used to slide on a door.
 Lucia: A door?
 Eleanor: From the barn. We'd stand on it, hold the handle and scream.
 Tyler: That's the first snowboard in history.
-? What did the hill use to be? => A cherry farm. | It used to be a cherry farm.
-? What did Eleanor and her brother use to slide on? => A door. | A barn door. | They used to slide on a door.
+? What did the hill use to be? => A cherry farm. | It used to be a cherry farm. | {The hill|It} used to be a cherry farm.
+? What did Eleanor and her brother use to slide on? => A door. | A barn door. | They used to slide on a door. | {Eleanor and her brother|They} used to slide on {a door|a barn door}.
 ? Why did the family stop growing cherries? :: The trees died in the cold. | They sold the farm. | The brother hated cherries.
 
 ~read How we used to say goodbye
 We used to say goodbye for hours. It began at the table, with someone saying, "Well," and nobody getting up. Then we would stand in the hall with our coats on, and my aunt would remember a story, and the coats would come off. At the door there used to be a second goodbye, and at the car a third; my grandmother would put a warm dish through the window, and we'd hold it on our knees all the way home like a small animal. I never used to look back. I was a child, and I thought it was a kind of weather. Now we send a yellow face with a hand. Yesterday a friend left my house, and he was quick and polite about it, and I heard myself say, from the stairs, "Well." He stopped. He had one arm in his coat. "Well," he said.
 ? What does "Well" mean in this family? :: the beginning of a long goodbye | go away | a place with water
-? What did the grandmother use to give them? => A warm dish. | A dish. | Food. | A warm dish of food.
+? What did the grandmother use to give them? => A warm dish. | A dish. | Food. | A warm dish of food. | {The grandmother|She} used to give them {a warm dish|a dish|food|a warm dish of food}.
 ? We {used to say|would say} goodbye for hours. (say, not anymore)
 
 ~sound

@@ -55,7 +55,7 @@ Rafael: I can make one. It's a snake.
 Grace: You're hired. Could you start at two?
 ? What can Rafael really do well? :: work with kids | ski | make many balloon animals
 ? Why is "It's a snake" funny? :: A snake is just a long balloon. | He is afraid of snakes. | Kids don't like snakes.
-? When does Grace want him to start? => At two. | At two o'clock. | Two. | At 2.
+? When does Grace want him to start? => At two. | At two o'clock. | Two. | At 2. | {Grace|She} wants him to start at {two|two o'clock}.
 
 ~read The woman who couldn't hear the crowd
 Marta can't hear, but she can feel. When she skis, she can feel the ice through her boots and the wind on one side of her face. As a child she couldn't join the school team; the teacher said she couldn't hear the start signal. So her brother stood at the top with a red flag. When it fell, she flew. Last year she won a race in Colorado. The crowd was screaming. She couldn't hear it. "I can tell you exactly what it looked like," she says.
@@ -170,7 +170,7 @@ Tyler: What?! Everybody must leave the building!
 Walt: Relax. That's my alarm clock. I'm moving in.
 ? What does Lucia think at first? :: The owner is a child. | The owner is Walt. | The suitcase is dangerous.
 ? Why does Tyler get scared? :: The suitcase is making a noise. | It's too heavy. | It's from Iceland.
-? Whose suitcase is it? => Walt's. | It's Walt's. | It is Walt's. | Walt's suitcase.
+? Whose suitcase is it? => Walt's. | It's Walt's. | It is Walt's. | Walt's suitcase. | {It's|The suitcase is} {Walt's|Walt's suitcase}.
 
 ~read The rules of the house on the hill
 RULES. Guests must take off their boots. Guests must not whistle after dark. The green door must stay closed. Dev read them twice. "She must be joking," he said. "The green door must be the kitchen," said Lucia. But the kitchen door was white. That night they heard whistling. It was coming from behind the green door. "That can't be the wind," said Dev. In the morning there were eggs on the table and a note: "You must have questions. I must have coffee first."
@@ -284,7 +284,7 @@ Rafael: She's from Hawaii.
 Mrs. Novak: You should listen. Ask her a question, and then close your mouth. My husband did that once, and I married him.
 ? Why shouldn't he go to an expensive restaurant? :: He doesn't have the money. | She doesn't like restaurants. | It's closed on Friday.
 ? Whose advice is probably the best? :: Mrs. Novak's | Tyler's | Dev's
-? What should Rafael do, according to Mrs. Novak? => Listen. | He should listen. | He should ask her a question and listen. | Ask a question and listen.
+? What should Rafael do, according to Mrs. Novak? => Listen. | He should listen. | He should ask her a question and listen. | Ask a question and listen. | Rafael should listen. | {Rafael|He} should ask {her a question|a question|questions} and listen.
 
 ~read Dear Aspen
 "Dear Aspen, my best friend borrows money and never pays it back. I like her, but I'm not a bank. Should I say something? Signed, Empty Pockets." "Dear Empty, yes, you should. You shouldn't wait until you're angry, and you shouldn't send a text. Tell her that you need the forty dollars by Friday. She should understand. If she doesn't, you shouldn't lend her more, but you should still invite her to dinner. A friend is worth more than forty dollars. Two friends are worth eighty."
@@ -403,12 +403,12 @@ Rafael: What? Is his hand okay?
 Maya: His hand is fine. He just had to hold the other glove as evidence.
 ? Does Rafael have to read the paper? :: No, but it's a good idea. | Yes, it's the law. | No, it's forbidden.
 ? What really happened to Tyler? :: He lost a glove, not a hand. | He broke his hand. | He was fired.
-? Who has to clean the machine? => The workers. | Workers. | Workers do. | The workers do.
+? Who has to clean the machine? => The workers. | Workers. | Workers do. | The workers do. | {The workers|Workers} have to clean {the machine|it}.
 
 ~read Things nobody tells you
 When you move to another country, there are things you have to do: get a number, open a bank account, buy boots. There are lists for those. Then there are the other things. You have to learn when "How are you?" is a question. You have to be bad at everything for a while. You have to call home and sound happy, even on the days when you had to eat dinner standing up. And you don't have to love it every day. Nobody has to. Someone should put that on a list.
 ? What are "the other things"? :: difficulties that no list shows | documents for the bank | winter clothes
-? What don't you have to do? => Love it every day. | You don't have to love it every day. | You don't have to love it. | To love it every day.
+? What don't you have to do? => Love it every day. | You don't have to love it every day. | You don't have to love it. | To love it every day. | You don't have to love {the new country|the country|living there|living in another country} every day.
 ? Why do people "sound happy" on the phone? :: They don't want to worry their families. | They are always happy. | The phone is expensive.
 
 ~sound
@@ -518,7 +518,7 @@ Lucia: Would she like it cooked?
 Guest: Is that... an option?
 Lucia: Sir, it's my first day. Would you like some free bread?
 ? What word does Lucia say by mistake? :: floor | fish | bread
-? What would the guest's wife like? => The fish. | Fish. | She would like the fish. | She'd like the fish.
+? What would the guest's wife like? => The fish. | Fish. | She would like the fish. | She'd like the fish. | {The guest's wife|His wife} would like the fish.
 ? Why does she offer free bread? :: to make up for her mistakes | because it's old | because the fish is gone
 
 ~read What would you like?

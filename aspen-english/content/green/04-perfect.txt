@@ -170,7 +170,7 @@ Rafael: Tyler, it's fifty degrees in here.
 Tyler: In Wisconsin that's summer.
 ? How many boots has Lucia cleaned? :: half of them | all of them | none of them
 ? Why hasn't Rafael put up the signs? :: The paint is still wet. | He has lost them. | He doesn't want to.
-? Has Tyler fixed the heater? => Yes, he has. | Yes, he did. | Yes.
+? Has Tyler fixed the heater? => Yes, he has. | Yes, he did. | Yes. | {Yes, Tyler|Yes, he|Tyler|He} has fixed {the heater|it}. | Yes, Tyler has. | Yes, {he|Tyler} fixed {it|the heater}.
 
 ~read Messages
 7:02. "Have you left yet?" 7:03. "Almost." 7:15. "Almost?" 7:16. "I've already put on one shoe." 7:31. "Maya has just asked about you." 7:32. "What did you say?" 7:33. "I said you've just stepped into the bathroom." 7:34. "I love you." 7:35. "She's just walked to the bathroom, Tyler." 7:35. "RUN," I write, but the message hasn't gone through yet.
@@ -281,7 +281,7 @@ Rafael: Twice? Were you hurt?
 Stranger: The first time I broke my arm. The second time I fell on a guy selling hot dogs.
 Rafael: And you still come here?
 Stranger: Of course. I married the hot dog guy.
-? How many times has the stranger fallen? => Twice. | Two times. | She has fallen twice.
+? How many times has the stranger fallen? => Twice. | Two times. | She has fallen twice. | {The stranger|She} has fallen {twice|two times}. | She fell twice.
 ? What happened the second time? :: She fell on her future husband. | She broke her arm. | She bought a hot dog.
 ? How does the conversation change after "Twice"? :: They use the past simple to talk about details. | They stop talking. | They talk about the future.
 
@@ -399,7 +399,7 @@ Guest: No, I mean in this shop.
 Lucia: Oh. Since 1987.
 ? What is the difference between learning and speaking for Lucia? :: She studied for years, but she started really speaking six weeks ago. | She has never spoken English. | She learned English in six weeks.
 ? What did Lucia misunderstand? :: The guest meant Walt's years at the shop, not that morning. | The guest wanted to sit down. | The guest asked about her job.
-? How long has Lucia worked there? => For six weeks. | Six weeks. | She has worked there for six weeks. | She's been there for six weeks.
+? How long has Lucia worked there? => For six weeks. | Six weeks. | She has worked there for six weeks. | She's been there for six weeks. | {Lucia|She} has {worked|been working} there for six weeks. | Lucia has been there for six weeks.
 
 ~read The oldest customer
 Eleanor has been skiing at Badger Bluff since the first winter. She has had the same red jacket since 1974. She has broken both legs, not at the same time. "People ask how long I've been doing this," she says, "but it's the wrong question. The right question is why I haven't stopped." She has been looking at the mountain the whole time. The clouds have been moving in for an hour. "Because it has never been the same twice," she says, and she picks up her skis.
@@ -511,7 +511,7 @@ Tyler: And how long have you and Ben been together?
 Grace: We're not. We broke up two months ago.
 Tyler: Oh. I'm sorry. I haven't seen you since then, I guess.
 Grace: Tyler, I've had lunch with you every day for two months.
-? How long has Grace worked there? => For four winters. | Four winters. | Four years. | For four years.
+? How long has Grace worked there? => For four winters. | Four winters. | Four years. | For four years. | {Grace|She} has {worked|been working} there for {four winters|four years}. | {Grace|She} has been there for {four winters|four years}.
 ? What didn't Tyler notice? :: that Grace had broken up with Ben | that Grace worked there | that the coffee machine was new
 ? When did Grace and Ben break up? :: two months ago | for two months | since two months
 
@@ -626,7 +626,7 @@ Manager: And what did you do?
 Dev: I ran after him. For six blocks.
 Manager: Did you catch him?
 Dev: No. But I've been a very good runner since then. And very careful.
-? Where did Dev work? => At a grocery store. | In a grocery store. | He worked at a grocery store. | A grocery store.
+? Where did Dev work? => At a grocery store. | In a grocery store. | He worked at a grocery store. | A grocery store. | {Dev|He} worked {at|in} a grocery store.
 ? What was his mistake? :: He gave a customer too much money. | He lost the store's keys. | He ran away with the money.
 ? Why is his last answer good for an interview? :: It shows that he learned from the mistake. | It shows that he runs fast. | It changes the subject.
 

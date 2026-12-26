@@ -58,14 +58,14 @@ Everyone: We'd rather freeze.
 Grace: Okay: Rafael and Lucia push, Dev drives, and Tyler sings outside.
 Tyler: I'd rather sing inside.
 Grace: We'd all rather be somewhere else, Tyler.
-? Why doesn't Dev want to push? => He's wearing his interview shoes. | His interview shoes. | Because of his shoes. | He's wearing interview shoes.
-? What would the others rather do than listen to Tyler? => Freeze. | They'd rather freeze.
+? Why doesn't Dev want to push? => He's wearing his interview shoes. | His interview shoes. | Because of his shoes. | He's wearing interview shoes. | {Because he's|Because Dev is|Dev is} wearing {his interview shoes|interview shoes}. | {Dev|He} doesn't want to push because he's wearing his interview shoes.
+? What would the others rather do than listen to Tyler? => Freeze. | They'd rather freeze. | {They would|The others would} rather freeze {than listen to Tyler|than listen to him}. | The others would rather freeze.
 ? What is Grace's solution? :: Everybody gets a different job. | They all wait. | They call a taxi.
 
 ~read I'd rather not
 There was a clerk in our office who said "I'd rather not." He said it softly, to everything. Would he copy this page? He'd rather not. Would he join us for lunch? He'd rather not, thank you. At first we were angry, and then we were jealous, and then a strange thing happened: other people began to try it. "Could you work on Saturday?" "I'd rather not." The words were like a small door that had always been there. The boss called a meeting. "Would you rather have a job or not have one?" she asked. The clerk thought about it. "I'd rather have a window," he said. He got one. I don't know how. Some mornings, when the phone rings and I know who it is, I practice.
 ? How did the others react in the end? :: They started saying it too. | They fired him. | They ignored him.
-? What did the clerk get? => A window. | He got a window.
+? What did the clerk get? => A window. | He got a window. | {The clerk|He|She} got a window.
 ? He'd rather {not} join us for lunch. (negative)
 
 ~sound
@@ -173,13 +173,13 @@ Kid: I want a real pizza.
 Rafael: Point your skis in. Good! Now go slowly. Don't be afraid.
 Kid: Are you afraid?
 Rafael: Very. Hold my hand.
-? What should the kids do with their knees? => Bend them. | Bend their knees. | They should bend them.
+? What should the kids do with their knees? => Bend them. | Bend their knees. | They should bend them. | {The kids|They} should bend {them|their knees}.
 ? What does "make a pizza" mean in ski school? :: put the skis in the shape of a slice | cook | sit down
 ? Who is more afraid at the end? :: Rafael | the kid | the dog
 
 ~read Instructions for a winter morning
 Get up before the light. Don't turn on the radio. Put on two of everything. Open the door slowly, because the snow will want to come in. Don't let it, or let in just a little. Walk to the end of the road and don't look back at your own steps until you get there. Then look. Say good morning to the first thing you see, even if it's a mailbox. Come home by another way. Make coffee for two. If there's only one of you, make it anyway: somebody always knocks. Don't ask them why they've come. Let's not spoil it with questions. Move the cat, and give them the good chair.
-? Why should you make coffee for two? => Somebody always knocks. | Because somebody always knocks. | Somebody will come. | Someone always knocks.
+? Why should you make coffee for two? => Somebody always knocks. | Because somebody always knocks. | Somebody will come. | Someone always knocks. | {Because someone|Because somebody} always {knocks|comes}. | You should make coffee for two because somebody always knocks.
 ? What should you not do when the visitor arrives? :: ask why they came | give them a chair | move the cat
 ? {Don't look} back until you get there. (not / look)
 

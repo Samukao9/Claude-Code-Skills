@@ -57,7 +57,7 @@ Rafael: Where?
 Maya: That woman over there, with those huge sunglasses. That's our owner. Stand up straight.
 ? What is special about the racing boot? :: It hurts people who aren't used to it. | It's for kids. | It's Maya's.
 ? Why is Rafael embarrassed? :: Maya's boots are the size of a child's. | He is late. | He doesn't know the owner.
-? Who is the woman with the sunglasses? => The owner. | Their owner. | She's the owner. | The owner of the shop.
+? Who is the woman with the sunglasses? => The owner. | Their owner. | She's the owner. | The owner of the shop. | {She is|The woman with the sunglasses is|The woman is} the owner. | She's {the owner of the shop|their owner}.
 
 ~read This and that
 "What's this?" is the first question my son learned. He pointed at everything: this, this, this. The world was small then, and it was all near. Then he learned "that". He stood on a chair at the window. "What's that?" "That's the moon." "I want this," he said. "It isn't this," I told him. "It's that. You can't touch it." He thought about it for a long time. That was twenty years ago. These days he works with telescopes, in a desert, in a country far from here. When he calls, he says, "Hi, Mom, this is your son." And I think: no, my love. That's my son.
@@ -172,13 +172,13 @@ Lucia: The ones without ears are on this side.
 Guest: Hmm. I had a perfect one in 1998. My wife threw it out.
 Lucia: What was it like?
 Guest: It had ears.
-? What did his perfect hat have? => Ears. | It had ears.
+? What did his perfect hat have? => Ears. | It had ears. | {His perfect hat|The hat|The perfect hat|It} had {ears|two ears}.
 ? What happened to it? :: His wife threw it away. | He lost it skiing. | He sold it.
 ? "The one with the ears" means... :: the hat that has ears | the person who listens | one ear
 
 ~read Two doors
 There are two doors in the wall, a green one and a gray one. The green one is new. There's a sign on it: "This one." There's nothing on the gray one, only a small hole for a key that nobody has. Most people take the green one, and they find a garden, a nice one, with chairs. I took it too. I sat in one of the chairs, an uncomfortable one, and I looked back at the wall. From the garden you can see that the gray door isn't a door at all. It's a painting of one, a very good one. And under it somebody has written, in letters so small that you have to come close: "I knew you'd ask."
-? What does the green door lead to? => A garden. | A nice garden. | To a garden.
+? What does the green door lead to? => A garden. | A nice garden. | To a garden. | {It|The green door} leads to {a garden|a nice garden}.
 ? What is the gray door really? :: a painting | the entrance to a house | a window
 ? Who wrote "I knew you'd ask", probably? :: the artist, for curious people | the gardener, for lost people | the police
 
@@ -290,13 +290,13 @@ Rafael: There's a flashlight.
 Dev: Is that... rice? With a flashlight?
 Lucia: Make a wish! Any wish!
 Dev: I wish for some cake.
-? What do they use instead of a candle? => A flashlight.
+? What do they use instead of a candle? => A flashlight. | They use a flashlight. | They use a flashlight instead of {a candle|one}.
 ? Why can't they make a cake? :: There's no flour, sugar or gas. | There are no eggs. | Dev doesn't like cake.
-? What does Dev wish for? => Cake. | Some cake. | A cake. | He wishes for some cake.
+? What does Dev wish for? => Cake. | Some cake. | A cake. | He wishes for some cake. | {Dev|He} {wishes for|wishes for some|wants some} cake.
 
 ~read Any window
 There are some houses you know from their windows. In this one there are some plants, some of them dead, and a cat that never moves. I pass it every night. I've never seen any people. One evening there was a card behind the glass. "Do you have any time?" it said. There wasn't any name on it, or any number. I stood there for some minutes. The next night I put a card on the wall outside. "Some," I wrote. On the third night the plants had been watered, and there were two cups on the table. The cat was asleep. The door was open. Any other person, I think, would have kept walking.
-? What did the writer answer? => Some. | "Some."
+? What did the writer answer? => Some. | "Some." | {The writer|He|She} answered, "Some." | {The writer|He|She} said {some|"some"}.
 ? What do the two cups mean? :: The writer is invited in. | Two people live there. | The house is for sale.
 ? The writer has never seen {any} people in the house. (some / any)
 
@@ -406,14 +406,14 @@ Dev: There's no hot water after seven. Before seven there's some.
 Inspector: Any rules about guests?
 Mrs. Novak: No guests, no shoes, no music, no excuses.
 Inspector: Good. Finally. Somebody with some sense.
-? How many smoke detectors are there? => None. | There are none. | Zero.
-? When is there hot water? => Before seven. | Before seven o'clock. | Before 7.
+? How many smoke detectors are there? => None. | There are none. | Zero. | There are no smoke detectors. | There {aren't any|aren't any smoke detectors}. | None, there are no smoke detectors.
+? When is there hot water? => Before seven. | Before seven o'clock. | Before 7. | There is hot water before {seven|seven o'clock}. | There's only hot water before seven. | Only before seven.
 ? Who does the inspector like? :: Mrs. Novak | Dev | Lucia
 
 ~read The town with no name
 There's a town in the north with no name. There's no sign, so nobody knows where it begins. "How many people live here?" I asked the only man in the only café. "Some," he said. "How many children?" "None now." He gave me coffee and wanted no money for it. There had been a school, a train, a dentist, and one by one they left, and nobody asked why. "Is there any reason to stay?" He looked at the window for a long time. There was no wind, no traffic, no sound of any kind. "That," he said.
 ? Why does the man stay? :: for the silence | for the train | for his children
-? How many children live there now? => None. | There are none.
+? How many children live there now? => None. | There are none. | {No children live there|No children live there now|None live there}. | There are no children. | There aren't any.
 ? The man wanted {no} money for the coffee. (no / any / none)
 
 ~sound
@@ -523,14 +523,14 @@ Dev: The wind doesn't wear boots, Grace.
 Grace: Okay. We'll go up together, and we won't touch anything.
 Dev: And if we see somebody?
 Grace: Then nobody will believe us.
-? Who has a key to the attic? => No one. | Nobody. | Nobody does. | No one does.
+? Who has a key to the attic? => No one. | Nobody. | Nobody does. | No one does. | {No one|Nobody} has a key to the attic. | {No one|Nobody} has {a key|one}.
 ? What does Dev hear? :: footsteps | wind | music
 ? Why does Grace answer the question "And if we see somebody?" that way? :: The story would sound impossible. | They will be asleep. | She is a liar.
 
 ~read Nothing happened
 Nothing happened on the ninth of March. Nobody was born in our town and nobody died. The post office received nothing. In the café, nobody ordered anything new. I know this because I write the town diary, and on that day I sat with my pen until midnight and I had nothing to write. So I wrote about the light: how it came through the window at four and touched, one after another, an empty cup, a sleeping dog, my wife's hand. Eleven years have passed. People ask to read about the flood, the fire, the visit of the governor. But when anybody wants to know what life was like here, I open the book at the ninth of March.
 ? Why does the writer show that page? :: It shows ordinary life. | It describes the flood. | It is empty.
-? What did the post office receive that day? => Nothing. | It received nothing.
+? What did the post office receive that day? => Nothing. | It received nothing. | {The post office|It} received nothing. | {The post office|It} didn't receive anything. | {It|The post office} received nothing that day.
 ? On the ninth of March {nobody|no one} died. (person)
 
 ~sound
@@ -641,7 +641,7 @@ Rafael: That was me, Eleanor. An hour ago.
 Eleanor: Ah! So we haven't found anything yet.
 Rafael: No. But I've found somebody to have tea with.
 ? What did Eleanor lose? :: She doesn't remember. | Her tea. | Her glasses.
-? Who helped her an hour ago? => Rafael. | Rafael did. | He did.
+? Who helped her an hour ago? => Rafael. | Rafael did. | He did. | Rafael helped her. | Rafael helped her an hour ago.
 ? How does Rafael react? :: with kindness | with anger | with fear
 
 ~read Somewhere else
@@ -758,12 +758,12 @@ Maya: What? No. I mean everybody counts the helmets.
 Rafael: I'm going to put it on a T-shirt anyway: "Everybody counts."
 Tyler: I'd wear it every day.
 ? What's the double meaning of "everybody counts"? :: everybody does the counting / everybody is important | everybody is fast / everybody is slow | everybody pays / everybody wins
-? How many times a day do they count? => Twice. | Two times. | Twice a day. | 2 times.
+? How many times a day do they count? => Twice. | Two times. | Twice a day. | 2 times. | They count {twice|twice a day|two times a day}.
 ? Rafael wants to print the sentence on {a T-shirt}. (object)
 
 ~read Every day, all day
 Every day at six the bread arrives, and all day the shop smells like a childhood that isn't mine. I've sold bread for nineteen years. Every customer has a loaf and a story. All of them are in a hurry in the morning, and none of them are at four. At four Mr. Bell comes in. He looks at everything and buys nothing. "Is everything fresh?" "Everything, Mr. Bell." "Every day?" "Every single day." He nods. Yesterday he didn't come. All evening I kept the lights on. Today I took a loaf to his house, and he opened the door in his everyday sweater, surprised. "Is it four already?" he said.
-? What does Mr. Bell usually buy? => Nothing. | He buys nothing. | He doesn't buy anything.
+? What does Mr. Bell usually buy? => Nothing. | He buys nothing. | He doesn't buy anything. | {Mr. Bell|He} {usually buys|buys} nothing. | {Mr. Bell|He} {doesn't usually|usually doesn't} buy anything. | Mr. Bell doesn't buy anything.
 ? Why did the baker keep the lights on? :: The baker was waiting for him. | There was a party. | Everybody was hungry.
 ? {Every} customer has a story. (every / all)
 
@@ -873,14 +873,14 @@ Lucia: That's not true! I wash mine.
 Dev: Okay. Most of us don't wash the cup.
 Maya: And how many of you are working right now?
 Dev: Um. None of us?
-? How much coffee did Tyler drink on Friday? => Eleven cups. | Eleven. | 11 cups. | 11.
-? Who doesn't put sugar in the coffee? => Mrs. Novak. | Mrs. Novak doesn't.
+? How much coffee did Tyler drink on Friday? => Eleven cups. | Eleven. | 11 cups. | 11. | {Tyler|He} drank eleven cups of coffee on Friday. | {Tyler|He} drank eleven {cups|cups of coffee}. | Eleven cups of coffee.
+? Who doesn't put sugar in the coffee? => Mrs. Novak. | Mrs. Novak doesn't. | Mrs. Novak doesn't put sugar in {her|the} coffee. | Mrs. Novak doesn't put sugar in it.
 ? Why does Dev correct himself? :: Lucia washes her cup. | Maya is angry. | He can't count.
 
 ~read The class photo
 There are thirty-one of us in the photo. Most of us are smiling; some of us had been told to. All of the boys have the same haircut. None of the girls do. I know what happened to most of them. Some of them became the people they said they would be: the doctor, the baker, the one who left. One of them is on television, and none of us can watch him without seeing him cry over a lost pencil. Four of them I can't name. I've asked everybody. All of us remember a fifth person, a girl by the window, and all of us describe a different coat. But there are thirty-one of us in the photo, and none of them is by the window.
 ? What is strange about the girl by the window? :: Everybody remembers her, but she isn't in the photo. | She is on television. | She took the photo.
-? How many people are in the photo? => Thirty-one. | 31. | Thirty-one people.
+? How many people are in the photo? => Thirty-one. | 31. | Thirty-one people. | There are {thirty-one people|thirty-one} in {the photo|it}. | There are thirty-one people. | Thirty-one people are in the photo.
 ? {None} of the girls have the same haircut. (zero)
 
 ~sound
@@ -1106,14 +1106,14 @@ Maya: It's not that much. How many coffees did you buy this week?
 Rafael: That's not the point.
 Maya: How many, Rafael?
 Rafael: Too many.
-? How much did he expect to get? => Twelve hundred dollars. | Twelve hundred. | $1,200. | 1200 dollars. | One thousand two hundred dollars.
+? How much did he expect to get? => Twelve hundred dollars. | Twelve hundred. | $1,200. | 1200 dollars. | One thousand two hundred dollars. | {He|Rafael} expected to get {twelve hundred|twelve hundred dollars|one thousand two hundred dollars}. | He expected twelve hundred dollars.
 ? What happened to the rest? :: It went to taxes. | He lost it. | Maya took it.
 ? What does Maya suggest? :: Small expenses matter too. | Coffee is healthy. | He should work more.
 
 ~read How much is enough?
 "How much is enough?" my grandmother asked me on the phone. I had told her about the job, the hours, the money. I said I needed a little more. "A lot of people need a little more," she said. She has three chairs, many hats and not much else. She has never had much money, but there have always been a lot of people at her table, and there is always a lot of food, and I've never understood how. "How many plates do you have there?" she asked. "One," I said. She was quiet. "Then it's not about how much," she said. "Buy another plate."
 ? What is the grandmother's idea of being rich? :: having people at your table | having many hats | having a good job
-? How many plates does the writer have? => One. | 1. | Just one. | Only one.
+? How many plates does the writer have? => One. | 1. | Just one. | Only one. | {The writer|He|She} has {one plate|one|only one|just one}. | {The writer|He|She} {only has|has only} one plate. | One plate.
 ? The grandmother doesn't have {much} money. (much / many)
 
 ~sound
@@ -1220,7 +1220,7 @@ Lucia: They had a few beers and a waiter with a beautiful voice!
 Dev: So how many people were there?
 Lucia and Tyler: Eight.
 Dev: I need to think about this for a few days.
-? How many people were in the bar? => Eight. | 8. | Eight people.
+? How many people were in the bar? => Eight. | 8. | Eight people. | There were eight {people in the bar|people in it|people there|people}. | There were eight. | Eight people were {there|in the bar|in it}.
 ? What is the scene about? :: The same facts can sound good or bad. | Two different bars. | Tyler's voice.
 ? "Very few people" shows that Tyler was... :: disappointed | happy | surprised
 

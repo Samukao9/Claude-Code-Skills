@@ -60,13 +60,13 @@ Rafael: "She ate last night my sandwich."
 Mrs. Novak: "She ate my sandwich last night." Is that in the speech?
 Rafael: It's the most important part.
 Mrs. Novak: Then put it at the end, after they've clapped.
-? What is the verb married to, according to Mrs. Novak? => Its object. | The object. | To its object. | To the object.
-? What did Maya do last night? => She ate his sandwich. | She ate Rafael's sandwich. | She ate a sandwich. | She ate my sandwich.
+? What is the verb married to, according to Mrs. Novak? => Its object. | The object. | To its object. | To the object. | {According to Mrs. Novak, the|The|A} verb is married to {its|the} object. | {It's|It is} married to {its|the} object.
+? What did Maya do last night? => She ate his sandwich. | She ate Rafael's sandwich. | She ate a sandwich. | She ate my sandwich. | {Last night, Maya|Last night she|Maya} ate {his|Rafael's|a} sandwich. | {Maya|She} ate {his|Rafael's} sandwich last night.
 ? She opens the office at seven {every} morning.
 
 ~read One line a day
 My father wrote one line a day in a small notebook. "Planted beans in the yard this morning." "Fixed the gate after lunch." First what, then where, then when, and never how he felt. We found forty-one notebooks in the garage last spring. My mother read them to us at the kitchen table, with her glasses pushed up. "Took Ruth to the station at six." "Painted the hall on Sunday." Ruth was my sister. She'd left home at nineteen, after a fight, and he hadn't said a word about it then or ever. He'd painted the hall. He painted it again the next Sunday, and the Sunday after that. "I told him it looked fine," said my mother. "He did it every week until Christmas." She turned the pages slowly. "Ruth called from Denver tonight," she read. After that there was nothing for a while, only the dates. Then, in very small letters: "Washed the brushes."
-? How often did the father paint the hall? => Every Sunday. | Every week. | Every week until Christmas. | Every Sunday until Christmas. | Once a week.
+? How often did the father paint the hall? => Every Sunday. | Every week. | Every week until Christmas. | Every Sunday until Christmas. | Once a week. | {The father|He|His father|Her father} painted {it|the hall} {every Sunday|every week|once a week|every week until Christmas|every Sunday until Christmas}. | {Weekly|Every week, on Sunday|On Sundays}.
 ? "Washed the brushes" tells us that... :: he had stopped worrying about Ruth | the hall was dirty again | he had lost his job
 ? First what, then {where}, then {when}, and never how he felt.
 
@@ -184,13 +184,13 @@ Maya: He'll probably eat the speech. Is it too long?
 Grace: I usually sleep very badly. Last night I read your speech.
 Maya: And?
 Grace: I slept like a baby.
-? Who should Maya talk to? => The goat. | To the goat. | She should talk to the goat.
+? Who should Maya talk to? => The goat. | To the goat. | She should talk to the goat. | {Maya|She} should talk to {the|a} goat.
 ? What does Grace think of the speech? :: It's long and a little boring. | It's perfect. | It's too short.
 ? You {probably} won't see the people. (it's likely, one word)
 
 ~read The box under the stage
 For thirty years she sat in a small box under the stage with the book open. She hardly ever needed it. When an actor forgot a line, she gave it to him, very softly, and the audience never heard. Mr. Lang almost never forgot. He'd also been there for thirty years, and they'd never really spoken. They both usually said good night. Then one evening, in the middle of the last act, he stopped. He was supposed to say, "I have always loved you," to a young lady in blue. The silence was already quite long. "I have always loved you," whispered the box. He nodded slowly, but he didn't say it. He'd turned a little, away from the lady in blue. The whisper came again. The audience was probably beginning to worry. "I'm sorry," said Mr. Lang, quite loudly, to the floor. "I can never hear that one. Would you say it again?"
-? Where does the woman work? => Under the stage. | In a box under the stage. | In a small box under the stage. | In a theater. | At a theater.
+? Where does the woman work? => Under the stage. | In a box under the stage. | In a small box under the stage. | In a theater. | At a theater. | {The woman|She} works {under the stage|in a box under the stage|in a small box under the stage|in a theater|at a theater}. | Under a stage. | {In|At} the theater.
 ? Did Mr. Lang really forget his line? :: No, he wanted her to say it to him. | Yes, because he was old. | Yes, because of the lights.
 ? They'd {never} really spoken. (not once)
 
@@ -309,13 +309,13 @@ Maya: Never. He doesn't talk about it anymore.
 Lucia: Does he still have that old green truck?
 Maya: Yes, but he doesn't drive at night anymore.
 Lucia: Then whose headlights are those?
-? Who's sitting on the reserved chair? => The goat. | The goat is. | A goat.
-? Has Maya's father been back since he sold the hill? => No. | Never. | No, never. | No, he hasn't. | He hasn't.
+? Who's sitting on the reserved chair? => The goat. | The goat is. | A goat. | {The|A} goat is sitting {on it|there|on the reserved chair}. | It's {the|a} goat.
+? Has Maya's father been back since he sold the hill? => No. | Never. | No, never. | No, he hasn't. | He hasn't. | {No, he|He|No, Maya's father|Maya's father|No, her father} {hasn't been back|has never been back|hasn't been back since then|never came back}. | No, he hasn't been there since he sold {it|the hill}.
 ? Who is probably in the car? :: Maya's father | Mr. Shaw | the governor
 
 ~read The short road
 "Are we there yet?" I asked it every ten minutes from the back seat, from the age of three. My father never got angry. "Not yet," he said. "But we've already passed the river." Or he said, "You can still see the church." Our summers were at the end of that road. Now I'm the one who drives. He sits in the back, because he likes it there, and he doesn't always know where we're going anymore. "Are we there yet?" he says. "Not yet, Dad. But we've already passed the river." "Can you still see the church?" "You can still see it." He smiles. There's a short road. It was there before I was born, and I didn't understand, until last year, that he must have known about it. It goes straight across the valley and saves you forty minutes. "Are we there yet?" "Not yet," I say, and I drive past the turn again.
-? Who's driving now? => The narrator. | The child. | His child. | The son. | The daughter. | His son. | His daughter. | The son or the daughter.
+? Who's driving now? => The narrator. | The child. | His child. | The son. | The daughter. | His son. | His daughter. | The son or the daughter. | {The narrator|The child|His son|His daughter|The son|The daughter|His child} is driving now. | {The narrator|The child|His son|His daughter|The son|The daughter|His child} is driving. | {The narrator|The child|The son|The daughter} is. | It's {the narrator|the child|his son|his daughter}.
 ? Why does the narrator drive past the turn? :: to make the trip last longer | because the road is closed | by mistake
 ? "Not {yet}," he said. "But we've {already} passed the river."
 
@@ -434,13 +434,13 @@ Maya: I've never even said I'm sorry. So I'm saying it now, with a microphone.
 Dad: Is the lift still slow?
 Maya: It's even slower.
 Dad: Then there's time. Save me a seat.
-? How many pages does Maya still have? => Two. | 2. | Two pages. | She has two.
-? Why did her father sell the hill? => There was no snow. | There were two winters without snow. | Two winters without snow. | Because there was no snow. | Because there were two winters without snow.
+? How many pages does Maya still have? => Two. | 2. | Two pages. | She has two. | {Maya|She} {still has two|has two|has only two|only has two} pages left. | {Maya|She} {still has two|has two|has only two|only has two} pages. | {Maya|She} still has two. | Two pages of eleven.
+? Why did her father sell the hill? => There was no snow. | There were two winters without snow. | Two winters without snow. | Because there was no snow. | Because there were two winters without snow. | {Her father|He|Maya's father|Because he} {sold it because there was no snow|had two winters without snow|lost money}. | Because of {two|the two} winters without snow. | {Because there|There} {had been|were} two winters {without|with no} snow. | He {sold it|sold the hill} because {there was no snow|there were two winters without snow|there hadn't been snow for two winters}.
 ? What does "Then there's time" really mean? :: He'd like to ride up with her and talk. | He wants her to speak longer. | He's going home.
 
 ~read Every eight seconds
 My brother-in-law had the hiccups for six years. He had them at work, he had them in church, and he even had them in his sleep. The doctors tried everything. He drank water upside down. The mayor jumped out from behind a door, and even that didn't help, and the mayor's knee was never the same again. When he asked my sister to marry him, it took him two minutes, even though it's a short question. "What if they never stop?" he said. "Even if they never stop," said my sister, "I'll always know where you are." And she did. She could find him in a crowd, in the fog, and even at the movies, in the dark, where other people were less happy to know. Then one night in March she woke up. There wasn't a sound. There wasn't even a car in the street. She counted to eight, and she counted to eight again, and when she turned on the light, her hand was shaking. He was lying there with his eyes open. "They've stopped," he said. He looked even more frightened than she did. They listened to it for a while. "Say something," said my sister. "What?" "Anything," she said. "Every eight seconds."
-? What was good about the hiccups, for the sister? => She always knew where he was. | She could always find him. | She could find him. | She knew where he was. | She could find him anywhere. | She always knew where to find him. | She could find him in a crowd. | She could always find her husband. | She'd always know where he was.
+? What was good about the hiccups, for the sister? => She always knew where he was. | She could always find him. | She could find him. | She knew where he was. | She could find him anywhere. | She always knew where to find him. | She could find him in a crowd. | She could always find her husband. | She'd always know where he was. | {The sister|She|His wife} {could always find him|always knew where he was|could find him anywhere|always knew where to find him}. | {She|The sister} {could|was always able to} {find him|find him easily|find him in the dark}. | That she {always knew where he was|could always find him}. | {Because|With them,} she always knew where he was.
 ? Why did she wake up that night in March? :: It was too quiet. | A car went by. | He hiccuped very loudly.
 ? It took him two minutes to ask her, {even} {though} it's a short question. (a fact)
 

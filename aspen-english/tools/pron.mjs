@@ -77,7 +77,7 @@ export const unsettled = (raw, pos) => Array.isArray(raw) && !!CLASS[pos] && Obj
 
 /** "record, records | first reading | other reading | when the other | when the first": the forms after the first word take their endings from it. */
 export function parsePronunciation(text) {
-  return Object.fromEntries(lines(text).filter(l => !l.startsWith('+ ')).flatMap(l => {
+  const given = lines(text).filter(l => !l.startsWith('+ ')).flatMap(l => {
     const [words, arpa, other, note, own] = l.split('|').map(s => s.trim());
     const [word, ...forms] = words.split(',').map(s => s.trim());
     const of = (form, reading) => {
@@ -87,7 +87,10 @@ export function parsePronunciation(text) {
     };
     const entry = (a, o) => ({ arpa: a, ...(o && { other: o }), ...(note && { note }), ...(own && { own }) });
     return [[word, entry(arpa, other)], ...forms.map(f => [f, entry(of(f, arpa), other && of(f, other))])];
-  }));
+  });
+  const seen = new Set();
+  for (const [word] of given) if (seen.has(word)) throw new Error(`pronunciation.txt: "${word}" is given twice`); else seen.add(word);
+  return Object.fromEntries(given);
 }
 
 export function parseSounds(text) {

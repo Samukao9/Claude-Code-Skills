@@ -63,13 +63,13 @@ Dev: I haven't been able to feel my fingers since eight o'clock.
 Lucia: Will we be able to count all this tonight?
 Dev: If the machine can't, I can. I've got ten fingers.
 Lucia: You just said you couldn't feel them.
-? What did Eleanor sign with? => A lipstick. | Lipstick. | With lipstick. | With a lipstick.
+? What did Eleanor sign with? => A lipstick. | Lipstick. | With lipstick. | With a lipstick. | {Eleanor|She} signed with {a lipstick|lipstick}. | {Eleanor|She} signed {it|the paper} with {a lipstick|lipstick}.
 ? What is wrong with the website? :: It can't count correctly. | It's too expensive. | It speaks French.
-? Were they able to find another pen? => Yes, they were. | Yes. | Yes, Grace managed to find one. | Yes, Grace found one.
+? Were they able to find another pen? => Yes, they were. | Yes. | Yes, Grace managed to find one. | Yes, Grace found one. | {Yes, they|They} were able to find {another pen|another one|one}. | {Yes, they|They} found {another pen|another one|one}. | {Grace found|Grace managed to find} {one|another pen}.
 
 ~read The climber
 From the bottom I could see her red jacket, a small stitch in all that white. She was seventy. She could speak four languages, she could fix a radio with a hairpin, and she couldn't, she told us, sit through a dinner. The storm came at noon, and then I couldn't see anything. We called. We could hear the wind and, inside the wind, sometimes, something that wasn't wind. At four they said they wouldn't be able to send anyone until morning. I managed to make tea and wasn't able to drink it. She walked in at nine that night. Her eyebrows were ice. "I was able to find the old hut," she said, "and then I couldn't find a reason to stay in it." She took my tea. "Can I ask you something?" she said. "How long have you all been standing up?"
-? What does the last question show about the friends? => They were so worried that they couldn't sit down. | They were very worried. | They were worried. | They couldn't sit down because they were worried.
+? What does the last question show about the friends? => They were so worried that they couldn't sit down. | They were very worried. | They were worried. | They couldn't sit down because they were worried. | {It|The last question} shows {that they were|they were} {worried|very worried|so worried that they couldn't sit down}.
 ? How did she survive? :: She found an old hut and then walked back. | A team rescued her. | She stayed at the top.
 ? She {was able to|managed to} find the old hut. (one success)
 
@@ -183,13 +183,13 @@ Jim: I said no to him. I could have said that first.
 Maya: You turned down a job?
 Jim: I couldn't have worked for a man who doesn't touch the machine when he talks about it.
 Grace: Jim, that's the first thing you could have told us.
-? How long has Jim known about Shaw? => Since October.
-? Did Jim accept the job? => No. | No, he didn't. | No, he turned it down. | No, he said no.
+? How long has Jim known about Shaw? => Since October. | {Jim|He} has known {about Shaw|about him|about it} since October. | {Jim|He} has known since October.
+? Did Jim accept the job? => No. | No, he didn't. | No, he turned it down. | No, he said no. | {No, Jim|No, he|Jim|He} didn't accept {it|the job}. | {Jim|No, Jim} turned it down.
 ? What is Maya angry about? :: Jim kept quiet about it. | Jim broke the lift. | Jim wants more money.
 
 ~read Two roads and a sandwich
 I could have married Peter. People say these things at my age, in kitchens. He had a boat and a cough. We could have lived in the north, in a house on legs; I could have learned to clean fish in the dark. My daughter could have been called Astrid, and she could have hated it. Instead of that I missed a train. It was eleven at night, I was twenty-two, and the only light in the station was a man eating a sandwich. He could have looked away. He cut it in half. "It could be cheese," he said. "I can't tell anymore." We couldn't have known. That's what I think about, not the boat. If you'd told us, there on that bench, that it could last fifty-one years, we would have laughed, and one of us could have choked. He looks up from the crossword. "What are you smiling at?" "It could have been ham," I say.
-? Who is the man with the crossword? => The man from the station. | The man with the sandwich. | Her husband. | The man who shared the sandwich.
+? Who is the man with the crossword? => The man from the station. | The man with the sandwich. | Her husband. | The man who shared the sandwich. | {The man with the crossword|He} is {the man from the station|the man with the sandwich|the man who shared the sandwich|her husband|her husband now}.
 ? What decided her life? :: a missed train | a boat | a letter from Peter
 ? I {could have married|could've married} Peter, but I didn't. (marry)
 
@@ -305,13 +305,13 @@ Maya: Look at the handwriting. "A Friend." The F is backwards.
 Lucia: Walt writes his F like that!
 Maya: Walt can't have forty thousand dollars. He eats the free crackers.
 Eleanor: Children. A man who's eaten free crackers for thirty-eight years must have saved something.
-? How was the money delivered? => In a boot box. | In cash, in a boot box. | In a box.
+? How was the money delivered? => In a boot box. | In cash, in a boot box. | In a box. | {The money|It} was delivered in {a box|a boot box|cash, in a boot box}.
 ? Why can't it be Lars? :: He asked for a discount on one share. | He hates the hill. | He's in Alaska.
-? What clue points to Walt? => The backwards F. | The F. | The handwriting. | His handwriting.
+? What clue points to Walt? => The backwards F. | The F. | The handwriting. | His handwriting. | The {backwards F|handwriting} points to {Walt|him}. | The backwards F {does|in the letter}.
 
 ~read The house across the lake
 There must be two of them, because there are two cups. There must be a child, or there must have been one: a small chair stands on the porch, and nobody sits in it, and nobody moves it. They can't be from here; they wave with the whole arm. The man must work at night. The light in the kitchen goes on when ours goes off, and it feels, my wife says, like being passed from hand to hand. On Sunday they had a fire on the beach and sang, badly, so it can't have been the radio. Today the boat was gone. They must have left early. But the cups were there, three of them, and the small chair was wet, as if somebody had just climbed out of the lake and sat down for a minute to look at the house across the water and wonder what we must be like.
-? What does the third cup suggest? => The child is there. | There is a child. | The child is back. | A child is with them. | The child has come back.
+? What does the third cup suggest? => The child is there. | There is a child. | The child is back. | A child is with them. | The child has come back. | {The third cup|It} suggests {that the child is there|the child is there|that the child is back|the child is back|that the child has come back|that there's a child}.
 ? Who else is probably watching? :: the people in the other house, or the child | a police officer | nobody
 ? They {must have left|must've left} early. (leave, deduction)
 
@@ -426,13 +426,13 @@ Lucia: Today, maybe. He might not have left at all.
 Rafael: So he may be in the house?
 Mrs. Novak: Nobody is in my house. I'd know.
 Rafael: Mrs. Novak? Your bathroom light just went off.
-? Why does Mrs. Novak think he didn't forget the plant? => He folds his socks. | He's a careful man. | Because he folds his socks. | He is very organized.
+? Why does Mrs. Novak think he didn't forget the plant? => He folds his socks. | He's a careful man. | Because he folds his socks. | He is very organized. | Because {he's a careful man|he's very organized|he's careful}. | {Mrs. Novak|She} thinks {so|he didn't forget it} because he folds his socks. | He's careful.
 ? What does the wet earth suggest? :: Someone watered it recently. | It's raining. | The plant is dead.
 ? "He may be coming back" means it's... :: possible | certain | impossible
 
 ~read The voice on the machine
 It might have been a wrong number. "It's me," said the voice, and then there was the sea, or it may have been traffic, and then, "I just wanted to hear the machine." That was all. My wife played it four times. "It might be your brother," she said. It might. He'd have been fifty in June. It may have been anyone: a man in a phone booth, a man who'd dialed one digit wrong and heard my father's voice, still there on the tape after all these years, saying we weren't at home. He may have a father who sounds like that. We might have erased it a hundred times; we'd bought a new machine, and it's still in its box. "He may call again," she said, and she turned the volume up, and we went out. We never used to go out on Sundays. We thought he might not call if we were in.
-? What did the caller want to hear? => The father's voice on the machine. | The voice on the machine. | The machine. | The father's voice.
+? What did the caller want to hear? => The father's voice on the machine. | The voice on the machine. | The machine. | The father's voice. | {The caller|He|She} wanted to hear {the father's voice|the father's voice on the machine|the voice on the machine|his father's voice|her father's voice|the machine}.
 ? Why do they go out on Sundays now? :: so that the machine can answer | because they're bored | to buy a new machine
 ? It {might have been|may have been} a wrong number. (be)
 
@@ -545,14 +545,14 @@ Maya: We've sold nine hundred tickets. I might be sick.
 Eleanor: I'm eighty-six. I've been to a hundred races in the rain. We might as well get wet for a reason.
 Maya: Then we might as well start selling umbrellas.
 Rafael: I've already sold twelve.
-? How many tickets have they sold? => Nine hundred. | 900. | Nine hundred tickets.
+? How many tickets have they sold? => Nine hundred. | 900. | Nine hundred tickets. | They have sold {nine hundred|nine hundred tickets}.
 ? What does "we might as well" show? :: They accept the situation and go ahead. | They are sure of success. | They refuse.
-? What has Rafael been doing? => Selling umbrellas. | He's been selling umbrellas. | He has sold umbrellas.
+? What has Rafael been doing? => Selling umbrellas. | He's been selling umbrellas. | He has sold umbrellas. | Rafael has been selling umbrellas.
 
 ~read Instructions for the house-sitter
 The key sticks; you might have to talk to it. The heater may make a noise like a man looking for his glasses. Don't worry, it isn't one, though you might want to say good night. The neighbor might come to the door with eggs. Take them. She might ask you when I'm coming back, and you might as well tell her you don't know, because I might not know myself. The cat may sit on your chest at five. She used to be a ghost. If a woman calls and says nothing, it might be the wind, or it might be my mother; read her something, anything, the back of the rice. There's a room at the end of the hall that I haven't mentioned. You may open it. You might be disappointed. It might be the only empty room you've ever been in that seems to be waiting for you to put something down.
 ? What kind of person wrote this, probably? :: someone lonely with a sense of humor | a police officer | a child
-? What should the house-sitter do if a silent woman calls? => Read her something. | Read her something, anything. | Read something to her. | Read to her.
+? What should the house-sitter do if a silent woman calls? => Read her something. | Read her something, anything. | Read something to her. | Read to her. | {The house-sitter|He|She} should read {her something|something to her|to her}. | {They|You} should read {her something|something to her|to her}.
 ? The neighbor {might come|may come} to the door with eggs. (come, perhaps)
 
 ~sound
@@ -667,13 +667,13 @@ Maya: We'll have to talk to them.
 Mrs. Novak: You won't have to. Give me the telephone.
 Dev: What are you going to say?
 Mrs. Novak: That they don't have to pay for soup, and they must not insult it.
-? What must competitors wear, according to the contract? => The official hat. | An official hat. | The sponsor's hat.
+? What must competitors wear, according to the contract? => The official hat. | An official hat. | The sponsor's hat. | {Competitors|They} must wear {the official|an official|the sponsor's} hat.
 ? What does "You won't have to" mean? :: It won't be necessary. | It will be forbidden. | It was a mistake.
-? Which clause makes Mrs. Novak angry? => Clause nine. | Nine. | The food clause.
+? Which clause makes Mrs. Novak angry? => Clause nine. | Nine. | The food clause. | {Clause nine|The food clause} {does|makes her angry|makes Mrs. Novak angry}. | Clause nine, {the food clause|about the food}.
 
 ~read The rules of the beach house
 You must rinse your feet. You must not run on the stairs, except downstairs, except in the morning. Children have to be in bed by dark, and dark has to be decided by a vote. You don't have to finish your fish, but you have to say something nice about it. My grandfather wrote these rules on the back of a door in 1958, and each summer somebody added one. "Nobody has to talk before coffee." "Whoever breaks it has to say so by dinner." "You must not say it's the last day on the last day." We've had to sell the house. The new people were kind; they said we didn't have to clean. We cleaned. My cousin arrived with a screwdriver. "What are you doing?" I said. "It's fixed to the house. We have to leave the doors." "Read it," he said. At the bottom, in my grandfather's small square letters: "If you have to go, take the door."
-? What did the cousin come to do? => To take the door. | Take the door. | He came to take the door. | To take the door with the rules.
+? What did the cousin come to do? => To take the door. | Take the door. | He came to take the door. | To take the door with the rules. | {The cousin|He|She} came to take {the door|the door with the rules}. | {The cousin|He|She} came for the door.
 ? "You don't have to finish your fish" means... :: it's not necessary | it's forbidden | it's an order
 ? We {'ve had to|have had to} sell the house. (necessary, present perfect)
 
@@ -788,13 +788,13 @@ Maya: They want to do it again next year. With more doors.
 Grace: Who won?
 Maya: Nobody knows. The trophy should be under the tent.
 Eleanor: I'm keeping the hat. I think I should.
-? What did Eleanor ride? => A barn door. | A door.
+? What did Eleanor ride? => A barn door. | A door. | {Eleanor|She} rode {a barn door|a door}.
 ? How did the sponsor react? :: They want to repeat it. | They canceled the contract. | They cried.
-? Where should the trophy be? => Under the tent. | It should be under the tent.
+? Where should the trophy be? => Under the tent. | It should be under the tent. | The trophy should be under the tent.
 
 ~read What I should have said
 At the funeral a man I didn't know shook my hand and said, "Your father should have been a singer." I should have asked him why. I said, "Thank you for coming." I went home and took off my shoes, and there it was. A singer? He never sang. He should have been home at six, and he came in at eight. He should have told us where he'd been, and my mother should have asked, and all of us, at that table, should have wondered why he was always in such a good mood on Thursdays. I went back. The man should have been gone by then, but he was sitting on the wall with his hat on his knee. "I thought you might," he said. "Should I start with the voice, or should I start with the bar?" It was getting dark. "You should probably sit down," he said.
-? What did the father do on Thursdays? => He sang in a bar. | He sang at a bar. | Sang in a bar. | He used to sing in a bar.
+? What did the father do on Thursdays? => He sang in a bar. | He sang at a bar. | Sang in a bar. | He used to sing in a bar. | {The father|His father|Her father|On Thursdays, he|On Thursdays, the father} sang {in|at} a bar. | {The father|He} used to sing in a bar on Thursdays. | {The father|He} sang in a bar on Thursdays.
 ? Why was the man still there? :: He expected the writer to return. | He'd missed his bus. | He was waiting for the father.
 ? I {should have asked|should've asked} him why. (ask)
 
@@ -911,14 +911,14 @@ Dev: I suggest we ask the man who tore it.
 Mrs. Novak: I suggest he come to dinner. Nobody lies to me with a full mouth.
 Maya: You'd invite him?
 Mrs. Novak: I'd insist that he sit next to me.
-? What does the letter recommend that the seller not do? => Discuss the letter with his staff. | Discuss it with his staff. | Discuss this letter with his staff. | Talk to his staff about it.
+? What does the letter recommend that the seller not do? => Discuss the letter with his staff. | Discuss it with his staff. | Discuss this letter with his staff. | Talk to his staff about it. | {The letter|It} recommends that {he|the seller} not discuss {it|the letter} with his staff. | {The letter|It} recommends that {he|the seller} not talk {to his staff about it|about it with his staff}.
 ? What does Mrs. Novak suggest? :: that Mr. Shaw come to dinner | that they burn the letter | that Dev become a lawyer
-? Why isn't the diary enough? => It isn't a contract. | A diary isn't a contract. | It's not a contract.
+? Why isn't the diary enough? => It isn't a contract. | A diary isn't a contract. | It's not a contract. | Because {it|a diary|the diary} isn't a contract. | {The diary|It} isn't enough because it isn't a contract. | {The diary|It} is not a contract.
 
 ~read The doctor's orders
 The doctor suggested that my grandmother stop. Stop what? Everything, he explained. He recommended that she sit more, that she eat less salt, that someone be with her at night. She listened with great courtesy. She insisted that he take some peaches. "He asked that I not climb," she told us in the car, "but he didn't say what." We demanded that she sleep downstairs. We proposed that she sell the goat. At the family meeting it was considered essential that she not drive, that she give us the keys, that she understand. She looked around the table, face by face, as if she were counting plates. "I propose," she said, "that each of you come on a different day." Nobody spoke. "I recommend that you bring boots," said my grandmother.
 ? What does the grandmother want from the family? :: that they visit and help, not give orders | that they sell the goat | that they call the doctor
-? What did the doctor recommend about the night? => That someone be with her. | That someone be with her at night. | That someone stay with her.
+? What did the doctor recommend about the night? => That someone be with her. | That someone be with her at night. | That someone stay with her. | {The doctor|He|She} recommended that {someone|somebody} {be|stay} with {her|her at night}.
 ? She insisted that he {take} some peaches. (take)
 
 ~sound
@@ -1032,13 +1032,13 @@ Mrs. Novak: Then he'd better not like dessert.
 Walt: It's about time somebody invited that man in. He's been standing outside for ten minutes.
 Everyone: What?
 Walt: He's looking at the poster.
-? What is on Tyler's poster? => Mr. Shaw as a vampire. | A vampire. | A picture of Mr. Shaw as a vampire.
+? What is on Tyler's poster? => Mr. Shaw as a vampire. | A vampire. | A picture of Mr. Shaw as a vampire. | {Mr. Shaw is|There's a picture of Mr. Shaw} on {it|Tyler's poster|the poster}, {as|dressed as} a vampire. | Mr. Shaw. | There's a vampire on {it|the poster|Tyler's poster}.
 ? What does Dev want to do? :: show Mr. Shaw the diary | hide the diary | cancel the dinner
-? Where is Mr. Shaw? => Outside. | He's outside. | Standing outside. | Outside, looking at the poster.
+? Where is Mr. Shaw? => Outside. | He's outside. | Standing outside. | Outside, looking at the poster. | {Mr. Shaw|He} is outside, looking at the poster. | {Mr. Shaw|He} is standing outside. | Mr. Shaw is outside.
 
 ~read It's time
 "It's time you learned to do this yourself," my mother said, and she gave me the needle. I was nine. The button was red. Outside, my brother was shouting that we'd better hurry; there was a parade. "You'd better not pull so hard," she said. "It isn't running away." It's time you learned to cook, she said at twelve; it's time you had a key; it's time somebody told you about money, and she drew it for me on a napkin: what comes in, what goes out, and a small bird for what stays. I thought she was in a hurry to be rid of me. Now it's my son at the table, with his tongue between his teeth, and the hospital has called twice. "Is it time to go?" he asks. "Soon," I say. "Finish the button." I'd better not cry; he'd stop. In her coat, the one he's mending, there's a napkin. I found it this morning. The bird has gotten enormous.
-? Why did the mother teach her child so early? => She wanted the child to be independent. | She wanted her child to be ready. | To make the child independent. | She was preparing the child for life.
+? Why did the mother teach her child so early? => She wanted the child to be independent. | She wanted her child to be ready. | To make the child independent. | She was preparing the child for life. | Because she wanted {the child|her child|him|her} to be {independent|ready}. | {The mother|She|His mother|Her mother} wanted {the child|her child|him|her} to be {independent|ready}. | {The mother|She} was preparing {the child|her child} for life.
 ? What does the enormous bird mean? :: What stays has become very big. | The napkin is new. | The son drew it.
 ? It's time you {learned} to do this yourself. (learn)
 
@@ -1153,14 +1153,14 @@ Shaw: My company pays me to buy mountains, Miss Olson. It wouldn't pay me to say
 Walt: You're the Shaw boy. You wouldn't come down from the lift.
 Shaw: You said you'd catch me.
 Walt: And I would have.
-? Why does Mr. Shaw know this hill? => He learned to ski there. | He learned to ski on it. | He learned to ski there as a child.
-? What did Walt promise him long ago? => That he would catch him. | He'd catch him. | He said he would catch him. | To catch him.
+? Why does Mr. Shaw know this hill? => He learned to ski there. | He learned to ski on it. | He learned to ski there as a child. | Because he learned to ski {there|on it|there as a child}. | {Mr. Shaw|He} knows {it|this hill} because he learned to ski there. | Mr. Shaw learned to ski {there|on it}.
+? What did Walt promise him long ago? => That he would catch him. | He'd catch him. | He said he would catch him. | To catch him. | {Walt|He} promised {him|Mr. Shaw} that he would catch him. | {Walt|He} promised {to catch him|he would catch him|he'd catch him}.
 ? "She wouldn't let anyone in the kitchen" means she... :: refused | dreamed | promised
 
 ~read The promise of the sea
 He said there would be oranges. He said the house would be white, that you would hear the sea from the bed, that his mother would teach me to swear in Greek and I would never need another coat. I was twenty. I'd have followed a worse liar. There weren't any oranges; the house was the color of a tooth. From the bed you could hear a man repairing motorcycles. "It would have been white," he said, "if I'd had time." I would have gone home. I had the coat on. But his mother came to the door, and she looked at my shoes, and at her son, and she said something so terrible that a dog got up and left. "What did she say?" I asked. He wouldn't tell me. It took me two years to learn enough to ask her. She was peeling an orange. "I said," she told me, "that he would lose you if he didn't learn to paint."
 ? What happened to the house in the end, probably? :: He painted it. | It fell down. | They sold it.
-? What had he promised her about the bed? => She would hear the sea from it. | That she would hear the sea from the bed. | She'd hear the sea from the bed. | That you would hear the sea.
+? What had he promised her about the bed? => She would hear the sea from it. | That she would hear the sea from the bed. | She'd hear the sea from the bed. | That you would hear the sea. | He had promised {her that she|that she|her she} would hear the sea from {it|the bed}.
 ? He said there {would} be oranges. (will, from the past)
 
 ~sound
@@ -1274,14 +1274,14 @@ Maya: Not at all. Go ahead.
 Shaw: Could you get me the diary? And would you all like to stay very quiet?
 Rafael: Can we breathe?
 Shaw: Quietly. Hello, Margaret? Can you hear me? I have some bad news about the mountain. Yes. Yes, those are ducks.
-? What does Shaw borrow from Tyler? => A tie. | A tie with ducks. | The tie with the ducks.
+? What does Shaw borrow from Tyler? => A tie. | A tie with ducks. | The tie with the ducks. | {Shaw|Mr. Shaw|He} borrows {a tie|a tie with ducks|the tie with the ducks|Tyler's tie} {from Tyler|from him}. | {Shaw|Mr. Shaw|He} borrows a tie. | Tyler's tie.
 ? "Not at all. Go ahead." Maya is... :: giving permission | refusing | asking a favor
 ? What has Mr. Shaw decided? :: to tell his boss the truth about the hill | to buy the hill anyway | to stay for breakfast
 
 ~read The politest thief
 "Excuse me," he said, "would you mind if I took your wallet?" It was a narrow street, and he was holding an umbrella over both of us. I said I would, rather. "Could I ask you to reconsider?" he said. He had one good shoe. I explained that there was nothing in it but a library card and a photograph. "May I see?" He looked at the photo for a long time. "Would that be your daughter?" "It was," I said. He gave it back, and then he gave back my watch, which I hadn't noticed. The rain got worse. "Can I walk you to your door?" he asked. "It isn't a good neighborhood." At the door I said, "Would you like some soup?" "I couldn't possibly," he said, and he came in, and he wiped his one good shoe. That was in October. Do you think you could pass him the bread?
-? What do we learn in the last sentence? => He's still there. | The thief is still there. | He lives there now. | He became part of the family. | He is at the table.
-? What had he taken without the writer noticing? => The watch. | A watch. | His watch. | Her watch.
+? What do we learn in the last sentence? => He's still there. | The thief is still there. | He lives there now. | He became part of the family. | He is at the table. | We learn that {he|the thief} is still {there|at the table}. | We learn that {he|the thief} {lives there now|became part of the family}.
+? What had he taken without the writer noticing? => The watch. | A watch. | His watch. | Her watch. | {He|The thief} had taken {the|a|his|her|the writer's} watch.
 ? {Would} you {like} some soup? (offer)
 
 ~sound

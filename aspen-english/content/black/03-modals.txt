@@ -64,15 +64,15 @@ Rafael: What if they ask us something that we do know?
 Harriet: Then you should have said that you didn't. Rule forty.
 Rafael: And forty-one?
 Harriet: You must try the cheese. That one isn't advice.
-? What must they never talk about? => 1961. | The year 1961. | The state fair. | Any year. | The feud.
+? What must they never talk about? => 1961. | The year 1961. | The state fair. | Any year. | The feud. | They must {never talk|not talk} about {1961|the year 1961|the state fair|any year|the feud}. | They {mustn't|can't} talk about {1961|the year 1961|the feud|the state fair}.
 ? What should they say when they don't know something? :: that they'll get back to them | that it's confidential | that Harriet knows
 ? They {don't have to|don't need to} wear ties, but they {must|have to} try the cheese.
 
 ~read Rules of the house
 When my aunt went away, she left me her apartment for a week, and a list on the fridge. "You must water the fern on Monday. You must not open the blue door. You don't have to feed the cat; he belongs to the neighbors, but he'll tell you otherwise. If the phone rings twice and stops, you had better call me." On Monday I watered the fern. On Tuesday I fed the cat. On Wednesday I stood in front of the blue door for a long time. I'm forty-three, and I've signed contracts for more money than there is in this town, and I can tell you that my hand was shaking. It was a closet. It had a mop in it, and a bucket, and a note at the level of my eyes, in my aunt's handwriting. "I should have locked it," it said. "But then what would you have told me at dinner? P.S. The mop is for the fern. You've given it too much."
 ? What did the narrator find behind the blue door? :: a mop, a bucket and a note | the neighbors' cat | the contracts
-? Did they have to feed the cat? => No. | No, they didn't have to. | No, he belongs to the neighbors. | No, they didn't. | No, but they fed him anyway.
-? Why didn't the aunt lock the door? => She knew that he'd open it. | She wanted a story at dinner. | She wanted something to talk about at dinner. | So that they would have something to tell her at dinner. | She wanted to hear about it at dinner.
+? Did they have to feed the cat? => No. | No, they didn't have to. | No, he belongs to the neighbors. | No, they didn't. | No, but they fed him anyway. | {No, they|They} didn't {have|need} to feed {it|him|the cat}. | {No, the|No, because the} cat {belongs|belonged} to the neighbors.
+? Why didn't the aunt lock the door? => She knew that he'd open it. | She wanted a story at dinner. | She wanted something to talk about at dinner. | So that they would have something to tell her at dinner. | She wanted to hear about it at dinner. | Because {she knew he would open it|she knew that he'd open it|she knew he'd open it|she wanted a story at dinner|she wanted something to talk about at dinner|she wanted to hear about it at dinner|she wanted them to have something to tell her}. | {The aunt|She|Because she|His aunt|Her aunt} {wanted|wanted to have} {a story|something to talk about} at dinner. | So {that they'd|they'd|they would} have {something to tell her|something to talk about|a story to tell} at dinner. | {To|Because she wanted to} hear {the story|about it|a story} at dinner.
 
 ~sound
 use: reductions, palatal
@@ -195,14 +195,14 @@ Dev: When?
 Rafael: Forty minutes ago.
 Dev: Should we be worried?
 Rafael: I don't think so. I could hear them through the wall. Somebody said, "Hearts."
-? Why are both families there? => Somebody made a mistake with the dates. | It's a mistake. | They were invited on the same night by mistake. | One of them came on the wrong day. | The Brandts came on the wrong day. | By mistake.
+? Why are both families there? => Somebody made a mistake with the dates. | It's a mistake. | They were invited on the same night by mistake. | One of them came on the wrong day. | The Brandts came on the wrong day. | By mistake. | Because {somebody made a mistake with the dates|there was a mistake with the dates|the Brandts came on the wrong day|one of them came on the wrong day|of a mistake|somebody made a mistake|they were invited on the same night by mistake}. | {There was|It was} a mistake with the dates. | {There was|It was} a mistake. | Somebody {mixed up|confused} the dates. | {They're|Both families are} there by mistake.
 ? What are the wives probably doing? :: playing cards | crying | calling a taxi
 ? The Brandts {were supposed} to come the next day. (suppose)
 
 ~read The understudy
 You're supposed to know every line and hope that you'll never need one. That's the job. For six years I stood behind the curtain in a dead queen's dress, with my lips moving, while Miss Vane died out front every night at ten past ten. She was never ill. "You're young," she'd say, on her way past me, with the blood still on her neck. "You could always take up dentistry." Then one Thursday at ten past ten she didn't die. She was supposed to fall, and she stood there. She was looking at her own hand as if somebody had left it with her. It was very quiet. I don't know how I knew. I said the line from where I was, softly, only the first three words of it, and I saw her hear them. She turned her head a little. She went on, and she fell, and people wept. Afterward she stopped in front of me. I was supposed to say something. So was she. In the end she took the crown off, looked at it, and put it on me, not quite straight. "Tomorrow," she said, "I'm supposed to have a cold."
 ? What's the narrator's job? :: to learn a part, in case the actress can't play it | to clean the costumes | to help actors with their teeth
-? What went wrong on Thursday? => She forgot her line. | Miss Vane forgot her line. | The actress forgot her line. | She forgot her lines. | She forgot what to say.
+? What went wrong on Thursday? => She forgot her line. | Miss Vane forgot her line. | The actress forgot her line. | She forgot her lines. | She forgot what to say. | {On Thursday, the actress|On Thursday, she|On Thursday, Miss Vane|The actress|Miss Vane|She} {forgot|had forgotten} her {line|lines}. | {The actress|Miss Vane|She} forgot what to say.
 ? What does the actress mean at the end? :: "You'll play the part tomorrow." | "I feel sick." | "You should be a dentist."
 
 ~sound
@@ -322,14 +322,14 @@ Dev: It might have been a lawyer.
 Rafael: With a recipe for soup on the back? Look at the letters. D.K. and T.B.
 Dev: It can't be. They've hated each other for sixty-five years.
 Rafael: The husbands have. Nobody ever asked the wives.
-? Why do they think that two people made the cheese? => It weighs forty pounds. | It's too heavy for one person. | It's heavy. | It was too heavy for one person. | One person couldn't have lifted it. | It weighs too much for one person.
+? Why do they think that two people made the cheese? => It weighs forty pounds. | It's too heavy for one person. | It's heavy. | It was too heavy for one person. | One person couldn't have lifted it. | It weighs too much for one person. | Because {it weighs forty pounds|it's too heavy for one person|it was too heavy for one person|it's so heavy|it's heavy|one person couldn't have lifted it|it weighs too much for one person|the cheese weighs forty pounds}. | {The cheese|It} {is|was} too heavy for one person {to lift|to carry}. | {The cheese|It} {is|was} too heavy for one person. | One person {couldn't|can't} {lift|carry} {it|forty pounds}.
 ? Who must D.K. and T.B. be? :: Dolores Kowalski and Trudy Brandt | two lawyers | Dev and Thomas Brandt
 ? They {couldn't have|can't have} hated each other. They've been playing cards since at least 1974.
 
 ~read The painting
 The expert stood in front of it for eleven minutes. "It can't be a Vermeer," he said at last. "It must be a copy. A good one, but look at the window. He'd never have painted a window like that." My mother, who'd carried it through two wars in a rolled-up carpet, asked him if he'd like some tea. "It might be from the same workshop," he said. "The frame's worth something." When he'd gone she put it back over the sofa, where it covers the crack in the wall. "He seems to know a lot," I said. "He must," she said. "He was here in 1962. He'd have been about ten. They lived upstairs. He came down every day that winter, because we had a stove, and he used to sit right there and look at it." I said that he might not have remembered. My mother moved the frame a little to the left. "He said the same thing about the window," she said. "I told him then, and I didn't like to tell him again. It was he who painted that one in."
 ? What does the expert say about the painting? :: It's a good copy. | It's a real Vermeer. | The frame is false.
-? Who painted the window? => The expert. | The expert did. | He did. | The expert painted it. | The expert, when he was a child. | The expert, when he was ten.
+? Who painted the window? => The expert. | The expert did. | He did. | The expert painted it. | The expert, when he was a child. | The expert, when he was ten. | {The expert|He} painted {it|the window} {when he was a child|when he was ten|as a child|himself}. | {The expert|He} painted {it|the window}. | {It was the|The} expert himself. | {It was the|The} expert. | The expert, as a child.
 ? He {must have forgotten|~might have forgotten|~may have forgotten|~could have forgotten}. He was only about ten. (forget)
 
 ~sound
@@ -450,14 +450,14 @@ Gus: He must have been waiting for the right moment.
 Okafor: They all do. Why are those two boys still here?
 Gus: They must be working on your cheese.
 Okafor: At midnight? I might have to start paying them.
-? How did her father check her homework? => With the broom. | He tapped with the broom. | He tapped the broom, once for right and twice for wrong. | One tap for right, and two for wrong. | He'd tap the broom.
+? How did her father check her homework? => With the broom. | He tapped with the broom. | He tapped the broom, once for right and twice for wrong. | One tap for right, and two for wrong. | He'd tap the broom. | {Her father|He} {tapped|knocked} {on the ceiling|on the floor} with {the|a} broom. | {Her father|He} {tapped|knocked} with {the|a} broom. | {With|He used} a broom. | {Her father|He} {used the broom|checked it with the broom}. | He tapped once for right and twice for wrong. | By tapping {with the broom|the broom}.
 ? Why did he whistle? :: so that she wouldn't be afraid | because he was happy | to call the elevator
 ? She {used to|would} do her homework on the stairs, and he'd check it.
 
 ~read The piano upstairs
 The man upstairs used to play the same piece every night, badly, at eleven. We'd lie in bed and wait for the wrong note. It came near the end, and he'd stop, and go back, and hit it again, and my husband would say, "B flat, you idiot," into the pillow. It went on for nine years. I'd rather have had a drummer. Then one Monday it stopped. "He must be on vacation," I said. By Thursday we were lying there with our eyes open. "He might be sick," said my husband. "We should be enjoying this." On Friday he got up in the dark, and I heard him go out in his slippers. I thought that he must be complaining, at last, because the door upstairs opened, and somebody was talking. Then it was quiet. Then I heard the piece. It was slower than usual, with one hand only, and near the end there was a pause, and I held my breath, and there it was, perfectly clear, B flat. After that they started again from the beginning.
 ? What did the neighbor always do? :: He played the same wrong note. | He played the drums. | He complained about them.
-? What did the husband do on Friday? => He went upstairs and helped him with the note. | He went upstairs to help. | He taught the neighbor the right note. | He showed him the right note. | He played the right note for him. | He went upstairs and played the note.
+? What did the husband do on Friday? => He went upstairs and helped him with the note. | He went upstairs to help. | He taught the neighbor the right note. | He showed him the right note. | He played the right note for him. | He went upstairs and played the note. | {The husband|Her husband|He} {went upstairs|went up} {and helped him|to help him|and showed him the right note|and taught him the note|to help him with the note|and played the right note|and helped the neighbor|to help the neighbor}. | {The husband|Her husband|He} {went upstairs|went up}. | {The husband|He|Her husband} helped {him|the neighbor|the neighbor upstairs} {with the note|find the note|find the right note}. | {The husband|He|Her husband} helped {him|the neighbor|the neighbor upstairs}. | {The husband|He|Her husband} {taught|showed} {him|the neighbor} the right note. | {The husband|He|Her husband} {taught|showed} {him|the neighbor} the note.
 ? They __ sleeping, but they couldn't. :: should have been | must have been | would rather
 
 ~sound

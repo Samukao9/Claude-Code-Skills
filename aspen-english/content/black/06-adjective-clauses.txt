@@ -67,14 +67,14 @@ Stan: There are lots of brooches that look like that.
 Rafael: With a cow, a moon and a missing stone?
 Stan: You'll have to ask Dolores. She's the person who knows things.
 Rafael: That's what Mr. Brandt told us about his wife.
-? What do the two portraits have in common? => The brooch. | The same brooch. | Both women are wearing the same brooch. | The women are wearing the same brooch. | Both founders are wearing the same brooch.
+? What do the two portraits have in common? => The brooch. | The same brooch. | Both women are wearing the same brooch. | The women are wearing the same brooch. | Both founders are wearing the same brooch. | They both have the same brooch. | They have the same brooch. | The two {women|founders} {have|wear|are wearing} the same brooch. | {They're both|Both of them are|Both are|They are} wearing the same brooch. | The same brooch is in both portraits. | The same brooch is in both.
 ? Who has the brooch now, according to Stan? :: his wife | the bank | Trudy
 ? She's a woman {whose} nose had been cut out with a knife.
 
 ~read The one who stays
 Toward the end my grandmother lost the names. She kept the people. There was the boy who brings the bread, and the woman whose hands are cold, who was the nurse. There was the man who's sorry about the window. That was my uncle, and none of us had ever heard about a window. She'd point, and she'd find the piece that she still had, and she'd hold it out to you. My cousins, who came at Christmas, were the ones with the shoes. My mother was the girl who wouldn't eat, and I saw my mother go out into the hall. Nobody told me what I was. I'd done the nights since March, and I didn't like to ask. I'm not a person who sings, or brings things. One evening in May there was a new doctor. He asked her, the way they do, whether she knew who all these people were, and she went around the room for him. She was very patient. When she got to me, she stopped. She looked for so long that I looked at the floor. "Oh, him," she said. "He's the one who doesn't go home."
 ? How did the grandmother identify people? :: by one thing about them | by their voices | by their shoes
-? Who was "the woman whose hands are cold"? => The nurse. | It was the nurse. | A nurse. | She was the nurse. | Her nurse.
+? Who was "the woman whose hands are cold"? => The nurse. | It was the nurse. | A nurse. | She was the nurse. | Her nurse. | {"The woman whose hands are cold"|The woman whose hands are cold|She|It} was {the|a|her|his} nurse. | {My|His} nurse.
 ? What does the last sentence tell the narrator? :: She'd noticed what he'd done for her. | She wanted him to leave. | She'd taken him for the doctor.
 
 ~sound
@@ -201,13 +201,13 @@ Harriet: Two companies, forty million dollars, and one comma. I am the comma!
 Rafael: May I? It isn't a comma.
 Harriet: What is it, then?
 Rafael: Cheese.
-? What does the mark turn out to be? => Cheese. | It's cheese. | A bit of cheese. | A piece of cheese. | A crumb of cheese.
+? What does the mark turn out to be? => Cheese. | It's cheese. | A bit of cheese. | A piece of cheese. | A crumb of cheese. | {The mark|It} turns out to be {cheese|a bit of cheese|a piece of cheese|a crumb of cheese|some cheese}. | {Some|It's some|It's a piece of|It's a bit of} cheese.
 ? With commas, the sentence says that __ :: both husbands have read it | one of them has read it | nobody has read it
 ? "She looked at it for two hours, {which} was a little pedantic."
 
 ~read Corrections
 My father wrote to my mother for three years, from a ship, and she sent every letter back to him with the corrections in red. She was a teacher, which he'd been told, and he'd left school at twelve, which he hadn't mentioned. He'd get his own words back, with their commas put in, and at the bottom there'd be a line about the weather. The other sailors, some of whom were married, thought that it was the saddest thing they'd ever seen. He thought that it was the most anybody had ever read him. He learned the semicolon off the coast of Chile. In the third year he sat down and wrote her a page, which took him from Lima to Panama, and then he threw it away, and wrote one line. It was the one that every man writes in the end. It came back to him in Hamburg, in the usual envelope. He walked up and down the deck for an hour before he could open it. She'd made only one correction. She'd crossed out the question mark, and she'd put a period.
-? What did the mother do with the letters? => She corrected them and sent them back. | She corrected them. | She sent them back with corrections. | She corrected them in red and sent them back. | She sent them back corrected.
+? What did the mother do with the letters? => She corrected them and sent them back. | She corrected them. | She sent them back with corrections. | She corrected them in red and sent them back. | She sent them back corrected. | {The mother|His mother|Her mother} {corrected them|corrected them and sent them back|sent them back corrected|sent them back with corrections}. | {She|The mother} corrected {the letters|the mistakes|the grammar} and sent them back. | {She|The mother} corrected {the letters|the mistakes|the grammar}. | {She|The mother} {marked|corrected} them in red.
 ? What had he written in the last letter? :: Will you marry me? | How's the weather? | Why don't you write to me?
 ? She crossed out the question mark, {which} meant yes.
 
@@ -328,14 +328,14 @@ Trudy: You're letting the cold in, boys.
 Dolores: Sixty-five years. You're the first ones to find us. Did you bring the crackers?
 Rafael: Two boxes.
 Trudy: Then sit down. We've been one player short since 1974.
-? Where are Dev and Rafael when they turn off the flashlight? => Under the highway. | In a corridor under the highway. | They're under the highway. | In the corridor.
+? Where are Dev and Rafael when they turn off the flashlight? => Under the highway. | In a corridor under the highway. | They're under the highway. | In the corridor. | {Dev and Rafael|They} are in {a|the} {corridor|tunnel} under the highway. | {Dev and Rafael|They} are in {a|the} {corridor|tunnel}. | In a {corridor|tunnel}.
 ? What does Trudy mean at the end? :: They've been waiting for more players. | One of the cards is missing. | The boys are too short.
 ? They were the first ones {to} {find|~discover|~see|~reach} the cave.
 
 ~read Turn left at the tree
 My aunt's directions came by mail, written on the back of a calendar. Go past the school closed in the war, they said. Take the road leading to the mill, and turn left at the tree. I drove around for an hour. There was no school. I couldn't see a mill, or a tree of any importance. In the end I stopped a man carrying a ladder. "Oh, the tree," he said. "They cut that down when I was a boy. You want the next left." He said it kindly, as you'd speak to somebody new to a language. She was waiting at the gate. "You found the tree, then," she said. I stayed for a week, and I ended up staying for eleven years, and I learned to see the school, and the mill, and the smoke coming from the mill. Yesterday a girl driving a delivery van leaned out and asked me for my own street. I told her without thinking. "Straight ahead," I said, "as far as the house where my aunt lives, and it's the one next to it." She thanked me, and she drove off, looking to the left and to the right.
 ? What was wrong with the aunt's directions? :: The things in them no longer existed. | They were for another town. | They were written backwards.
-? What has happened to the narrator by the end? => He gives directions like his aunt. | He gives the same kind of directions. | He's become like his aunt. | He's become one of them. | He uses things that aren't there anymore. | He now gives directions by things that no longer exist.
+? What has happened to the narrator by the end? => He gives directions like his aunt. | He gives the same kind of directions. | He's become like his aunt. | He's become one of them. | He uses things that aren't there anymore. | He now gives directions by things that no longer exist. | {By the end, he|By the end, she|By the end, the narrator|The narrator|He|She} {gives directions like his aunt|gives directions like her aunt|gives the same kind of directions|has become like his aunt|has become like her aunt|gives directions the way his aunt did|gives directions the way her aunt did|does the same thing|has become a local}. | {He|She|The narrator} gives directions {by|using|with} things that {aren't there anymore|no longer exist|don't exist anymore}.
 ? The man __ the ladder was kind. :: carrying | carried | who carrying
 
 ~sound

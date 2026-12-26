@@ -292,7 +292,7 @@ Dev: What is number seven, exactly?
 Lucia: "Do the thing in the basement."
 Rafael: Let's make a deal. We all do it, together, with the lights on.
 ? Why doesn't anybody want number seven? :: They don't know what the "thing" is, and it scares them. | It takes all day. | It's expensive.
-? What did Dev do yesterday? => The dishes. | He did the dishes. | He washed the dishes.
+? What did Dev do yesterday? => The dishes. | He did the dishes. | He washed the dishes. | {Dev|He} {did|washed} the dishes yesterday. | Dev {did|washed} the dishes. | {Dev|He} did them.
 ? "Let's make a deal" means... :: let's agree on something | let's cook | let's buy something
 
 ~read The man who made nothing
@@ -407,7 +407,7 @@ Rafael: Okay. Sit. Have my sandwich.
 Maya: Why do you have a sandwich at a wedding?
 Rafael: I'm Brazilian. We always have a plan B.
 ? What is the problem with the cake? :: It's in another place. | It's too small. | Dad ate it.
-? What did Maya have for lunch? => A mint. | Just a mint. | She had a mint. | Only a mint.
+? What did Maya have for lunch? => A mint. | Just a mint. | She had a mint. | Only a mint. | {Maya|She} {had|ate} {a mint|just a mint|only a mint|only one mint} for lunch. | {Maya|She} {only had|had only|just had|ate} a mint.
 ? Is Maya really having a heart attack? :: No, she's exaggerating because she's nervous. | Yes, and she needs a doctor. | No, she's having lunch.
 
 ~read Dinner with nobody

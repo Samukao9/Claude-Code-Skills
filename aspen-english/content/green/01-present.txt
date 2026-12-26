@@ -67,7 +67,7 @@ It's seven in the morning, and the rental shop is already loud. The boots are we
 Maya is his boss. She's thirty, she's funny, and she's never late. "You're not alone," she says. "Everyone is cold on day one. By Friday, you're a penguin."
 ? Why is Rafael quiet? :: He is cold, and everything is new. | He is angry with his boss. | He is late for work.
 ? What does "You're a penguin" mean here? :: You are used to the cold. | You walk in a funny way. | You are always hungry.
-? [Responda com uma frase completa] Is Rafael's face okay? => No, it isn't. | No, it's not. | No, his face isn't okay. | No, his face is not okay. | No, his face is cold. | No, it's cold.
+? [Responda com uma frase completa] Is Rafael's face okay? => No, it isn't. | No, it's not. | No, his face isn't okay. | No, his face is not okay. | No, his face is cold. | No, it's cold. | No, Rafael's face {isn't okay|is cold|isn't}. | {It's not okay|It isn't okay|His face isn't okay|Rafael's face isn't okay}.
 
 ~sound
 use: contractions, th-voiced
@@ -178,13 +178,13 @@ Guest: Yes. She's six.
 Tyler: Is this it?
 Guest: Yes! Oh, thank you. Where's your boss? You're great!
 ? What is the guest looking for? :: her daughter's jacket | her daughter | a chair
-? How old is the girl? => She's six. | Six. | She's six years old. | Six years old. | She is 6.
+? How old is the girl? => She's six. | Six. | She's six years old. | Six years old. | She is 6. | The girl is {six|six years old}.
 ? How is the guest at the end? :: happy | still upset | tired
 
 ~read Twenty questions
 Tyler is at the counter for one hour, and everyone is a question. "Is the bathroom free?" "Are you open on Mondays?" "Why is the snow so hard?" A boy looks at him. "Are you a real skier?" "Yes, I am," says Tyler. "Are you famous?" "No, I'm not." The boy is quiet for a second. "Then why are you so tall?"
 ? What does "everyone is a question" tell us? :: People ask Tyler things all the time. | Nobody talks to Tyler. | Tyler is in school.
-? Is Tyler famous? => No, he isn't. | No, he's not.
+? Is Tyler famous? => No, he isn't. | No, he's not. | {No, Tyler isn't famous|No, he isn't famous|Tyler isn't famous|He isn't famous|No, Tyler isn't}.
 ? What is funny about the last question? :: Being tall has nothing to do with being famous. | Tyler is not tall. | The boy is a skier too.
 
 ~sound
@@ -301,7 +301,7 @@ Maya: Okay. I'm coming.
 I'm sitting in the lodge with a hot chocolate, and I'm watching the world. An old man is teaching his granddaughter to stand on skis. She isn't standing. She's lying in the snow and laughing. Behind them, two teenagers are taking the same picture for the tenth time. The lift is moving slowly up the hill, and small colorful people are disappearing into the clouds. Nobody is hurrying. My phone is ringing, and I'm not answering it.
 ? Where is the writer? :: inside, watching other people | on the lift | on a slope with a child
 ? What is the granddaughter doing? :: She is lying in the snow and laughing. | She is standing on her skis. | She is taking a picture.
-? [Responda com uma frase completa] Is the writer answering the phone? => No, he isn't. | No, she isn't. | No, the writer isn't. | No, the writer isn't answering it. | No, he's not. | No, she's not. | No, the writer isn't answering the phone.
+? [Responda com uma frase completa] Is the writer answering the phone? => No, he isn't. | No, she isn't. | No, the writer isn't. | No, the writer isn't answering it. | No, he's not. | No, she's not. | No, the writer isn't answering the phone. | {No, he|No, she|No, the writer|The writer|He|She} isn't answering {the phone|it}.
 
 ~sound
 use: final-nasals, linking

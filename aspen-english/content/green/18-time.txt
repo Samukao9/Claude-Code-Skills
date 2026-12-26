@@ -62,9 +62,9 @@ Tyler: At two in the afternoon, in 1994. My dad brought it home in the rain.
 Lucia: Okay. January third, at two, party in the parking lot.
 Rafael: Can I have Christmas, then?
 Lucia: You can have Christmas at night.
-? What day does Tyler want off? => January third. | January 3rd. | January 3. | The third of January.
+? What day does Tyler want off? => January third. | January 3rd. | January 3. | The third of January. | {Tyler|He} wants {January third|January third off}.
 ? What happened at two in the afternoon in 1994? :: The truck came home. | Tyler was born. | It snowed.
-? When can Rafael be free? => At night on Christmas. | On Christmas night. | Christmas night. | At night. | At Christmas, at night. | On Christmas at night.
+? When can Rafael be free? => At night on Christmas. | On Christmas night. | Christmas night. | At night. | At Christmas, at night. | On Christmas at night. | {Rafael|He} can be free {at night on Christmas|on Christmas night|on Christmas at night|at night}. | {Rafael|He} can have Christmas at night.
 
 ~read The appointment
 On the first page of my mother's old calendar there is a note: "at 5, on the bridge." No name, no month. In the spring after she died I asked my father. "At five in the morning or in the afternoon?" he said. "Which year?" I didn't know. He laughed and then he stopped. "In 1975," he said, "in October, on a Tuesday, I waited on a bridge at five in the afternoon. She came on Wednesday." He took the calendar and held it near the window. "In the morning," he said. "She came at five in the morning, on Wednesday, in the fog. And I was still there."
@@ -182,13 +182,13 @@ Guest: How long have you been awake?
 Dev: For about nine years. I study economics.
 Guest: Can I sit here for a while?
 Dev: Until seven, if you like. The nights are long, and the chair is free.
-? What are Dev's hours? => From eleven to seven. | Eleven to seven. | From 11 to 7. | 11 to 7.
-? The guest is very tired. Since when has the guest been awake? => Since Sunday. | Sunday.
+? What are Dev's hours? => From eleven to seven. | Eleven to seven. | From 11 to 7. | 11 to 7. | {Dev|He} works from eleven to seven. | {Dev's|His} hours are {from eleven to seven|eleven to seven}. | {He's|Dev is} there from eleven to seven.
+? The guest is very tired. Since when has the guest been awake? => Since Sunday. | Sunday. | {The guest|He|She} has been awake since Sunday. | {The guest|He|She} hasn't slept since Sunday.
 ? What does Dev offer besides tea? :: company | a room | a job
 
 ~read From here to there
 From the age of nine until the age of fourteen, my brother didn't speak. He wasn't sick. He had stopped on a Thursday, and for five years we lived with the sound of his pencil. He wrote everything down. The doctors came for a while, and then they didn't. From October to March the house was so quiet you could hear the snow. I read to him every night until he fell asleep. One evening, in the middle of a story, I got to the end of a chapter. "Don't stop," said a voice I hadn't heard since I was small. It was lower than I remembered. I read until morning.
-? For how long was the brother silent? => For five years. | Five years. | 5 years. | From nine to fourteen.
+? For how long was the brother silent? => For five years. | Five years. | 5 years. | From nine to fourteen. | {The brother|He|His brother|Her brother|The writer's brother} was silent for five years. | {The brother|He|His brother|Her brother} didn't speak for five years. | From the age of nine {to|until} the age of fourteen.
 ? Why was the voice lower? :: He had grown up. | He was sick. | He was angry.
 ? I read to him {until} he fell asleep. (up to that moment)
 
@@ -300,14 +300,14 @@ Jim: Can we be serious while I'm teaching?
 Tyler: Sorry. What do we do while the snow is moving?
 Jim: Keep your mouth closed, Tyler.
 Lucia: That's also good advice for dates.
-? What should you do before going out? => Check the weather.
+? What should you do before going out? => Check the weather. | You should check the weather. | You should check the weather before going out. | Check the weather before going out.
 ? When should you make space to breathe? :: after the slide | before the slide | while eating
 ? Why does everybody laugh at the last line? :: Tyler talks too much. | Lucia is a teacher. | It's bad advice.
 
 ~read While you were out
 "While you were out," said the note, "a man called. He didn't leave his name. He called again during lunch. After the second call I made soup, because he sounded cold." My grandmother wrote everything down. "Before hanging up he asked if you still have the red bicycle. I said I'd ask you while we ate, but you didn't come home before nine." I read it standing in the kitchen. I hadn't had a red bicycle since I was ten. I hadn't talked to my father since I was ten. The soup was on the stove. The phone rang while I was still holding the note, and after three rings, before I could think, my grandmother said, from her chair, with her eyes closed, "He sounds nice."
 ? Who was the man, probably? :: the writer's father | a bicycle seller | a doctor
-? Why did the grandmother make soup? => He sounded cold. | Because he sounded cold. | The man sounded cold.
+? Why did the grandmother make soup? => He sounded cold. | Because he sounded cold. | The man sounded cold. | {Because the|The} man sounded cold. | {The grandmother|His grandmother|Her grandmother|She} made soup because {he|the man} sounded cold.
 ? He called again {during} lunch. (during / while)
 
 ~sound

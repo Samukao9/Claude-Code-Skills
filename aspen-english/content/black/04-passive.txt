@@ -68,13 +68,13 @@ Rafael: Should we say that we're sorry?
 Harriet: "Mistakes were made, and lessons have been learned."
 Rafael: By whom?
 Harriet: You've got a gift. Never use it here.
-? Who left the file at the hot dog stand? => Mr. Whitlock. | Mr. Whitlock did. | Whitlock did. | It was left by Mr. Whitlock. | Whitlock.
+? Who left the file at the hot dog stand? => Mr. Whitlock. | Mr. Whitlock did. | Whitlock did. | It was left by Mr. Whitlock. | Whitlock. | {Mr. Whitlock|Whitlock|He} left it {there|at the hot dog stand}. | It was {Mr. Whitlock|Whitlock}.
 ? What does "some changes were made" mean here? :: There's mustard on page six. | Murray wrote a better one. | The merger was called off.
 ? "The document may {have been seen} by a small number of people." (see)
 
 ~read Survived by
 I write the death notices for our local paper. There's a form, and it's nearly all in the passive, which people find restful. He was born. He was loved. He will be missed. A man came in one Friday about his father. He'd brought everything on a piece of paper, the dates, the regiment, the name of the church, and I typed while he stood there with his hat in his hands. "He is survived by," I read out, and I waited. "Two sons," he said. I typed it. "No," he said. "Three. Put three." I asked him for the names. He gave me his own, and his brother's, and then he stopped, and he looked for a long time at the little wooden sign on my desk, with my name on it, which had been given to me when I was taken on, and which is always spelled wrong. "I was told that it's a Y," he said, "but I wanted to be sure." I'd been brought up by an aunt. Certain questions weren't asked. I looked at the screen, and after a while I corrected the number. "It's an I," I told him.
-? What does "He is survived by two sons" mean? => He's dead and his two sons are alive. | His two sons are still alive. | Two of his sons are alive. | He died and left two sons. | He has two sons who are still alive. | He left two sons.
+? What does "He is survived by two sons" mean? => He's dead and his two sons are alive. | His two sons are still alive. | Two of his sons are alive. | He died and left two sons. | He has two sons who are still alive. | He left two sons. | {It|"He is survived by two sons"} means that {he died and his two sons are alive|he's dead and his two sons are alive|his two sons are still alive|he left two sons|two of his sons are alive|he died and left two sons}. | {It|"He is survived by two sons"} means {he died and his two sons are alive|he's dead and his two sons are alive|his two sons are still alive|he left two sons|two of his sons are alive|he died and left two sons}. | That {he died and has two living sons|he died, and his two sons are still alive|he has two living sons|when he died, he had two sons|he died before his two sons|his two sons are alive}. | {he died and has two living sons|he died, and his two sons are still alive|he has two living sons|when he died, he had two sons|he died before his two sons|his two sons are alive}.
 ? Who's the third son? :: the narrator | the man's brother | a soldier from the regiment
 ? "I'd been {brought} {up} by an aunt." (raise)
 
@@ -201,14 +201,14 @@ Rafael: You go first.
 Whitlock: No, you. I'm too embarrassed.
 Rafael: All right. In my first week somebody asked me if I knew what EBITDA...
 Whitlock: We're moving! Oh, thank heavens. Never mention this again.
-? What is Mr. Whitlock worried about? => The rope. | He's worried about the rope. | The elevator. | His hair. | The rope and his hair.
+? What is Mr. Whitlock worried about? => The rope. | He's worried about the rope. | The elevator. | His hair. | The rope and his hair. | {Mr. Whitlock|He} is worried about {the rope|the elevator|his hair|the rope and his hair|the elevator rope}. | About the {rope|elevator}.
 ? What was Rafael trying to do? :: confess something | sell him some shampoo | stop the elevator
 ? They both had a secret, and both of them got {interrupted}. (interrupt)
 
 ~read The locked chapel
 The chapel on the hill was locked. Everybody in the village knew that. It had been locked in my grandfather's day, because of a storm, or a scandal, or the bats, and the key had been lost, and people had gotten married in the town hall, among the flags, and been buried from the garage. You get used to it. We weren't an unhappy village. On feast days we climbed the hill and sang in front of the door. Last summer my sister's little girl got tired in the middle of the singing. She was four, and she was hot, and she was bored, and she did what you do when you're bored, which is lean on something. I remember the noise it made. I remember that nobody stopped singing at first. It was cool in there, and dusty, and all the candles were in their places. "Who opened it?" the mayor asked, when we'd gotten as far as the steps. We looked at the lock for a long time. There was nothing wrong with the lock. There never had been. It was only closed.
 ? Why had nobody gone into the chapel for so long? :: They all believed that it was locked. | They were afraid of the storm. | The mayor had the key.
-? How did the little girl open the door? => She leaned on it. | By leaning on it. | She leaned against it. | She got bored and leaned on it. | She just leaned on it.
+? How did the little girl open the door? => She leaned on it. | By leaning on it. | She leaned against it. | She got bored and leaned on it. | She just leaned on it. | {The little girl|The girl|She} {leaned on it|leaned on the door|leaned against it|leaned against the door|opened it by leaning on it}. | By leaning {against it|on the door|against the door}.
 ? The girl was {bored}, but the discovery wasn't {boring}. (bore)
 
 ~sound

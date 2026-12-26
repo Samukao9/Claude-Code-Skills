@@ -62,13 +62,13 @@ Rafael: My English was still asleep.
 Maya: So yesterday a man bought a pie, and today I've lost a mountain.
 Lucia: She also said he was leaving town.
 Maya: Leaving town? He has to sign by midnight!
-? What did Mr. Lindgren really buy? => A pie. | He bought a pie.
+? What did Mr. Lindgren really buy? => A pie. | He bought a pie. | Mr. Lindgren really bought a pie. | Mr. Lindgren bought a pie.
 ? Why did the story change? :: Rafael heard "pen" instead of "pie". | The baker lied. | Maya made it up.
 ? Mr. Lindgren said he {was} leaving town. (is, one step back)
 
 ~read What the baker's cousin said
 She said it over the bread, quietly, the way you'd say it in a church. By eight the mailman had said it to a dog. At nine a man who sold tires told his wife that the whole valley had been bought by people from the moon, or from Maine; he said the line was bad. At ten the school heard that school was closed. My grandmother, who was deaf, told us that a very important pig was arriving by train, and we went, and stood on the platform in our good shoes, forty of us, and the mayor. He said he'd known for weeks. The train came in. An old man got off with a cardboard suitcase. He looked at us, at the mayor, at the flowers. "Somebody told me nobody would remember," he said. It was very quiet. "Welcome home," said my grandmother, who hadn't heard a word.
-? What did the grandmother think was arriving? => A pig. | An important pig. | A very important pig.
+? What did the grandmother think was arriving? => A pig. | An important pig. | A very important pig. | {The grandmother|She|Her grandmother|His grandmother} thought {that a pig|a pig|a very important pig|an important pig} was arriving. | {The grandmother|She} thought it was a pig.
 ? Why is the ending happy? :: The wrong rumor gave a lonely man a welcome. | The pig arrived safely. | The mayor knew the truth.
 ? The mayor said he {had known|'d known} for weeks. (know, one step back)
 
@@ -183,13 +183,13 @@ Reporter: She didn't say.
 Maya: There's soup. Mrs. Novak asked me to tell everyone.
 Reporter: Can I quote her?
 Maya: She'll order you to.
-? What did Mr. Lindgren ask Maya to do? => Feed his fish. | To feed his fish. | He asked her to feed his fish.
-? What did the editor warn the reporter not to have? => Opinions. | Any opinions.
+? What did Mr. Lindgren ask Maya to do? => Feed his fish. | To feed his fish. | He asked her to feed his fish. | Mr. Lindgren asked {her|Maya} to feed his fish.
+? What did the editor warn the reporter not to have? => Opinions. | Any opinions. | {The editor|He|She} warned {him|her|the reporter} not to have {opinions|any opinions|any}.
 ? "Don't worry," he said. He told her... :: not to worry | to don't worry | that not worry
 
 ~read Instructions from my mother
 My mother told me never to trust a man with clean boots. She told me to count my change, to salt the water, to look up. She asked me to look after my brother, and she asked him to look after me, and she told neither of us. When I left, she stood at the gate and warned me not to sit near the driver, not to sit at the back and not to sit next to anyone who said he was a poet. "What did she say?" asked the poet. I'd fallen asleep on him. "She told me not to talk to you," I said. He asked me to give her his regards. He had terrible boots. Years later, when she was very ill, I told her that. She asked me to come closer. She'd forgotten the names of the months by then, but she remembered the bus. "I told you to look up," she said, "and you were looking at boots."
-? Who did the writer sit next to? => A poet. | The poet. | A poet with terrible boots.
+? Who did the writer sit next to? => A poet. | The poet. | A poet with terrible boots. | {The writer|He|She} sat next to {a poet|the poet|a poet with terrible boots}.
 ? What does the mother mean at the end? :: Pay attention to bigger things than rules. | The boots were clean. | The bus was late.
 ? She told me {not to sit} near the driver. (not / sit)
 
@@ -307,14 +307,14 @@ Anchor: Who gave you this idea?
 Eleanor: Nobody gave it to me. Who gave you yours?
 Anchor: Who... who are you waving to?
 Eleanor: My sister. Isn't this live?
-? How many people are watching? => Four million. | About four million. | 4 million.
-? Who is Eleanor waving to? => Her sister. | To her sister.
+? How many people are watching? => Four million. | About four million. | 4 million. | {Four|About four} million people are watching. | Four million people.
+? Who is Eleanor waving to? => Her sister. | To her sister. | Eleanor is waving to her sister. | She's waving to her sister.
 ? "Who gave you this idea?" Why is there no "did"? :: Who is the subject. | It's a mistake. | It's about the future.
 
 ~read Questions my daughter asked on the train
 Who drives when he's asleep? What does the river do at night? Who told the cows? How long has that man been old? Doesn't he mind? What's under the under? If the train is going fast, why am I sitting still? Who did you belong to before me? Where do tunnels go when we're not in them? I answered the first three. The man, who'd been old since Milwaukee, leaned over. "What do you do," he asked her, "when you don't know?" She thought about it. "I ask," she said. "And who answers?" "She does." She pointed at me with her sandwich. "And who does she ask?" There was a field with one white horse in it, and it went by. My daughter turned around and looked at me, for the first time, as if I might have come from somewhere. "Who do you ask?" she said.
 ? What does the daughter suddenly understand? :: Her own parent doesn't know everything. | The train is late. | The man is her grandfather.
-? Who asked "And who answers?" => The old man. | The man. | The man on the train.
+? Who asked "And who answers?" => The old man. | The man. | The man on the train. | {The old man|The man|The man on the train} {did|asked it|asked that}. | An old man on the train.
 ? Who {told} the cows? (tell)
 
 ~sound
@@ -428,13 +428,13 @@ Maya: A folding chair? Do you remember what he was wearing?
 Mrs. Olsen: Boots. Big ones. And he wanted to know if the ice was still thick.
 Maya: The ice. Mrs. Olsen, do you know which lake?
 Mrs. Olsen: There are fifteen thousand of them. Ask the fish.
-? What did Mr. Lindgren take with him? => A folding chair and a pie. | A chair and a pie.
+? What did Mr. Lindgren take with him? => A folding chair and a pie. | A chair and a pie. | {Mr. Lindgren|He} took {a folding chair and a pie|a chair and a pie} {with him|with him to the lake}. | {Mr. Lindgren|He} took a folding chair and a pie. | A pie and a folding chair.
 ? Where is he, probably? :: fishing on a frozen lake | at the airport | at the bank
 ? She asked him how long {he'd be|he would be} gone. (two words)
 
 ~read The night clerk
 People ask me where the ice machine is. They ask what time breakfast ends and whether the pool is warm, and I tell them, and they go on standing there. Nobody comes down at three in the morning because of ice. A woman once asked me if I knew how to fold a map. A man wanted to know which room he was in; it was written on his key. "I wonder if it's snowing in Duluth," he said. I said I didn't know whether it was. We listened to the machine make its ice. I've worked here nineteen years, and I've learned what the question is. It's never the one with the question mark. So I ask if they take sugar. I ask how far they've come. "How do you know what to say to them?" my wife asks me, at seven, when I get in and she's getting up, and we have eleven minutes. I tell her I don't know. I ask her if she slept.
-? What do the guests really want at three in the morning? => Company. | To talk. | Someone to talk to. | They want to talk. | They want company.
+? What do the guests really want at three in the morning? => Company. | To talk. | Someone to talk to. | They want to talk. | They want company. | {The guests|They|At three in the morning, they} really want {company|to talk|someone to talk to}. | The guests want {company|to talk|someone to talk to}. | Somebody to talk to.
 ? What happens between the clerk and his wife? :: He asks her the same kind of question. | They argue about the hotel. | She works at the hotel, too.
 ? I wonder {if|whether} it's snowing in Duluth.
 
@@ -549,13 +549,13 @@ Lucia: It's very flat.
 Rafael: So is Wisconsin.
 Lucia: That man is sitting on a chair next to a hole.
 Rafael: Oh. Then I'm afraid so.
-? Where are they driving? => On the lake. | On the ice. | On a frozen lake. | On the frozen lake.
+? Where are they driving? => On the lake. | On the ice. | On a frozen lake. | On the frozen lake. | They're driving on {the ice|the lake|a frozen lake|the frozen lake}. | On a lake.
 ? What do they agree about? :: being hungry and tired | the map | the music
 ? "I didn't sleep." "Neither {did} I."
 
 ~read The agreeing club
 We meet on Tuesdays, and we agree. "It's cold," says Harold, and we all say, "It is." "I never liked Paris." "Neither did I." None of us has been there. It isn't a joke; it's in the rules. You have to go home and disagree with your wives, your sons and the radio, and for one hour a week you can put it down, like a bag. "I think I'm getting old." "So do I." "So am I." There were twelve of us. "He was a good man." "He was." Last week a woman came. She sat down and took off her gloves. "I think this is the stupidest thing I've ever heard," she said. We looked at Harold. Harold looked at the rules. It took a long time. "So do I," said Harold, and somebody laughed, and it went around the table and came back. She's coming again on Tuesday. She says she isn't. I hope so.
-? What is the rule of the club? => They have to agree. | Members must agree. | You must agree with everyone. | Everybody has to agree.
+? What is the rule of the club? => They have to agree. | Members must agree. | You must agree with everyone. | Everybody has to agree. | {The rule|The rule of the club} is that {they|you|members} {have to|must} agree. | {The rule|The rule of the club} is that everybody {has to|must} agree. | {The members|You} {have to|must} agree. | Everyone has to agree. | They can't disagree. | {To|You have to} agree {with everything|with each other|with everyone}.
 ? Why is Harold's answer clever? :: He follows the rule and still tells the truth. | He makes her leave. | He changes the rules.
 ? "I never liked Paris." "Neither {did} I."
 
@@ -676,13 +676,13 @@ Lucia: You're going to sign for us, aren't you? Tonight?
 Lindgren: That noise wasn't your stomach, was it, young man?
 Rafael: No, sir. It was yours, wasn't it?
 Lindgren: Then we'd better walk very slowly to the trees, hadn't we?
-? What day is it? => The thirty-first. | March 31. | Tuesday. | Tuesday, March 31. | The thirty-first of March. | March thirty-first.
-? What was the noise? => The ice. | The ice was cracking. | The ice breaking. | It was the ice.
+? What day is it? => The thirty-first. | March 31. | Tuesday. | Tuesday, March 31. | The thirty-first of March. | March thirty-first. | It's {Tuesday|the thirty-first|March thirty-first|March 31|Tuesday, March 31|the thirty-first of March}. | March 31st.
+? What was the noise? => The ice. | The ice was cracking. | The ice breaking. | It was the ice. | {It was the ice cracking|The noise was the ice|It was the ice breaking}. | {The ice was|It was the sound of the ice} breaking.
 ? "You didn't drive onto the ice, did you?" Mr. Lindgren is... :: worried | happy | bored
 
 ~read Isn't it
 They'd been married so long that most of it had worn away, and what was left was the end of the sentences. "Isn't it," he'd say, at the window. "It is," she'd say. "Didn't they?" "They did." We found it funny, my sister and I. We used to do it in the car. "Wouldn't you?" "I would!" When she died, he went on for a while. "Hasn't it," he'd say to the garden, and he'd leave the space, exactly as long as she would have needed. You could have put your hand in it. I didn't know what to do. One evening the light was doing something to the wall across the street, making it look as if it were made of honey, and he put his cup down. "Doesn't it," he said. My sister was washing the dishes. She didn't turn around. "It does," she said, in my mother's voice, and he picked up his cup again, and he drank.
-? What does "the space" mean? => The silence for his wife's answer. | The time she needed to answer. | The pause for her answer. | The pause where his wife would answer. | A pause for his wife's answer.
+? What does "the space" mean? => The silence for his wife's answer. | The time she needed to answer. | The pause for her answer. | The pause where his wife would answer. | A pause for his wife's answer. | {It's|It was|"The space" means|It means} {the pause|the silence|the time} {for her answer|she needed to answer|for his wife's answer}. | {It's|It was} the silence where his wife would have answered. | The {silence|pause} where his wife would have answered.
 ? What does the sister do for her father? :: She gives the answer their mother would give. | She washes his cup. | She tells him to stop.
 ? "Didn't they?" "They {did}."
 

@@ -59,14 +59,14 @@ Mrs. Novak: I'm playing cards with the banker's mother on Friday.
 Lucia: How does that help?
 Mrs. Novak: She cheats. I'm losing on purpose.
 Lucia: And on Saturday we're all meeting here. The meeting starts at six, and it ends when we have a plan.
-? When does Dev's bus leave? => At noon. | Noon. | At twelve.
-? Who is Grace having dinner with? => The mayor. | With the mayor. | She's having dinner with the mayor.
+? When does Dev's bus leave? => At noon. | Noon. | At twelve. | {Dev's|His|The} bus leaves at {noon|twelve}.
+? Who is Grace having dinner with? => The mayor. | With the mayor. | She's having dinner with the mayor. | Grace is having dinner with the mayor.
 ? Why does Mrs. Novak plan to lose at cards? :: to make a useful friend | because she plays badly | because she's tired
 
 ~read Departures
 My flight leaves at nine, but I'm not getting on it. My sister doesn't know yet; she's picking me up at the other end, with my nephew and a sign. My new job starts on Monday. My apartment ends on Friday. I've arranged my whole life the way you arrange flowers, and I'm sitting here at gate 14 with a coffee, listening to a man at the next table explain to his son how airplanes stay up. "They don't," says the boy. "They come down every time." The board changes. My flight is now leaving at ten. What are you doing tonight? I imagine someone asking. I'm having dinner with a person I haven't met. I'm learning to swim. The boy is looking at me. "Is yours broken?" he asks. "No," I say. "It leaves in an hour." "So what are you doing?" he says.
 ? What does the writer have to decide? :: whether to take the flight | where to eat | what to say to the boy
-? When does the new job start? => On Monday. | Monday.
+? When does the new job start? => On Monday. | Monday. | {The new job|It|The job} starts on Monday.
 ? My flight {leaves} at nine. (leave, timetable)
 
 ~sound
@@ -178,13 +178,13 @@ Tyler: Then I'm going to need a shorter speech.
 Maya: How short?
 Tyler: "Friends. Run."
 ? What is Tyler going to talk about? :: feelings | numbers | the generator
-? What was Tyler going to do in his speech? => Cry a little. | He was going to cry a little. | Cry.
-? Why does Tyler's speech get shorter? => The snow is going to come through the roof. | The roof is going to fall. | The snow is going to come through the ceiling.
+? What was Tyler going to do in his speech? => Cry a little. | He was going to cry a little. | Cry. | {In his speech, Tyler|Tyler} was going to cry a little. | He was going to cry a little in his speech.
+? Why does Tyler's speech get shorter? => The snow is going to come through the roof. | The roof is going to fall. | The snow is going to come through the ceiling. | {Because the|The} snow is going to come through the {roof|ceiling}. | {Because the|The} roof is going to {fall|collapse|break}. | {Tyler's|His} speech gets shorter because the snow is going to come through the roof.
 
 ~read I was going to
 I was going to write to you in April. I was going to tell you about the house, the one with the blue door, and that I'd planted your beans and that nothing had come up but one furious radish. Then it was May. I was going to call. I had the phone in my hand, and I was going to say something light, about radishes. In June I bought a ticket, because I was going to stand on your street and see what happened. It rained. In August somebody said your name in a store, and I was going to turn around. It's September now. I'm sitting on the step. The beans came up, by the way: they'd been waiting for the heat. They're climbing everything, the fence, the chair, me. I'm not going to write to you. I'm going to put on my shoes.
 ? What does the last sentence suggest? :: This time the writer will act. | The writer is cold. | The writer is going to bed.
-? What came up first in the garden? => A radish. | One radish. | One furious radish. | The radish.
+? What came up first in the garden? => A radish. | One radish. | One furious radish. | The radish. | {A radish|One radish|The radish|A furious radish} came up {first|first in the garden}.
 ? I {was going to} call, but I didn't. (intention that failed)
 
 ~sound
@@ -302,14 +302,14 @@ Mrs. Novak: I'll make coffee on the gas stove.
 Rafael: And I'll sing until the light comes back.
 Everyone: No!
 Rafael: Then I'll listen. For once.
-? What won't start? => The generator. | The generator won't start.
-? What does Mrs. Novak offer to do? => Make coffee. | She offers to make coffee. | Make coffee on the gas stove. | To make coffee.
+? What won't start? => The generator. | The generator won't start. | The generator won't.
+? What does Mrs. Novak offer to do? => Make coffee. | She offers to make coffee. | Make coffee on the gas stove. | To make coffee. | Mrs. Novak offers to make coffee. | {Mrs. Novak|She} offers to make coffee on the {gas stove|stove}.
 ? "I'll listen. For once." means Rafael... :: usually talks too much | is deaf | is leaving
 
 ~read The door that won't close
 There's a door in this house that won't close. We've tried everything. My husband planed the wood; my mother-in-law spoke to it; the carpenter pushed it with his shoulder and said, "It'll close when it wants to." "I'll do it," said my son, who was four, and he said, "Please." It won't close in summer because of the heat, and it won't close in winter because of the cold. "I'll replace it," my husband says every Easter. He won't. It was his father's room. At night a line of light comes through, the width of a hand, and from my bed I can see the end of another bed and the yellow blanket. "Will you leave it like that?" my son asks when I turn off the lamp. "I will," I say. He's nineteen. He's home for a week.
 ? Why won't the husband replace the door? :: It belonged to his father's room. | It's too expensive. | He is lazy.
-? Who said "Please" to the door? => The son. | Her son. | The writer's son. | The boy.
+? Who said "Please" to the door? => The son. | Her son. | The writer's son. | The boy. | {The son|Her son|The writer's son|His son|The boy} {said "please" to the door|said "please" to it|said it|did}.
 ? The door {won't} close. (it refuses)
 
 ~sound
@@ -424,14 +424,14 @@ Walt: I don't make predictions. I just wait, and then I say I knew.
 Eleanor: And mine: "I'll ski on my ninetieth birthday, and somebody in this room will buy me a beer."
 Rafael: I hope it's me.
 Eleanor: I expect it'll be you.
-? How much money does Dev think they'll raise? => Two million. | Two million dollars. | 2 million.
+? How much money does Dev think they'll raise? => Two million. | Two million dollars. | 2 million. | {Dev|He} thinks they'll raise two million {dollars|dollars in shares}. | {Dev|He} thinks {they will raise|that they'll raise} two million.
 ? What does Walt do instead of predicting? :: He waits and then says he knew it. | He writes two. | He cries.
-? What will Eleanor do on her ninetieth birthday? => Ski. | She'll ski. | She will ski. | Go skiing.
+? What will Eleanor do on her ninetieth birthday? => Ski. | She'll ski. | She will ski. | Go skiing. | {Eleanor|She} will {ski|ski on her ninetieth birthday|go skiing}.
 
 ~read The fortune teller's day off
 On my day off I don't look at hands. It isn't easy: a waiter gives you a menu, and there it is, his whole August. "You'll have the fish," I think, but I say nothing. People believe I see the future. I don't. I see what they hope and what they're afraid of, and I choose a sentence that will fit in between. "You'll travel." Everybody will. "Someone will come back." Someone always does. A man asked me once, "Will she forgive me?" He had flour on his sleeve. "Not on Tuesday," I said. I don't know why I said it. He laughed for the first time, and he paid, and I doubt I'll ever know. Today is Tuesday. I'm sitting in a bakery, and behind the counter a woman is looking at the door, at the clock, at the door. She'll wait until five, I think. She'll probably wait until six.
 ? How does the fortune teller really work? :: She reads people's hopes and fears. | She sees the future. | She reads the newspaper.
-? Who might the woman behind the counter be? => The man's wife. | The woman who has to forgive him. | The wife of the man with flour on his sleeve. | The man's girlfriend. | His wife.
+? Who might the woman behind the counter be? => The man's wife. | The woman who has to forgive him. | The wife of the man with flour on his sleeve. | The man's girlfriend. | His wife. | {She|The woman|The woman behind the counter} {might|may|could} be {his|the man's} {wife|girlfriend}. | {She|The woman} {might|could} be the woman who has to forgive him.
 ? I {doubt} I'll ever know. (I don't think so, one word)
 
 ~sound
@@ -543,14 +543,14 @@ Grace: Then we're going to need better jokes. We've thought of that. Summer trai
 Councilman: I'm going to vote no.
 Mrs. Novak: Your mother is going to be very interested to hear that.
 Councilman: I'll... I'll think about it.
-? How much will each share cost? => Two hundred dollars. | $200. | 200 dollars.
+? How much will each share cost? => Two hundred dollars. | $200. | 200 dollars. | {Each share|They|It|Each one} will cost two hundred dollars.
 ? Why does the councilman change from "I'm going to" to "I'll"? :: He's making a new decision on the spot. | He forgot his plan. | It's more formal.
-? Who offers to buy ten shares? => Eleanor.
+? Who offers to buy ten shares? => Eleanor. | Eleanor {offers|does}. | Eleanor offers to buy {ten shares|ten|ten of them}.
 
 ~read Two kinds of tomorrow
 My father had two futures. One began with "I'm going to". I'm going to fix the gate, I'm going to call your uncle, I'm going to stop smoking. That one was a room full of boxes. The other began with "I'll", and it came out fast, without passing through his head. "The dog's in the river!" "I'll get him." "She can't pay the rent." "I'll talk to them." The gate is still broken. My uncle died without a call. But one night the woman upstairs knocked, with a suitcase and a cut on her mouth, and there was a car outside with its engine running. "He's going to come up," she said. My father was in his socks. He had a spoon in his hand. "I'll go down," he said. I've been going to write about him for years.
 ? What was better about the "I'll" future? :: He acted at once when people needed him. | It was better planned. | It was about money.
-? What had happened to the woman upstairs? => A man had hurt her. | Someone had hit her. | Her husband had hit her. | Someone had hurt her. | A man had hit her.
+? What had happened to the woman upstairs? => A man had hurt her. | Someone had hit her. | Her husband had hit her. | Someone had hurt her. | A man had hit her. | {A man|Her husband|Someone|Somebody} had {hit|hurt|beaten} {her|the woman upstairs}. | {She|The woman upstairs} had been {hit|hurt|beaten}.
 ? "The dog's in the river!" "I {'ll get|will get} him." (get, decided now)
 
 ~sound
@@ -659,14 +659,14 @@ Jim: Will it be moving?
 Tyler: Will it, Jim?
 Jim: I'll have fixed it by then.
 Mrs. Novak: You'll all have eaten something, and that's the only thing I'm sure of.
-? What will Dev be doing at midnight? => Counting. | He'll be counting. | He will be counting.
-? What will Jim have done by then? => Fixed the lift. | He'll have fixed the lift. | He will have fixed the lift.
+? What will Dev be doing at midnight? => Counting. | He'll be counting. | He will be counting. | {Dev|At midnight, he|At midnight, Dev} will be counting.
+? What will Jim have done by then? => Fixed the lift. | He'll have fixed the lift. | He will have fixed the lift. | {Jim|By then, Jim|By then, he} will have fixed the lift.
 ? Why does Grace want a suitcase? :: It's more dramatic. | It's safer. | The bank asked for it.
 
 ~read By the time you read this
 By the time you read this, I'll have been gone for a while, and you'll have found the good scissors. You'll be sitting on the kitchen floor, I think, because the chairs will have been given to your cousin. It'll be raining. It always rains on the days when we open drawers. Don't look for a secret; you'll be disappointed. I'll have paid the gas. The neighbor's cat will be waiting at the back door at six, and she'll be pretending that it's the first time. In May the yellow roses will have climbed over the wall, and somebody will be cutting them at night, and I'd like you to let them. I've known who it is for eleven years. That's all. By now you'll be crying a little, and laughing at the part about the scissors. Check the freezer. I will have made soup.
 ? Who is writing, and when is the letter read? :: someone who has died, to family after the death | a tourist on vacation | a neighbor after a robbery
-? What will the neighbor's cat be doing at six? => Waiting at the back door. | Waiting. | She'll be waiting at the back door. | It will be waiting at the back door.
+? What will the neighbor's cat be doing at six? => Waiting at the back door. | Waiting. | She'll be waiting at the back door. | It will be waiting at the back door. | {The neighbor's cat|The cat|She|He|It} will be waiting {at the back door|at the back door at six}. | {The neighbor's cat|The cat|She|He|It} will be waiting.
 ? By May the roses {will have climbed|'ll have climbed} over the wall. (climb)
 
 ~sound
@@ -783,13 +783,13 @@ Clerk: You can't come in until you've filled out a form.
 Dev: Do you have the form?
 Clerk: I'll look for it after I've eaten my sandwich.
 Lucia: Dev, breathe. We'll laugh about this when we're old.
-? What can they do as soon as the paper is stamped? => Start selling. | Sell the shares. | They can start selling. | Start selling the shares.
-? When is the woman leaving? => At three. | At three o'clock. | She's leaving at three.
+? What can they do as soon as the paper is stamped? => Start selling. | Sell the shares. | They can start selling. | Start selling the shares. | They can {start selling|start selling shares|sell the shares} as soon as {the paper is stamped|it's stamped}. | They can {sell the shares|start selling shares|start selling the shares}. | Start selling shares.
+? When is the woman leaving? => At three. | At three o'clock. | She's leaving at three. | The woman is leaving at three.
 ? What is the joke in this scene? :: Everything depends on something else first. | The clerk is deaf. | The plants are dead.
 
 ~read When the war is over
 "When the war is over," they used to say, "we'll paint the kitchen." When it's over we'll have meat, we'll open the good room, we'll get you a real doll. I was five, and I thought that "over" was a place, like the station. "When we've arrived," I told my doll, who was a sock, "you'll get eyes." My mother wrote to my father every Sunday. She wouldn't mail the letter until I'd drawn something in the corner. After he's read it, she said, he'll know how tall you are. Then one day the bells rang, and people ran into the street, and she sat down at the table and didn't move. "Is it over?" I asked. "It's over," she said. We waited. We waited until the bells had stopped, and until it was dark. In the morning she went out, and she came back with a brush.
-? What did the child think "over" was? => A place. | A place like the station. | A place, like the station.
+? What did the child think "over" was? => A place. | A place like the station. | A place, like the station. | {The child|He|She} thought {"over"|it} was {a place|a place like the station}. | {The child|He|She} thought that {"over"|it} was a place.
 ? What does the mother do on the first morning of peace? :: She gets ready to paint the kitchen. | She goes to the station. | She writes a letter.
 ? When it {is|'s} over, we'll paint the kitchen. (be)
 

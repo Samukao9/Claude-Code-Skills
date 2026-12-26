@@ -60,13 +60,13 @@ Maya: He's stopping. He's looking at the sign. He's taking a picture of it.
 Rafael: Something is changing here, and I'm not liking it.
 Maya: "I don't like it." Welcome back, Rafael.
 ? What is the man doing before he looks at the sign? :: measuring, writing and counting | buying a ticket | talking to Tyler
-? What does Maya correct at the end? => He said "I'm not liking it." | "I'm not liking it". | Rafael said "I'm not liking it." | I'm not liking it.
+? What does Maya correct at the end? => He said "I'm not liking it." | "I'm not liking it". | Rafael said "I'm not liking it." | I'm not liking it. | {Maya|She} corrects {"I'm not liking it"|Rafael's sentence|his sentence|his English}.
 ? Why does everybody pretend to work? :: They're afraid of the stranger. | They're bored. | It's cold.
 
 ~read The street is learning my name
 I'm living in a room above a shoe store. It's temporary; I say so every time I water the plant. The neighborhood is changing. The bakery is becoming a bank, the bank is becoming a gym, and the old man who sells newspapers is selling fewer every day, but he's getting better at whistling. My mother calls on Sundays. "Are you eating?" she asks. "I'm eating," I say, eating. "Are you coming home?" I look out the window. Two men are carrying a mirror across the street, and for a second it's carrying the whole sky. This morning the baker, who is learning my name, wrote something on my bag that is almost right. "I'm thinking about it," I tell my mother. The plant is doing something strange. It's growing.
 ? What does the plant tell us? :: The writer is starting to belong there. | The room is dark. | The writer forgets to water it.
-? Is the writer planning to stay in the room forever? => No. | No, it's temporary. | No, it is temporary. | Not really.
+? Is the writer planning to stay in the room forever? => No. | No, it's temporary. | No, it is temporary. | Not really. | No, {the writer isn't|he isn't|she isn't|he's not|she's not}. | {No, the writer|No, he|No, she} isn't planning to stay {in the room forever|there forever|forever}. | No, {the room is|it's only} temporary.
 ? The neighborhood {is changing|'s changing}. (change)
 
 ~sound
@@ -178,15 +178,15 @@ New guy: Do you work here, sir?
 Walt: Nope. I don't work, I don't ski, and I don't pay for coffee.
 Lucia: So what do you do?
 Walt: I remember things. It's harder than it looks. I suggest you start early.
-? What does the red button do? => Nothing. | It doesn't do anything.
-? How often does Lift Two break down? => Every Tuesday. | Once a week. | It breaks down every Tuesday.
+? What does the red button do? => Nothing. | It doesn't do anything. | {The red button|It} {does nothing|doesn't do anything}.
+? How often does Lift Two break down? => Every Tuesday. | Once a week. | It breaks down every Tuesday. | {Lift Two|It} breaks down {every Tuesday|once a week|on Tuesdays}.
 ? What is Walt's "job"? :: He keeps the memory of the place. | He fixes the lift. | He sells coffee.
 
 ~read How a lighthouse works
 A lighthouse doesn't look for ships. It doesn't care whether anyone is out there. It turns, and it says the same thing to everybody: here is the rock. My aunt runs one, on an island that the tourist map leaves out. She gets up at four. She cleans the glass, writes three lines in a book and drinks her coffee standing. "Do you ever get bored?" people ask when the boat brings them, twice a month. "I don't know," she says. "How often do you get bored?" They laugh, and then they think about it on the way back. The light works by itself now; a computer in the city turns it on. She knows that. She cleans the glass anyway. "It shines better," she says, "when somebody means it."
-? Is the aunt's work necessary for the light to work? => No. | No, a computer turns it on. | No, it isn't. | Not really.
+? Is the aunt's work necessary for the light to work? => No. | No, a computer turns it on. | No, it isn't. | Not really. | No, {her work isn't|it's not|the aunt's work isn't} necessary. | No, {the light works|the light turns on|it turns on|it works} {by itself|on its own|without her}.
 ? Why does she continue? :: She believes care makes a difference. | She needs the money. | Nobody told her about the computer.
-? How often does the boat come? => Twice a month. | It comes twice a month.
+? How often does the boat come? => Twice a month. | It comes twice a month. | The boat comes twice a month. | Two times a month.
 
 ~sound
 use: s-endings, weak-forms
@@ -299,13 +299,13 @@ Jim: This one does when it's worried. That man in the suit is standing on the pl
 Rafael: He's always writing something.
 Jim: And he never says hello. People who measure usually want to buy.
 ? What is the difference between "doesn't work" and "isn't working" for Jim? :: always broken and broken now | old and new | big and small
-? What does Jim think the man wants? => To buy the place. | He wants to buy the hill. | To buy the hill. | To buy it. | He wants to buy it. | To buy the ski area.
+? What does Jim think the man wants? => To buy the place. | He wants to buy the hill. | To buy the hill. | To buy it. | He wants to buy it. | To buy the ski area. | Jim thinks {he|the man} wants to buy {the place|the hill|the ski area|it}. | {He|Jim} thinks {he|the man|that the man} wants to buy {the place|the hill|it}.
 ? Which sentence is a complaint? :: You're always correcting my English. | It usually hums. | Pass me the wrench.
 
 ~read The man who is always leaving
 My neighbor is always leaving. He doesn't leave, but he's always doing it: he puts on his coat, he picks up the suitcase, he says goodbye to the fish. We hear the door. It opens, and it stays open, and the cold comes up the stairs. Then he remembers something. He goes back. He takes off the coat. "This time I'm really going," he tells me on Mondays. I usually wish him a good trip. I work at home, I drink too much tea, I water the plants on every floor. Today it's quiet. No coat, no suitcase. I'm standing at his door. The fish is swimming in a clean bowl, and there's a note on the glass: "She eats twice a day. You're always home."
 ? What probably happened? :: The neighbor finally left. | The neighbor is asleep. | The fish died.
-? What does the note ask the writer to do? => To feed the fish. | Feed the fish. | To take care of the fish. | Feed the fish twice a day. | Take care of the fish.
+? What does the note ask the writer to do? => To feed the fish. | Feed the fish. | To take care of the fish. | Feed the fish twice a day. | Take care of the fish. | {The note|It} asks {the writer|him|her} to feed the {fish|fish twice a day}. | {The note|It} asks {the writer|him|her} to take care of the fish.
 ? He's always {leaving}, but he never leaves. (leave)
 
 ~sound
@@ -420,13 +420,13 @@ Lucia: What does he want?
 Mrs. Novak: He wants a quiet room and no onions.
 Dev: I mean here. In this town.
 Mrs. Novak: He's being very polite about it. When a man is being that polite, I count the spoons.
-? Why does the soup taste different? => There are no onions. | There are no onions in it. | It has no onions. | She didn't use onions.
+? Why does the soup taste different? => There are no onions. | There are no onions in it. | It has no onions. | She didn't use onions. | {Because there|There} are no onions in {it|the soup}. | Because {there are no onions|it has no onions}. | {The soup|It} tastes different because {there are no onions in it|it has no onions}. | {The soup|It} doesn't have {any onions|onions}.
 ? What does Mrs. Novak think of Mr. Shaw? :: She doesn't completely trust him. | She loves him. | She thinks he's poor.
 ? "He's being very polite" means he... :: is behaving that way now | is always polite | is not polite
 
 ~read What the dog knows
 The dog knows something. He isn't barking; he's sitting by the piano, and he has the face he has when I'm packing. "What are you thinking about?" I ask. I don't know why we ask animals the questions we don't ask people. My husband is reading in the next room. He's being quiet in the careful way of someone who isn't reading. I have a letter in my pocket. It smells of another city, and I think, I believe, I'm almost sure it's good news. It depends on who's reading it. "I'm having coffee," I say to the wall. "Do you want some?" "I'd love some," says the wall. The dog looks at the door, then at me, then at my pocket. He doesn't understand a word. He understands everything.
-? What does the writer have in her pocket? => A letter. | A letter from another city.
+? What does the writer have in her pocket? => A letter. | A letter from another city. | {The writer|She} has a letter {in her pocket|from another city|from another city in her pocket}. | She has a letter.
 ? Why is the husband "being quiet"? :: He suspects something. | He's asleep. | He's enjoying his book.
 ? The letter probably offers... :: a new life somewhere else | a discount | a recipe
 
@@ -542,13 +542,13 @@ Rafael: So you lost the bet.
 Walt: I came back every winter to win it. She came with me. She brought a book.
 Lucia: And when she died?
 Walt: I kept the bench.
-? What did Walt tell his wife in 1987? => That he knew how to ski. | He told her he knew how to ski. | He said he knew how to ski. | He knew how to ski.
+? What did Walt tell his wife in 1987? => That he knew how to ski. | He told her he knew how to ski. | He said he knew how to ski. | He knew how to ski. | {Walt|He} told {his wife|Joan|her} that he {knew how to|could} ski. | {Walt|He} told {his wife|Joan} he knew how to ski.
 ? Did he ever win the bet? :: No, but he kept coming back. | Yes, the next year. | Yes, but he didn't tell her.
 ? Why is Walt really there every winter? :: The bench reminds him of his wife. | He likes free coffee. | He works there.
 
 ~read The bridge that wasn't
 In 1921 the people of our town built half a bridge. They began on this side, with a band and a speech, and the people on the other side promised to begin on theirs. They didn't. Nobody remembers what the argument was about. For ninety years half a bridge stood in the river, and we did everything on it: we fished, we proposed, we threw our school books off the end. My grandfather learned to dance there, because there was only one direction in which you could fall. In 2011 the two towns finally met, shook hands and finished it in eight months. There was another band. On the first day everybody walked across and looked around. Then we all came home. It was a perfectly good bridge. We never knew what to do with it.
-? How long did the half bridge stand? => For ninety years. | Ninety years. | 90 years.
+? How long did the half bridge stand? => For ninety years. | Ninety years. | 90 years. | {The half bridge|It|The bridge} stood for ninety years.
 ? What did people lose when the bridge was finished? :: a place that belonged to them | a lot of money | the river
 ? They {threw} their school books off the end. (throw)
 
@@ -663,13 +663,13 @@ Maya: Nobody is ever not doing anything.
 Tyler: Fine. I was making a sandwich in the office while somebody was opening the safe.
 Everyone: What?
 Tyler: He said, "Good evening." I said, "Good evening." He seemed to know what he was doing.
-? What was Tyler doing at eleven? => Making a sandwich. | He was making a sandwich. | He was making a sandwich in the office.
+? What was Tyler doing at eleven? => Making a sandwich. | He was making a sandwich. | He was making a sandwich in the office. | {Tyler was making|At eleven, he was making|At eleven, Tyler was making} a sandwich. | Tyler was making a sandwich in the office.
 ? Why didn't Tyler stop the man? :: He looked like he belonged there. | He was asleep. | He was afraid of him.
-? What did Rafael see on his way home? => A light in the office. | He saw a light in the office. | A light.
+? What did Rafael see on his way home? => A light in the office. | He saw a light in the office. | A light. | {Rafael|He} saw a light in the {office|office on his way home}.
 
 ~read What the city was doing
 On the night my daughter was born, the city was doing other things. A taxi driver was learning Portuguese from a tape. Two men on the ninth floor were moving a piano and a marriage. Somebody was frying onions. It was snowing in the way it snows when it isn't sure. I was running, because the car didn't start, and while I was running I was laughing, and a woman who was waiting for a bus laughed, too, without knowing why. When I got to the hospital, they were washing the floor. "Slow down," a nurse said. "You'll fall." I slowed down. That's what I remember best: I was walking very carefully across a wet floor, like a man carrying something, and I wasn't carrying anything yet.
-? Why was the writer running? => The car didn't start. | His car didn't start. | Because the car didn't start.
+? Why was the writer running? => The car didn't start. | His car didn't start. | Because the car didn't start. | {The writer|He|She} was running because {his|her|the} car didn't start. | {Because her|Because his|Her} car didn't start.
 ? What does "yet" tell us in the last line? :: Soon he will be holding his daughter. | He forgot the flowers. | The floor is still wet.
 ? While he {was running}, a woman laughed. (run)
 

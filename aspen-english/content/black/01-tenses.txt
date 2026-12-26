@@ -73,13 +73,13 @@ Rafael: We both were. We'd been standing still for an hour.
 Gus: Well, come in. I've just made coffee. By now it'll have burned.
 Dev: Aren't you going to ask for our names?
 Gus: I've known your names since Friday. She left me a note: "Two boys. They'll be early."
-? How early are Dev and Rafael? => Twenty-six hours. | Twenty-six hours early. | More than a day. | 26 hours. | They're twenty-six hours early.
+? How early are Dev and Rafael? => Twenty-six hours. | Twenty-six hours early. | More than a day. | 26 hours. | They're twenty-six hours early. | {Dev and Rafael|They} are {twenty-six hours|more than a day} early. | {More|They're more} than a day early.
 ? How does Gus know who they are? :: Ms. Okafor left him a note. | He recognizes their voices. | Dev called him on Friday.
 ? They {had been standing} still for an hour when Gus came out. (stand)
 
 ~read The man with the hat
 In the photograph my grandfather is laughing. He's been laughing since 1931. He's just sold two cows, and the money is in his hat. He doesn't know what I know. By the end of that week the bank will have closed its doors, and by the end of the year he'll have lost the farm as well. I've kept the picture on my desk for years, and I've often wanted to warn him. "Go and get it out," I tell him. "Buy more cows." He goes on laughing. Last Sunday my daughter, who's nineteen, was going through a box, and she found a picture of me on a beach. I was about thirty, and I was laughing so hard that my eyes were closed. She looked at it for a while. Then she looked at me. "What is it?" I said. "Nothing," she said, very kindly, and she put it in her bag.
-? Why is the grandfather laughing? => He's just sold two cows. | Because he's just sold two cows. | He sold two cows. | He'd just sold two cows. | Because he sold two cows.
+? Why is the grandfather laughing? => He's just sold two cows. | Because he's just sold two cows. | He sold two cows. | He'd just sold two cows. | Because he sold two cows. | {The grandfather|He} is laughing because he {sold|has just sold|just sold} two cows. | {The grandfather|He} {had just sold|just sold} two cows.
 ? What doesn't he know? :: He's going to lose the money and the farm. | The cows are sick. | Somebody is taking a picture.
 ? Why does the daughter speak so kindly? :: She sees her father the way he sees his grandfather. | She doesn't like the beach. | She's broken something in the box.
 
@@ -211,14 +211,14 @@ Inês: We do. You're just being very fast with it.
 Harriet: Last thing. You both know what EBITDA is, don't you?
 Dev: Of course.
 Rafael: Of course.
-? Who's Gerald? => The printer. | A printer. | It's the printer. | He's the printer. | He's a printer.
+? Who's Gerald? => The printer. | A printer. | It's the printer. | He's the printer. | He's a printer. | Gerald is {the|a} printer.
 ? Why does Rafael speak English with Inês? :: Their Portuguese is too different. | She's American. | Harriet doesn't allow Portuguese.
 ? Does Rafael really know what EBITDA is? What do you think? :: Probably not. He answered too quickly. | Yes. He studied it for years. | Yes. Dev taught him on the bus.
 
 ~read A nice man
 He's always holding doors. He holds them for women, for dogs, and for people who are still on the other side of the street. In our building it takes twenty minutes to get to the elevator because of him. When he's carrying your bags, he's humming. Nobody on the third floor has ever changed a light bulb. "He's being nice," my sister said when she moved in. "What does he want?" She's a lawyer. She watched him for a year. She watched him feed the cats, water the plants, and sit with Mrs. Lund on the days when Mrs. Lund thought that it was 1970. Last week she came up to my kitchen without knocking, and she sat down in her coat. "Well?" I said. "What does he want?" She was quiet for a long time. "I've gone over it again and again," she said. "I think that's just what he's like." She looked really frightened.
 ? What does the man do for people? :: He holds doors, carries bags and changes light bulbs. | He gives them legal advice. | He cooks for the whole building.
-? Why did the sister watch him for a year? => To find out what he wanted. | She wanted to know what he wanted. | She thought that he wanted something. | Because she thought he wanted something. | To see what he wanted.
+? Why did the sister watch him for a year? => To find out what he wanted. | She wanted to know what he wanted. | She thought that he wanted something. | Because she thought he wanted something. | To see what he wanted. | Because she {wanted to know what he wanted|wanted to find out what he wanted}. | {The sister|She} {thought he wanted something|wanted to find out what he wanted|wanted to see what he wanted}. | To {know|discover|learn} what he wanted.
 ? Is he {being} nice, or is he just nice? That's the sister's question.
 
 ~sound
@@ -346,13 +346,13 @@ Dev: He hasn't stopped. He's printing on the wall.
 Gus: What does it say?
 Rafael: "Page 212."
 Gus: Boys, in thirty-one years I've never seen anything lie there so beautifully.
-? What was Rafael trying to get? => His badge. | His badge was under the printer. | He was trying to get his badge.
+? What was Rafael trying to get? => His badge. | His badge was under the printer. | He was trying to get his badge. | {Rafael|He} was trying to {get|reach} his badge. | {Rafael|He} was looking for his badge. | {His|He was trying to get his} badge from under the printer.
 ? What did Harriet do? :: She got up, looked, and went back to sleep. | She called the police. | She helped them lift the printer.
 ? Rafael {laid} the printer on its side, and the printer {lay} there and went on printing. (lay, lie)
 
 ~read The dress
 She laid the dress on the bed and stepped back. It had been her mother's, and her mother had worn it once. For thirty years it had lain in a drawer, between two sheets of blue paper. It fit. It had shrunk a little, or she had. She was looking for the shoes when her father came in without knocking. He stopped at the door. The light was going, and she was standing with her back to him, and she had put up her hair. He didn't say anything. After a moment she heard him sit down on the bed. "You're late," he said, not in his own voice. "They're all waiting." She rose very slowly. She didn't turn around. In the mirror he was a young man in a good suit, and his hands were shaking. "Give me a minute," she said. "I'm nearly ready."
-? Whose dress was it? => Her mother's. | It was her mother's. | It was her mother's dress. | Her mother's dress.
+? Whose dress was it? => Her mother's. | It was her mother's. | It was her mother's dress. | Her mother's dress. | {The dress|It} belonged to her mother. | The dress was her mother's.
 ? Who does the father think that he's talking to? :: his wife, on their wedding day | his daughter | a guest
 ? What does the daughter decide to do? :: play her mother's part for a minute | tell him the truth at once | take off the dress
 
@@ -478,13 +478,13 @@ Dev: Somebody's been doing this for fifty years, and nobody's ever noticed?
 Rafael: Who'd notice one dollar?
 Dev: You did.
 Rafael: I hadn't eaten. I notice everything when I haven't eaten.
-? What have both companies been paying? => One dollar a year. | A dollar a year. | One dollar every year. | One dollar. | They've been paying one dollar a year.
+? What have both companies been paying? => One dollar a year. | A dollar a year. | One dollar every year. | One dollar. | They've been paying one dollar a year. | {Both companies|They|Both of them} have been paying {one dollar|a dollar} {a year|every year}. | {Both companies|They|Both of them} have been paying {one dollar|a dollar}. | They've been paying each other {one|a} dollar a year. | One dollar {a|per} year to each other.
 ? What's strange about the two companies? :: They're enemies, but they both make the same payment. | They've both lost money. | They both close on Thursdays.
 ? Nobody {had noticed|~noticed} the payment until that night. (notice)
 
 ~read Forty-one letters
 After the funeral we went through his desk. We'd been expecting bills. There were forty-one letters in it, and all of them had been opened, and all of them were from the same woman in Lisbon. "He'd been writing to somebody," my brother said. My mother had turned very white. She'd been married to him for forty-one years. I read the first one out loud, because somebody had to. "Dear sir," it said. "You have written to the wrong address again. I'm not Helena, and I don't dance. But my husband has been ill, and your letter made him laugh, so please don't correct it." The others were longer. She'd told him about her garden, and her knees, and the hospital, and then there was nothing more about the husband. The last had arrived that spring. "I've been to the address you asked about," it said. "It's a bakery now. Your wife was right. It was the one on the corner." My mother sat down. "I told him," she said. "I told him on our honeymoon."
-? What had the family expected to find? => Bills. | They'd expected bills. | They had expected to find bills. | They'd been expecting bills.
+? What had the family expected to find? => Bills. | They'd expected bills. | They had expected to find bills. | They'd been expecting bills. | {The family|They} had expected to find bills. | {The family|They} had expected bills. | {The family|They} expected to find bills. | {The family|They} expected bills.
 ? Why did the man keep writing? :: His first letter had cheered up a sick man. | He was in love with a dancer. | He owed the woman money.
 ? What had he asked the woman to check? :: which of them had been right about the bakery | how her husband was | the price of a house
 
@@ -607,14 +607,14 @@ Dev: Everybody always says four.
 Okafor: Mr. Whitlock will be presenting this on Friday. Which one do I give him?
 Rafael: Will he be needing the page with the cows?
 Okafor: Leave it in. When he gets to it, he'll finally have something to say.
-? What will have happened by year five, according to Rafael? => Somebody will have apologized. | Somebody will apologize. | One of them will have apologized. | Someone will have apologized.
+? What will have happened by year five, according to Rafael? => Somebody will have apologized. | Somebody will apologize. | One of them will have apologized. | Someone will have apologized. | {According to Rafael, somebody|According to Rafael, someone|Somebody|Someone} will have {apologized|said sorry}. | {He says|He thinks} that somebody will have apologized. | {He says|He thinks} somebody will have apologized. | One of them will apologize.
 ? Where does Dev's four percent come from? :: Everybody always says four. | He's asked the farmers. | He's looked at fifty years of sales.
 ? Mr. Whitlock {will be presenting|~will present|~is presenting|~is going to present} the projection on Friday. (present)
 
 ~read The metal box
 In 1976 the children of Room 4 wrote letters to the future and put them in a metal box, and Mr. Hale, their teacher, buried it under the flagpole. He was a man who shouted. Fifty years later they dug it up, and since he was still alive, somebody sent a car for him. He was ninety-three. The new children read the letters out loud. "By the time you read this, we'll be living on the moon." "I'll have married Peter." Then a girl opened a small blue one, and stopped. "Go on," said Mr. Hale. "By the time you read this," she read, "Mr. Hale will be dead, and nobody will be shouting." It was very quiet. The old man held out his hand, and she gave him the letter, and he read it himself, twice. Then he asked for a pencil. "By the time you read this," he wrote at the bottom. He thought for a long while. Then he turned to the girl and asked her, in a very low voice, how to spell "apologize."
 ? How did the writer of the blue letter feel about Mr. Hale? :: afraid of him | proud of him | sorry for him
-? What does Mr. Hale want to write? => That he's sorry. | An apology. | He wants to apologize. | He wants to say sorry. | He wants to say that he's sorry. | That he apologizes.
+? What does Mr. Hale want to write? => That he's sorry. | An apology. | He wants to apologize. | He wants to say sorry. | He wants to say that he's sorry. | That he apologizes. | {Mr. Hale|He} wants to {write|say} that he's sorry. | {Mr. Hale|He} wants to {apologize|say he's sorry|say sorry|write an apology}. | {To say|He's trying to say} {sorry|that he's sorry|he's sorry}.
 ? By the time the box was opened, fifty years {had passed}. (pass)
 
 ~sound
@@ -741,14 +741,14 @@ Gus: It wasn't a fire. We have a drill whenever somebody important needs the ele
 Dev: We've just walked down forty-four floors for a drill?
 Gus: That's right. And as soon as I blow this whistle, you can walk back up.
 Rafael: Not until I've finished this.
-? What did Rafael do when the alarm went off? => He made a sandwich. | He finished making a sandwich. | He was making a sandwich. | He made lunch. | He finished his sandwich.
+? What did Rafael do when the alarm went off? => He made a sandwich. | He finished making a sandwich. | He was making a sandwich. | He made lunch. | He finished his sandwich. | {Rafael|He|When the alarm went off, he|When the alarm went off, Rafael} {made|was making|finished|finished making} {a sandwich|his sandwich}. | {He|Rafael} went on making {a|his} sandwich. | {Made|He made himself} a sandwich.
 ? What did Dev save? :: a file on his computer | his passport | a comb
 ? When do they have a drill, according to Gus? :: whenever somebody important needs the elevator | every Thursday | as soon as there's smoke
 
 ~read Take a coat
 My grandmother's phone number was one digit away from the weather service's. Whenever it rang, she'd look out the window before she picked it up. "Cloudy," she'd say. "Take a coat." The first few times she'd explained the mistake, but they always sounded so disappointed. After a while they knew her voice. A farmer called every morning until he sold his farm, and he went on calling after he'd sold it. When the weather service closed its office, the calls doubled. Last winter she went into the hospital, and I stayed at her house. The first night, as soon as I'd fallen asleep, the phone rang. "You have the wrong number," I told the man. There was a long silence. "I know," he said. "How is she?" I got up and went to the window. It hadn't stopped raining since Monday. "Clearing up," I said. "She says to take a coat anyway."
 ? Why did strangers call the grandmother? :: Her number was almost the same as the weather service's. | She'd worked for the weather service. | She sold coats.
-? What did the last caller really want to know? => How she was. | How the grandmother was. | How the grandmother was doing. | He wanted to know how she was. | If the grandmother was all right.
+? What did the last caller really want to know? => How she was. | How the grandmother was. | How the grandmother was doing. | He wanted to know how she was. | If the grandmother was all right. | {The last caller|He|She|They} really wanted to know {how she was|how the grandmother was|how the grandmother was doing|if she was all right|if the grandmother was all right}. | {The last caller|He|She|They} wanted to know {how she was|how the grandmother was|how the grandmother was doing|if she was all right|if the grandmother was all right}. | {If|Whether} she was {all right|okay}.
 ? She used to look out the window __ she answered. :: before | during | since
 
 ~sound

@@ -62,14 +62,14 @@ Maya: What does singing have to do with it?
 Rafael: He used the bucket as a drum, so I went to get it, but he threw it, or it jumped.
 Maya: So the floor is wet because of Tyler.
 Rafael: I didn't say that. But yes.
-? Why was the bucket on the stairs? => Tyler was using it as a drum. | Tyler was playing it. | Because Tyler was using it as a drum. | Tyler used it as a drum.
+? Why was the bucket on the stairs? => Tyler was using it as a drum. | Tyler was playing it. | Because Tyler was using it as a drum. | Tyler used it as a drum. | {Because Tyler|Tyler} {was playing it|was using it as a drum|used it as a drum}. | {The bucket|It} was on the stairs because Tyler was {singing|using it as a drum|playing it}. | {Because Tyler|Tyler} was singing.
 ? What's wrong with Rafael's first report? :: It doesn't explain what happened. | It's too long. | It's a lie.
 ? The snow melted, {so} there was water. (result)
 
 ~read Because
 "Why don't you talk to your brother?" "Because he sold the piano." "Why did he sell it?" "Because nobody played it, and the house was cold, so we needed the money, or he said we did." "Did you play it?" "No, but I looked at it." My daughter is five, and she has discovered the word "why", so nobody in the family is safe. "Do you still love him?" she asked, and I opened my mouth to say "but". She waited. She had a cookie in each hand. "You can have one," she said, "or he can." So I called him. Because she asked. And because it was a good cookie.
 ? Why did the brother sell the piano? :: They needed money. | He hated music. | It was broken.
-? What made the writer call the brother? => The daughter's questions. | Her daughter. | His daughter. | The child asked. | The daughter. | Her daughter asked.
+? What made the writer call the brother? => The daughter's questions. | Her daughter. | His daughter. | The child asked. | The daughter. | Her daughter asked. | {The daughter's|His daughter's|Her daughter's} questions {did|made the writer call the brother|made him call his brother|made her call her brother}. | {His daughter|Her daughter|The daughter} did. | His daughter asked.
 ? The house was cold, {so} they needed the money. (result)
 
 ~sound
@@ -180,7 +180,7 @@ Dev: What about you, Lucia?
 Lucia: I won't change anything until I've paid my father back.
 Dev: And after that?
 Lucia: As soon as I do that, I'm rich.
-? When will Rafael's mother cry? => When she sees the snow. | When she sees snow. | When she sees the snow and when she feels it.
+? When will Rafael's mother cry? => When she sees the snow. | When she sees snow. | When she sees the snow and when she feels it. | {Rafael's mother|She|His mother} will cry when she sees the snow. | She'll cry when she sees the snow.
 ? What does "rich" mean for Lucia? :: having no debts to her father | having a mountain | having a big house
 ? "When I will be rich" is wrong because... :: after "when" we use the present | "rich" is a noun | it needs "if"
 
@@ -295,13 +295,13 @@ Maya: Plan D. They sleep here.
 Tyler: And plan E?
 Maya: If all else fails, we let Walt tell stories.
 Walt: If you'd started with plan E, nobody would need the others.
-? What's plan C? => Candles, soup, no lift. | Candles and soup. | Candles, soup and no lift.
+? What's plan C? => Candles, soup, no lift. | Candles and soup. | Candles, soup and no lift. | Plan C is {candles and soup|candles, soup, and no lift}.
 ? What happens if it snows eleven inches? :: They open late. | They close. | They sleep there.
 ? Which plan is really a joke? :: plan E | plan C | plan D
 
 ~read If you go north
 If you go north for two hours, you'll find a hotel with one room. If the light is on, don't knock: someone is sleeping. If it's off, the key is under the bear. (It isn't a real bear. If it moves, go south.) The room has a bed, a stove and a shelf with one rule on it: "If you take a book, leave a book." There's no price. If you ask the woman at the gas station, she'll say, "If you slept well, pay. If you didn't, pay less." I took a novel and I left the notebook I'd been afraid to show anyone. If you go there and you find it, read the last page. If you like it, write the next one.
-? How do you know if the room is free? => The light is off. | If the light is off. | If the light is off, it's free. | The light.
+? How do you know if the room is free? => The light is off. | If the light is off. | If the light is off, it's free. | The light. | {You know|You know it's free|You know the room is free} if the light is off. | {If the light is off, the|When the light is off, the} room is free. | The room is free if the light is off.
 ? What does the writer want? :: that a stranger continues the notebook | to get the notebook back | to sell a novel
 ? If the bear {moves}, go south. (move)
 
@@ -411,13 +411,13 @@ Mrs. Novak: I'm not a flower.
 Maya: If you all quit, I'd have to fit four hundred boots alone.
 Lucia: If we won, Maya, you wouldn't have to do anything.
 Maya: That's what scares me.
-? What would Tyler buy? => A gold truck. | He'd buy a gold truck. | A truck.
+? What would Tyler buy? => A gold truck. | He'd buy a gold truck. | A truck. | {Tyler|He} would buy {a gold truck|a truck}. | A gold truck, with music.
 ? What is Maya afraid of? :: a life without her work | losing the ticket | the gold truck
-? How many people own the ticket? => Seven. | 7. | Seven people.
+? How many people own the ticket? => Seven. | 7. | Seven people. | {Seven|Seven people} own {the ticket|it}.
 
 ~read If the house could talk
 If this house could talk, it would complain about the stairs first. It would tell you about the summer when all the windows were open and the winter when none of them would close. If it had a favorite, it would be my aunt, who sang to the pipes. It wouldn't mention the letter behind the wall; it would cough. If I lived here again, I'd sleep in the small room, and I'd leave the radio on for company. The new owners are very kind. "If there were anything you wanted to keep," said the woman, "we'd understand." I looked at the kitchen, at the pencil marks on the door, my height at four, at five, at six. "If you painted it," I said, "would you leave that part?"
-? What did the writer want to keep? => The pencil marks on the door. | The pencil marks. | The marks on the door. | The door.
+? What did the writer want to keep? => The pencil marks on the door. | The pencil marks. | The marks on the door. | The door. | {The writer|He|She} wanted to keep {the pencil marks|the pencil marks on the door|the marks on the door|the door}.
 ? Is the house really able to talk? :: No, the writer is imagining it. | Yes, it coughs. | Only in winter.
 ? If I {lived} here again, I'd sleep in the small room. (live)
 
@@ -528,14 +528,14 @@ Lucia: A bear. But I'll accept it.
 Dev: Okay, mine. It's a person who works all day, who never complains and who gets paid in cheese.
 Everyone: Rafael!
 Dev: I was going to say a mouse.
-? What is "a person who takes your money and gives you water with bubbles"? => A waiter.
-? What was Dev's real answer? => A mouse. | It was a mouse.
+? What is "a person who takes your money and gives you water with bubbles"? => A waiter. | {It's|That's|He's} a waiter. | A waiter is.
+? What was Dev's real answer? => A mouse. | It was a mouse. | {Dev's|His} real answer was {"a mouse"|a mouse}.
 ? Why did everyone say "Rafael"? :: The description fit him. | He was sleeping. | He asked for it.
 
 ~read The one who stayed
 In every family there's one who leaves and one who stays. In ours, I was the one who left. I live in a city that never asks my name. My sister is the one who knows where the scissors are, who takes Dad to the doctor, who answers the phone that rings at bad hours. When I visit, people say, "So you're the one who lives abroad!" and they give me the chair that has arms. Last Christmas I got up in the night for water, and she was in the kitchen, with a map that covered the whole table. She was putting pins in it: small ones, red. "Places?" I asked. "Yours," she said. "The ones that you told us about." She picked up another pin. "I'm the one who keeps them," she said.
 ? What was the sister marking on the map? :: the places the writer had visited | the places she wanted to buy | the hospitals
-? Who takes the father to the doctor? => The sister. | The writer's sister. | His sister. | Her sister. | The one who stayed.
+? Who takes the father to the doctor? => The sister. | The writer's sister. | His sister. | Her sister. | The one who stayed. | {The sister|The writer's sister|His sister|Her sister} takes {him|the father|their father} to the doctor. | {The sister|His sister|Her sister} does.
 ? She's the one {who|that} knows where the scissors are.
 
 ~sound
@@ -646,13 +646,13 @@ Lucia: You can't say it.
 Tyler: It's the word I can't say about the people I can't leave.
 Maya: Tyler, that's the nicest thing you've ever said.
 Tyler: It's something I read on a mug.
-? Who was the guy in the tree? => Dev. | It was Dev.
-? Where did Tyler find his beautiful sentence? => On a mug. | He read it on a mug.
-? Which words can you drop in "the hat that I sold her"? => That. | "that". | The word that.
+? Who was the guy in the tree? => Dev. | It was Dev. | {Dev was|It was Dev,} the guy in the tree. | The guy in the tree was Dev. | Dev was.
+? Where did Tyler find his beautiful sentence? => On a mug. | He read it on a mug. | {Tyler|He} found it on a mug. | {Tyler|He} found {his beautiful sentence|the sentence} on a mug.
+? Which words can you drop in "the hat that I sold her"? => That. | "that". | The word that. | You can drop {that|"that"|the word that}.
 
 ~read The things I didn't pack
 The things you pack are not the things you miss. I packed the coat my father bought me, the shoes I'd saved for, a photo I never look at. I miss the noise the bus made. I miss the man who sold oranges on the corner, and the song he sang, and the dog he said wasn't his. The language I speak here is one I learned; the language I dream in is one I'm losing, a word at a time, like coins through a hole you can't find. But last night, on the train I take every day, a woman was singing to the child she was holding. It was a song I knew. I sang the part she'd forgotten. She looked at me, and she moved her bag from the seat next to her: the seat I'd been standing beside for a year.
-? What did the writer pack and not need? => A photo. | A photo I never look at. | A photo the writer never looks at. | The photo.
+? What did the writer pack and not need? => A photo. | A photo I never look at. | A photo the writer never looks at. | The photo. | {The writer|He|She} packed a photo. | {The writer|He|She} packed {a photo|a photo and didn't need it}.
 ? What happened on the train? :: Two foreigners recognized each other through a song. | Somebody stole a bag. | The writer missed the stop.
 ? The coat my father bought {me} is warm. (I)
 

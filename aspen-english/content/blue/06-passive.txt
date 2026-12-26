@@ -62,14 +62,14 @@ Jim: Only once. By a cow.
 Producer: And now it's being... no, too long. Give me the last line.
 Grace: "It was built by neighbors, and it isn't sold yet."
 Producer: Forty-nine seconds. You're hired.
-? What was the first lift made from? => A tractor. | From a tractor. | It was made from a tractor.
-? Where were the first lights taken from? => A football field. | From a football field.
+? What was the first lift made from? => A tractor. | From a tractor. | It was made from a tractor. | The first lift was made from a tractor. | {Parts|Pieces} of a tractor.
+? Where were the first lights taken from? => A football field. | From a football field. | {They|The first lights} were taken from a football field.
 ? Why does the producer like Grace's last line? :: It's short and strong. | It's a joke. | It's about cows.
 
 ~read The museum of small things
 This spoon was used by a man who crossed the ocean twice and never learned to swim. It was found in his coat. This ticket was bought and not used. The shoes in case four were worn at one wedding, by the bride, and at eleven funerals, by her sisters. Nothing here is expensive; nothing was ever insured. The rooms are cleaned on Mondays, and the glass is touched all week. The radio in the corner was dropped from a window on the night the war was declared, and it still works, but only one station is received, and only when it rains. Visitors are asked to leave something. That's how it's done: a drawer is opened, a card is written. "What if I have nothing?" a girl asked. She was given a pencil. The card says "Nothing", and it's kept in case nine, between a key that was made for no door and a photograph from which somebody has been carefully cut.
-? How does the museum get its objects? => Visitors leave them. | Visitors leave something. | From visitors. | They are left by visitors.
-? What was dropped from a window? => A radio. | The radio.
+? How does the museum get its objects? => Visitors leave them. | Visitors leave something. | From visitors. | They are left by visitors. | {The museum|It} gets {its objects|them} from {visitors|its visitors}. | {Its|The} visitors leave {them|something|things}. | {People|The people who visit it} leave {them|something}.
+? What was dropped from a window? => A radio. | The radio. | A radio was {dropped|dropped from a window}. | {Somebody|Someone} dropped a radio from a window.
 ? The spoon {was found} in his coat. (find)
 
 ~sound
@@ -184,13 +184,13 @@ Jim: It was returned with a sign on it. "Vote yes."
 Maya: Can it be finished by the thirty-first?
 Jim: Anything can be finished. The question is whether it'll be standing.
 Mrs. Novak: You're all going to be fed first. That has already been decided.
-? How many shares have been sold? => Eleven thousand. | 11,000. | Eleven thousand shares.
-? What is being painted? => The barn. | The barn is being painted.
-? When should the roof have been checked? => In the fall. | In the autumn.
+? How many shares have been sold? => Eleven thousand. | 11,000. | Eleven thousand shares. | Eleven thousand {have been sold|shares have been sold}. | They've sold eleven thousand {shares|of them}.
+? What is being painted? => The barn. | The barn is being painted. | They are painting the barn. | The barn is.
+? When should the roof have been checked? => In the fall. | In the autumn. | {The roof|It} should have been checked in the {fall|autumn}. | Last fall.
 
 ~read What is being said about the lighthouse
 It's being said that the lighthouse will be closed. It's been said before. In 1974 the lamp was going to be replaced by a machine, and a letter was written, and it was signed by everyone, including two people who had been dead since the spring. Nothing can be proved. This time a man has been sent. He's being shown the stairs. He's been given a chair, a fish and a map on which several things have been marked that can't be found on any other. "It has to be done," he says. "It's all being controlled from the city now." He's told that he must be tired. He's told that the last bus has been canceled. Tonight, when the fog comes in, he'll be taken up, and he'll be asked to hold the cloth, and the glass will have to be cleaned from the inside, slowly, with the whole black sea being looked at through it. He'll be back at his desk on Monday. He has been told that nobody will be blamed.
-? What are the villagers really doing with the man? => They're trying to change his mind. | They want to change his mind. | They are trying to save the lighthouse. | They want him to change his mind.
+? What are the villagers really doing with the man? => They're trying to change his mind. | They want to change his mind. | They are trying to save the lighthouse. | They want him to change his mind. | {The villagers|They} {are trying|want} {to save the lighthouse|to change his mind|to make him change his mind}. | {Trying|They're trying} to {save the lighthouse|change his mind|convince him to keep the lighthouse}.
 ? Has the bus really been canceled, probably? :: No, it's part of the plan. | Yes, because of a strike. | Yes, he canceled it.
 ? He {is being shown|'s being shown} the stairs. (show, now)
 
@@ -305,13 +305,13 @@ Margaret: I was warned about the soup.
 Mrs. Novak: By my friend Mr. Shaw? The one who got fired?
 Margaret: He didn't get fired. He got sentimental.
 Mrs. Novak: In this house, people get fed first and get rich later. Sit.
-? How much is Margaret offering now? => Five million. | Five million dollars. | $5 million. | 5 million.
-? What had she been warned about? => The soup. | Mrs. Novak's soup.
+? How much is Margaret offering now? => Five million. | Five million dollars. | $5 million. | 5 million. | {Margaret|She} is offering five million {dollars|dollars now}. | {Margaret|She} is offering five million.
+? What had she been warned about? => The soup. | Mrs. Novak's soup. | {Margaret|She} had been warned about {the soup|Mrs. Novak's soup}. | About {the soup|Mrs. Novak's soup}.
 ? "He got sentimental" means that Mr. Shaw... :: let his feelings decide | was fired | became ill
 
 ~read I was taught
 I was taught to read by a man who couldn't. My grandfather had been given a newspaper every day for forty years, and every day he opened it and was asked what was new, and he told us. I was shown the letters: this one is a snake, this one's a ladder. I was given the sports page. When I got lost in a word, he waited; he didn't like being helped, and he thought nobody did. "What does it say?" he'd ask. I was praised for things that weren't there. I was seven when I was told, by a cousin, in a tree. I got angry. I got down. He was in his chair with the paper open, being asked by my grandmother about the weather. "It says rain," he said. I went and stood behind him. It said rain. It was the first time I was afraid for him, and I was never again so proud of being trusted with anything, because he moved the paper a little to the left, where the light was, so that I could see.
-? What was the grandfather's secret? => He couldn't read. | He could not read. | He didn't know how to read.
+? What was the grandfather's secret? => He couldn't read. | He could not read. | He didn't know how to read. | {The grandfather|His grandfather|Her grandfather} couldn't read. | {His|The grandfather's} secret was that he couldn't read. | That he couldn't read. | He had never learned to read.
 ? How did the cousin's news change the child? :: The child began to protect the grandfather. | The child stopped reading. | The child told everyone.
 ? I {was given} the sports page. (give)
 
@@ -428,13 +428,13 @@ Accountant: Is anything known to have happened in that room?
 Grace: The heat is believed to come on at three in the morning. By itself.
 Accountant: That isn't a ghost. That's an old thermostat.
 Jim: That's what the last accountant is supposed to have said.
-? What are the accountants supposed to do by tomorrow? => Check the numbers. | They're supposed to check the numbers.
+? What are the accountants supposed to do by tomorrow? => Check the numbers. | They're supposed to check the numbers. | {They're|The accountants are} supposed to check the numbers {by tomorrow|by then}. | The accountants are supposed to check the numbers.
 ? What's wrong with the story of the bride? :: She was waiting before the hotel existed. | She was an accountant. | She never married.
-? When does the heat come on? => At three in the morning. | At 3 in the morning. | At three a.m. | By itself at three in the morning.
+? When does the heat come on? => At three in the morning. | At 3 in the morning. | At three a.m. | By itself at three in the morning. | {The heat|It} comes on at three {in the morning|a.m.}. | {The heat|It} comes on by itself at three in the morning.
 
 ~read What's known about my aunt
 Very little is known about my aunt Celeste. She's said to have been beautiful, but that's said of anyone who leaves. She was supposed to marry a dentist. She's believed to have taken the night boat, with a cage; nobody agrees on what was in it. In the version I was told as a child, a parrot; in my cousins' version, the dentist's mother's silver. She's reported to have been seen in Lisbon in 1959, dancing on a table that was supposed to hold six, and in 1971 in a post office, buying one stamp. It's thought that she wrote. My grandmother is known to have burned things in the garden. I was supposed to be asleep last night when the phone rang. "This is supposed to be the house with the green gate," said a voice, very old, amused, with a bird shouting behind it. I looked at the gate. We'd painted it that morning. "It still is," I said.
-? What was in the cage, probably? => A parrot. | A bird. | The parrot.
+? What was in the cage, probably? => A parrot. | A bird. | The parrot. | There was a {parrot|bird} {in the cage|in it|, probably}. | It was a {parrot|bird}, probably. | It was a {parrot|bird}. | {It|There} was probably {a|some kind of} {parrot|bird}. | Probably a {parrot|bird}.
 ? Why does the writer say "It still is"? :: to let Celeste come home | because the gate is new | because it's a wrong number
 ? She {was supposed to|~was going to} marry a dentist, but she didn't. (three words)
 
@@ -549,14 +549,14 @@ Grace: I had it replaced.
 Walt: I had my speech written.
 Maya: By whom?
 Walt: By Joan. In 1987. I just need to get it read.
-? Who cut Rafael's hair? => Tyler. | Tyler did. | Tyler cut it.
-? What does Grace need to do with the forms? => Get them signed. | She needs to get them signed. | Have them signed.
+? Who cut Rafael's hair? => Tyler. | Tyler did. | Tyler cut it. | Tyler cut Rafael's hair.
+? What does Grace need to do with the forms? => Get them signed. | She needs to get them signed. | Have them signed. | {Grace|She} needs to {get them signed|have them signed|get the forms signed|have the forms signed}.
 ? "You look like you had it chewed" means the haircut is... :: terrible | expensive | fashionable
 
 ~read The man who had everything done
 Mr. Abbott had never tied his own shoes. He had his eggs opened, his letters read, his jokes explained. He had his house moved once, stone by stone, eleven feet to the left, for the view. When his heart began to make a noise, he had it listened to in four cities. "You need to get some rest," they told him, and he asked how much it would cost to have it done. I was the one who had been hired to walk his dog. One morning the dog had been walked, the paper had been ironed, and the old man was standing in the kitchen in his socks. There was nobody else; they'd all had the day off. "I'd like," he said, and stopped. He was holding a shoe. He looked at it the way you look at an animal that might be friendly. "I could do it for you," I said. "No," said Mr. Abbott. He sat down on the floor. "Tell me how it starts," he said.
-? What does Mr. Abbott want at the end? => To learn to tie his shoes. | He wants to learn to tie his shoes. | To tie his own shoes. | To tie his own shoe.
-? How far did he have his house moved? => Eleven feet. | Eleven feet to the left. | 11 feet.
+? What does Mr. Abbott want at the end? => To learn to tie his shoes. | He wants to learn to tie his shoes. | To tie his own shoes. | To tie his own shoe. | {Mr. Abbott|He|At the end, he|At the end, Mr. Abbott} wants to {learn to tie his shoes|learn how to tie his shoes|learn how to tie his own shoes|tie his own shoes}. | To learn {to|how to} tie his {own shoes|shoe|shoes}.
+? How far did he have his house moved? => Eleven feet. | Eleven feet to the left. | 11 feet. | {Mr. Abbott|He} had {it|his house} moved {eleven feet|eleven feet to the left}.
 ? He had his letters {read}. (read, somebody did it for him)
 
 ~sound

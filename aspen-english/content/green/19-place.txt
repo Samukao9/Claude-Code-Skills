@@ -57,14 +57,14 @@ Jim: Are you at the top of Badger Run or at the bottom?
 Dev: I'm in the middle. In every sense.
 Jim: Don't move. Is the owl still there?
 Dev: It's on my head now. Over.
-? Where is the owl at the end? => On his head. | On Dev's head. | It's on his head.
+? Where is the owl at the end? => On his head. | On Dev's head. | It's on his head. | The owl is on {Dev's|his} head. | It's on Dev's head. | At the end, {it|the owl} is on {Dev's|his} head.
 ? Where on the run is Dev? :: in the middle | at the top | at the bottom
 ? Why does Jim ask "In a tree or at a tree"? :: The picture is different: inside or next to it. | He can't hear well. | He's making a joke about owls.
 
 ~read The man in the painting
 In the painting there's a room, and in the room there's a man at a window. On the wall behind him there's another painting, very small, and if you stand close, at the right angle, you can see a room in it, too, and a man at a window. I'm a guard in this museum. I sit on a chair at the end of the hall. For eleven years I've looked at the man, and he has looked at something I can't see, in the garden, on the road, at the edge of the world. Last night, before closing, a child stopped in front of him. "He's looking at you," she said. I got up. I stood at the door. She was right. He had never been looking out the window at all. He was looking at the glass.
 ? What can the man in the painting see? :: the guard's reflection in the glass | the garden | another painting
-? Where does the guard sit? => On a chair at the end of the hall. | At the end of the hall. | On a chair.
+? Where does the guard sit? => On a chair at the end of the hall. | At the end of the hall. | On a chair. | {The guard|He|She} sits {at the end of the hall|on a chair|on a chair at the end of the hall}. | {On|In} a chair at the end of the hall.
 ? There's a man {at} a window {in} the room. (in / at / on)
 
 ~sound
@@ -175,13 +175,13 @@ Rafael: I'm at the dentist's. It was on the calendar.
 Maya: And Dev?
 Dev: I'm in bed. No! I'm at work! I'm at the... Where am I?
 Maya: You're on speakerphone, Dev. With the owner.
-? Where is Tyler, according to him? => In the car. | He's in the car. | In his car.
+? Where is Tyler, according to him? => In the car. | He's in the car. | In his car. | {Tyler|He} says {he's|that he's} in the car. | {According to him, he's|According to Tyler, he's|Tyler is} in the car.
 ? What's the problem with Dev's answer? :: He admits he's in bed, and the owner is listening. | He is at the dentist's. | He can't hear.
 ? What is behind Tyler's guitar story, probably? :: He's at a concert or at home. | He is driving. | He is at the shop.
 
 ~read Between places
 I grew up on trains. My father worked in the kitchen car, and my mother, for reasons she never explained at parties, didn't like houses. I learned to read at stations: names, times, warnings. I did my homework in the baggage room. When I was sick I wasn't in the hospital; I was on the night train to Denver, in the arms of a conductor called Bill. "Where do you live?" people asked at school, in the towns where we stopped long enough. "On the way," I said. I have an apartment now. I'm at home most evenings. It's quiet, and the floor doesn't move. Sometimes, in bed, at two or three in the morning, I hear a whistle, far away, and my hand looks for my shoes.
-? Where did the writer live as a child? => On trains. | On a train. | On the train.
+? Where did the writer live as a child? => On trains. | On a train. | On the train. | {The writer|He|She} lived on {trains|a train}. | As a child, {the writer|he|she} lived on {trains|a train}.
 ? What does the last sentence show? :: The writer misses that life. | The writer is afraid of trains. | The writer is late.
 ? My father worked {in} the kitchen car. (in / at / on)
 
@@ -292,13 +292,13 @@ Rafael: When does she get here?
 Lucia: She gets to Madison at six.
 Rafael: In the morning or in the evening?
 Lucia: Yes. She wrote "six". I'll go to the station twice.
-? Which city comes after Panama? => Atlanta.
+? Which city comes after Panama? => Atlanta. | Atlanta comes after Panama. | Atlanta is next.
 ? Why will Lucia go to the station twice? :: She doesn't know if it's 6 a.m. or 6 p.m. | She has two cousins. | There are two stations.
-? Why did the cousin fly to Panama? => The ticket was cheaper. | The ticket was cheap. | It was the cheapest ticket. | She bought the cheapest ticket.
+? Why did the cousin fly to Panama? => The ticket was cheaper. | The ticket was cheap. | It was the cheapest ticket. | She bought the cheapest ticket. | {Because the|The} ticket was {cheap|cheaper|the cheapest}. | {Her cousin|The cousin|She} flew to Panama because {the ticket was|it was} {cheaper|cheap|the cheapest}. | Because {she bought the cheapest ticket|it was the cheapest ticket|it was cheaper}.
 
 ~read How to get there
 "How do I get to the sea from here?" I asked. The old man looked at my shoes, then at the sky. "You don't," he said. "It comes to you." I laughed and walked to the edge of the village. I walked to the next one, and to the one after that. At night I arrived at a small hotel; the owner said the sea was "that way", and pointed at a wall. On the fourth day I got to a hill, and from the top I saw a gray field that went to the end of everything. It was moving. I stood there and I thought of the old man. When I went back to the village, a month later, I told him I had seen it. "I know," he said. "You've brought it with you." He touched my sleeve, and there was salt on his finger.
-? What did the "gray field" turn out to be? => The sea. | The ocean. | It was the sea.
+? What did the "gray field" turn out to be? => The sea. | The ocean. | It was the sea. | {It|The gray field|The "gray field"} turned out to be the {sea|ocean}.
 ? How did the old man know? :: There was salt on the writer's clothes. | He had followed the writer. | The owner of the hotel told him.
 ? I arrived {at} a small hotel. (to / at / in)
 
@@ -410,13 +410,13 @@ Tyler: Next to the fireplace? By the window? In front of the TV?
 Rafael: Tyler. Don't move. There's something on the chair across from you.
 Tyler: That's a hat.
 Rafael: Hats don't blink.
-? What was under the piano? => A sandwich.
+? What was under the piano? => A sandwich. | There was a sandwich under {the piano|it}. | A sandwich was under {the piano|it}.
 ? Where is the cat? :: on the chair across from Tyler | behind the piano | above the door
-? What did Tyler think the cat was? => A hat.
+? What did Tyler think the cat was? => A hat. | {Tyler|He} thought {the cat|it} was a hat. | {Tyler|He} thought {that the cat|that it} was a hat.
 
 ~read The seat between
 On long flights I ask for the seat between two strangers. The window has a view and the aisle has freedom, but the middle has stories. Once I sat between a priest and a boxer; the priest was afraid of flying, and the boxer held his hand across my knees. Once there was a woman next to me with an empty seat beside her. She had paid for it. "It's my husband's," she said. "He died in May. We bought the tickets in March." Under the seat in front of it she had put his shoes. I fell asleep somewhere above Greenland. When I woke up, there was a blanket over my legs, and she had moved, and between us there was nobody, and it didn't feel empty at all.
-? Why was the seat empty? => Her husband had died. | Her husband died. | Because her husband died. | He died in May.
+? Why was the seat empty? => Her husband had died. | Her husband died. | Because her husband died. | He died in May. | Because {her husband had died|he had died|he died}. | The seat was empty because {her husband had died|her husband died}. | {It was her|The seat was her} husband's, and he had died.
 ? Why does the writer like the middle seat? :: You hear people's stories. | It's cheaper. | It has a view.
 ? The writer sat {between} a priest and a boxer. (position)
 
@@ -531,12 +531,12 @@ Dev: And at the bottom?
 Eleanor: At the bottom you go back up, of course.
 ? What comes after the forest? :: a little bridge | the lift | the sun
 ? What is strange about Walt's bench? :: He has never sat on it. | It's in the forest. | It's new.
-? How does the run end? => Into the sun. | At the bottom, in the sun. | Across the white field and into the sun. | Across the field into the sun.
+? How does the run end? => Into the sun. | At the bottom, in the sun. | Across the white field and into the sun. | Across the field into the sun. | {The run|It} ends {in the sun|at the bottom, in the sun}. | {The run|It} goes {into the sun|across the white field and into the sun}.
 
 ~read The ball
 The ball went over the wall at four o'clock. It rolled down the hill, across the road, between two cars and under a bus, and it came out on the other side. A dog took it through a market and along the river. The dog dropped it into a boat. The boat went past the last houses, under eleven bridges and out of the city. I know all this because I've asked. I was eight, and it was a blue ball, and I went after it: over the wall, down the hill, across the road. That's how I met the bus driver, the market women, the boatman and, at the end of the river, sitting on a rock with a blue ball in her lap, your grandmother.
 ? Why does the writer tell the story of the ball? :: It led him to his future wife. | He lost a game. | He loves dogs.
-? Where did the dog drop the ball? => Into a boat. | In a boat. | Into the boat.
+? Where did the dog drop the ball? => Into a boat. | In a boat. | Into the boat. | {The dog|It} dropped {the ball|it} {into|in} a boat.
 ? The boat went {under} eleven bridges. (movement)
 
 ~sound

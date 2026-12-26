@@ -55,8 +55,8 @@ Tyler: Those were put there by a six-year-old. She was very proud.
 Guest: Was anybody hurt here this week?
 Tyler: Only a snowman. He was hit by a sled. He's fine.
 ? How often are the skis checked? :: every time they are rented | once a month | on Mondays
-? Who put the stickers on the skis? => A six-year-old. | A six-year-old girl. | A little girl. | A child. | A kid.
-? What was hit by a sled? => A snowman. | The snowman.
+? Who put the stickers on the skis? => A six-year-old. | A six-year-old girl. | A little girl. | A child. | A kid. | {A six-year-old|A six-year-old girl|A little girl|A girl|A child|A kid} {did|put them there|put the stickers on the skis|put them on the skis}.
+? What was hit by a sled? => A snowman. | The snowman. | {A|The} snowman was hit by a sled. | {A|The} snowman was. | A sled hit {a|the} snowman.
 
 ~read How the mountain got its name
 Badger Bluff was not named after an animal. In the 1820s, men came here to look for metal. They had no houses, so in winter they lived in holes in the hill, and they were called "badgers" by the people in town. The holes were forgotten. Then, in 1961, a farmer's cherry trees were killed by the cold, and the hill was cleared by his neighbors. A road was built, the first lift was made from a tractor, and a hole was found behind the kitchen. In it there was a spoon, a pipe and a letter. The letter was never opened.
@@ -404,7 +404,7 @@ Lucia: But that isn't fair.
 Mrs. Novak: No. I cried for a week in 1968. Then I wrote them on the bathroom wall.
 Lucia: So that's what those are! I thought it was a poem.
 ? What mistake does Lucia make? :: She uses the "sing" pattern for "bring". | She forgets "drink". | She sings too loud.
-? Where did Mrs. Novak write the verbs? => On the bathroom wall. | On the wall of the bathroom. | On the wall in the bathroom. | She wrote them on the bathroom wall.
+? Where did Mrs. Novak write the verbs? => On the bathroom wall. | On the wall of the bathroom. | On the wall in the bathroom. | She wrote them on the bathroom wall. | {Mrs. Novak|She} wrote {them|the verbs} on the {bathroom wall|wall of the bathroom|wall in the bathroom}.
 ? What did Lucia think they were? :: a poem | a list of names | a shopping list
 
 ~read The boy who caught everything
@@ -518,7 +518,7 @@ Rafael: And the hat?
 Walt: The hat is the same. The hat never left me.
 ? Who owned the ski area before? :: Maya's father | Walt | Rafael's boss
 ? Why did he sell it? :: There were two winters without snow. | He didn't like kids. | He lost his hat.
-? What is still the same? => Walt's hat. | The hat. | His hat.
+? What is still the same? => Walt's hat. | The hat. | His hat. | {Walt's hat|The hat|His hat} is still the same. | {Walt's hat|The hat|His hat} is.
 
 ~read What we used to know
 My grandfather used to know forty phone numbers. He used to fix the car with a spoon and a belt. When he got lost, he used to ask a stranger, and sometimes he came home with a new friend. I know two numbers: mine and the pizza place. I can't fix anything. I never get lost. A machine tells me where to turn, and I haven't talked to a stranger on the road in years. "Life is easier now," I told him. "Yes," he said. "It used to be longer."

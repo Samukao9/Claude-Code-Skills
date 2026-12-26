@@ -73,13 +73,13 @@ Inês: I love them. Don't you love them?
 Rafael: "You'll want to know what we did and why we did it. Come on a Thursday. Bring crackers."
 Dev: It doesn't say which Thursday, does it?
 Rafael: Any of them. It says, "We'll be there."
-? What do they still not know? => Whether it's legal, and why they did it. | Whether it's legal. | Why they did it. | If it's legal and why they did it.
+? What do they still not know? => Whether it's legal, and why they did it. | Whether it's legal. | Why they did it. | If it's legal and why they did it. | They still don't know {whether it's legal|if it's legal|why they did it|whether it's legal or why they did it|if it's legal or why they did it|whether it's legal, and why they did it}. | They don't know {whether it's legal|if it's legal|why they did it|whether it's legal or why they did it|if it's legal or why they did it|whether it's legal, and why they did it}. | If it's legal. | Whether it's legal or not.
 ? Who was the letter written for? :: whoever finally read the contract | the two husbands | Harriet
 ? "It doesn't say which Thursday, {does} {it}?"
 
 ~read The reference desk
 A woman used to call the library every morning at ten past nine. She'd ask me how far it was to the moon, or what the capital of Mongolia was, or whether bees slept. I was new. I'd put her on hold and run to the shelves, and when I came back with it, out of breath, she'd say, "Thank you. That's correct." It took me a month to hear it. I began to wonder who she was, and what she wanted. I asked her once if she did crosswords. "No," she said. By spring I didn't have to run. By summer I knew the moon by heart. Then one day in September she wanted to know what I'd do if two people asked for the last copy of the same book at the same time, and one of them was crying. I told her that it wasn't in any of the books. "No, it isn't," she said. I thought about it. I told her what I'd do. There was a silence, and I could hear a clock at her end, and some birds. "I had that desk for thirty-eight years," she said. "I just wanted to know whether I could stop worrying." She hasn't called since, and I still pick up at ten past nine.
-? Who was the woman? => The librarian before the narrator. | She used to have that job. | She was the old librarian. | The former librarian. | The librarian who had the desk before. | A retired librarian.
+? Who was the woman? => The librarian before the narrator. | She used to have that job. | She was the old librarian. | The former librarian. | The librarian who had the desk before. | A retired librarian. | {She|The woman} was {the librarian before the narrator|the old librarian|the former librarian|a former librarian|a retired librarian|the previous librarian|the librarian before her|the librarian before him}. | The {previous|old} librarian. | She'd {had the narrator's job|worked there} before. | {She|The woman} used to {work there|be the librarian|have the narrator's job}. | The person who had {the|his|her} job before.
 ? What did "That's correct" show? :: She already knew the answers. | She was doing crosswords. | She didn't believe the narrator.
 ? She wanted to know {whether|if} the desk was in good hands.
 
@@ -207,13 +207,13 @@ Harriet: I heard that, too.
 Rafael: How? Were you eavesdropping?
 Harriet: I happened to be holding a telephone. Did they reassure you that nothing was wrong?
 Rafael: She said, "Nothing's been wrong since 1961, honey. Bring crackers."
-? What did both women say? => That they were at the dentist's. | They were at the dentist's. | They said that they were at the dentist's. | That they couldn't talk. | They said they couldn't talk because they were at the dentist's.
+? What did both women say? => That they were at the dentist's. | They were at the dentist's. | They said that they were at the dentist's. | That they couldn't talk. | They said they couldn't talk because they were at the dentist's. | {Both|Both of them|Both women} said {that they were|they were|she was|that she was} at the {dentist's|dentist}. | {At|That they were at} the dentist.
 ? What did Rafael hear? :: Somebody was told not to look at the other's cards. | A dentist was laughing. | Somebody asked for crackers.
 ? Harriet conceded that she {had been holding|~was holding} a telephone. (hold)
 
 ~read Minutes of the Bridge Committee
 The meeting was opened at six. Mr. Tull, the mayor, stated that the old bridge was perfectly safe, and that it had been safe in his father's time. Mrs. Arden asked whether he had walked on it lately. Mr. Tull replied that he had a car. Mrs. Arden asked whether he had driven on it lately. Mr. Tull said that he usually went around by the mill, for the view. The doctor remarked that there was no view at the mill. Mrs. Arden suggested that Mr. Tull might like to walk across the bridge now, while it was light, and that the committee would be glad to watch. It was agreed by everybody except Mr. Tull. The meeting was moved outside. At twenty past six Mr. Tull told the committee, from the middle, that he had always been in favor of a new bridge. He was asked to speak up. He repeated, more loudly, that he would pay for it himself. The secretary was asked to write that down, and did. Mr. Tull was then informed that Mrs. Arden had gone home for a rope, but that she walked slowly, and had said that she might stop for tea.
-? What did Mr. Tull say at the beginning? => That the bridge was safe. | The bridge was safe. | He said that the bridge was perfectly safe. | That the old bridge was perfectly safe. | That the bridge was perfectly safe.
+? What did Mr. Tull say at the beginning? => That the bridge was safe. | The bridge was safe. | He said that the bridge was perfectly safe. | That the old bridge was perfectly safe. | That the bridge was perfectly safe. | {At the beginning, he|At the beginning, Mr. Tull|Mr. Tull|He} said that {the bridge|the old bridge|it} was perfectly safe. | {At the beginning, he|At the beginning, Mr. Tull|Mr. Tull|He} said that {the bridge|the old bridge|it} was safe. | {At the beginning, he|At the beginning, Mr. Tull|Mr. Tull|He} said {the bridge|the old bridge|it} was perfectly safe. | {At the beginning, he|At the beginning, Mr. Tull|Mr. Tull|He} said {the bridge|the old bridge|it} was safe. | That {it|the old bridge} was perfectly safe. | That {it|the old bridge} was safe. | {it|the old bridge} was perfectly safe. | {it|the old bridge} was safe.
 ? Why did he change his mind? :: He was standing on it. | He'd seen the view from the mill. | Mrs. Arden had paid for a new one.
 ? Mrs. Arden asked __ on it lately. :: whether he had walked | had he walked | that he walked
 
@@ -333,13 +333,13 @@ Dolores: I abstain. We're having too good a time.
 Trudy: I recommend that the meeting be adjourned for cake.
 Whitlock: All in favor?
 Harriet: It's unanimous. Let the minutes show that they agreed on something.
-? What does Stan want to change? => The alphabet. | He wants to change the alphabet. | He wants the alphabet to be changed. | The order of the alphabet.
+? What does Stan want to change? => The alphabet. | He wants to change the alphabet. | He wants the alphabet to be changed. | The order of the alphabet. | {Stan|He} wants to change {the alphabet|the order of the alphabet|alphabetical order}. | {Alphabetical|The alphabetical} order.
 ? What's the only thing that they agree on? :: to stop for cake | the name of the company | the order of the alphabet
 ? Trudy recommended that the meeting {be|~should be} adjourned.
 
 ~read Whoever laughed
 My great-uncle Oscar left instructions. He asked that his coffin be brought in ten minutes late, since he'd never been on time in his life and saw no reason to start. He asked that the band not play anything slow. He asked that the pastor read out a letter, whatever it said, and it said that he was sorry he couldn't be with us, and that he'd been held up. We sat in rows, in our good shoes. There was money in the family, and we'd all behaved for years. When the coffin came in late, my cousins looked at the floor. When the letter was read, somebody's stomach made a noise. And at the very back a girl from the bakery, who'd only come to deliver the rolls, put her apron over her face, and her shoulders shook. The next morning the lawyer opened the envelope. The house was to be sold, he read, and the money given to whoever had laughed. He took off his glasses. He looked along the row of us, one after another, very slowly. "However quietly," he added.
-? What did great-uncle Oscar ask about his coffin? => That it be brought in late. | That it be ten minutes late. | That it be brought in ten minutes late. | He asked that it be late. | He asked that it be brought in ten minutes late.
+? What did great-uncle Oscar ask about his coffin? => That it be brought in late. | That it be ten minutes late. | That it be brought in ten minutes late. | He asked that it be late. | He asked that it be brought in ten minutes late. | {Great-uncle Oscar|He} asked that {it|his coffin} {be brought in|be|arrive} {late|ten minutes late}. | {Great-uncle Oscar|He} asked for {it|his coffin} to {be brought in|be|arrive} {late|ten minutes late}. | That {it|his coffin} arrive {late|ten minutes late}. | To {be|arrive} {late|ten minutes late}.
 ? Who gets the money? :: the girl from the bakery | the lawyer | the cousins
 ? The money goes to {whoever} laughed.
 

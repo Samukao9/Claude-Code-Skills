@@ -69,13 +69,13 @@ Harriet: Somebody works for both of them? Those families don't even use the same
 Rafael: Two dollars a year isn't a lot of money.
 Dev: Two dollars is two dollars. It's been paid on time for fifty years.
 Harriet: Nobody is paid on time for fifty years. Find that person.
-? How many people are missing from each photograph? => One. | One person. | Just one. | Only one. | One employee. | One in each.
+? How many people are missing from each photograph? => One. | One person. | Just one. | Only one. | One employee. | One in each. | {One person|One|One employee} is missing {from each|from each photograph|from each of them|from each photo}. | {One person|One|One employee} is missing. | One {person|employee} from each {photograph|photo}. | {There's|There is} one person missing. | {There's|There is} one missing.
 ? What does Rafael think? :: The missing person took the picture. | The missing person is dead. | The photographs are fakes.
 ? Two dollars a year {is} not a lot of money, but nobody {is} ever paid so punctually. (be)
 
 ~read The twelfth chair
 There are eleven of us in the choir. The number of chairs is twelve. A number of visitors have asked about the empty one, and each of them has been told something different. Last winter a young man came from the city to record us. The equipment was his own, and he was very proud of it. He put a microphone in front of everybody, and we sang the whole of the Christmas program, and some of it was good. Afterward he sat with his headphones on, and his face changed. "One of the voices isn't on any of the microphones," he said. "A woman. High up. She's the best of you." Nobody said anything. "I'm serious," he said. "Where's she coming from?" Everybody looked at old Mr. Dale, who does the locking up. Mr. Dale took his hat off the twelfth chair. "She never did like a microphone," he said.
-? How many people are in the choir? => Eleven. | There are eleven. | 11. | Eleven people.
+? How many people are in the choir? => Eleven. | There are eleven. | 11. | Eleven people. | There are eleven {people|singers} {in the choir|in it}. | There are eleven {people|singers}. | There are eleven {in the choir|in it}.
 ? What did the young man hear? :: a voice that he couldn't explain | an old record | a mistake in the program
 ? One of the voices __ coming from the empty chair. :: was | were | are
 
@@ -204,13 +204,13 @@ Rafael: And what do the wives say?
 Inês: Nobody's asked. The wives' names aren't even in the file.
 Rafael: Whose idea was that?
 Inês: The husbands'.
-? What started the feud? => A cheese without a label. | A cheese. | A cheese competition. | The winning cheese had no label. | A cheese that had lost its label. | One cheese.
+? What started the feud? => A cheese without a label. | A cheese. | A cheese competition. | The winning cheese had no label. | A cheese that had lost its label. | One cheese. | {A|One} cheese {without a label|that had lost its label|that lost its label} {started it|started the feud|did}. | {A|One} cheese {started it|started the feud|did}. | {It|The feud} {started with|was started by|began with} {a cheese|a cheese without a label|a cheese competition}. | The cheese {without a label|that had no label|that lost its label}.
 ? What's Highway 9 on the window? :: the line between the two families | the road to the state fair | the name of the merger
 ? It's a sixty-five-__ feud. :: year | years | years'
 
 ~read Not for sale
 I work in the train station's lost and found. It's a nine-to-five job in a room without windows. We have a soldier's letters, a dentist's left shoe, two brothers' trumpets, and forty-one umbrellas. The rule is a year and a day, and then everything goes to the city's annual sale. On the first of every month an old lady comes in and asks to see a man's umbrella, a black one with a duck's-head handle. She looks at it for a while, dries it if it's damp, and gives it back. "It's my husband's," she told me in my first week. I said that she was welcome to take it home. "Oh, no," she said. "He's always leaving it on trains. This is the first place where he'd look." That evening I went through my predecessor's book. The umbrella had been handed in nineteen years before. In December I had to fill in the list for the sale. There's a line for umbrellas. I wrote "forty."
-? How long has the umbrella been there? => Nineteen years. | For nineteen years. | 19 years. | More than nineteen years.
+? How long has the umbrella been there? => Nineteen years. | For nineteen years. | 19 years. | More than nineteen years. | {The umbrella|It} has been there for {nineteen years|more than nineteen years}. | {The umbrella|It} has been there {nineteen years|more than nineteen years}. | For more than nineteen years.
 ? Why doesn't she take it home? :: Her husband would look for it there first. | It isn't hers. | It's broken.
 ? Why does the narrator write "forty"? :: to keep one umbrella out of the sale | because one was stolen | because they can't count
 
@@ -335,13 +335,13 @@ Stan: Which cheese?
 Dolores: The cheddar. No, not that wheel! That's for Thursday.
 Rafael: What happens on Thursday?
 Dolores: Life, honey. Have a cracker.
-? Why is the cow special? => She's on the box. | Her picture is on the box. | Her picture's on the box. | She's the cow on the box. | She's on the cheese box.
+? Why is the cow special? => She's on the box. | Her picture is on the box. | Her picture's on the box. | She's the cow on the box. | She's on the cheese box. | Because {she's on the box|her picture is on the box|she's on the cheese box|she's the cow on the box}. | {The cow|She|It} is special because she's on the {box|cheese box}. | {The cow|She|It} is on the {box|cheese box}. | {She's|It's} the cow {on|from} the {box|cheese box}. | {It's|Because it's} on the box.
 ? What can't they eat? :: the wheel for Thursday | the cheddar | the crackers
 ? Stan is {a} Kowalski, but he's {the} one who signs. (article)
 
 ~read The dog
 On Tuesday a dog came into the yard. "There's a dog," said my mother. My father, who didn't like animals, said that dogs came and went. On Wednesday the dog was still there. "The dog's hungry," I said. "It isn't our dog," said my father. In the winter that dog slept in the barn, and then in the kitchen, and that dog ate my father's left glove. It had no name, because you name a thing when you're going to keep it. Years went by. Then my father was ill, and a nurse with a list sat down next to his bed. "Who's at home, Mr. Farrow?" she asked him. "My wife," said my father. "My daughter. And Dog." The nurse stopped writing. "A dog?" she said. "No," said my father, and he shut his eyes. He'd said it the way you'd say Peter.
-? Why didn't the dog have a name? => They weren't going to keep it. | They weren't planning to keep it. | They didn't want to keep it. | Because they weren't going to keep it. | You only name a thing when you're going to keep it.
+? Why didn't the dog have a name? => They weren't going to keep it. | They weren't planning to keep it. | They didn't want to keep it. | Because they weren't going to keep it. | You only name a thing when you're going to keep it. | Because {they weren't planning to keep it|they didn't want to keep it|you only name a thing when you're going to keep it|they thought they wouldn't keep it}. | {The dog|It} {didn't have a name|had no name} because they weren't going to keep it.
 ? What changed between Tuesday and the hospital? :: a dog became Dog | the dog ran away | the father bought another dog
 ? "And Dog," he said. There's no article, because it's __ :: a name | a question | an animal
 
@@ -464,14 +464,14 @@ Rafael: The wheel for Thursday.
 Dev: And look at the old lists. 1998: one too many. 1985: one too many.
 Rafael: So somebody makes an extra cheese every year, and nobody writes it down.
 Dev: Little by little, I'm beginning to like this company.
-? What's wrong with the inventory? => There's one cheese too many. | There's one too many. | There is one extra cheese. | There's an extra cheese. | One cheese isn't on the list.
+? What's wrong with the inventory? => There's one cheese too many. | There's one too many. | There is one extra cheese. | There's an extra cheese. | One cheese isn't on the list. | There's {one extra cheese|one more cheese than there should be|a cheese that isn't on the list|one cheese that isn't on the list|a cheese too many}. | The numbers don't match. | {One|There's one} cheese too many. | {One|There's one} too many.
 ? What's special about the extra cheese? :: It has no label. | It's from Brandt's. | It's smaller than the others.
 ? __ the cheeses have a label. :: All but one of | The most of | A little of
 
 ~read A few words
 He was a man of few words, and he knew how many. My grandmother said that he'd used eleven to ask her to marry him, and that one of them was "weather." When I was small, I thought that he was angry with us. Most of the noise in that house was made by other people. I went to live abroad, and I called every Sunday, and she'd talk for an hour, and at the end she'd say, "Your grandfather wants to say a few words," and there'd be a great deal of breathing, and then the phone went back to her. After he died she sent me a notebook. It was full of dates, all of them Sundays, and under every date there were a few lines in pencil. "Ask about the job." "Ask if it's warm enough." "Tell the one about the bishop." Nothing had been crossed out. There were six hundred and forty Sundays. I read them all in one night, out loud, and I answered every one.
 ? What was in the notebook? :: everything that he'd wanted to say on the phone | the price of the calls | a list of jokes for the bishop
-? When did the narrator call home? => On Sundays. | Every Sunday. | On Sunday. | Once a week, on Sundays. | Sundays.
+? When did the narrator call home? => On Sundays. | Every Sunday. | On Sunday. | Once a week, on Sundays. | Sundays. | {The narrator|He|She} called home {on Sundays|every Sunday|once a week}. | {The narrator|He|She} called {on Sundays|every Sunday|once a week}. | Once a week.
 ? He was a man of __ words, but he'd written down a great __ of them. :: few, many | a few, much | little, deal
 
 ~sound
@@ -596,13 +596,13 @@ Rafael: It's yours.
 Harriet: That's ridiculous. One remembers eating one's own lunch!
 Dev: You were asleep. You ate it yourself, and then you thanked yourself.
 Harriet: Well. At least somebody around here has manners.
-? Who ate Harriet's lunch? => Harriet. | She did. | Harriet ate it herself. | Harriet did. | She ate it herself. | Harriet herself.
+? Who ate Harriet's lunch? => Harriet. | She did. | Harriet ate it herself. | Harriet did. | She ate it herself. | Harriet herself. | {Harriet|She} {ate her own lunch|did it herself}. | It was Harriet herself. | It was Harriet.
 ? How do they find out? :: by the handwriting | by the smell | Gus saw her
 ? She was alone all night. She was there {by} {herself}.
 
 ~read Somebody's coat
 Somebody left their coat in our bakery on the coldest day of January. We kept it for them behind the counter. It was a good coat, and whoever it was must have been freezing without it. After a week I looked in the pockets, to see if there was a name. There was a glove, a train ticket, and a note in a big, careful hand: "Keep yourself warm." I thought about that for a while. That evening a boy was sitting on the step outside, the way he did when it got dark, with his hands inside his sleeves. I'd given him bread before, but you can't put bread on. I took him the coat. He looked at it, and he looked at me. "Whose is it?" he asked. "Yours," I said. Last Tuesday, in the first snow of the year, an old woman bought two rolls, paid, and walked out. She'd left her scarf on the chair. I ran after her with it. She was already at the corner, walking very fast for a person of her age, and she didn't turn around when I called.
-? What was in the pocket with the glove and the ticket? => A note. | A note that said "Keep yourself warm." | There was a note. | A handwritten note.
+? What was in the pocket with the glove and the ticket? => A note. | A note that said "Keep yourself warm." | There was a note. | A handwritten note. | There was a {note|handwritten note} {that said "Keep yourself warm."|in it|in the pocket}. | There was a {note|handwritten note}. | A note {saying|with the words} "Keep yourself warm."
 ? What does the old woman do every winter, probably? :: leaves warm clothes for somebody who needs them | forgets where she is | steals rolls
 ? Somebody left {their|~his or her|~his|~her|~a} coat, and nobody came back for it.
 
@@ -723,14 +723,14 @@ Dev: Mrs. Kowalski gave us the same crackers.
 Trudy: Did she? Some people have good taste, and others are married to Stan.
 Rafael: I thought that the two families had nothing to do with each other.
 Trudy: Nothing. Have another cracker.
-? What does Trudy say is behind the door? => A cupboard. | Nothing, it's a cupboard. | It's a cupboard. | Only a cupboard.
+? What does Trudy say is behind the door? => A cupboard. | Nothing, it's a cupboard. | It's a cupboard. | Only a cupboard. | {Trudy|She} says {it's|it's only|there's|that it's|that it's only|that there's} a cupboard. | {Just|It's just|It's only} a cupboard. | {Nothing|Nothing but a cupboard}. | A cupboard {is|and nothing else}.
 ? What makes Rafael suspicious? :: the cold air under the door | the taste of the cracker | the number of stairs
 ? "The two families have nothing to do with {each other|one another}."
 
 ~read The other brother
 There were two of us. One was good at everything, and the other was me. Teachers would open the list on the first day of school, look up, and say, "Another one!" and smile, and by the second week they'd stopped smiling. He played the piano every other evening, and on the others he won things. I'm not complaining. We were fond of each other. When he was twenty he went to the capital, and he became a famous man, and people here began to stop me in the street. "Aren't you the brother?" they'd say. I got used to that, too. Last month I went to visit him for the first time in years. He has a house with another house inside it, for guests. In the kitchen there was an old woman who'd worked for him since the beginning. She put down her knife when she saw me, and she wiped her hands. "Oh," she said. "So you're the one he's always talking about."
 ? How did the teachers feel after two weeks? :: disappointed | proud | afraid
-? What does the narrator find out in the kitchen? => His brother talks about him all the time. | That his brother always talks about him. | His brother is always talking about him. | His brother always talks about him.
+? What does the narrator find out in the kitchen? => His brother talks about him all the time. | That his brother always talks about him. | His brother is always talking about him. | His brother always talks about him. | {The narrator|He|She} finds out that his brother {talks|is always talking} about him all the time. | {The narrator|He|She} finds out that his brother {talks|is always talking} about him. | {The narrator|He|She} finds out his brother {talks|is always talking} about him all the time. | {The narrator|He|She} finds out his brother {talks|is always talking} about him. | {The narrator|He|She} finds out that her brother {talks|is always talking} about her all the time. | {The narrator|He|She} finds out that her brother {talks|is always talking} about her. | {The narrator|He|She} finds out her brother {talks|is always talking} about her all the time. | {The narrator|He|She} finds out her brother {talks|is always talking} about her. | That his brother {talks|is always talking} about him all the time. | That his brother {talks|is always talking} about him. | his brother {talks|is always talking} about him all the time. | his brother {talks|is always talking} about him. | That her brother {talks|is always talking} about her all the time. | That her brother {talks|is always talking} about her. | her brother {talks|is always talking} about her all the time. | her brother {talks|is always talking} about her.
 ? One brother is famous, and {the other|the other one} is the narrator.
 
 ~sound

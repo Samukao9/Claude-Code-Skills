@@ -56,13 +56,13 @@ Rafael: Dev! Tyler told me Maya wanted all the gloves!
 Dev: Mrs. Novak, they said there were no gloves left in the country.
 Mrs. Novak: I told you. I told everybody. Now we knit.
 ? What did Maya really want? :: She wanted them to order gloves. | She wanted all the gloves. | She wanted to knit.
-? When did Maya say she would be back? => On Thursday. | Thursday. | She said she'd be back on Thursday.
+? When did Maya say she would be back? => On Thursday. | Thursday. | She said she'd be back on Thursday. | {Maya|She} said she would be back on Thursday. | She said she'd be back Thursday.
 ? What is the scene about? :: how a message changes from person to person | how to knit gloves | how to plan a vacation
 
 ~read What the doctor said
 The doctor said I was fine. She said my heart was strong, my blood was good, and I could go home. I told my mother I was fine. "What did she say exactly?" she asked. I told her the doctor had said everything was good. "Everything?" "Yes." "Very good, or only good?" "Only good." My mother was silent. She told my aunt that the doctor had some doubts. My aunt told the neighbor I was in the hospital. The next morning there were flowers at my door, and a priest.
 ? What did the doctor really say? :: The writer was healthy. | She had some doubts. | The writer needed a hospital.
-? Who changed the message first? => The mother. | The writer's mother. | His mother. | Her mother. | Mom.
+? Who changed the message first? => The mother. | The writer's mother. | His mother. | Her mother. | Mom. | {The mother|The writer's mother|His mother|Her mother} changed {it|the message} first. | {The mother|The writer's mother|His mother|Her mother} did.
 ? "I can go home." The doctor said the writer {could go} home. (can go)
 
 ~sound
@@ -177,7 +177,7 @@ Mrs. Novak: Then don't correct it, erase it. A man should never start with a lie
 ~read The list on the mirror
 On my mirror there is a list from January. "I want to run every day. I must stop eating standing up. I will call Dad. I need to learn to say no." It's November. I enjoyed running for eleven days. I can't stop eating standing up; my kitchen has no chairs. I called Dad. He didn't want to talk about his knee, so we talked about the river for an hour. And yesterday my boss asked, "Can you work on Sunday?" and I heard a voice say, "No." It was mine. I'm going to keep the list.
 ? Which goal did the writer reach best? :: calling Dad and saying no | running every day | buying chairs
-? Why does the writer still eat standing up? => There are no chairs in the kitchen. | The kitchen has no chairs. | There are no chairs. | The writer's kitchen has no chairs. | The writer has no chairs.
+? Why does the writer still eat standing up? => There are no chairs in the kitchen. | The kitchen has no chairs. | There are no chairs. | The writer's kitchen has no chairs. | The writer has no chairs. | Because there are no chairs in the kitchen. | {The writer|He|She} {still eats|eats} standing up because there are no chairs {in the kitchen|there}. | Because {the kitchen has no chairs|there are no chairs|there aren't any chairs}. | There aren't any chairs in the kitchen.
 ? I need {to learn} to say no. (learn)
 
 ~sound
@@ -285,7 +285,7 @@ Lucia: Everybody enjoys eating it. They give free samples.
 Tyler: I've just decided to walk.
 Dev: What about the waterfall?
 Grace: It's frozen, Dev. It'll wait.
-? What does Dev want to see? => The frozen waterfall. | A frozen waterfall. | The waterfall. | A waterfall.
+? What does Dev want to see? => The frozen waterfall. | A frozen waterfall. | The waterfall. | A waterfall. | {Dev|He} wants to see {the frozen|a frozen|the} waterfall.
 ? Why does Tyler change his mind? :: There is free cheese. | He likes museums. | The van is broken.
 ? What does "It'll wait" mean? :: The waterfall won't go anywhere. | The van is waiting. | Dev must be patient with people.
 
@@ -401,8 +401,8 @@ Rafael: Can't you ask somebody else to do it?
 Maya: No. And don't let Walt fix anything.
 Walt: I heard that.
 Maya: I wanted you to hear it.
-? Who is the boss for two days? => Lucia. | Lucia is.
-? What doesn't Rafael want to do? => Answer the phone. | He doesn't want to answer the phone. | Answer phones.
+? Who is the boss for two days? => Lucia. | Lucia is. | Lucia is the boss for two days. | Lucia is the boss.
+? What doesn't Rafael want to do? => Answer the phone. | He doesn't want to answer the phone. | Answer phones. | Rafael doesn't want to answer the phone. | {Rafael|He} doesn't want to answer phones. | To answer the phone.
 ? Why doesn't Maya want Walt to fix anything? :: He probably makes things worse. | He is too expensive. | He is on vacation.
 
 ~read What they wanted me to be
@@ -519,7 +519,7 @@ Lucia: For the walk.
 Guard: You need a card to open this door.
 Rafael: My card is with my gloves.
 Guard: Of course it is. Go. I'll wait here to hear the end of this.
-? Why did Lucia come? => To help him. | To help Rafael. | To help him find his gloves. | To help Rafael find his gloves. | She came to help him find them. | To help him find them. | She came to help Rafael.
+? Why did Lucia come? => To help him. | To help Rafael. | To help him find his gloves. | To help Rafael find his gloves. | She came to help him find them. | To help him find them. | She came to help Rafael. | {Lucia|She} came to help {him|Rafael}. | {Lucia|She} came to help {him|Rafael} find {his gloves|them}.
 ? Why can't Rafael open the door? :: His card is with his gloves, inside. | The guard has his card. | The door is broken.
 ? Which is right for the dog? :: It came for a walk. | It came for walk. | It came to a walk.
 

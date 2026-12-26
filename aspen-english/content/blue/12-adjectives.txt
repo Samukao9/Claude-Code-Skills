@@ -61,13 +61,13 @@ Lucia: The goat has left.
 Eleanor: He gets overexcited.
 Lucia: Would you be disappointed if we put you outside?
 Eleanor: Of course not. How far outside?
-? What did the goat do? => It left. | He left. | It went away. | The goat left. | He went away.
+? What did the goat do? => It left. | He left. | It went away. | The goat left. | He went away. | {The goat|It|He} {went away|left|walked away|ran away}.
 ? "My neighbors moved" really means that... :: they went to live somewhere else | they cried | they danced
 ? Eleanor says that Lucia looks {frightened}. (frighten)
 
 ~read Practicing
 My aunt found surprises exhausting, so we told her about the party. She was touched, and then she was worried. "I'll have to look surprised," she said. She practiced in the bathroom. Through the door we could hear her being amazed, being shocked, being delighted. It was a bit frightening. "Less interested," said my cousin. "You sound like a dentist." By Friday she had it: the hand, the eyes, a small step back. It was, to be honest, quite moving. That night there were forty of us, excited and badly hidden, in the dark. We heard the key. We turned on the light and shouted. But my aunt wasn't looking at us. She'd come up the path with somebody, a tired man in a thin coat, who'd been standing at the gate, not sure about the bell. They hadn't spoken for twenty years. Her face did something that we'd never heard through the door. It wasn't a very convincing surprise. It was hardly a surprise at all.
-? Why did the aunt practice? => To look surprised. | She wanted to look surprised. | She had to look surprised. | Because she knew about the party. | So that she would look surprised.
+? Why did the aunt practice? => To look surprised. | She wanted to look surprised. | She had to look surprised. | Because she knew about the party. | So that she would look surprised. | {The aunt|She} practiced {to look surprised|because she wanted to look surprised|because she knew about the party|because she had to look surprised}. | {She|Because she} {knew|already knew} about the {party|surprise}. | So she would look surprised. | To seem surprised.
 ? What does the last sentence suggest? :: She had been waiting for him for a long time. | She didn't recognize him. | She was disappointed.
 ? My aunt found surprises {exhausting}. (exhaust)
 
@@ -184,13 +184,13 @@ Jim: Is there something moving in there?
 Rafael: That's a small gray farm cat. She feels at home.
 Jim: And how are you going to get it up the hill?
 Rafael: Slowly.
-? What was the barrel for before? => Cheese. | For cheese. | It was for cheese. | To make cheese.
-? Who's inside it? => A cat. | A small gray cat. | A small gray farm cat. | The cat.
+? What was the barrel for before? => Cheese. | For cheese. | It was for cheese. | To make cheese. | {The barrel|It} was {for|used for} {cheese|making cheese}. | {For|It was for} {making|storing} cheese.
+? Who's inside it? => A cat. | A small gray cat. | A small gray farm cat. | The cat. | There's a cat {in it|inside|inside it}. | {It's|It is} {a|the} cat. | {A|The} cat {is|is inside it}.
 ? Rafael says that it'll look {beautiful} with some paint. (beautiful or beautifully)
 
 ~read Unclaimed
 At the lost luggage sale they sell the suitcases closed. You may lift them, and you may smell them. There was a big new blue plastic one, and everybody wanted it, because it sounded expensive. My wife chose a small old brown leather one. "It feels sad," she said. It smelled of oranges. We paid eleven dollars. At home she put it on the bed, where it looked comfortable, and we sat down on each side of it and felt guilty. Inside there was a long gray wool scarf, not quite finished, with the needles still in it. There was no name; there was nothing that looked useful. "Well," I said. It's strange how a house sounds when nobody is talking. She picked up the needles. She looked at the last row for a long time, the way you look at somebody's handwriting. It was a hard winter. It's a beautiful warm scarf. You can't see it, but you can feel, if you know where, the place where one woman stopped.
-? What did the wife do with the scarf? => She finished it. | She finished knitting it. | She completed it. | She knitted the rest.
+? What did the wife do with the scarf? => She finished it. | She finished knitting it. | She completed it. | She knitted the rest. | {The wife|She|His wife} {finished|finished knitting|completed} {it|the scarf}. | {The wife|She|His wife} knitted {the rest|the rest of it}.
 ? What can you feel in the scarf? :: where a second person began | an old stain | the smell of oranges
 ? She chose a small {old} brown {leather} suitcase. (age / material)
 
@@ -306,13 +306,13 @@ Rafael: It's moving quite quickly.
 Tyler: It's going downhill. Straight toward the parking lot.
 Rafael: Is that Mr. Shaw's car?
 Tyler: It was.
-? Why is the barrel so heavy? => The cat is in it. | The cat's inside. | The cat won't get out. | There's a cat in it. | Because the cat is inside.
-? What probably happened to Mr. Shaw's car? => The barrel hit it. | It was hit by the barrel. | The barrel crashed into it. | The barrel destroyed it. | It was destroyed.
+? Why is the barrel so heavy? => The cat is in it. | The cat's inside. | The cat won't get out. | There's a cat in it. | Because the cat is inside. | Because {there's a cat in it|the cat is in it|the cat won't get out|there's a cat inside}. | {There's|There is} a cat inside. | {The barrel|It} is heavy because {the cat is inside|there's a cat in it|the cat won't get out}.
+? What probably happened to Mr. Shaw's car? => The barrel hit it. | It was hit by the barrel. | The barrel crashed into it. | The barrel destroyed it. | It was destroyed. | {The barrel|It} {hit|crashed into|destroyed|ran into} {his car|the car|it}. | {His car|Mr. Shaw's car|The car} was {hit by the barrel|destroyed|crushed|hit}. | A barrel hit it.
 ? It's {incredibly} heavy. (incredible)
 
 ~read Through the wall
 She played badly, and she played regularly: every evening at six, the same piece. We live on the other side of a thin wall. My husband counted the wrong notes quietly. There were eleven. She always stopped suddenly at the same place, and then she went back patiently to the beginning. It was terribly sad or terribly funny; we never agreed. One Tuesday it was played perfectly. It went easily past the place, and on, to an end that we'd never heard. It was beautiful. "That isn't her," said my husband. Then there was a man's voice, speaking softly, and a door. The next evening at six we sat down and waited. It began slowly. One, counted my husband; two. We'd never been so happy to hear anything done so badly. She stopped suddenly at the usual place. There was a silence. We could hear her, through the wall, breathing carefully. And then, incorrectly, bravely, she went on.
-? What was different at the end? => She didn't stop. | She went on. | She went past the place. | She continued. | She went on past the place. | She played past the usual place.
+? What was different at the end? => She didn't stop. | She went on. | She went past the place. | She continued. | She went on past the place. | She played past the usual place. | This time {she|the neighbor} {didn't stop|went on|continued|kept playing}. | {She|At the end, she|The neighbor} {kept going|kept playing|kept on playing|continued playing|went on playing|didn't go back to the beginning}. | {She didn't stop|She went on} {at the usual place|after the usual place}.
 ? Why were the couple happy to hear the wrong notes? :: It meant that she was still there. | They wanted to complain. | They hate good music.
 ? She always stopped {suddenly} at the same place. (sudden)
 
@@ -429,13 +429,13 @@ Jim: It's a note I wrote in May. Nobody's answered it.
 Mrs. Novak: It was a good note. Short. And the spelling was good, too.
 Jim: And?
 Mrs. Novak: And I'm thinking hard. Eat.
-? What keeps Jim awake? => The note. | The note he wrote. | The note he wrote in May. | A note he wrote in May. | His note.
+? What keeps Jim awake? => The note. | The note he wrote. | The note he wrote in May. | A note he wrote in May. | His note. | {The|A} note he wrote in May keeps him awake. | {The|A} note keeps him awake. | {The|His} note {does|keeps him awake}. | It's {the note|a note|the note he wrote|a note he wrote in May|his note|the note he wrote in May}. | The unanswered note.
 ? Has Mrs. Novak made up her mind? :: Not yet, but she's thinking about it. | Yes, and it's no. | She hasn't read the note.
 ? You've {hardly|barely|scarcely} touched your soup. (almost not)
 
 ~read Late
 My brother was born three weeks late, and he never caught up. He ran fast, and he got there late. He tried hard. He'd hardly sat down at the table before the rest of us were getting up. My father, who worked hard and hardly spoke, used to look at the clock. When my father was dying, the doctor called us early. I drove fast. My sister flew straight there. We sat with him all night, and he was hardly breathing, and at six the nurse said that it was a matter of minutes. At eight he was still with us. At eleven he was still with us. He was looking at the door. "He's doing well," said the nurse, who couldn't understand it. My brother got there at ten past four, breathing hard, with one shoe untied. "Am I late?" he said. My father looked at the clock for a long time. "No," he said, quite well. Then he closed his eyes.
-? Why did the father live so many hours longer? => He was waiting for his son. | He was waiting for the brother. | He was waiting for his other son. | To wait for his son. | Because he was waiting for his son.
+? Why did the father live so many hours longer? => He was waiting for his son. | He was waiting for the brother. | He was waiting for his other son. | To wait for his son. | Because he was waiting for his son. | {The father|He} {was waiting|lived so long because he was waiting|waited} for {his son|his other son|the brother|the narrator's brother}. | Because he was waiting for {the brother|his other son|the narrator's brother}. | {The father|He} wanted to see his {son|other son}.
 ? Was the brother late? :: No, not for his father. | Yes, it was too late. | We don't know when he came.
 ? He'd {hardly|barely|scarcely} sat down before we got up.
 
@@ -551,13 +551,13 @@ Dev: She played so badly that people gave her money to stop.
 Lucia: How much?
 Dev: Four hundred dollars. It was such a success that she's playing again at six.
 Lucia: That's such a good idea that I'm ashamed.
-? Why did people give Eleanor money? => To stop playing. | To stop. | So she would stop playing. | To make her stop. | They wanted her to stop. | They wanted her to stop playing.
-? How many times did they do the parade? => Three. | Three times. | 3.
+? Why did people give Eleanor money? => To stop playing. | To stop. | So she would stop playing. | To make her stop. | They wanted her to stop. | They wanted her to stop playing. | {They|People} {gave her money|paid her} {to stop|to stop playing|so she would stop playing|to make her stop}. | So {that she would|she would|she'd} {stop|stop playing}. | {People|They} {wanted|paid} her to {stop|stop playing}. | To {make|get} her {stop playing|to stop playing|to stop}.
+? How many times did they do the parade? => Three. | Three times. | 3. | They did {it|the parade} three times. | They went around three times.
 ? It was {such} a success that she's playing again.
 
 ~read A small town
 Our town was so small that "Welcome" and "Come back soon" were on the same post. We had such a short street that the band marched around it twice. There was so little news that the paper printed the weather in two languages. And there was a girl who sang so well that we didn't tell anybody. We had a meeting about it, such a long meeting that the milk turned. If they knew, they'd come. If they came, she'd go. So when a man from the radio stopped for gas one afternoon and asked if there was any talent in the place, we all looked at our shoes. "It's such a quiet town," said Mr. Hale. It was so quiet, that day. You could hear her quite clearly behind the church, hanging out the sheets. The man listened with one hand on the car. "It is quiet," he said, and he looked at us, one after another. And he drove off so slowly that she'd finished the song before he was out of sight.
-? What secret does the town keep? => A girl who sings very well. | A girl there sings beautifully. | There's a girl who sings very well. | The girl who sings. | A girl who sings so well.
+? What secret does the town keep? => A girl who sings very well. | A girl there sings beautifully. | There's a girl who sings very well. | The girl who sings. | A girl who sings so well. | {The town|It} has a girl who sings {very|really|so} well. | {There|That there} is a girl who sings {so|very|really} well there. | {There|That there} is a girl who sings {so|very|really} well. | A girl who {sings beautifully|can sing}. | There's a girl who sings beautifully. | A girl there sings {very|so|really} well.
 ? What does the man from the radio decide to do? :: keep their secret | take the girl with him | write about the town
 ? We had {such} a short street that the band marched around it twice.
 
@@ -672,13 +672,13 @@ Lucia: And why does it smell so good?
 Rafael: Mrs. Novak said it was too much hot water to waste.
 Lucia: Rafael, there are carrots in it.
 Rafael: Don't touch them. They're not soft enough.
-? Why are there carrots in the tub? => Mrs. Novak is making soup. | Mrs. Novak is cooking in it. | Mrs. Novak is making soup in it. | She's making soup. | Mrs. Novak is using the water for soup.
+? Why are there carrots in the tub? => Mrs. Novak is making soup. | Mrs. Novak is cooking in it. | Mrs. Novak is making soup in it. | She's making soup. | Mrs. Novak is using the water for soup. | Because {Mrs. Novak|she} is {making|cooking} soup in it. | Because {Mrs. Novak|she} is {making|cooking} soup. | {They're|The carrots are} for the soup. | {They're|The carrots are} for soup. | {They're|The carrots are} for Mrs. Novak's soup. | For the soup. | Mrs. Novak is {cooking|making} soup {there|with the water}. | Mrs. Novak is {cooking|making} soup.
 ? What's wrong with the size, according to Rafael? :: The people are too big. | The tub is too small. | It's too deep.
 ? The water isn't hot {enough} yet.
 
 ~read Room to grow
 My mother bought our shoes too big. "You'll grow," she said. We walked through our childhood with newspaper in our toes. The coats were big enough for two, and in hard winters there were two of us in them. Nothing was ever just right; we didn't have enough money for that. We weren't tall enough for the table or old enough for the news. And then, for about a week, in the spring when I was fourteen, everything fit. I was standing at the door. The sleeves were long enough and not too long. I could feel the ends of my shoes, and there was a boy at the gate who was almost brave enough to ring. My mother came out with wet hands. She looked at me from top to bottom, and I waited for her to say something nice. "It's too soon," she said. That Saturday we bought a coat, and it came down to my ankles. "There," said my mother, and she buttoned it all the way up. "Now you've got time."
-? Why did the mother buy everything too big? => So they could grow. | They would grow. | Because they would grow. | There wasn't enough money. | They didn't have enough money. | So that the children could grow into them.
+? Why did the mother buy everything too big? => So they could grow. | They would grow. | Because they would grow. | There wasn't enough money. | They didn't have enough money. | So that the children could grow into them. | {She|Their mother|The mother} bought {everything|them} too big {because they would grow|so they could grow into them|because they didn't have enough money}. | {Because|So} {they|the children} {would|could} grow into {them|it}. | {Because there|There} wasn't enough {money|money for new clothes every year}. | {Because they|They} {were growing|didn't have enough money}. | So that {they|the children} would grow into them.
 ? What is "too soon" in the mother's opinion? :: her daughter's growing up | the summer | the boy's visit to the shop
 ? The coats were big {enough} for two.
 
@@ -794,13 +794,13 @@ Salesman: There's a secondhand one from Switzerland. It's older, but it's more r
 Maya: Is it quieter than ours?
 Salesman: Ma'am, a war is quieter than yours. Listen to that!
 Maya: That isn't the lift. That's Eleanor. She's practicing.
-? How much does the new lift cost? => Three million dollars. | $3 million. | Three million.
-? What is the salesman hearing? => Eleanor's accordion. | Eleanor. | Eleanor playing the accordion. | Eleanor practicing. | The accordion.
+? How much does the new lift cost? => Three million dollars. | $3 million. | Three million. | {The new lift|It} costs three million dollars. | {The new lift|It} costs three million.
+? What is the salesman hearing? => Eleanor's accordion. | Eleanor. | Eleanor playing the accordion. | Eleanor practicing. | The accordion. | {He|The salesman} is hearing {Eleanor|Eleanor's accordion|Eleanor playing the accordion|the accordion|Eleanor practicing|Eleanor practicing the accordion}. | {It's|That's} {Eleanor|Eleanor's accordion|Eleanor practicing|Eleanor playing the accordion|the accordion}. | {An|Eleanor practicing the} accordion.
 ? The Swiss lift is {older}, but more reliable. (old)
 
 ~read The kitchen door
 Every June my father measured us against the kitchen door. I was taller than Ben by the width of a thumb, and the next year by less. "You're growing more slowly," my father said. It was the worst thing that anyone had ever said to me. I ate more. I slept longer. Ben, who was lazier than a cat, went up that door like a plant. When I was twelve he was taller. Later the house was sold to a younger couple with a cleaner car. Last month I was driving past, more slowly than I needed to, and they let me in. "We've painted everything but that," said the woman. There we were, lower than I remembered. And next to us, in darker ink, there was a Zoe, and there was a Max, and Max was gaining. Zoe was standing in the door with her arms folded. I bent down. "It gets easier," I told her. It's the only thing I said that day that was less than true.
-? What did the new family leave on the door? => The marks. | The lines. | The old marks. | The children's heights. | The marks of their heights. | The measurements.
+? What did the new family leave on the door? => The marks. | The lines. | The old marks. | The children's heights. | The marks of their heights. | The measurements. | {The new family|They} left {the marks|the lines|the old marks|the children's heights|the measurements|the marks on the door}. | {The|Their} {height marks|marks|heights}. | {The|His|Her} father's marks. | The marks their father made.
 ? Why does the narrator speak to Zoe? :: She sees herself in the girl. | Zoe is lost. | She wants to buy the house.
 ? Ben was {lazier} than a cat. (lazy)
 
@@ -915,13 +915,13 @@ Maya: How much smaller?
 Jim: They're for sheep.
 Maya: Sheep?
 Jim: It's a farm lift, Maya. The sooner we say no, the better.
-? Who are the Swiss chairs for? => Sheep. | They're for sheep. | For sheep.
+? Who are the Swiss chairs for? => Sheep. | They're for sheep. | For sheep. | {The Swiss chairs are|They're|They are|The chairs are} for {sheep|the sheep}.
 ? What happens the longer they wait? :: The price goes up. | The price goes down. | The lift gets rustier.
 ? The {sooner} we say no, the {better}. (soon / good)
 
 ~read A little farther
 The doctor told my husband to walk a little farther every day. He began with the gate. By May he was going as far as the bridge, and he looked much better. By June he looked better and better, and he was getting home later and later. The farther he went, the longer it took him to come back; he explained this to me with a pencil. So in July he stopped coming back. He calls me every evening at six. "I'm a bit farther than yesterday," he says. He was in Iowa; he was in Utah. He sounded younger. The house was a lot tidier, and the evenings were slightly longer than they needed to be. I bought a globe. Since Christmas he's been on the water, walking around the deck. Last night the line was much worse than usual. "Aren't you any closer to stopping?" I asked. "I've never been healthier," he said. I had my finger on the place. I went on a little, around the side. And do you know, if he goes much farther, he'll be getting nearer.
-? Why did the husband stop coming home? => He was too far away. | It took too long to come back. | It took him too long to come back. | The farther he went, the longer it took. | He had gone too far. | Coming back took too long.
+? Why did the husband stop coming home? => He was too far away. | It took too long to come back. | It took him too long to come back. | The farther he went, the longer it took. | He had gone too far. | Coming back took too long. | Because {he was too far away|he had gone too far|it took too long to come back|it took him too long to come back|coming back took too long|he was too far from home}. | {He|The husband} {had walked too far|was too far from home|went too far}. | {The husband|He} stopped because it took {too long|him too long} to come back. | It was too far.
 ? What does his wife discover with her finger? :: He'll reach home if he keeps going. | He's lost at sea. | He isn't walking at all.
 ? The {farther|further} he went, the {longer} it took him to come back. (far / long)
 
@@ -1041,13 +1041,13 @@ Dev: The other hills take four!
 Jim: In four minutes you can't even finish a sandwich.
 Dev: As far as I know, Jim, nobody pays to go slowly.
 Jim: As far as you know.
-? How long does the old lift take? => Nineteen minutes. | 19 minutes. | Nineteen.
+? How long does the old lift take? => Nineteen minutes. | 19 minutes. | Nineteen. | {The old lift|It} takes nineteen {minutes|minutes to go up}.
 ? How much would the repair cost? :: a tenth of the price of a new lift | the same as a new lift | twice as much
 ? It wouldn't be half {as} fast {as} a new one.
 
 ~read The century
 My grandmother was the same age as the century, and she never thought much of it. "It's had as many chances as I have," she said. They'd learned to walk at the same time. She'd had two husbands, and it had had two wars, and she said that hers had been nearly as loud. It hadn't been as kind to her as it might have been. She didn't owe it a penny. On the last night of 1999 we all went up to her room. She was as small as a child in that bed. The television was as loud as it would go; they were counting. "Is it finished?" she asked. "Not as long as I'm talking," said my uncle, who was as frightened as we were. Three, two, one. There were bells. We all looked at her. She was listening with her head on one side, as politely as you'd listen to a neighbor's car leaving. "Well," said my grandmother. "That one couldn't take it."
-? In what year was the grandmother born, more or less? => 1900. | In 1900. | Around 1900. | 1900 or 1901. | About 1900.
+? In what year was the grandmother born, more or less? => 1900. | In 1900. | Around 1900. | 1900 or 1901. | About 1900. | {The grandmother|She|Her grandmother|His grandmother} was born {in|around|in about} 1900. | In about 1900. | More or less in 1900. | In 1900, more or less.
 ? What does "That one couldn't take it" refer to? :: the twentieth century | the television | her second husband
 ? She was {as} small {as} a child in that bed.
 
@@ -1165,13 +1165,13 @@ Walt: "Bring somebody you like."
 Maya: Walt, that's the worst slogan I've ever heard.
 Walt: Is it?
 Maya: No. It's the best one, by far.
-? What did Walt and Joan do on the lift? => They talked. | They rode it up and down and talked. | They had conversations. | They rode up and down. | They rode it up and down.
+? What did Walt and Joan do on the lift? => They talked. | They rode it up and down and talked. | They had conversations. | They rode up and down. | They rode it up and down. | {Walt and Joan|They} {talked|had conversations|rode it up and down|rode it and talked|rode up and down and talked}. | {Talked|They sat and talked}. | They talked to each other.
 ? What will the hill probably do? :: keep the old lift and be proud of it | buy the sheep lift | close
 ? Walt had the {best} conversations of his life there. (good)
 
 ~read The best-traveled spoon
 Ours is the smallest museum in the country. It has one room. The oldest thing in it is a spoon, and the most valuable is the lock on the door. The most popular, by far, is a chair by the window, which isn't in the collection; it's mine. On the quietest day of last year, one person came. She stopped in front of the spoon. It's the most ordinary spoon you've ever seen. The card says that a soldier carried it in his pocket all the way home, and that it's the best-traveled spoon in the region. She stood there longer than anybody has. "It isn't his," she said. She opened her purse. She was the calmest person I've ever met in that room. Hers was just the same, except that it was worn down on the left. "He was left-handed," she said. I got out my key. It took the shortest time you can imagine. I'm telling you, because somebody should know. It's still the smallest museum in the country. It's one of the most honest.
-? What did the guard and the woman do? => They changed the spoons. | They exchanged the spoons. | They put the real spoon in the museum. | They swapped the spoons. | They switched the spoons. | They replaced the spoon.
+? What did the guard and the woman do? => They changed the spoons. | They exchanged the spoons. | They put the real spoon in the museum. | They swapped the spoons. | They switched the spoons. | They replaced the spoon. | {The guard and the woman|They} {changed|exchanged|swapped|switched|traded} {the spoons|spoons}. | They put {his|her|the right} spoon in the museum. | They replaced {the spoon in the museum|the spoon with the real one}. | They switched {her spoon with the museum's|the two spoons}.
 ? How did the woman know that the museum's spoon was wrong? :: It wasn't worn on the left. | It was too new. | The card had no name.
 ? It's the {most} ordinary spoon you've {ever} seen.
 

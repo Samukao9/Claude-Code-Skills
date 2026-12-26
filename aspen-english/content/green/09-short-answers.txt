@@ -66,7 +66,7 @@ Tyler: He did.
 
 ~read The twins
 Anna and Beth look the same, but they aren't. Anna gets up at five; Beth doesn't. Beth has been to nine countries; Anna hasn't, and she says she won't. Anna can remember every birthday in the family. Beth can't, but she always sends a gift, on the wrong day. When people ask, "Do you two ever fight?" Anna says, "We don't," and Beth says, "We do," and they both laugh. They are both telling the truth.
-? Who gets up early? => Anna. | Anna does.
+? Who gets up early? => Anna. | Anna does. | Anna gets up early.
 ? Beth has traveled a lot, but Anna __. :: hasn't | didn't | doesn't
 ? How can both answers be true? :: They see their fights differently. | They are lying. | They don't fight.
 
@@ -299,7 +299,7 @@ Lucia: So is mine!
 
 ~read Opposites
 My roommate gets up at six, and so does the sun, and I hate them both. He doesn't drink coffee. Neither does his plant, he says, and look how happy it is. I don't talk before nine. He doesn't either: he sings. He's never been late, and neither has the train he runs next to every morning. "We have nothing in common," I told my sister. "I don't have anything in common with my husband either," she said. "That's why we never fight over the window."
-? What does the roommate do before nine? => He sings. | Sings. | He sings songs. | Sing.
+? What does the roommate do before nine? => He sings. | Sings. | He sings songs. | Sing. | {The roommate|He} sings {before nine|songs before nine}. | The roommate sings.
 ? Does the roommate drink coffee? :: No, and neither does his plant. | Yes, and so does the writer. | Only with the plant.
 ? What is the sister's idea? :: Being different can be a good thing. | Husbands are boring. | Windows are important.
 

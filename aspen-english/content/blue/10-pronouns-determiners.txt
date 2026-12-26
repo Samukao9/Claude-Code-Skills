@@ -60,13 +60,13 @@ Maya: Nobody's in charge. We own ourselves now.
 Rafael: Then open it yourself.
 Maya: Me? I only came to put out the chairs.
 Rafael: Relax. Say something. Just don't sit on the goat.
-? What did Maya hit herself with? => The microphone. | A microphone.
+? What did Maya hit herself with? => The microphone. | A microphone. | {Maya|She} hit herself with {the|a} microphone. | With {the|a} microphone.
 ? Who's in charge of the meeting? :: nobody | Rafael | Mr. Lindgren
 ? They're introducing {themselves} to each other.
 
 ~read Dear George
 My grandfather wrote to himself. He bought the stamps himself, he walked to the mailbox by himself, and two days later he stood at the window and surprised himself. "A letter!" he'd say. We thought it was his age; my mother and my aunt looked at each other. The letters themselves were short. I saw one once. "Dear George," it said, "it rained. The tomatoes are taking care of themselves. Behave yourself." When he went into the hospital, he worried about the mail. So I bought a stamp. I don't know what I was thinking. "Dear George," I wrote, and I tried to make my hand shake like his. He opened it in bed. He read it for a long time, and I looked at my shoes. "This isn't me," he said at last. He put it under his pillow. "Write back to him," he said, "and ask him how he knew about the tomatoes."
-? Who wrote the first letters? => The grandfather himself. | The grandfather. | George. | George himself. | He did. | He wrote them himself. | The grandfather wrote them himself.
+? Who wrote the first letters? => The grandfather himself. | The grandfather. | George. | George himself. | He did. | He wrote them himself. | The grandfather wrote them himself. | {The grandfather|His grandfather|Her grandfather|He} wrote {the first letters|the first ones|them}. | {The grandfather|George} did.
 ? How does the old man feel about the new letter? :: He's glad to have an answer at last. | He's angry about it. | He doesn't notice anything.
 ? The tomatoes are taking care of {themselves}.
 
@@ -181,13 +181,13 @@ Lucia: That's Mr. Shaw. He measured our parking lot.
 Mrs. Novak: I don't care. Nobody eats on their own in front of me.
 Lucia: He says he bought a share. With his own money.
 Mrs. Novak: Then he's a neighbor of ours. Two bowls.
-? Who helped Mrs. Novak make the soup? => Nobody. | No one. | Nobody did. | She made it on her own. | She made it by herself.
-? What has Mr. Shaw done? => He bought a share. | He bought a share with his own money. | He's bought a share.
+? Who helped Mrs. Novak make the soup? => Nobody. | No one. | Nobody did. | She made it on her own. | She made it by herself. | {Nobody|No one} helped her. | {Mrs. Novak|She} made {it|the soup} {by herself|on her own|alone}.
+? What has Mr. Shaw done? => He bought a share. | He bought a share with his own money. | He's bought a share. | Mr. Shaw {bought|has bought} a {share|share with his own money}.
 ? She made it on her {own}.
 
 ~read The shed
 At the back of the yard my father had a shed of his own. He'd built it by himself, in a week, without a word. After dinner he went out there, all on his own, and there was a light, and at ten the light went off. "What does he do in there?" I asked. "He's by himself," said my mother. "That's what he does." She had her own chair and her own radio. She had sayings of her own about men and sheds. The day after the funeral she took the key from its nail. It was a real room. There was a table he'd made himself, a lamp, some boats, no bigger than your thumb. There were two chairs. One of them was worn right through. On the other there was a cushion, a green one, green being a color of hers; it must have been thirty years old, and nobody had ever sat on it. "He never said," said my mother. She stood there for quite some time. "It's cold in here," she said, and she sat down.
-? What did the mother believe about the shed? => He wanted to be alone. | Her husband wanted to be alone. | That he wanted to be alone. | He wanted to be by himself.
+? What did the mother believe about the shed? => He wanted to be alone. | Her husband wanted to be alone. | That he wanted to be alone. | He wanted to be by himself. | {The mother|She|His mother|Her mother} {believed|thought} {he|her husband|that he|that her husband} wanted to be {alone|by himself}. | That {her husband|the father} wanted to be {alone|by himself}.
 ? Who was the second chair for? :: his wife | a friend of his | nobody
 ? He'd built it by {himself}, in a week.
 
@@ -304,13 +304,13 @@ Owner: There was something on TV about an old lady and a barn door. My wife crie
 Maya: Have you ever skied?
 Owner: I've never seen snow. Is there any left?
 Maya: There's a little behind the building. It's gray, but it's yours.
-? How far is it from Miami? => Fifteen hundred miles. | 1,500 miles. | 1500 miles. | It's fifteen hundred miles.
+? How far is it from Miami? => Fifteen hundred miles. | 1,500 miles. | 1500 miles. | It's fifteen hundred miles. | It's {1,500|fifteen hundred} miles {from Miami|away}. | Fifteen hundred.
 ? What's gray? :: the snow | the building | the shoe
 ? {There} was something on TV about an old lady.
 
 ~read The street under the lake
 There's a village at the bottom of our lake. There was a flood, they say, but it wasn't a flood; it was the electric company. There were forty houses and a school, and it took eleven days to fill. In dry summers there's a cross above the water, no bigger than a hand, and people row out and tie their boats to it and have lunch. My grandmother never came. "It's wet," she said. There must have been other reasons. The year she was ninety, there was no rain from March to October, and one morning there was a street. It was gray, and it was perfectly straight. She asked me for my arm. We walked down it in our good shoes, past the bakery; there were still steps. At number nine, where there was nothing at all, she went through the gate, and closed it behind her, and stood there looking in her purse. It's a sound I still hear. There were a lot of keys in that purse. She tried them in the light, one after another.
-? What really happened to the village? => It was flooded by the electric company. | The electric company flooded it. | The electric company put it under water. | The electric company built a dam. | The electric company made a lake.
+? What really happened to the village? => It was flooded by the electric company. | The electric company flooded it. | The electric company put it under water. | The electric company built a dam. | The electric company made a lake. | The electric company {flooded the village|put the village under water}. | {It|The village} was flooded. | {It|The village} was put under water by the electric company. | {It|The village} was put under water. | {It|The village} is at the bottom of {the|a} lake.
 ? What is the grandmother looking for? :: the key to her old house | some money | her glasses
 ? In dry summers {there's|there is} a cross above the water.
 
@@ -423,13 +423,13 @@ Maya: That's Rafael. He wants some more soup.
 Eleanor: In 1961 anybody could be president. We put the names in a boot.
 Maya: And who won?
 Eleanor: Someone who wasn't in the room, dear. It's always someone who isn't in the room.
-? How did they choose a president in 1961? => They put the names in a boot. | With names in a boot. | They put names in a boot.
-? Why is Rafael raising his hand? => He wants some more soup. | He wants more soup. | Because he wants more soup.
+? How did they choose a president in 1961? => They put the names in a boot. | With names in a boot. | They put names in a boot. | {They put|By putting} {the names|names} in a boot. | {They chose him by putting|They chose one by putting} the names in a boot. | They took a name out of a boot.
+? Why is Rafael raising his hand? => He wants some more soup. | He wants more soup. | Because he wants more soup. | {Rafael|He} {wants|is raising his hand because he wants} {some more|more} soup. | {To get|To ask for} more soup. | Because he wants some more soup.
 ? "Anybody could be president" means... :: it didn't matter who | nobody wanted it | only one person could
 
 ~read Any chair
 Somebody had left a chair in the square. It was an ordinary chair, the kind you'd find in any kitchen, and for some days people walked around it. "It must belong to someone," they said. There weren't any benches in that square. The council had taken them away, so that nobody would sleep there. On Thursday an old man looked left, and looked right, and sat down. He didn't do anything. After some time he got up. By Friday there was some kind of line, and people who hardly ever said anything to anybody were saying, "Is anyone after you?" Someone brought coffee. On Sunday there were two chairs. Nobody knew anything about it. The council wrote to every house: would the owner of any chair please come and take it away. I've kept the letter. They asked me, of course, and I told them what I'm telling you. Anyone could have done it. I've got six chairs at home. I used to have eight.
-? Why had the council taken the benches away? => So that nobody would sleep there. | So nobody would sleep there. | Because people slept there. | Because people were sleeping on them. | To stop people from sleeping there.
+? Why had the council taken the benches away? => So that nobody would sleep there. | So nobody would sleep there. | Because people slept there. | Because people were sleeping on them. | To stop people from sleeping there. | {The council|They} took them away so {nobody|no one|that nobody|that no one} would sleep {there|on them}. | So {no one|that no one|nobody|that nobody} would sleep {there|on them|in the square}. | Because {people|homeless people} {slept|were sleeping} {there|on them}. | To {stop|keep} people from sleeping {there|on them|in the square}.
 ? Who put the chairs in the square? :: the narrator | the old man | the council
 ? People who hardly ever said {anything} to {anybody|anyone} were talking. (things / people)
 
@@ -549,13 +549,13 @@ Grace: Where is she?
 Walt: On the roof, with some tape. There's nobody to hold the ladder.
 Grace: Does she know about this?
 Walt: No. She knows nothing. That's how you know she's the right one.
-? How many votes did the goat get? => Eleven. | 11. | Eleven votes.
-? Why is Maya on the roof? => She's repairing the hole. | She's fixing the hole. | She's fixing the roof. | She's repairing the roof. | To fix the hole. | To repair the roof. | There's a hole in the roof.
+? How many votes did the goat get? => Eleven. | 11. | Eleven votes. | {The goat|It} got eleven votes. | {The goat|It} got eleven.
+? Why is Maya on the roof? => She's repairing the hole. | She's fixing the hole. | She's fixing the roof. | She's repairing the roof. | To fix the hole. | To repair the roof. | There's a hole in the roof. | {Maya|She} is on the roof because {there's a hole|she's fixing the hole|she's repairing the hole|there's a hole in it}. | {Maya is|Because she's|She's} {fixing|repairing} {it|the roof|the hole|a hole}. | To {fix|repair} {it|the roof|the hole}.
 ? {None} of them are candidates.
 
 ~read No pictures of Rosa
 There are no pictures of my aunt Rosa. "None?" I asked. "None," said my mother. Nobody could tell me what she'd looked like. "There was nothing special about her," said one uncle, and the other said, "She was no trouble." There was no stone, because there was no money; there were no letters, because she had no one to write to. I had her nose, somebody thought. Nobody was sure. What we do have is eleven albums. They're full of people who had no reason to be happy. There was no work that year; there was nothing on the table but a cloth. And they're laughing. My grandfather, who had no sense of humor, and who laughs in no story that's told about him, is laughing so hard that he's lost his hat. It took me thirty years. None of them is looking at me. They're all looking at something a little above the camera, somebody small, I think, on a chair.
-? Why are there no pictures of Rosa? => She was the photographer. | She took the pictures. | She took them. | She was behind the camera. | She was the one who took the pictures.
+? Why are there no pictures of Rosa? => She was the photographer. | She took the pictures. | She took them. | She was behind the camera. | She was the one who took the pictures. | {Because she|She|Rosa} {was the photographer|took the pictures|took them all|took them|took all the pictures|was behind the camera|was the one who took them|was always behind the camera}.
 ? What was special about her? :: She made everybody laugh. | Nothing at all. | She was rich.
 ? {Nobody|No one} could tell me what she'd looked like. (zero people)
 
@@ -671,13 +671,13 @@ Jim: I know. I'm the one who repairs them.
 Dev: We also have a handful of skis, eleven tents and a large amount of sausage.
 Jim: Why sausage?
 Dev: A few people paid for their shares in sausage. We had little choice.
-? How much money do they have? => Thirty-one cents. | Very little. | 31 cents. | Very little money.
-? What did some people pay with? => Sausage. | With sausage. | They paid in sausage. | Sausages.
+? How much money do they have? => Thirty-one cents. | Very little. | 31 cents. | Very little money. | They have {thirty-one cents|very little money|very little}. | They {only have|have only} thirty-one cents.
+? What did some people pay with? => Sausage. | With sausage. | They paid in sausage. | Sausages. | {Some people|They} paid {with|in} {sausage|sausages}. | {With|In} {sausage|sausages}.
 ? "Quite a few problems" means... :: many problems | not many problems | no problems
 
 ~read A few words
 My father used few words, and he used them more than once. "Well," he'd say, to a broken window, to a new baby. There wasn't much else. Only a few of us could tell one "well" from another. When I left home, he carried my bag to the bus. We had plenty of time; there were a few leaves going around in the road. I said a lot of things. I told him how little it cost to call, and how many buses there were a day. He was a man who'd had very little school, and he read the paper with one finger. Then the bus came, with hardly any people on it, and he put the bag up, and he opened his mouth, and I waited. I've had quite a few years to think about it. I've known so many people since, and they've had so much to say. "Well," said my father. It was a new one.
-? How many words does the father say at the end? => One. | Just one. | Only one. | One word.
+? How many words does the father say at the end? => One. | Just one. | Only one. | One word. | {The father|He} says {one word|only one word|just one word}. | {Only|Just} one word. | One: "well". | "Well."
 ? "It was a new one" means that... :: he had never heard that "well" before | the bus was new | his father bought a bag
 ? He'd had very {little} school.
 
@@ -793,13 +793,13 @@ Lucia: Relax. It isn't for you. It's for Mrs. Novak.
 Maya: What? Who's it from?
 Lucia: There's no name. It just says, "Your move."
 Maya: Lucia, I think I'm starting to like this job.
-? What are most of the suggestions about? => Hot tubs. | A hot tub. | They're about hot tubs.
+? What are most of the suggestions about? => Hot tubs. | A hot tub. | They're about hot tubs. | Most of {them|the suggestions} are about {hot tubs|a hot tub}. | They're about a hot tub. | About {a hot tub|hot tubs}.
 ? Who probably wrote the proposal? :: Jim, who plays chess with her | Walt, who misses Joan | Rafael, for fun
 ? {Most} of the suggestions are about hot tubs.
 
 ~read Most of it
 They divided everything on a Saturday. Most of the books were hers, and all of the records. He took half the plates; none of them matched, so it didn't matter. "Some of this is your mother's," he said. They were very polite. They used up most of a roll of tape. By four o'clock all of the rooms had an echo, and most of the light was gone, and all that was left was the dog. He'd been lying on the stairs between the two piles, all day, with his eyes going from one of them to the other. Neither had said anything about it. "Most dogs like a yard," he said. "I know," she said. She sat down on one of her boxes, and he sat down on one of his. It got dark. None of the lamps was plugged in. That was eleven years ago, and some of the boxes are still in the hall. When people ask, we tell them that the dog couldn't decide.
-? What were the couple doing that Saturday? => They were separating. | They were breaking up. | Dividing their things. | They were dividing their things. | They were getting divorced. | They were dividing everything.
+? What were the couple doing that Saturday? => They were separating. | They were breaking up. | Dividing their things. | They were dividing their things. | They were getting divorced. | They were dividing everything. | {The couple was|They were} {dividing everything|dividing their things|separating|breaking up|getting divorced|dividing up their things|splitting up}. | {Dividing everything|Separating|Breaking up|Getting divorced}.
 ? Who is telling the story? :: one of the couple | a neighbor | their child
 ? {None} of the lamps was plugged in.
 
@@ -916,13 +916,13 @@ Jim: Share a desk? With her?
 Mrs. Novak: I'll need both sides of it.
 Jim: Did you get my note?
 Mrs. Novak: I got a note. And it's my move, Jim. Don't rush me.
-? How many votes did each of them get? => Two hundred and ninety-nine. | 299. | Two hundred ninety-nine.
+? How many votes did each of them get? => Two hundred and ninety-nine. | 299. | Two hundred ninety-nine. | {Each of them|They each|Each one} got two hundred {ninety-nine|and ninety-nine} votes. | {Each of them|They each|Each one} got two hundred {ninety-nine|and ninety-nine}. | Two hundred {ninety-nine|and ninety-nine} votes. | They got two hundred ninety-nine each.
 ? What is Mrs. Novak really saying at the end? :: She's thinking about his proposal. | She wants to play right now. | She hasn't read the note.
 ? {Neither} of them lost.
 
 ~read Both doors
 There are two bakers in our village, and neither of them eats bread. They were brothers. They'd bought one oven together and loved one girl, and in 1970 they lost both. After that there was a wall through the shop, and there were two doors, and you went in through either one or the other. Nobody used both. My family was on the left. The bread was the same; the oven was behind the wall, and either brother could open it from his side. When the one on the left fell ill, no smoke came from the chimney for three days. On the fourth, both doors were open. The bread on our side was a little darker than usual. There was nobody behind the counter; there was a plate for the coins. This went on all winter. Neither of them has ever said a word about it, then or since. But at four in the morning, if you walk by, you can hear the wall: a knock, and then, after some time, a knock.
-? Who baked the bread for the left side that winter? => The other brother. | The brother on the right. | The right brother. | His brother.
+? Who baked the bread for the left side that winter? => The other brother. | The brother on the right. | The right brother. | His brother. | {The other brother|The brother on the right|His brother|The right brother} {did|baked it|baked the bread}. | The one on the right.
 ? What do the two knocks tell us? :: The brothers have begun to answer each other. | The wall is falling down. | The oven is broken.
 ? {Neither} of them has ever said a word about it.
 
@@ -1039,13 +1039,13 @@ Grace: You ate all of it!
 Rafael: All I ate was the middle. Somebody else had eaten the edge.
 Grace: Who?
 Rafael: Everyone. Isn't that the whole idea of a cooperative?
-? What was Rafael doing all evening? => Folding chairs. | He was folding chairs. | He was folding the chairs.
-? Which part of the pie did he eat? => The middle. | All of the middle. | Only the middle. | The middle of it.
+? What was Rafael doing all evening? => Folding chairs. | He was folding chairs. | He was folding the chairs. | Rafael was folding {chairs|the chairs} all evening. | Rafael was folding {chairs|the chairs}. | He was folding chairs all evening. | Folding the chairs.
+? Which part of the pie did he eat? => The middle. | All of the middle. | Only the middle. | The middle of it. | {Rafael|He} ate {the middle|all of the middle|only the middle|the middle of it|the middle of the pie}.
 ? He had a slice {every} time he walked past it.
 
 ~read The whole world
 Every winter my mother did the world. It came in a box, five thousand pieces, and it took up the whole table, so we all ate on our knees until March. She did the edges first. She did the whole of Africa in one night. The oceans took her all of January, because the sea is the same all over. Everybody was allowed to look. And every year, when it was all done, there was a hole in it. "Every time!" she'd say. "They must have made it like that." It was no bigger than a thumb, in the south, on the coast. My father would look at it, and then at her, and go out and stay with the birds all afternoon. I was fourteen when I found the piece. I was looking for a handkerchief, and it was in the pocket of her good coat. It was worn quite smooth, like a coin that's been carried its whole life. There was an entire harbor on it, and half a name.
-? Why was there a hole in the map every year? => The mother had the piece. | Her mother kept the piece. | The mother kept the piece in her pocket. | She had the piece in her pocket. | The piece was in her coat. | Because the mother kept the piece.
+? Why was there a hole in the map every year? => The mother had the piece. | Her mother kept the piece. | The mother kept the piece in her pocket. | She had the piece in her pocket. | The piece was in her coat. | Because the mother kept the piece. | Because {the mother|her mother|his mother|she} {had|kept} {the piece|the piece in her pocket}. | {His|The} mother {had|kept} the piece. | {One|A} piece was {missing|in her coat|in her pocket|in the pocket of her coat|in her mother's coat|in his mother's coat}. | Because {a piece was missing|there was a piece missing}.
 ? What does the piece tell us? :: There's a place, or a person, she never forgot. | The factory made a mistake. | She doesn't like puzzles.
 ? The puzzle took up the {whole|entire} table.
 
@@ -1162,13 +1162,13 @@ Maya: On the hill?
 Eleanor: Along the edges, dear. We'll still need somewhere to fall.
 Maya: After all these years, will they grow?
 Eleanor: Not every one. That's why you need twenty thousand.
-? What does each owner get? => A cherry seed. | One seed. | One cherry seed. | A seed. | Each owner gets one seed.
-? What's written on each jar? => A year. | The year. | There's a year on each jar.
+? What does each owner get? => A cherry seed. | One seed. | One cherry seed. | A seed. | Each owner gets one seed. | {Each owner|Everybody|Each of them|Each one} gets {a|one} {cherry seed|seed}. | They each get {a|one} {cherry seed|seed}.
+? What's written on each jar? => A year. | The year. | There's a year on each jar. | There's a year. | {Each jar|Each one} has {a year|the year} on it. | {The|A} year is written on {it|each jar|each one}. | A year is.
 ? Why does Eleanor need so many seeds? :: Only some of them will grow. | She wants to sell them. | The birds are hungry.
 
 ~read The lamps
 My grandfather lit the lamps on Harbor Street. There were sixty-two, and he lit each one by hand, with a pole, every evening. He knew each of them. This one smoked; that one went out in an east wind. He said good night to every one of them, and people set their clocks by him. When the electric light came, it took one man in an office one second. "Every lamp at once!" said the mayor, and everyone clapped. My grandfather clapped. Then he walked home by the usual way, and it took him the usual time. My grandmother watched from the window. Each time he came to a lamp, he lifted his hat. He did it every night until he died. I don't believe in things. But every winter, at about ten past six, one lamp on Harbor Street goes out. It's never the same one. The company has sent a man each time, and each time the man has written, "No fault found." It comes back on when somebody says good night.
-? What did the grandfather do after the electric light came? => He greeted every lamp. | He lifted his hat to each lamp. | He still walked past every lamp and lifted his hat. | He said good night to each lamp. | He lifted his hat to every lamp. | He walked home the usual way and lifted his hat.
+? What did the grandfather do after the electric light came? => He greeted every lamp. | He lifted his hat to each lamp. | He still walked past every lamp and lifted his hat. | He said good night to each lamp. | He lifted his hat to every lamp. | He walked home the usual way and lifted his hat. | {The grandfather|He} {lifted|still lifted|went on lifting} his hat to {every|each} lamp. | {The grandfather|He} {said good night to|greeted} {every|each} lamp. | {The grandfather|He} {walked|went on walking} past {the lamps|every lamp} {and lifted his hat|every night}. | {The grandfather|He} {walked|went on walking} past {the lamps|every lamp}. | {The grandfather|He} kept saying good night to the lamps.
 ? What does the lamp seem to want? :: to be spoken to | a new bulb | to be painted
 ? He knew {each} of them. (one by one)
 
