@@ -36,12 +36,12 @@ Do you wanna to come with us? => Do you wanna come with us? | Do you want to com
 Americans turn the T of "water" into a D, and Londoners swallow it whole. Each side believes that the other one has a cold.
 
 ~say
-{Whaddaya} mean, the bus isn't stopping? | Como assim, o ônibus não vai parar? == What do you mean, the bus isn't stopping?
-{Didja} see the size of that turkey? | Você viu o tamanho daquele peru? == Did you see the size of that turkey?
-{Lemme} guess: you could've called. | Deixa eu adivinhar: você podia ter ligado. == Let me guess: you could've called.
-{Ever tried} eating soup on a bus? | Você já tentou tomar sopa num ônibus? == Have you ever tried eating soup on a bus?
-I {should've} known that he'd bring the tuba. | Eu devia ter imaginado que ele traria a tuba.
-I {dunno} what it's worth, but I {betcha} he'll sell. | Não sei quanto vale, mas aposto que ele vende. == I don't know what it's worth, but I bet you he'll sell.
+{Whaddaya|Whaddya|~What do you} mean, the bus isn't stopping? | Como assim, o ônibus não vai parar? == What do you mean, the bus isn't stopping? == What do you mean, the bus {isn't going to stop|won't stop}?
+{Didja|~Did you} see the size of that turkey? | Você viu o tamanho daquele peru? == Did you see the size of that turkey? == Have you seen the size of that turkey?
+{Lemme|~Let me} guess: you could've called. | Deixa eu adivinhar: você podia ter ligado. == Let me guess: you could've called.
+{Ever tried|~Have you ever tried|~You ever tried} eating soup on a bus? | Você já tentou tomar sopa num ônibus? == Have you ever tried eating soup on a bus? == Have you ever tried {to eat soup|having soup|to have soup} on a bus?
+I {should've} known that he'd bring the tuba. | Eu devia ter imaginado que ele traria a tuba. == I {should've|ought to have} {known|guessed|imagined} that he'd bring the tuba.
+I {dunno|~don't know} what it's worth, but I {betcha|~bet you|~bet} he'll sell. | Não sei quanto vale, mas aposto que ele vende. == I don't know what it's worth, but I bet you he'll sell. == I don't know {what it's worth|how much it's worth}, but {I bet|I bet you|I'll bet} {he'll sell|he'll sell it|he sells|he sells it}.
 
 ~words
 slur | verb | to run your words together, so that they aren't clear | falar embolado, engolir as sílabas | He {slurred} his words. | cuidado com o substantivo: a slur = um insulto preconceituoso
@@ -105,7 +105,7 @@ What have you misheard, in any language, that turned out better than the truth?
 ? "Betcha can't eat just one" is "I {bet} you can't eat just one." (one word) || T + y = tch. || I bet you.
 ? "It's krrk minutes late." Ask for the piece: it's __ minutes late? :: how many | how much | which many || Só o pedaço que faltou. || It's how many minutes late?
 ? [Escreva por extenso] Whatcha gonna do? => What are you going to do? | What are you gonna do?
-? [Corrija] I gonna wait, but you gotta to hurry. => I'm gonna wait, but you gotta hurry. | I'm going to wait, but you've got to hurry. | I'll wait, but you've got to hurry. | I'm gonna wait, but you've got to hurry. | I'm going to wait, but you have to hurry. | I'll wait, but you gotta hurry. | I'll wait, but you have to hurry. | I'm going to wait, but you gotta hurry.
+? [Corrija] I gonna wait, but you gotta to hurry. => {I'm gonna wait|I'm going to wait|I'll wait}, but {you gotta|you've got to|you have to|you must|you need to} hurry.
 open: Retell the last thing that somebody said to you too fast, and what you wish you'd answered.
 
 ~why
@@ -160,12 +160,12 @@ Stay at will! There's plenty of pie. => Make yourself at home! There's plenty of
 In Britain a casserole is a stew. In most of America it's anything that's been baked under cheese, and around here, if there are potatoes on top, it's hotdish, and you'll be asked for the recipe.
 
 ~say
-{Ope}, just gonna {scooch past you} and get the ketchup. | Opa, só vou passar aqui para pegar o ketchup.
-He had nine helpings and said that it {wasn't too bad}. | Ele repetiu nove vezes e disse que não estava nada mal.
-{Oh, I couldn't}. Well, if nobody else wants it. | Ah, eu não posso. Bom, se ninguém mais quiser.
-{Uff da}, that's a lot of turkey for two. | Caramba, é peru demais para dois.
-They said goodbye at nine, {and by eleven} they'd reached the car. | Eles se despediram às nove, e às onze já tinham chegado ao carro.
-Your offer's certainly {different}, they told the banker, and gave him a cookie for the road. | A sua proposta é, sem dúvida, diferente, disseram ao banqueiro, e lhe deram um biscoito para a viagem.
+{Ope}, just gonna {scooch past you|scooch by you|scoot past you|scoot by you|squeeze past you|squeeze by you|sneak past you} and get the ketchup. | Opa, só vou passar aqui para pegar o ketchup. == {Ope|Oops|Sorry}, {I'm just going to|just going to} {scooch past you|scoot past you|squeeze past you|squeeze by you|squeeze by|get past you|get by|slip past you|sneak past you} {and get|to get|and grab|to grab} the ketchup.
+He had nine helpings and said that it {wasn't too bad|~wasn't bad|~wasn't bad at all|~wasn't half bad}. | Ele repetiu nove vezes e disse que não estava nada mal. == He {had nine helpings|had seconds nine times|helped himself nine times|went back nine times} and said that it {wasn't too bad|wasn't bad|wasn't bad at all|wasn't half bad}.
+{Oh, I couldn't|~Oh, I can't}. Well, if nobody else wants it. | Ah, eu não posso. Bom, se ninguém mais quiser.
+{Uff da}, that's a lot of turkey for two. | Caramba, é peru demais para dois. == {Uff da|Wow|Gosh|Geez|Oh my}, {that's|it's} {a lot of|too much} turkey for two.
+They said goodbye at nine, {and by eleven|~and at eleven} they'd reached the car. | Eles se despediram às nove, e às onze já tinham chegado ao carro. == They said goodbye at nine, and {by|at} eleven they'd {reached|already reached|gotten to|already gotten to|made it to|already made it to|arrived at|already arrived at} the car.
+Your offer's certainly {different}, they told the banker, and gave him a cookie for the road. | A sua proposta é, sem dúvida, diferente, disseram ao banqueiro, e lhe deram um biscoito para a viagem. == Your {offer|proposal} is {certainly|definitely|undoubtedly|without a doubt} different, they told the banker, and gave him a cookie for the {road|trip|journey}.
 
 ~words
 potluck | noun | a meal to which everybody brings a dish | refeição em que cada um leva um prato | We're having a {potluck}. | a potluck supper
@@ -229,8 +229,8 @@ What does your family say instead of "I love you"?
 ~test
 ? "How was his singing?" "Oh, it was __." He didn't sing again. :: different | not too bad | wonderful || O "não gostei" local. || Oh, it was different.
 ? We're going down to the lake. Do you want to come {with}? (one word) || Vir junto. || Do you want to come with?
-? [Diga em inglês] Sirva-se, e não seja tímido. => Help yourself, and don't be shy. | Help yourself, and don't be bashful. | Help yourself and don't be shy. | Help yourself and don't be bashful. | Serve yourself, and don't be shy. | Serve yourself and don't be shy.
-? [Corrija] Stay at will! This dish takes cheese. => Help yourself! This dish has cheese in it. | Help yourself! There's cheese in this dish. | Help yourself! This dish is made with cheese. | Make yourself at home! This dish has cheese in it. | Make yourself at home! There's cheese in this dish. | Make yourself at home! This dish is made with cheese.
+? [Diga em inglês] Sirva-se, e não seja tímido. => {Help yourself|Serve yourself|Dig in}, and don't be {shy|bashful}.
+? [Corrija] Stay at will! This dish takes cheese. => {Help yourself|Make yourself at home}! {This dish has cheese in it|This dish has cheese|There's cheese in this dish|This dish is made with cheese|This dish contains cheese}.
 open: You're at a potluck in the middle of a storm, and nobody can go home. Tell us who's there, what's on the table, and what isn't being said.
 
 ~why
@@ -284,12 +284,12 @@ He told a joke of bad taste. => He told a joke in bad taste. | He told a tastele
 British humour keeps a straight face and hopes that you've noticed. American humor puts a hand on your arm and says, "I'm just kidding!"
 
 ~say
-I'm {not saying} that he's slow, {but} the snail sends its regards. | Não estou dizendo que ele é lento, mas o caracol mandou lembranças.
-She has a {wry} smile and an excellent lawyer. | Ela tem um sorriso irônico e um excelente advogado.
-He's modest, he's charming, {and he wrote this card himself}. | Ele é modesto, é encantador, e foi ele mesmo que escreveu este cartão.
-I'm {so} bad at golf {that} the trees duck. | Sou tão ruim no golfe que as árvores se abaixam.
-{All kidding aside}, we'd be lost without you. | Brincadeiras à parte, estaríamos perdidos sem você.
-My broker and I share everything: {I lose the money, and he loses my number}. | Meu corretor e eu dividimos tudo: eu perco o dinheiro, e ele perde o meu número.
+I'm {not saying} that he's slow, {but} the snail sends its regards. | Não estou dizendo que ele é lento, mas o caracol mandou lembranças. == I'm not saying that he's slow, but the snail {sends|sent} {its regards|his regards|its greetings|his greetings|its love|his love}.
+She has a {wry|~dry} smile and an excellent lawyer. | Ela tem um sorriso irônico e um excelente advogado. == She has {a wry|an ironic} smile and {an excellent|a great} lawyer.
+He's modest, he's charming, {and he wrote this card himself}. | Ele é modesto, é encantador, e foi ele mesmo que escreveu este cartão. == He's modest, {he's charming|charming}, and {he wrote this card himself|he himself wrote this card|he's the one who wrote this card|it was he who wrote this card}.
+I'm {so} bad at golf {that} the trees duck. | Sou tão ruim no golfe que as árvores se abaixam. == I'm so bad at golf that the trees {duck|bend down|crouch|crouch down|lean down}.
+{All kidding aside|All joking aside|Joking aside|Kidding aside|Jokes aside|All jokes aside}, we'd be lost without you. | Brincadeiras à parte, estaríamos perdidos sem você.
+My broker and I share everything: {I lose the money, and he loses my number}. | Meu corretor e eu dividimos tudo: eu perco o dinheiro, e ele perde o meu número. == My {broker|stockbroker} and I {share|split} everything: I lose the money, and he loses my {number|phone number}.
 
 ~words
 punch line | noun | the last words of a joke, the ones that make it funny | o desfecho da piada | I always forget the {punch line}. | também: punchline
@@ -350,8 +350,8 @@ What's the funniest thing that wasn't funny at all when it happened?
 ~test
 ? She's calm, she's wise, and __. :: she's stolen my car | she's patient | she's also calm || A terceira quebra o padrão. || and she's stolen my car.
 ? I used to be a baker, but I couldn't make enough {dough}. (what bread is made of, and slang for money) || Massa e grana. || enough dough.
-? [Diga em inglês] Brincadeiras à parte, você salvou a noite. => All kidding aside, you saved the evening. | All kidding aside, you saved the night. | Joking aside, you saved the evening. | Joking aside, you saved the night. | All joking aside, you saved the evening. | All joking aside, you saved the night. | Kidding aside, you saved the night. | Kidding aside, you saved the evening. | All kidding aside, you've saved the evening. | All kidding aside, you've saved the night.
-? [Corrija] It has no grace, and it was a joke of bad taste. => It isn't funny, and it was a joke in bad taste. | It's not funny, and it was a joke in bad taste. | It isn't funny, and it was a tasteless joke. | It's not funny, and it was a tasteless joke. | It isn't funny, and the joke was in bad taste.
+? [Diga em inglês] Brincadeiras à parte, você salvou a noite. => {All kidding aside|All joking aside|Joking aside|Kidding aside|Jokes aside|All jokes aside}, {you saved|you've saved} the {evening|night}.
+? [Corrija] It has no grace, and it was a joke of bad taste. => {It isn't funny|It wasn't funny}, and {it was a joke in bad taste|it was a joke in poor taste|it was a tasteless joke|the joke was in bad taste|the joke was in poor taste}.
 open: Tell the worst joke that you know, as well as it can possibly be told.
 
 ~why
@@ -405,12 +405,12 @@ When I will be ninety, I'll still ski. => When I'm ninety, I'll still ski. | Whe
 The British would call this night brilliant, the Americans awesome, and this town not too bad. Take your pick. The language is yours now, and nobody's going to ask for it back.
 
 ~say
-{I was going to} stay for three months. | Eu ia ficar três meses.
-{If it hadn't been for} the wrong suitcase, we'd have lost the hill. | Se não fosse pela mala errada, teríamos perdido a montanha.
-My hands are fine. {It's my face that} has resigned. | As minhas mãos estão bem. Foi a minha cara que pediu demissão.
-{What I wouldn't give} to hear that accent for the first time again! | O que eu não daria para ouvir aquele sotaque pela primeira vez de novo!
-She fell twice, {got up three times}, and asked for her beer. | Ela caiu duas vezes, levantou três e pediu a cerveja dela.
-A share in the hill pays no {dividend}, {unless} you count the soup. | Uma cota da montanha não paga dividendo, a não ser que você conte a sopa.
+{I was going to} stay for three months. | Eu ia ficar três meses. == I was {going to|supposed to} stay {for three months|three months}.
+{If it hadn't been for|Had it not been for|If it weren't for|If it wasn't for|~But for|~Without} the wrong suitcase, we'd have lost the hill. | Se não fosse pela mala errada, teríamos perdido a montanha. == {If it hadn't been for|If it weren't for|If it wasn't for|Had it not been for|Without} the wrong suitcase, we'd have lost the {hill|mountain}.
+My hands are fine. {It's my face that|It's my face which} has resigned. | As minhas mãos estão bem. Foi a minha cara que pediu demissão. == My hands are {fine|okay|all right}. {It was my face that|It's my face that|My face is what|My face is the one that} {resigned|quit|has resigned|has quit}.
+{What I wouldn't give} to hear that accent for the first time again! | O que eu não daria para ouvir aquele sotaque pela primeira vez de novo! == What {I wouldn't|wouldn't I} give to hear that accent for the first time {again|once again|once more}!
+She fell twice, {got up three times}, and asked for her beer. | Ela caiu duas vezes, levantou três e pediu a cerveja dela. == She {fell twice|fell down twice|fell two times}, got up three times, and {asked for|ordered} her beer.
+A share in the hill pays no {dividend}, {unless} you count the soup. | Uma cota da montanha não paga dividendo, a não ser que você conte a sopa. == A share {in|of} the {hill|mountain} {pays no dividend|pays no dividends|doesn't pay a dividend|doesn't pay dividends|doesn't pay any dividends} unless you count the soup.
 
 ~words
 fluent | adjective | able to speak a language easily, without stopping to look for every word | fluente | She's {fluent} in three languages. | fluent in; fluency
@@ -476,8 +476,8 @@ What can you say in English now that you've never said in your mother tongue?
 ~test
 ? If it hadn't {been} for you, I'd have gone home in January. (be) || Se não fosse por você. || If it hadn't been for you.
 ? By the time the road opens, they'll {have} {eaten} everything. (eat) || Futuro perfeito. || they'll have eaten everything.
-? [Diga em inglês] Eu ia ficar só três meses. => I was only going to stay for three months. | I was only going to stay three months. | I was going to stay for only three months. | I was going to stay only three months. | I was just going to stay for three months. | I was going to stay for just three months. | I was just going to stay three months.
-? [Corrija] When I will be ninety, I'll miss of this snow. => When I'm ninety, I'll miss this snow. | When I am ninety, I'll miss this snow.
+? [Diga em inglês] Eu ia ficar só três meses. => I was {only|just} going to stay {for three months|three months}. | I was going to stay {for only|only|for just|just} three months.
+? [Corrija] When I will be ninety, I'll miss of this snow. => When {I'm|I turn} ninety, I'll miss this snow.
 open: Somebody new gets off the bus tonight and asks you what it was like. Tell them. Take as long as you like.
 
 ~why

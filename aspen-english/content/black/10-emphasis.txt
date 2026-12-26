@@ -38,12 +38,12 @@ Not only he sings, but he also cooks. => Not only does he sing, but he also cook
 "I ain't got no money" breaks two rules, and it has given America half of its best songs. Learn to hear it, to sing it, and to leave it out of your job interview.
 
 ~say
-{Never have} so many {waited} so long for so little soup. | Nunca tantos esperaram tanto por tão pouca sopa.
-{Not a word did} she {say}, but she took both umbrellas. | Ela não disse uma palavra, mas levou os dois guarda-chuvas.
-{Hardly had} the priest {opened} his mouth when the bride said yes. | Mal o padre abriu a boca, a noiva disse sim.
-{Under no circumstances should} you {feed} the poet after midnight. | Em hipótese alguma se deve alimentar o poeta depois da meia-noite.
-{Only then did} I {see} that the statue was breathing. | Só então eu vi que a estátua respirava.
-{Rarely does} a market {ring} the bell before it falls. | Raramente um mercado toca o sino antes de cair.
+{Never have} so many {waited} so long for so little soup. | Nunca tantos esperaram tanto por tão pouca sopa. == Never have so many people waited so long for so little soup.
+{Not a word did} she {say}, but she took both umbrellas. | Ela não disse uma palavra, mas levou os dois guarda-chuvas. == She didn't say a word, but {she took|took} {both umbrellas|the two umbrellas}.
+{Hardly had|Scarcely had|Barely had} the priest {opened} his mouth when the bride said yes. | Mal o padre abriu a boca, a noiva disse sim. == The priest had {hardly|scarcely|barely} opened his mouth when the bride said yes. == No sooner had the priest opened his mouth than the bride said yes. == As soon as the priest opened his mouth, the bride said yes.
+{Under no circumstances should|~Under no circumstances must|~Under no circumstances may} you {feed} the poet after midnight. | Em hipótese alguma se deve alimentar o poeta depois da meia-noite. == {Under no circumstances should the poet be fed|The poet should under no circumstances be fed|You should under no circumstances feed the poet|You should never feed the poet} after midnight.
+{Only then did} I {see|~notice|~realize} that the statue was breathing. | Só então eu vi que a estátua respirava. == It was only then that I saw that the statue was breathing.
+{Rarely does|Seldom does} a market {ring} the bell before it falls. | Raramente um mercado toca o sino antes de cair. == A market {rarely|seldom} rings the bell before {it falls|falling}. == {Rarely|Seldom} does a market ring the bell before falling.
 
 ~words
 unprecedented | adjective | never having happened before | sem precedentes, inédito | It was an {unprecedented} silence. | precedent = precedente
@@ -105,7 +105,7 @@ What would you do under no circumstances? What if somebody paid you?
 ? Only after midnight __ the real party begin. :: does | it does | is || Only after no começo: inversão. || Only after midnight does the real party begin.
 ? She hardly {ever} laughs, but when she does, bring a towel. (never or ever) || Hardly já é negativo: ever. || She hardly ever laughs.
 ? [Diga em inglês] Eu também não. (I don't like it.) => Neither do I. | Nor do I. | I don't, either. | Me neither.
-? [Corrija] Never I had seen nothing so beautiful. => Never had I seen anything so beautiful. | I had never seen anything so beautiful. | Never have I seen anything so beautiful.
+? [Corrija] Never I had seen nothing so beautiful. => Never {had|have} I seen anything so beautiful. | I {had|have} never seen anything so beautiful.
 open: Give the speech of your life, at the end of a long dinner. Thank one person, admit one thing, and turn at least three sentences around.
 
 ~covers
@@ -166,11 +166,11 @@ She's responsible of the keys. => She's responsible for the keys. | She's in cha
 "Different than" is common in America, and "different to" is common in Britain, and "different from" is safe in both. And Americans protest something, while the British protest against it.
 
 ~say
-He's {capable of} murder and {incapable of} making toast. | Ele é capaz de matar e incapaz de fazer uma torrada.
-I'm {opposed to} mornings and {in favor of} breakfast. | Sou contra as manhãs e a favor do café da manhã.
+He's {capable of} murder and {incapable of} making toast. | Ele é capaz de matar e incapaz de fazer uma torrada. == He's capable of {killing|murder} and incapable of making {toast|a piece of toast|a slice of toast}.
+I'm {opposed to|~against} mornings and {in favor of|~for} breakfast. | Sou contra as manhãs e a favor do café da manhã.
 She {blamed} the moon {for} the tides and me {for} the rest. | Ela culpou a Lua pelas marés, e a mim pelo resto.
-Nothing can {prevent} a grandmother {from} feeding you. | Nada pode impedir uma avó de te alimentar.
-They {hid} the truth {from} everyone who {asked for} it. | Eles esconderam a verdade de todos que a pediram.
+Nothing can {prevent|stop|~keep} a grandmother {from} feeding you. | Nada pode impedir uma avó de te alimentar.
+They {hid} the truth {from} everyone who {asked for} it. | Eles esconderam a verdade de todos que a pediram. == They hid the truth from all those who asked for it.
 Markets are {prone to} panic and quick to {recover from} it, until they don't. | Os mercados são propensos ao pânico e rápidos em se recuperar dele, até que não.
 
 ~words
@@ -230,7 +230,7 @@ What do you depend on, and what are you tired of depending on?
 ~test
 ? He succeeded __ losing his passport in three countries. :: in | on | at || Succeed in + -ing. || succeeded in losing.
 ? She's looking forward {to} retiring, and nobody can stop her {from} knitting. (prepositions) || Look forward to; stop from. || looking forward to; stop her from.
-? [Diga em inglês] Depende do que você quer. => It depends on what you want. | That depends on what you want. | Depends on what you want.
+? [Diga em inglês] Depende do que você quer. => {It|That|This} {depends|all depends} on what you want. | Depends on what you want.
 ? [Corrija] I'm not used with this, and nobody apologized of the noise. => I'm not used to this, and nobody apologized for the noise.
 open: Introduce somebody whom you love through what they're proud of, afraid of, good at, tired of, devoted to and incapable of.
 
@@ -265,7 +265,7 @@ For example and for instance need commas around them. Such as takes a comma only
 ? Some animals, __ cows and cousins, always come home. :: such as | as for example | such like as || Such as + exemplos. || Some animals, such as cows and cousins.
 ? There are lies that help. {For} {example|instance}, "I love it." (two words) || Seguido de vírgula. || For example, "I love it."
 Such + noun + as can also open around the word: "such cheeses as this one". Never use such as with etc. || Such as já diz que são só alguns: nunca com etc.
-? [Corrija] We sell things such as hats, boats, etc. => We sell things such as hats and boats. || Such as dispensa etc. || We sell things such as hats and boats.
+? [Corrija] We sell things such as hats, boats, etc. => We sell things {such as|like} hats and boats. | We sell hats, boats, etc. || Such as dispensa etc. || We sell things such as hats and boats.
 Namely gives the whole list, or the name itself: "one person, namely you." || Namely = a saber: não é exemplo, é a lista completa.
 ? There's one problem with the plan, __ the plan. :: namely | such as | for example || A saber. || one problem with the plan, namely the plan.
 Furthermore, moreover, in addition and besides add a point, and the new one should weigh more. || Furthermore, moreover, in addition, besides = além disso; o novo ponto deve pesar mais.
@@ -293,12 +293,12 @@ In the conclusion, I would like to thank you. => In conclusion, I would like to 
 Good American writers are careful with furthermore: three of them on one page sound like a lawyer climbing the stairs. A plain "and" often goes further. The British agree, and add "moreover" when they're cross.
 
 ~say
-He owns useless things, {such as} a left-handed cup and the truth. | Ele tem coisas inúteis, como uma xícara para canhotos e a verdade.
-Two people know the recipe, {namely} my aunt and God. | Duas pessoas conhecem a receita: a minha tia e Deus.
-{Besides} being beautiful, the bridge was imaginary. | Além de bonita, a ponte era imaginária.
-The bed was short. {Moreover}, it was occupied. | A cama era curta. Além disso, estava ocupada.
-She never apologizes. {Likewise}, her parrot admits nothing. | Ela nunca pede desculpas. O papagaio dela, do mesmo modo, não admite nada.
-The company had one real asset, {namely} trust, and it wasn't on the balance sheet. | A empresa tinha um único ativo de verdade, a confiança, e ele não estava no balanço.
+He owns useless things, {such as|~like|~for example|~for instance} a left-handed cup and the truth. | Ele tem coisas inúteis, como uma xícara para canhotos e a verdade. == He {has|owns} useless things, {such as|like} a {left-handed cup|left-handed mug|cup for left-handed people|cup for lefties} and the truth.
+Two people know the recipe, {namely} my aunt and God. | Duas pessoas conhecem a receita: a minha tia e Deus. == Two people know the recipe: my aunt and God.
+{Besides|In addition to|~As well as|~Apart from|~Aside from} being beautiful, the bridge was imaginary. | Além de bonita, a ponte era imaginária. == {Besides|In addition to} being {pretty|beautiful}, the bridge was imaginary.
+The bed was short. {Moreover|Furthermore|In addition|Besides|~Also|~Additionally|~What's more}, it was occupied. | A cama era curta. Além disso, estava ocupada.
+She never apologizes. {Likewise|Similarly|~In the same way}, her parrot admits nothing. | Ela nunca pede desculpas. O papagaio dela, do mesmo modo, não admite nada. == She never {apologizes|says sorry}. {Likewise|Similarly}, her parrot {admits nothing|doesn't admit anything}. == She never apologizes. Her parrot, {likewise|similarly}, {admits nothing|doesn't admit anything}.
+The company had one real asset, {namely} trust, and it wasn't on the balance sheet. | A empresa tinha um único ativo de verdade, a confiança, e ele não estava no balanço. == The {company|firm} had {one|only one|a single} real asset, trust, and it wasn't on the balance sheet.
 
 ~words
 furthermore | adverb | and there's something more | além disso, ademais | {Furthermore}, he can't cook. | formal; sinônimo: moreover
@@ -358,8 +358,8 @@ What would you write on the back of your own envelope?
 ~test
 ? She collects sounds, __ rain on a tent and doors in the night. :: such as | namely that | as example || Exemplos: such as. || such as rain on a tent.
 ? Only one person laughed, {namely} the judge. (that is to say, one word) || A saber. || namely the judge.
-? [Diga em inglês] Além de cozinhar bem, ela canta. => Besides cooking well, she sings. | In addition to cooking well, she sings. | Besides being a good cook, she sings. | Besides cooking well, she also sings. | In addition to cooking well, she also sings.
-? [Corrija] In the conclusion, besides of the noise, we had problems such as rats, etc. => In conclusion, besides the noise, we had problems such as rats. | In conclusion, in addition to the noise, we had problems such as rats.
+? [Diga em inglês] Além de cozinhar bem, ela canta. => {Besides|In addition to|As well as} {cooking well|being a good cook}, she {sings|also sings}.
+? [Corrija] In the conclusion, besides of the noise, we had problems such as rats, etc. => In conclusion, {besides|in addition to|apart from|aside from} the noise, we had problems {such as|like} rats.
 open: Close this season. Write your own final report: what you did, what you learned, for example what, whom you'd like to thank, and one thing, namely the most important one.
 
 ~covers

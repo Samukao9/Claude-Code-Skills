@@ -37,12 +37,12 @@ I'm thinking in leaving. => I'm thinking about leaving. | I'm thinking of leavin
 An American calls you, and a Brit rings you or gives you a ring. "I've been meaning to" means "I haven't" on both sides of the ocean.
 
 ~say
-I {was about to} say no, and then you brought out the pie. | Eu já ia dizer que não, e aí você trouxe a torta.
-She{'s always leaving} notes for people who don't exist. | Ela vive deixando bilhetes para gente que não existe.
-He {would} whistle in the dark, and the dark {would} whistle back. | Ele assobiava no escuro, e o escuro assobiava de volta.
-I{'ve been meaning to} read your book. It's holding up my bed. | Faz tempo que eu quero ler o seu livro. Ele está segurando a minha cama.
-I {was wondering} whether you still have my father's coat. | Eu queria saber se você ainda está com o casaco do meu pai.
-We {were about to} sell when the price fell, so now we're investing {for the long term}. | Já íamos vender quando o preço caiu, então agora investimos a longo prazo.
+I {was about to|was just about to|~was going to} say no, and then you brought out the pie. | Eu já ia dizer que não, e aí você trouxe a torta. == I was {about to|going to} say no, and then you brought the pie.
+She{'s always leaving|~keeps leaving} notes for people who don't exist. | Ela vive deixando bilhetes para gente que não existe.
+He {would|~used to} whistle in the dark, and the dark {would} whistle back. | Ele assobiava no escuro, e o escuro assobiava de volta. == He {whistled|used to whistle} in the dark, and the dark {whistled|used to whistle} back.
+I{'ve been meaning to} read your book. It's holding up my bed. | Faz tempo que eu quero ler o seu livro. Ele está segurando a minha cama. == I've {been wanting|wanted|been meaning} to read your book for {a while|ages|a long time|some time}. It's holding up my bed.
+I {was wondering|~wanted to know|~wonder} whether you still have my father's coat. | Eu queria saber se você ainda está com o casaco do meu pai. == {I was wondering if|I wanted to know if|I'd like to know if|I'd like to know whether} you still have my father's {coat|jacket}.
+We {were about to|were just about to|~were going to} sell when the price fell, so now we're investing {for the long term}. | Já íamos vender quando o preço caiu, então agora investimos a longo prazo. == We were {about to|going to} sell when the price {fell|dropped}, so now {we invest|we're investing} {for the long term|long term|in the long term}.
 
 ~words
 wistful | adjective | sad in a gentle way, about something that you'd like to have or to have back | saudoso, melancólico | He gave me a {wistful} smile. | o adjetivo inglês mais perto da nossa saudade
@@ -105,8 +105,8 @@ What would your grandparents do on Sunday afternoons? Tell it with would.
 ~test
 ? I was __ to blow out the candles when the lights came back. :: about | near | almost || Was about to. || I was about to blow out the candles.
 ? He's usually lazy, but his mother-in-law's here, so he's {being} helpful. (be) || Só por hoje: he's being. || he's being helpful.
-? [Diga em inglês] Faz tempo que eu quero te ligar. => I've been meaning to call you. | I've been wanting to call you. | I've been meaning to call you for a while. | I've been wanting to call you for a while. | I've been meaning to call you for a long time. | I've been wanting to call you for a long time. | I've been meaning to call you for ages.
-? [Corrija] I was almost calling you, because I felt your lack. => I was about to call you, because I missed you. | I almost called you, because I missed you. | I was just about to call you, because I missed you. | I nearly called you, because I missed you.
+? [Diga em inglês] Faz tempo que eu quero te ligar. => I've {been meaning|been wanting|wanted} to call you {for a while|for a long time|for ages|for some time}. | I've been {meaning|wanting} to call you.
+? [Corrija] I was almost calling you, because I felt your lack. => I {was about to call|was just about to call|almost called|nearly called|was going to call} you, because I missed you.
 open: Call somebody whom you've lost sight of. Say what you've been meaning to say, let them answer, and leave the door open when you hang up.
 
 ~why
@@ -163,12 +163,12 @@ He has the risk to fall. => He might fall. | He's in danger of falling. | He's l
 Ask whether it's going to rain, and a Brit may say "I shouldn't think so." An American says "I doubt it", and bets five dollars.
 
 ~say
-Feed it once, and it{'s bound to} come back with its family. | Dê comida uma vez, e é certo que ele volta com a família.
-The cake's gone, so we {might as well} eat the candles. | O bolo acabou, então já que estamos aqui, vamos comer as velas.
-{There's no way} that's your real hair. | Não é possível que esse seja o seu cabelo de verdade.
-The groom {is to} arrive at noon. Nobody{'s to} mention the swan. | O noivo deve chegar ao meio-dia. Ninguém deve mencionar o cisne.
-You {can't possibly} miss it. It's the only house that's on fire. | Não tem como errar. É a única casa que está pegando fogo.
-A deal that {can't possibly} fail {is liable to} take the bank with it. | Um negócio que não tem como dar errado é bem capaz de levar o banco junto.
+Feed it once, and it{'s bound to|~'s sure to|~'s certain to} come back with its family. | Dê comida uma vez, e é certo que ele volta com a família. == Feed it once, and it {is sure to|is certain to|will definitely|will certainly|will surely} come back with {its|the} family.
+The cake's gone, so we {might as well|may as well} eat the candles. | O bolo acabou, então já que estamos aqui, vamos comer as velas. == The cake {is gone|is finished|ran out}, so {we might as well|we may as well|since we're here, let's|as we're here, let's} eat the candles.
+{There's no way} that's your real hair. | Não é possível que esse seja o seu cabelo de verdade. == That {can't be|can't possibly be|couldn't be|couldn't possibly be} your real hair. == It's impossible that that's your real hair.
+The groom {is to|~should|~must|~is supposed to|~is due to} arrive at noon. Nobody{'s to} mention the swan. | O noivo deve chegar ao meio-dia. Ninguém deve mencionar o cisne. == The groom {should|must|is supposed to|is due to|is to} arrive at {noon|midday}. Nobody {should|must|is to|is supposed to} mention the swan.
+You {can't possibly} miss it. It's the only house that's on fire. | Não tem como errar. É a única casa que está pegando fogo. == {You can't miss it|You can't go wrong|There's no way to miss it|There's no missing it}. It's the only house {that's on fire|on fire|that's burning}.
+A deal that {can't possibly} fail {is liable to|~is likely to|~may well|~is apt to} take the bank with it. | Um negócio que não tem como dar errado é bem capaz de levar o banco junto. == A deal that {can't go wrong|can't fail|can't possibly go wrong|can't possibly fail} {is liable to|is likely to|may well|might well|could well} take the bank {with it|along with it|down with it}.
 
 ~words
 liable | adjective | likely to do something bad; responsible by law | sujeito a, capaz de (algo ruim); responsável por lei | It's {liable} to explode. | liable for = responsável por (dívida, dano)
@@ -230,8 +230,8 @@ When did a foregone conclusion turn out to be wrong?
 ~test
 ? He's eaten the whole jar. He's __ to feel sick. :: bound | able | allowed || É certo que vai. || He's bound to feel sick.
 ? We've missed the train, so we {might|may} as well have lunch. (modal) || Nada a perder. || we might as well have lunch.
-? [Diga em inglês] É bem provável que chova. => It's very likely to rain. | It may well rain. | It'll probably rain. | It's quite likely to rain. | It's highly likely to rain. | It's very likely that it'll rain. | It's highly likely that it'll rain. | It's very likely that it will rain. | It will probably rain. | It could well rain. | It might well rain.
-? [Corrija] It's capable to snow, and he has the risk to fall. => It may snow, and he might fall. | It might snow, and he might fall. | It may snow, and he's liable to fall. | It might snow, and he's liable to fall. | It may well snow, and he might fall. | It may well snow, and he's liable to fall. | It's likely to snow, and he might fall. | It's likely to snow, and he's liable to fall. | It could snow, and he might fall. | It could snow, and he's liable to fall. | It may snow, and he may fall. | It may snow, and he could fall. | It may snow, and he's in danger of falling. | It might snow, and he's in danger of falling.
+? [Diga em inglês] É bem provável que chova. => It's {very likely|quite likely|highly likely|likely} {to rain|that it'll rain|that it's going to rain}. | It {may well|might well|could well|will probably|will most likely|will very likely} rain. | It's {probably|most likely} going to rain. | There's a good chance {of rain|that it'll rain}.
+? [Corrija] It's capable to snow, and he has the risk to fall. => It {may|might|could|may well|might well|could well|is likely to|is liable to} snow, and he {might fall|may fall|could fall|is liable to fall|is likely to fall|is in danger of falling|is at risk of falling|runs the risk of falling|risks falling}.
 open: Somebody's about to decide something about you: a job, a house, an exam. Tell a friend what's bound to happen, what may well happen, and what can't possibly.
 
 ~why

@@ -13,11 +13,11 @@ With a noun, the person can vanish: "A decision was made." By whom? People in tr
 ? Which sentence hides the person who did it? __ :: There was a failure to lock the lion's door. | I forgot to lock the lion's door. | The guard didn't lock the lion's door. || Procure a frase sem pessoa. || There was a failure to lock...
 These nouns are carried by light verbs: make a decision, give an explanation, conduct a review, reach an agreement. || O substantivo pede um verbo leve: make, give, conduct, reach...
 ? The board will __ a review of the soup. :: conduct | realize | do the || Conduct a review = fazer uma avaliação. || conduct a review.
-? [Reescreva com made] They decided quickly. => They made a quick decision. | They made the decision quickly. | They made their decision quickly. | They made a decision quickly. || Decide = make a decision; quickly vira quick. || They made a quick decision.
+? [Reescreva com made] They decided quickly. => They made {a quick decision|the decision quickly|their decision quickly|a decision quickly}. || Decide = make a decision; quickly vira quick. || They made a quick decision.
 A noun can pick up the whole sentence before it: "He refused. This refusal cost him his hat." || Um substantivo retoma a frase anterior: esta recusa...
 ? The goat wouldn't move. This __ delayed the wedding by an hour. :: refusal | refuse | refusing it || Refusal = recusa. (Refuse, substantivo, é lixo.) || This refusal.
 To translate jargon, ask who does what. || Para desfazer o jargão: quem faz o quê?
-? [Diga com uma pessoa e um verbo] The cancellation of the party was announced by the mayor. => The mayor announced that the party was canceled. | The mayor announced that the party had been canceled. | The mayor canceled the party. | The mayor said that the party was canceled. | The mayor said that the party had been canceled. | The mayor announced that he was canceling the party. | The mayor announced that she was canceling the party. || Comece por The mayor. || The mayor announced that the party was canceled.
+? [Diga com uma pessoa e um verbo] The cancellation of the party was announced by the mayor. => The mayor {announced that|announced|said that|said} {the party was canceled|the party had been canceled|he was canceling the party|she was canceling the party}. | The mayor canceled the party. || Comece por The mayor. || The mayor announced that the party was canceled.
 
 ~form
 verb | noun | in a letter
@@ -37,11 +37,11 @@ In Britain you can take a decision; in America you can only make one. In both co
 
 ~say
 The {discovery} of the tunnel led to the {disappearance} of the cheese. | A descoberta do túnel levou ao desaparecimento do queijo.
-Her {refusal} to laugh was his greatest {failure}. | A recusa dela em rir foi o maior fracasso dele.
-There's been a slight {misunderstanding} about the piranhas. | Houve um pequeno mal-entendido a respeito das piranhas.
-They reached an {agreement} after the {departure} of the lawyers. | Eles chegaram a um acordo depois da partida dos advogados.
-The {arrival} of the baby led to the {cancellation} of sleep. | A chegada do bebê levou ao cancelamento do sono.
-A {reduction} in staff means that somebody's mother is going home with a box. | Uma redução de pessoal quer dizer que a mãe de alguém está indo para casa com uma caixa.
+Her {refusal} to laugh was his greatest {failure}. | A recusa dela em rir foi o maior fracasso dele. == Her refusal to laugh was his biggest failure.
+There's been a slight {misunderstanding} about the piranhas. | Houve um pequeno mal-entendido a respeito das piranhas. == There {was|has been} a {small|slight|little} misunderstanding {about|regarding|over} the piranhas.
+They reached an {agreement} after the {departure} of the lawyers. | Eles chegaram a um acordo depois da partida dos advogados. == They {reached|came to} an agreement after the {lawyers' departure|lawyers left|departure of the lawyers}.
+The {arrival} of the baby led to the {cancellation} of sleep. | A chegada do bebê levou ao cancelamento do sono. == The baby's arrival led to the cancellation of sleep.
+A {reduction} in staff means that somebody's mother is going home with a box. | Uma redução de pessoal quer dizer que a mãe de alguém está indo para casa com uma caixa. == A {staff reduction|staff cut|reduction in personnel} means that somebody's mother is going home with a box.
 
 ~words
 acquisition | noun | the act of buying a company, or of getting something new | aquisição | The {acquisition} cost nine million. | M&A = mergers and acquisitions; language acquisition
@@ -103,8 +103,8 @@ Which sentence in your life needed a person and a verb, and didn't have them?
 ~test
 ? The sudden __ of the magician worried the rabbit. :: disappearance | disappear | disappearing him || Substantivo de disappear. || The sudden disappearance.
 ? They gave no {explanation} for the smell. (explain) || Explain, explanation. || no explanation for the smell.
-? [Diga em inglês] Nós precisamos tomar uma decisão. => We need to make a decision. | We have to make a decision. | We must make a decision.
-? [Corrija] We made a research, and the discover surprised us. => We did some research, and the discovery surprised us. | We did research, and the discovery surprised us. | We conducted research, and the discovery surprised us. | We carried out some research, and the discovery surprised us.
+? [Diga em inglês] Nós precisamos tomar uma decisão. => We {need to|have to|must} {make|come to|reach} a decision.
+? [Corrija] We made a research, and the discover surprised us. => We {did some research|did research|conducted research|conducted some research|carried out some research|carried out research}, and the discovery surprised us.
 open: Announce the end of something small that everybody loves. Do it first in the language of a company, and then again in the language of a person who's going to miss it.
 
 ~why
@@ -158,12 +158,12 @@ The results suggest us to wait. => The results suggest that we should wait. | Th
 A British expert who says "quite interesting" may mean "boring". An American expert says "super interesting", and may mean the same. In both cases, watch the eyebrows.
 
 ~say
-{It would appear that} the ghost pays rent. | Ao que parece, o fantasma paga aluguel.
-The fish {may well} have been older than the chef. | É bem possível que o peixe fosse mais velho que o chef.
-Love, {to some extent}, is a problem of parking. | O amor, até certo ponto, é um problema de estacionamento.
-He's {arguably} the worst singer who's ever made me cry. | Ele é possivelmente o pior cantor que já me fez chorar.
-{As far as} we know, nobody has ever come back to complain. | Até onde sabemos, ninguém jamais voltou para reclamar.
-Prices {tend to} rise just after an expert says that they won't. | Os preços tendem a subir logo depois que um especialista diz que não vão subir.
+{It would appear that|It would appear|It would seem that|It would seem|~It appears that|~It seems that|~Apparently} the ghost pays rent. | Ao que parece, o fantasma paga aluguel. == The ghost {seems|appears|would appear} to pay rent.
+The fish {may well|might well|~could well} have been older than the chef. | É bem possível que o peixe fosse mais velho que o chef. == It's {quite possible|very possible|entirely possible} that the fish was older than the chef.
+Love, {to some extent|to a certain extent|~up to a point|~to some degree}, is a problem of parking. | O amor, até certo ponto, é um problema de estacionamento. == {To some extent|To a certain extent|Up to a point}, love is a {parking problem|problem of parking}. == Love is, {to some extent|to a certain extent|up to a point}, a {parking problem|problem of parking}.
+He's {arguably|~possibly|~probably|~perhaps} the worst singer who's ever made me cry. | Ele é possivelmente o pior cantor que já me fez chorar. == He's {arguably|possibly} the worst singer who ever made me cry.
+{As far as|~So far as} we know, nobody has ever come back to complain. | Até onde sabemos, ninguém jamais voltou para reclamar. == As far as we know, nobody ever came back to complain. == To our knowledge, nobody has ever come back to complain.
+Prices {tend to} rise just after an expert says that they won't. | Os preços tendem a subir logo depois que um especialista diz que não vão subir. == Prices tend to {rise|go up} {just after|right after|soon after|shortly after} an expert says that they {won't|won't rise|won't go up}.
 
 ~words
 arguably | adverb | used when you could defend an opinion, but others might disagree | possivelmente, pode-se dizer que | It's {arguably} the ugliest bridge in Europe. | não é "discutivelmente": tende para o sim
@@ -225,9 +225,9 @@ What do people say about your country that's true only to some extent?
 
 ~test
 ? He's never been here, and yet he __ to know where the cookies are. :: seems | seems that | suggests || Seem to + verbo. || he seems to know.
-? It {would} appear that we've been invited by mistake. (one word) || It would appear that. || It would appear that we've been invited by mistake.
+? It {would|~does|~may|~might} appear that we've been invited by mistake. (one word) || It would appear that. || It would appear that we've been invited by mistake.
 ? [Diga em inglês] Ele tende a exagerar. => He tends to exaggerate. | He has a tendency to exaggerate.
-? [Corrija] According to me, the soup seems be poisoned. => In my opinion, the soup seems to be poisoned. | In my view, the soup seems to be poisoned. | I think the soup seems to be poisoned. | In my opinion, the soup seems poisoned. | I think that the soup seems to be poisoned.
+? [Corrija] According to me, the soup seems be poisoned. => {In my opinion|In my view|I think|I think that|To me} the soup {seems to be|seems|appears to be} poisoned.
 open: Something strange was found in the garden this morning. Report on it: what's certain, what's likely, what's possible, and what nobody dares to say.
 
 ~why
@@ -254,7 +254,7 @@ scene: Mrs. Novak has called to say one thing. That was forty minutes ago. Rafae
 Well buys you a second, or makes a no softer. So starts a story, or comes back to it. || Well ganha tempo e suaviza; so abre ou retoma a história.
 ? "Do you like my hat?" "__, it's certainly big." :: Well | So | Right || Well antes de uma resposta delicada. || Well, it's certainly big.
 Anyway brings you back to the main road. || Anyway = enfim, voltando ao assunto.
-? And that's how the parrot learned to swear. {Anyway}, about your operation. (back to the main thing) || Uma palavra, começa com a. || Anyway, about your operation.
+? And that's how the parrot learned to swear. {Anyway|~So anyway|~So|~Now}, about your operation. (back to the main thing) || Uma palavra, começa com a. || Anyway, about your operation.
 Speaking of which, by the way and that reminds me open a side road. || Por falar nisso, a propósito, isso me lembra que...
 ? Speaking {of} soup, who's that in the pot? (preposition) || Speaking of. || Speaking of soup.
 ? That {reminds} me: you still owe me a goat. (remind) || That reminds me. || That reminds me.
@@ -282,12 +282,12 @@ He missed the bus, and like this we got married. => He missed the bus, and that'
 "Mind you" and "to cut a long story short" are at home in Britain. Americans say "then again" and "to make a long story short", and then they, too, go on for an hour.
 
 ~say
-{Well}, it was a funeral. {Mind you}, the food was excellent. | Bom, era um enterro. Se bem que a comida estava ótima.
-{So, anyway}, the horse is fine, and we're not allowed back. | Enfim, o cavalo está bem, e nós não podemos mais voltar lá.
+{Well}, it was a funeral. {Mind you|~Then again|~But}, the food was excellent. | Bom, era um enterro. Se bem que a comida estava ótima. == Well, it was a funeral. {Mind you|Then again|But}, the food was {great|wonderful}. == Well, it was a funeral. The food was {great|excellent}, though.
+{So, anyway|Anyway|~So}, the horse is fine, and we're not allowed back. | Enfim, o cavalo está bem, e nós não podemos mais voltar lá. == Anyway, the horse is {fine|okay|all right}, and we {can't go back|can't go back there|can't go back there anymore|can't go there anymore|aren't allowed back}.
 He's an artist. {I mean}, he lives with his mother. | Ele é artista. Quer dizer, mora com a mãe.
-{Speaking of} ghosts, your ex called. | Por falar em fantasmas, o seu ex ligou.
-{Where was I}? Oh, {right}. Under the table. | Onde eu estava? Ah, é. Debaixo da mesa.
-Nobody knows what the market will do. {Then again}, nobody gets paid for saying so. | Ninguém sabe o que o mercado vai fazer. Por outro lado, ninguém é pago para dizer isso.
+{Speaking of|~Talking of} ghosts, your ex called. | Por falar em fantasmas, o seu ex ligou.
+{Where was I}? Oh, {right|~yes|~yeah}. Under the table. | Onde eu estava? Ah, é. Debaixo da mesa.
+Nobody knows what the market will do. {Then again|~On the other hand|~But then|~Mind you}, nobody gets paid for saying so. | Ninguém sabe o que o mercado vai fazer. Por outro lado, ninguém é pago para dizer isso. == Nobody knows what the market will do. {Then again|On the other hand}, nobody {is paid|gets paid} to {say so|say that|say it}.
 
 ~words
 ramble | verb | to talk for a long time in a confused way; to walk with no hurry | divagar, falar sem parar; vaguear | He {rambled} about his knees for an hour. | a rambling speech
@@ -346,8 +346,8 @@ Who in your family can't tell a short story? Do the voice.
 ~test
 ? The wedding was lovely. __, nobody has found the groom yet. :: Mind you | Speaking of which | That's how || Se bem que... || Mind you, nobody has found the groom yet.
 ? He's my brother. I {mean}, he's my brother until Sunday. (mean) || Quer dizer. || I mean.
-? [Diga em inglês] Por falar nisso, onde está o bolo? => Speaking of which, where's the cake? | Speaking of which, where is the cake? | Speaking of that, where's the cake? | By the way, where's the cake?
-? [Corrija] In the end of the movie the dog speaks. By the way of dogs, where's yours? => At the end of the movie the dog speaks. Speaking of dogs, where's yours? | In the end, the dog speaks. Speaking of dogs, where's yours?
+? [Diga em inglês] Por falar nisso, onde está o bolo? => {Speaking of which|Speaking of that|By the way|That reminds me}, where's the cake?
+? [Corrija] In the end of the movie the dog speaks. By the way of dogs, where's yours? => {At the end of the movie|In the end} the dog {speaks|talks}. {Speaking of dogs, where's yours|By the way, where's your dog}?
 open: You have to tell an old friend one piece of news, and you're afraid to. Wander, digress, come back, and get there in the end.
 
 ~why
@@ -402,12 +402,12 @@ Hopely, it won't bite. => Hopefully, it won't bite. | Hopefully it won't bite. :
 British politicians love "quite frankly", and American car dealers love "to be honest with you". On both sides of the ocean, hold on to your wallet.
 
 ~say
-{Sadly}, the only witness was a parrot, and it had a lawyer. | Infelizmente, a única testemunha era um papagaio, e ele tinha advogado.
-{Admittedly}, I've never read it, but I've carried it around for years. | Admito que nunca li, mas carrego o livro comigo há anos.
-They {reportedly} met in an elevator and never got out. | Segundo consta, eles se conheceram num elevador e nunca saíram.
-{To my horror}, the baby looked exactly like the dentist. | Para o meu horror, o bebê era a cara do dentista.
-{Understandably}, the chicken refused to comment. | Compreensivelmente, a galinha não quis comentar.
-The bank was {ostensibly} solid. {Officially}, so was the ship. | O banco era, em tese, sólido. Oficialmente, o navio também era.
+{Sadly|Unfortunately|~Regrettably}, the only witness was a parrot, and it had a lawyer. | Infelizmente, a única testemunha era um papagaio, e ele tinha advogado. == Unfortunately, the only witness was a parrot, and he had a lawyer.
+{Admittedly}, I've never read it, but I've carried it around for years. | Admito que nunca li, mas carrego o livro comigo há anos. == {Admittedly|I admit|I admit that|I must admit|I must admit that|I have to admit|I have to admit that} I've never read it, but {I've carried|I've been carrying} {it|the book} {around|with me|around with me} for years.
+They {reportedly|~allegedly|~apparently|~supposedly} met in an elevator and never got out. | Segundo consta, eles se conheceram num elevador e nunca saíram. == {Reportedly|Apparently|Allegedly|Supposedly}, they met in an elevator and never got out.
+{To my horror}, the baby looked exactly like the dentist. | Para o meu horror, o bebê era a cara do dentista. == To my horror, the baby {was the spitting image of|looked just like} the dentist.
+{Understandably}, the chicken refused to comment. | Compreensivelmente, a galinha não quis comentar. == Understandably, the {chicken|hen} {didn't want to comment|refused to comment|wouldn't comment|declined to comment}.
+The bank was {ostensibly|~supposedly|~theoretically} solid. {Officially}, so was the ship. | O banco era, em tese, sólido. Oficialmente, o navio também era. == The bank was {supposedly|ostensibly|in theory} solid. Officially, the ship was, too.
 
 ~words
 candid | adjective | saying openly what you think, even when it isn't comfortable | franco, sincero | She was {candid} about the money. | falso amigo: cândido = innocent; a candid photo = foto espontânea
@@ -467,7 +467,7 @@ What did your family ostensibly do on Sundays? And what was it really about?
 ~test
 ? The duke __ married his gardener. The palace won't say yes or no. :: reportedly | understandably | hopefully || Segundo consta. || The duke reportedly married his gardener.
 ? {Hopefully}, the elephant has forgotten. (hope) || Tomara que... || Hopefully, the elephant has forgotten.
-? [Diga em inglês] Para minha surpresa, ela riu. => To my surprise, she laughed.
+? [Diga em inglês] Para minha surpresa, ela riu. => {To|Much to} my surprise, she laughed.
 ? [Corrija] For my horror, he answered honest: he was reported the owner of the snake. => To my horror, he answered honestly: he was reportedly the owner of the snake.
 open: You're the spokesperson for somebody who's in trouble: a king, a football team, your cat. Face the press, and don't lie once.
 
@@ -495,7 +495,7 @@ scene: Ms. Okafor has decided. The bank can't work for Mr. Pike, since half of t
 ~teach
 English has two families of words: short old ones, and long ones from Latin. Ask, inquire. Buy, purchase. The long ones wear a tie. || Palavras curtas são do dia a dia; as longas, latinas, são formais. São as que parecem com o português, e por isso o brasileiro soa engravatado.
 ? Which one would you say to a friend? __ :: Can you help me move? | Could you assist me with my relocation? | I require assistance in relocating. || Palavras curtas. || Can you help me move?
-? [Diga de um jeito simples] Do you require any assistance? => Do you need help? | Do you need any help? | Need help? | Need any help? | Do you need a hand? | Need a hand? || Require = need; assistance = help. || Do you need any help?
+? [Diga de um jeito simples] Do you require any assistance? => {Do you need help|Do you need any help|Need help|Need any help|Do you need a hand|Need a hand|Can I help|Can I help you|Do you want some help|Want some help}? || Require = need; assistance = help. || Do you need any help?
 Phrasal verbs loosen a sentence, and single verbs tighten it: put off, postpone; get in touch with, contact. || Phrasal verb relaxa; verbo único aperta a gravata.
 ? In a letter to a judge, "put off" becomes "{postpone}". (one word: p...) || Adiar: put off, postpone. || postpone.
 Strangers get whole sentences: "I am writing to", "I would be grateful if you would." || Com desconhecidos, frases inteiras e sem contração.
@@ -522,12 +522,12 @@ I wait your return. => I look forward to your reply. | I look forward to hearing
 American business email is short and warm: "Hi, Anne", "Thanks!", "Best". The British kind is careful: "I was just wondering whether you'd had a chance to" means "Where is it?"
 
 ~say
-{I regret to inform you} that your parrot has resigned. | Lamento informar que o seu papagaio pediu demissão.
-{Hey}, your parrot {quit}. | Ei, o teu papagaio se demitiu.
-{I would be grateful if} you {would} stop singing. | Eu ficaria grato se o senhor parasse de cantar.
-{Cut it out}, will you? | Para com isso, tá?
-{Please find attached} one apology and two photographs of the damage. | Seguem em anexo um pedido de desculpas e duas fotografias do estrago.
-{In light of} recent losses, the fund will be closed. In other words, we {blew it}. | Em vista das perdas recentes, o fundo será encerrado. Em outras palavras, nós estragamos tudo.
+{I regret to inform you} that your parrot has resigned. | Lamento informar que o seu papagaio pediu demissão. == {I regret to inform you|I'm sorry to inform you|I'm sorry to tell you} that your parrot {has resigned|resigned|has quit|quit}.
+{Hey}, your parrot {quit|~resigned}. | Ei, o teu papagaio se demitiu.
+{I would be grateful if|~I would appreciate it if} you {would|could} stop singing. | Eu ficaria grato se o senhor parasse de cantar. == I would be grateful if you stopped singing.
+{Cut it out|~Knock it off|~Stop it|~Quit it|~Stop that}, will you? | Para com isso, tá? == {Cut it out|Knock it off|Stop it|Quit it|Stop that}, {okay|would you|all right}?
+{Please find attached} one apology and two photographs of the damage. | Seguem em anexo um pedido de desculpas e duas fotografias do estrago. == {Please find attached|Attached you will find|Attached are|I am attaching} {one apology|an apology} and two photographs of the damage.
+{In light of|In view of|~Given} recent losses, the fund will be closed. In other words, we {blew it|~messed up|~screwed up|~ruined everything}. | Em vista das perdas recentes, o fundo será encerrado. Em outras palavras, nós estragamos tudo. == {In light of|In view of|Given} the recent losses, the fund will be {closed|shut down}. In other words, we {blew it|messed up|ruined everything}.
 
 ~words
 colloquial | adjective | used in ordinary conversation, and not in formal writing | coloquial | "Gonna" is {colloquial}. | kuh-LOH-kwee-ul
@@ -597,8 +597,8 @@ Say "I'm sorry" in five ways, from a palace to a kitchen.
 ~test
 ? I am __ to inquire about the room with the ghost. :: writing | coming by this letter | going by || I am writing to... || I am writing to inquire.
 ? We {regret} that we are unable to return the swan. (formal: we're sorry) || We regret that... || We regret that we are unable to return the swan.
-? [Diga em inglês] Aguardo sua resposta. (formal email) => I look forward to your reply. | I look forward to hearing from you. | I am looking forward to your reply. | I am looking forward to hearing from you.
-? [Corrija] Dear Sir, I come by this letter to ask a question. Any doubt, call me. => Dear Sir, I am writing to ask a question. If you have any questions, please call me. | Dear Sir, I am writing to ask a question. If you have any questions, call me.
+? [Diga em inglês] Aguardo sua resposta. (formal email) => {I look|I am looking} forward to {your reply|hearing from you|your response|your answer}. | I await your {reply|response}.
+? [Corrija] Dear Sir, I come by this letter to ask a question. Any doubt, call me. => Dear Sir, I am writing to ask a question. If you have any questions, {please call|call|feel free to call} me.
 open: You've been invited to a dinner that you don't want to go to. Say no to the king who's invited you, to his cook, and to the friend who told them your name.
 
 ~why

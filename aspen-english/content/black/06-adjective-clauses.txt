@@ -38,12 +38,12 @@ She's the woman that I was talking. => She's the woman that I was talking to. | 
 "The person to whom you wish to speak" is on every answering machine and in nobody's mouth. In America "The guy I was talking to" is perfect English, and the preposition at the end hurts nobody but retired teachers.
 
 ~say
-I once knew a man {who} collected other people's shopping lists. | Uma vez conheci um homem que colecionava listas de compras alheias.
-The café {where} they met is now the bank {that} owns their house. | O café onde se conheceram é hoje o banco dono da casa deles.
-She has the kind of voice {you} hear in airports {when} it's too late. | Ela tem o tipo de voz que se ouve nos aeroportos quando já é tarde demais.
+I once knew a man {who|that} collected other people's shopping lists. | Uma vez conheci um homem que colecionava listas de compras alheias. == I once {knew|met} a man {who|that} collected {other people's|someone else's} shopping lists.
+The café {where|~in which} they met is now the bank {that|which} owns their house. | O café onde se conheceram é hoje o banco dono da casa deles. == The café where they met is {now|today} the bank that owns their house.
+She has the kind of voice {you|that you|~we|~people} hear in airports {when} it's too late. | Ela tem o tipo de voz que se ouve nos aeroportos quando já é tarde demais. == She has the {kind|type|sort} of voice {you hear|we hear|people hear|that's heard} {in|at} airports when it's {too late|already too late}.
 They buried the general {whose} horse had won the war. | Enterraram o general cujo cavalo tinha vencido a guerra.
-It was a summer {when} nobody said what they meant. | Foi um verão em que ninguém dizia o que queria dizer.
-The people {who} save the most are often those {to whom} nobody lent anything. | As pessoas que mais poupam são muitas vezes aquelas a quem ninguém emprestou nada.
+It was a summer {when|in which} nobody said what they meant. | Foi um verão em que ninguém dizia o que queria dizer. == It was a summer {when|in which} nobody {said|would say} what they {meant|wanted to say}.
+The people {who|that} save the most are often those {to whom} nobody lent anything. | As pessoas que mais poupam são muitas vezes aquelas a quem ninguém emprestou nada. == The people {who|that} save the most are often {those|the ones} nobody {lent|has lent|ever lent} anything to. == The people {who|that} save the most are often {those|the ones} to whom nobody {has lent|ever lent} anything.
 
 ~words
 ancestor | noun | a person in your family who lived long ago | antepassado | My {ancestors} were pirates. | ancestral; contrário: descendant
@@ -102,10 +102,10 @@ What are you the one who does, in your family?
 What kind of place is the opposite of the place where you grew up?
 
 ~test
-? That's the hotel __ my parents' suitcase got married. :: where | which | that || Lugar em que. || the hotel where.
+? That's the hotel __ my parents' suitcases got mixed up. They've been married for forty years. :: where | which | that || Lugar em que. || the hotel where.
 ? I met a baker {whose} brother is a dentist, and they send each other customers. || Cujo irmão. || a baker whose brother is a dentist.
-? [Diga em inglês] A mulher com quem ele se casou não fala com ninguém. => The woman he married doesn't talk to anybody. | The woman that he married doesn't talk to anybody. | The woman who he married doesn't talk to anybody. | The woman whom he married doesn't talk to anybody. | The woman he married doesn't speak to anybody. | The woman that he married doesn't speak to anybody. | The woman who he married doesn't speak to anybody. | The woman whom he married doesn't speak to anybody.
-? [Corrija] The book which I told you about it was written by a man who his wife hated him. => The book which I told you about was written by a man whose wife hated him. | The book I told you about was written by a man whose wife hated him. | The book that I told you about was written by a man whose wife hated him.
+? [Diga em inglês] A mulher com quem ele se casou não fala com ninguém. => The woman {he|that he|who he|whom he} married doesn't {talk|speak} to anybody. | The woman {he|that he|who he|whom he} got married to doesn't {talk|speak} to anybody. | The woman {he|that he|who he|whom he} married {talks|speaks} to nobody.
+? [Corrija] The book which I told you about it was written by a man who his wife hated him. => {The book which I told you about|The book I told you about|The book that I told you about|The book about which I told you} was written by a man whose wife hated him.
 open: Open an old photograph album, a real one or an imaginary one. Introduce the people in it, only through what they did, what they owned, and what was done to them.
 
 ~covers
@@ -171,12 +171,12 @@ I have two sisters, both of which live abroad. => I have two sisters, both of wh
 Americans are taught to use that without commas and which with them. The British use which for both, and put everything on the commas. A lawyer in either country will charge you for the difference.
 
 ~say
-My aunt{, who's never been wrong,} was wrong. | Minha tia, que nunca errou, errou.
-The passengers {who had jumped} were safe. The others were on a boat. | Os passageiros que tinham pulado estavam a salvo. Os outros estavam num barco.
-She keeps eleven clocks{, no two of which} agree. | Ela tem onze relógios, e não há dois que marquem a mesma hora.
-He told the truth{, which surprised} even him. | Ele disse a verdade, o que surpreendeu até a ele mesmo.
-I met the twins{, one of whom} was asleep. | Conheci os gêmeos, um dos quais estava dormindo.
-The fund lost money in 2008{, which} it explains on page ninety{, in very small letters}. | O fundo perdeu dinheiro em 2008, o que explica na página noventa, em letras bem pequenas.
+My aunt{, who's never been wrong,|~, who was never wrong,} was wrong. | Minha tia, que nunca errou, errou. == My aunt, who's never {been wrong|made a mistake}, {was wrong|made a mistake}. == My aunt, who never {made|makes} a mistake, made {a mistake|one}.
+The passengers {who had jumped|that had jumped|~who jumped|~that jumped} were safe. The others were on a boat. | Os passageiros que tinham pulado estavam a salvo. Os outros estavam num barco. == The passengers who {had jumped|jumped} were safe. The others were {on|in} a boat.
+She keeps eleven clocks{, no two of which} agree. | Ela tem onze relógios, e não há dois que marquem a mesma hora. == She {has|keeps|owns} eleven clocks, {no two of which|and no two of them} {agree|show the same time|tell the same time}.
+He told the truth{, which surprised} even him. | Ele disse a verdade, o que surpreendeu até a ele mesmo. == He told the truth, which {even surprised him|surprised even himself}.
+I met the twins{, one of whom} was asleep. | Conheci os gêmeos, um dos quais estava dormindo. == I met the twins, one of whom was sleeping.
+The fund lost money in 2008{, which} it explains on page ninety{, in very small letters|, in very small print|~, in tiny letters}. | O fundo perdeu dinheiro em 2008, o que explica na página noventa, em letras bem pequenas. == The fund lost money in 2008, which it explains on page ninety in {very small|very fine|tiny} {letters|print|type}.
 
 ~words
 loophole | noun | a mistake in a law or a contract that lets you escape it | brecha, lacuna na lei | The lawyers found a {loophole}. | tax loophole = brecha fiscal
@@ -238,7 +238,7 @@ Which of your friends, all of whom you love, would you never lend money to?
 ~test
 ? Paris, __ is in Texas, has an Eiffel Tower with a hat on it. :: which | that | where || Nome próprio: vírgula e which. || Paris, which is in Texas.
 ? She has four sons, all of {whom} are named George. || Pessoas depois de quantidade. || all of whom are named George.
-? [Diga em inglês] Ele chegou cedo, o que me surpreendeu. => He arrived early, which surprised me. | He came early, which surprised me. | He got here early, which surprised me.
+? [Diga em inglês] Ele chegou cedo, o que me surpreendeu. => He {arrived|came|got here|got there|showed up|was} early, which surprised me.
 ? [Corrija] My father, that is seventy, has six bikes, most of them are broken. => My father, who is seventy, has six bikes, most of which are broken. | My father, who's seventy, has six bikes, most of which are broken.
 open: Write the last clause of a contract between two friends, two countries or two ghosts. Explain why one comma in it matters.
 
@@ -281,7 +281,7 @@ With adjectives and places, the same: "a face full of flour", "the lamp on the s
 After the first, the last, the only and the next, use to + verb. || Depois de the first, the last, the only: to + verbo.
 ? She was the first person __ the joke, and the last __ laughing. :: to understand, to stop | understanding, stopping | understood, stopped || The first to..., the last to... || the first to understand; the last to stop.
 A noun can do it alone, between commas: "Trudy, a former judge of cheese, smiled." || Um substantivo entre vírgulas também resume: Trudy, a former judge.
-? [Reduza a oração] Gus, who is the night guard, never sleeps. => Gus, the night guard, never sleeps. || Só o substantivo, entre vírgulas. || Gus, the night guard, never sleeps.
+? [Reduza a oração] Gus, who is the night guard, never sleeps. => Gus, the night guard, never sleeps. | The night guard, Gus, never sleeps. || Só o substantivo, entre vírgulas. || Gus, the night guard, never sleeps.
 
 ~form
 long | short
@@ -301,11 +301,11 @@ Newspapers love the short form, above all in headlines: "Man Stuck in Chimney Fr
 
 ~say
 There was a dog {tied to a piano} and a piano {tied to a tree}. | Havia um cachorro amarrado a um piano e um piano amarrado a uma árvore.
-The woman {standing behind you} has been dead since 1903. | A mulher parada atrás de você está morta desde 1903.
-We live in a house {built by an optimist}. | Moramos numa casa construída por um otimista.
-He was the only one {to bring} flowers, and the first {to sneeze}. | Ele foi o único a trazer flores e o primeiro a espirrar.
-Anyone {hoping to be understood} should speak to the cat. | Quem espera ser compreendido deve falar com o gato.
-Companies {selling at a loss} hope to be the last ones {left standing}. | As empresas que vendem com prejuízo esperam ser as últimas a ficar de pé.
+The woman {standing behind you|~who's standing behind you|~that's standing behind you} has been dead since 1903. | A mulher parada atrás de você está morta desde 1903.
+We live in a house {built by an optimist|~that was built by an optimist|~which was built by an optimist}. | Moramos numa casa construída por um otimista.
+He was the only one {to bring|~who brought|~that brought} flowers, and the first {to sneeze}. | Ele foi o único a trazer flores e o primeiro a espirrar. == He was the only {one|person} {to bring|who brought} flowers, and the first {one|person} to sneeze.
+Anyone {hoping to be understood|~who hopes to be understood|~wanting to be understood} should speak to the cat. | Quem espera ser compreendido deve falar com o gato. == {Anyone who hopes|Whoever hopes|Those who hope|Anyone who expects|Those who expect|Whoever expects} to be understood should {speak|talk} to the cat.
+Companies {selling at a loss|~that sell at a loss|~which sell at a loss} hope to be the last ones {left standing|~standing|~still standing}. | As empresas que vendem com prejuízo esperam ser as últimas a ficar de pé. == Companies {that sell|selling} at a loss hope to be {the last ones|the last} {standing|left standing|still standing|to remain standing|to be left standing}.
 
 ~words
 cave | noun | a large hole under the ground or in a hill | caverna, gruta | The cheese sleeps in a {cave}. | cave in = ceder, desabar; adega = cellar
@@ -330,7 +330,7 @@ Rafael: Two boxes.
 Trudy: Then sit down. We've been one player short since 1974.
 ? Where are Dev and Rafael when they turn off the flashlight? => Under the highway. | In a corridor under the highway. | They're under the highway. | In the corridor.
 ? What does Trudy mean at the end? :: They've been waiting for more players. | One of the cards is missing. | The boys are too short.
-? They were the first ones {to} {find} the cave.
+? They were the first ones {to} {find|~discover|~see|~reach} the cave.
 
 ~read Turn left at the tree
 My aunt's directions came by mail, written on the back of a calendar. Go past the school closed in the war, they said. Take the road leading to the mill, and turn left at the tree. I drove around for an hour. There was no school. I couldn't see a mill, or a tree of any importance. In the end I stopped a man carrying a ladder. "Oh, the tree," he said. "They cut that down when I was a boy. You want the next left." He said it kindly, as you'd speak to somebody new to a language. She was waiting at the gate. "You found the tree, then," she said. I stayed for a week, and I ended up staying for eleven years, and I learned to see the school, and the mill, and the smoke coming from the mill. Yesterday a girl driving a delivery van leaned out and asked me for my own street. I told her without thinking. "Straight ahead," I said, "as far as the house where my aunt lives, and it's the one next to it." She thanked me, and she drove off, looking to the left and to the right.
@@ -365,8 +365,8 @@ Who was the first person to believe you? And the last?
 ~test
 ? The children __ in the yard aren't ours. :: playing | played | are playing || Que estão brincando. || The children playing in the yard.
 ? A letter {sent} in 1944 arrived this morning. (send) || Enviada: particípio. || A letter sent in 1944.
-? [Diga em inglês] Ela foi a única a rir. => She was the only one to laugh. | She was the only one who laughed. | She was the only person to laugh. | She was the only person who laughed.
-? [Corrija] The man was standing next to me had a hat was made of bread. => The man standing next to me had a hat made of bread. | The man who was standing next to me had a hat made of bread. | The man standing next to me had a hat that was made of bread.
+? [Diga em inglês] Ela foi a única a rir. => She was the only {one|person} {to laugh|who laughed|that laughed}.
+? [Corrija] The man was standing next to me had a hat was made of bread. => The man {standing|who was standing|that was standing} next to me had a hat {made|that was made|which was made} of bread.
 open: You walk down fifty steps and open a door that nobody has opened for sixty years. Describe what you see, from left to right, and who's sitting there.
 
 ~covers

@@ -36,12 +36,12 @@ She bought a leather old beautiful bag. => She bought a beautiful old leather ba
 Newspapers on both sides pile up nouns until they fall over: "Ski hill soup table book mystery." Read it from the right: it's a mystery.
 
 ~say
-A {three-legged} dog walked into a {half-empty} bar and ordered for four. | Um cachorro de três pernas entrou num bar meio vazio e pediu por quatro.
-He wore the {slightly worn-out} smile of a man {who's been told to smile}. | Ele usava o sorriso meio gasto de um homem a quem mandaram sorrir.
-{The last person in the house to know} was the one that it was about. | A última pessoa da casa a saber foi justamente a interessada.
-She makes a {time-honored}, {mouth-watering} and {completely illegal} cheese. | Ela faz um queijo tradicional, de dar água na boca e completamente ilegal.
-It was a {once-in-a-lifetime} offer, and they made it every Friday. | Era uma oferta única na vida, e eles faziam essa oferta toda sexta.
-It was a {record-breaking} profit, paid for by a {heartbreaking} number of layoffs. | Foi um lucro recorde, pago com um número de demissões de partir o coração.
+A {three-legged} dog walked into a {half-empty} bar and ordered for four. | Um cachorro de três pernas entrou num bar meio vazio e pediu por quatro. == A {three-legged dog|dog with three legs} {walked into|went into|came into|entered} a half-empty bar and ordered for four.
+He wore the {slightly worn-out} smile of a man {who's been told to smile|who'd been told to smile|who was told to smile|told to smile}. | Ele usava o sorriso meio gasto de um homem a quem mandaram sorrir. == He {wore|had} the {slightly worn-out|slightly worn|rather worn|somewhat worn|half-worn} smile of a man {who'd been told to smile|who's been told to smile|who was told to smile|told to smile}.
+{The last person in the house to know} was the one that it was about. | A última pessoa da casa a saber foi justamente a interessada. == The last {person|one} in the house to {know|find out} was {the one it was about|the person it was about|the very person it was about|the person concerned|the interested party}.
+She makes a {time-honored|~traditional}, {mouth-watering} and {completely illegal|totally illegal} cheese. | Ela faz um queijo tradicional, de dar água na boca e completamente ilegal. == She makes a {traditional|time-honored}, mouth-watering and {completely|totally|entirely} illegal cheese.
+It was a {once-in-a-lifetime} offer, and they made it every Friday. | Era uma oferta única na vida, e eles faziam essa oferta toda sexta. == It was {a once-in-a-lifetime offer|the offer of a lifetime}, and they made {that offer|this offer|the offer|it} every Friday.
+It was a {record-breaking|~record} profit, paid for by a {heartbreaking} number of layoffs. | Foi um lucro recorde, pago com um número de demissões de partir o coração. == It was a {record|record-breaking} profit, paid for {with|by} a heartbreaking number of layoffs.
 
 ~words
 wobbly | adjective | moving from side to side because it isn't steady | bambo, cambaleante | The table was {wobbly}. | verbo: wobble; wobbly legs
@@ -158,12 +158,12 @@ Walking in the park, a dog bit him. => Walking in the park, he was bitten by a d
 The same on both sides. It's the grammar of novelists, of sports reporters and of anybody who's telling you about an accident.
 
 ~say
-She sang, {her eyes shut}, {the whole kitchen holding its breath}. | Ela cantou de olhos fechados, com a cozinha inteira prendendo a respiração.
-{The guests gone}, they brought out the good cake. | Depois que os convidados foram embora, eles trouxeram o bolo bom.
-{Having apologized} to the wrong twin, he had to start again. | Tendo pedido desculpas à gêmea errada, ele teve que começar de novo.
-He proposed {with his mouth full}. | Ele a pediu em casamento de boca cheia.
-{Hat in hand}, the thief asked for a receipt. | De chapéu na mão, o ladrão pediu um recibo.
-The bank failed on a Friday, {its doors locked}, {its fountain still running}. | O banco quebrou numa sexta-feira, de portas trancadas, com o chafariz ainda funcionando.
+She sang, {her eyes shut|her eyes closed|with her eyes shut|with her eyes closed}, {the whole kitchen holding its breath|the entire kitchen holding its breath|with the whole kitchen holding its breath|with the entire kitchen holding its breath}. | Ela cantou de olhos fechados, com a cozinha inteira prendendo a respiração.
+{The guests gone|With the guests gone|The guests having left}, they brought out the good cake. | Depois que os convidados foram embora, eles trouxeram o bolo bom. == {After the guests left|After the guests had left|After the guests were gone|After the guests had gone|When the guests had left|Once the guests left|Once the guests had left|Once the guests were gone}, they {brought out the good cake|brought the good cake out|brought the good cake}.
+{Having apologized|~After apologizing} to the wrong twin, he had to start again. | Tendo pedido desculpas à gêmea errada, ele teve que começar de novo. == {Having apologized|After apologizing} to the wrong twin, he had to start {over|again|all over again}.
+He proposed {with his mouth full|his mouth full}. | Ele a pediu em casamento de boca cheia. == He {proposed to her|asked her to marry him} with his mouth full.
+{Hat in hand|His hat in his hand|With his hat in his hand|With his hat in hand}, the thief asked for a receipt. | De chapéu na mão, o ladrão pediu um recibo.
+The bank failed on a Friday, {its doors locked|with its doors locked|the doors locked|with the doors locked}, {its fountain still running|with its fountain still running|the fountain still running|with the fountain still running}. | O banco quebrou numa sexta-feira, de portas trancadas, com o chafariz ainda funcionando. == The bank {failed|collapsed|went under|went bankrupt|went broke} on a Friday, {with its doors locked|its doors locked|with the doors locked}, {with its|its|with the|the} fountain still {running|working}.
 
 ~words
 tremble | verb | to shake a little, because you're cold, afraid or moved | tremer | Her lip {trembled}. | suave; shake é mais forte
@@ -227,8 +227,8 @@ What do you do better with your eyes closed?
 ~test
 ? She left, the door __ behind her. :: slamming | was slamming | slammed itself || Sem was. || She left, the door slamming behind her.
 ? {Having} eaten the evidence, the dog looked us straight in the eye. (have) || Tendo comido... || Having eaten the evidence.
-? [Diga em inglês] Ele dormiu de boca aberta. => He slept with his mouth open. | He fell asleep with his mouth open. | He was sleeping with his mouth open. | He slept with his mouth wide open.
-? [Corrija] Being raining, she waited with the eyes closed. => Since it was raining, she waited with her eyes closed. | As it was raining, she waited with her eyes closed. | Because it was raining, she waited with her eyes closed. | It was raining, so she waited with her eyes closed.
+? [Diga em inglês] Ele dormiu de boca aberta. => He {slept|fell asleep|was sleeping} with his mouth {open|wide open}.
+? [Corrija] Being raining, she waited with the eyes closed. => {Since|As|Because} it was raining, she waited with her eyes {closed|shut}. | It was raining, so she waited with her eyes {closed|shut}.
 open: Stop a movie at its most beautiful second, and describe the picture: who's standing where, their hands, their eyes, and what's still moving.
 
 ~why
@@ -282,12 +282,12 @@ Despite he was tired, he danced. => Although he was tired, he danced. | Even tho
 On both sides, albeit lives in courts, in newspapers and in people who wear a scarf indoors. Say it all-BEE-it, and don't say it too often.
 
 ~say
-{Much as} I admire your cooking, the smoke alarm disagrees. | Por mais que eu admire a sua comida, o alarme de incêndio discorda.
-{For all} her charm, she's still standing on my foot. | Apesar de todo o charme dela, ela continua em cima do meu pé.
-{Strange as it may seem}, the burglar had left a tip. | Por mais estranho que pareça, o ladrão tinha deixado uma gorjeta.
-{Try as he might}, he couldn't look innocent with that cake in his hand. | Por mais que tentasse, ele não conseguia parecer inocente com aquele bolo na mão.
-It was an apology, {albeit} one with a knife in it. | Foi um pedido de desculpas, ainda que com uma faca dentro.
-{Granted}, it's expensive. {That said}, so is being wrong. | É verdade que é caro. Dito isso, errar também é.
+{Much as|As much as|~However much|~Although|~Though} I admire your cooking, the smoke alarm disagrees. | Por mais que eu admire a sua comida, o alarme de incêndio discorda. == {Much as|As much as|However much|No matter how much|Although|Even though} I admire your {cooking|food}, the {smoke alarm|fire alarm|smoke detector} {disagrees|doesn't agree}.
+{For all|~Despite|~Despite all|~In spite of|~In spite of all|~With all} her charm, she's still standing on my foot. | Apesar de todo o charme dela, ela continua em cima do meu pé. == {For all|Despite all|In spite of all|Despite|In spite of} her charm, she's still {on my foot|standing on my foot|on top of my foot}.
+{Strange as it may seem|As strange as it may seem|Strange as it might seem|Odd as it may seem|Strange as it may sound|~However strange it may seem}, the burglar had left a tip. | Por mais estranho que pareça, o ladrão tinha deixado uma gorjeta. == {Strange as it may seem|As strange as it may seem|However strange it may seem|As strange as it may sound}, the {thief|burglar} had left a tip.
+{Try as he might|Try as he would|~However hard he tried|~No matter how hard he tried|~As hard as he tried}, he couldn't look innocent with that cake in his hand. | Por mais que tentasse, ele não conseguia parecer inocente com aquele bolo na mão. == {Try as he might|However hard he tried|However much he tried|No matter how hard he tried|No matter how much he tried|As hard as he tried|As much as he tried}, he {couldn't look|couldn't seem|wasn't able to look|didn't manage to look} innocent with that cake in his {hand|hands}.
+It was an apology, {albeit|~although|~though|~even if} one with a knife in it. | Foi um pedido de desculpas, ainda que com uma faca dentro. == It was an apology, {albeit|although|though|even if} {with a knife in it|one with a knife in it|with a knife inside|with a knife inside it}.
+{Granted|~True|~Admittedly}, it's expensive. {That said|That being said|Having said that|~Even so}, so is being wrong. | É verdade que é caro. Dito isso, errar também é. == {Granted|Admittedly|True|It's true that} it's expensive. {That said|That being said|Having said that}, {so is being wrong|being wrong is too|so is making a mistake|making a mistake is too|so is making mistakes|making mistakes is too}.
 
 ~words
 dubious | adjective | probably not honest, true or good; having doubts | duvidoso; desconfiado | It's a {dubious} honor. | dubious about = com dúvidas sobre
@@ -350,8 +350,8 @@ Much as you love your country, what can't you forgive it?
 ~test
 ? __ as it may seem, the horse was the first to apologize. :: Strange | Strangely | Stranger || Adjetivo + as. || Strange as it may seem.
 ? For {all} its holes, it's the only umbrella that we've got. (one word) || Apesar de todos os. || For all its holes.
-? [Diga em inglês] Por mais que eu tente, não consigo dormir. => Try as I might, I can't sleep. | No matter how hard I try, I can't sleep. | However hard I try, I can't sleep. | No matter how much I try, I can't sleep. | However much I try, I can't sleep.
-? [Corrija] Despite he's rich, but he's alone. => Although he's rich, he's alone. | Even though he's rich, he's alone. | Despite being rich, he's alone. | He's rich, but he's alone. | Rich as he is, he's alone. | Though he's rich, he's alone. | In spite of being rich, he's alone.
+? [Diga em inglês] Por mais que eu tente, não consigo dormir. => {Try as I might|Try as I may|No matter how hard I try|However hard I try|No matter how much I try|However much I try|As hard as I try|As much as I try}, I can't {sleep|get to sleep|fall asleep}.
+? [Corrija] Despite he's rich, but he's alone. => {Although|Even though|Though} he's rich, he's {alone|lonely}. | {Despite|In spite of} being rich, he's {alone|lonely}. | He's rich, but he's {alone|lonely}. | Rich as he is, he's {alone|lonely}. | Despite the fact that he's rich, he's {alone|lonely}. | He's {alone|lonely} {although he's rich|even though he's rich|despite being rich|in spite of being rich}.
 open: Defend something that everybody hates: Mondays, onions, your brother-in-law. Give away a lot, and win.
 
 ~why
@@ -408,11 +408,11 @@ A British contract is full of whilst and hereinafter, and an American one is ful
 
 ~say
 {Far be it from me} to criticize, but the house is on fire. | Longe de mim criticar, mas a casa está pegando fogo.
-{Long live} the queen, and {long may} she stay out of the kitchen. | Vida longa à rainha, e que por muito tempo ela fique fora da cozinha.
-Lock the pantry, {lest} the poet {find} the jam. | Tranque a despensa, para que o poeta não ache a geleia.
-{Heaven forbid} that anybody should be happy on a Monday. | Deus nos livre de alguém ser feliz numa segunda-feira.
-{Suffice it to say} that the swan won. | Basta dizer que o cisne ganhou.
-The bank {shall not} be held responsible for anything, {including} the bank. | O banco não se responsabiliza por nada, inclusive pelo banco.
+{Long live} the queen, and {long may} she stay out of the kitchen. | Vida longa à rainha, e que por muito tempo ela fique fora da cozinha. == Long live the queen, and may she {long stay|stay} out of the kitchen. == Long live the queen, and may she stay out of the kitchen for a long time.
+Lock the pantry, {lest} the poet {find|should find} the jam. | Tranque a despensa, para que o poeta não ache a geleia. == Lock the pantry {so that the poet doesn't|so the poet doesn't|so that the poet won't|so the poet won't|so that the poet can't|so the poet can't} find the {jam|jelly}.
+{Heaven forbid|God forbid} that anybody should be happy on a Monday. | Deus nos livre de alguém ser feliz numa segunda-feira. == {Heaven|God} forbid {that anybody should be|anybody should be|that anybody be|somebody should be|that somebody should be} happy on {a Monday|Monday}.
+{Suffice it to say|Suffice to say|~It's enough to say|~Let's just say} that the swan won. | Basta dizer que o cisne ganhou.
+The bank {shall not|~will not|~may not|~cannot|~can't|~won't} be held responsible for anything, {including} the bank. | O banco não se responsabiliza por nada, inclusive pelo banco. == The bank {isn't|won't be|shall not be|can't be held} responsible for anything, including the bank. == The bank {takes no|accepts no|assumes no} responsibility for anything, including the bank.
 
 ~words
 charter | noun | a document that gives a town, a company or a group its rights and rules | carta (de fundação), estatuto | The town got its {charter} in 1848. | a charter flight = voo fretado
@@ -475,7 +475,7 @@ If one sentence that began with "I hereby" could change something, what would yo
 ~test
 ? Whisper, __ the teacher wake. :: lest | unless | in case of || Para que não. || lest the teacher wake.
 ? {Should} you see my husband, tell him that the soup's cold. (if: s...) || Caso você veja. || Should you see my husband.
-? [Diga em inglês] Aconteça o que acontecer, estarei aqui. => Come what may, I'll be here. | Whatever happens, I'll be here. | No matter what happens, I'll be here. | Come what may, I will be here. | Whatever happens, I will be here.
+? [Diga em inglês] Aconteça o que acontecer, estarei aqui. => {Come what may|Whatever happens|No matter what happens|No matter what|Whatever may happen}, I'll be here.
 ? [Corrija] Let no one touches the bell, lest it doesn't ring. => Let no one touch the bell, lest it ring. | Let no one touch the bell, lest it should ring.
 open: You've been made king or queen of a bus for a day. Read your laws aloud to the people, and punish one of them kindly.
 
@@ -512,7 +512,7 @@ Do so stands for a whole action. || Do so = fazer isso (retoma a ação inteira)
 A pronoun must have one owner. If it has two, say the name again. || Se o pronome puder ser de dois, repita o nome.
 ? Which one is clear? __ :: When the bottle hit the glass table, the table broke. | When the bottle hit the glass table, it broke. | It broke when it hit it. || O que quebrou? || the table broke.
 Police and lawyers have a longer word for "the one I've just mentioned". || Aforementioned = o já mencionado, o supracitado.
-? The witness saw the {aforementioned} goose leave the bank. (a...) || Uma palavra só. || the aforementioned goose.
+? The witness saw the {aforementioned|~aforesaid|~above-mentioned} goose leave the bank. (a...) || Uma palavra só. || the aforementioned goose.
 
 ~form
 what you're pointing at | the words
@@ -532,12 +532,12 @@ He told me to wait, and I did it so. => He told me to wait, and I did so. | He t
 "The aforementioned" sounds like a policeman in Britain and like a lawyer in America. In neither country has anybody ever whispered it.
 
 ~say
-She owned a hotel and a husband, and {the former} had more stars. | Ela tinha um hotel e um marido, e o primeiro tinha mais estrelas.
-He was asked to leave quietly, and he {did so} with a trumpet. | Pediram que ele saísse sem barulho, e ele o fez com um trompete.
-They lost the map, the food and the guide. {This} was on Monday. | Eles perderam o mapa, a comida e o guia. Isso foi na segunda.
-He told the truth once. {Such} mistakes are rare. | Ele disse a verdade uma vez. Erros assim são raros.
-{The aforementioned} cat denies everything. | O gato supracitado nega tudo.
-There's growth and there's inflation, and {the latter} often dresses up as {the former}. | Existe crescimento e existe inflação, e a segunda muitas vezes se veste de primeiro.
+She owned a hotel and a husband, and {the former|~the first|~the first one} had more stars. | Ela tinha um hotel e um marido, e o primeiro tinha mais estrelas. == She {had|owned} a hotel and a husband, and the {former|first|first one} had more stars.
+He was asked to leave quietly, and he {did so|~did it} with a trumpet. | Pediram que ele saísse sem barulho, e ele o fez com um trompete. == {He was asked|They asked him} to leave {quietly|silently|without a sound|without making noise|without making any noise}, and he {did so|did it|did} with a trumpet.
+They lost the map, the food and the guide. {This|That|~It} was on Monday. | Eles perderam o mapa, a comida e o guia. Isso foi na segunda.
+He told the truth once. {Such|~Those|~These} mistakes are rare. | Ele disse a verdade uma vez. Erros assim são raros. == He told the truth once. {Such errors|Mistakes like that|Mistakes like this|Mistakes like these|Mistakes like those|Errors like that} are rare.
+{The aforementioned|The said|~The aforesaid|~The above-mentioned} cat denies everything. | O gato supracitado nega tudo.
+There's growth and there's inflation, and {the latter|~the second} often dresses up as {the former|~the first}. | Existe crescimento e existe inflação, e a segunda muitas vezes se veste de primeiro. == There's growth and there's inflation, and the {latter|second} often {dresses up as|dresses as|disguises itself as} the {former|first}.
 
 ~words
 aforementioned | adjective | named before, in the same text or speech | supracitado, já mencionado | The {aforementioned} gentleman ran away. | formal, ou de brincadeira
@@ -601,8 +601,8 @@ Which scattered things in your life turned out to belong together?
 ~test
 ? We had to choose between the truth and a quiet life, and we chose the __. :: latter | later | latest || O segundo dos dois. || we chose the latter.
 ? The mayor promised to resign, but he's never done {so}. (one word) || Do so. || he's never done so.
-? [Diga em inglês] Ele chegou atrasado, o que me irritou. => He arrived late, which annoyed me. | He was late, which annoyed me. | He got there late, which annoyed me. | He came late, which annoyed me. | He arrived late, which irritated me. | He was late, which irritated me. | He got here late, which annoyed me. | He showed up late, which annoyed me.
-? [Corrija] He has a boat and a bank. The last is bigger, what worries me. => He has a boat and a bank. The latter is bigger, which worries me. | He has a boat and a bank. The second is bigger, which worries me. | He has a boat and a bank. The bank is bigger, which worries me.
+? [Diga em inglês] Ele chegou atrasado, o que me irritou. => He {arrived late|was late|got there late|got here late|came late|showed up late}, which {annoyed me|irritated me|bothered me|made me angry|made me mad|got on my nerves}.
+? [Corrija] He has a boat and a bank. The last is bigger, what worries me. => He has a boat and a bank. The {latter|second|second one|bank} is bigger, {which|and that|and this} worries me.
 open: Five objects were found in an empty car. Tie them together into one story, and don't let a single one get lost.
 
 ~why

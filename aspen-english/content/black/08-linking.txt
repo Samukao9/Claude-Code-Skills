@@ -9,7 +9,7 @@ scene: The bank has to sell one idea to two husbands: a new company, a new name 
 ~teach
 Words joined by and, but and or wear the same clothes: noun with noun, -ing with -ing, clause with clause. || Itens ligados por and, but, or têm a mesma forma gramatical.
 ? He likes milking cows, making cheese and __ at people. :: shouting | to shout | he shouts || -ing com -ing. || milking, making and shouting.
-? [Corrija] The new cheese is soft, round and it has a smell. => The new cheese is soft, round and smelly. || Três adjetivos. || soft, round and smelly.
+? [Corrija] The new cheese is soft, round and it has a smell. => The new cheese is soft, round and smelly. | The new cheese is soft and round, and it {has a smell|smells}. || Três adjetivos. || soft, round and smelly.
 Three or more: commas between them, and a last comma before and, which Americans love. || Três ou mais: vírgulas, e a última antes do and é o gosto americano.
 ? Which one is punctuated the American way? __ :: milk, salt, and time | milk salt, and time | milk, salt, and, time || A vírgula antes do and final. || milk, salt, and time.
 Both A and B takes a plural verb. With not only... but also, either... or, neither... nor, the verb looks at its neighbor. || Both: plural. Nos outros pares, o verbo concorda com o mais próximo.
@@ -36,12 +36,12 @@ Or you eat it, or I will. => Either you eat it, or I will. :: "Ou... ou" = eithe
 The comma before the last and has a name: the Oxford comma. The funny thing is that in Oxford's own country the newspapers leave it out, and in America people will defend it at dinner, at weddings, and in court.
 
 ~say
-He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas.
+He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties.
 You can {either} open the letter {or} live with it. | Você pode ou abrir a carta ou conviver com ela.
-She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré.
-I came to see the sea, {to eat} a fish and {to forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome.
-The storm took {not only} the roof {but also} the argument. | A tempestade levou não só o telhado, mas também a discussão.
-Investors want {neither} surprises {nor} poetry, {but} they pay for both. | Os investidores não querem surpresas nem poesia, mas pagam pelas duas.
+She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré. == She was both the lawyer and the defendant. == She was the lawyer and the {accused|defendant} at the same time.
+I came to see the sea, {to eat|eat} a fish and {to forget|forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome.
+The storm took {not only|~not just} the roof {but also|~but} the argument. | A tempestade levou não só o telhado, mas também a discussão.
+Investors want {neither} surprises {nor} poetry, {but|~yet} they pay for both. | Os investidores não querem surpresas nem poesia, mas pagam pelas duas. == Investors don't want surprises or poetry, but they pay for both.
 
 ~words
 pitch | noun | a short speech to sell an idea; how high a sound is | apresentação de venda; tom | It's a two-minute {pitch}. | verbo: pitch an idea; UK: football pitch = campo
@@ -101,9 +101,9 @@ If you could keep either your memories or your plans, which would you give up?
 
 ~test
 ? She's not only a pilot __ a poet, and she's late in both jobs. :: but also | and also | or also || Not only... but also. || but also a poet.
-? Either the neighbors or their dog {is} singing. (be) || O vizinho mais próximo é dog. || Either the neighbors or their dog is singing.
-? [Diga em inglês] Ele não tem nem tempo nem dinheiro. => He has neither time nor money. | He doesn't have either time or money. | He doesn't have time or money.
-? [Corrija] Both the baker or the priest likes to swim, dancing and they gossip. => Both the baker and the priest like to swim, dance and gossip. | Both the baker and the priest like swimming, dancing and gossiping. | Both the baker and the priest like to swim, to dance and to gossip.
+? Either the neighbors or their dog {is|~was} singing. (be) || O vizinho mais próximo é dog. || Either the neighbors or their dog is singing.
+? [Diga em inglês] Ele não tem nem tempo nem dinheiro. => He has neither time nor money. | He doesn't have {either time or money|time or money|any time or money}. | He has no {time or money|time and no money}.
+? [Corrija] Both the baker or the priest likes to swim, dancing and they gossip. => Both the baker and the priest like {to swim, dance and gossip|swimming, dancing and gossiping|to swim, to dance and to gossip}.
 open: Two brothers, two shops or two countries have to share one thing. Tell how they do it, with at least three pairs.
 
 ~covers
@@ -143,7 +143,7 @@ Even though is about a fact, and even if is about a maybe. || Even though = embo
 While and whereas put two facts side by side, with no surprise. || While / whereas = enquanto, ao passo que: contraste direto entre dois fatos.
 ? Stan talks to his cows, __ Herman sings to his. :: whereas | despite | in spite of || Contraste direto. || whereas Herman sings to his.
 Don't put two of them in one sentence: although or but, never both. || Nunca although e but juntos.
-? [Corrija] Although he was hungry, but he didn't eat. => Although he was hungry, he didn't eat. | He was hungry, but he didn't eat. || Um conector basta. || Although he was hungry, he didn't eat.
+? [Corrija] Although he was hungry, but he didn't eat. => {Although|Though|Even though} he was hungry, he didn't eat. | He was hungry, but he didn't eat. || Um conector basta. || Although he was hungry, he didn't eat.
 After because of, despite and in spite of there's a noun, not a sentence. || Because of, despite, in spite of + substantivo ou -ing.
 ? They stopped speaking __ a label. :: because of | because | since || Seguido de substantivo. || because of a label.
 
@@ -164,12 +164,12 @@ Even I don't like cheese, I ate it. => Even though I don't like cheese, I ate it
 In speech, Americans drop though at the end of the sentence, like a small coin: "It was a good party. Loud, though." The British do it, too. "Whilst" is while in a British school uniform, and Americans never wear it.
 
 ~say
-{Since} you're not going to answer, I'll read you the menu. | Já que você não vai responder, vou ler o cardápio para você.
-I love him {even though} he whistles in his sleep. | Eu o amo, embora ele assobie dormindo.
-{Now that} the children have left, the house has begun to talk. | Agora que os filhos foram embora, a casa começou a falar.
-She remembers the war, {whereas} he remembers the sandwiches. | Ela se lembra da guerra, ao passo que ele se lembra dos sanduíches.
+{Since|As|~Because|~Seeing that|~Now that} you're not going to answer, I'll read you the menu. | Já que você não vai responder, vou ler o cardápio para você. == Since you're not going to answer, I'll read the menu {to|for} you.
+I love him {even though|although|though} he whistles in his sleep. | Eu o amo, embora ele assobie dormindo. == I love him, even though he whistles {while sleeping|while he sleeps|when he sleeps|when he's asleep}.
+{Now that} the children have left, the house has begun to talk. | Agora que os filhos foram embora, a casa começou a falar. == Now that the children {have left|are gone|have gone}, the house {has begun|has started|started|began} {to talk|talking|to speak|speaking}.
+She remembers the war, {whereas|while|~but|~and} he remembers the sandwiches. | Ela se lembra da guerra, ao passo que ele se lembra dos sanduíches.
 They laughed {because} it was sad, not {because} it was funny. | Eles riram porque era triste, não porque era engraçado.
-{While} prices went up like a balloon, wages went up like a cow. | Enquanto os preços subiam como um balão, os salários subiam como uma vaca.
+{While|Whereas|~As} prices went up like a balloon, wages went up like a cow. | Enquanto os preços subiam como um balão, os salários subiam como uma vaca. == {While|As} prices {went up|were going up|rose|were rising} like a balloon, {wages|salaries} {went up|were going up|rose|were rising} like a cow.
 
 ~words
 bitter | adjective | angry and hurt for a long time; tasting like coffee without sugar | amargo, amargurado | It was a {bitter} quarrel. | bitterness; to the bitter end
@@ -229,8 +229,8 @@ What do you do, even though you know that it's silly?
 ~test
 ? __ it was his own party, he left before the cake. :: Even though | Since | Because of || Surpresa. || Even though it was his own party.
 ? My sister saves every coin, {whereas|while} I can't even find my wallet. (direct contrast, one word) || Contraste direto. || whereas I can't find my wallet.
-? [Diga em inglês] Já que você está aqui, me ajude. => Since you're here, help me. | As you're here, help me. | Since you're here, give me a hand. | Since you're here, help me out. | Now that you're here, help me.
-? [Corrija] Because of the bus was late, but we arrived on time. => Although the bus was late, we arrived on time. | Even though the bus was late, we arrived on time. | The bus was late, but we arrived on time.
+? [Diga em inglês] Já que você está aqui, me ajude. => {Since|As|Now that|Seeing that} you're here, {help me|help me out|give me a hand}. | {Help me|Help me out|Give me a hand}, since you're here.
+? [Corrija] Because of the bus was late, but we arrived on time. => {Although|Even though|Though} the bus was late, we arrived on time. | The bus was late, but we arrived on time. | Despite the bus being late, we arrived on time.
 open: Choose two people who are very different and who can't live without each other. Compare them, explain them, and say what surprises you.
 
 ~covers
@@ -294,11 +294,11 @@ Only if you help me I can finish. => Only if you help me can I finish. | I can f
 
 ~say
 I'll love you {even if} you win. | Vou te amar mesmo que você ganhe.
-He never speaks {unless} the soup is cold. | Ele nunca fala, a não ser que a sopa esteja fria.
-Leave the light on {in case} the past comes home. | Deixe a luz acesa, caso o passado volte para casa.
-{Only if} you close your eyes {will you see} what I'm pointing at. | Só se fechar os olhos você vai ver o que estou apontando.
-The sun comes up {whether or not} the rooster believes in it. | O sol nasce, quer o galo acredite nele, quer não.
-The bank will lend you an umbrella, {provided that} it isn't raining. | O banco te empresta um guarda-chuva, contanto que não esteja chovendo.
+He never speaks {unless} the soup is cold. | Ele nunca fala, a não ser que a sopa esteja fria. == He never talks unless the soup is cold.
+Leave the light on {in case} the past comes home. | Deixe a luz acesa, caso o passado volte para casa. == Leave the light on in case the past {comes back home|comes back|returns home|returns}.
+{Only if} you close your eyes {will you see} what I'm pointing at. | Só se fechar os olhos você vai ver o que estou apontando. == You'll {see what I'm pointing at only if you close your eyes|only see what I'm pointing at if you close your eyes}. == Only by closing your eyes will you see what I'm pointing at.
+The sun comes up {whether or not} the rooster believes in it. | O sol nasce, quer o galo acredite nele, quer não. == The sun {comes up|rises} whether the rooster believes in it or not. == The sun rises whether or not the rooster believes in it.
+The bank will lend you an umbrella, {provided that|provided|as long as|~providing|~so long as} it isn't raining. | O banco te empresta um guarda-chuva, contanto que não esteja chovendo. == The bank lends you an umbrella {as long as|provided that|provided} it isn't raining.
 
 ~words
 contingency | noun | something that may happen, and that you prepare for | contingência, imprevisto | We need a {contingency} plan. | contingent on = dependente de
@@ -357,9 +357,9 @@ What do you always carry with you, just in case?
 
 ~test
 ? He can't hear you __ you stand on the chair. :: unless | in case | whether || A não ser que. || unless you stand on the chair.
-? Only if you apologize {will} he come out of the tree. || Inversão depois de only if. || will he come out of the tree.
-? [Diga em inglês] Eu vou, quer você goste, quer não. => I'm going whether you like it or not. | I'm going whether or not you like it. | I'll go whether you like it or not. | I'll go whether or not you like it.
-? [Corrija] Unless we don't leave now, we'll miss it, even we run. => Unless we leave now, we'll miss it, even if we run.
+? Only if you apologize {will|~can} he come out of the tree. || Inversão depois de only if. || will he come out of the tree.
+? [Diga em inglês] Eu vou, quer você goste, quer não. => {I'm going|I'll go} whether {you like it or not|or not you like it}. | Like it or not, {I'm going|I'll go}. | {I'm going|I'll go}, like it or not.
+? [Corrija] Unless we don't leave now, we'll miss it, even we run. => {Unless we leave|If we don't leave} now, we'll miss it, even if we run.
 open: Two old enemies agree to be friends, on certain conditions. Write the terms, read them out loud, and say which one will be broken first.
 
 ~covers
@@ -393,7 +393,7 @@ scene: Two old men, two flashlights, two farms. Each is walking down his own sta
 
 ~teach
 When both halves have the same subject, you can cut one: "While (he was) walking, he sang." || Mesmo sujeito nas duas metades: corta-se sujeito + be.
-? [Reduza a oração] While I was shaving, I had an idea. => While shaving, I had an idea. || Mesmo sujeito: while + -ing. || While shaving, I had an idea.
+? [Reduza a oração] While I was shaving, I had an idea. => {While shaving|Shaving}, I had an idea. | I had an idea while shaving. || Mesmo sujeito: while + -ing. || While shaving, I had an idea.
 Before, after and since take -ing: before leaving, after eating. || Before, after, since + -ing.
 ? Since __ to Chicago, Inês hasn't eaten one good sardine. :: moving | moved | to move || Since + -ing. || Since moving to Chicago.
 Without a word in front, -ing means while, or because. || Só o -ing, sem palavra antes: enquanto ou porque.
@@ -422,12 +422,12 @@ Having not a key, she rang the bell. => Not having a key, she rang the bell. | H
 Teachers on both sides collect dangling sentences the way others collect stamps: "Being made of glass, my aunt was afraid of the table." Nobody has ever failed to understand them, and nobody has ever failed to laugh.
 
 ~say
-{While looking} for my glasses, I found my youth. | Enquanto procurava os óculos, achei a minha juventude.
-{Not having} a horse, the king took the bus. | Não tendo cavalo, o rei pegou o ônibus.
-{Having eaten} the evidence, the dog looked innocent. | Tendo comido a prova, o cachorro parecia inocente.
-{Before lending} a book, my aunt kisses it. | Antes de emprestar um livro, minha tia lhe dá um beijo.
-{Raised} by three sisters, he never finished a sentence. | Criado por três irmãs, ele nunca terminou uma frase.
-{Having grown} too fast, the company forgot who it was. | Tendo crescido rápido demais, a empresa esqueceu quem era.
+{While looking|Looking|~While I was looking|~While searching} for my glasses, I found my youth. | Enquanto procurava os óculos, achei a minha juventude. == While {searching|I was searching} for my glasses, I found my youth.
+{Not having} a horse, the king took the bus. | Não tendo cavalo, o rei pegou o ônibus. == {Having no horse|Without a horse|As he didn't have a horse|Since he didn't have a horse|Because he didn't have a horse}, the king took the bus.
+{Having eaten|~After eating|~After having eaten} the evidence, the dog looked innocent. | Tendo comido a prova, o cachorro parecia inocente. == {Having eaten|After eating} the evidence, the dog {seemed|appeared} innocent.
+{Before lending|~Before she lends|~Before loaning} a book, my aunt kisses it. | Antes de emprestar um livro, minha tia lhe dá um beijo. == Before {lending|she lends} {a book|someone a book}, my aunt {kisses it|gives it a kiss}.
+{Raised|Brought up|~Having been raised} by three sisters, he never finished a sentence. | Criado por três irmãs, ele nunca terminou uma frase.
+{Having grown|~After growing} too fast, the company forgot who it was. | Tendo crescido rápido demais, a empresa esqueceu quem era. == Having grown too {fast|quickly}, the {company|firm} forgot {who it was|what it was}.
 
 ~words
 descend | verb | to go down | descer | They {descended} the stairs in silence. | formal; descendant = descendente
@@ -488,8 +488,8 @@ Having learned what you know now, what would you tell yourself at twelve?
 ~test
 ? __ the end of the book, he couldn't look at the author. :: Having read | Having reading | To having read || Leu antes. || Having read the end of the book.
 ? After {finding} the ring in the soup, she said yes. (find) || After + -ing. || After finding the ring.
-? [Diga em inglês] Não sabendo a resposta, ele sorriu. => Not knowing the answer, he smiled.
-? [Corrija] Before to sleep, the moon was seen by me. => Before going to sleep, I saw the moon. | Before sleeping, I saw the moon. | Before falling asleep, I saw the moon. | Before I went to sleep, I saw the moon.
+? [Diga em inglês] Não sabendo a resposta, ele sorriu. => {Not knowing|~Since he didn't know|~As he didn't know|~Because he didn't know} the answer, he smiled.
+? [Corrija] Before to sleep, the moon was seen by me. => Before {going to sleep|sleeping|falling asleep|I went to sleep|going to bed|I went to bed}, I saw the moon.
 open: Somebody walks down a dark staircase to meet somebody they haven't seen for half a lifetime. Tell it step by step, with as few whens and becauses as you can.
 
 ~covers
@@ -527,7 +527,7 @@ It can take a noun, too: upon arrival, upon request, on my return. || Também co
 The rule about the hidden subject is the same: whoever reads must be the subject. || O sujeito escondido é o mesmo da oração principal.
 ? Which one is correct? __ :: Upon reading the letter, she sat down. | Upon reading the letter, the chair broke. | Upon reading the letter, there was silence. || Quem leu é quem se sentou. || Upon reading the letter, she sat down.
 Upon belongs in ceremonies, reports and novels. In the kitchen, say when or as soon as. || Upon é formal. No dia a dia: when, as soon as.
-? [Reescreva com upon] When he heard the news, he burst out laughing. => Upon hearing the news, he burst out laughing. || Upon + -ing. || Upon hearing the news, he burst out laughing.
+? [Reescreva com upon] When he heard the news, he burst out laughing. => Upon hearing the news, he burst out laughing. | He burst out laughing upon hearing the news. || Upon + -ing. || Upon hearing the news, he burst out laughing.
 ? How would you say it to your sister? __ :: When I got home, I ate. | Upon arriving home, I ate. | Upon my arrival, I ate. || Conversa: when. || When I got home, I ate.
 It's for one moment, not for a long time: while sleeping, but upon waking. || Upon = um instante; while = uma duração.
 ? __ under the lamp, she'd forgotten the time, but upon looking up she saw the snow. :: While reading | Upon reading | Upon to read || Duração: while. || While reading under the lamp.
@@ -549,12 +549,12 @@ In arriving, call me. => When you arrive, call me. | Call me when you arrive. | 
 "Once upon a time" is the only upon that children know, on either side of the ocean. After that, it's for weddings, wills and airlines: "Upon landing, please stay in your seats."
 
 ~say
-{Upon learning} that he was a prince, the frog asked for a lawyer. | Ao saber que era um príncipe, o sapo pediu um advogado.
-{On waking}, she couldn't remember which life was hers. | Ao acordar, ela não conseguia lembrar qual vida era a sua.
-Umbrellas are available {upon request} and apologies {upon departure}. | Guarda-chuvas mediante solicitação, e desculpas na partida.
-{Upon entering} the room, he forgot why he'd been angry for ten years. | Ao entrar na sala, ele esqueceu por que tinha passado dez anos com raiva.
-{On his return} from the moon, he complained about the food. | Na volta da Lua, ele reclamou da comida.
-The full amount is due {upon receipt}, and regret is due {upon signing}. | O valor integral vence no recebimento, e o arrependimento, na assinatura.
+{Upon learning|On learning|Upon finding out|On finding out|Upon hearing|On hearing|~When he learned|~When he found out} that he was a prince, the frog asked for a lawyer. | Ao saber que era um príncipe, o sapo pediu um advogado.
+{On waking|Upon waking|On waking up|Upon waking up|~When she woke up}, she couldn't remember which life was hers. | Ao acordar, ela não conseguia lembrar qual vida era a sua.
+Umbrellas are available {upon request|on request} and apologies {upon departure|on departure}. | Guarda-chuvas mediante solicitação, e desculpas na partida. == Umbrellas {upon|on} request, and apologies {upon|on} departure.
+{Upon entering|On entering|~When he entered|~Entering|~As he entered} the room, he forgot why he'd been angry for ten years. | Ao entrar na sala, ele esqueceu por que tinha passado dez anos com raiva. == {Upon|On} entering the room, he forgot why he had spent ten years {angry|being angry}.
+{On his return|Upon his return|On returning|Upon returning|~When he returned|~When he came back} from the moon, he complained about the food. | Na volta da Lua, ele reclamou da comida.
+The full amount is due {upon receipt|on receipt}, and regret is due {upon signing|on signing|upon signature|on signature}. | O valor integral vence no recebimento, e o arrependimento, na assinatura. == The full amount is due {upon|on} receipt, and regret, {upon|on} {signing|signature}.
 
 ~words
 unveil | verb | to take the cover off something in public; to announce | inaugurar, revelar, descerrar | They {unveiled} the statue at noon. | veil = véu
@@ -580,7 +580,7 @@ Herman: It wasn't you, then. And it wasn't me.
 Gus: Upon hearing this, both gentlemen were very dignified for about four seconds. Then they burst out laughing, and one of them had to be held up by the other.
 ? Who made the famous cheese? => Dolores and Trudy. | The two wives. | The wives. | Their wives. | Dolores Kowalski and Trudy Brandt.
 ? Why did the label fall off? :: Dolores removed it. | Herman stole it. | The cave was damp.
-? {Upon} {hearing} the truth, the two men burst out laughing. (hear)
+? {Upon|On|~After} {hearing} the truth, the two men burst out laughing. (hear)
 
 ~read The empty base
 On arriving in the square, the crowd noticed that there was very little under the sheet. The mayor gave a dignified speech. Then he pulled the cord, and it came down, and there was a stone base, with nobody on it. There was a plaque. Those in front read it out for those behind. "To whoever cleared the snow from the steps of the school," it said, "every morning in the winter of 1978, before the rest of us were awake. We never found out." People laughed a little, and then they stopped. They began to look at each other. The baker looked at the mailman. The mailman, upon being looked at, turned red, but he'd have been nine at the time. It was so quiet that you could hear the cord tapping against the stone. My husband was standing next to me with his hands behind him. He's not a talker. We've been married for thirty years, and I know every story he has, or I thought that I did. "Nice stone," he said. And on the way home, at the school, without a word, he walked around the steps, looking at them carefully, as you'd look at a horse that you used to own.
@@ -615,8 +615,8 @@ What do you do upon waking? Say it again as you'd say it to a friend.
 ~test
 ? Upon __ that the lion was awake, the guests moved to the garden. :: realizing | realize | to realize || Upon + -ing. || Upon realizing that the lion was awake.
 ? Breakfast is included, and forgiveness is available upon {request}. (ask: noun) || Upon request. || available upon request.
-? [Diga em inglês] Ao ouvir isso, ela caiu na risada. => Upon hearing that, she burst out laughing. | On hearing that, she burst out laughing. | Upon hearing this, she burst out laughing. | On hearing this, she burst out laughing. | When she heard that, she burst out laughing. | When she heard this, she burst out laughing.
-? [Corrija] Upon to open the door, a cat was sitting in my chair. => Upon opening the door, I saw a cat sitting in my chair. | When I opened the door, a cat was sitting in my chair. | Upon opening the door, I found a cat sitting in my chair.
+? [Diga em inglês] Ao ouvir isso, ela caiu na risada. => {Upon hearing|On hearing|~When she heard} {that|this|it}, she {burst out laughing|burst into laughter|started laughing|started to laugh}.
+? [Corrija] Upon to open the door, a cat was sitting in my chair. => {Upon opening|On opening|When I opened} the door, I {saw|found} a cat sitting in my chair. | When I opened the door, a cat was sitting in my chair.
 open: Give a speech at the unveiling of a statue, and the statue is of the most ordinary person you know.
 
 ~covers
@@ -646,14 +646,14 @@ Because of, due to and owing to take a noun: owing to the storm. || Because of, 
 Therefore, consequently and as a result join two sentences, with a period or a semicolon before and a comma after. || Therefore, consequently, as a result: ponto ou ponto e vírgula antes, vírgula depois.
 ? Which one is written correctly? __ :: It rained; therefore, we stayed. | It rained, therefore we stayed, | It rained therefore; we stayed. || Ponto e vírgula antes, vírgula depois. || It rained; therefore, we stayed.
 They can also stand in the middle: "We, consequently, stayed." || Também podem ir no meio, entre vírgulas.
-? The two companies are already one. There is, {consequently|therefore|thus}, nothing to merge. (as a result, adverb) || No meio, entre vírgulas. || There is, consequently, nothing to merge.
+? The two companies are already one. There is, {consequently|therefore|thus|~accordingly}, nothing to merge. (as a result, adverb) || No meio, entre vírgulas. || There is, consequently, nothing to merge.
 So + adjective or adverb + that; such + noun + that. || So + adjetivo; such + (a) + substantivo.
 ? It was __ long memo that the printer fainted. :: such a | so | so a || Há substantivo: such a. || such a long memo that the printer fainted.
 ? It was {so} quiet that you could hear the numbers. || Só adjetivo: so. || so quiet that you could hear the numbers.
 So many, so few, so much and so little keep so: "so much cheese that". || Com many, few, much, little: so.
 ? There were __ people that the floor complained. :: so many | such many | such || So many. || so many people that the floor complained.
 So that = in order that, and it usually brings can, could, will or would. || So that = para que, com can / could / will / would.
-? She whispered so that the walls {wouldn't} hear. (will, past, negative) || Para que não ouvissem. || so that the walls wouldn't hear.
+? She whispered so that the walls {wouldn't|~couldn't} hear. (will, past, negative) || Para que não ouvissem. || so that the walls wouldn't hear.
 
 ~form
 cause | effect | shape
@@ -673,11 +673,11 @@ I speak slowly for you understand. => I speak slowly so that you can understand.
 
 ~say
 He loved her {so} much {that} he learned to like her mother. | Ele a amava tanto que aprendeu a gostar da mãe dela.
-It was {such a} small town {that} the river had to take turns. | Era uma cidade tão pequena que o rio tinha que esperar a vez.
-{Owing to} the fog, two strangers got married. | Por causa da neblina, dois desconhecidos se casaram.
-She left the window open {so that} the music {could} find its way back. | Ela deixou a janela aberta para que a música pudesse achar o caminho de volta.
-Nobody had read the sign; {consequently}, everybody was in the lake. | Ninguém tinha lido a placa; consequentemente, estava todo mundo no lago.
-Everybody expected prices to rise. {As a result}, everybody bought, and prices rose. | Todos esperavam que os preços subissem. Como resultado, todos compraram, e os preços subiram.
+It was {such a} small town {that} the river had to wait its turn. | Era uma cidade tão pequena que o rio tinha que esperar a vez. == The town was so small that the river had to wait its turn.
+{Owing to|Because of|Due to|~On account of|~Thanks to} the fog, two strangers got married. | Por causa da neblina, dois desconhecidos se casaram. == Two strangers got married {owing to|because of|due to} the fog.
+She left the window open {so that|~so|~in order that} the music {could|~would|~might} find its way back. | Ela deixou a janela aberta para que a música pudesse achar o caminho de volta.
+Nobody had read the sign; {consequently|therefore|as a result|~thus|~so}, everybody was in the lake. | Ninguém tinha lido a placa; consequentemente, estava todo mundo no lago.
+Everybody expected prices to rise. {As a result|Consequently|Therefore|~So|~Thus}, everybody bought, and prices rose. | Todos esperavam que os preços subissem. Como resultado, todos compraram, e os preços subiram. == Everybody expected prices to {rise|go up}. As a result, everybody bought, and prices {rose|went up}.
 
 ~words
 consequently | adverb | as a result | consequentemente | {Consequently}, the bank earned one dollar. | CON-suh-kwent-lee
@@ -736,9 +736,9 @@ What's the bottleneck in your day?
 
 ~test
 ? The hotel had __ view that nobody ever slept. :: such a beautiful | so beautiful | such beautiful || Substantivo contável: such a. || such a beautiful view.
-? The lake was frozen; {therefore|consequently|thus}, the ducks were walking. (for this reason, not hence) || Entre duas frases, com vírgula. || The lake was frozen; therefore, the ducks were walking.
-? [Diga em inglês] Estava tão frio que o rio parou. => It was so cold that the river stopped. | It was so cold the river stopped. | It was so cold that the river froze.
-? [Corrija] Because of it was late, I ran for not miss the train. => Because it was late, I ran so that I wouldn't miss the train. | Because it was late, I ran so as not to miss the train. | Because it was late, I ran in order not to miss the train.
+? The lake was frozen; {therefore|consequently|thus|as a result}, the ducks were walking. (for this reason, not hence) || Entre duas frases, com vírgula. || The lake was frozen; therefore, the ducks were walking.
+? [Diga em inglês] Estava tão frio que o rio parou. => It was so cold that the river {stopped|froze|stopped flowing|stopped moving}.
+? [Corrija] Because of it was late, I ran for not miss the train. => Because it was late, I ran {so that I wouldn't|so I wouldn't|so as not to|in order not to} miss the train.
 open: Explain why you're here today, learning English, by going back six causes. Begin with something as small as a hen.
 
 ~covers
@@ -781,7 +781,7 @@ On the other hand puts the second side on the table. Notwithstanding and albeit 
 ? It was a victory, __ a small one. :: albeit | nevertheless | despite || Embora pequena. || a victory, albeit a small one.
 Otherwise = if not. In speech, or else. || Otherwise = senão, caso contrário; na fala, or else.
 ? Hold on to the rope. {Otherwise}, you'll meet the crocodile. (if not) || Senão. || Otherwise, you'll meet the crocodile.
-? [Reescreva com otherwise] If you don't leave now, you'll have to help. => Leave now. Otherwise, you'll have to help. | You'd better leave now. Otherwise, you'll have to help. | Leave now; otherwise, you'll have to help. || Ordem + otherwise + consequência. || Leave now. Otherwise, you'll have to help.
+? [Reescreva com otherwise] If you don't leave now, you'll have to help. => {Leave now|You'd better leave now|You have to leave now|You should leave now|You must leave now|You need to leave now}. Otherwise, you'll have to help. || Ordem + otherwise + consequência. || Leave now. Otherwise, you'll have to help.
 
 ~form
 inside one sentence | between two sentences
@@ -799,12 +799,12 @@ On the other side, it's very cheap. => On the other hand, it's very cheap. :: Po
 "However" at the start of a sentence used to be forbidden in American schools, and is now everywhere. "Mind you" does the same job in a British pub: "It's a terrible car. Mind you, it's never broken down."
 
 ~say
-{Despite} everything he'd read about love, he fell off his bicycle. | Apesar de tudo o que tinha lido sobre o amor, ele caiu da bicicleta.
-The house is haunted; {nevertheless}, it's close to the station. | A casa é mal-assombrada; ainda assim, fica perto da estação.
-Say something, {or else} I'll have to sing. | Diga alguma coisa, senão eu vou ter que cantar.
-He's a good man, {albeit} in the wrong century. | Ele é um bom homem, ainda que no século errado.
-I'd like to stay. My shoes, {however}, have made other plans. | Eu gostaria de ficar. Os meus sapatos, porém, fizeram outros planos.
-The risks {outweigh} the gains. {On the other hand}, the gains have a better lawyer. | Os riscos superam os ganhos. Por outro lado, os ganhos têm um advogado melhor.
+{Despite|In spite of} everything he'd read about love, he fell off his bicycle. | Apesar de tudo o que tinha lido sobre o amor, ele caiu da bicicleta. == Despite everything he had read about love, he fell off {his bike|the bicycle|the bike}.
+The house is haunted; {nevertheless|nonetheless|however|~even so|~still}, it's close to the station. | A casa é mal-assombrada; ainda assim, fica perto da estação.
+Say something, {or else|otherwise|or} I'll have to sing. | Diga alguma coisa, senão eu vou ter que cantar.
+He's a good man, {albeit|~though|~although|~even if|~but} in the wrong century. | Ele é um bom homem, ainda que no século errado.
+I'd like to stay. My shoes, {however|~though}, have made other plans. | Eu gostaria de ficar. Os meus sapatos, porém, fizeram outros planos. == I'd like to stay. My shoes, however, made other plans. == I'd like to stay. However, my shoes {have made|made} other plans.
+The risks {outweigh|~exceed} the gains. {On the other hand}, the gains have a better lawyer. | Os riscos superam os ganhos. Por outro lado, os ganhos têm um advogado melhor. == The risks {outweigh|exceed} the {benefits|rewards|profits}. On the other hand, the {benefits|rewards|profits} have a better lawyer.
 
 ~words
 nevertheless | adverb | in spite of that | no entanto, ainda assim | It was a bad plan. {Nevertheless}, it worked. | sinônimo: nonetheless
@@ -830,7 +830,7 @@ Whitlock: Will I be on the label?
 Harriet: Albeit very small.
 ? What fee does Dev suggest? => One dollar a year. | A dollar a year. | One dollar. | $1 a year. | A dollar per year.
 ? What makes Mr. Whitlock change his mind? :: the label | the money | the laughter
-? "{Notwithstanding} the lack of a merger, the contract says a fair price."
+? "{Notwithstanding|~Despite|~In spite of} the lack of a merger, the contract says a fair price."
 
 ~read The umbrella shop
 It hasn't rained in our town for nine years. Nevertheless, there's an umbrella shop on the main street, between the bank and the dentist, and it isn't doing badly. Visitors laugh at it. We explain that umbrellas are good against the sun, which is true, and that a man has to sell something, which is also true. However, it was my aunt who told a visitor the real reason. "If it looked down," she said, "and nobody was carrying one, it would think that it wasn't needed." So we carry them. You see them at funerals and at football games, neatly rolled. Every spring, despite owning six, I buy a new one, albeit a cheap one, and Mr. Odell puts it in my hand and says what he always says: "Any day now." Last Friday, at ten past four, something hit the back of my neck. I looked up. All along the street the doors were opening. They came out, the bank, the dentist, the dentist's patient with cotton in his cheek, and we stood there while it got into our eyes and ran down inside our collars. Mr. Odell came out last. There must have been two hundred umbrellas in that street. Not one of them was open.
@@ -865,8 +865,8 @@ What's the best argument against your favorite idea?
 ~test
 ? __ having no teeth, the lion made a strong impression. :: Despite | Despite of | Nevertheless || Seguido de -ing. || Despite having no teeth.
 ? Tell me the truth; {otherwise}, I'll ask your mother. (if not) || Senão. || otherwise, I'll ask your mother.
-? [Diga em inglês] Apesar da chuva, fomos à praia. => Despite the rain, we went to the beach. | In spite of the rain, we went to the beach. | We went to the beach despite the rain. | We went to the beach in spite of the rain.
-? [Corrija] Despite of he is rich, he doesn't has friends. On the other side, he has a boat. => Although he is rich, he doesn't have friends. On the other hand, he has a boat. | Despite being rich, he doesn't have friends. On the other hand, he has a boat. | Even though he is rich, he doesn't have friends. On the other hand, he has a boat. | Although he's rich, he has no friends. On the other hand, he has a boat. | Despite being rich, he has no friends. On the other hand, he has a boat.
+? [Diga em inglês] Apesar da chuva, fomos à praia. => {Despite|In spite of} the rain, we went to the beach. | We went to the beach {despite|in spite of} the rain. | {Even though|Although} it was raining, we went to the beach.
+? [Corrija] Despite of he is rich, he doesn't has friends. On the other side, he has a boat. => {Although he's rich|Even though he's rich|Though he's rich|Despite being rich|In spite of being rich}, he {doesn't have friends|doesn't have any friends|has no friends}. On the other hand, he has a boat.
 open: Defend something that everybody hates: Mondays, rain, a cold soup, a loud neighbor. Admit every drawback, and win nevertheless.
 
 ~covers

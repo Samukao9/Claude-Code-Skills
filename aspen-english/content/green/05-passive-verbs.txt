@@ -208,7 +208,7 @@ Think of a mistake that has been made many times in history. Explain it.
 
 ~test
 ? You can't use this computer. It __ right now. :: is being updated | is updating by us | has updated
-? [Diga em inglês] As luzes foram trocadas, mas a parede ainda está sendo pintada. => The lights have been changed, but the wall is still being painted. | The lights have been replaced, but the wall is still being painted. | The lights were changed, but the wall is still being painted.
+? [Diga em inglês] As luzes foram trocadas, mas a parede ainda está sendo pintada. => The lights {have been|were} {changed|replaced}, but the wall is still being painted.
 ? [Corrija] All the cookies has been ate. => All the cookies have been eaten.
 ? Nobody {has been told|'s been told} the truth yet. (tell)
 open: You manage a hotel, a store or a school that is full of problems. A journalist calls. Explain what has been done, what is being done and what hasn't been decided.

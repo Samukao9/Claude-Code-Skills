@@ -36,12 +36,12 @@ Eat soup causes happiness. => Eating soup causes happiness. | Soup causes happin
 In journals on both sides, "the data are" still wears a tie. Everywhere else it's "the data is." British footnotes add a "whilst" when they feel lonely.
 
 ~say
-The cat {was observed} on the table. No fish {was found}. | O gato foi observado em cima da mesa. Nenhum peixe foi encontrado.
-{It has long been believed} that uncles are harmless. | Há muito se acredita que os tios são inofensivos.
-{Contrary to popular belief}, it was the swan who started it. | Ao contrário do que se pensa, foi o cisne que começou.
-My results differ from {those of} my wife. | Meus resultados diferem dos da minha esposa.
-{Further research is needed}, and so is a bigger cake. | Mais pesquisas são necessárias, e um bolo maior também.
-Prices have risen for ten years. {It does not follow that} they always will. | Os preços sobem há dez anos. Disso não se conclui que vão subir sempre.
+The cat {was observed|~was seen} on the table. No fish {was found|were found}. | O gato foi observado em cima da mesa. Nenhum peixe foi encontrado.
+{It has long been believed|~It has been believed for a long time|~It has been long believed} that uncles are harmless. | Há muito se acredita que os tios são inofensivos. == {People have long believed|It has been believed for a long time} that uncles are harmless. == Uncles have long been {believed to be|thought to be|considered} harmless.
+{Contrary to popular belief}, it was the swan who started it. | Ao contrário do que se pensa, foi o cisne que começou. == {Contrary to popular belief|Contrary to what people think|Contrary to what most people think|Contrary to what is believed}, {it was the swan who|it was the swan that|the swan} started it.
+My results differ from {those of} my wife. | Meus resultados diferem dos da minha esposa. == My results {differ from|are different from} {those of my wife|my wife's|my wife's results}.
+{Further research is needed|More research is needed|Further research is required|More research is required|~More research is necessary|~Further research is necessary}, and so is a bigger cake. | Mais pesquisas são necessárias, e um bolo maior também. == {More|Further} {research is|studies are} {needed|necessary|required}, and {so is a bigger cake|a bigger cake is too|a bigger cake as well}.
+Prices have risen for ten years. {It does not follow that|~That does not mean that|~It does not mean that} they always will. | Os preços sobem há dez anos. Disso não se conclui que vão subir sempre. == Prices have {been rising|been going up|risen|gone up} for ten years. {It does not follow that|That does not mean that|This does not mean that} they {always will|will always rise|will rise forever|will always go up|will go up forever}.
 
 ~words
 hypothesis | noun | an idea that might explain something, and that still has to be tested | hipótese | It's only a {hypothesis}. | plural: hypotheses, com som de "siz" no fim
@@ -105,8 +105,8 @@ Find two things in your own life that always happen together. Is one of them rea
 ~test
 ? He plays the drums, __ the angry neighbors. :: hence | because | although || Daí os vizinhos bravos. || hence the angry neighbors.
 ? The twins look alike, {whereas|while} their dogs don't. (w..., one word) || Ao passo que. || whereas their dogs don't.
-? [Diga em inglês] Foi feito um estudo sobre o silêncio. => A study of silence was carried out. | A study on silence was carried out. | A study was carried out on silence. | A study was done on silence. | A study on silence was done. | A study was conducted on silence. | A study on silence was conducted. | A study of silence was done.
-? [Corrija] Many researches proves that drink tea is good. => A lot of research proves that drinking tea is good. | Much research proves that drinking tea is good. | Many studies prove that drinking tea is good. | Research proves that drinking tea is good.
+? [Diga em inglês] Foi feito um estudo sobre o silêncio. => A study {of|on|about} silence was {carried out|done|conducted|made}. | A study was {carried out|done|conducted|made} {on|of|about} silence.
+? [Corrija] Many researches proves that drink tea is good. => {A lot of research proves|Much research proves|Many studies prove|A lot of studies prove|Lots of research proves|Research proves|Studies prove} that {drinking tea is good|drinking tea is good for you|it is good to drink tea|tea is good}.
 open: Present the results of the question that you've studied the longest in your life. What did you find, and what don't you know?
 
 ~why
@@ -159,12 +159,12 @@ I'll be direct to the point. => I'll get straight to the point. | I'll come stra
 An American report begins with the bottom line. A British one begins with the weather, and the bottom line is somewhere near the bottom, where they feel that it belongs.
 
 ~say
-{Long story short}, we now own a camel. | Resumindo: agora temos um camelo.
-It all {boils down to} one question: who's got the key? | Tudo se resume a uma pergunta: quem está com a chave?
-He {glossed over} the part with the police. | Ele passou por cima da parte da polícia.
-{In a nutshell}: he fell in love, he fell out, he fell asleep. | Em poucas palavras: ele se apaixonou, se desiludiu e dormiu.
-{The bottom line is that} the whale isn't coming home. | O fato é que a baleia não vai voltar para casa.
-Ninety pages, eleven charts and one {takeaway}: in May we're broke. | Noventa páginas, onze gráficos e uma só conclusão: em maio estamos quebrados.
+{Long story short|To make a long story short|In short|In a nutshell|To sum up|In brief}, we now own a camel. | Resumindo: agora temos um camelo. == {Long story short|To make a long story short|In short|In a nutshell|To sum up|In brief}, {we now have|now we have|we now own|now we own} a camel.
+It all {boils down to|comes down to} one question: who's got the key? | Tudo se resume a uma pergunta: quem está com a chave? == {It all|Everything} {boils|comes} down to {one|a single} question: {who's got|who has} the key?
+He {glossed over|~skipped over|~skipped|~passed over} the part with the police. | Ele passou por cima da parte da polícia. == He {glossed over|skipped over|skipped|passed over} the {part with the police|part about the police|police part}.
+{In a nutshell|In short|In brief|In a word|Long story short|~In a few words}: he fell in love, he fell out, he fell asleep. | Em poucas palavras: ele se apaixonou, se desiludiu e dormiu. == {In a nutshell|In short|In brief|In a few words|In a word}: he fell in love, {fell out of love|got disappointed|got disillusioned|was disappointed|became disillusioned}, and {fell asleep|slept|went to sleep}.
+{The bottom line is that|The bottom line is|~The fact is that|~The fact is} the whale isn't coming home. | O fato é que a baleia não vai voltar para casa. == The {bottom line|fact|truth} is that the whale {isn't coming home|isn't coming back home|won't come home|won't come back home|isn't returning home|isn't coming back}.
+Ninety pages, eleven charts and one {takeaway|~conclusion}: in May we're broke. | Noventa páginas, onze gráficos e uma só conclusão: em maio estamos quebrados. == Ninety pages, eleven {charts|graphs} and {one|a single|only one|just one} {takeaway|conclusion}: in May {we're|we'll be} broke.
 
 ~words
 bottom line | noun | the fact that matters most; the last line of an account, where the profit or the loss is | o essencial; o resultado final | The {bottom line} is that we're broke. | literalmente, a última linha do balanço: o lucro líquido
@@ -228,8 +228,8 @@ What's the takeaway from the worst job that you've ever had, or heard of?
 ~test
 ? In plain English, "in the event that" is __. :: if | when | because || Uma palavra. || if.
 ? In the end it all {comes} down to trust. (come) || Come down to. || it all comes down to trust.
-? [Diga em inglês] Em poucas palavras, nós perdemos tudo. => In a nutshell, we lost everything. | In short, we lost everything. | Long story short, we lost everything. | In a word, we lost everything. | In a nutshell, we've lost everything. | In short, we've lost everything. | In a few words, we lost everything. | To put it briefly, we lost everything.
-? [Diga o mesmo com metade das palavras] We made the decision to carry out a reduction of our costs. => We decided to reduce our costs. | We decided to cut our costs. | We decided to cut costs. | We decided to reduce costs. | We decided to spend less.
+? [Diga em inglês] Em poucas palavras, nós perdemos tudo. => {In a nutshell|In short|Long story short|To make a long story short|In a word|In a few words|In brief|To put it briefly}, {we lost|we've lost} everything.
+? [Diga o mesmo com metade das palavras] We made the decision to carry out a reduction of our costs. => We decided to {reduce|cut|lower} {our costs|costs}. | We decided to {spend less|cut back}.
 open: Tell the story of a famous disaster in three sentences. Begin with the end.
 
 ~why
@@ -283,12 +283,12 @@ The shares are in low. => The shares are down. | The shares are falling. | Share
 The British buy shares and the Americans buy stock. It makes no difference to the bear.
 
 ~say
-The cheese market {plunged} at noon and {recovered} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
-She's {drowning in debt}, so she's bought a boat. | Ela está afogada em dívidas, então comprou um barco.
-My uncle's {bullish} at breakfast and {bearish} by noon. | Meu tio é otimista no café da manhã e pessimista ao meio-dia.
-They {poured money into} a restaurant with no doors. | Eles despejaram dinheiro num restaurante sem portas.
-The price of his hat {soared}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu.
-It was a {windfall}, and like all windfalls it had a worm in it. | Foi um dinheiro caído do céu e, como toda fruta caída, tinha bicho.
+The cheese market {plunged|crashed|plummeted|collapsed|slumped|~fell} at noon and {recovered|rebounded|bounced back|~got better} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
+She's {drowning in debt|~deep in debt|~up to her neck in debt|~up to her ears in debt}, so she's bought a boat. | Ela está afogada em dívidas, então comprou um barco. == She's {drowning in debt|deep in debt|up to her neck in debt|up to her ears in debt}, so she bought a boat.
+My uncle's {bullish|~optimistic} at breakfast and {bearish|~pessimistic} by noon. | Meu tio é otimista no café da manhã e pessimista ao meio-dia. == My uncle is {bullish|optimistic|an optimist} at breakfast and {bearish|pessimistic|a pessimist} {at|by} {noon|midday}.
+They {poured money into|~sank money into|~dumped money into|~pumped money into} a restaurant with no doors. | Eles despejaram dinheiro num restaurante sem portas. == They {poured|sank|dumped|pumped} money into a restaurant {without|with no} doors.
+The price of his hat {soared|shot up|skyrocketed|rocketed|~went up|~rose}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind {took it|took the hat|took it away|blew it away|blew the hat away|carried it away|carried the hat away}.
+It was a {windfall}, and like all windfalls it had a worm in it. | Foi um dinheiro caído do céu e, como toda fruta caída, tinha bicho. == It was a windfall, and like {all windfalls|every windfall|all fallen fruit} it had {a worm|worms|a worm in it|worms in it}.
 
 ~words
 volatile | adjective | changing suddenly and often, so that you never know what comes next | volátil, instável | The market is {volatile}. | também de gente: a volatile temper
@@ -351,8 +351,8 @@ What would you be bullish about if you had nothing to lose?
 ~test
 ? After a terrible spring, the toy store has made a full __. :: recovery | headwind | plunge || Recuperação. || a full recovery.
 ? Sales went from two hundred to fifty. They fell {by} a hundred and fifty. || O tamanho da queda. || They fell by a hundred and fifty.
-? [Diga em inglês] O preço caiu pela metade. => The price fell by half. | The price dropped by half. | The price has fallen by half. | The price has dropped by half. | The price halved. | The price went down by half. | The price was cut in half. | The price has halved.
-? [Corrija] Our costs raised in three dollars. => Our costs rose by three dollars. | Our costs rose three dollars. | Our costs went up by three dollars. | Our costs went up three dollars. | Our costs increased by three dollars.
+? [Diga em inglês] O preço caiu pela metade. => The price {fell|has fallen|dropped|has dropped|went down|has gone down|decreased|has decreased|was cut|has been cut|was reduced} by half. | The price {was cut|has been cut|was slashed} in half. | The price {halved|has halved|was halved}.
+? [Corrija] Our costs raised in three dollars. => Our costs {rose|went up|increased|have risen|have gone up|have increased} {by three dollars|three dollars}.
 open: Report on a family dinner as a serious financial journalist: what soared, what slumped, and who was bearish about dessert.
 
 ~why

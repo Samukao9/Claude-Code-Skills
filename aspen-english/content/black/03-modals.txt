@@ -422,12 +422,12 @@ When I was a child, I would have a dog. => When I was a child, I used to have a 
 In the American South you may hear two modals together: "I might could help you." It's old, it's musical, and it's never on the test. In Britain "I'd sooner" does the work of "I'd rather".
 
 ~say
-They {must be painting} the ceiling. It's raining blue. | Eles devem estar pintando o teto. Está chovendo azul.
-My grandfather {used to be} tall, and he{'d touch} the lamp to prove it. | Meu avô era alto, e tocava na lâmpada para provar.
-I{'d rather lose} with you than win with him. | Prefiro perder com você a ganhar com ele.
-You {should have been looking} at the road, not at the bride. | Você devia estar olhando para a estrada, não para a noiva.
-One day you {won't be able to find} this café, and you{'ll have to invent} it. | Um dia você não vai conseguir achar este café, e vai ter que inventá-lo.
-Investors {would rather hear} bad news today than good news late. | Os investidores preferem ouvir notícias ruins hoje a boas notícias tarde.
+They {must be painting} the ceiling. It's raining blue. | Eles devem estar pintando o teto. Está chovendo azul. == They're probably painting the ceiling. It's raining blue.
+My grandfather {used to be} tall, and he{'d touch} the lamp to prove it. | Meu avô era alto, e tocava na lâmpada para provar. == My grandfather {used to be|was} tall, and {he'd touch|he used to touch|he touched|used to touch|would touch} the lamp to prove it.
+I{'d rather lose} with you than win with him. | Prefiro perder com você a ganhar com ele. == I prefer losing with you to winning with him. == I'd prefer to lose with you {than|rather than} win with him.
+You {should have been looking|~should be looking} at the road, not at the bride. | Você devia estar olhando para a estrada, não para a noiva. == You {should have been|should be} {looking at the road, not the bride|watching the road, not the bride}.
+One day you {won't be able to find} this café, and you{'ll have to invent} it. | Um dia você não vai conseguir achar este café, e vai ter que inventá-lo. == One day you won't be able to find this {café|coffee shop}, and you'll have to {invent it|make it up}.
+Investors {would rather hear} bad news today than good news late. | Os investidores preferem ouvir notícias ruins hoje a boas notícias tarde. == Investors {prefer|would prefer} to hear bad news today {than|rather than} good news late. == Investors prefer hearing bad news today to {good news late|hearing good news late}.
 
 ~words
 reminisce | verb | to talk happily about the past | relembrar, recordar | They sat and {reminisced} until two. | rem-uh-NISS; reminisce about
@@ -487,8 +487,8 @@ What will you be able to do in a year that you can't do today?
 ~test
 ? He's not in his room. He __ in the garden again. :: must be hiding | must hide | must hiding || Agora, em curso. || He must be hiding.
 ? I'd rather you {came} on Sunday. (come) || Outra pessoa: passado. || I'd rather you came on Sunday.
-? [Diga em inglês] Eu prefiro ficar em casa. (rather) => I'd rather stay home. | I'd rather stay at home. | I would rather stay in.
-? [Corrija] You will must wait. The doctor should be operate now. => You'll have to wait. The doctor should be operating now. | You will have to wait. The doctor must be operating now. | You'll have to wait. The doctor should be operating right now.
+? [Diga em inglês] Eu prefiro ficar em casa. (rather) => I'd rather stay {home|at home|in}.
+? [Corrija] You will must wait. The doctor should be operate now. => You'll have to wait. The doctor {should|must} be operating {now|right now}.
 open: Tell about a room that doesn't exist anymore. What used to be there, what would happen every evening, and what might be happening there now?
 
 ~covers

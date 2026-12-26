@@ -10,14 +10,14 @@ scene: Four players, one lamp, one lie. The wives explain the rules of the game,
 Enjoy, avoid, finish, quit, mind, consider, risk, deny, suggest and put off want -ing. || Enjoy, avoid, finish, quit, mind, consider, risk, deny, suggest, put off: + -ing.
 ? They've considered __ their husbands, and they've enjoyed not __ them. :: telling, telling | to tell, to tell | tell, telling || Consider e enjoy + -ing. || considered telling; enjoyed not telling.
 Hope, plan, promise, refuse, manage, pretend, agree, decide and can't afford want to. || Hope, plan, promise, refuse, manage, pretend, agree, decide, can't afford: + to.
-? Stan pretended {to read} it, and then he signed. (read) || Pretend + to. || He pretended to read it.
+? Stan pretended {to read|~to have read} it, and then he signed. (read) || Pretend + to. || He pretended to read it.
 Want, tell, ask, allow, expect, persuade and warn take a person and then to. || Want, tell, ask, allow, expect, persuade: + pessoa + to.
 ? They want us __ quiet about it. :: to keep | that we keep | keeping || Want + pessoa + to. || They want us to keep quiet.
 A preposition always takes -ing, and in look forward to, be used to and object to, to is a preposition. || Preposição + -ing. Em look forward to, be used to e object to, o to é preposição.
 ? I'm looking forward to {losing} my first dollar. (lose) || To preposição + -ing. || looking forward to losing.
 Stop, remember, forget, try and regret change with the choice: stop smoking = quit; stop to smoke = pause, and light one. || Stop + -ing = parar de; stop + to = parar para. O mesmo com remember, forget, try, regret.
 ? We stopped __ at a farm because we were hungry. We stayed until Sunday. :: to eat | eating | for eat || Paramos para comer. || We stopped to eat.
-? I'll never forget {finding} that table. (find: the memory) || Lembrança do que já aconteceu: -ing. || I'll never forget finding that table.
+? I'll never forget {finding|~having found} that table. (find: the memory) || Lembrança do que já aconteceu: -ing. || I'll never forget finding that table.
 Go + -ing for activities, and spend, waste and have trouble take -ing, too. || Go swimming; spend / waste time, have trouble: + -ing.
 ? They've spent fifty years {playing} cards for toothpicks. (play) || Spend time + -ing. || spent fifty years playing cards.
 
@@ -49,12 +49,12 @@ He stopped to talk when she came in, and the silence was terrible. => He stopped
 "I like to swim" and "I like swimming" both work everywhere. The British prefer the second for pleasure, and keep the first for good habits: "I like to pay my bills on time." Americans like to do everything.
 
 ~say
-He gave up {smoking} and took up {complaining}. | Ele parou de fumar e começou a reclamar.
-Remember {to forget} everything I've told you. | Lembre-se de esquecer tudo o que eu te disse.
-She denied {being} a queen, and refused {to stand} up. | Ela negou ser rainha e se recusou a se levantar.
-I regret {to inform} you that your parrot has written a book. | Lamento informar que o seu papagaio escreveu um livro.
-We spent the whole night {trying to teach} a horse {to whisper}. | Passamos a noite inteira tentando ensinar um cavalo a sussurrar.
-They can't afford {to raise} wages, and they risk {losing} everybody. | Eles não podem se dar ao luxo de aumentar os salários, e se arriscam a perder todo mundo.
+He gave up {smoking} and took up {complaining}. | Ele parou de fumar e começou a reclamar. == He {stopped|quit|gave up} smoking and {started|began} {complaining|to complain}.
+Remember {to forget} everything I've told you. | Lembre-se de esquecer tudo o que eu te disse. == Remember to forget everything I {told you|said to you|have said to you}.
+She denied {being|~that she was|~she was} a queen, and refused {to stand} up. | Ela negou ser rainha e se recusou a se levantar. == She denied being a queen, and refused to {get up|stand}.
+I regret {to inform|~to tell} you that your parrot has written a book. | Lamento informar que o seu papagaio escreveu um livro. == I'm sorry to {inform|tell} you that your parrot {has written|wrote} a book. == I regret to {inform|tell} you that your parrot wrote a book.
+We spent the whole night {trying to teach} a horse {to whisper|how to whisper}. | Passamos a noite inteira tentando ensinar um cavalo a sussurrar. == We spent {all night|the whole night} trying to teach a horse {to|how to} whisper.
+They can't afford {to raise|~to increase} wages, and they risk {losing} everybody. | Eles não podem se dar ao luxo de aumentar os salários, e se arriscam a perder todo mundo. == They can't afford to {raise|increase} {wages|salaries|pay}, and {they risk|they're risking|they run the risk of} losing {everybody|everyone}.
 
 ~words
 dread | verb | to be very afraid of something that's going to happen | temer, ter pavor de | I {dread} telling Harriet. | dread + -ing; dreadful = terrível
@@ -160,7 +160,7 @@ scene: Dolores is teaching the boys to bluff. Rafael discovers that he's been in
 To, in order to and so as to give a reason. The negative needs the long form: so as not to. || Finalidade: to, in order to, so as to. Negativa: so as not to, in order not to.
 ? She took off her shoes so as __ the baby, the dog or her mother. :: not to wake | to not waking | don't wake || Negativa: so as not to. || so as not to wake the baby.
 For + noun, to + verb. Never for + verb. || For + substantivo; to + verbo. Nunca "for to".
-? [Corrija] I came here for to learn. => I came here to learn. | I came here in order to learn. || Finalidade com verbo: to. || I came here to learn.
+? [Corrija] I came here for to learn. => I came here {to|in order to|so as to} learn. || Finalidade com verbo: to. || I came here to learn.
 Too = more than is possible. Very = a lot, and it's still possible. || Too = demais (não dá); very = muito (e ainda dá).
 ? The soup was __ hot, and it was __ good to leave. :: very, too | too, very | very, very || Muito quente, mas boa demais para deixar. || very hot, too good to leave.
 Enough goes after an adjective and before a noun: brave enough, enough courage. || Enough: depois do adjetivo, antes do substantivo.
@@ -190,12 +190,12 @@ He pretended to know already her. => He pretended to know her already. | He pret
 "To boldly go" broke a famous old rule: never put a word between to and the verb. The rule dates from the nineteenth century, and Latin usually gets the blame. Both sides of the Atlantic now cheerfully ignore it.
 
 ~say
-She smiled {so as not to answer}. | Ela sorriu para não responder.
-I'm {old enough to know} better and {young enough to do} it again. | Tenho idade suficiente para ter juízo e sou jovem o bastante para fazer de novo.
-He's {said to have eaten} his hat, {in order to win} a bet. | Dizem que ele comeu o próprio chapéu para ganhar uma aposta.
-It's {too late to apologize} and {too early to laugh}. | É tarde demais para pedir desculpas e cedo demais para rir.
-Everybody wants {to be loved}, and nobody wants {to be watched} eating. | Todo mundo quer ser amado, e ninguém quer ser observado comendo.
-The firm appears {to have spent} more than it earned {in order to look} rich. | A empresa parece ter gastado mais do que ganhou para parecer rica.
+She smiled {so as not to answer|in order not to answer|so as not to reply|in order not to reply|~to avoid answering}. | Ela sorriu para não responder. == She smiled so {she wouldn't|that she wouldn't} have to answer.
+I'm {old enough to know} better and {young enough to do} it again. | Tenho idade suficiente para ter juízo e sou jovem o bastante para fazer de novo. == I'm old enough to {know better|be sensible|have some sense} and young enough to do it {again|all over again}.
+He's {said to have eaten} his hat, {in order to win|to win|so as to win} a bet. | Dizem que ele comeu o próprio chapéu para ganhar uma aposta. == {They say|People say|It's said} that he ate his {hat|own hat} {to win|in order to win} a bet.
+It's {too late to apologize|~too late to say sorry} and {too early to laugh|too soon to laugh}. | É tarde demais para pedir desculpas e cedo demais para rir.
+Everybody wants {to be loved}, and nobody wants {to be watched} eating. | Todo mundo quer ser amado, e ninguém quer ser observado comendo. == Everybody wants to be loved, and nobody wants to be {watched|observed} {eating|while eating|while they're eating}.
+The firm appears {to have spent} more than it earned {in order to look|to look|so as to look|~to appear|~to seem} rich. | A empresa parece ter gastado mais do que ganhou para parecer rica. == The {company|firm} {appears|seems} to have spent more than it {earned|made} {to look|in order to look|to seem|to appear} rich.
 
 ~words
 bluff | verb | to pretend that you know or have something in order to win | blefar | She's {bluffing}. | substantivo: a bluff; call somebody's bluff = pagar para ver
@@ -258,8 +258,8 @@ What do people do in order to be remembered? What do you do so as not to be noti
 ~test
 ? He whispered so as __ heard by the soup. :: not to be | to not being | not being || Negativa + passiva. || so as not to be heard.
 ? The painting is thought {to have been painted} by a horse. (paint, before) || Passado + passiva. || thought to have been painted by a horse.
-? [Diga em inglês] Ela é inteligente demais para acreditar nisso. => She's too smart to believe that. | She's too intelligent to believe that. | She's too smart to believe it. | She's too clever to believe that. | She's too smart to believe in that. | She's too intelligent to believe it.
-? [Corrija] I'm not enough strong for lift it, and it's very heavy to be moved. => I'm not strong enough to lift it, and it's too heavy to be moved. | I'm not strong enough to lift it, and it's too heavy to move.
+? [Diga em inglês] Ela é inteligente demais para acreditar nisso. => She's too {smart|intelligent|clever|bright} to {believe|believe in|fall for} {that|it}.
+? [Corrija] I'm not enough strong for lift it, and it's very heavy to be moved. => I'm not strong enough to lift it, and it's too heavy {to be moved|to move}.
 open: Somebody asks you, in front of forty people, a question that you can't answer. What do you do so as not to look stupid, and what do you wish you'd been brave enough to say?
 
 ~covers
@@ -292,7 +292,7 @@ scene: Monday morning. Harriet wants to know where the interns were on Thursday,
 ~teach
 See, hear, watch, feel + somebody + verb = the whole action, from beginning to end. With -ing, you caught them in the middle. || See / hear + alguém + verbo = a ação inteira; com -ing = pegou no meio.
 ? As I passed the window, I saw them __ cards. :: playing | to play | played || Flagrante, no meio da ação. || I saw them playing cards.
-? I heard the plate {break}. Then I heard my mother {say} my whole name. (break, say) || Ação inteira: forma base. || I heard it break.
+? I heard the plate {break|~breaking}. Then I heard my mother {say|~saying} my whole name. (break, say) || Ação inteira: forma base. || I heard it break.
 Make and let + person + verb, with no to. In the passive, made gets its to back. || Make e let + pessoa + verbo, sem to. Na passiva: be made to.
 ? She made us __ everything, and she let us __ nothing. :: tell her, explain | to tell her, to explain | telling her, explaining || Sem to. || made us tell her; let us explain nothing.
 ? We were made {to wait} in the corridor. (wait) || Na passiva o to volta. || We were made to wait.
@@ -301,7 +301,7 @@ Have + person + verb = give the job to somebody. Get + person + to + verb = pers
 Have or get + thing + participle = somebody does it for you. || Have / get + coisa + particípio: outra pessoa faz por você.
 ? He has his hair __ every morning by a man with a license. :: done | do | doing || Serviço feito por outro. || He has his hair done.
 Need + -ing means the same as need to be done: "The roof needs fixing." || Need + -ing = precisa ser feito.
-? [Diga em inglês] Este contrato precisa ser relido. (reading) => This contract needs rereading. | This contract needs reading again. || Needs + -ing, sentido passivo. || This contract needs rereading.
+? [Diga em inglês] Este contrato precisa ser relido. (reading) => This contract needs {rereading|reading again|~to be reread|~to be read again}. || Needs + -ing, sentido passivo. || This contract needs rereading.
 
 ~form
 verb | person | action | meaning
@@ -320,12 +320,12 @@ She made that I cried. => She made me cry. :: Make + pessoa + verbo.
 Americans "have the plumber come", and the British "get the plumber to come", and in neither country does he. In both, "I had my wallet stolen" is no service at all: it's just bad luck.
 
 ~say
-I heard the whole street {hold} its breath. | Ouvi a rua inteira prender a respiração.
-They {had} the piano {tuned} and the uncle {removed}. | Mandaram afinar o piano e retirar o tio.
-You can't {make} a cat {love} you, but you can {get} it {to stay}. | Você não consegue fazer um gato te amar, mas consegue convencê-lo a ficar.
-{Let} the boy {speak}. He's been standing there since Easter. | Deixe o menino falar. Ele está parado ali desde a Páscoa.
-We caught the mayor {feeding} the lions his speeches. | Pegamos o prefeito dando os seus discursos de comer aos leões.
-Low rates {make} people {borrow}, and high rates {make} them {pray}. | Juros baixos fazem as pessoas tomar empréstimo, e juros altos as fazem rezar.
+I heard the whole street {hold|~holding} its breath. | Ouvi a rua inteira prender a respiração. == I heard the {whole|entire} street {hold|holding} its breath.
+They {had|got} the piano {tuned} and the uncle {removed}. | Mandaram afinar o piano e retirar o tio. == They {had|got} the piano tuned and the uncle {removed|taken away}.
+You can't {make} a cat {love} you, but you can {get|~persuade|~convince} it {to stay}. | Você não consegue fazer um gato te amar, mas consegue convencê-lo a ficar. == You can't make a cat love you, but you can {get|persuade|convince} {it|him|her} to stay.
+{Let} the boy {speak|talk}. He's been standing there since Easter. | Deixe o menino falar. Ele está parado ali desde a Páscoa.
+We caught the mayor {feeding} the lions his speeches. | Pegamos o prefeito dando os seus discursos de comer aos leões. == We caught the mayor feeding his speeches to the lions.
+Low rates {make} people {borrow}, and high rates {make} them {pray}. | Juros baixos fazem as pessoas tomar empréstimo, e juros altos as fazem rezar. == Low {rates|interest rates} make people {borrow|borrow money|take out loans|get loans}, and high {rates|interest rates|ones} make them pray.
 
 ~words
 glimpse | verb | to see something for only a second | vislumbrar, ver de relance | We {glimpsed} a light under the door. | substantivo: catch a glimpse of
@@ -387,8 +387,8 @@ What did your parents make you do that you'd make your own children do? What wou
 ~test
 ? The teacher let us __ home early, and then she made us __ back. :: go, come | to go, to come | going, coming || Sem to. || let us go; made us come back.
 ? I need to have this suit {cleaned} before the trial. (clean) || Coisa + particípio. || have this suit cleaned.
-? [Diga em inglês] Eu a ouvi cantando no chuveiro. => I heard her singing in the shower.
-? [Corrija] I had my car stole, and the police didn't let me to go home. => I had my car stolen, and the police didn't let me go home. | My car was stolen, and the police didn't let me go home. | I had my car stolen, and the police wouldn't let me go home.
+? [Diga em inglês] Eu a ouvi cantando no chuveiro. => I heard her {singing|~sing} in the shower.
+? [Corrija] I had my car stole, and the police didn't let me to go home. => {I had my car stolen|My car was stolen}, and the police {didn't|wouldn't} let me go home.
 open: You're in a hotel room with very thin walls. Tell what you hear people do on both sides, what they get you to imagine, and what it finally makes you do.
 
 ~covers

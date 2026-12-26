@@ -35,12 +35,12 @@ There's the guy at the door, and he never saw me before. => There's this guy at 
 In Britain the story may begin with "So I'm stood there", and there's always a "bloke" in it. In America it's "I'm standing there", and it's a "guy". Both countries swear that every word is true.
 
 ~say
-So I'm {brushing} my teeth, and the mirror {says}, "Not like that." | Aí estou escovando os dentes, e o espelho diz: "Assim não."
-{This} woman {sits} down next to me and {starts} peeling an egg. | Uma mulher se senta do meu lado e começa a descascar um ovo.
-And I{'m like}, "Grandma, that's not your car." | E eu: "Vó, esse carro não é seu."
-He {looks} at the bill, {looks} at me, and {eats} it. | Ele olha para a conta, olha para mim e come a conta.
-{Long story short}, we're married now. | Resumindo a história, hoje estamos casados.
-So the bank {raises} rates, everybody {panics}, and my uncle {buys} a boat. | Aí o banco central sobe os juros, todo mundo entra em pânico, e o meu tio compra um barco.
+So I'm {brushing} my teeth, and the mirror {says|goes|~is like}, "Not like that." | Aí estou escovando os dentes, e o espelho diz: "Assim não."
+{This|~A} woman {sits} down next to me and {starts|begins} peeling an egg. | Uma mulher se senta do meu lado e começa a descascar um ovo. == {This|A} woman {sits|sits down} next to me and starts {peeling|to peel} an egg.
+And I{'m like}, "Grandma, that's not your car." | E eu: "Vó, esse carro não é seu." == And {I say|I go|I said}, "Grandma, {that's|this is} not your car." == And {I'm like|I say|I go|I said}, "Grandma, {that|this} car isn't yours."
+He {looks} at the bill, {looks} at me, and {eats} it. | Ele olha para a conta, olha para mim e come a conta. == He looks at the {bill|check}, looks at me, and eats {it|the bill|the check}.
+{Long story short|To make a long story short|~In short}, we're married now. | Resumindo a história, hoje estamos casados. == {Long story short|To make a long story short}, today we're married.
+So the central bank {raises} rates, everybody {panics}, and my uncle {buys} a boat. | Aí o banco central sobe os juros, todo mundo entra em pânico, e o meu tio compra um barco. == So the central bank raises interest rates, everybody panics, and my uncle buys a boat.
 
 ~words
 anecdote | noun | a short, amusing story about something that really happened | anedota, caso | He has an {anecdote} for every occasion. | não é piada: é um caso real, curto
@@ -101,8 +101,8 @@ Which of your own stories do you embellish? Which part of it isn't true?
 ~test
 ? So I'm in line at the bank, and this old lady __ out a harmonica. :: pulls | had pulled | will be pulling || Presente narrativo. || this old lady pulls out a harmonica.
 ? I'm half asleep, and suddenly the phone {rings}, and it's my dentist. (ring) || Acontecimento: simple. || the phone rings.
-? [Diga em inglês] Aí um cara entra e senta na minha frente. => So this guy walks in and sits in front of me. | So this guy comes in and sits in front of me. | So this guy walks in and sits down in front of me. | So this guy comes in and sits down in front of me. | So this guy walks in and sits across from me. | So this guy comes in and sits across from me. | So this guy walks in and sits down across from me. | So this guy comes in and sits down across from me.
-? [Corrija] So I'm sleeping, and the phone rang, and this man says me, "It's the moon." => So I'm sleeping, and the phone rings, and this man says to me, "It's the moon." | So I'm sleeping, and the phone rings, and this man tells me, "It's the moon." | So I'm sleeping, and the phone rings, and this man says, "It's the moon." | So I'm sleeping, and the phone rings, and this man goes, "It's the moon."
+? [Diga em inglês] Aí um cara entra e senta na minha frente. => {So|Then|And then} {this guy|a guy} {walks in|comes in} and {sits|sits down} {in front of me|across from me}.
+? [Corrija] So I'm sleeping, and the phone rang, and this man says me, "It's the moon." => So I'm sleeping, and the phone rings, and this man {says to me|tells me|says|goes|is like}, "It's the moon."
 open: Tell the story of a day when everything went wrong, as if it were happening now. Bring in at least one stranger, let everybody speak, and land on your feet.
 
 ~why
@@ -156,12 +156,12 @@ Under the bed it was a cat. => Under the bed was a cat. | Under the bed there wa
 The same in both. Fairy tales, newspapers and real estate ads can't live without it: "Nestled in the woods sits a charming cabin." It means that there's no road.
 
 ~say
-In the corner {sat} a man whom nobody had invited. | No canto estava sentado um homem que ninguém tinha convidado.
-Here {comes} trouble, and it's wearing my coat. | Lá vem encrenca, e está usando o meu casaco.
-Down {went} the ship, and up {went} the price of fish. | O navio afundou, e o preço do peixe subiu.
-{Gone are} the days when a stamp could break your heart. | Foi-se o tempo em que um selo podia partir o seu coração.
-{That} I can explain. {The goat} I can't. | Isso eu posso explicar. O bode, não.
-At the root of every crisis {lies} somebody who was absolutely sure. | Na raiz de toda crise está alguém que tinha certeza absoluta.
+In the corner {sat|~was sitting|~was} a man whom nobody had invited. | No canto estava sentado um homem que ninguém tinha convidado. == A man {whom nobody|nobody} had invited was sitting in the corner. == There was a man {whom nobody|nobody} had invited sitting in the corner.
+Here {comes} trouble, and it's wearing my coat. | Lá vem encrenca, e está usando o meu casaco. == Here comes trouble, and it's wearing my jacket.
+Down {went} the ship, and up {went} the price of fish. | O navio afundou, e o preço do peixe subiu. == The ship {sank|went down}, and the price of fish {went up|rose}.
+{Gone are} the days when a stamp could break your heart. | Foi-se o tempo em que um selo podia partir o seu coração. == The days when a stamp could break your heart are {gone|over}.
+{That} I can explain. {The goat} I can't. | Isso eu posso explicar. O bode, não. == {That I can explain|This I can explain|I can explain that|I can explain this}. {The goat I can't|Not the goat|But not the goat|I can't explain the goat}.
+At the root of every crisis {lies|is|stands|sits|~there's} somebody who was absolutely sure. | Na raiz de toda crise está alguém que tinha certeza absoluta. == At the {root|heart|bottom} of every crisis {is|lies|there's} somebody who was {absolutely|completely} {sure|certain}.
 
 ~words
 strewn | adjective | lying all over the place, without any order | espalhado, esparramado | Papers were {strewn} across the bed. | do verbo strew; strewn with flowers
@@ -224,7 +224,7 @@ What would you sew into the lining of a coat?
 ? Into the courtroom __ three ducks and a lawyer. :: walked | did walk | they walked || Lugar + verbo + sujeito, sem did. || Into the courtroom walked three ducks.
 ? So dark {was} the night that the owls went home. (be) || So dark was... || So dark was the night.
 ? [Diga em inglês] Lá vem ele! => Here he comes! | There he comes!
-? [Corrija] On the table did lie a letter, and here comes she to read it. => On the table lay a letter, and here she comes to read it.
+? [Corrija] On the table did lie a letter, and here comes she to read it. => {On the table lay a letter|A letter lay on the table}, and here she comes to read it.
 open: You open a door that you were told not to open. Tell us what you see, one thing after another, and keep the worst for the end.
 
 ~why
@@ -279,12 +279,12 @@ The reason is because I was tired. (in careful writing) => The reason is that I 
 In Ireland they go further than anybody: "It's tired I am." An American says "What I am is tired", and only after being asked twice.
 
 ~say
-It's not the dark {that} I'm afraid of. {It's} who turned off the light. | Não é do escuro que eu tenho medo. É de quem apagou a luz.
-{What} she stole {was} his place in the line. | O que ela roubou foi o lugar dele na fila.
-{All} I know {is} that the door was open and the cake was gone. | Só sei que a porta estava aberta e o bolo tinha sumido.
-{What} he did {was hire} the thief. | O que ele fez foi contratar o ladrão.
-{It was only when} they stopped shouting {that} I got scared. | Foi só quando eles pararam de gritar que eu fiquei com medo.
-It isn't debt {that} kills a company. {What} kills it {is} the day when nobody will lend to it. | Não é a dívida que mata uma empresa. O que mata é o dia em que ninguém quer emprestar para ela.
+It's not the dark {that} I'm afraid of. {It's} who turned off the light. | Não é do escuro que eu tenho medo. É de quem apagou a luz. == It's not the dark that I'm afraid of. It's {whoever|the person who} turned off the light. == I'm not afraid of the dark. I'm afraid of {whoever|the person who} turned {off the light|the light off}.
+{What} she stole {was} his place in the line. | O que ela roubou foi o lugar dele na fila. == What she stole was his {place|spot} in line.
+{All} I know {is} that the door was open and the cake was gone. | Só sei que a porta estava aberta e o bolo tinha sumido. == All I know is that the door was open and the cake {had disappeared|had vanished}. == I {only|just} know that the door was open and the cake {was gone|had disappeared}.
+{What} he did {was hire|was to hire} the thief. | O que ele fez foi contratar o ladrão.
+{It was only when|~It wasn't until} they stopped shouting {that} I got scared. | Foi só quando eles pararam de gritar que eu fiquei com medo. == It was only when they stopped {shouting|yelling|screaming} that I {got|became|was} {scared|afraid|frightened}. == Only when they stopped {shouting|yelling|screaming} did I get {scared|frightened}.
+It isn't debt {that} kills a company. {What} kills it {is} the day when nobody will lend to it. | Não é a dívida que mata uma empresa. O que mata é o dia em que ninguém quer emprestar para ela. == {It isn't debt that kills|Debt isn't what kills|Debt doesn't kill} a company. What kills it is the day {nobody|when nobody} {will lend|wants to lend} {to it|it money|it anything}.
 
 ~words
 interrogate | verb | to ask somebody many hard questions for a long time | interrogar | They {interrogated} the parrot for an hour. | interrogation
@@ -345,8 +345,8 @@ Who was it that taught you the most, and what was it that they did?
 ~test
 ? It was only yesterday __ I learned her real name. :: that | when that | what || It was only yesterday that... || that I learned her real name.
 ? What he did was {sell|to sell} the house and keep the key. (sell) || Verbo sem to. || What he did was sell the house.
-? [Diga em inglês] O que eu preciso é de um café. => What I need is a coffee. | What I need is coffee. | What I need is some coffee. | What I need is a cup of coffee.
-? [Corrija] Was you who called me, and the reason is because you were alone. => It was you who called me, and the reason is that you were alone. | It was you that called me, and the reason is that you were alone. | It was you who called me, and the reason is you were alone.
+? [Diga em inglês] O que eu preciso é de um café. => What I need is {a coffee|coffee|some coffee|a cup of coffee}.
+? [Corrija] Was you who called me, and the reason is because you were alone. => It was you {who|that} called me, and the reason {is that|is|was that} you were alone.
 open: You're accused of something, and what you did was something else entirely. Explain it, one lamp at a time: what happened, who it was, and what you'd really like to know.
 
 ~why
@@ -383,7 +383,7 @@ So and not can stand for a whole idea: if so, if not, or so I'm told. || If so =
 In formal English, that and those stand for a noun: "the ink of a king and that of a thief." || That of, those of = o de, os de (formal).
 ? Her problems and __ of the king were the same: relatives. :: those | that | the ones || Plural: those of. || those of the king.
 In a pair, say the verb once: "I took the left one, and she the right." || Em frases paralelas, o segundo verbo pode sumir.
-? He brought the wine, and {she} the bad news. (pronoun) || (she brought) the bad news. || and she the bad news.
+? He brought the wine, and {she} the bad news. (pronoun, a woman) || (she brought) the bad news. || and she the bad news.
 
 ~form
 the whole thing | the short one
@@ -402,12 +402,12 @@ Is it true? I hope that no. => Is it true? I hope not. :: I hope not = espero qu
 Ask whether they've finished, and an American says "I might have", and a Brit says "I might have done." That extra done has caught more spies than any passport.
 
 ~say
-{Been} there. {Done} that. {Lost} the T-shirt. | Já fui. Já fiz. Perdi a camiseta.
-I'd tell you if I {could}, but I can't, so I {won't}. | Eu contaria se pudesse, mas não posso, então não vou contar.
-She danced because she {wanted to}, and he because he {had to}. | Ela dançou porque quis, e ele porque foi obrigado.
-Some came for the music, {others for} the chairs. | Uns vieram pela música; outros, pelas cadeiras.
-Not a word to your mother. {Promise}? | Nem uma palavra para a sua mãe. Promete?
-The risk was ours, and the profit {theirs}. | O risco foi nosso, e o lucro, deles.
+{Been} there. {Done} that. {Lost} the T-shirt. | Já fui. Já fiz. Perdi a camiseta. == I've {been there|already been there}. I've {done that|already done that}. I {lost|have lost} the T-shirt.
+I'd tell you if I {could}, but I can't, so I {won't}. | Eu contaria se pudesse, mas não posso, então não vou contar. == I'd {tell you|tell} if I could, but I can't, so I {won't|won't tell you|won't tell|am not going to|am not going to tell you}.
+She danced because she {wanted to}, and he because he {had to}. | Ela dançou porque quis, e ele porque foi obrigado. == She danced because she wanted to, and he {because he was forced to|danced because he had to|danced because he was forced to}.
+Some came for the music, {others for} the chairs. | Uns vieram pela música; outros, pelas cadeiras. == {Some|Some people} came for the music, {others for|others came for|and others for|and others came for} the chairs.
+Not a word to your mother. {Promise}? | Nem uma palavra para a sua mãe. Promete? == Not {a|one} word to your mother. {Promise|Do you promise|You promise}?
+The risk was ours, and the profit {theirs}. | O risco foi nosso, e o lucro, deles. == The risk was ours, and the profit was theirs.
 
 ~words
 swap | verb | to give one thing and get another for it | trocar | Let's {swap} seats. | também substantivo: a swap (em finanças: troca de fluxos)
@@ -471,7 +471,7 @@ When did somebody say very little, and you understood everything?
 ? "Did you feed the lion?" "No. I thought that you __." :: had | fed | were || I thought that you had (fed it). || I thought that you had.
 ? Take the blue ones, and leave the red {ones}. (pronoun) || Ones, para não repetir. || leave the red ones.
 ? [Diga em inglês] Eu adoraria, mas não posso. => I'd love to, but I can't. | I would love to, but I can't. | I'd like to, but I can't. | I'd love to but can't.
-? [Corrija] My sister doesn't like spiders, but I like. If you need help, I'd be happy to do. => My sister doesn't like spiders, but I do. If you need help, I'd be happy to. | My sister doesn't like spiders, but I do. If you need help, I'd be happy to help.
+? [Corrija] My sister doesn't like spiders, but I like. If you need help, I'd be happy to do. => My sister doesn't like spiders, but I {do|like them}. If you need help, I'd be happy to. | My sister doesn't like spiders, but I {do|like them}. If you need help, I'd be happy to {help|help you|do it}.
 open: Two people who used to be close meet by chance in an elevator that's going down. Play both of them. They have six floors, very few words, and a great deal to say.
 
 ~why

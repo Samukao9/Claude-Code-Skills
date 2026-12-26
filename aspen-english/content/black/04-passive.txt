@@ -39,12 +39,12 @@ The bridge is building since 2009. => The bridge has been under construction sin
 American style guides hate the passive, and tell you so in the passive: "The passive should be avoided." British newspapers feel less guilty. Scientists on both sides can't live without it: nobody cares who heated the milk, only that it was heated.
 
 ~say
-The king {was dressed} by nine people and {undressed} by one. | O rei era vestido por nove pessoas e despido por uma.
-I{'ve been told} a lot about you, and I've {been asked} not to repeat it. | Já me falaram muito de você, e me pediram para não repetir.
-My grandmother {was sent} three proposals, and all of them {were eaten} by the goat. | Mandaram três pedidos de casamento à minha avó, e todos foram comidos pela cabra.
-The door {must be kept} closed. The door {can't be found}. | A porta deve ser mantida fechada. A porta não pode ser encontrada.
-We{'re being followed} by a very polite duck. | Estamos sendo seguidos por um pato muito educado.
-The money {had been lent} twice before it {was counted} once. | O dinheiro tinha sido emprestado duas vezes antes de ser contado uma.
+The king {was dressed|~used to be dressed} by nine people and {undressed} by one. | O rei era vestido por nove pessoas e despido por uma.
+I{'ve been told} a lot about you, and I've {been asked} not to repeat it. | Já me falaram muito de você, e me pediram para não repetir. == {I've been told|They've told me|People have told me|I've heard} a lot about you, and {I've been asked|I was asked|they asked me|they've asked me} not to repeat it.
+My grandmother {was sent} three proposals, and all of them {were eaten} by the goat. | Mandaram três pedidos de casamento à minha avó, e todos foram comidos pela cabra. == My grandmother was sent three {proposals|marriage proposals|proposals of marriage}, and {all of them were|they were all|all were} eaten by the goat. == They sent my grandmother three {marriage proposals|proposals of marriage}, and {all of them were|they were all|all were} eaten by the goat.
+The door {must be kept|should be kept|has to be kept} closed. The door {can't be found}. | A porta deve ser mantida fechada. A porta não pode ser encontrada. == The door must be kept shut. The door can't be found.
+We{'re being followed} by a very polite duck. | Estamos sendo seguidos por um pato muito educado. == A very polite duck is following us.
+The money {had been lent} twice before it {was counted} once. | O dinheiro tinha sido emprestado duas vezes antes de ser contado uma. == The money had been lent twice before being counted once.
 
 ~words
 press release | noun | an official text for the newspapers | comunicado à imprensa | The {press release} says nothing. | put out a press release
@@ -104,9 +104,9 @@ Describe how your favorite dish is made, as if nobody made it.
 
 ~test
 ? The song __ on a napkin in 1961, and it's still sung. :: was written | wrote | has written || Foi escrita. || The song was written on a napkin.
-? She {has been invited} to every wedding in town, and she's married nobody. (invite) || Já foi convidada. || She has been invited.
+? She {has been invited|~was invited|~is invited} to every wedding in town, and she's married nobody. (invite) || Já foi convidada. || She has been invited.
 ? [Diga em inglês] Me deram a chave errada. => I was given the wrong key. | They gave me the wrong key. | I've been given the wrong key.
-? [Corrija] It was gave a prize to her, and the photograph was disappeared. => She was given a prize, and the photograph disappeared. | A prize was given to her, and the photograph disappeared.
+? [Corrija] It was gave a prize to her, and the photograph was disappeared. => {She was given a prize|A prize was given to her|They gave her a prize}, and the photograph disappeared.
 open: Tell the story of something that was lost, passed from hand to hand, and found again. Hide the culprit until the last line.
 
 ~covers
@@ -144,7 +144,7 @@ These states have their own prepositions: devoted to, known for, covered with, c
 ? The committee is composed __ nine people, six of whom are related. :: of | by | with || Composed of. || composed of nine people.
 ? He's devoted {to} his hair. (preposition) || Devoted to. || devoted to his hair.
 Get + participle or adjective = the change: get lost, get married, get stuck, get used to it. || Get + particípio ou adjetivo = a mudança: ficar, acabar.
-? They met on Monday, {got} engaged on Friday, and {got} lost on the way to the church. (change) || Mudança de estado. || They got engaged; they got lost.
+? They met on Monday, {got|~became|~were} engaged on Friday, and {got} lost on the way to the church. (change) || Mudança de estado. || They got engaged; they got lost.
 -ing is the cause, and -ed is the victim: a boring man, a bored audience. || -ing causa; -ed sente. A boring man = um homem chato; a bored man = um homem entediado.
 ? The film was so __ that even the actors looked __. :: boring, bored | bored, boring | boring, boring || O filme causa; os atores sentem. || The film was boring; the actors looked bored.
 ? It was an {embarrassing} silence, and I was the {embarrassed} one. (embarrass) || O silêncio causa; eu sinto. || an embarrassing silence; the embarrassed one.
@@ -172,12 +172,12 @@ He's depended of his mother. => He depends on his mother. | He's dependent on hi
 The British have the lift, and the Americans have the elevator, and both get stuck. But "I got fired" is more American, and "I was sacked" is more British, and in both countries you're given a box for your plants.
 
 ~say
-I{'m not lost}. I{'m} just {surprised} by the ocean. | Não estou perdido. Só estou surpreso com o oceano.
-You {get used to} anything, my grandfather said, {dressed} as a tree. | A gente se acostuma com tudo, dizia meu avô, vestido de árvore.
-It was a {touching} speech, and nobody was {touched}. | Foi um discurso comovente, e ninguém se comoveu.
-The garden is {surrounded by} walls, and the walls are {covered with} cats. | O jardim é cercado de muros, e os muros são cobertos de gatos.
-They {got divorced} on a Tuesday and {got bored} by Friday. | Eles se divorciaram numa terça e se entediaram até sexta.
-Small shops are {exposed to} every storm, and {known for} surviving them. | As lojas pequenas estão expostas a toda tempestade, e são conhecidas por sobreviver a elas.
+I{'m not lost}. I{'m} just {surprised} by the ocean. | Não estou perdido. Só estou surpreso com o oceano. == I'm not lost. I'm just {surprised at|amazed by|amazed at} the ocean.
+You {get used to|~can get used to} anything, my grandfather said, {dressed} as a tree. | A gente se acostuma com tudo, dizia meu avô, vestido de árvore. == {You|We|People} {get|can get} used to {anything|everything}, my grandfather {used to say|would say|said}, dressed {as|like} a tree.
+It was a {touching|moving} speech, and nobody was {touched|moved}. | Foi um discurso comovente, e ninguém se comoveu.
+The garden is {surrounded by} walls, and the walls are {covered with|covered in} cats. | O jardim é cercado de muros, e os muros são cobertos de gatos.
+They {got divorced|~divorced} on a Tuesday and {got bored|were bored} by Friday. | Eles se divorciaram numa terça e se entediaram até sexta.
+Small shops are {exposed to} every storm, and {known for} surviving them. | As lojas pequenas estão expostas a toda tempestade, e são conhecidas por sobreviver a elas. == Small {stores|shops} are exposed to every storm, and {they're known|are known|known} for surviving them.
 
 ~words
 accustomed | adjective | used to something | acostumado | I'm not {accustomed} to silence. | accustomed to + -ing; mais formal que used to
@@ -239,7 +239,7 @@ What's the most confusing sign, form or kindness that you've ever seen?
 ? I'm sorry, I'm __. Is this the wedding or the funeral? :: confused | confusing | confuse || Quem sente. || I'm confused.
 ? The village is known {for} its bread and surrounded {by} water. (prepositions) || Known for; surrounded by. || known for its bread and surrounded by water.
 ? [Diga em inglês] Ela se casou com um médico. => She married a doctor. | She got married to a doctor.
-? [Corrija] The lesson was interested, and I didn't get bore. => The lesson was interesting, and I didn't get bored.
+? [Corrija] The lesson was interested, and I didn't get bore. => The lesson was interesting, and I {didn't get|wasn't} bored.
 open: Tell about a time when you were stranded, lost or stuck. How did it happen, how did you feel, and what did you get used to?
 
 ~covers
