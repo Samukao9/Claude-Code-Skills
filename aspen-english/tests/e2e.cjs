@@ -490,7 +490,7 @@ async function run() {
       await spoken.locator('.stage textarea').first().fill("I'm gonna tell you something, and you're not gonna like it.");
       await press(spoken, 'Conferir');
       assert.match(await spoken.locator('.stage .fb').innerText(), /Certo, do jeito que se fala\s+gonna\s+going to\s/, 'once for each word');
-      assert.equal(await spoken.locator('.stage .fb .fix dt').filter({ hasText: 'gonna' }).count(), 1);
+      assert.equal(await spoken.locator('.stage .fb .fix dt .en[lang=en]').filter({ hasText: 'gonna' }).count(), 1, 'the word typed is English, in the letter of English');
     },
     async 'a sentence the app does not recognise is compared, not condemned, and it is the learner or Aspen who calls it a mistake'() {
       const at = await here({ clock: 9, pos: { unit: 'g015', step: 'translation', i: 0 } });

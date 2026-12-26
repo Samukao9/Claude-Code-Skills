@@ -17,7 +17,8 @@ const baseOf = verb => [verb.slice(0, -1), verb.slice(0, -2), verb.replace(/ies$
 
 /** Participles that are not the past: "she has already eaten", "she already ate". */
 const PAST = Object.fromEntries(('eaten ate gone went seen saw done did written wrote spoken spoke taken took begun began forgotten forgot chosen chose broken broke fallen fell given gave known knew driven drove become became come came ' +
-  'run ran drunk drank sung sang stolen stole woken woke worn wore torn tore frozen froze shown showed grown grew thrown threw flown flew drawn drew hidden hid ridden rode risen rose').match(/\w+ \w+/g).map(p => p.split(' ')));
+  'run ran drunk drank sung sang stolen stole woken woke worn wore torn tore frozen froze shown showed grown grew thrown threw flown flew drawn drew hidden hid ridden rode risen rose ' +
+  'gotten got bitten bit blown blew shaken shook mistaken mistook undertaken undertook forgiven forgave forbidden forbade beaten beat overcome overcame sworn swore rung rang swum swam arisen arose withdrawn withdrew undone undid proven proved lain lay').match(/\w+ \w+/g).map(p => p.split(' ')));
 const PARTICIPLE = Object.fromEntries(Object.entries(PAST).map(([pp, p]) => [p, pp]));
 
 /** Verbs whose piece goes before or after the object: "turn on the light", "turn the light on". */

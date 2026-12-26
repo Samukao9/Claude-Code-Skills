@@ -288,7 +288,7 @@ export function question(a, env, { practice = false } = {}) {
     if (at.status === 'right') {
       const typo = last.verdict === 'typo', rows = new Map(last.typos?.map(t => [t.got, t.want]));
       tell(verdict(typo ? 'near' : 'right', !typo ? PRAISE[a.id.length % PRAISE.length] : last.typos.every(t => t.spoken) ? 'Certo, do jeito que se fala' : 'Certo, com um deslize de grafia',
-        typo && fixList([...rows]), last.caps && h('p', {}, mixed(`Com maiúscula em inglês: ${last.caps.map(w => `*${w}*`).join(', ')}.`)), after()));
+        typo && fixList([...rows].map(([got, want]) => [en(got), want])), last.caps && h('p', {}, mixed(`Com maiúscula em inglês: ${last.caps.map(w => `*${w}*`).join(', ')}.`)), after()));
     } else tell(verdict(ownWords(q) ? '' : 'miss', q.k === 'pick' ? 'A resposta era a outra' : ownWords(q) ? 'Compare com a resposta esperada' : 'Esta ainda não saiu', after()));
     if (evidence(at) === '1') leaffall(feedback.firstChild);
     close(evidence(at));

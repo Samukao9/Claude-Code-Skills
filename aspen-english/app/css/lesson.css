@@ -119,7 +119,7 @@
 .fb .hint .icon { margin-top: 3px; }
 .fb .mask { font-family: var(--en); font-size: 1.25rem; letter-spacing: .06em; }
 .fix { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; align-items: baseline; }
-.fix dt { font-weight: 600; color: var(--muted); font-size: .9375rem; }
+.fix dt { font-weight: 600; color: var(--muted); font-size: .9375rem; } .fix dt .en { font-weight: 400; font-size: 1.1875rem; }
 .fix dd { font: 400 1.25rem/1.45 var(--en); }
 .fix dd.pt { font: 400 1.0625rem/1.5 var(--pt); }
 .fix ins { text-decoration: none; background: color-mix(in oklab, var(--green) 26%, transparent); border-radius: 3px; padding: 0 2px; }

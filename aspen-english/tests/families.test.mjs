@@ -311,6 +311,8 @@ test('what a rule leaves alone', () => {
 
 test('a rule for both sentences looks at what is around', () => {
   wrong([
+    ['Já recebi conselhos demais.', "I've already gotten too much advice.", 'I already gotten too much advice.'],
+    ['Eu já perdoei ele.', "I've already forgiven him.", 'I already forgiven him.'],
     ['Ela comeu uma pizza inteira sozinha.', 'She ate a whole pizza by herself.', 'She ate a entire pizza by herself.'],
     ['Ela comeu uma pizza inteira sozinha.', 'She ate a whole pizza by herself.', 'She ate an whole pizza by herself.'],
     ['O que a sua filha gostaria de beber?', 'What would your daughter like to drink?', 'What would your daughter like drinking?'],
@@ -322,6 +324,8 @@ test('a rule for both sentences looks at what is around', () => {
     ['Ele usava um sorriso meio gasto.', 'He wore a slightly worn-out smile.', 'He wore a a little worn-out smile.'],
   ]);
   right([
+    ['Já recebi conselhos demais.', "I've already gotten too much advice.", 'I already got too much advice.'],
+    ['Eu já perdoei ele.', "I've already forgiven him.", 'I already forgave him.'],
     ['Ela comeu uma pizza inteira sozinha.', 'She ate a whole pizza by herself.', 'She ate an entire pizza by herself.'],
     ['O cavalo está bem.', 'The horse is fine.', 'The horse is okay.'],
     ['Você está bem?', 'Are you okay?', 'Are you all right?'],
