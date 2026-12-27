@@ -16,7 +16,7 @@ export const statusTag = (status, [name, text] = STATUS[status]) => h('span', { 
 
 export function stepEnd({ state, unit, step, next, detour, onNext, onMore, onBack }) {
   const s = stepOf(step), n = next && stepOf(next), ev = state.units[unit.id]?.steps[step]?.ev ?? '';
-  const ahead = !detour && n && scenery(STEP_PLACE[next], { sky: document.documentElement.dataset.sky, w: 1000 });
+  const ahead = !detour && n && scenery(STEP_PLACE[next], { w: 1000 });
   return h('div', { class: 'act' }, ahead && h('div', { class: 'ahead' }, ahead),
     h('div', { class: 'act-head' }, h('h2', { tabIndex: -1 }, `${s.en}: fim da etapa`), statusTag(mastery(ev))),
     detour ? h('p', {}, 'Seu ponto de retomada continua onde você o deixou.') : n && h('p', {}, `A próxima etapa é ${n.en}: ${n.pt.toLowerCase()}. Ela espera por você, agora ou quando quiser voltar.`),

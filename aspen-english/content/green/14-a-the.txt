@@ -676,7 +676,7 @@ If the internet disappeared for a year, what would people do?
 ~test
 ? What did you have for __ breakfast? :: - | the | a
 ? Can you play {the} piano? (the / -)
-? [Diga em inglês] Nós trabalhamos no mesmo prédio. => We work in the same building.
+? [Diga em inglês] Nós trabalhamos no mesmo prédio. => We work in the same building. | We worked in the same building.
 ? [Corrija] The next week we'll be at top of the world. => Next week we'll be at the top of the world. | Next week we will be at the top of the world.
 open: Guide a friend by phone through a dark house or a new city: the first door on the left, the top of the stairs, the end of the street. Make the end surprising.
 

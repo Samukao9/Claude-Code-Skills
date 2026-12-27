@@ -48,7 +48,7 @@ const orderQ = (s, seed) => {
 const sentenceForms = {
   toEn: (u, i, id) => question(id, intoEnglish(u.say[i]), { label: 'Traduza para o inglês', stemLang: 'pt', skill: 'translation' }),
   gap: (u, i, id) => question(id, { k: 'gap', stem: gaps(u.say[i].target) }, { label: 'Complete a frase', ctx: { pt: u.say[i].pt } }),
-  order: (u, i, id) => question(id, orderQ(u.say[i], id), { label: 'Monte a frase' }),
+  order: (u, i, id) => question(id, orderQ(u.say[i], id), { label: 'Monte a frase', ctx: { pt: u.say[i].pt } }),
   dictation: (u, i, id) => question(id, { k: 'full', stem: '', answers: [u.say[i].en] }, { label: 'Ditado', ctx: { audio: { lines: [['', u.say[i].en]], hidden: true } }, skill: 'listening' }),
 };
 const ROTATION = ['toEn', 'gap', 'order', 'dictation'];
@@ -151,7 +151,7 @@ const BUILD = {
     out.push(...causesOf(u).slice(0, 3).map(i => cause(u, i, id(`c${i}`))));
     if (u.form.length > 1 && u.form.some(r => r.some(c => c.includes('{')))) out.push(tableQuestion(u, id('form')));
     u.watch.forEach((_, i) => out.push(fixIt(u, i, id(`x${i}`))));
-    u.say.map((s, i) => [s, i]).filter(([s]) => count(s.en) >= 5 && count(s.en) <= 12).slice(1, 3).forEach(([s, i]) => out.push(question(id(`o${i}`), orderQ(s, `${u.id}o${i}`), { label: 'Monte a frase', mem: `${u.id}:s${i}`, say: s.en })));
+    u.say.map((s, i) => [s, i]).filter(([s]) => count(s.en) >= 5 && count(s.en) <= 12).slice(1, 3).forEach(([s, i]) => out.push(question(id(`o${i}`), orderQ(s, `${u.id}o${i}`), { label: 'Monte a frase', ctx: { pt: s.pt }, mem: `${u.id}:s${i}`, say: s.en })));
     if (u.usuk) out.push(info(id('usuk'), { label: 'Americano e britânico', text: u.usuk }));
     if (u.why) out.push(open(id('why'), u.why.asks[0].q, { label: 'Explique com as suas palavras', model: u.why.asks[0].a, answerLang: 'pt', reason: true, mini: true }));
     out.push(open(id('own'), `Write two sentences of your own with this structure: ${u.title}. Make one of them about your life right now.`, { label: 'Crie seus próprios exemplos', checks: ['usa a estrutura da unidade', 'uma das frases é verdadeira para você'], mini: true }));

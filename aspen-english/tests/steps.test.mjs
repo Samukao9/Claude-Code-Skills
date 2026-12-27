@@ -19,6 +19,15 @@ test('every step of every unit has something to do', () => {
   for (const u of units) for (const [key, list] of all(u)) assert.ok(list.length > 0, `${u.id} ${key}`);
 });
 
+test('the words out of order come with the Portuguese: the same words can say two things', () => {
+  const inGrammar = buildStep(u1, 'grammar', env).filter(a => a.q?.k === 'order' && /:o\d+$/.test(a.id));
+  assert.ok(inGrammar.length > 0);
+  for (const a of inGrammar) assert.equal(a.ctx.pt, u1.say[+a.id.split(':o')[1]].pt);
+  const inReview = [0, 1, 2, 3].flatMap(round => reviewItems({ errors: [], review: ['g001:s0', 'g001:s1', 'g001:s2'], units: { g001: u1 } }, round)).filter(a => a.q?.k === 'order');
+  assert.ok(inReview.length > 0);
+  for (const a of inReview) assert.equal(a.ctx.pt, u1.say[+a.mem.split(':s')[1]].pt);
+});
+
 test('activity ids are unique and do not change between visits', () => {
   const ids = all(u1).flatMap(([, l]) => l.map(a => a.id));
   assert.equal(new Set(ids).size, ids.length);

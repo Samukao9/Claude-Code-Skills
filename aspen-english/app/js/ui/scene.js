@@ -65,7 +65,7 @@ function pines(near) {
  * @param {(key: string) => void} onSegment
  */
 export function mountain(app, here, onSegment) {
-  const { segments, byId } = app.index, state = app.store.get(), narrow = matchMedia('(max-width: 899px)');
+  const { segments } = app.index, state = app.store.get(), narrow = matchMedia('(max-width: 899px)');
   // Three sheets, one over the other: moving the chairs redraws only the thin one in the middle, and the woods stay as they are.
   const sheet = (attrs, ...kids) => s('svg', { preserveAspectRatio: 'xMaxYMax slice', ...attrs }, ...kids);
   const land = sheet({ 'aria-hidden': 'true' }), cables = sheet({ class: 'cables', 'aria-hidden': 'true' }, lift([884, 600], [1040, 108], 13, [0.16, 0.34, 0.52, 0.7, 0.88]), lift([1128, 604], [1206, 148], 11, [0.2, 0.42, 0.64, 0.86]));

@@ -43,7 +43,7 @@ const PIECE = `(${Object.keys(SEPARABLE).join('|')})`;
 const OBJECT = `((?:${HAS}|an?|some)(?: (?!(?:${Object.keys(SEPARABLE).join('|')}|${HAS}|an?|some|to|for|of|at|with|from|by|and|or|but|as|yet|too|late|early|again|now|today|tomorrow|tonight|yesterday|before|after|who|when|lot|little|bit|(?:hour|minute|day|week|month|year)s?)\\b)[\\w'-]+){1,3})`;
 
 const always = () => true, whole = (t, one) => one, simple = (t, one) => one && !/\b(?:and|but|or|because|when|if|who|that|while|before|after|until)\b/.test(t);
-const MAIN = '(?!(?:not|have|be)\\b)', STATE = 'know|want|like|need|think|believe|understand|remember|love|hate|agree|feel|live|work|see|hear|prefer|mean', FOND = 'like|love|enjoy|miss|need|want|hate';
+const STATE = 'know|want|like|need|think|believe|understand|remember|love|hate|agree|feel|live|work|see|hear|prefer|mean', FOND = 'like|love|enjoy|miss|need|want|hate';
 const NEGATED = "((?:\\b(?:not|never|nobody)|^(?:is|are|was|were|do|does|did|have|has|can|will|would)) (?:(?!(?:and|but|or|so|because|how|too|as|very)\\b)[\\w']+ ){0,6}?)";
 const NOT = /\b(?:not|never|nobody|no|without|hardly)\b/;
 const ASKED = /^(?:am|is|are|was|were|do|does|did|have|has|had|can|could|will|would|should)\b/;

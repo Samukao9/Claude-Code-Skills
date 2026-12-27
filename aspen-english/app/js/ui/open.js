@@ -16,7 +16,7 @@ const criterion = (c, lang) => (lang === 'en' ? en(c) : mixed(c));
 /** The natural version belongs to one mistake only when the whole text is one short sentence. */
 const missesOf = (c, text) => c.errors.map(e => ({ mine: e.mine, fix: e.fix, why: e.why, tag: e.tag, ...(c.natural && c.errors.length === 1 && tokens(text).length <= 20 && { natural: c.natural }) }));
 
-export const codeOf = c => (c.errors.length === 0 ? '1' : c.errors.length <= 2 ? '2' : '0');
+const codeOf = c => (c.errors.length === 0 ? '1' : c.errors.length <= 2 ? '2' : '0');
 
 const says = (text, part) => {
   const a = tokens(text).map(w => w.toLowerCase()), b = tokens(part).map(w => w.toLowerCase());

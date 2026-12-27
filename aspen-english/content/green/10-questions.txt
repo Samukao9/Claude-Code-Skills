@@ -497,7 +497,7 @@ Same in both. Americans often measure distance in time: "How far is it?" "About 
 
 ~say
 How long does {it take} to learn a language? | Quanto tempo leva para aprender uma língua? == {How long|How much time} does it take {to|you to} learn a language?
-{It took} us an hour to find the car. | Levamos uma hora para achar o carro.
+{It took} us an hour to find the car. | Levamos uma hora para achar o carro. == It takes us an hour to find the car. == {We took|It took} an hour to find the car. == We {spent|spend} an hour finding the car.
 {It won't take} long. | Não vai demorar. == It won't be long.
 {It takes} two seconds to say thank you. | Leva dois segundos para dizer obrigado.
 {Take} your time. There's no hurry. | Vá no seu tempo. Não há pressa.

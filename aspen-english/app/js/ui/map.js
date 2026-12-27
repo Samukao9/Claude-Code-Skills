@@ -12,13 +12,13 @@ import { probeStatus } from '../core/probe.js';
 import { capital, unmarked } from '../core/markup.js';
 
 /** Where in the books a unit comes from, one line for each. */
-export const refLines = (app, u) => u.refs.map(r => {
+const refLines = (app, u) => u.refs.map(r => {
   const b = app.books[r.book];
   return b && `${b.name}, ${r.unit ? `unidade ${r.unit}` : chapterName(b, r.chapter)}, ${span(...refPages(b, r), p => printed(b, p))}`;
 }).filter(Boolean);
 
 /** What is known about a unit before opening it, and the ways in. */
-export function openUnit(app, id, study) {
+function openUnit(app, id, study) {
   const u = app.index.byId[id], state = app.store.get(), now = place(state, app.index.units), refs = refLines(app, u);
   const begin = step => { d.close(); study(id, step); };
   const d = dialog(nameOf(u),
@@ -33,7 +33,7 @@ export function openUnit(app, id, study) {
   d.dataset.run = u.run;
 }
 
-export function unitRow(app, u, here, study) {
+function unitRow(app, u, here, study) {
   const state = app.store.get(), steps = STEPS.filter(x => stepStatus(state, u.id, x.key) === 'done').length, closed = state.closed.includes(u.id);
   return h('li', {}, h('a', { href: '#mapa', 'aria-current': u.id === here.unit && !here.fresh ? 'true' : null, on: { click: e => { e.preventDefault(); openUnit(app, u.id, study); } } },
     h('span', { class: 'n' }, String(numberIn(u))), en(u.title), h('span', { class: `state ${closed ? 'done' : ''}` }, closed ? [icon('check'), 'Encerrada'] : steps ? `${steps} de 13 etapas` : ''), h('span', { class: 'pt' }, mixed(u.pt))));

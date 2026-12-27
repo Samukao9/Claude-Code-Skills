@@ -23,7 +23,7 @@ import { loadUnit } from '../data.js';
 
 
 /** The short text that carries the learner to another conversation. */
-export function register(app, next) {
+function register(app, next) {
   const { byId } = app.index, state = { ...app.store.get(), pos: place(app.store.get(), app.index.units) };
   const index = Object.fromEntries(Object.entries(byId).map(([id, u]) => {
     const r = u.refs.find(x => app.books[x.book]), b = r && app.books[r.book];

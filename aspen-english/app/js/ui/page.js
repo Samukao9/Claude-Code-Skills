@@ -10,7 +10,7 @@ const drawn = x => (typeof x === 'string' ? mixed(x) : Array.isArray(x) ? x.map(
 
 /** Title on the snow, under the place that belongs to the address and the sky of the run the learner is in. `back` is [address, name]. Without `sky`, the page brings a landscape of its own. */
 export function page({ title, lead, back, seed = 5, sky = true }, ...parts) {
-  return h('div', { class: 'strip' }, sky && scenery(placeAt(location.hash), { sky: document.documentElement.dataset.sky, seed }),
+  return h('div', { class: 'strip' }, sky && scenery(placeAt(location.hash), { seed }),
     h('div', { class: 'page' }, h('header', {}, back && h('a', { class: 'back', href: back[0] }, icon('back'), drawn(back[1])), h('h1', { tabIndex: -1 }, drawn(title)), lead && h('p', { class: 'lead muted' }, drawn(lead))), parts));
 }
 export const part = (title, ...kids) => h('section', { class: 'part' }, h('h2', {}, drawn(title)), kids);

@@ -9,7 +9,7 @@ import { helpersOf } from '../core/helpers.js';
 /** "{I'm} ready." with the form standing out, loose or as a line of its own. */
 export const lit = text => gapsIn(text).map(p => (Array.isArray(p) ? h('mark', {}, p[0]) : p));
 export const formed = text => h('p', { class: 'en formed', lang: 'en' }, lit(text));
-export const asked = ({ q, a }, open = false) => h('details', { class: 'ask', open }, h('summary', {}, h('span', {}, mixed(q)), icon('down')), h('p', {}, mixed(a)));
+const asked = ({ q, a }, open = false) => h('details', { class: 'ask', open }, h('summary', {}, h('span', {}, mixed(q)), icon('down')), h('p', {}, mixed(a)));
 
 /** The helper verbs that a unit puts to work, each with the way to its page. */
 export function helperLinks(helpers, unit) {

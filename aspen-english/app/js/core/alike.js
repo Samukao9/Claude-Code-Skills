@@ -9,7 +9,7 @@ import { rewrites } from './rewrites.js';
 const TWINS = Object.fromEntries(('kids>children kid>child mom>mother moms>mothers dad>father dads>fathers film>movie films>movies photo>picture photos>pictures photograph>picture photographs>pictures ' +
   'tv>television tvs>televisions perhaps>maybe ill>sick cellphone>phone cellphones>phones refrigerator>fridge refrigerators>fridges bicycle>bike bicycles>bikes gasoline>gas nearly>almost ' +
   'advertisement>ad advertisements>ads mathematics>math sofa>couch sofas>couches garbage>trash hi>hello yeah>yes beside>next-to').split(' ').map(p => p.replace('-', ' ').split('>')));
-export const twin = w => TWINS[w] ?? w;
+const twin = w => TWINS[w] ?? w;
 
 const HAS = '(?:the|my|your|his|her|its|our|their|this|that|these|those)';
 const SUBJECT = 'i|you|he|she|it|we|they|there|this|these|those|the|an?|my|your|his|her|its|our|their|some|no|every|each|all|nobody|somebody|everybody|anybody|nothing|something|everything|people|children|kids|mrs?|ms|dr';

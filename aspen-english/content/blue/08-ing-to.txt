@@ -38,7 +38,7 @@ She stopped to talk to me after the fight. (she doesn't talk to me anymore) => S
 Have you {finished} {eating} my lunch? | Você já terminou de comer o meu almoço? == {Did you finish|Are you done|Are you finished} eating my lunch?
 He {denied} {stealing|having stolen} the cake, with cake on his chin. | Ele negou ter roubado o bolo, com bolo no queixo.
 I {miss} {not knowing} who was calling. | Tenho saudade de não saber quem estava ligando.
-Let's {avoid} {mentioning} the wedding. | Vamos evitar mencionar o casamento.
+Let's {avoid} {mentioning} the wedding. | Vamos evitar mencionar o casamento. == {We're going to|We'll} avoid mentioning the wedding.
 If you {keep} {borrowing} to pay what you borrowed, you {risk} {meeting} people without a sense of humor. | Se você continua pegando emprestado para pagar o que pegou, arrisca conhecer gente sem senso de humor. == If you keep borrowing to pay {back what you borrowed|for what you borrowed|off what you borrowed}, you risk meeting people {without a|with no} sense of humor.
 
 ~words

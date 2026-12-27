@@ -188,7 +188,6 @@ const PLACES = {
 
 /** Where each step of a unit takes place. */
 export const STEP_PLACE = { grammar: 'roots', vocab: 'leaves', book: 'cabin', listening: 'bell', speaking: 'chair', pron: 'breath', shadowing: 'tracks', reading: 'fire', writing: 'script', translation: 'bridge', thinking: 'above', review: 'fox', final: 'summit' };
-export const placeNames = Object.keys(PLACES);
 /** Where each page, each part of the guide and each practice takes place. */
 const PAGE_PLACE = { guia: 'signs', gramatica: 'roots', auxiliares: 'words', tempos: 'days', verbos: 'logs', listas: 'board', sons: 'breath', lugares: 'birds', conversas: 'chair', livre: 'gate', palavras: 'leaves', sondagem: 'probe', livros: 'cabin', caderno: 'desk', progresso: 'climb', ajustes: 'bench' };
 /** @param {string} address of the page, like "#guia/verbos" */
@@ -197,16 +196,16 @@ export const placeAt = address => { const [page, part = ''] = address.replace('#
 export const rider = () => s('svg', { class: 'on-way', viewBox: '-22 -46 54 50', 'aria-hidden': 'true' }, skier(0, 0, 'red'));
 
 /** The whole landscape around one place, as wide as the page. */
-export function scenery(name, { sky, seed = 7, w, h = 170 } = {}) {
+export function scenery(name, { seed = 7, w, h = 170 } = {}) {
   const { behind, front, ...land } = PLACES[name];
-  const el = horizon({ sky, seed, h, ...(w && { w }), ...land, behind: behind?.(), front: front?.() });
+  const el = horizon({ seed, h, ...(w && { w }), ...land, behind: behind?.(), front: front?.() });
   el.classList.add('scenery');
   el.dataset.place = name;
   return el;
 }
 /** The same place through a small window. */
-export function glimpse(name, { sky, seed }) {
-  const { look = [0, -112, 176], deep = 34 } = PLACES[name], w = 420, h = 170, [x, y, wide] = look, el = scenery(name, { sky, seed, w, h });
+export function glimpse(name, { seed }) {
+  const { look = [0, -112, 176], deep = 34 } = PLACES[name], w = 420, h = 170, [x, y, wide] = look, el = scenery(name, { seed, w, h });
   el.setAttribute('viewBox', `${w / 2 + x - wide / 2} ${Math.min(h - deep + y, h - wide * 0.8)} ${wide} ${wide * 0.8}`);
   el.classList.add('glimpse');
   return el;

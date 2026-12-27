@@ -96,7 +96,7 @@ const openStep = (unitId, step, { detour = false, redo = false, quiet = false } 
 });
 
 /** Back to the resume point. */
-export function resume() {
+function resume() {
   const at = place(get(), app.index.units);
   return openStep(at.unit, at.step, { quiet: true });
 }
@@ -194,7 +194,7 @@ const placeNow = () => (run.kind === 'step' ? STEP_PLACE[run.step] : run.back ? 
 /** The same place through a small window, drawn once for each place. */
 function thumb() {
   const place = placeNow(), sky = SKY[app.index.byId[run.unit.id].run];
-  if (small?.dataset.place !== place || small.dataset.sky !== sky) { small = glimpse(place, { sky, seed: 7 }); small.dataset.sky = sky; }
+  if (small?.dataset.place !== place || small.dataset.sky !== sky) { small = glimpse(place, { seed: 7 }); small.dataset.sky = sky; }
   return small;
 }
 
@@ -374,7 +374,7 @@ function drawHead() {
   const place = placeNow();
   if (strip.dataset.unit !== u.id || strip.dataset.place !== place) {
     Object.assign(strip.dataset, { unit: u.id, place, sky: SKY[u.run] });
-    strip.replaceChildren(scenery(place, { sky: SKY[u.run], seed: u.n + 3 }));
+    strip.replaceChildren(scenery(place, { seed: u.n + 3 }));
   }
   head.replaceChildren(
     h('div', { class: 'line' }, runSign(u.run), h('h1', { lang: 'en' }, run.unit.title), h('span', { class: 'muted' }, mixed(run.unit.pt))),

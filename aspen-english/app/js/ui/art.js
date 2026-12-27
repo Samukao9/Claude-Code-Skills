@@ -92,10 +92,10 @@ const AURORA = [
 /**
  * The horizon that opens every page: sky, far mountains, a line of trees, and snow that becomes the page.
  * It is drawn long enough for a wide and low window to show it from the snow to the sky, and a narrow one shows the middle, where the sun is.
- * @param {{sky: string, seed?: number, w?: number, h?: number, gold?: number, clear?: number, deep?: number, behind?: Element[], front?: Element[]}} opts
+ * @param {{seed?: number, w?: number, h?: number, gold?: number, clear?: number, deep?: number, behind?: Element[], front?: Element[]}} opts
  *   `gold`: how many of the aspens have leaves, 0 to 1. `clear`: how far from the middle the wood begins, to leave room for a scene, which stands on flat snow `deep` above the bottom.
  */
-export function horizon({ sky, seed = 7, w = innerWidth < 700 ? 1440 : 2400, h = 170, gold = 1, clear, deep = 34, behind, front }) {
+export function horizon({ seed = 7, w = innerWidth < 700 ? 1440 : 2400, h = 170, gold = 1, clear, deep = 34, behind, front }) {
   const flat = x => (clear === undefined ? 1 : Math.min(1, Math.max(0, (Math.abs(x - w / 2) - clear) / 130)));
   const roll = dice(seed), ground = x => h - deep + (Math.sin(x / 210 + seed) * 9 + Math.sin(x / 77) * 3) * flat(x);
   const middle = kids => (kids ? [s('g', { transform: `translate(${w / 2} ${h - deep})` }, kids)] : []);

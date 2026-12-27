@@ -187,7 +187,7 @@ export function book(a, env) {
     function byKey() {
       const all = blocks.flatMap(x => Object.entries(x.id === a.id ? saved : env.draftOf(x.id) ?? {})).filter(([, v]) => v.trim()).map(([n, v]) => ({ n: +n, v, ok: null })).sort((x, y) => x.n - y.n);
       const list = h('div', { class: 'items' }, all.map(i => {
-        const mark = (ok, text, name) => h('button', { type: 'button', 'aria-pressed': 'false', on: { click: e => { i.ok = ok; [...e.currentTarget.parentNode.children].forEach(x => x.setAttribute('aria-pressed', x === e.currentTarget)); done.disabled = all.some(x => x.ok === null); } } }, text);
+        const mark = (ok, text) => h('button', { type: 'button', 'aria-pressed': 'false', on: { click: e => { i.ok = ok; [...e.currentTarget.parentNode.children].forEach(x => x.setAttribute('aria-pressed', x === e.currentTarget)); done.disabled = all.some(x => x.ok === null); } } }, text);
         return h('div', { class: 'keyrow' }, h('span', {}, i.n > 0 && h('strong', {}, `${i.n}. `), h('span', { class: 'en', lang: 'en' }, i.v)), h('span', { class: 'seg-ctl', role: 'group', 'aria-label': i.n ? `Item ${i.n}` : 'Sua resposta' }, mark(true, 'Certo'), mark(false, 'Errado')));
       }));
       const done = button('Concluir a conferência', { kind: 'main', disabled: true, on: () => {

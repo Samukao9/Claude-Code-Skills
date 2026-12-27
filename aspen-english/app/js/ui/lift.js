@@ -107,7 +107,7 @@ export function lift({ page } = {}) {
   hang();
   // For a mouse. With the keyboard the arrows do it, and a finger just pulls the cable.
   const pull = (by, name) => button('', { icon: name, kind: `only pull ${name}`, tabIndex: -1, 'aria-hidden': 'true', on: () => cable.scrollBy({ left: by * cable.clientWidth * 0.6, behavior: calm() ? 'auto' : 'smooth' }) });
-  const scene = h('div', { class: 'lift-scene' }, horizon({ sky: document.documentElement.dataset.sky, seed: 27, h: 200 }), cable, !page && [pull(-1, 'back'), pull(1, 'next')]);
+  const scene = h('div', { class: 'lift-scene' }, horizon({ seed: 27, h: 200 }), cable, !page && [pull(-1, 'back'), pull(1, 'next')]);
   const all = h('section', { class: 'lift', 'aria-label': 'Bancada dos verbos auxiliares' }, scene, box,
     h('div', { class: 'said-picks' }, control('A frase', FORMS, 'form'), control('Quem', WHO.map(x => [x, en(x)]), 'who'), control('Verbo', verbs.map(x => [x, en(x)]), 'verb')), h('div', { class: 'said-aloud' }, sound, aloud), note);
   mark();

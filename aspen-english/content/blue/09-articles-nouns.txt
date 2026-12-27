@@ -522,7 +522,7 @@ I'm in the room 12. => I'm in room 12. :: Room 12, sem the.
 "The first floor" in the US is the ground floor. In Britain the first floor is one flight up. Know this before you get into an elevator.
 
 ~say
-We don't live on {the} same planet, but we share {a} bathroom. | Não vivemos no mesmo planeta, mas dividimos um banheiro. == We don't live on the same planet, but we do share a bathroom.
+We don't live on {the} same planet, but we share {a} bathroom. | Não vivemos no mesmo planeta, mas dividimos um banheiro. == We don't live on the same planet, but we do share a bathroom. == We didn't live on the same planet, but we shared a bathroom.
 {Dinner} is at seven, and {the} dinner is {the} dog's fault. | O jantar é às sete, e o jantar é culpa do cachorro.
 At {the} end of {the} day, it's {the} end of {the} day. | No fim das contas, é o fim do dia. == In the end, it's the end of the day.
 She read {the} last page first, and {the} first page never. | Ela leu a última página primeiro, e a primeira página nunca. == She read the last page first, and {never read|never|she never read} the first {page|one}.
@@ -586,7 +586,7 @@ Describe the last day of a summer: the light, the sound, the taste.
 ~test
 ? I usually have __ at one o'clock. :: lunch | the lunch | a lunch
 ? There were millions of stars in {the} sky.
-? [Diga em inglês] Nós moramos no último andar. => We live on the top floor.
+? [Diga em inglês] Nós moramos no último andar. => We live on the top floor. | We lived on the top floor.
 ? [Corrija] We arrived on Friday and left the next week on the Monday. Our hotel was at end of street, in the room 4. => We arrived on Friday and left {the next week on Monday|on Monday of the next week|the following Monday|the next Monday}. Our hotel was at the end of the street, in room 4.
 open: Give a tour of the universe in ten sentences, as if it were a small house: the entrance, the kitchen, the light at the end of the hall.
 
@@ -1198,7 +1198,7 @@ If they named a street after you, where should it be? What would be on it?
 ~test
 ? They're staying at __ on Fifth Avenue. :: the Plaza Hotel | Plaza Hotel | a Plaza Hotel
 ? She works for {the} Museum of Modern Art, and he works for Boeing. || The ou nada?
-? [Diga em inglês] Nós moramos na Rua Lincoln. => We live {on|~in} Lincoln Street.
+? [Diga em inglês] Nós moramos na Rua Lincoln. => We live {on|~in} Lincoln Street. | We lived on Lincoln Street.
 ? [Corrija] The bank is in the State Street, near the O'Hare Airport and White House Hotel. => The bank is on State Street, near O'Hare Airport and the White House Hotel.
 open: A taxi driver takes you across a city that's half real and half remembered. Name twelve places on the way, correctly, and tell us what happened at three of them.
 

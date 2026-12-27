@@ -11,15 +11,13 @@ import { listsPart } from './lists.js';
 import { helpersPart } from './helpers.js';
 import { probePart } from './probe.js';
 import { freePart } from './free.js';
-import { s, tree } from './art.js';
 import { glimpse, placeAt } from './vignettes.js';
 import { stateOf } from '../book.js';
-import { RUNS, nameOf, numberIn, STEPS } from '../core/plan.js';
+import { RUNS, nameOf } from '../core/plan.js';
 import { sectionAt, printed, chapterName, exercisesOf } from '../core/books.js';
 import { causeDrill, wordDrill } from '../core/drills.js';
-import { fromItem, buildStep } from '../core/steps.js';
+import { buildStep } from '../core/steps.js';
 import { bare, capital } from '../core/markup.js';
-import { stepStatus } from '../core/session.js';
 import { GUIDE } from '../core/pages.js';
 import { loadUnit, loadGuide, loadTalks, loadShelf } from '../data.js';
 
@@ -33,7 +31,7 @@ export function guideScreen(app, actions, [name, ...rest]) {
 /** A signpost where the ways part. */
 function index() {
   return page({ title: 'Guia', lead: 'Para consultar quando a dúvida aparece, fora da ordem da aula.', seed: 12 }, finder(),
-    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(GUIDE).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { sky: document.documentElement.dataset.sky, seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, mixed(about))))))))));
+    h('nav', { class: 'signpost', 'aria-label': 'Partes do guia' }, h('ul', {}, Object.entries(GUIDE).map(([key, [name, about]]) => h('li', {}, h('a', { class: 'plank-way', href: `#guia/${key}` }, h('span', { class: 'wood' }, glimpse(placeAt(`#guia/${key}`), { seed: key.length }), h('span', {}, h('strong', {}, name), h('small', {}, mixed(about))))))))));
 }
 
 /* Grammar */
