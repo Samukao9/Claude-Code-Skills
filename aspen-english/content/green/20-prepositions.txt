@@ -40,12 +40,12 @@ She fixed the engine {with|~using} a spoon, {without} getting dirty. | Ela conse
 He wrote a book {about|on} risk and lost everything {on|in} one trade, {at} the age of forty. | Ele escreveu um livro sobre risco e perdeu tudo numa única operação, aos quarenta anos. == He wrote a book {about|on} risk and lost everything {on|in} {one|a single} {trade|deal|transaction}, {at the age of forty|at forty|when he was forty}.
 
 ~words
-on time | phrase | not late | na hora | The bus is never {on time}. | in time = a tempo (antes que seja tarde)
-on sale | phrase | cheaper than usual | em promoção | These boots are {on sale}. | for sale = à venda
-by mistake | phrase | without wanting to | por engano | I called you {by mistake}. | on purpose = de propósito
+on time | phrase | not late | na hora | The bus is never {on time|~punctual}. | in time = a tempo (antes que seja tarde)
+on sale | phrase | cheaper than usual | em promoção | These boots are {on sale|~discounted|~reduced|~marked down}. | for sale = à venda
+by mistake | phrase | without wanting to | por engano | I called you {by mistake|~by accident|~accidentally}. | on purpose = de propósito
 on foot | phrase | walking | a pé | We went {on foot}. | walk é mais comum: We walked
 speed | noun | how fast something moves | velocidade | What's the {speed} limit? | at high speed; speed (verb) = correr além do limite
-subject | noun | what you talk or write about; something you study | assunto; matéria | Let's change the {subject}. | SUB-ject; email subject line
+subject | noun | what you talk or write about; something you study | assunto; matéria | Let's change the {subject|~topic}. | SUB-ject; email subject line
 
 ~talk A professional résumé
 Dev: "I work good with people and with my hands."
@@ -161,9 +161,9 @@ Investors are afraid {of} losing and bad {at} waiting. | Investidores têm medo 
 
 ~words
 interested | adjective | wanting to know more | interessado | I'm {interested} in history. | interesting = interessante (a coisa)
-bored | adjective | not interested, tired of something | entediado | I'm {bored} with this game. | boring = chato (a coisa)
+bored | adjective | not interested, tired of something | entediado | I'm {bored|~fed up} with this game. | boring = chato (a coisa)
 full | adjective | with no more space | cheio | The bus is {full} of kids. | também = satisfeito: I'm full
-worried | adjective | afraid that something bad will happen | preocupado | I'm {worried} about her. | worry about
+worried | adjective | afraid that something bad will happen | preocupado | I'm {worried|~concerned|~anxious} about her. | worry about
 fond | adjective | liking something a lot | afeiçoado | I'm {fond} of this old truck. | be fond of; um pouco formal
 capable | adjective | able to do something | capaz | She's {capable} of anything. | capable of + -ing
 
@@ -278,8 +278,8 @@ I {thought about} it, I {dreamed about|dreamed of|dreamt about} it, and I said n
 The value {depends on} what somebody is ready to {pay for} it. | O valor depende do que alguém está disposto a pagar por ele. == The value depends on {what|how much} somebody is {ready|willing|prepared} to pay for it. == {Value|The value|Its value} depends on {what|how much} somebody is {ready|willing|prepared} to pay for it.
 
 ~words
-search | verb | to look carefully for something | procurar, buscar | We {searched} for him all night. | search for; a search
-bark | verb | to make a dog's noise | latir | He {barked} at the moon. | bark at
+search | verb | to look carefully for something | procurar, buscar | We {searched|~looked|~hunted} for him all night. | search for; a search
+bark | verb | to make a dog's noise | latir | He {barked|~howled} at the moon. | bark at
 depend | verb | to need or be decided by something | depender | It {depends} on Bruno. | dependent, independent
 whistle | verb | to make a high sound with your lips | assobiar | He {whistled} to the dog. | T mudo; a whistle = apito
 thank | verb | to say you are grateful | agradecer | {Thank} her for the soup. | thank someone for + -ing

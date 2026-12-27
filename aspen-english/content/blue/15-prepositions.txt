@@ -46,10 +46,10 @@ The bank opened {in} March, {on} a Friday, and closed {at} noon. | O banco abriu
 
 ~words
 bride | noun | a woman on her wedding day | noiva | The {bride} drives a truck. | bride = no dia do casamento; antes: *fiancée*
-groom | noun | a man on his wedding day | noivo | The {groom} has grease on his hands. | bridegroom
+groom | noun | a man on his wedding day | noivo | The {groom|~bridegroom} has grease on his hands. | bridegroom
 rose | noun | a flower with sharp points on it | rosa | Each {rose} costs six dollars. | thorn = espinho; rose também é passado de rise
 Valentine's Day | noun | February 14th, a day for people in love | Dia dos Namorados | He forgot {Valentine's Day}. | a valentine = o cartão ou a pessoa
-dawn | noun | the time when the sun comes up | amanhecer | They got up at {dawn}. | oposto: dusk; "It dawned on me" = caiu a ficha
+dawn | noun | the time when the sun comes up | amanhecer | They got up at {dawn|~daybreak|~sunrise|~first light}. | oposto: dusk; "It dawned on me" = caiu a ficha
 decade | noun | a period of ten years | década | He waited three {decades}. | DEK-ade; a century = século
 
 ~talk The fifteenth
@@ -165,16 +165,16 @@ Same in both. American bosses like "on time and on budget," and coaches like "If
 He was born {on time} and hasn't been {on time} since. | Ele nasceu na hora certa e nunca mais foi pontual. == He was born on time and {has never been|was never} {on time|punctual} {again|since}. == He was born at the right time and {has never been|was never} {on time|punctual} {again|since}. == He was born at the right time and never was {on time|punctual} again.
 We arrived {just in time} to see them leave. | Chegamos bem a tempo de vê-los partir. == We {arrived|got there|got here} just in time to see them {leave|go}. == We {arrived|got there} just in time to watch them {leave|go}.
 {At the end of} the speech, one person clapped, and it was a mosquito. | No fim do discurso, uma pessoa bateu palmas, e era por causa de um mosquito. == At the end of the speech, one person clapped, and it was because of a mosquito.
-{In the end}, the murderer was the piano. | No fim das contas, o assassino era o piano. == In the end, the killer was the piano.
+{In the end|~Ultimately}, the murderer was the piano. | No fim das contas, o assassino era o piano. == In the end, the killer was the piano.
 {At first|~In the beginning|~At the beginning} I was afraid of her, and then I met her sister. | No começo eu tinha medo dela, até conhecer a irmã. == {At first|In the beginning} I was {afraid|scared} of her, until I met her sister.
 Everybody pays {in the end|~eventually}, but not everybody pays {on time}. | No fim todo mundo paga, mas nem todo mundo paga em dia. == In the end, everybody pays, but not everybody pays on time.
 
 ~words
-punctual | adjective | arriving at the planned time | pontual | He's {punctual}, even in his sleep. | punctuality = pontualidade
-reply | verb | to answer a letter, message or question | responder | Has everybody {replied}? | noun: a reply; reply to someone
-RSVP | verb | to say if you're coming to a party | confirmar presença | Please {RSVP} by Monday. | do francês; diga letra por letra
+punctual | adjective | arriving at the planned time | pontual | He's {punctual|~on time}, even in his sleep. | punctuality = pontualidade
+reply | verb | to answer a letter, message or question | responder | Has everybody {replied|~answered|~responded}? | noun: a reply; reply to someone
+RSVP | verb | to say if you're coming to a party | confirmar presença | Please {RSVP|~respond|~reply} by Monday. | do francês; diga letra por letra
 guest list | noun | the names of the people who are invited | lista de convidados | The goat is on the {guest list}. | be on the list
-sew | verb | to join cloth with a needle and thread | costurar | She's {sewing} her own dress. | diga como so; sew, sewed, sewn
+sew | verb | to join cloth with a needle and thread | costurar | She's {sewing|~making|~stitching} her own dress. | diga como so; sew, sewed, sewn
 veil | noun | thin cloth that covers a bride's face | véu | The {veil} belonged to her mother. | rima com sail
 
 ~talk One chair every thirty seconds
@@ -285,17 +285,17 @@ Mostly the same. One trap: Americans live on a street ("on Maple Street"), and t
 The answer is {in} the book, and the book is {in} the river. | A resposta está no livro, e o livro está no rio.
 There's a fly {on} the king, and nobody {at} the table says anything. | Tem uma mosca no rei, e ninguém à mesa diz nada. == There's a fly on the king, and nobody at the table is saying anything.
 He's {in} the bathroom, singing, with my towel {on|~around|~over} his head. | Ele está no banheiro, cantando, com a minha toalha na cabeça. == He's singing in the bathroom, with my towel on his head.
-I left my heart {at} the airport and my phone {in} the taxi. | Deixei meu coração no aeroporto e meu celular no táxi. == I left my heart at the airport and my {cell phone|cell} in the taxi.
-Meet me {at|~by|~under} the clock, {in|inside} the station, {on} the left. | Me encontre no relógio, dentro da estação, à esquerda. == Meet me {in|inside} the station, at the clock, on the left.
+I left my heart {at|~in} the airport and my phone {in} the taxi. | Deixei meu coração no aeroporto e meu celular no táxi. == I left my heart at the airport and my {cell phone|cell} in the taxi.
+Meet me {at|~by|~under} the clock, {in|inside} the station, {on|~to} the left. | Me encontre no relógio, dentro da estação, à esquerda. == Meet me {in|inside} the station, at the clock, on the left.
 The money was {in} an account {on} an island, and the owner was {at} the beach. | O dinheiro estava numa conta numa ilha, e o dono estava na praia. == The money was in an account on an island, and the owner was on the beach.
 
 ~words
 jewelry | noun | rings, necklaces and other things you wear | joias | She never wears {jewelry}. | incontável: a piece of jewelry; JOOL-ree
-sink | noun | where you wash your hands or the dishes | pia | It isn't in the {sink}. | verb: to sink = afundar
-rug | noun | a small carpet on the floor | tapete | Look under the {rug}. | carpet cobre o chão inteiro
+sink | noun | where you wash your hands or the dishes | pia | It isn't in the {sink|~basin}. | verb: to sink = afundar
+rug | noun | a small carpet on the floor | tapete | Look under the {rug|~carpet|~mat}. | carpet cobre o chão inteiro
 oven | noun | the part of a kitchen that bakes | forno | The cake is in the {oven}. | UV-en; stove = fogão
 pillow | noun | the soft thing under your head in bed | travesseiro | There's nothing under my {pillow}. | cushion = almofada
-backpack | noun | a bag you carry on your back | mochila | He emptied his {backpack} on the bed. | go backpacking = mochilar
+backpack | noun | a bag you carry on your back | mochila | He emptied his {backpack|~bag|~rucksack} on the bed. | go backpacking = mochilar
 
 ~talk So safe
 Rafael: I put the ring in a safe place.
@@ -411,15 +411,15 @@ There's a mistake {on} page one, and it's the title. | Tem um erro na página um
 The treasure's {on} this map, {in} the corner, under the coffee. | O tesouro está neste mapa, no canto, embaixo do café.
 He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos. == He waited at the {bottom|foot} of the stairs {in|wearing} his best shoes. == He waited at the {bottom|foot} of the stairs with his best shoes on. == He waited in his best shoes at the {bottom|foot} of the stairs.
 We sat {in} the back row, where the good jokes are. | Sentamos na última fila, onde estão as boas piadas. == We sat in the last row, where the good jokes are. == We sit in the {back|last} row, where the good jokes are.
-The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print. == The important number is always on the right, at the bottom, in small print.
+The important number is always {at} the bottom, {on|~to} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print. == The important number is always on the right, at the bottom, in small print.
 
 ~words
 aisle | noun | the space to walk between rows of seats | corredor (entre fileiras) | The goat walked down the {aisle}. | diga como I'll; S mudo
 altar | noun | the table at the front of a church; where people get married | altar | He's waiting at the {altar}. | diga como alter
-seating plan | noun | a drawing that shows where each guest sits | mapa de lugares | The {seating plan} took a week. | seat = lugar, assento
-upside down | adverb | with the top at the bottom | de cabeça para baixo | You're holding it {upside down}. | inside out = do avesso; backwards = de trás para a frente
+seating plan | noun | a drawing that shows where each guest sits | mapa de lugares | The {seating plan|~seating chart} took a week. | seat = lugar, assento
+upside down | adverb | with the top at the bottom | de cabeça para baixo | You're holding it {upside down|~the wrong way up}. | inside out = do avesso; backwards = de trás para a frente
 best man | noun | the groom's friend who helps him at the wedding | padrinho do noivo | Walt is the {best man}. | plural: best men
-bridesmaid | noun | a woman who helps the bride at the wedding | madrinha, dama | Eleanor wants to be a {bridesmaid}. | maid of honor = madrinha principal
+bridesmaid | noun | a woman who helps the bride at the wedding | madrinha, dama | Eleanor wants to be a {bridesmaid|~maid of honor}. | maid of honor = madrinha principal
 
 ~talk A good view
 Grace: Who's at the top of the list?
@@ -542,9 +542,9 @@ The numbers were {at|~in} the office, and the truth was {at} lunch. | Os número
 terminal | noun | a building at an airport where trips begin and end | terminal | Which {terminal} are you in? | computer terminal
 customs | noun | where officers check what you bring into a country | alfândega | They opened my cheese at {customs}. | sempre plural; custom = costume
 passport | noun | an official document you need to travel | passaporte | Her {passport} is in her coat. | PASS-port
-boarding pass | noun | the ticket that lets you get on a plane | cartão de embarque | She kept the {boarding pass}. | to board = embarcar
-baggage claim | noun | where you pick up your bags at an airport | esteira, retirada de bagagem | Meet me at {baggage claim}. | baggage = luggage
-headquarters | noun | the main office of a company | sede, matriz | The company's {headquarters} is in Chicago. | termina em S mesmo no singular; HQ
+boarding pass | noun | the ticket that lets you get on a plane | cartão de embarque | She kept the {boarding pass|~boarding card}. | to board = embarcar
+baggage claim | noun | where you pick up your bags at an airport | esteira, retirada de bagagem | Meet me at {baggage claim|~the baggage claim}. | baggage = luggage
+headquarters | noun | the main office of a company | sede, matriz | The company's {headquarters|~main office|~head office|~HQ} is in Chicago. | termina em S mesmo no singular; HQ
 
 ~talk Very good weather
 Maya: Is your mother at the airport?
@@ -668,10 +668,10 @@ The money went {to} Panama and never came {home|~back}. | O dinheiro foi para o 
 ~words
 knock | verb | to hit a door to say you're there | bater na porta | She didn't {knock}. | K mudo: "nok"; knock on the door
 arrival | noun | the moment when you get to a place | chegada | Her {arrival} surprised everybody. | oposto: departure
-trunk | noun | the space for bags at the back of a car | porta-malas | The oranges are in the {trunk}. | também tronco e tromba; Britain: boot
-pan | noun | a metal thing you cook in | panela, frigideira | She brought her own {pan}. | pot = panela funda
-burst into tears | phrase | to suddenly start crying | cair no choro | He saw her and {burst into tears}. | burst out laughing = cair na risada
-homesick | adjective | sad because you're far from home | com saudade de casa | I'm not {homesick}. I'm hungry. | a homesick child; saudade não tem tradução direta
+trunk | noun | the space for bags at the back of a car | porta-malas | The oranges are in the {trunk|~boot}. | também tronco e tromba; Britain: boot
+pan | noun | a metal thing you cook in | panela, frigideira | She brought her own {pan|~pot|~frying pan|~skillet}. | pot = panela funda
+burst into tears | phrase | to suddenly start crying | cair no choro | He saw her and {burst into tears|~started crying|~burst out crying|~started to cry|~began to cry}. | burst out laughing = cair na risada
+homesick | adjective | sad because you're far from home | com saudade de casa | I'm not {homesick|~missing home}. I'm hungry. | a homesick child; saudade não tem tradução direta
 
 ~talk It needs something
 Célia: Good morning. I'm Rafael's mother. I flew to Orlando by mistake.
@@ -787,15 +787,15 @@ I fell {in} love {at} first sight and {on} purpose. | Eu me apaixonei à primeir
 He's {on} a diet, {in} theory. | Ele está de dieta, em teoria.
 She said it {in} English, but she meant it {in} Greek. | Ela disse em inglês, mas quis dizer em grego.
 We were {in} a hurry, so we got lost {at} eighty miles an hour. | A gente estava com pressa, então se perdeu a cento e trinta por hora. == We were in a hurry, so we got lost at {eighty miles|130 kilometers|a hundred and thirty kilometers} {an|per} hour.
-Don't cry {on} the phone. Cry {in} the shower, like everybody. | Não chore ao telefone. Chore no chuveiro, como todo mundo. == Don't cry on the phone. Cry in the shower, like everybody else.
+Don't cry {on|~over} the phone. Cry {in} the shower, like everybody. | Não chore ao telefone. Chore no chuveiro, como todo mundo. == Don't cry on the phone. Cry in the shower, like everybody else.
 They paid {in|~with} cash, {in} advance, {in} the dark. That was three clues. | Pagaram em dinheiro, adiantado, no escuro. Eram três pistas. == They paid {in cash|cash|with cash}, in advance, in the dark. {There were|Those were|That was|That's} three clues.
 
 ~words
-on purpose | phrase | because you wanted to, not by accident | de propósito | He lost {on purpose}. | purpose = propósito; oposto: by accident
-in advance | phrase | before something happens | com antecedência, adiantado | We paid {in advance}. | advance = avanço
+on purpose | phrase | because you wanted to, not by accident | de propósito | He lost {on purpose|~deliberately|~intentionally}. | purpose = propósito; oposto: by accident
+in advance | phrase | before something happens | com antecedência, adiantado | We paid {in advance|~beforehand|~ahead of time|~up front}. | advance = avanço
 at first sight | phrase | the first time you see something | à primeira vista | It was love {at first sight}. | sight = visão; GH mudo
-out of breath | phrase | breathing fast because you've been running | sem fôlego | She arrived {out of breath}. | breath (nome) e breathe (verbo)
-subtitles | noun | the words at the bottom of a movie | legendas | Is it in English with {subtitles}? | SUB-tie-tulz; sempre plural
+out of breath | phrase | breathing fast because you've been running | sem fôlego | She arrived {out of breath|~breathless|~panting|~short of breath}. | breath (nome) e breathe (verbo)
+subtitles | noun | the words at the bottom of a movie | legendas | Is it in English with {subtitles|~captions}? | SUB-tie-tulz; sempre plural
 cruise | noun | a vacation on a big ship | cruzeiro | They're going on a {cruise}. | rima com shoes
 
 ~talk Live on TV
@@ -916,9 +916,9 @@ Sales rose {by} two percent, and the word "record" appeared {by|~before} lunch. 
 
 ~words
 by heart | phrase | so well that you can say it without looking | de cor | He knows his words {by heart}. | learn by heart = decorar
-by chance | phrase | without planning it | por acaso | We met {by chance}. | chance = acaso, oportunidade
-credit card | noun | a plastic card you use to buy now and pay later | cartão de crédito | Can I pay by {credit card}? | debit card = cartão de débito
-beside | preposition | next to | ao lado de | The driver's sitting {beside} her. | besides = além de
+by chance | phrase | without planning it | por acaso | We met {by chance|~by accident|~by coincidence|~accidentally}. | chance = acaso, oportunidade
+credit card | noun | a plastic card you use to buy now and pay later | cartão de crédito | Can I pay by {credit card|~card}? | debit card = cartão de débito
+beside | preposition | next to | ao lado de | The driver's sitting {beside|~next to|~by|~alongside} her. | besides = além de
 sheriff | noun | the chief police officer of a county | xerife | The {sheriff} came for the soup. | SHER-if
 van | noun | a vehicle bigger than a car, for things or groups | van, furgão | The flowers came by {van}. | truck = caminhão, caminhonete
 
@@ -1043,12 +1043,12 @@ The damage {to} the piano was small. The damage {to} the pianist wasn't. | O dan
 The report found no connection {between} the bonus and the results. | O relatório não encontrou relação entre o bônus e os resultados. == The report {found no|didn't find any|didn't find a} {connection|relationship|link} between the bonus and the results.
 
 ~words
-cause | noun | the thing that makes something happen | causa | The {cause} of the damage is asleep. | verb: to cause; because
-reaction | noun | what you do or feel because of something | reação | What was her {reaction} to it? | react to
+cause | noun | the thing that makes something happen | causa | The {cause|~source} of the damage is asleep. | verb: to cause; because
+reaction | noun | what you do or feel because of something | reação | What was her {reaction|~response} to it? | react to
 attitude | noun | the way you think and feel about something | atitude, postura | I like your {attitude} toward work. | "He has an attitude" = é mal-educado
-lack | noun | not having something, or not enough of it | falta | There's a {lack} of cake. | verb: to lack
-connection | noun | something that joins two things or people | ligação, conexão | There's no {connection} between the two halves. | connect; miss a connection = perder a conexão
-frosting | noun | the sweet cover on a cake | cobertura (de bolo) | There's {frosting} on his horns. | Britain: icing
+lack | noun | not having something, or not enough of it | falta | There's a {lack|~shortage} of cake. | verb: to lack
+connection | noun | something that joins two things or people | ligação, conexão | There's no {connection|~link|~relationship} between the two halves. | connect; miss a connection = perder a conexão
+frosting | noun | the sweet cover on a cake | cobertura (de bolo) | There's {frosting|~icing} on his horns. | Britain: icing
 
 ~talk The bottom half
 Maya: What's the reason for all this shouting?
@@ -1166,17 +1166,17 @@ Americans get mad at each other: "Are you mad at me?" They also say angry at. In
 ~say
 It was kind {of} you to catch me. | Foi gentil da sua parte me segurar. == It was {kind|nice} of you to {catch|hold} me.
 He's angry {with|at} his boots and very sweet {to|~with} his feet. | Ele está bravo com as botas e é muito carinhoso com os pés. == He's {angry|mad} {with|at} his boots and very {sweet|kind|gentle|affectionate} to his feet. == He's {angry|mad} {with|at} his boots and very {sweet|gentle|affectionate} with his feet.
-I'm excited {about} the trip and nervous {about} the lunch. | Estou empolgado com a viagem e nervoso com o almoço. == I'm excited about the trip and nervous about lunch.
+I'm excited {about|~for} the trip and nervous {about} the lunch. | Estou empolgado com a viagem e nervoso com o almoço. == I'm excited about the trip and nervous about lunch.
 We were surprised {by|at} the snow. It was in the living room. | Ficamos surpresos com a neve. Ela estava na sala.
 I'm sorry {about|~for} the piano, and I feel sorry {for} whoever finds it. | Desculpe pelo piano, e tenho pena de quem o encontrar. == {Sorry|I'm sorry} {about|for} the piano, and I feel sorry for {whoever|the person who|anyone who} finds it.
 Investors were pleased {with} the results and worried {about} how pleased they were. | Os investidores ficaram satisfeitos com os resultados e preocupados com o tamanho dessa satisfação. == {The investors|Investors} were {pleased|satisfied|happy} with the results and worried about {how pleased they were|how satisfied they were|how happy they were|the size of that satisfaction}.
 
 ~words
-furious | adjective | extremely angry | furioso | The bride isn't {furious}. She's driving. | FYUR-ee-us; fury
-impressed | adjective | feeling that something or someone is very good | impressionado | I'm {impressed} by your calm. | impressive = impressionante
-satisfied | adjective | pleased, because you got what you wanted | satisfeito | He's never {satisfied} with his tie. | SAT-is-fide; satisfaction
-cruel | adjective | very unkind, enjoying other people's pain | cruel | It's {cruel} to laugh at him. | cruelty
-clumsy | adjective | often dropping or breaking things | desajeitado | He's {clumsy} with small things. | S com som de Z
+furious | adjective | extremely angry | furioso | The bride isn't {furious|~angry|~mad|~livid}. She's driving. | FYUR-ee-us; fury
+impressed | adjective | feeling that something or someone is very good | impressionado | I'm {impressed|~amazed} by your calm. | impressive = impressionante
+satisfied | adjective | pleased, because you got what you wanted | satisfeito | He's never {satisfied|~happy|~pleased|~content} with his tie. | SAT-is-fide; satisfaction
+cruel | adjective | very unkind, enjoying other people's pain | cruel | It's {cruel|~mean|~unkind|~heartless} to laugh at him. | cruelty
+clumsy | adjective | often dropping or breaking things | desajeitado | He's {clumsy|~awkward} with small things. | S com som de Z
 nut | noun | a small metal ring that goes on a bolt; a dry fruit in a hard shell | porca (de parafuso); noz, castanha | It's a {nut} from chair nine. | nuts and bolts; "You're nuts!" = você é louco
 
 ~talk Chair nine
@@ -1311,12 +1311,12 @@ We're famous {for} our soup and responsible {for} two divorces. | Somos famosos 
 The bank was aware {of} the risk, proud {of} it, and not responsible {for} it. | O banco estava ciente do risco, tinha orgulho dele e não era responsável por ele.
 
 ~words
-aware | adjective | knowing that something exists or is happening | ciente, consciente | I'm {aware} of that. | awareness
-typical | adjective | exactly what you'd expect from someone or something | típico | That's {typical} of you. | TIP-i-kul
+aware | adjective | knowing that something exists or is happening | ciente, consciente | I'm {aware|~conscious} of that. | awareness
+typical | adjective | exactly what you'd expect from someone or something | típico | That's {typical|~characteristic} of you. | TIP-i-kul
 responsible | adjective | having the job of taking care of something; being the cause | responsável | You'll be {responsible} for the stove. | responsibility
 ashamed | adjective | feeling bad about something you did | envergonhado | He's {ashamed} of nothing. | sem graça = embarrassed
 fond | adjective | liking someone or something very much | que gosta muito, afeiçoado | She's very {fond} of the goat. | be fond of
-hopeless | adjective | very bad at something; without hope | péssimo; sem esperança | He's {hopeless} at chess. | hope + less
+hopeless | adjective | very bad at something; without hope | péssimo; sem esperança | He's {hopeless|~terrible|~awful|~useless|~bad} at chess. | hope + less
 
 ~talk In your own words
 Judge: Jim, in your own words, please.
@@ -1437,10 +1437,10 @@ Nobody listened {to} the economist until they were shouting {at} him. | Ninguém
 ~words
 bouquet | noun | flowers held together, for example at a wedding | buquê | The {bouquet} landed on her head. | bo-KAY; T mudo
 wink | verb | to close one eye quickly as a sign | piscar (um olho) | Grace {winked} at Tyler. | os dois olhos = blink
-aim | verb | to point something at what you want to hit; to try | mirar; pretender | She was {aiming} at the back row. | noun: aim = objetivo
+aim | verb | to point something at what you want to hit; to try | mirar; pretender | She was {aiming|~pointing} at the back row. | noun: aim = objetivo
 echo | noun | a sound that comes back to you | eco | There's an {echo} in this valley. | EK-oh; plural: echoes
-glance | verb | to look quickly | olhar de relance | He {glanced} at his watch. | at first glance = à primeira vista
-toss | verb | to throw something lightly | jogar de leve | Just {toss} me the keys. | toss a coin = tirar cara ou coroa
+glance | verb | to look quickly | olhar de relance | He {glanced|~looked|~peeked} at his watch. | at first glance = à primeira vista
+toss | verb | to throw something lightly | jogar de leve | Just {toss|~throw} me the keys. | toss a coin = tirar cara ou coroa
 
 ~talk The bouquet
 Lucia: She threw it at me!
@@ -1562,12 +1562,12 @@ Somebody should look {after} the person who looks {after} everybody. | Alguém d
 They waited {for} the perfect moment, and they paid {for} it. | Eles esperaram o momento perfeito, e pagaram caro por ele. == They waited for the perfect moment, and {they paid|paid} {dearly for it|a lot for it|a high price for it}. == They waited for the perfect time, and {they paid|paid} {for it|dearly for it|a lot for it|a high price for it}.
 
 ~words
-intern | noun | a person who works for a short time to learn a job | estagiário | We need two {interns}. | IN-turn
+intern | noun | a person who works for a short time to learn a job | estagiário | We need two {interns|~trainees}. | IN-turn
 internship | noun | a short job that you do to learn | estágio | The {internship} begins in April. | a summer internship
-résumé | noun | a list of your education and your jobs | currículo | She didn't ask for a {résumé}. | REZ-uh-may; Britain: CV
-discuss | verb | to talk about something seriously | conversar sobre, debater | We need to {discuss} page 33. | brigar = argue
-look after | phrasal verb | to take care of | cuidar de | Who'll {look after} the cat? | = take care of
-position | noun | a job; a place | vaga, cargo; posição | There are two {positions}. | apply for a position
+résumé | noun | a list of your education and your jobs | currículo | She didn't ask for a {résumé|~CV}. | REZ-uh-may; Britain: CV
+discuss | verb | to talk about something seriously | conversar sobre, debater | We need to {discuss|~talk about|~go over} page 33. | brigar = argue
+look after | phrasal verb | to take care of | cuidar de | Who'll {look after|~take care of|~care for|~watch} the cat? | = take care of
+position | noun | a job; a place | vaga, cargo; posição | There are two {positions|~jobs|~openings|~vacancies|~posts}. | apply for a position
 
 ~talk Page 33
 Okafor: I'm looking for two people, Dev.
@@ -1691,9 +1691,9 @@ I'm thinking {of|~about} a number. No, smaller. | Estou pensando num número. N�
 Nobody warned them {about|of} the crash, except everybody. | Ninguém os avisou do crash, exceto todo mundo.
 
 ~words
-opportunity | noun | a chance to do something good | oportunidade | It's a great {opportunity}. | op-er-TOO-ni-tee
+opportunity | noun | a chance to do something good | oportunidade | It's a great {opportunity|~chance}. | op-er-TOO-ni-tee
 accent | noun | the way that people from a place speak | sotaque | I love her {accent}. | AK-sent; acento gráfico = accent mark
-goosebumps | noun | little points on your skin when you're cold or moved | arrepio | That song gives me {goosebumps}. | goose = ganso
+goosebumps | noun | little points on your skin when you're cold or moved | arrepio | That song gives me {goosebumps|~chills|~the chills|~goose pimples}. | goose = ganso
 lullaby | noun | a quiet song that helps a child to sleep | canção de ninar | She sang him a {lullaby}. | LULL-a-by
 bowl | noun | a deep round dish | tigela | Only four hundred {bowls} to go. | rima com hole
 chest | noun | the front of your body, above the stomach; a big strong box | peito; baú | I felt it in my {chest}. | get it off your chest = desabafar
@@ -1820,8 +1820,8 @@ Everything depends {on} trust, and nobody pays {for} it in advance. | Tudo depen
 toast | noun | a few words before people drink together; bread made brown | brinde; torrada | I'd like to make a {toast}. | make a toast; a piece of toast
 guilty | adjective | having done something wrong | culpado | He looks {guilty}. | GIL-tee; oposto: innocent
 innocent | adjective | not having done anything wrong | inocente | The goat isn't {innocent}. | IN-uh-sint
-consist of | phrasal verb | to be made of parts | consistir em, ser composto de | The band {consists of} an accordion. | nunca na passiva
-rely on | phrasal verb | to trust; to need | contar com, confiar em | You can {rely on} Grace. | reliable = confiável
+consist of | phrasal verb | to be made of parts | consistir em, ser composto de | The band {consists of|~is made up of|~is composed of|~comprises} an accordion. | nunca na passiva
+rely on | phrasal verb | to trust; to need | contar com, confiar em | You can {rely on|~count on|~depend on|~trust} Grace. | reliable = confiável
 suffer | verb | to feel pain or have a problem | sofrer | He {suffers} from bad dreams. | suffer from
 
 ~talk The evidence
@@ -1944,11 +1944,11 @@ Divide it {into|in} six, and don't concentrate {on} the biggest piece. | Divida 
 He specializes {in} turning other people's money {into} his own. | Ele é especialista em transformar o dinheiro dos outros no dele. == {He specializes in|He's a specialist in|He's an expert in|He's an expert at} turning other people's money into {his own|his}.
 
 ~words
-divide | verb | to separate into parts | dividir | We {divided} it into 611 pieces. | division; divided by = dividido por
-translate | verb | to change words into another language | traduzir | She {translated} the toast into Portuguese. | translation, translator
+divide | verb | to separate into parts | dividir | We {divided|~split|~cut|~separated|~broke} it into 611 pieces. | division; divided by = dividido por
+translate | verb | to change words into another language | traduzir | She {translated|~put} the toast into Portuguese. | translation, translator
 specialize | verb | to know a lot about one thing and do mostly that | especializar-se | Ingrid {specializes} in pennies. | specialize in
-turn into | phrasal verb | to become something different | transformar-se em | The party {turned into} a search. | turn something into
-provide | verb | to give what is needed | fornecer, oferecer | They {provided} us with spoons. | provide someone with something
+turn into | phrasal verb | to become something different | transformar-se em | The party {turned into|~became|~changed into} a search. | turn something into
+provide | verb | to give what is needed | fornecer, oferecer | They {provided|~supplied} us with spoons. | provide someone with something
 waltz | noun | a dance for two people, in threes | valsa | It's the last {waltz}. | diga walts; one, two, three
 
 ~talk The whole room

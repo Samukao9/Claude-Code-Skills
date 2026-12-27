@@ -44,12 +44,12 @@ These boots {are} too small, and that helmet {is} too big. | Estas botas estão 
 The good news {is} that the slopes {are} open. The bad news {is} that the gloves {are} gone. | A boa notícia é que as pistas estão abertas. A má notícia é que as luvas acabaram.
 
 ~words
-afraid | adjective | feeling fear | com medo | I'm {afraid|~scared|~frightened} of that steep slope. | afraid of + noun; "I'm afraid not" = infelizmente não (educado)
+afraid | adjective | feeling fear | com medo | I'm {afraid|~scared|~frightened|~terrified} of that steep slope. | afraid of + noun; "I'm afraid not" = infelizmente não (educado)
 interested | adjective | wanting to know more about something | interessado | Rafael is {interested} in economics. | interested in; interesting = interessante (a coisa), interested = interessado (a pessoa)
 heavy | adjective | having a lot of weight | pesado | This box of boots is really {heavy}. | heavy snow, heavy traffic; opposite: light
 thirsty | adjective | wanting something to drink | com sede | I'm {thirsty}. Is that water yours? | thirst (noun); thirsty for news = louco por notícias
-line | noun | people waiting one behind the other | fila | The {line} at the counter is long today. | stand in line, wait in line; no inglês britânico: queue
-sore | adjective | painful when you touch it or move it | dolorido | My back is {sore} after one day of work. | sore throat = dor de garganta; a sore loser = mau perdedor
+line | noun | people waiting one behind the other | fila | The {line|~queue} at the counter is long today. | stand in line, wait in line; no inglês britânico: queue
+sore | adjective | painful when you touch it or move it | dolorido | My back is {sore|~aching|~achy|~hurting|~painful} after one day of work. | sore throat = dor de garganta; a sore loser = mau perdedor
 
 ~talk The first customer
 Walt: Morning! Is Maya here?
@@ -160,8 +160,8 @@ Americans often ask "How are you doing?" or "How's it going?" as a simple hello.
 {What's} the problem? {Are} the boots too tight, or {are} they just new? | Qual é o problema? As botas estão apertadas demais ou só são novas? == What's the problem? Are the boots too tight, or {just|only} new?
 
 ~words
-seat | noun | a place where you can sit | assento, lugar | Is this {seat} free? | have a seat = sente-se; take a seat; window seat
-single | adjective | not married | solteiro | Is Tyler {single}, or is he married? | a single room, every single day = todo santo dia
+seat | noun | a place where you can sit | assento, lugar | Is this {seat|~chair|~place|~spot} free? | have a seat = sente-se; take a seat; window seat
+single | adjective | not married | solteiro | Is Tyler {single|~unmarried}, or is he married? | a single room, every single day = todo santo dia
 lawyer | noun | a person who helps people with the law | advogado | Her mother is a {lawyer} in Chicago. | law (noun), legal (adjective); attorney é o termo formal nos EUA
 free | adjective | without cost, or not busy | grátis; livre | Is the parking {free}? | for free, free time, Are you free tonight?
 locker | noun | a small cabinet with a key for your things | armário com chave | How much is a {locker} for the day? | lock (verb and noun), locker room
@@ -281,9 +281,9 @@ The company {is losing} money this year, so they {are closing} two offices. | A 
 lie | verb | to be flat on a bed or on the floor | deitar, estar deitado | A boy is {lying} on the floor of the shop. | lie down; lie também é mentir: He's lying!
 shine | verb | to give out light | brilhar | The sun is {shining}, but it's still ten below. | sunshine (noun), shiny (adjective)
 ring | verb | to make the sound of a bell or a phone | tocar | The phone is {ringing} again. | a ring = anel; That rings a bell = isso me lembra algo
-quiet | adjective | with little or no noise | silencioso, quieto | Why is it so {quiet} in here? | keep quiet; cuidado: quite = bastante
-fix | verb | to repair something | consertar | He's {fixing} the zipper on my jacket. | mais comum que repair na fala; fix dinner = preparar o jantar
-crowded | adjective | full of people | lotado | The lodge is getting {crowded}. | a crowd (noun); crowded with
+quiet | adjective | with little or no noise | silencioso, quieto | Why is it so {quiet|~silent} in here? | keep quiet; cuidado: quite = bastante
+fix | verb | to repair something | consertar | He's {fixing|~repairing|~mending} the zipper on my jacket. | mais comum que repair na fala; fix dinner = preparar o jantar
+crowded | adjective | full of people | lotado | The lodge is getting {crowded|~packed|~full|~busy}. | a crowd (noun); crowded with
 
 ~talk What is going on over there?
 Maya: Hey, what's going on over there? It's so loud.

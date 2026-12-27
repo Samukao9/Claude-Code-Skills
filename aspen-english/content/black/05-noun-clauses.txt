@@ -53,12 +53,12 @@ You wouldn't happen to know {how to get} blood out of a flag, {would you}? | Voc
 Economists can explain {why prices fell}, but not {when they'll stop}. | Os economistas conseguem explicar por que os preços caíram, mas não quando vão parar. == Economists can explain why prices {fell|dropped|went down|have fallen}, but not when they'll stop.
 
 ~words
-riddle | noun | a question that's also a game | enigma, charada | Here's a {riddle} for you. | speak in riddles = falar por enigmas
-ambiguous | adjective | having more than one possible meaning | ambíguo | The last line is {ambiguous}. | ambiguity
-clarify | verb | to make something easier to understand | esclarecer | Could you {clarify} that? | clarification
-indicate | verb | to show, or to be a sign of | indicar | The dates {indicate} a pattern. | UK: também "dar seta" no trânsito
-irrelevant | adjective | not important for this question | irrelevante | The color is {irrelevant}. | contrário: relevant
-to whom it may concern | phrase | the start of a formal letter to nobody in particular | a quem interessar possa | The letter began, "{To whom it may concern}." | concern = dizer respeito; preocupar
+riddle | noun | a question that's also a game | enigma, charada | Here's a {riddle|~puzzle|~brainteaser} for you. | speak in riddles = falar por enigmas
+ambiguous | adjective | having more than one possible meaning | ambíguo | The last line is {ambiguous|~unclear}. | ambiguity
+clarify | verb | to make something easier to understand | esclarecer | Could you {clarify|~explain} that? | clarification
+indicate | verb | to show, or to be a sign of | indicar | The dates {indicate|~show|~suggest|~reveal} a pattern. | UK: também "dar seta" no trânsito
+irrelevant | adjective | not important for this question | irrelevante | The color is {irrelevant|~unimportant|~not important|~beside the point}. | contrário: relevant
+to whom it may concern | phrase | the start of a formal letter to nobody in particular | a quem interessar possa | The letter began, "{To whom it may concern|~Dear Sir or Madam}." | concern = dizer respeito; preocupar
 
 ~talk Two columns
 Dev: What do we know? We know who typed the contract, and we know where they meet.
@@ -187,12 +187,12 @@ They {told us not to look} down, so we did. | Eles nos disseram para não olhar 
 The bank {denied that} it {was} in trouble and {asked} everybody {to stay} calm. | O banco negou que estivesse em apuros e pediu a todos que ficassem calmos. == The bank denied {being|that it was} in trouble and asked everybody to {stay|remain|keep} calm.
 
 ~words
-disclose | verb | to tell people something that was secret | revelar, divulgar | She refused to {disclose} the recipe. | disclosure; non-disclosure agreement (NDA)
-imply | verb | to say something without saying it | dar a entender, insinuar | Are you {implying} that I cheat? | implication; quem ouve infers
-acknowledge | verb | to accept that something is true; to thank | reconhecer; agradecer | He {acknowledged} his mistake. | acknowledge receipt = acusar recebimento
-concede | verb | to accept, unwillingly, that somebody's right | admitir, ceder | I {concede} that point. | concede defeat; concession
-reassure | verb | to say something so that somebody stops worrying | tranquilizar | She {reassured} us that it was legal. | reassuring = tranquilizador
-eavesdrop | verb | to listen secretly to other people's conversation | escutar escondido, bisbilhotar | Harriet never {eavesdrops}, she says. | eavesdrop on somebody
+disclose | verb | to tell people something that was secret | revelar, divulgar | She refused to {disclose|~reveal|~share|~divulge|~give away} the recipe. | disclosure; non-disclosure agreement (NDA)
+imply | verb | to say something without saying it | dar a entender, insinuar | Are you {implying|~suggesting|~insinuating|~hinting|~saying} that I cheat? | implication; quem ouve infers
+acknowledge | verb | to accept that something is true; to thank | reconhecer; agradecer | He {acknowledged|~admitted|~recognized|~accepted|~owned up to} his mistake. | acknowledge receipt = acusar recebimento
+concede | verb | to accept, unwillingly, that somebody's right | admitir, ceder | I {concede|~accept|~admit} that point. | concede defeat; concession
+reassure | verb | to say something so that somebody stops worrying | tranquilizar | She {reassured|~assured} us that it was legal. | reassuring = tranquilizador
+eavesdrop | verb | to listen secretly to other people's conversation | escutar escondido, bisbilhotar | Harriet never {eavesdrops|~listens in|~snoops}, she says. | eavesdrop on somebody
 
 ~talk Two dentists
 Harriet: Well? What did they say?
@@ -313,12 +313,12 @@ It's vital {that the letter not reach|~that the letter doesn't reach} my wife be
 The lender {demanded that the company sell|demanded the company sell} the building, {whatever|~no matter} the price. | O credor exigiu que a empresa vendesse o prédio, qualquer que fosse o preço. == The {lender|creditor} demanded that the company sell the building, {whatever the price|whatever the price was|no matter the price|no matter what the price was}. == The {lender|creditor} demanded that the company sell the building, regardless of the price.
 
 ~words
-stipulate | verb | to say in a contract that something must be done | estipular | The contract {stipulates} that they meet on Thursdays. | stipulation
-imperative | adjective | extremely important and urgent | imperativo, imprescindível | It's {imperative} that nobody laugh. | também: o modo imperativo
-motion | noun | a formal proposal that a meeting votes on; movement | moção; movimento | I second the {motion}. | make a motion; file a motion (na justiça)
+stipulate | verb | to say in a contract that something must be done | estipular | The contract {stipulates|~states|~specifies|~says|~requires} that they meet on Thursdays. | stipulation
+imperative | adjective | extremely important and urgent | imperativo, imprescindível | It's {imperative|~essential|~vital|~crucial} that nobody laugh. | também: o modo imperativo
+motion | noun | a formal proposal that a meeting votes on; movement | moção; movimento | I second the {motion|~proposal}. | make a motion; file a motion (na justiça)
 unanimous | adjective | agreed by everybody | unânime | The vote was {unanimous}. | yoo-NAN-uh-mus; unanimously
-abstain | verb | to decide not to vote, or not to have something | abster-se | Two members {abstained}. | abstain from; abstention
-adjourn | verb | to stop a meeting until later | suspender, encerrar (sessão) | The meeting is {adjourned}. | uh-JURN
+abstain | verb | to decide not to vote, or not to have something | abster-se | Two members {abstained|~didn't vote}. | abstain from; abstention
+adjourn | verb | to stop a meeting until later | suspender, encerrar (sessão) | The meeting is {adjourned|~suspended|~over}. | uh-JURN
 
 ~talk Whose name goes first
 Whitlock: The first motion is the name of the new company.

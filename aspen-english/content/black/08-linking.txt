@@ -44,12 +44,12 @@ The storm took {not only|~not just} the roof {but also|~but} the argument. | A t
 Investors want {neither} surprises {nor} poetry, {but|~yet} they pay for both. | Os investidores não querem surpresas nem poesia, mas pagam pelas duas. == Investors don't want surprises or poetry, but they pay for both.
 
 ~words
-pitch | noun | a short speech to sell an idea; how high a sound is | apresentação de venda; tom | It's a two-minute {pitch}. | verbo: pitch an idea; UK: football pitch = campo
-concise | adjective | saying a lot in few words | conciso | Be {concise}, please. | kun-SICE; substantivo: concision
-coherent | adjective | clear, with parts that fit together | coerente | Is the story {coherent}? | incoherent = desconexo
-redundant | adjective | not needed, because it's already been said | redundante | "Free gift" is {redundant}. | UK: be made redundant = ser demitido
-compelling | adjective | so interesting or convincing that you can't look away | convincente, irresistível | It's a {compelling} argument. | de compel
-tagline | noun | a short sentence that people remember with a product | slogan | We need a {tagline}. | também se diz slogan
+pitch | noun | a short speech to sell an idea; how high a sound is | apresentação de venda; tom | It's a two-minute {pitch|~sales pitch|~presentation|~speech}. | verbo: pitch an idea; UK: football pitch = campo
+concise | adjective | saying a lot in few words | conciso | Be {concise|~brief|~short|~succinct|~to the point}, please. | kun-SICE; substantivo: concision
+coherent | adjective | clear, with parts that fit together | coerente | Is the story {coherent|~consistent|~logical|~clear}? | incoherent = desconexo
+redundant | adjective | not needed, because it's already been said | redundante | "Free gift" is {redundant|~unnecessary|~repetitive|~superfluous}. | UK: be made redundant = ser demitido
+compelling | adjective | so interesting or convincing that you can't look away | convincente, irresistível | It's a {compelling|~convincing|~persuasive|~powerful|~strong} argument. | de compel
+tagline | noun | a short sentence that people remember with a product | slogan | We need a {tagline|~slogan|~catchphrase|~motto}. | também se diz slogan
 
 ~talk The tagline
 Whitlock: Ladies and gentlemen, the pitch. It must be concise, coherent and full of synergy.
@@ -174,10 +174,10 @@ They laughed {because} it was sad, not {because} it was funny. | Eles riram porq
 ~words
 bitter | adjective | angry and hurt for a long time; tasting like coffee without sugar | amargo, amargurado | It was a {bitter} quarrel. | bitterness; to the bitter end
 reputation | noun | what people think of somebody | reputação | He has a {reputation} for cheating. | live up to your reputation
-spite | noun | the wish to hurt or annoy somebody | despeito, pirraça | He did it out of {spite}. | out of spite; in spite of = apesar de
-tarnish | verb | to make a metal, or a good name, lose its shine | manchar, embaçar | It {tarnished} his good name. | também: prata que escurece
-whereas | conjunction | but, when you compare two facts | ao passo que | She's an artist, {whereas} I count cheese. | mais formal que while
-insofar as | phrase | to the degree that | na medida em que | He's kind {insofar as} he's able to be. | formal; também: in so far as
+spite | noun | the wish to hurt or annoy somebody | despeito, pirraça | He did it out of {spite|~malice}. | out of spite; in spite of = apesar de
+tarnish | verb | to make a metal, or a good name, lose its shine | manchar, embaçar | It {tarnished|~damaged|~stained|~hurt} his good name. | também: prata que escurece
+whereas | conjunction | but, when you compare two facts | ao passo que | She's an artist, {whereas|~while|~but} I count cheese. | mais formal que while
+insofar as | phrase | to the degree that | na medida em que | He's kind {insofar as|~to the extent that|~to the degree that|~as far as} he's able to be. | formal; também: in so far as
 
 ~talk Two true stories
 Rafael: Stan says that they stopped speaking because Herman pulled his beard.
@@ -301,12 +301,12 @@ The sun comes up {whether or not} the rooster believes in it. | O sol nasce, que
 The bank will lend you an umbrella, {provided that|provided|as long as|~providing|~so long as} it isn't raining. | O banco te empresta um guarda-chuva, contanto que não esteja chovendo. == The bank lends you an umbrella {as long as|provided that|provided} it isn't raining.
 
 ~words
-contingency | noun | something that may happen, and that you prepare for | contingência, imprevisto | We need a {contingency} plan. | contingent on = dependente de
-provision | noun | a condition in a contract; food for a journey | cláusula; provisão | There's a {provision} on page thirty-three. | provisions = mantimentos
-penalty | noun | a punishment for breaking a rule | multa, penalidade | There's a {penalty} for being late. | futebol: a penalty kick
-waive | verb | to choose not to use a right or not to ask for money | renunciar a, dispensar | They {waived} the fee. | igual a wave no som; a waiver = termo de renúncia
-terminate | verb | to end something officially | rescindir, encerrar | Only they can {terminate} the contract. | termination
-binding | adjective | that you must obey by law | vinculante, obrigatório | The agreement is {binding}. | legally binding
+contingency | noun | something that may happen, and that you prepare for | contingência, imprevisto | We need a {contingency|~backup} plan. | contingent on = dependente de
+provision | noun | a condition in a contract; food for a journey | cláusula; provisão | There's a {provision|~clause|~condition|~stipulation} on page thirty-three. | provisions = mantimentos
+penalty | noun | a punishment for breaking a rule | multa, penalidade | There's a {penalty|~fine|~punishment} for being late. | futebol: a penalty kick
+waive | verb | to choose not to use a right or not to ask for money | renunciar a, dispensar | They {waived|~dropped} the fee. | igual a wave no som; a waiver = termo de renúncia
+terminate | verb | to end something officially | rescindir, encerrar | Only they can {terminate|~end|~cancel} the contract. | termination
+binding | adjective | that you must obey by law | vinculante, obrigatório | The agreement is {binding|~legally binding}. | legally binding
 
 ~talk Page thirty-three
 Harriet: The contract from 1974 is binding. I've looked at it every way there is.
@@ -430,12 +430,12 @@ Teachers on both sides collect dangling sentences the way others collect stamps:
 {Having grown|~After growing} too fast, the company forgot who it was. | Tendo crescido rápido demais, a empresa esqueceu quem era. == Having grown too {fast|quickly}, the {company|firm} forgot {who it was|what it was}.
 
 ~words
-descend | verb | to go down | descer | They {descended} the stairs in silence. | formal; descendant = descendente
-stumble | verb | to hit your foot on something and almost fall | tropeçar | He {stumbled} on the last step. | stumble upon = achar por acaso
-cautious | adjective | careful to avoid danger | cauteloso | Be {cautious}. It's wet. | caution; cautiously
-lurk | verb | to wait in the dark, usually with bad intentions | espreitar, estar à espreita | Somebody's {lurking} behind the cheese. | rima com work
-startle | verb | to surprise somebody so that they jump | sobressaltar, assustar | You {startled} me! | startling = surpreendente
-dangle | verb | to hang and swing freely | balançar, ficar pendurado | A key {dangled} from her neck. | a dangling modifier = o erro desta aula
+descend | verb | to go down | descer | They {descended|~went down|~came down|~walked down} the stairs in silence. | formal; descendant = descendente
+stumble | verb | to hit your foot on something and almost fall | tropeçar | He {stumbled|~tripped} on the last step. | stumble upon = achar por acaso
+cautious | adjective | careful to avoid danger | cauteloso | Be {cautious|~careful}. It's wet. | caution; cautiously
+lurk | verb | to wait in the dark, usually with bad intentions | espreitar, estar à espreita | Somebody's {lurking|~hiding|~waiting} behind the cheese. | rima com work
+startle | verb | to surprise somebody so that they jump | sobressaltar, assustar | You {startled|~scared|~frightened|~surprised} me! | startling = surpreendente
+dangle | verb | to hang and swing freely | balançar, ficar pendurado | A key {dangled|~hung|~swung} from her neck. | a dangling modifier = o erro desta aula
 
 ~talk Both flashlights
 Stan: Who's there?
@@ -557,12 +557,12 @@ Umbrellas are available {upon request|on request} and apologies {upon departure|
 The full amount is due {upon receipt|on receipt}, and regret is due {upon signing|on signing|upon signature|on signature}. | O valor integral vence no recebimento, e o arrependimento, na assinatura. == The full amount is due {upon|on} receipt, and regret, {upon|on} {signing|signature}.
 
 ~words
-unveil | verb | to take the cover off something in public; to announce | inaugurar, revelar, descerrar | They {unveiled} the statue at noon. | veil = véu
-plaque | noun | a flat piece of metal or stone with words on it | placa comemorativa | There's a {plaque} on the wall. | também: placa dentária
-tribute | noun | something you do or say to honor somebody | homenagem, tributo | It was a {tribute} to two women. | pay tribute to
-solemn | adjective | very serious and formal | solene | It was a {solemn} moment. | o n é mudo: SOL-um
-dignified | adjective | calm and serious, in a way that people respect | digno, altivo | He tried to look {dignified}. | dignity
-burst out | phrasal verb | to begin suddenly to laugh, cry or speak | cair (no riso, no choro), exclamar | They {burst out} laughing. | burst out laughing; burst into tears
+unveil | verb | to take the cover off something in public; to announce | inaugurar, revelar, descerrar | They {unveiled|~revealed|~uncovered} the statue at noon. | veil = véu
+plaque | noun | a flat piece of metal or stone with words on it | placa comemorativa | There's a {plaque|~sign} on the wall. | também: placa dentária
+tribute | noun | something you do or say to honor somebody | homenagem, tributo | It was a {tribute|~homage} to two women. | pay tribute to
+solemn | adjective | very serious and formal | solene | It was a {solemn|~serious|~formal} moment. | o n é mudo: SOL-um
+dignified | adjective | calm and serious, in a way that people respect | digno, altivo | He tried to look {dignified|~distinguished}. | dignity
+burst out | phrasal verb | to begin suddenly to laugh, cry or speak | cair (no riso, no choro), exclamar | They {burst out|~started|~began} laughing. | burst out laughing; burst into tears
 
 ~talk The sheet
 Okafor: Is everybody seated? Mr. Whitlock, would you say a few solemn words?
@@ -676,16 +676,16 @@ He loved her {so} much {that} he learned to like her mother. | Ele a amava tanto
 It was {such a} small town {that} the river had to wait its turn. | Era uma cidade tão pequena que o rio tinha que esperar a vez. == The town was so small that the river had to wait its turn.
 {Owing to|Because of|Due to|~On account of|~Thanks to} the fog, two strangers got married. | Por causa da neblina, dois desconhecidos se casaram. == Two strangers got married {owing to|because of|due to} the fog. == Because of the fog, two strangers married.
 She left the window open {so that|~so|~in order that} the music {could|~would|~might} find its way back. | Ela deixou a janela aberta para que a música pudesse achar o caminho de volta. == She left the window open {so that|so} the music could find the way back.
-Nobody had read the sign; {consequently|therefore|as a result|~thus|~so}, everybody was in the lake. | Ninguém tinha lido a placa; consequentemente, estava todo mundo no lago.
+Nobody had read the sign; {consequently|therefore|as a result|~thus|~so|~hence}, everybody was in the lake. | Ninguém tinha lido a placa; consequentemente, estava todo mundo no lago.
 Everybody expected prices to rise. {As a result|Consequently|Therefore|~So|~Thus}, everybody bought, and prices rose. | Todos esperavam que os preços subissem. Como resultado, todos compraram, e os preços subiram. == Everybody expected prices to {rise|go up}. As a result, everybody bought, and prices {rose|went up}.
 
 ~words
-consequently | adverb | as a result | consequentemente | {Consequently}, the bank earned one dollar. | CON-suh-kwent-lee
-hence | adverb | for this reason; from now | daí, por isso | There was no merger, {hence} no fee. | formal; often sem verbo: hence the hat
-owing to | phrase | because of | devido a, por causa de | {Owing to} a printer, we have no light. | mais formal que because of
+consequently | adverb | as a result | consequentemente | {Consequently|~Therefore|~Thus|~As a result|~So|~For this reason}, the bank earned one dollar. | CON-suh-kwent-lee
+hence | adverb | for this reason; from now | daí, por isso | There was no merger, {hence|~therefore|~thus|~so} no fee. | formal; often sem verbo: hence the hat
+owing to | phrase | because of | devido a, por causa de | {Owing to|~Due to|~Because of|~Thanks to|~On account of} a printer, we have no light. | mais formal que because of
 bottleneck | noun | a narrow place where everything slows down | gargalo | The {bottleneck} is Harriet's red pen. | literalmente: pescoço da garrafa
 outage | noun | a time when there's no electricity or no service | apagão, queda (de energia, de serviço) | There was an {outage} on the 44th floor. | a power outage; UK: power cut
-stem from | phrasal verb | to be caused by | derivar de, originar-se de | It all {stems from} one label. | stem = caule
+stem from | phrasal verb | to be caused by | derivar de, originar-se de | It all {stems from|~comes from|~is caused by|~results from|~derives from} one label. | stem = caule
 
 ~talk The memo
 Dev: "The two companies have been one company since 1974. Consequently, there's nothing to merge."
@@ -807,12 +807,12 @@ I'd like to stay. My shoes, {however|~though}, have made other plans. | Eu gosta
 The risks {outweigh|~exceed} the gains. {On the other hand}, the gains have a better lawyer. | Os riscos superam os ganhos. Por outro lado, os ganhos têm um advogado melhor. == The risks {outweigh|exceed} the {benefits|rewards|profits}. On the other hand, the {benefits|rewards|profits} have a better lawyer.
 
 ~words
-nevertheless | adverb | in spite of that | no entanto, ainda assim | It was a bad plan. {Nevertheless}, it worked. | sinônimo: nonetheless
-notwithstanding | preposition | in spite of | não obstante, apesar de | {Notwithstanding} the delay, we'd like our dollar. | típico de contratos
-albeit | conjunction | although, before a few words | embora, ainda que | He agreed, {albeit} slowly. | all-BEE-it; vem de "although it be"
-drawback | noun | a disadvantage | desvantagem, inconveniente | The main {drawback} is the smell. | plural: drawbacks
-skeptical | adjective | not easily convinced | cético | Mr. Whitlock is {skeptical}. | skeptic; UK: sceptical
-outweigh | verb | to be more important or heavier than something else | superar, pesar mais que | The benefits {outweigh} the costs. | out- + verbo = superar: outlive, outrun
+nevertheless | adverb | in spite of that | no entanto, ainda assim | It was a bad plan. {Nevertheless|~However|~Still|~Even so|~Nonetheless|~Yet|~Despite that|~In spite of that}, it worked. | sinônimo: nonetheless
+notwithstanding | preposition | in spite of | não obstante, apesar de | {Notwithstanding|~Despite|~In spite of} the delay, we'd like our dollar. | típico de contratos
+albeit | conjunction | although, before a few words | embora, ainda que | He agreed, {albeit|~though|~although|~but} slowly. | all-BEE-it; vem de "although it be"
+drawback | noun | a disadvantage | desvantagem, inconveniente | The main {drawback|~disadvantage|~downside|~problem} is the smell. | plural: drawbacks
+skeptical | adjective | not easily convinced | cético | Mr. Whitlock is {skeptical|~doubtful|~unconvinced}. | skeptic; UK: sceptical
+outweigh | verb | to be more important or heavier than something else | superar, pesar mais que | The benefits {outweigh|~exceed|~are greater than} the costs. | out- + verbo = superar: outlive, outrun
 
 ~talk The bill
 Whitlock: Despite six months of work, we've merged nothing.

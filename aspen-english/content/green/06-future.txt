@@ -40,11 +40,11 @@ The company {is announcing} its results on Thursday, and the market {opens} at n
 
 ~words
 dentist | noun | a doctor for your teeth | dentista | I'm seeing the {dentist} on Monday. | see the dentist, see the doctor
-schedule | noun | a list of times and plans | horário, escala | Is my name on the {schedule}? | on schedule = no prazo; scheduled = marcado
-land | verb | to come down to the ground from the air | pousar | We're {landing} at midnight. | take off = decolar; land (noun) = terra
+schedule | noun | a list of times and plans | horário, escala | Is my name on the {schedule|~timetable|~roster}? | on schedule = no prazo; scheduled = marcado
+land | verb | to come down to the ground from the air | pousar | We're {landing|~touching down} at midnight. | take off = decolar; land (noun) = terra
 wedding | noun | the event where two people get married | casamento (a cerimônia, a festa) | I'm going to a {wedding} in June. | marriage = o casamento, a vida de casado
 shift | noun | the hours you work in one day | turno | I'm working the late {shift}. | the night shift, swap shifts = trocar de turno
-off | adverb | free from work | de folga | I'm {off} on Tuesday. | a day off = um dia de folga; time off
+off | adverb | free from work | de folga | I'm {off|~free} on Tuesday. | a day off = um dia de folga; time off
 
 ~talk The red pen
 Maya: Okay, Saturday. Who's working?
@@ -154,12 +154,12 @@ I {was going to} study, but the couch was warm. | Eu ia estudar, mas o sofá est
 If nobody buys these bonds, the city {is going to} run out of money. | Se ninguém comprar esses títulos, a cidade vai ficar sem dinheiro.
 
 ~words
-decide | verb | to choose after thinking | decidir | I've {decided}. I'm going to stay. | decide to do; a decision = uma decisão; make a decision
+decide | verb | to choose after thinking | decidir | I've {decided|~made up my mind}. I'm going to stay. | decide to do; a decision = uma decisão; make a decision
 drop | verb | to let something fall | deixar cair | Be careful, you're going to {drop} the plates. | drop a class = largar uma matéria; a drop = uma gota
-save | verb | to keep money for later; to help somebody in danger | economizar; salvar | I'm going to {save} a hundred dollars a month. | save time; savings = poupança
-lose weight | phrase | to become thinner | emagrecer | He says he's going to {lose weight}. | opposite: gain weight
-promise | verb | to say that you will really do something | prometer | I {promise} I'm not going to laugh. | make a promise, keep a promise, break a promise
-watch out | phrasal verb | be careful, there is danger | cuidado | {Watch out}! It's going to fall. | watch out for = fique de olho em
+save | verb | to keep money for later; to help somebody in danger | economizar; salvar | I'm going to {save|~put aside|~put away|~set aside} a hundred dollars a month. | save time; savings = poupança
+lose weight | phrase | to become thinner | emagrecer | He says he's going to {lose weight|~slim down|~get thinner}. | opposite: gain weight
+promise | verb | to say that you will really do something | prometer | I {promise|~swear} I'm not going to laugh. | make a promise, keep a promise, break a promise
+watch out | phrasal verb | be careful, there is danger | cuidado | {Watch out|~Look out|~Be careful|~Careful}! It's going to fall. | watch out for = fique de olho em
 
 ~talk New Year's Eve
 Grace: Okay, everybody. One sentence each. What are you going to do next year?
@@ -267,12 +267,12 @@ In ten years, nobody {will} remember this. | Daqui a dez anos, ninguém vai se l
 Robots {will} do our jobs, but who {will} buy the things they make? | Os robôs vão fazer o nosso trabalho, mas quem vai comprar as coisas que eles fazem? == Robots will do our {jobs|job|work}, but who will buy the {things|stuff} they make?
 
 ~words
-probably | adverb | almost sure | provavelmente | She'll {probably} be late. | fica depois de will e antes de won't: She'll probably come; she probably won't come
-fine | adjective | okay, good, healthy | bem, ótimo | Don't worry, you'll be {fine}. | a fine (noun) = uma multa
-soon | adverb | in a short time | em breve | It'll be over {soon}. | as soon as possible; See you soon
+probably | adverb | almost sure | provavelmente | She'll {probably|~likely|~most likely} be late. | fica depois de will e antes de won't: She'll probably come; she probably won't come
+fine | adjective | okay, good, healthy | bem, ótimo | Don't worry, you'll be {fine|~okay|~all right}. | a fine (noun) = uma multa
+soon | adverb | in a short time | em breve | It'll be over {soon|~shortly}. | as soon as possible; See you soon
 weather | noun | rain, sun, snow and wind | tempo (clima) | What will the {weather} be like? | under the weather = meio doente
 worry | verb | to think that something bad may happen | preocupar-se | Don't {worry} about it. | worried about; No worries = tranquilo
-arrive | verb | to get to a place | chegar | They'll {arrive} before dinner. | arrive in + city; arrive at + building
+arrive | verb | to get to a place | chegar | They'll {arrive|~get here|~get there|~come} before dinner. | arrive in + city; arrive at + building
 
 ~talk The coffee cup
 Grace: Give me your cup. Hmm. I see a tall man.
@@ -385,10 +385,10 @@ The zipper {won't close}. | O zíper não fecha. == The zipper {doesn't close|wo
 The bank {won't lend} them any more money, so somebody else {will have} to. | O banco não vai mais emprestar dinheiro para eles, então outra pessoa vai ter que emprestar. == The bank {won't lend them money anymore|won't lend money to them anymore|won't lend them any more money|will no longer lend them money|will no longer lend money to them}, so somebody else will have to {lend it|lend it to them|do it}.
 
 ~words
-carry | verb | to hold something and take it somewhere | carregar | I'll {carry} your skis. | carry on = continuar; carry-on (noun) = mala de mão
-ride | noun | a trip in somebody's car | carona | I'll give you a {ride}. | give/get a ride; no inglês britânico: a lift
-bill | noun | a paper that says how much you must pay | conta | I'll get the {bill}. | nos EUA, no restaurante: check; a five-dollar bill = uma nota de cinco
-turn on | phrasal verb | to make a machine start | ligar | The heater won't {turn on}. | opposite: turn off
+carry | verb | to hold something and take it somewhere | carregar | I'll {carry|~take} your skis. | carry on = continuar; carry-on (noun) = mala de mão
+ride | noun | a trip in somebody's car | carona | I'll give you a {ride|~lift}. | give/get a ride; no inglês britânico: a lift
+bill | noun | a paper that says how much you must pay | conta | I'll get the {bill|~check}. | nos EUA, no restaurante: check; a five-dollar bill = uma nota de cinco
+turn on | phrasal verb | to make a machine start | ligar | The heater won't {turn on|~switch on|~come on|~start}. | opposite: turn off
 hand | noun | the part of the body at the end of your arm; help | mão; ajuda | I'll give you a {hand}. | give me a hand = me dá uma mão
 owe | verb | to need to pay someone | dever (dinheiro) | I {owe} you ten dollars. | I owe you one = fico te devendo essa
 
@@ -501,8 +501,8 @@ Call her. She {might|may|could} say yes. | Liga para ela. Ela pode dizer sim.
 The Fed {may|might|could} cut rates in June, but it {might not|may not} help. | O Fed pode cortar os juros em junho, mas talvez não ajude.
 
 ~words
-maybe | adverb | it is possible | talvez | {Maybe} we'll see you there. | maybe (uma palavra) = talvez; may be = pode ser
-wrong | adjective | not correct | errado | I might be {wrong}. | What's wrong? = o que foi?; o W é mudo
+maybe | adverb | it is possible | talvez | {Maybe|~Perhaps|~Possibly} we'll see you there. | maybe (uma palavra) = talvez; may be = pode ser
+wrong | adjective | not correct | errado | I might be {wrong|~mistaken|~incorrect}. | What's wrong? = o que foi?; o W é mudo
 enough | adverb | as much as you need | suficiente, o bastante | Is it warm {enough}? | enough time, good enough; That's enough! = chega!
 bet | verb | to say you're sure; to risk money on something | apostar | I {bet} she'll say yes. | You bet! = com certeza!
 offer | noun | when someone asks if you want something | oferta, proposta | I might get a job {offer}. | accept an offer, turn down an offer = recusar

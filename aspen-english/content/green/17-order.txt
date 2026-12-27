@@ -35,14 +35,14 @@ He knows {this town|this city} {very well}. | Ele conhece esta cidade muito bem.
 We don't see {our neighbors} {very often|often|that often}. | Não vemos nossos vizinhos com muita frequência. == We don't often see our neighbors. == We don't see our neighbors {too|that} often. == We don't very often see our neighbors.
 She left {her keys|the keys} {in the car|in her car} {again}. | Ela deixou as chaves no carro de novo.
 I've lived {here} {all my life|my whole life|since I was born}. | Moro aqui desde que nasci. == I've {lived|been living} here {since I was born|since birth|all my life|my whole life}. == I've {lived|been living} here ever since I was born.
-They moved {the money} {to another country|to a different country|abroad} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia. == They {sent|moved|transferred} the money to another country {overnight|from one day to the next}. == They {moved|sent|transferred} the money overnight to another country.
+They moved {the money} {to another country|to a different country|abroad|overseas} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia. == They {sent|moved|transferred} the money to another country {overnight|from one day to the next}. == They {moved|sent|transferred} the money overnight to another country.
 
 ~words
 sentence | noun | a group of words with a verb | frase | Read the {sentence} again. | também = pena de prisão; "phrase" é só um pedaço
 strip | noun | a long narrow piece | tira | She cut the paper into {strips}. | a comic strip = tirinha
-mix | verb | to put different things together | misturar | Don't {mix} the colors. | mix up = confundir
-order | noun | the way things are arranged | ordem | Put them in the right {order}. | in order; out of order = quebrado; order (verb) = pedir
-piece | noun | one part of something | pedaço, peça | There's one {piece} missing. | in one piece = inteiro, são e salvo
+mix | verb | to put different things together | misturar | Don't {mix|~mix up|~combine|~blend} the colors. | mix up = confundir
+order | noun | the way things are arranged | ordem | Put them in the right {order|~sequence}. | in order; out of order = quebrado; order (verb) = pedir
+piece | noun | one part of something | pedaço, peça | There's one {piece|~part|~bit} missing. | in one piece = inteiro, são e salvo
 fluently | adverb | easily and well (a language) | fluentemente | She speaks Spanish {fluently}. | fluent (adjective), fluency (noun)
 
 ~talk Paper strips
@@ -152,12 +152,12 @@ I'll {probably} change my mind. | Provavelmente vou mudar de ideia.
 Markets {usually|generally|normally} recover, but people {rarely|seldom} remember that in time. | Os mercados geralmente se recuperam, mas as pessoas raramente se lembram disso a tempo. == {Usually|Generally|Normally} markets recover, but people {rarely|seldom} remember that in time.
 
 ~words
-rarely | adverb | almost never | raramente | We {rarely} eat out. | rare (adjective); também seldom, mais formal
+rarely | adverb | almost never | raramente | We {rarely|~seldom|~hardly ever|~almost never} eat out. | rare (adjective); também seldom, mais formal
 regret | verb | to feel sorry about something you did | arrepender-se | I {regret} saying that. | regret doing
 welcome | adjective | that people are happy to receive | bem-vindo | You're always {welcome}. | You're welcome = de nada
-immediately | adverb | now, without waiting | imediatamente | She {immediately} said yes. | right away é mais informal
-definitely | adverb | with no doubt | com certeza | I'll {definitely} be there. | definite (adjective); opposite: maybe
-recover | verb | to get better after something bad | recuperar-se | He's still {recovering}. | recover from; recovery
+immediately | adverb | now, without waiting | imediatamente | She {immediately|~instantly|~promptly} said yes. | right away é mais informal
+definitely | adverb | with no doubt | com certeza | I'll {definitely|~certainly|~absolutely} be there. | definite (adjective); opposite: maybe
+recover | verb | to get better after something bad | recuperar-se | He's still {recovering|~getting better|~healing}. | recover from; recovery
 
 ~talk House rules, version two
 Dev: "Rule one: Rafael always sings in the shower."
@@ -266,12 +266,12 @@ Don't thank me {yet}. | Não me agradeça ainda.
 The crisis is over, they say, but people are {still} paying and haven't recovered {yet}. | A crise acabou, dizem, mas as pessoas ainda estão pagando e não se recuperaram. == The crisis is over, they say, but people are still paying and {haven't recovered|they haven't recovered|still haven't recovered}.
 
 ~words
-awake | adjective | not sleeping | acordado | Are you {awake} yet? | opposite: asleep; wake up = acordar
-closed | adjective | not open | fechado | It's still {closed}. | close (verb) com som de Z; close (adjective) com som de S
-finished | adjective | done, complete | terminado, pronto | Are you {finished} yet? | I'm finished = terminei; também = estou acabado
+awake | adjective | not sleeping | acordado | Are you {awake|~up} yet? | opposite: asleep; wake up = acordar
+closed | adjective | not open | fechado | It's still {closed|~shut}. | close (verb) com som de Z; close (adjective) com som de S
+finished | adjective | done, complete | terminado, pronto | Are you {finished|~done|~through} yet? | I'm finished = terminei; também = estou acabado
 early | adverb | before the usual time | cedo | It's still too {early}. | opposite: late; early bird
 exist | verb | to be real | existir | Does that job still {exist}? | existence; não use "there exists" na conversa
-over | adverb | finished | acabado | It's not {over} yet. | game over; over (preposition) = por cima
+over | adverb | finished | acabado | It's not {over|~finished|~done} yet. | game over; over (preposition) = por cima
 
 ~talk Six in the morning
 Maya: Is the heat on yet?
@@ -383,12 +383,12 @@ She {sent him} a letter, and he {sent it back to|returned it to|gave it back to}
 The bank {offered them} a loan and then {sold it to} someone else. | O banco ofereceu um empréstimo a eles e depois o vendeu para outra pessoa. == The bank offered a loan to them and then sold it to {someone else|another person}.
 
 ~words
-gift | noun | something you give someone | presente | Who gave you this {gift}? | a present; gifted = talentoso
-wrap | verb | to cover with paper | embrulhar | She {wrapped} it in newspaper. | W mudo; unwrap = desembrulhar
-pass | verb | to give with your hand; to not fail | passar | {Pass} me the bread, please. | pass a test; pass away = falecer
+gift | noun | something you give someone | presente | Who gave you this {gift|~present}? | a present; gifted = talentoso
+wrap | verb | to cover with paper | embrulhar | She {wrapped|~covered} it in newspaper. | W mudo; unwrap = desembrulhar
+pass | verb | to give with your hand; to not fail | passar | {Pass|~Hand|~Give} me the bread, please. | pass a test; pass away = falecer
 explain | verb | to make something clear | explicar | Can you {explain} it to me? | explain something to someone; explanation
 guess | verb | to say an answer when you aren't sure | adivinhar | {Guess} who gave it to me. | guess what! = adivinha só!
-present | noun | a gift | presente | I bought a {present} for her. | present (verb) = apresentar, com tônica no fim
+present | noun | a gift | presente | I bought a {present|~gift} for her. | present (verb) = apresentar, com tônica no fim
 
 ~talk The gift exchange
 Grace: Who gave me a brick?

@@ -39,12 +39,12 @@ Have you {finished} {eating} my lunch? | Você já terminou de comer o meu almo�
 He {denied} {stealing|having stolen} the cake, with cake on his chin. | Ele negou ter roubado o bolo, com bolo no queixo.
 I {miss} {not knowing} who was calling. | Tenho saudade de não saber quem estava ligando.
 Let's {avoid} {mentioning} the wedding. | Vamos evitar mencionar o casamento. == {We're going to|We'll} avoid mentioning the wedding.
-If you {keep} {borrowing} to pay what you borrowed, you {risk} {meeting} people without a sense of humor. | Se você continua pegando emprestado para pagar o que pegou, arrisca conhecer gente sem senso de humor. == If you keep borrowing to pay {back what you borrowed|for what you borrowed|off what you borrowed}, you risk meeting people {without a|with no} sense of humor.
+If you {keep|~continue} {borrowing} to pay what you borrowed, you {risk} {meeting|~encountering} people without a sense of humor. | Se você continua pegando emprestado para pagar o que pegou, arrisca conhecer gente sem senso de humor. == If you keep borrowing to pay {back what you borrowed|for what you borrowed|off what you borrowed}, you risk meeting people {without a|with no} sense of humor.
 
 ~words
-avoid | verb | to keep away from | evitar | He's {avoiding} me. | avoid + -ing; unavoidable
-consider | verb | to think about doing something | considerar, pensar em | Have you {considered} moving? | consideration; considering = levando em conta
-risk | verb | to do something that may be dangerous | arriscar | I won't {risk} losing you. | a risk; risky; risk + -ing
+avoid | verb | to keep away from | evitar | He's {avoiding|~dodging} me. | avoid + -ing; unavoidable
+consider | verb | to think about doing something | considerar, pensar em | Have you {considered|~thought about|~contemplated} moving? | consideration; considering = levando em conta
+risk | verb | to do something that may be dangerous | arriscar | I won't {risk|~chance} losing you. | a risk; risky; risk + -ing
 mention | verb | to talk about something for a moment | mencionar | Don't {mention} it. | Don't mention it! também = de nada
 chin | noun | the part of the face below the mouth | queixo | There's soup on your {chin}. | keep your chin up = ânimo!
 sense of humor | phrase | the ability to find things funny | senso de humor | He has no {sense of humor}. | a good sense of humor
@@ -164,15 +164,15 @@ She {pretended} {not to know} me. | Ela fingiu que não me conhecia. == She pret
 He {seems|appears} {to have lost} his pants. | Ele parece ter perdido as calças. == It {looks like|seems|seems like} {he's lost|he lost} his pants. == He looks like {he's lost|he lost} his pants.
 Nobody {dared} {to ask|ask}. | Ninguém se atreveu a perguntar.
 We{'ve decided|decided} {to stay|to remain} married until the dog dies. | Decidimos continuar casados até o cachorro morrer. == We decided to {stay|remain} married until the dog died.
-The company {failed} {to mention} one small thing: it had {agreed} {to buy} itself. | A empresa deixou de mencionar uma coisinha: tinha concordado em comprar a si mesma.
+The company {failed|~neglected} {to mention} one small thing: it had {agreed} {to buy} itself. | A empresa deixou de mencionar uma coisinha: tinha concordado em comprar a si mesma.
 
 ~words
 dare | verb | to be brave enough to do something | atrever-se, ousar | How {dare} you! | I dare you = duvido que você faça
 deserve | verb | to be good (or bad) enough to receive something | merecer | You {deserve} to be happy. | well-deserved
-appear | verb | to seem; to begin to be seen | parecer; aparecer | He {appears} to be asleep. | appearance; disappear
+appear | verb | to seem; to begin to be seen | parecer; aparecer | He {appears|~seems} to be asleep. | appearance; disappear
 whisker | noun | a long hair on a cat's face | bigode de gato | The cat moved one {whisker}. | by a whisker = por um triz
-trousers | noun | long pants (British, or formal in the US) | calças | He has lost his {trousers}. | nos EUA: pants
-armchair | noun | a soft chair with places for your arms | poltrona | She fell asleep in the {armchair}. | arm + chair
+trousers | noun | long pants (British, or formal in the US) | calças | He has lost his {trousers|~pants|~slacks}. | nos EUA: pants
+armchair | noun | a soft chair with places for your arms | poltrona | She fell asleep in the {armchair|~easy chair|~chair}. | arm + chair
 
 ~talk Asleep
 Lucia: Mrs. Lindgren agreed to see us, didn't she?
@@ -290,10 +290,10 @@ They {were made to|~were forced to|~had to|~were obliged to} apologize to the go
 The bank {persuaded us to|convinced us to} refinance, and nobody {warned us to|~told us to} read page nine. | O banco nos convenceu a refinanciar, e ninguém nos avisou para ler a página nove.
 
 ~words
-encourage | verb | to give someone hope or confidence | encorajar, incentivar | They {encouraged} me to try. | courage = coragem; discourage
-force | verb | to make someone do something | forçar, obrigar | Nobody's {forcing} you. | force (noun)
-remote | adjective | far from everything | remoto, isolado | It's a {remote} road. | the remote (control) = controle remoto
-sled | noun | a thing you sit on to slide on snow | trenó | Pull her on the {sled}! | a dog sled; sledding
+encourage | verb | to give someone hope or confidence | encorajar, incentivar | They {encouraged|~urged} me to try. | courage = coragem; discourage
+force | verb | to make someone do something | forçar, obrigar | Nobody's {forcing|~making|~compelling} you. | force (noun)
+remote | adjective | far from everything | remoto, isolado | It's a {remote|~lonely} road. | the remote (control) = controle remoto
+sled | noun | a thing you sit on to slide on snow | trenó | Pull her on the {sled|~sleigh|~sledge|~toboggan}! | a dog sled; sledding
 goose | noun | a big white or gray bird | ganso | That {goose} hates me. | geese (plural); wild-goose chase = busca inútil
 refinance | verb | to replace a loan with a new one | refinanciar | We had to {refinance} the house. | finance (verb, noun)
 
@@ -411,12 +411,12 @@ She {went on} {to win} the Nobel Prize, and he {went on|~kept|~kept on|~continue
 We {regret to} inform you that the money you {remember} {investing|having invested} doesn't remember you. | Lamentamos informar que o dinheiro que o senhor lembra de ter investido não se lembra do senhor.
 
 ~words
-inform | verb | to tell someone officially | informar | We regret to {inform} you. | information; informed; informal não vem daqui
+inform | verb | to tell someone officially | informar | We regret to {inform|~tell|~notify|~advise} you. | information; informed; informal não vem daqui
 rejection | noun | when someone says no to you | rejeição | I got another {rejection} letter. | reject (verb): re-JECT
-go on | phrasal verb | to continue | continuar | Please {go on}. I'm listening. | What's going on? = o que está acontecendo?
+go on | phrasal verb | to continue | continuar | Please {go on|~continue|~keep going|~carry on|~go ahead|~proceed}. I'm listening. | What's going on? = o que está acontecendo?
 bother | verb | to take the time or trouble to do something | dar-se ao trabalho | Don't {bother} knocking. | bother someone = incomodar
 apron | noun | a piece of cloth you wear when you cook | avental | She took off her {apron}. | A-pron
-snowflake | noun | one small piece of snow | floco de neve | A {snowflake} landed on her nose. | snow + flake
+snowflake | noun | one small piece of snow | floco de neve | A {snowflake|~flake} landed on her nose. | snow + flake
 
 ~talk The sled
 Mrs. Lindgren: Did you remember to bring the blanket?
@@ -534,9 +534,9 @@ They {tried} {cutting|~to cut} costs, they {tried} {raising|~to raise} prices, a
 ~words
 gate | noun | a door in a fence | portão | The {gate} needs painting. | gate no aeroporto = portão de embarque
 hinge | noun | the metal part that lets a door move | dobradiça | The {hinge} is frozen. | it hinges on = depende de
-press | verb | to push with a finger | apertar, pressionar | Try {pressing} this. | pressure; the press = a imprensa
-grass | noun | the green plant on the ground | grama | The {grass} needs cutting. | the grass is always greener...
-photocopier | noun | a machine that copies papers | copiadora | The {photocopier} hates me. | copier, copy machine
+press | verb | to push with a finger | apertar, pressionar | Try {pressing|~pushing} this. | pressure; the press = a imprensa
+grass | noun | the green plant on the ground | grama | The {grass|~lawn} needs cutting. | the grass is always greener...
+photocopier | noun | a machine that copies papers | copiadora | The {photocopier|~copier|~copy machine} hates me. | copier, copy machine
 kick | verb | to hit with your foot | chutar | Try {kicking} it. | kick a habit = largar um vício
 
 ~talk The gate
@@ -655,11 +655,11 @@ He{'d like} {to have been} born in another century. | Ele gostaria de ter nascid
 Most people {like} {investing|to invest} until the first time they{'d like} {to have sold}. | A maioria gosta de investir até a primeira vez em que gostaria de ter vendido.
 
 ~words
-pleasure | noun | a feeling of being happy | prazer | It's a {pleasure} to meet you. | my pleasure = de nada; S com som de J
-pity | noun | something that makes you a little sad | pena | It's a {pity} you can't come. | pity someone = ter pena de
+pleasure | noun | a feeling of being happy | prazer | It's a {pleasure|~delight} to meet you. | my pleasure = de nada; S com som de J
+pity | noun | something that makes you a little sad | pena | It's a {pity|~shame} you can't come. | pity someone = ter pena de
 rubber band | noun | a small elastic ring | elástico | Put a {rubber band} around them. | rubber = borracha
-stack | noun | things one on top of another | pilha | There's a {stack} of papers. | stack (verb) = empilhar
-fussy | adjective | difficult to please | exigente, cheio de manias | He's {fussy} about his pens. | a fuss = frescura, alvoroço
+stack | noun | things one on top of another | pilha | There's a {stack|~pile|~heap|~mountain} of papers. | stack (verb) = empilhar
+fussy | adjective | difficult to please | exigente, cheio de manias | He's {fussy|~picky|~particular|~choosy} about his pens. | a fuss = frescura, alvoroço
 hum | verb | to sing with your mouth closed | cantarolar | She likes to {hum}. | humming; a bee hums
 
 ~talk Counting
@@ -778,12 +778,12 @@ She {prefers} old maps {to|~over} new cities. | Ela prefere mapas antigos a cida
 Some investors {would rather} lose money with everybody {than} make it alone. | Alguns investidores preferem perder dinheiro com todo mundo a ganhar sozinhos. == Some investors would rather lose money with everybody than {win|make money|earn money} alone. == Some investors prefer losing money with everybody to {making it|making money|winning} alone.
 
 ~words
-rather | adverb | more happily, preferably; quite | de preferência; um tanto | I'd {rather} not go. | rather cold = um tanto frio
-preference | noun | something you like better | preferência | Do you have a {preference}? | prefer (verb): pre-FER; PREF-erence
-helicopter | noun | an aircraft that can go straight up | helicóptero | The {helicopter} can't land. | HEL-i-copter
-land | verb | to come down to the ground | pousar | We can't {land} in this wind. | landing; opposite: take off
-starve | verb | to be very hungry; to die of hunger | passar fome | I'd rather {starve}. | I'm starving! = morrendo de fome
-elegant | adjective | beautiful in a simple way | elegante | She'd rather be warm than {elegant}. | elegance
+rather | adverb | more happily, preferably; quite | de preferência; um tanto | I'd {rather|~sooner} not go. | rather cold = um tanto frio
+preference | noun | something you like better | preferência | Do you have a {preference|~favorite}? | prefer (verb): pre-FER; PREF-erence
+helicopter | noun | an aircraft that can go straight up | helicóptero | The {helicopter|~chopper} can't land. | HEL-i-copter
+land | verb | to come down to the ground | pousar | We can't {land|~touch down} in this wind. | landing; opposite: take off
+starve | verb | to be very hungry; to die of hunger | passar fome | I'd rather {starve|~go hungry}. | I'm starving! = morrendo de fome
+elegant | adjective | beautiful in a simple way | elegante | She'd rather be warm than {elegant|~stylish|~chic}. | elegance
 
 ~talk Margaret waits
 Margaret: Would you prefer to do this now, Miss Olson, or at midnight?
@@ -900,12 +900,12 @@ She's good {at} {listening} {without} {looking|seeming|appearing} bored. | Ela �
 Banks make money {by} {borrowing} short and {lending} long, and lose it {by} {forgetting} that. | Bancos ganham dinheiro tomando emprestado a curto prazo e emprestando a longo, e perdem quando se esquecem disso. == Banks make money {by borrowing|borrowing} {short|short-term} and lending {long|long-term}, and {lose it|they lose it} when they forget that.
 
 ~words
-electricity | noun | power for lights and machines | eletricidade, luz | The {electricity} is out. | nos EUA também: the power is out
+electricity | noun | power for lights and machines | eletricidade, luz | The {electricity|~power} is out. | nos EUA também: the power is out
 look forward to | phrasal verb | to be happy about something in the future | aguardar com alegria | We {look forward to} seeing you. | + -ing ou coisa
-despite | preposition | in spite of | apesar de | {Despite} being tired, he smiled. | nunca despite of
-lantern | noun | a lamp you can carry | lampião, lanterna | Light the {lantern}. | flashlight = lanterna elétrica
+despite | preposition | in spite of | apesar de | {Despite|~In spite of} being tired, he smiled. | nunca despite of
+lantern | noun | a lamp you can carry | lampião, lanterna | Light the {lantern|~lamp}. | flashlight = lanterna elétrica
 dessert | noun | something sweet after a meal | sobremesa | How about {dessert}? | de-SSERT; desert = deserto: DE-sert
-thief | noun | a person who steals | ladrão | The {thief} got away. | thieves (plural); theft = furto
+thief | noun | a person who steals | ladrão | The {thief|~robber|~burglar} got away. | thieves (plural); theft = furto
 
 ~talk Lights
 Maya: How are we going to finish without seeing anything?
@@ -1017,12 +1017,12 @@ It took me years {to get used to} my own name. | Levei anos para me acostumar co
 Markets {got used to|have gotten used to} cheap money, and nobody {is used to} {paying} for it anymore. | Os mercados se acostumaram com dinheiro barato, e ninguém está mais acostumado a pagar por ele.
 
 ~words
-get used to | phrase | to begin to feel that something is normal | acostumar-se com | I can't {get used to} this bed. | get used to + -ing
-strangely | adverb | in a way that isn't normal | estranhamente | It's {strangely} quiet. | strange, stranger
+get used to | phrase | to begin to feel that something is normal | acostumar-se com | I can't {get used to|~get accustomed to|~adjust to|~adapt to} this bed. | get used to + -ing
+strangely | adverb | in a way that isn't normal | estranhamente | It's {strangely|~oddly|~weirdly|~unusually} quiet. | strange, stranger
 applause | noun | the noise of clapping hands | aplauso | She isn't used to {applause}. | applaud (verb); a round of applause
-silent | adjective | without any sound | silencioso | The room went {silent}. | silence; silently
+silent | adjective | without any sound | silencioso | The room went {silent|~quiet|~still}. | silence; silently
 throat | noun | the front part of the neck, inside it | garganta | He cleared his {throat}. | a lump in my throat = nó na garganta
-adapt | verb | to change for a new situation | adaptar-se | You have to {adapt}. | adaptation; adapter
+adapt | verb | to change for a new situation | adaptar-se | You have to {adapt|~adjust|~change}. | adaptation; adapter
 
 ~talk Mrs. Lindgren comes in
 Eleanor: Well, look who's here. Ingrid.
@@ -1138,10 +1138,10 @@ They {were accused of} {hiding} losses, and they {blamed} the software {for} {fi
 
 ~words
 accuse | verb | to say that someone did something wrong | acusar | They {accused} him of cheating. | accuse of; accusation
-prevent | verb | to stop something from happening | impedir, evitar | We couldn't {prevent} it. | prevent from + -ing; prevention
+prevent | verb | to stop something from happening | impedir, evitar | We couldn't {prevent|~stop|~avoid} it. | prevent from + -ing; prevention
 congratulate | verb | to say you're happy about someone's success | parabenizar | I'd like to {congratulate} you. | congratulations on (não "for")
-forgive | verb | to stop being angry with someone | perdoar | Can you ever {forgive} me? | forgive, forgave, forgiven; forgiveness
-approve of | phrasal verb | to think something is good | aprovar, ver com bons olhos | She doesn't {approve of} my hat. | disapprove of
+forgive | verb | to stop being angry with someone | perdoar | Can you ever {forgive|~pardon} me? | forgive, forgave, forgiven; forgiveness
+approve of | phrasal verb | to think something is good | aprovar, ver com bons olhos | She doesn't {approve of|~like} my hat. | disapprove of
 loss | noun | money you no longer have; when you lose something | prejuízo; perda | They had a big {loss}. | profit and loss; lose (verb), loose (adjective)
 
 ~talk Apologies
@@ -1255,17 +1255,17 @@ Americans prefer "have trouble" and "have a hard time." "It's no good complainin
 It{'s no use|'s no good} hiding. I can see your feet. | Não adianta se esconder. Estou vendo seus pés. == {There's no point in|There's no point|There's no use} hiding. I can see your feet. == It's {pointless|useless} to hide. I can see your feet.
 {Is it worth} {losing} a friend over a parking space? | Vale a pena perder um amigo por uma vaga de estacionamento? == Is it {worth losing|worth it to lose} a friend {over|for|because of} a {parking space|parking spot}?
 I {spent} my youth {waiting} for my hair to grow, and my old age {watching} it go. | Passei a juventude esperando o cabelo crescer, e a velhice vendo ele ir embora.
-There{'s no point in|'s no point|'s no use|'s no sense in} {having} a car if you can't find it. | Não adianta ter carro se você não consegue achá-lo. == {It's no use|It's no good|It's useless|It's pointless} having a car if you can't find it.
+There{'s no point in|'s no point|'s no use|'s no sense in} {having|~owning} a car if you can't find it. | Não adianta ter carro se você não consegue achá-lo. == {It's no use|It's no good|It's useless|It's pointless} having a car if you can't find it.
 We{'re having trouble|'re having difficulty|'re having a hard time} {believing} you. | Estamos tendo dificuldade em acreditar em você.
 Before asking if a stock {is worth} {buying}, ask who{'s busy} {selling} it. | Antes de perguntar se vale a pena comprar uma ação, pergunte quem está ocupado vendendo. == Before {asking|you ask} {if|whether} {a stock is worth buying|it's worth buying a stock}, ask who's busy selling it. == Before {asking|you ask} {if|whether} {a stock is worth buying|it's worth buying a stock}, ask who's busy selling.
 
 ~words
-worthwhile | adjective | good enough for the time or effort | que vale a pena | It was a {worthwhile} trip. | worth, worthless = sem valor
+worthwhile | adjective | good enough for the time or effort | que vale a pena | It was a {worthwhile|~rewarding|~valuable} trip. | worth, worthless = sem valor
 waste | verb | to use badly or too much | desperdiçar | Don't {waste} your breath. | a waste of time = perda de tempo
 youth | noun | the time when you're young | juventude | He spent his {youth} at sea. | a youth = um jovem
-difficulty | noun | a problem in doing something | dificuldade | I had some {difficulty} parking. | difficult; with difficulty
-parking space | noun | a place where you can leave a car | vaga | I can't find a {parking space}. | parking lot = estacionamento
-panic | noun | sudden strong fear | pânico | There's no point in {panic}. | panic, panicking, panicked (verb)
+difficulty | noun | a problem in doing something | dificuldade | I had some {difficulty|~trouble|~problems} parking. | difficult; with difficulty
+parking space | noun | a place where you can leave a car | vaga | I can't find a {parking space|~parking spot|~parking place|~space|~spot|~place to park}. | parking lot = estacionamento
+panic | noun | sudden strong fear | pânico | There's no point in {panic|~panicking}. | panic, panicking, panicked (verb)
 
 ~talk Six hundred
 Dev: Six hundred short. It's no use. There's no point in counting again.
@@ -1383,12 +1383,12 @@ He bought a bigger table {for} people he hadn't met yet. | Ele comprou uma mesa 
 Companies borrow {to grow}, {to survive}, or {so that|so} the next manager {will|can} have something {to explain}. | Empresas tomam empréstimos para crescer, para sobreviver ou para que o próximo gerente tenha algo a explicar. == Companies {borrow|borrow money|take out loans} to grow, to survive, or {so that|so} the next manager {will have|has} something to explain.
 
 ~words
-purpose | noun | the reason for doing something | propósito, finalidade | What's the {purpose} of your visit? | on purpose = de propósito
-snowplow | noun | a truck that clears snow from roads | limpa-neve | The {snowplow} is here! | plow rima com now
+purpose | noun | the reason for doing something | propósito, finalidade | What's the {purpose|~aim|~goal|~object} of your visit? | on purpose = de propósito
+snowplow | noun | a truck that clears snow from roads | limpa-neve | The {snowplow|~plow} is here! | plow rima com now
 crane | noun | a tall machine that lifts things | guindaste | What's the {crane} for? | também uma ave, o grou
 siren | noun | a loud sound on an ambulance or police car | sirene | Turn off the {siren}. | também = sereia
 truckload | noun | as much as a truck can carry | carga de caminhão | A {truckload} of people arrived. | truck + load
-gather | verb | to come together; to collect | reunir(-se) | People are {gathering} outside. | a gathering = reunião
+gather | verb | to come together; to collect | reunir(-se) | People are {gathering|~assembling|~getting together|~meeting} outside. | a gathering = reunião
 
 ~talk What's it for?
 Maya: Grace! What's the snowplow for?
@@ -1499,19 +1499,19 @@ Same in both. Americans say "Nice to meet you" on meeting, and "Nice meeting you
 
 ~say
 You{'re impossible} {to surprise}. | Você é impossível de surpreender. == It's impossible to surprise you.
-It{'s stupid|'s silly|'s foolish|'s dumb} {of} me {to ask}, but are you alive? | É bobagem minha perguntar, mas você está vivo?
+It{'s stupid|'s silly|'s foolish|'s dumb} {of|~for} me {to ask}, but are you alive? | É bobagem minha perguntar, mas você está vivo?
 I{'m sorry to} {interrupt}, but the kitchen is on fire. | Desculpe interromper, mas a cozinha está pegando fogo. == {I'm sorry|Sorry} {to interrupt|for interrupting}, but the kitchen is on fire.
 He{'s always the last to} {know} and {the first to} {tell}. | Ele é sempre o último a saber e o primeiro a contar. == He's always the last {one|person} to know and the first {one|person} to tell.
 That{'s a hard thing|'s a difficult thing} {to say}, and it was brave {of} you {to say} it. | É uma coisa difícil de dizer, e foi corajoso da sua parte dizer. == {That's|It's} {a hard thing|a difficult thing|hard|difficult} to say, and it was {brave|courageous} of you to say {it|that|so}. == {It's|That's} a {hard|tough|difficult} thing to say, and it was {brave|courageous} of you to say {it|that|so}.
 Risk is {easy to} sell, {hard to|difficult to} price and {the last thing to} appear in the photo. | O risco é fácil de vender, difícil de precificar e a última coisa a aparecer na foto.
 
 ~words
-please | verb | to make someone happy | agradar | She's hard to {please}. | pleased, pleasant, pleasure
-careless | adjective | not thinking about what you're doing | descuidado | It was {careless} of me. | careful (oposto); carelessness
-silly | adjective | not serious or not sensible | bobo | Don't be {silly}. | mais leve que stupid
-delighted | adjective | very happy | encantado, muito feliz | I'd be {delighted} to come. | delight; delightful = encantador
-awkward | adjective | uncomfortable, embarrassing | constrangedor, desajeitado | There was an {awkward} silence. | AWK-ward
-hallway | noun | a long narrow space between rooms | corredor | The {hallway} is full of people. | hall também = salão
+please | verb | to make someone happy | agradar | She's hard to {please|~satisfy|~make happy}. | pleased, pleasant, pleasure
+careless | adjective | not thinking about what you're doing | descuidado | It was {careless|~thoughtless|~reckless} of me. | careful (oposto); carelessness
+silly | adjective | not serious or not sensible | bobo | Don't be {silly|~ridiculous|~foolish|~stupid}. | mais leve que stupid
+delighted | adjective | very happy | encantado, muito feliz | I'd be {delighted|~happy|~glad|~thrilled|~pleased} to come. | delight; delightful = encantador
+awkward | adjective | uncomfortable, embarrassing | constrangedor, desajeitado | There was an {awkward|~uncomfortable|~embarrassing|~uneasy} silence. | AWK-ward
+hallway | noun | a long narrow space between rooms | corredor | The {hallway|~hall|~corridor|~passage} is full of people. | hall também = salão
 
 ~talk One hour
 Bowler: Nice of you to invite us, ma'am.
@@ -1632,11 +1632,11 @@ She's not {afraid to fall|afraid of falling|scared of falling}. She's {afraid of
 A good banker is {afraid of|scared of} {losing} your money and not {afraid to|scared to} {tell} you. | Um bom banqueiro tem medo de perder o seu dinheiro e não tem medo de lhe dizer isso. == A good banker is {afraid|scared} of losing your money and {isn't|he's not} {afraid|scared} {to tell you|to tell you that|to tell you so|of telling you|of telling you that}.
 
 ~words
-scared | adjective | afraid | com medo, assustado | I'm {scared} of heights. | scare (verb), scary
-upset | verb | to make someone sad or worried | chatear, magoar | I didn't want to {upset} you. | verbo e adjetivo: up-SET; o substantivo, an upset, é UP-set
+scared | adjective | afraid | com medo, assustado | I'm {scared|~afraid|~frightened|~terrified} of heights. | scare (verb), scary
+upset | verb | to make someone sad or worried | chatear, magoar | I didn't want to {upset|~hurt|~worry|~offend} you. | verbo e adjetivo: up-SET; o substantivo, an upset, é UP-set
 mood | noun | the way you feel at a particular time | humor, estado de espírito | He's in a good {mood}. | moody = temperamental; in the mood for
-heights | noun | high places | alturas | She's afraid of {heights}. | height rima com bite
-nerve | noun | courage; rudeness | coragem; cara de pau | You've got some {nerve}! | nerves of steel; nervous
+heights | noun | high places | alturas | She's afraid of {heights|~high places}. | height rima com bite
+nerve | noun | courage; rudeness | coragem; cara de pau | You've got some {nerve|~cheek|~gall}! | nerves of steel; nervous
 fuse | noun | a small part that stops electricity when there's danger | fusível | Somebody has to change the {fuse}. | a short fuse = pavio curto
 
 ~talk The key
@@ -1750,15 +1750,15 @@ I {heard} you {come|coming} in at four. | Ouvi você entrar às quatro. == I hea
 We {watched} the cat {think|thinking} about it. | Ficamos vendo o gato pensar no assunto. == We {kept watching|sat watching} the cat {think|thinking} about it.
 I {can smell|smell} something {burning}, and it isn't my fault. | Estou sentindo cheiro de queimado, e a culpa não é minha. == Something smells {burned|burnt}, and it isn't my fault. == It smells like something's burning, and it isn't my fault.
 They {caught} him {writing} poems at work. | Pegaram ele escrevendo poemas no trabalho. == They caught him writing {poems|poetry} at work. == He {was|got} caught writing {poems|poetry} at work. == They caught him at work writing {poems|poetry}.
-In 2008 people {saw} the numbers {falling|fall}, {heard} the experts {talking|talk}, and {felt} the floor {disappear|disappearing}. | Em 2008 as pessoas viram os números caindo, ouviram os especialistas falando e sentiram o chão sumir.
+In 2008 people {saw|~watched} the numbers {falling|fall}, {heard} the experts {talking|talk}, and {felt} the floor {disappear|disappearing}. | Em 2008 as pessoas viram os números caindo, ouviram os especialistas falando e sentiram o chão sumir.
 
 ~words
 tower | noun | a tall narrow building or structure | torre | He's climbing the {tower}. | rima com flower
-glow | verb | to give a soft light | brilhar suavemente | The snow was {glowing}. | glow in the dark
-flicker | verb | to go on and off quickly (light) | tremular, piscar | The lights {flickered}. | a flicker of hope
-hold your breath | idiom | to stop breathing for a moment | prender a respiração | Everyone {held their breath}. | don't hold your breath = espere sentado
-cheer | verb | to shout with happiness | vibrar, torcer | I heard them {cheering}. | cheer up! = anime-se; cheers = saúde!
-gasp | verb | to breathe in suddenly because of surprise | arfar de susto, soltar um "ah!" | I heard her {gasp}. | a gasp; engolir em seco = gulp
+glow | verb | to give a soft light | brilhar suavemente | The snow was {glowing|~shining|~gleaming}. | glow in the dark
+flicker | verb | to go on and off quickly (light) | tremular, piscar | The lights {flickered|~blinked}. | a flicker of hope
+hold your breath | idiom | to stop breathing for a moment | prender a respiração | Everyone {held their breath|~stopped breathing}. | don't hold your breath = espere sentado
+cheer | verb | to shout with happiness | vibrar, torcer | I heard them {cheering|~cheer|~shouting}. | cheer up! = anime-se; cheers = saúde!
+gasp | verb | to breathe in suddenly because of surprise | arfar de susto, soltar um "ah!" | I heard her {gasp|~gasping}. | a gasp; engolir em seco = gulp
 
 ~talk Looking up
 Lucia: I can see him moving. He's near the top.
@@ -1868,16 +1868,16 @@ She left {laughing}. | Ela saiu rindo. == She {went out|walked out|came out} lau
 {Not having} a plan, they had a sandwich. | Não tendo um plano, comeram um sanduíche. == Not having a plan, they ate a sandwich. == Having no plan, they {ate|had} a sandwich.
 I spent the wedding {hiding} from my aunt. | Passei o casamento me escondendo da minha tia.
 {Having said} goodbye twice, he couldn't very well stay. | Tendo se despedido duas vezes, ele não podia mais ficar. == Having said goodbye twice, he {couldn't stay anymore|couldn't stay any longer|could no longer stay}.
-{Being} the only one awake, I was elected. | Sendo o único acordado, fui eleito. == Being the only person awake, I was elected.
+{Being|~As} the only one awake, I was elected. | Sendo o único acordado, fui eleito. == Being the only person awake, I was elected.
 {Having bought} at the top and {sold} at the bottom, he became a professor of finance. | Tendo comprado no topo e vendido no fundo, ele se tornou professor de finanças. == Having bought at the top and sold at the bottom, he became a finance professor.
 
 ~words
-coin | noun | a round piece of metal money | moeda | It's a jar full of {coins}. | flip a coin = cara ou coroa
-elect | verb | to choose by voting | eleger | She was {elected} mayor. | election
-hug | verb | to put your arms around someone | abraçar | He {hugged} everybody. | give someone a hug
-stand still | phrase | not to move | ficar parado | {Stand still}! | still = parado; ainda
-penny | noun | one cent | centavo | Count every {penny}. | pennies; worth every penny
-whisper | noun | a very quiet voice | sussurro | "One more," she said in a {whisper}. | whisper (verb)
+coin | noun | a round piece of metal money | moeda | It's a jar full of {coins|~change}. | flip a coin = cara ou coroa
+elect | verb | to choose by voting | eleger | She was {elected|~chosen|~voted} mayor. | election
+hug | verb | to put your arms around someone | abraçar | He {hugged|~embraced} everybody. | give someone a hug
+stand still | phrase | not to move | ficar parado | {Stand still|~Freeze|~Don't move|~Stay still}! | still = parado; ainda
+penny | noun | one cent | centavo | Count every {penny|~cent}. | pennies; worth every penny
+whisper | noun | a very quiet voice | sussurro | "One more," she said in a {whisper|~low voice}. | whisper (verb)
 
 ~talk Midnight
 Dev: Having counted three times, I can say it. Nineteen thousand, nine hundred and ninety-nine.

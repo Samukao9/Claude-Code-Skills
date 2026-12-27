@@ -160,7 +160,7 @@ Put {your} phone in {your} pocket and look at {my} face. | Coloque o celular no 
 Every country protects {its} farmers and loves {its} consumers a little less. | Todo país protege seus agricultores e ama um pouco menos seus consumidores.
 
 ~words
-owner | noun | the person who has something | dono | The dog and its {owner} look the same. | own (verb) = possuir; my own
+owner | noun | the person who has something | dono | The dog and its {owner|~master} look the same. | own (verb) = possuir; my own
 teeth | noun | the white things in your mouth | dentes | Brush your {teeth}. | singular: tooth; false teeth = dentadura
 pocket | noun | a small bag inside your clothes | bolso | My keys are in my {pocket}. | pocket money = um dinheirinho para gastar; a mesada, nos EUA, é allowance
 ring | noun | a circle you wear on your finger | anel, aliança | She lost her {ring} in the snow. | engagement ring; ring (verb) = tocar
@@ -278,11 +278,11 @@ When profits are {theirs} and losses are {ours}, something is wrong with the rul
 
 ~words
 box | noun | a container with straight sides | caixa | Whose {box} is this? | plural: boxes
-label | noun | a small paper that says what something is | etiqueta | Put a {label} on yours. | label (verb); LAY-bul
-fridge | noun | a cold box for food | geladeira | Everything in the {fridge} is mine. | short for refrigerator
+label | noun | a small paper that says what something is | etiqueta | Put a {label|~tag|~sticker} on yours. | label (verb); LAY-bul
+fridge | noun | a cold box for food | geladeira | Everything in the {fridge|~refrigerator} is mine. | short for refrigerator
 leftovers | noun | food that you didn't finish | sobras | Whose {leftovers} are these? | sempre no plural
-admit | verb | to say that something bad is true | admitir | I {admit} it, it's mine. | admit doing something
-except | preposition | but not | exceto, menos | They're all ours {except} this one. | except for
+admit | verb | to say that something bad is true | admitir | I {admit|~confess} it, it's mine. | admit doing something
+except | preposition | but not | exceto, menos | They're all ours {except|~except for|~but|~apart from} this one. | except for
 
 ~talk Eleven boxes
 Dev: Whose is this? It's moving.
@@ -398,9 +398,9 @@ I'll show you {mine} if you show me {yours}. | Eu te mostro o meu se você me mo
 sister | noun | a girl or woman with the same parents as you | irmã | Her {sister} looks like her. | sister-in-law = cunhada
 twins | noun | two babies born together | gêmeos | They have {twins}, and I can't tell them apart. | a twin; identical twins
 address | noun | the number and street where you live | endereço | They gave us their {address}. | DD no meio; email address
-jealous | adjective | angry because someone has what you want | com ciúme, com inveja | He's {jealous} of her. | jealous of; jealousy (noun)
+jealous | adjective | angry because someone has what you want | com ciúme, com inveja | He's {jealous|~envious} of her. | jealous of; jealousy (noun)
 share | verb | to use or have something together | dividir, compartilhar | We {share} our food with them. | share something with someone
-exchange | verb | to give something and get something | trocar | They {exchanged} their numbers. | an exchange student = intercambista
+exchange | verb | to give something and get something | trocar | They {exchanged|~swapped|~traded} their numbers. | an exchange student = intercambista
 
 ~talk Who is she?
 Lucia: So she called her and said he was hers.
@@ -516,8 +516,8 @@ mirror | noun | a glass where you can see yourself | espelho | He looked at hims
 blame | verb | to say someone did something bad | culpar | Don't {blame} yourself. | blame someone for; It's not my fault
 burn | verb | to hurt or damage with fire or heat | queimar | I {burned} myself on the stove. | burn, burned ou burnt
 introduce | verb | to tell people someone's name | apresentar | Let me {introduce} myself. | introduce someone to someone
-hug | verb | to put your arms around someone | abraçar | They {hugged} each other. | a hug
-by yourself | phrase | alone, without help | sozinho | Did you come here {by yourself}? | on your own quer dizer o mesmo
+hug | verb | to put your arms around someone | abraçar | They {hugged|~embraced} each other. | a hug
+by yourself | phrase | alone, without help | sozinho | Did you come here {by yourself|~alone|~on your own|~all by yourself}? | on your own quer dizer o mesmo
 
 ~talk How to fall
 Tyler: Rule one: don't look at yourself. Look at the snow.
@@ -632,9 +632,9 @@ We're all at {Dev's}. Come over! | Estamos todos na casa do Dev. Venha! == We're
 grandparents | noun | your mother's or father's parents | avós | My {grandparents'} house smells of soup. | grandma, grandpa; grandson, granddaughter
 nephew | noun | your brother's or sister's son | sobrinho | My sister's son is my {nephew}. | niece = sobrinha
 end | noun | the last part of something | fim | We live at the {end} of the street. | at the end of; in the end = no fim das contas
-top | noun | the highest part | topo, parte de cima | The view from the {top} of the hill is great. | bottom = parte de baixo
+top | noun | the highest part | topo, parte de cima | The view from the {top|~peak|~summit} of the hill is great. | bottom = parte de baixo
 roof | noun | the top cover of a house | telhado | There's snow on the neighbor's {roof}. | plural: roofs; ceiling = teto por dentro
-middle | noun | the center | meio | It's in the {middle} of the lake. | in the middle of nowhere = no fim do mundo
+middle | noun | the center | meio | It's in the {middle|~center} of the lake. | in the middle of nowhere = no fim do mundo
 
 ~talk Whose ring?
 Rafael: Somebody's phone is ringing.

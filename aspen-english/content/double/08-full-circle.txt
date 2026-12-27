@@ -44,12 +44,12 @@ I {should've} known that he'd bring the tuba. | Eu devia ter imaginado que ele t
 I {dunno|~don't know} what it's worth, but I {betcha|~bet you|~bet} he'll sell. | Não sei quanto vale, mas aposto que ele vende. == I don't know what it's worth, but I bet you he'll sell. == I don't know {what it's worth|how much it's worth}, but {I bet|I bet you|I'll bet} {he'll sell|he'll sell it|he sells|he sells it}.
 
 ~words
-slur | verb | to run your words together, so that they aren't clear | falar embolado, engolir as sílabas | He {slurred} his words. | cuidado com o substantivo: a slur = um insulto preconceituoso
-garbled | adjective | so mixed up that nobody can understand it | truncado, ininteligível | The message was {garbled}. | a garbled message, announcement
+slur | verb | to run your words together, so that they aren't clear | falar embolado, engolir as sílabas | He {slurred|~mumbled} his words. | cuidado com o substantivo: a slur = um insulto preconceituoso
+garbled | adjective | so mixed up that nobody can understand it | truncado, ininteligível | The message was {garbled|~scrambled|~jumbled}. | a garbled message, announcement
 blurt | verb | to say something suddenly, before you've thought | deixar escapar, soltar | She {blurted} it out. | blurt out a secret
-decipher | verb | to find out what something says, when it's hard to read or to hear | decifrar | I can't {decipher} your handwriting. | tônica no meio: de-CI-pher
+decipher | verb | to find out what something says, when it's hard to read or to hear | decifrar | I can't {decipher|~read|~make out|~understand} your handwriting. | tônica no meio: de-CI-pher
 drawl | noun | a slow way of speaking, with long vowels | fala arrastada | He has a slow {drawl}. | a Southern drawl
-clipped | adjective | short, quick and a little cold | seco, cortado | Her answer was {clipped}. | in clipped tones
+clipped | adjective | short, quick and a little cold | seco, cortado | Her answer was {clipped|~curt|~short|~terse|~brusque}. | in clipped tones
 
 ~talk This is your driver
 Driver: Mornin', folks. Gonna be kinda bumpy. Lemme know if you gotta stop.
@@ -168,12 +168,12 @@ They said goodbye at nine, {and by eleven|~and at eleven} they'd reached the car
 Your offer's certainly {different}, they told the banker, and gave him a cookie for the road. | A sua proposta é, sem dúvida, diferente, disseram ao banqueiro, e lhe deram um biscoito para a viagem. == Your {offer|proposal} is {certainly|definitely|undoubtedly|without a doubt} different, they told the banker, and gave him a cookie for the {road|trip|journey}.
 
 ~words
-potluck | noun | a meal to which everybody brings a dish | refeição em que cada um leva um prato | We're having a {potluck}. | a potluck supper
-casserole | noun | food baked slowly in a deep dish, or the dish itself | prato de forno; travessa funda | She brought a tuna {casserole}. | falso amigo: caçarola = saucepan
-hotdish | noun | in Minnesota and western Wisconsin, a casserole that's a whole meal, often with potatoes on top | prato único de forno | He had three plates of {hotdish}. | tater tots = bolinhos de batata ralada
-neighborly | adjective | friendly and helpful, as a good neighbor is | prestativo, de bom vizinho | That's very {neighborly} of you. | de neighbor
-bashful | adjective | shy, and easily embarrassed | tímido, encabulado | Don't be {bashful}. | mais carinhoso que shy
-stoic | adjective | not showing pain or feelings, and not complaining | estoico, impassível | Grandpa stayed {stoic}. | stoic about something
+potluck | noun | a meal to which everybody brings a dish | refeição em que cada um leva um prato | We're having a {potluck|~potluck dinner|~potluck supper}. | a potluck supper
+casserole | noun | food baked slowly in a deep dish, or the dish itself | prato de forno; travessa funda | She brought a tuna {casserole|~hotdish|~bake}. | falso amigo: caçarola = saucepan
+hotdish | noun | in Minnesota and western Wisconsin, a casserole that's a whole meal, often with potatoes on top | prato único de forno | He had three plates of {hotdish|~casserole}. | tater tots = bolinhos de batata ralada
+neighborly | adjective | friendly and helpful, as a good neighbor is | prestativo, de bom vizinho | That's very {neighborly|~kind|~nice|~friendly} of you. | de neighbor
+bashful | adjective | shy, and easily embarrassed | tímido, encabulado | Don't be {bashful|~shy|~timid}. | mais carinhoso que shy
+stoic | adjective | not showing pain or feelings, and not complaining | estoico, impassível | Grandpa stayed {stoic|~calm|~strong}. | stoic about something
 
 ~talk H.C., 2
 Tyler: Ope, sorry, just gonna scooch past you. This one's hot.
@@ -292,12 +292,12 @@ I'm {so} bad at golf {that} the trees duck. | Sou tão ruim no golfe que as árv
 My broker and I share everything: {I lose the money, and he loses my number}. | Meu corretor e eu dividimos tudo: eu perco o dinheiro, e ele perde o meu número. == My {broker|stockbroker} and I {share|split} everything: I lose the money, and he loses my {number|phone number}.
 
 ~words
-punch line | noun | the last words of a joke, the ones that make it funny | o desfecho da piada | I always forget the {punch line}. | também: punchline
+punch line | noun | the last words of a joke, the ones that make it funny | o desfecho da piada | I always forget the {punch line|~ending}. | também: punchline
 wry | adjective | funny and a little sad at the same time, and very dry | irônico, de humor seco | She gave a {wry} smile. | o w é mudo: soa como rye
-pun | noun | a joke that uses two meanings, or two sounds, of one word | trocadilho | Forgive the {pun}. | no pun intended = sem trocadilho
+pun | noun | a joke that uses two meanings, or two sounds, of one word | trocadilho | Forgive the {pun|~play on words|~wordplay}. | no pun intended = sem trocadilho
 self-deprecating | adjective | laughing at your own faults | autodepreciativo | His humor is {self-deprecating}. | self-deprecation
-quip | noun | a quick, clever, funny remark | tirada, gracejo | He answered with a {quip}. | também verbo: quip
-roast | verb | to cook in an oven; to make fun of somebody in public, with love | assar; zoar em público, com carinho | They {roasted} their boss. | substantivo: a roast
+quip | noun | a quick, clever, funny remark | tirada, gracejo | He answered with a {quip|~joke|~wisecrack}. | também verbo: quip
+roast | verb | to cook in an oven; to make fun of somebody in public, with love | assar; zoar em público, com carinho | They {roasted|~made fun of|~teased} their boss. | substantivo: a roast
 
 ~talk The roast of Gus
 Harriet: Thirty-three years a night guard. In all that time nothing was stolen, nothing was broken, and nothing was left in the refrigerator.
@@ -414,9 +414,9 @@ A share in the hill pays no {dividend}, {unless} you count the soup. | Uma cota 
 
 ~words
 fluent | adjective | able to speak a language easily, without stopping to look for every word | fluente | She's {fluent} in three languages. | fluent in; fluency
-mother tongue | noun | the first language that you learned as a child | língua materna | Portuguese is my {mother tongue}. | também: first language, native language
-hone | verb | to make a skill sharper by practicing it | aprimorar | He's {honed} his English on wet boots. | ao pé da letra: afiar uma lâmina
-poignant | adjective | sad and beautiful, in a way that touches you | comovente, pungente | It was a {poignant} moment. | o g é mudo
+mother tongue | noun | the first language that you learned as a child | língua materna | Portuguese is my {mother tongue|~first language|~native language}. | também: first language, native language
+hone | verb | to make a skill sharper by practicing it | aprimorar | He's {honed|~sharpened|~improved|~polished|~perfected} his English on wet boots. | ao pé da letra: afiar uma lâmina
+poignant | adjective | sad and beautiful, in a way that touches you | comovente, pungente | It was a {poignant|~touching|~moving} moment. | o g é mudo
 full circle | adverb | back to where it all began, after many changes | de volta ao ponto de partida | We've come {full circle}. | come full circle
 inkling | noun | a small idea that something's true, before anybody's told you | leve ideia, pressentimento | I didn't have an {inkling}. | not have an inkling = não fazer a menor ideia
 

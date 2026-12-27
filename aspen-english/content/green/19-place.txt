@@ -40,10 +40,10 @@ The money isn't {in} the vault. It's a number {on} a screen. | O dinheiro não e
 
 ~words
 ceiling | noun | the top surface inside a room | teto | There's a hole in the {ceiling}. | C com som de S; roof é por fora
-floor | noun | the surface you walk on; a level of a building | chão; andar | We're on the second {floor}. | nos EUA, first floor = térreo
+floor | noun | the surface you walk on; a level of a building | chão; andar | We're on the second {floor|~story|~level}. | nos EUA, first floor = térreo
 bridge | noun | a road over a river | ponte | Meet me at the {bridge}. | burn your bridges = fechar portas para sempre
 screen | noun | the flat part of a phone or TV | tela | There's water on the {screen}. | também touch screen; no pé da tela = at the bottom of the screen
-rescue | verb | to save someone from danger | resgatar | They {rescued} him at night. | a rescue; rescue team
+rescue | verb | to save someone from danger | resgatar | They {rescued|~saved} him at night. | a rescue; rescue team
 branch | noun | part of a tree; an office of a company | galho; filial | There's an owl on that {branch}. | bank branch = agência bancária
 
 ~talk Where exactly?
@@ -156,12 +156,12 @@ He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-di
 He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV. == He was at a conference in Miami when the news {came out|aired|came on} on TV. == He was at a conference in Miami when the news came on TV. == He was in Miami at a conference when the news broke on TV.
 
 ~words
-ship | noun | a big boat | navio | We were on a {ship} for a month. | não confundir com sheep nem com chip
-concert | noun | a music show | concerto, show | I'm at a {concert}. I can't hear you! | falso amigo: conserto = repair
-newspaper | noun | paper with the news | jornal | It was in the {newspaper}. | the paper; "journal" é revista científica ou diário
-on the way | phrase | traveling to a place | a caminho | I'm {on the way}! | on my way; in the way = atrapalhando
-reception | noun | where guests arrive; a formal party | recepção | Leave it at {reception}. | wedding reception; receptionist
-conference | noun | a big meeting about one subject | congresso, conferência | She's at a {conference}. | at a conference; conference call
+ship | noun | a big boat | navio | We were on a {ship|~boat} for a month. | não confundir com sheep nem com chip
+concert | noun | a music show | concerto, show | I'm at a {concert|~show|~gig}. I can't hear you! | falso amigo: conserto = repair
+newspaper | noun | paper with the news | jornal | It was in the {newspaper|~paper}. | the paper; "journal" é revista científica ou diário
+on the way | phrase | traveling to a place | a caminho | I'm {on the way|~on my way|~coming}! | on my way; in the way = atrapalhando
+reception | noun | where guests arrive; a formal party | recepção | Leave it at {reception|~the front desk}. | wedding reception; receptionist
+conference | noun | a big meeting about one subject | congresso, conferência | She's at a {conference|~convention|~meeting}. | at a conference; conference call
 
 ~talk Where are you?
 Maya: Tyler, where are you?
@@ -275,11 +275,11 @@ She walked {to} the end of the street and didn't come back. | Ela andou até o f
 Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro. == Capital goes {where|wherever|to where|to wherever} it feels safe.
 
 ~words
-arrive | verb | to get to a place | chegar | They {arrived} in the rain. | arrival (noun); nunca "arrive to"
-flight | noun | a trip on a plane | voo | Her {flight} is three hours late. | GH mudo; a flight attendant = comissário
-delay | noun | when something happens later | atraso | There's a {delay}. | delayed = atrasado
+arrive | verb | to get to a place | chegar | They {arrived|~came|~got here|~got there} in the rain. | arrival (noun); nunca "arrive to"
+flight | noun | a trip on a plane | voo | Her {flight|~plane} is three hours late. | GH mudo; a flight attendant = comissário
+delay | noun | when something happens later | atraso | There's a {delay|~holdup}. | delayed = atrasado
 passenger | noun | a person who travels in a car, bus or plane | passageiro | All {passengers} to Lima, please. | PAS-sen-ger
-land | verb | to come down to the ground | pousar | We {landed} in Atlanta. | take off = decolar
+land | verb | to come down to the ground | pousar | We {landed|~touched down} in Atlanta. | take off = decolar
 direction | noun | the way something goes | direção | You're going in the wrong {direction}. | ask for directions = pedir informação de caminho
 
 ~talk One text per hour
@@ -392,12 +392,12 @@ She hid the money {behind} the painting, {between} two old letters. | Ela escond
 {Behind} every big number there's a small one that explains it. | Por trás de todo número grande há um pequeno que o explica.
 
 ~words
-couch | noun | a long comfortable seat | sofá | The cat is under the {couch}. | também sofa; couch potato = quem vive no sofá
-basement | noun | the room under a house | porão | There's a light in the {basement}. | attic = sótão
-curtain | noun | cloth in front of a window | cortina | He's behind the {curtain}. | close the curtains
+couch | noun | a long comfortable seat | sofá | The cat is under the {couch|~sofa|~settee}. | também sofa; couch potato = quem vive no sofá
+basement | noun | the room under a house | porão | There's a light in the {basement|~cellar}. | attic = sótão
+curtain | noun | cloth in front of a window | cortina | He's behind the {curtain|~curtains|~drapes}. | close the curtains
 bakery | noun | a shop that sells bread | padaria | I live above a {bakery}. | baker, bake
 tunnel | noun | a road under the ground | túnel | We drove through a {tunnel}. | light at the end of the tunnel
-stairs | noun | steps inside a building | escada | He was sitting on the {stairs}. | upstairs, downstairs; ladder é a de mão
+stairs | noun | steps inside a building | escada | He was sitting on the {stairs|~steps|~staircase}. | upstairs, downstairs; ladder é a de mão
 
 ~talk The cat
 Tyler: She says it sleeps behind the piano.
@@ -513,10 +513,10 @@ Money flows {out of|from} one country and {into|to} another in seconds. | O dinh
 
 ~words
 fence | noun | a wall made of wood or wire | cerca | We jumped over the {fence}. | on the fence = em cima do muro
-path | noun | a small road for walking | trilha, caminho | Follow the {path} along the lake. | a bike path = ciclovia
-crawl | verb | to move on your hands and knees | engatinhar, rastejar | We {crawled} under the fence. | crawl também = trânsito lento
-forest | noun | a place with many trees | floresta | The run goes through the {forest}. | the woods = o mato, mais informal
-turn | verb | to change direction | virar | {Turn} right at the church. | a turn = uma curva; a vez: It's my turn
+path | noun | a small road for walking | trilha, caminho | Follow the {path|~trail|~track} along the lake. | a bike path = ciclovia
+crawl | verb | to move on your hands and knees | engatinhar, rastejar | We {crawled|~crept} under the fence. | crawl também = trânsito lento
+forest | noun | a place with many trees | floresta | The run goes through the {forest|~woods}. | the woods = o mato, mais informal
+turn | verb | to change direction | virar | {Turn|~Go} right at the church. | a turn = uma curva; a vez: It's my turn
 hill | noun | a small mountain | colina, ladeira | She ran down the {hill}. | go downhill = piorar
 
 ~talk Eyes closed

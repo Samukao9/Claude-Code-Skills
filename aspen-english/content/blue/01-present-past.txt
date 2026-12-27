@@ -43,9 +43,9 @@ The company {is losing} money, but the price of its shares {is rising|is going u
 measure | verb | to find out how big something is | medir | He's {measuring} the door. | a measure = medida; made to measure
 notice | verb | to see or hear and become aware | perceber, notar | Nobody is {noticing} the change. | falso amigo: não é notícia (news)
 briefcase | noun | a flat case for documents | pasta executiva | There's a {briefcase} on the snow. | suitcase = mala
-currently | adverb | at the present time | atualmente | We're {currently} closed. | falso amigo: actually = na verdade
-become | verb | to begin to be | tornar-se | It's {becoming} a habit. | become, became, become; get é mais informal
-grocery store | noun | a store that sells food | mercado, mercearia | The {grocery store} is closing. | buy groceries = fazer compras de mercado
+currently | adverb | at the present time | atualmente | We're {currently|~now|~presently} closed. | falso amigo: actually = na verdade
+become | verb | to begin to be | tornar-se | It's {becoming|~turning into|~getting to be} a habit. | become, became, become; get é mais informal
+grocery store | noun | a store that sells food | mercado, mercearia | The {grocery store|~supermarket|~grocery|~market} is closing. | buy groceries = fazer compras de mercado
 
 ~talk The man in the gray suit
 Tyler: Rafael! What are you doing here? You said "never again"!
@@ -159,12 +159,12 @@ Bad news {travels|spreads} fast; good news {takes|rides} the bus. | Notícia rui
 A bank {takes|takes in|accepts} short-term deposits and {makes|gives} long-term loans, and that's where the trouble {begins|starts}. | Um banco capta depósitos de curto prazo e faz empréstimos de longo prazo, e é aí que começa o problema. == A bank {takes|takes in|accepts|collects} short-term deposits and {makes|gives} long-term loans, and that's where the {trouble|problem} {begins|starts}.
 
 ~words
-apologize | verb | to say you're sorry | pedir desculpas | I {apologize} for the noise. | an apology; apologize to someone for something
+apologize | verb | to say you're sorry | pedir desculpas | I {apologize|~am sorry} for the noise. | an apology; apologize to someone for something
 boil | verb | to be so hot that it becomes gas | ferver | Water {boils} faster up here. | boiled eggs = ovos cozidos
 patient | noun | a person who gets medical care | paciente | The {patients} love her. | patient (adjective) = paciente; TI com som de SH
 living | noun | the way you earn money | sustento | What do you do for a {living}? | cost of living = custo de vida
-engine | noun | a machine that makes something move | motor | The {engine} makes a strange noise. | search engine = buscador
-tour | noun | a visit to look around a place | visita guiada | The {tour} starts here. | tourist; tour guide
+engine | noun | a machine that makes something move | motor | The {engine|~motor} makes a strange noise. | search engine = buscador
+tour | noun | a visit to look around a place | visita guiada | The {tour|~visit} starts here. | tourist; tour guide
 
 ~talk Walt's tour
 Walt: This is Lift Two. It breaks down every Tuesday.
@@ -278,12 +278,12 @@ The sun {rises|comes up} in the east, and right now it{'s rising|'s coming up} b
 Markets {move} on expectations, and this week they{'re moving} on fear. | Os mercados se movem por expectativas, e esta semana estão se movendo por medo. == Markets are {driven|moved} by expectations, and this week they're being {driven|moved} by fear.
 
 ~words
-complain | verb | to say that you aren't happy about something | reclamar | He's always {complaining} about the food. | complain about; a complaint
-annoying | adjective | that makes you a bit angry | irritante | It's a very {annoying} sound. | annoyed = irritado; annoy (verb)
-at the moment | phrase | now | no momento | She's busy {at the moment}. | também right now, currently
-constantly | adverb | all the time | constantemente | It's {constantly} breaking down. | constant (adjective)
-wrench | noun | a tool for turning things | chave inglesa | Pass me the {wrench}. | W mudo; screwdriver = chave de fenda
-patiently | adverb | without getting angry | pacientemente | He waits {patiently}. | patience, impatient
+complain | verb | to say that you aren't happy about something | reclamar | He's always {complaining|~moaning|~grumbling|~whining} about the food. | complain about; a complaint
+annoying | adjective | that makes you a bit angry | irritante | It's a very {annoying|~irritating} sound. | annoyed = irritado; annoy (verb)
+at the moment | phrase | now | no momento | She's busy {at the moment|~right now|~now|~at present}. | também right now, currently
+constantly | adverb | all the time | constantemente | It's {constantly|~always|~continually|~forever} breaking down. | constant (adjective)
+wrench | noun | a tool for turning things | chave inglesa | Pass me the {wrench|~spanner}. | W mudo; screwdriver = chave de fenda
+patiently | adverb | without getting angry | pacientemente | He waits {patiently|~calmly}. | patience, impatient
 
 ~talk Wednesday
 Rafael: Jim, Lift Two doesn't work.
@@ -400,10 +400,10 @@ Investors {believe} a story first and {have} doubts later. | Investidores acredi
 
 ~words
 doubt | noun | a feeling of not being sure | dúvida | I have my {doubts}. | B mudo; to have a question = ter uma pergunta
-selfish | adjective | thinking only about yourself | egoísta | He's being {selfish}. | opposite: generous, unselfish
+selfish | adjective | thinking only about yourself | egoísta | He's being {selfish|~self-centered|~egotistical}. | opposite: generous, unselfish
 taste | verb | to have a flavor; to try food | ter gosto; provar | It {tastes} like metal. | taste (noun): good taste
-realize | verb | to understand suddenly | dar-se conta | I {realize} it's late. | falso amigo: realizar um sonho = make a dream come true
-recognize | verb | to know someone because you've seen them | reconhecer | I don't {recognize} this place. | recognition
+realize | verb | to understand suddenly | dar-se conta | I {realize|~see} it's late. | falso amigo: realizar um sonho = make a dream come true
+recognize | verb | to know someone because you've seen them | reconhecer | I don't {recognize|~know} this place. | recognition
 own | verb | to have something legally | possuir, ser dono de | Who {owns} this building? | owner; my own = meu próprio
 
 ~talk The guest upstairs
@@ -523,11 +523,11 @@ In 1637 a flower {cost} more than a house, and then, in one week, it {didn't}. |
 
 ~words
 bet | noun | an agreement to pay if you're wrong | aposta | He lost the {bet}. | make a bet; bet (verb): bet, bet, bet
-shake | verb | to move quickly from side to side | tremer; apertar (a mão) | His hands {shook}. | shake, shook, shaken; shake hands
-confess | verb | to say you did something wrong | confessar | He finally {confessed}. | a confession
+shake | verb | to move quickly from side to side | tremer; apertar (a mão) | His hands {shook|~trembled}. | shake, shook, shaken; shake hands
+confess | verb | to say you did something wrong | confessar | He finally {confessed|~admitted it|~owned up|~came clean}. | a confession
 mayor | noun | the leader of a town | prefeito | The {mayor} came to see it. | rima com player na fala lenta; também soa como "mare"
-silence | noun | when there is no sound | silêncio | There was a long {silence}. | silent, silently
-proof | noun | something that shows a fact is true | prova | He had no {proof}. | prove (verb); prova escolar = test, exam
+silence | noun | when there is no sound | silêncio | There was a long {silence|~pause}. | silent, silently
+proof | noun | something that shows a fact is true | prova | He had no {proof|~evidence}. | prove (verb); prova escolar = test, exam
 
 ~talk The truth about 1987
 Lucia: Walt, why did you never learn to ski?
@@ -646,9 +646,9 @@ Everybody {was buying} when the old man {sold}, and everybody {was selling} when
 alibi | noun | proof that you were in another place | álibi | Tyler has no {alibi}. | AL-i-bi, com *bi* = "bai"
 suspect | noun | a person who may have done something wrong | suspeito | We have four {suspects}. | noun: SUS-pect; verb: sus-PECT
 burn | verb | to hurt or destroy with fire | queimar | I {burned} the toast. | burned ou burnt; a burn = queimadura
-footprint | noun | a mark that a foot leaves | pegada | There were {footprints} in the snow. | carbon footprint
-stare | verb | to look for a long time | encarar, olhar fixo | He was {staring} at the safe. | stare at; não confundir com stairs
-safe | noun | a strong box for money | cofre | The {safe} was open. | safe (adjective) = seguro
+footprint | noun | a mark that a foot leaves | pegada | There were {footprints|~tracks} in the snow. | carbon footprint
+stare | verb | to look for a long time | encarar, olhar fixo | He was {staring|~gazing|~looking} at the safe. | stare at; não confundir com stairs
+safe | noun | a strong box for money | cofre | The {safe|~vault} was open. | safe (adjective) = seguro
 
 ~talk Four alibis
 Maya: At eleven last night somebody opened the safe. Where were you, Dev?

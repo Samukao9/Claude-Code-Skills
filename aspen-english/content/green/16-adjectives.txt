@@ -40,12 +40,12 @@ She's a {kind|gentle|nice}, {funny}, {impossible} woman. | Ela é uma mulher gen
 The numbers look {good}, but something smells {bad|fishy}. | Os números parecem bons, mas alguma coisa cheira mal. == The numbers look good, but something {smells off|smells fishy|smells funny|stinks}.
 
 ~words
-review | noun | an opinion about a product or place | avaliação | It got a bad {review}. | write a review; review (verb) = revisar
-friendly | adjective | kind and nice to people | simpático | The staff is {friendly}. | opposite: unfriendly
-boring | adjective | not interesting | chato, entediante | It wasn't {boring} at all. | bored = entediado (a pessoa)
-ugly | adjective | not nice to look at | feio | Those are {ugly} boots. | ugly truth = verdade nua e crua
+review | noun | an opinion about a product or place | avaliação | It got a bad {review|~rating}. | write a review; review (verb) = revisar
+friendly | adjective | kind and nice to people | simpático | The staff is {friendly|~nice|~kind|~pleasant}. | opposite: unfriendly
+boring | adjective | not interesting | chato, entediante | It wasn't {boring|~dull|~tedious} at all. | bored = entediado (a pessoa)
+ugly | adjective | not nice to look at | feio | Those are {ugly|~hideous} boots. | ugly truth = verdade nua e crua
 taste | verb | to have a flavor in your mouth | ter gosto | It {tastes} like plastic. | tasty (adjective); good taste = bom gosto
-huge | adjective | very, very big | enorme | There's a {huge} dog on the porch. | soa "hiudj"; opposite: tiny
+huge | adjective | very, very big | enorme | There's a {huge|~giant|~gigantic|~massive} dog on the porch. | soa "hiudj"; opposite: tiny
 
 ~talk One star
 Maya: "Friendly staff, terrible coffee, strange music. Three stars."
@@ -151,16 +151,16 @@ In casual American speech people say "I'm doing good" and "drive slow." In writi
 Can you speak more {slowly}, please? | Você pode falar mais devagar, por favor? == {Can|Could} you {speak|talk} {more slowly|slower|a little slower|a little more slowly|a bit slower|a bit more slowly}, please?
 He dances {badly} but {happily}. | Ele dança mal, mas feliz da vida. == He dances badly, but {he's happy|he's very happy|very happily}.
 I know her very {well}. | Eu a conheço muito bem.
-It's snowing {heavily|hard}. Drive {carefully}. | Está nevando forte. Dirija com cuidado.
+It's snowing {heavily|hard}. Drive {carefully|~cautiously}. | Está nevando forte. Dirija com cuidado.
 She answered {honestly|sincerely|frankly|truthfully}, and the room went {quiet|silent}. | Ela respondeu com sinceridade, e a sala ficou em silêncio. == She answered {honestly|sincerely|truthfully}, and the room {went|fell|got|became|was} {quiet|silent}. == She answered with {sincerity|honesty}, and the room {went|fell|got|became|was} {quiet|silent}.
 The economy is growing {slowly}, but debt is growing {fast|quickly|rapidly}. | A economia está crescendo devagar, mas a dívida cresce depressa. == The economy is growing slowly, but {debt|the debt} {is growing|grows} {fast|quickly|rapidly}.
 
 ~words
 jury | noun | a group of people who decide something | júri | The {jury} listened carefully. | também o júri de tribunal
 judge | noun | a person who decides in a court or competition | juiz, jurado | The {judge} spoke very seriously. | judge (verb) = julgar
-loudly | adverb | with a lot of noise | alto (som) | He sang {loudly} and badly. | loud (adjective); aloud = em voz alta
-carefully | adverb | with a lot of attention | com cuidado | Read it {carefully}. | careful, careless = descuidado
-hardly | adverb | almost not | quase não, mal | I {hardly} know him. | hardly ever = quase nunca
+loudly | adverb | with a lot of noise | alto (som) | He sang {loudly|~noisily} and badly. | loud (adjective); aloud = em voz alta
+carefully | adverb | with a lot of attention | com cuidado | Read it {carefully|~closely|~attentively}. | careful, careless = descuidado
+hardly | adverb | almost not | quase não, mal | I {hardly|~barely|~scarcely} know him. | hardly ever = quase nunca
 serious | adjective | not joking; important | sério | Are you {serious}? | seriously (adverb)
 
 ~talk The talent show
@@ -276,10 +276,10 @@ A {higher|bigger|larger} salary means {higher|bigger} taxes and {more expensive}
 ~words
 heavy | adjective | that weighs a lot | pesado | These are {heavier} than mine. | heavy rain = chuva forte
 light | adjective | that doesn't weigh much | leve | I want a {lighter} pair. | também = claro: light blue
-cheap | adjective | that doesn't cost much | barato | Do you have a {cheaper} one? | cheap (de pessoa) = pão-duro
+cheap | adjective | that doesn't cost much | barato | Do you have a {cheaper|~less expensive} one? | cheap (de pessoa) = pão-duro
 strong | adjective | with a lot of force | forte | My coffee is {stronger}. | strength (noun)
 narrow | adjective | not wide | estreito | This path is {narrower}. | opposite: wide
-safe | adjective | not dangerous | seguro | This one is {safer} for beginners. | safety (noun); a safe = cofre
+safe | adjective | not dangerous | seguro | This one is {safer|~less dangerous} for beginners. | safety (noun); a safe = cofre
 
 ~talk Cheaper and better
 Lucia: These are last year's. They're cheaper, but they're heavier.
@@ -392,7 +392,7 @@ It's {cheaper|less expensive} to keep a customer {than} to find a new one. | É 
 
 ~words
 than | conjunction | used to compare | do que | It's bigger {than} mine. | then = então, depois
-smart | adjective | intelligent | inteligente, esperto | She's {smarter} than all of us. | no inglês britânico, smart = elegante; clever
+smart | adjective | intelligent | inteligente, esperto | She's {smarter|~more intelligent|~cleverer|~brighter} than all of us. | no inglês britânico, smart = elegante; clever
 half | noun | one of two equal parts | metade | More than {half} of them left. | half an hour; L mudo
 younger | adjective | with fewer years | mais novo | My sister is {younger} than me. | young; pronuncia-se o G: "yung-ger"
 compete | verb | to try to win against someone | competir | They always {compete}. | competition; tônica no fim
@@ -510,9 +510,9 @@ Prices don't fall {as fast as|as quickly as} they rise. | Os preços não caem t
 
 ~words
 freezer | noun | a very cold box for frozen food | congelador | It's as cold as a {freezer}. | freeze, froze, frozen
-similar | adjective | almost the same | parecido | Our jobs are {similar}. | similar to
+similar | adjective | almost the same | parecido | Our jobs are {similar|~alike}. | similar to
 different | adjective | not the same | diferente | It's {different} from Brazil. | different from; duas sílabas: DIF-rent
-possible | adjective | that can happen | possível | Come as soon as {possible}. | impossible; as soon as possible = ASAP
+possible | adjective | that can happen | possível | Come as soon as {possible|~you can}. | impossible; as soon as possible = ASAP
 blind | adjective | not able to see | cego | He's as {blind} as a bat. | rima com kind; a blind date
 busy | adjective | with a lot to do | ocupado | I'm not as {busy} as I look. | as busy as a bee
 
@@ -631,7 +631,7 @@ That's {the most ridiculous} hat I've ever seen. | Esse é o chapéu mais ridíc
 record | noun | the best result ever; a written list of facts | recorde; registro | It's a new {record}! | break a record; tônica: RE-cord (noun), re-CORD (verb)
 haircut | noun | when someone cuts your hair | corte de cabelo | The worst {haircut} of my life. | get a haircut
 prize | noun | something you win | prêmio | First {prize} is a cheese. | win a prize; price = preço
-famous | adjective | known by many people | famoso | She's the most {famous} person here. | famous for
+famous | adjective | known by many people | famoso | She's the most {famous|~well-known} person here. | famous for
 popular | adjective | that many people like | popular | It's the most {popular} run. | *popular with*
 least | adverb | the opposite of most | o menos | It's the {least} dangerous one. | at least = pelo menos
 
@@ -748,9 +748,9 @@ He was rich {enough} to retire and bored {enough} to go back. | Ele era rico o b
 ~words
 enough | adverb | as much as you need | suficiente, o bastante | Is it big {enough}? | GH soa como F: i-NUF
 thick | adjective | big from one side to the other, not thin | grosso | The ice isn't {thick} enough. | thickness; opposite: thin
-retire | verb | to stop working because of age | aposentar-se | She's old enough to {retire}. | retirement; retired
-brave | adjective | not afraid of danger | corajoso | You're {brave} enough to try. | bravo, em português, é angry
-ready | adjective | prepared | pronto | We're not {ready} to open. | get ready = preparar-se
+retire | verb | to stop working because of age | aposentar-se | She's old enough to {retire|~stop working}. | retirement; retired
+brave | adjective | not afraid of danger | corajoso | You're {brave|~courageous|~bold} enough to try. | bravo, em português, é angry
+ready | adjective | prepared | pronto | We're not {ready|~prepared} to open. | get ready = preparar-se
 deep | adjective | going far down | fundo | The snow isn't {deep} enough. | depth (noun)
 
 ~talk Is there enough snow?
@@ -863,12 +863,12 @@ It's never {too late} to say you're sorry. | Nunca é tarde demais para pedir de
 {Too much} money chasing {too few|not enough} goods: that's inflation in one line. | Dinheiro demais atrás de produtos de menos: isso é a inflação em uma frase.
 
 ~words
-tight | adjective | too small and close to your body | apertado | They're too {tight}. | opposite: loose; hold tight
-loose | adjective | not tight | folgado, solto | This one is too {loose}. | rima com goose; lose (perder) rima com choose
-spicy | adjective | hot because of pepper | picante, apimentado | It's too {spicy} for him. | hot também pode ser picante
-loud | adjective | with a lot of noise | alto, barulhento | The music is too {loud}. | loudly
+tight | adjective | too small and close to your body | apertado | They're too {tight|~small}. | opposite: loose; hold tight
+loose | adjective | not tight | folgado, solto | This one is too {loose|~big|~baggy}. | rima com goose; lose (perder) rima com choose
+spicy | adjective | hot because of pepper | picante, apimentado | It's too {spicy|~hot} for him. | hot também pode ser picante
+loud | adjective | with a lot of noise | alto, barulhento | The music is too {loud|~noisy}. | loudly
 salt | noun | white powder that makes food taste better | sal | There's too much {salt} in this. | salty = salgado
-shy | adjective | nervous with people you don't know | tímido | He's too {shy} to ask. | shyness; opposite: outgoing
+shy | adjective | nervous with people you don't know | tímido | He's too {shy|~timid|~bashful|~embarrassed} to ask. | shyness; opposite: outgoing
 
 ~talk Goldilocks
 Guest: These are too big.

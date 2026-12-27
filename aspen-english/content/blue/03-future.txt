@@ -35,14 +35,14 @@ We{'re not going} away this year. We{'re saving} money. | Não vamos viajar este
 The sun {rises} at 5:20 tomorrow, and I {plan|intend} to be asleep. | O sol nasce às 5h20 amanhã, e eu pretendo estar dormindo. == The sun {rises|comes up} at 5:20 tomorrow, and {I plan|I intend|I'm planning} to be {asleep|sleeping}.
 She{'s moving|~'s going to move} to Chicago in June. | Ela vai se mudar para Chicago em junho. == She'll be moving to Chicago in June.
 Hurry! The show {begins|starts} in ten minutes. | Corre! O show começa em dez minutos. == Hurry up! The show {begins|starts} in ten minutes.
-The offer {ends|expires} at midnight on March 31, and we{'re meeting} the bank on the 30th. | A oferta termina à meia-noite de 31 de março, e vamos nos reunir com o banco no dia 30. == The offer {ends|expires} at midnight on March 31, and we're {meeting with|going to meet|going to meet with} the bank on the 30th.
+The offer {ends|expires|~closes} at midnight on March 31, and we{'re meeting} the bank on the 30th. | A oferta termina à meia-noite de 31 de março, e vamos nos reunir com o banco no dia 30. == The offer {ends|expires} at midnight on March 31, and we're {meeting with|going to meet|going to meet with} the bank on the 30th.
 
 ~words
-arrangement | noun | a plan that you've made with someone | combinação, preparativo | We've made an {arrangement}. | arrange (verb): arrange a meeting
-timetable | noun | a list of times for buses, trains or classes | tabela de horários | Check the {timetable}. | nos EUA também: schedule
-available | adjective | free, that you can get or see | disponível | Is she {available} on Monday? | availability
-postpone | verb | to change to a later time | adiar | They've {postponed} the meeting. | também: put off; opposite: move up
-venue | noun | the place where an event happens | local do evento | We don't have a {venue} yet. | VEN-ue
+arrangement | noun | a plan that you've made with someone | combinação, preparativo | We've made an {arrangement|~agreement}. | arrange (verb): arrange a meeting
+timetable | noun | a list of times for buses, trains or classes | tabela de horários | Check the {timetable|~schedule}. | nos EUA também: schedule
+available | adjective | free, that you can get or see | disponível | Is she {available|~free} on Monday? | availability
+postpone | verb | to change to a later time | adiar | They've {postponed|~put off|~delayed|~pushed back|~rescheduled} the meeting. | também: put off; opposite: move up
+venue | noun | the place where an event happens | local do evento | We don't have a {venue|~place|~location|~site} yet. | VEN-ue
 petition | noun | a paper that many people sign to ask for something | abaixo-assinado, petição | Have you signed the {petition}? | sign a petition
 
 ~talk The calendar
@@ -158,10 +158,10 @@ Look at these numbers. They{'re going to|~'ll} run out of cash by June. | Olhe e
 
 ~words
 generator | noun | a machine that makes electricity | gerador | The {generator} is going to explode. | generate (verb)
-speech | noun | a talk to a group | discurso | I'm going to give a {speech}. | give/make a speech; speechless = sem palavras
-dizzy | adjective | feeling that everything is turning | tonto | I'm {dizzy}. I need to sit down. | dizziness
+speech | noun | a talk to a group | discurso | I'm going to give a {speech|~talk|~lecture}. | give/make a speech; speechless = sem palavras
+dizzy | adjective | feeling that everything is turning | tonto | I'm {dizzy|~light-headed}. I need to sit down. | dizziness
 run out of | phrasal verb | to have no more of something | ficar sem | We're going to {run out of} soup. | run, ran, run
-raise | verb | to collect money; to lift | arrecadar; levantar | They're going to {raise} the money. | raise money; raise a child; rise (sem objeto) = subir
+raise | verb | to collect money; to lift | arrecadar; levantar | They're going to {raise|~collect} the money. | raise money; raise a child; rise (sem objeto) = subir
 swing | noun | a seat that hangs and moves | balanço | There's an old {swing} in the yard. | swing, swung, swung (verb)
 
 ~talk Tyler's speech
@@ -281,11 +281,11 @@ Don't cry. {I'll} tell him it was the cat. | Não chore. Eu digo a ele que foi o
 {I'll} give you the loan, but {I won't} give you any advice. | Eu te dou o empréstimo, mas não te dou conselho nenhum.
 
 ~words
-swear | verb | to promise very seriously | jurar | I {swear} I'll pay you back. | swear, swore, sworn; também = xingar
+swear | verb | to promise very seriously | jurar | I {swear|~promise} I'll pay you back. | swear, swore, sworn; também = xingar
 matches | noun | small sticks that make fire | fósforos | Where are the {matches}? | a match também = partida, par ideal
-volunteer | verb | to offer to do something for free | oferecer-se, voluntariar-se | Who will {volunteer}? | a volunteer; vol-un-TEER
-shut | verb | to close | fechar | Will you {shut} the door? | shut, shut, shut; shut up é rude
-stubborn | adjective | that won't change an opinion | teimoso | He's too {stubborn} to ask. | as stubborn as a mule
+volunteer | verb | to offer to do something for free | oferecer-se, voluntariar-se | Who will {volunteer|~offer|~step forward}? | a volunteer; vol-un-TEER
+shut | verb | to close | fechar | Will you {shut|~close} the door? | shut, shut, shut; shut up é rude
+stubborn | adjective | that won't change an opinion | teimoso | He's too {stubborn|~obstinate|~pigheaded} to ask. | as stubborn as a mule
 in charge | phrase | responsible for something | no comando, responsável | I'll be {in charge} of the candles. | in charge of; take charge
 
 ~talk In the dark
@@ -403,12 +403,12 @@ I {hope} the soup {is|~will be} better than the speech. | Tomara que a sopa seja
 Nobody knows where the market {will be} next year, and the people who say so {will probably charge} you for it. | Ninguém sabe onde o mercado vai estar no ano que vem, e quem diz que sabe provavelmente vai te cobrar por isso. == Nobody knows where the market {will be|is going to be} next year, and {the people|people|those} who say {so|they do|they know} will probably charge you for it. == Nobody knows where the market {will be|is going to be} next year, and {whoever|anyone who} says {so|they do|they know} will probably charge you for it.
 
 ~words
-prediction | noun | what you say will happen | previsão | My {prediction} was wrong. | predict (verb)
+prediction | noun | what you say will happen | previsão | My {prediction|~forecast|~guess} was wrong. | predict (verb)
 jar | noun | a glass container with a lid | pote de vidro | Put it in the {jar}. | a jar of honey; ajar = entreaberta
-expect | verb | to think something will happen | esperar (prever) | I {expect} she'll be late. | wait = esperar o tempo passar; hope = ter esperança
-succeed | verb | to do what you wanted to do | ter sucesso, conseguir | I'm sure you'll {succeed}. | success, successful; opposite: fail
-charge | verb | to ask for money for something | cobrar | They'll {charge} you extra. | também charge a phone = carregar o celular; a charge = taxa
-eventually | adverb | in the end, after a long time | no fim, com o tempo | He'll {eventually} tell her. | falso amigo: eventualmente = occasionally
+expect | verb | to think something will happen | esperar (prever) | I {expect|~think|~believe|~imagine} she'll be late. | wait = esperar o tempo passar; hope = ter esperança
+succeed | verb | to do what you wanted to do | ter sucesso, conseguir | I'm sure you'll {succeed|~make it|~manage}. | success, successful; opposite: fail
+charge | verb | to ask for money for something | cobrar | They'll {charge|~bill} you extra. | também charge a phone = carregar o celular; a charge = taxa
+eventually | adverb | in the end, after a long time | no fim, com o tempo | He'll {eventually|~finally} tell her. | falso amigo: eventualmente = occasionally
 
 ~talk Predictions in a jar
 Eleanor: Write it down. One prediction each. No crying.
@@ -524,10 +524,10 @@ They{'re going to} announce the results at nine, and by ten everyone {will} say 
 ~words
 council | noun | a group elected to manage a town | câmara, conselho | The {council} is going to vote. | counsel = aconselhar; mesmo som
 battery | noun | a thing that stores electricity | bateria, pilha | The {battery} is dead. | bateria (instrumento) = drums
-obvious | adjective | easy to see or understand | óbvio | It's {obvious} now. | obviously
-burger | noun | meat in bread | hambúrguer | I'll have the {burger}. | hamburger; veggie burger
+obvious | adjective | easy to see or understand | óbvio | It's {obvious|~clear|~evident} now. | obviously
+burger | noun | meat in bread | hambúrguer | I'll have the {burger|~hamburger}. | hamburger; veggie burger
 objection | noun | a reason for being against something | objeção | Are there any {objections}? | object to (verb): ob-JECT
-fill | verb | to make full | encher | I'm going to {fill} the tank. | fill up, fill out; full (adjective)
+fill | verb | to make full | encher | I'm going to {fill|~fill up} the tank. | fill up, fill out; full (adjective)
 
 ~talk The council meets
 Mayor: What are you going to do with a mountain, Miss Olson?
@@ -639,12 +639,12 @@ In 2050 my kids {will be complaining} about their kids. | Em 2050 meus filhos v�
 By the time the report comes out, the smart money {will have moved|will have already moved|will already have moved}. | Quando o relatório sair, o dinheiro esperto já terá se mexido. == When the report comes out, the smart money {will have moved|will have already moved|will already have moved}. == {By the time|When} the report is out, the smart money {will have moved|will have already moved|will already have moved}.
 
 ~words
-midnight | noun | twelve o'clock at night | meia-noite | We'll be waiting until {midnight}. | at midnight; midday = noon
-celebrate | verb | to do something special for an event | comemorar | We'll be {celebrating} or crying. | celebration
-survive | verb | to continue to live | sobreviver | Will it {survive} another winter? | survivor; survival
-graduate | verb | to finish school or college | formar-se | By May she'll have {graduated}. | graduate from; a graduate (som final "it")
-mug | noun | a big cup with a handle | caneca | He'll be holding his {mug}. | mug (verb) = assaltar na rua
-crossword | noun | a word puzzle | palavras cruzadas | She'll be doing the {crossword}. | puzzle
+midnight | noun | twelve o'clock at night | meia-noite | We'll be waiting until {midnight|~twelve}. | at midnight; midday = noon
+celebrate | verb | to do something special for an event | comemorar | We'll be {celebrating|~partying} or crying. | celebration
+survive | verb | to continue to live | sobreviver | Will it {survive|~last|~make it through|~get through|~live through} another winter? | survivor; survival
+graduate | verb | to finish school or college | formar-se | By May she'll have {graduated|~finished school}. | graduate from; a graduate (som final "it")
+mug | noun | a big cup with a handle | caneca | He'll be holding his {mug|~cup}. | mug (verb) = assaltar na rua
+crossword | noun | a word puzzle | palavras cruzadas | She'll be doing the {crossword|~crossword puzzle}. | puzzle
 
 ~talk Midnight, March 31
 Lucia: Close your eyes. It's midnight on March 31. What will you be doing?
@@ -762,11 +762,11 @@ We{'ll} sign {when|~once|~after|~as soon as} we{'ve read|~read} every page, incl
 
 ~words
 stamp | verb | to put an official mark on paper | carimbar | She has to {stamp} the form. | a stamp = carimbo ou selo
-clerk | noun | a person who works in an office or store | atendente, funcionário | The {clerk} is at lunch. | nos EUA, rima com work
-permission | noun | when someone allows something | permissão | We can't start until we have {permission}. | permit = alvará; allow
+clerk | noun | a person who works in an office or store | atendente, funcionário | The {clerk|~assistant|~employee} is at lunch. | nos EUA, rima com work
+permission | noun | when someone allows something | permissão | We can't start until we have {permission|~approval|~authorization}. | permit = alvará; allow
 official | adjective | approved by the government or an authority | oficial | It isn't {official} yet. | officially; an official = autoridade
 stuck | adjective | not able to continue | travado, parado | We're {stuck} until she comes back. | get stuck
-ready | adjective | prepared | pronto | I'll be {ready} when you are. | get ready = arrumar-se
+ready | adjective | prepared | pronto | I'll be {ready|~prepared} when you are. | get ready = arrumar-se
 
 ~talk The stamp
 Dev: We can start selling as soon as she's stamped this.

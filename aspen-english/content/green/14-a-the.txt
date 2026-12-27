@@ -35,15 +35,15 @@ I'm {an} only child. | Sou filho único.
 What {a} mess! | Que bagunça!
 He's not {a} doctor. He just plays one on TV. | Ele não é médico. Só faz papel de um na TV.
 It was {an} honest mistake. | Foi um erro sincero. == It was a {genuine|sincere} mistake.
-{A} recession is {an} idea until you lose {a} job. | Uma recessão é uma ideia até você perder o emprego.
+{A} recession is {an} idea until you lose {a|~your} job. | Uma recessão é uma ideia até você perder o emprego.
 
 ~words
-draw | verb | to make a picture with a pen | desenhar | Can you {draw} a horse? | draw, drew, drawn; a drawing
+draw | verb | to make a picture with a pen | desenhar | Can you {draw|~sketch} a horse? | draw, drew, drawn; a drawing
 nurse | noun | a person who takes care of sick people | enfermeiro | Her dad is a {nurse}. | vale para homens e mulheres
 engineer | noun | a person who designs machines or buildings | engenheiro | He's an {engineer}. | tônica no fim: en-gi-NEER
 animal | noun | a living thing that can move, like a dog | animal | Is it an {animal}? | wild animal, farm animal
 tool | noun | a thing you use to do a job | ferramenta | A hammer is a {tool}. | também software: a useful tool
-piece | noun | one part of something | pedaço | Can I have a {piece} of paper? | a piece of cake = moleza
+piece | noun | one part of something | pedaço | Can I have a {piece|~sheet|~scrap|~bit} of paper? | a piece of cake = moleza
 
 ~talk The worst artist
 Rafael: Is it an animal?
@@ -161,7 +161,7 @@ knife | noun | a tool for cutting food | faca | Put the {knives} on the table. |
 foot | noun | the part of your body you stand on | pé | One {foot} is bigger than the other. | plural: feet; também medida de 30 cm
 thousand | noun | the number 1,000 | mil | We have two {thousand} poles. | two thousand (sem S); thousands of
 count | verb | to say numbers in order | contar | {Count} the helmets again. | countdown; count on me = conte comigo
-total | noun | the final number | total | What's the {total}? | in total
+total | noun | the final number | total | What's the {total|~sum}? | in total
 
 ~talk Counting day
 Maya: Helmets?
@@ -391,9 +391,9 @@ Her {hair} {is} red this week. | O cabelo dela está vermelho esta semana.
 Good {information} {is} expensive, and bad {information} {is} even more expensive. | Boa informação é cara, e má informação é ainda mais cara.
 
 ~words
-luggage | noun | bags you take on a trip | bagagem | My {luggage} is in Dallas. | carry-on = bagagem de mão; suitcase (contável)
+luggage | noun | bags you take on a trip | bagagem | My {luggage|~baggage} is in Dallas. | carry-on = bagagem de mão; suitcase (contável)
 furniture | noun | tables, chairs, beds | móveis | We don't have any {furniture} yet. | a piece of furniture
-information | noun | facts about something | informação | Can you give me some {information}? | info; a piece of information
+information | noun | facts about something | informação | Can you give me some {information|~info|~details}? | info; a piece of information
 news | noun | new information about something | notícia(s) | I have good {news}! | the news = o noticiário; breaking news
 progress | noun | getting better or closer to the end | progresso | You're making {progress}. | make progress; incontável
 traffic | noun | all the cars on the road | trânsito | The {traffic} is terrible. | heavy traffic; a traffic jam
@@ -509,10 +509,10 @@ She found {a} ring, and {the} ring had {a} name inside. | Ela achou um anel, e o
 ~words
 duck | noun | a bird that swims and says "quack" | pato | There's a {duck} in the shop. | duck (verb) = abaixar-se rápido
 moon | noun | the big light in the night sky | lua | The {moon} is huge tonight. | once in a blue moon = raríssimo
-gas station | noun | a place where you buy gas for your car | posto de gasolina | Is there a {gas station} near here? | no inglês britânico: petrol station
-pretty | adjective | nice to look at | bonito | What a {pretty} ring! | pretty (adverb) = bastante: pretty good
+gas station | noun | a place where you buy gas for your car | posto de gasolina | Is there a {gas station|~service station|~filling station|~petrol station} near here? | no inglês britânico: petrol station
+pretty | adjective | nice to look at | bonito | What a {pretty|~beautiful|~lovely|~nice} ring! | pretty (adverb) = bastante: pretty good
 corner | noun | where two walls or streets meet | canto, esquina | There's a bank on the {corner}. | around the corner = logo ali
-loud | adjective | making a lot of noise | alto (som), barulhento | The duck is very {loud}. | out loud = em voz alta; quiet
+loud | adjective | making a lot of noise | alto (som), barulhento | The duck is very {loud|~noisy}. | out loud = em voz alta; quiet
 
 ~talk The duck joke
 Tyler: A man walks into a shop with a duck on his head.
@@ -625,9 +625,9 @@ Don't believe everything on {the internet}. | Não acredite em tudo que está na
 sky | noun | the space above you with the sun and clouds | céu | The {sky} is full of stars. | heaven = céu religioso
 star | noun | a small light in the night sky | estrela | I can see a thousand {stars}. | a movie star
 world | noun | the earth and all the people | mundo | It's the best job in the {world}. | all over the world = no mundo todo
-bottom | noun | the lowest part | fundo, parte de baixo | The lodge is at the {bottom} of the hill. | opposite: top
+bottom | noun | the lowest part | fundo, parte de baixo | The lodge is at the {bottom|~foot|~base} of the hill. | opposite: top
 drums | noun | instruments you hit with sticks | bateria | He plays the {drums}. | a drum = tambor; a drummer
-lead | verb | to go first and show the way | guiar, liderar | The blue path {leads} to the lake. | lead, led, led
+lead | verb | to go first and show the way | guiar, liderar | The blue path {leads|~goes|~takes you} to the lake. | lead, led, led
 
 ~talk The lights go out
 Eleanor: Don't worry. It happens. Look up.
@@ -739,9 +739,9 @@ You need to go to {the dentist}. | Você precisa ir ao dentista.
 She went to {the bank} for a loan and came {home} with a job. | Ela foi ao banco pedir um empréstimo e voltou para casa com um emprego. == She went to the bank {to ask for|to get|to request|to apply for|for} a loan and {came home|came back home|went home|returned home} with a job.
 
 ~words
-prison | noun | a place where criminals live | prisão | He was in {prison} for two years. | jail = cadeia (penas curtas)
+prison | noun | a place where criminals live | prisão | He was in {prison|~jail} for two years. | jail = cadeia (penas curtas)
 church | noun | a building where Christians pray | igreja | They go to {church} on Sundays. | go to church (sem the)
-college | noun | school after high school in the US | faculdade | Is she in {college}? | falso amigo: colégio = high school
+college | noun | school after high school in the US | faculdade | Is she in {college|~university}? | falso amigo: colégio = high school
 hospital | noun | a place for very sick people | hospital | He's in the {hospital}. | nos EUA, com the
 post office | noun | a place where you send letters | correio | The {post office} closes at five. | the mail = a correspondência
 loan | noun | money you borrow from a bank | empréstimo | I got a {loan} for the car. | take out a loan; lend (verb)

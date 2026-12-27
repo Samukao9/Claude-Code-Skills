@@ -44,11 +44,11 @@ My results differ from {those of} my wife. | Meus resultados diferem dos da minh
 Prices have risen for ten years. {It does not follow that|~That does not mean that|~It does not mean that} they always will. | Os preços sobem há dez anos. Disso não se conclui que vão subir sempre. == Prices have {been rising|been going up|risen|gone up} for ten years. {It does not follow that|That does not mean that|This does not mean that} they {always will|will always rise|will rise forever|will always go up|will go up forever}.
 
 ~words
-hypothesis | noun | an idea that might explain something, and that still has to be tested | hipótese | It's only a {hypothesis}. | plural: hypotheses, com som de "siz" no fim
-empirical | adjective | based on what's been seen or measured, and not only on ideas | empírico | We need {empirical} evidence. | empirical evidence, data
+hypothesis | noun | an idea that might explain something, and that still has to be tested | hipótese | It's only a {hypothesis|~theory|~guess}. | plural: hypotheses, com som de "siz" no fim
+empirical | adjective | based on what's been seen or measured, and not only on ideas | empírico | We need {empirical|~hard} evidence. | empirical evidence, data
 anecdotal | adjective | based on stories that people tell, and not on careful study | baseado em relatos, sem rigor | The evidence is purely {anecdotal}. | de anecdote
-correlation | noun | a connection between two things that change together | correlação | There's a strong {correlation} between snow and soup. | correlation between A and B
-refute | verb | to show that something is wrong | refutar | Nobody's been able to {refute} it. | mais forte que deny (negar)
+correlation | noun | a connection between two things that change together | correlação | There's a strong {correlation|~connection|~link|~relationship} between snow and soup. | correlation between A and B
+refute | verb | to show that something is wrong | refutar | Nobody's been able to {refute|~disprove} it. | mais forte que deny (negar)
 bias | noun | a leaning to one side that makes you unfair, often without knowing it | viés, parcialidade | The study has a {bias}. | adjetivo: biased = tendencioso
 
 ~talk A note on the ledger
@@ -167,12 +167,12 @@ He {glossed over|~skipped over|~skipped|~passed over} the part with the police. 
 Ninety pages, eleven charts and one {takeaway|~conclusion}: in May we're broke. | Noventa páginas, onze gráficos e uma só conclusão: em maio estamos quebrados. == Ninety pages, eleven {charts|graphs} and {one|a single|only one|just one} {takeaway|conclusion}: in May {we're|we'll be} broke.
 
 ~words
-bottom line | noun | the fact that matters most; the last line of an account, where the profit or the loss is | o essencial; o resultado final | The {bottom line} is that we're broke. | literalmente, a última linha do balanço: o lucro líquido
-gloss over | phrasal verb | to talk quickly about something bad, so that nobody will notice it | passar por cima de, minimizar | She {glossed over} the accident. | gloss = brilho, verniz
-brevity | noun | the quality of being short, in speech or in writing | brevidade, concisão | Everybody loved the {brevity} of the speech. | adjetivo: brief
-succinct | adjective | short and clear, with nothing missing | sucinto | Her answer was {succinct}. | os dois cc soam "ks"
-takeaway | noun | the one thing that you should remember | a principal conclusão, o que fica | What's the {takeaway}? | na Inglaterra, também comida para viagem
-boil down to | phrasal verb | to have as its main point, once the rest is gone | resumir-se a | It {boils down to} trust. | ao pé da letra: ferver até reduzir
+bottom line | noun | the fact that matters most; the last line of an account, where the profit or the loss is | o essencial; o resultado final | The {bottom line|~main point|~fact} is that we're broke. | literalmente, a última linha do balanço: o lucro líquido
+gloss over | phrasal verb | to talk quickly about something bad, so that nobody will notice it | passar por cima de, minimizar | She {glossed over|~played down|~skated over} the accident. | gloss = brilho, verniz
+brevity | noun | the quality of being short, in speech or in writing | brevidade, concisão | Everybody loved the {brevity|~shortness|~conciseness} of the speech. | adjetivo: brief
+succinct | adjective | short and clear, with nothing missing | sucinto | Her answer was {succinct|~concise|~brief|~short}. | os dois cc soam "ks"
+takeaway | noun | the one thing that you should remember | a principal conclusão, o que fica | What's the {takeaway|~main point|~lesson|~message}? | na Inglaterra, também comida para viagem
+boil down to | phrasal verb | to have as its main point, once the rest is gone | resumir-se a | It {boils down to|~comes down to|~amounts to} trust. | ao pé da letra: ferver até reduzir
 
 ~talk Ninety pages
 Harriet: What's this?
@@ -283,16 +283,16 @@ The shares are in low. => The shares are down. | The shares are falling. | Share
 The British buy shares and the Americans buy stock. It makes no difference to the bear.
 
 ~say
-The cheese market {plunged|crashed|plummeted|collapsed|slumped} at noon and {recovered|rebounded|bounced back} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
+The cheese market {plunged|crashed|plummeted|collapsed|slumped} at noon and {recovered|rebounded|bounced back|~rallied} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
 She's {drowning in debt|~deep in debt|~up to her neck in debt|~up to her ears in debt}, so she's bought a boat. | Ela está afogada em dívidas, então comprou um barco. == She's {drowning in debt|deep in debt|up to her neck in debt|up to her ears in debt}, so she bought a boat.
 My uncle's {bullish|~optimistic} at breakfast and {bearish|~pessimistic} by noon. | Meu tio é otimista no café da manhã e pessimista ao meio-dia. == My uncle is {bullish|optimistic|an optimist} at breakfast and {bearish|pessimistic|a pessimist} {at|by} {noon|midday}.
 They {poured money into|~sank money into|~dumped money into|~pumped money into} a restaurant with no doors. | Eles despejaram dinheiro num restaurante sem portas. == They {poured|sank|dumped|pumped} money into a restaurant {without|with no} doors.
-The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind {took it|took the hat|took it away|blew it away|blew the hat away|carried it away|carried the hat away}. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and the wind then took it.
+The price of his hat {soared|shot up|skyrocketed|rocketed|~surged}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind {took it|took the hat|took it away|blew it away|blew the hat away|carried it away|carried the hat away}. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and the wind then took it.
 It was a {windfall}, and like all windfalls it had a worm in it. | Foi um dinheiro caído do céu e, como toda fruta caída, tinha bicho. == It was a windfall, and like {all windfalls|every windfall|all fallen fruit} it had {a worm|worms|a worm in it|worms in it}.
 
 ~words
-volatile | adjective | changing suddenly and often, so that you never know what comes next | volátil, instável | The market is {volatile}. | também de gente: a volatile temper
-plunge | verb | to fall suddenly, fast and far | despencar | Prices {plunged} overnight. | take the plunge = criar coragem e ir
+volatile | adjective | changing suddenly and often, so that you never know what comes next | volátil, instável | The market is {volatile|~unstable|~unpredictable}. | também de gente: a volatile temper
+plunge | verb | to fall suddenly, fast and far | despencar | Prices {plunged|~plummeted|~nosedived|~tumbled|~crashed|~dropped} overnight. | take the plunge = criar coragem e ir
 headwind | noun | a wind that blows against you; anything that slows you down | vento contra; obstáculo | We're facing strong {headwinds}. | contrário: tailwind
 slump | noun | a deep fall in prices, sales or form, which lasts | queda, crise | Sales are in a {slump}. | verbo: slump into a chair = desabar na cadeira
 bullish | adjective | sure that prices, or things in general, will go up | otimista (com o mercado) | He's {bullish} on cheese. | contrário: bearish; bull market, bear market

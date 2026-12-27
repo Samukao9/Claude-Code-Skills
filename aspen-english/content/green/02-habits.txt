@@ -39,12 +39,12 @@ In fast American speech "What are you doing?" becomes something like "Whatcha do
 {Where are all these people going}, and {why are they running}? | Aonde vai toda essa gente, e por que estão correndo? == Where are these people all going, and why are they running?
 
 ~words
-text | verb | to send a written message by phone | mandar mensagem | Who are you {texting}? | a text (noun): Send me a text; também "message me"
+text | verb | to send a written message by phone | mandar mensagem | Who are you {texting|~messaging}? | a text (noun): Send me a text; também "message me"
 whisper | verb | to speak very quietly | cochichar, sussurrar | Why are you {whispering}? | opposite: shout; a whisper (noun)
-hide | verb | to put something where nobody can see it | esconder | Are you {hiding} something from me? | hide-and-seek = esconde-esconde
+hide | verb | to put something where nobody can see it | esconder | Are you {hiding|~concealing|~keeping} something from me? | hide-and-seek = esconde-esconde
 suit | noun | a formal jacket and pants | terno | Why is he wearing a {suit} at home? | cuidado com a pronúncia: rima com "boot"; "suits" também é gíria para executivos
-practice | verb | to do something again and again to get better | treinar, praticar | He's {practicing} in front of the mirror. | Practice makes perfect.
-weird | adjective | very strange | esquisito | Is it just me, or is this {weird}? | mais informal que strange
+practice | verb | to do something again and again to get better | treinar, praticar | He's {practicing|~rehearsing} in front of the mirror. | Practice makes perfect.
+weird | adjective | very strange | esquisito | Is it just me, or is this {weird|~strange|~odd|~bizarre}? | mais informal que strange
 
 ~talk The suit
 Lucia: Why is Dev wearing a suit? It's Sunday.
@@ -152,11 +152,11 @@ When prices {go} up, people {buy} less, but they {complain} more. | Quando os pr
 
 ~words
 season | noun | one part of the year, or the months when a place is open | estação; temporada | The ski {season} ends in March. | high season, low season; a season pass = passe da temporada
-melt | verb | to change from ice to water | derreter | The snow {melts} on my jacket. | melted cheese; have a meltdown = ter um ataque de nervos
-earn | verb | to get money for your work | ganhar (com trabalho) | She {earns} fifteen dollars an hour. | earn money, earn respect; win = ganhar jogo ou prêmio
+melt | verb | to change from ice to water | derreter | The snow {melts|~thaws} on my jacket. | melted cheese; have a meltdown = ter um ataque de nervos
+earn | verb | to get money for your work | ganhar (com trabalho) | She {earns|~makes|~gets} fifteen dollars an hour. | earn money, earn respect; win = ganhar jogo ou prêmio
 take | verb | to need an amount of time | levar (tempo) | It {takes} ten minutes to walk there. | It takes time = leva tempo; takes me, takes her
 borrow | verb | to use something that belongs to another person and give it back later | pegar emprestado | He always {borrows} my charger. | lend é o contrário: emprestar para alguém
-complain | verb | to say that you are not happy about something | reclamar | Some guests {complain} about everything. | complain about; a complaint = uma reclamação
+complain | verb | to say that you are not happy about something | reclamar | Some guests {complain|~grumble|~whine|~moan} about everything. | complain about; a complaint = uma reclamação
 
 ~talk A normal day
 Rafael: So what's a normal day here?
@@ -268,7 +268,7 @@ The heater {doesn't work}, the landlady {doesn't answer}, and my roommate {doesn
 ~words
 miss | verb | to feel sad because somebody or something isn't with you | sentir falta | I {miss} my mother's cooking. | miss the bus = perder o ônibus; miss a call = perder uma ligação
 matter | verb | to be important | importar | Money doesn't {matter} to him. | It doesn't matter; What's the matter? = o que houve?
-care | verb | to think that something is important | ligar, importar-se | She doesn't {care} what people think. | I don't care pode soar rude; take care = cuide-se
+care | verb | to think that something is important | ligar, importar-se | She doesn't {care|~mind} what people think. | I don't care pode soar rude; take care = cuide-se
 landlady | noun | a woman who owns the house where you rent a room | dona da casa, senhoria | My {landlady} doesn't like loud music. | landlord = homem; tenant = inquilino
 share | verb | to use something together with other people | dividir, compartilhar | We {share} a kitchen, not our food. | share a room, share an idea; shares = ações da bolsa
 polite | adjective | with good manners | educado | He isn't rude. He just doesn't know the {polite} words. | opposite: *rude*; "educated" é quem estudou
@@ -380,12 +380,12 @@ Americans say "Do you have...?" for almost everything. British books also teach 
 {Why do people pay} so much to be cold? | Por que as pessoas pagam tanto para passar frio? == Why do people pay so much to {get|feel} cold?
 
 ~words
-hurt | verb | to give you pain | doer; machucar | Where does it {hurt}? | hurt, hurt, hurt; It hurts here; hurt someone's feelings
+hurt | verb | to give you pain | doer; machucar | Where does it {hurt|~ache}? | hurt, hurt, hurt; It hurts here; hurt someone's feelings
 tight | adjective | too small around a part of the body | apertado | Do the boots feel {tight}? | opposite: loose; a tight budget = orçamento apertado
 mean | verb | to have a meaning | significar, querer dizer | What does "fragile" {mean}? | I mean... = quer dizer...; adjetivo mean = maldoso
-reservation | noun | when you ask a place to keep something for you | reserva | Do you have a {reservation}? | make a reservation; no inglês britânico: booking
+reservation | noun | when you ask a place to keep something for you | reserva | Do you have a {reservation|~booking}? | make a reservation; no inglês britânico: booking
 size | noun | how big something is | tamanho, número | What {size} do you wear? | shoe size; try a different size
-often | adverb | many times | com frequência | How {often} do you ski? | muitos americanos não pronunciam o T
+often | adverb | many times | com frequência | How {often|~frequently|~regularly} do you ski? | muitos americanos não pronunciam o T
 
 ~talk Ten minutes in the boot room
 Grace: Do you ski a lot?
@@ -497,12 +497,12 @@ I {think} it's a bad idea, but I'{m thinking} about it. | Acho uma má ideia, ma
 She {speaks} four languages, and right now she {is arguing} in all of them. | Ela fala quatro línguas, e agora está discutindo em todas elas.
 
 ~words
-sick | adjective | not healthy | doente | Tyler is {sick}, so I'm doing his job. | call in sick = avisar que está doente; seasick = enjoado no mar
+sick | adjective | not healthy | doente | Tyler is {sick|~ill|~unwell}, so I'm doing his job. | call in sick = avisar que está doente; seasick = enjoado no mar
 belong | verb | to be somebody's thing, or to be in the right place | pertencer | Who does this glove {belong} to? | belong to; I feel like I belong here = me sinto em casa
-rise | verb | to go up | subir | Prices are {rising} again. | rise, rose, risen; opposite: fall
-argue | verb | to talk in an angry way with someone who doesn't agree | discutir, brigar | They're {arguing} about money. | an argument = uma discussão; discuss = conversar sobre
-temporary | adjective | only for a short time | temporário | This is a {temporary} job. | opposite: permanent
-extra | adjective | more than normal | extra, a mais | We're working {extra} hours. | "He's so extra" (gíria) = exagerado, dramático
+rise | verb | to go up | subir | Prices are {rising|~going up|~increasing|~climbing} again. | rise, rose, risen; opposite: fall
+argue | verb | to talk in an angry way with someone who doesn't agree | discutir, brigar | They're {arguing|~fighting|~quarreling|~bickering} about money. | an argument = uma discussão; discuss = conversar sobre
+temporary | adjective | only for a short time | temporário | This is a {temporary|~short-term} job. | opposite: permanent
+extra | adjective | more than normal | extra, a mais | We're working {extra|~additional|~more} hours. | "He's so extra" (gíria) = exagerado, dramático
 
 ~talk Where's Tyler?
 Walt: Where's Tyler? He always opens the door for me.
@@ -613,12 +613,12 @@ We {don't have} your size, but I {have} an idea. | Não temos o seu tamanho, mas
 A country can {have} a lot of money and still {have} a lot of poor people. | Um país pode ter muito dinheiro e ainda assim ter muita gente pobre.
 
 ~words
-driver's license | noun | the card that shows you can legally drive | carteira de motorista | Do you have a {driver's license}? | nos EUA serve como identidade; no inglês britânico: driving licence
+driver's license | noun | the card that shows you can legally drive | carteira de motorista | Do you have a {driver's license|~license}? | nos EUA serve como identidade; no inglês britânico: driving licence
 charger | noun | the thing you use to put power in a phone | carregador | Who has a {charger}? Mine is dead. | charge your phone; "my phone is dead" = acabou a bateria
-deposit | noun | money you pay first, and get back if nothing is broken | caução, depósito | Do I have to pay a {deposit}? | get your deposit back; make a deposit no banco
+deposit | noun | money you pay first, and get back if nothing is broken | caução, depósito | Do I have to pay a {deposit|~security deposit}? | get your deposit back; make a deposit no banco
 tool | noun | a thing you use to fix or make something | ferramenta | He has a {tool} for every problem. | toolbox; também um instrumento de trabalho: a useful tool
 cousin | noun | the child of your aunt or uncle | primo, prima | I've got a {cousin} in Boston. | a mesma palavra para homem e mulher
-guess | noun | an answer when you are not sure | palpite, chute | I don't know, but I have a {guess}. | take a guess = chuta; I guess so = acho que sim
+guess | noun | an answer when you are not sure | palpite, chute | I don't know, but I have a {guess|~hunch|~theory}. | take a guess = chuta; I guess so = acho que sim
 
 ~talk The packing list
 Dev: Do you have a warm hat?

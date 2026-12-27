@@ -40,15 +40,15 @@ So I'm {brushing} my teeth, and the mirror {says|goes|~is like}, "Not like that.
 And I{'m like}, "Grandma, that's not your car." | E eu: "Vó, esse carro não é seu." == And {I say|I go|I said}, "Grandma, {that's|this is} not your car." == And {I'm like|I say|I go|I said}, "Grandma, {that|this} car isn't yours."
 He {looks} at the bill, {looks} at me, and {eats} it. | Ele olha para a conta, olha para mim e come a conta. == He looks at the {bill|check}, looks at me, and eats {it|the bill|the check}.
 {Long story short|To make a long story short|~In short}, we're married now. | Resumindo a história, hoje estamos casados. == {Long story short|To make a long story short}, today we're married. == {Long story short|To make a long story short|In short}, we're married today. == In short, today we're married. == {Long story short|To make a long story short}, {we're now married|now we're married}.
-So the central bank {raises} rates, everybody {panics}, and my uncle {buys} a boat. | Aí o banco central sobe os juros, todo mundo entra em pânico, e o meu tio compra um barco. == So the central bank raises interest rates, everybody panics, and my uncle buys a boat. == {Then|And then} the central bank raises {rates|interest rates}, everybody panics, and my uncle buys a boat.
+So the central bank {raises|~hikes} rates, everybody {panics}, and my uncle {buys} a boat. | Aí o banco central sobe os juros, todo mundo entra em pânico, e o meu tio compra um barco. == So the central bank raises interest rates, everybody panics, and my uncle buys a boat. == {Then|And then} the central bank raises {rates|interest rates}, everybody panics, and my uncle buys a boat.
 
 ~words
 anecdote | noun | a short, amusing story about something that really happened | anedota, caso | He has an {anecdote} for every occasion. | não é piada: é um caso real, curto
-embellish | verb | to make a story better by adding things that aren't quite true | enfeitar, florear | He likes to {embellish} the ending. | embellishment
-gist | noun | the main idea, without the details | a essência, o "resumo da ópera" | I only got the {gist} of it. | pronuncia-se com j: "jist"; get the gist
-deadpan | adjective | funny, with a completely serious face | de cara séria, impassível | She has a {deadpan} way of telling jokes. | também verbo: *"No," he deadpanned.*
-carousel | noun | the moving belt that brings your bags at an airport | esteira de bagagens; carrossel | There was one bag left on the {carousel}. | também: carrossel de parque
-suspense | noun | the feeling of waiting and not knowing what will happen | suspense | Stop it. I can't stand the {suspense}. | keep somebody in suspense
+embellish | verb | to make a story better by adding things that aren't quite true | enfeitar, florear | He likes to {embellish|~exaggerate|~dress up} the ending. | embellishment
+gist | noun | the main idea, without the details | a essência, o "resumo da ópera" | I only got the {gist|~main idea|~general idea|~essence} of it. | pronuncia-se com j: "jist"; get the gist
+deadpan | adjective | funny, with a completely serious face | de cara séria, impassível | She has a {deadpan|~dry} way of telling jokes. | também verbo: *"No," he deadpanned.*
+carousel | noun | the moving belt that brings your bags at an airport | esteira de bagagens; carrossel | There was one bag left on the {carousel|~conveyor belt|~belt}. | também: carrossel de parque
+suspense | noun | the feeling of waiting and not knowing what will happen | suspense | Stop it. I can't stand the {suspense|~tension|~uncertainty}. | keep somebody in suspense
 
 ~talk The wrong suitcase
 Rafael: So I'm at the carousel, right? I've been on three planes, I'm wearing every shirt I own, and there's one suitcase left.
@@ -164,12 +164,12 @@ Down {went} the ship, and up {went} the price of fish. | O navio afundou, e o pr
 At the root of every crisis {lies|is|stands|sits|~there's} somebody who was absolutely sure. | Na raiz de toda crise está alguém que tinha certeza absoluta. == At the {root|heart|bottom} of every crisis {is|lies|there's} somebody who was {absolutely|completely} {sure|certain}.
 
 ~words
-strewn | adjective | lying all over the place, without any order | espalhado, esparramado | Papers were {strewn} across the bed. | do verbo strew; strewn with flowers
+strewn | adjective | lying all over the place, without any order | espalhado, esparramado | Papers were {strewn|~scattered|~spread} across the bed. | do verbo strew; strewn with flowers
 contents | noun | the things inside something | conteúdo (o que está dentro) | She emptied the {contents} onto the table. | sempre plural neste sentido; table of contents = sumário
-conspicuous | adjective | very easy to notice | que chama a atenção, conspícuo | He was {conspicuous} in his yellow hat. | conspicuous by his absence; contrário: inconspicuous
-ominous | adjective | making you feel that something bad is going to happen | agourento, ameaçador | There was an {ominous} silence. | de omen = presságio
-sealed | adjective | closed so tightly that you'd have to break it to open it | lacrado, selado | The envelope was {sealed}. | my lips are sealed = minha boca é um túmulo
-rummage | verb | to search by moving everything around | revirar, vasculhar | He {rummaged} through the drawer. | rummage through; a rummage sale = bazar
+conspicuous | adjective | very easy to notice | que chama a atenção, conspícuo | He was {conspicuous|~noticeable|~easy to spot|~hard to miss} in his yellow hat. | conspicuous by his absence; contrário: inconspicuous
+ominous | adjective | making you feel that something bad is going to happen | agourento, ameaçador | There was an {ominous|~eerie} silence. | de omen = presságio
+sealed | adjective | closed so tightly that you'd have to break it to open it | lacrado, selado | The envelope was {sealed|~closed}. | my lips are sealed = minha boca é um túmulo
+rummage | verb | to search by moving everything around | revirar, vasculhar | He {rummaged|~searched|~dug|~went|~looked} through the drawer. | rummage through; a rummage sale = bazar
 
 ~talk The contents
 Dev: Don't touch anything. Just read me the contents.
@@ -287,12 +287,12 @@ It's not the dark {that} I'm afraid of. {It's} who turned off the light. | Não 
 It isn't debt {that} kills a company. {What} kills it {is} the day when nobody will lend to it. | Não é a dívida que mata uma empresa. O que mata é o dia em que ninguém quer emprestar para ela. == {It isn't debt that kills|Debt isn't what kills|Debt doesn't kill} a company. What kills it is the day {nobody|when nobody} {will lend|wants to lend} {to it|it money|it anything}.
 
 ~words
-interrogate | verb | to ask somebody many hard questions for a long time | interrogar | They {interrogated} the parrot for an hour. | interrogation
-pinpoint | verb | to find the exact place, time or cause of something | localizar com precisão, identificar | We can't {pinpoint} the smell. | a ponta de um alfinete: pin + point
-inadvertently | adverb | without meaning to | sem querer, inadvertidamente | He {inadvertently} joined the choir. | adjetivo: inadvertent; contrário: on purpose
-meddle | verb | to get into other people's business when nobody has asked you | intrometer-se | Don't {meddle} in things you don't understand. | meddle in, meddle with; meddlesome
-scrutiny | noun | very careful examination | exame minucioso, escrutínio | The story didn't survive {scrutiny}. | verbo: scrutinize; under scrutiny
-tamper with | phrasal verb | to change something secretly, so that it isn't safe or true anymore | adulterar, mexer em | Somebody has {tampered with} the label. | tamper-proof = inviolável
+interrogate | verb | to ask somebody many hard questions for a long time | interrogar | They {interrogated|~questioned|~grilled} the parrot for an hour. | interrogation
+pinpoint | verb | to find the exact place, time or cause of something | localizar com precisão, identificar | We can't {pinpoint|~locate|~identify} the smell. | a ponta de um alfinete: pin + point
+inadvertently | adverb | without meaning to | sem querer, inadvertidamente | He {inadvertently|~accidentally|~unintentionally|~unknowingly|~unwittingly} joined the choir. | adjetivo: inadvertent; contrário: on purpose
+meddle | verb | to get into other people's business when nobody has asked you | intrometer-se | Don't {meddle|~interfere|~get involved} in things you don't understand. | meddle in, meddle with; meddlesome
+scrutiny | noun | very careful examination | exame minucioso, escrutínio | The story didn't survive {scrutiny|~examination|~inspection}. | verbo: scrutinize; under scrutiny
+tamper with | phrasal verb | to change something secretly, so that it isn't safe or true anymore | adulterar, mexer em | Somebody has {tampered with|~altered|~interfered with|~changed} the label. | tamper-proof = inviolável
 
 ~talk Two lists
 Dev: What we know is this. She's tiny, she likes tea, and she travels without socks.
@@ -410,12 +410,12 @@ Not a word to your mother. {Promise}? | Nem uma palavra para a sua mãe. Promete
 The risk was ours, and the profit {theirs}. | O risco foi nosso, e o lucro, deles. == The risk was ours, and the profit was theirs.
 
 ~words
-swap | verb | to give one thing and get another for it | trocar | Let's {swap} seats. | também substantivo: a swap (em finanças: troca de fluxos)
-terse | adjective | using few words, and perhaps not friendly ones | lacônico, seco | I got a {terse} reply: "No." | mais frio que concise
-rendezvous | noun | a meeting at a time and place that you've agreed on, often in secret | encontro marcado | They had a {rendezvous} by the giraffes. | francês; diz-se RON-day-voo
-discreet | adjective | careful not to be noticed, or not to tell | discreto | We must be {discreet}. | não confunda com discrete = distinto, separado (mesmo som)
-furtive | adjective | done quickly and secretly, as if you were afraid of being seen | furtivo | He gave the suitcase a {furtive} look. | furtively
-hush | noun | a sudden, soft silence | silêncio (que cai de repente) | A {hush} fell over the room. | "Hush!" = psiu!; hush money = suborno pelo silêncio
+swap | verb | to give one thing and get another for it | trocar | Let's {swap|~switch|~trade|~exchange|~change} seats. | também substantivo: a swap (em finanças: troca de fluxos)
+terse | adjective | using few words, and perhaps not friendly ones | lacônico, seco | I got a {terse|~curt|~brief|~short} reply: "No." | mais frio que concise
+rendezvous | noun | a meeting at a time and place that you've agreed on, often in secret | encontro marcado | They had a {rendezvous|~secret meeting|~meeting} by the giraffes. | francês; diz-se RON-day-voo
+discreet | adjective | careful not to be noticed, or not to tell | discreto | We must be {discreet|~careful}. | não confunda com discrete = distinto, separado (mesmo som)
+furtive | adjective | done quickly and secretly, as if you were afraid of being seen | furtivo | He gave the suitcase a {furtive|~sly|~stealthy} look. | furtively
+hush | noun | a sudden, soft silence | silêncio (que cai de repente) | A {hush|~silence} fell over the room. | "Hush!" = psiu!; hush money = suborno pelo silêncio
 
 ~talk By the giraffes
 Vera: You're late.

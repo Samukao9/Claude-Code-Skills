@@ -44,12 +44,12 @@ The soup {poses no threat|~is no threat|~presents no threat} to anybody but the 
 The fund {incurred heavy losses|suffered heavy losses}, and its manager expressed {deep regret} from his yacht. | O fundo teve prejuízos pesados, e o gestor manifestou profundo pesar, do iate dele. == The fund {suffered|had|incurred} heavy losses, and {its|the} manager expressed {his deep regret|deep regret|his deep sorrow|deep sorrow} from his yacht.
 
 ~words
-utterly | adverb | completely | totalmente, absolutamente | I'm {utterly} exhausted. | utterly useless, ridiculous, alone; quase sempre com coisa ruim
-incur | verb | to have to pay for something that you've done | contrair, sofrer (custo, multa, prejuízo) | We've {incurred} a loss every day. | incur costs, debts, a fine; -rr- no passado
-pose | verb | to be or to create a problem; to stand still for a picture | representar (ameaça, problema); posar | Does it {pose} a danger? | pose a threat, a risk, a question
+utterly | adverb | completely | totalmente, absolutamente | I'm {utterly|~completely|~totally|~absolutely} exhausted. | utterly useless, ridiculous, alone; quase sempre com coisa ruim
+incur | verb | to have to pay for something that you've done | contrair, sofrer (custo, multa, prejuízo) | We've {incurred|~suffered|~taken} a loss every day. | incur costs, debts, a fine; -rr- no passado
+pose | verb | to be or to create a problem; to stand still for a picture | representar (ameaça, problema); posar | Does it {pose|~present|~represent} a danger? | pose a threat, a risk, a question
 toll | noun | the harm that something does over time; money you pay to use a road | estrago, custo; pedágio | The winter has taken its {toll}. | take its toll on; death toll
-staunch | adjective | strong and loyal in your support | ferrenho, leal | He's a {staunch} defender of naps. | staunch ally, supporter
-dire | adjective | extremely serious and bad | terrível, desesperador | We're in {dire} need of snow. | dire warning, dire need; in dire straits
+staunch | adjective | strong and loyal in your support | ferrenho, leal | He's a {staunch|~loyal|~strong|~firm|~fierce} defender of naps. | staunch ally, supporter
+dire | adjective | extremely serious and bad | terrível, desesperador | We're in {dire|~desperate|~urgent|~great} need of snow. | dire warning, dire need; in dire straits
 
 ~talk Grass
 Maya: Forty-one degrees. In February.
@@ -166,12 +166,12 @@ In this kitchen it's Grandma who {calls the shots}, and she's four foot ten. | N
 The merger fell through, so we're {back to square one}, with fewer friends and a bigger bill. | A fusão não deu certo, então voltamos à estaca zero, com menos amigos e uma conta maior. == The merger {fell through|didn't work out|failed}, so we're back {to|at} square one, with fewer friends and a {bigger|larger} bill.
 
 ~words
-spill the beans | idiom | to tell something that was meant to be a secret | dar com a língua nos dentes | Who {spilled the beans}? | informal
-red herring | noun | something that leads you away from what matters | pista falsa, cortina de fumaça | The muddy boots were a {red herring}. | literalmente: arenque vermelho
+spill the beans | idiom | to tell something that was meant to be a secret | dar com a língua nos dentes | Who {spilled the beans|~let the cat out of the bag|~blabbed|~told}? | informal
+red herring | noun | something that leads you away from what matters | pista falsa, cortina de fumaça | The muddy boots were a {red herring|~false clue|~false lead}. | literalmente: arenque vermelho
 the elephant in the room | idiom | a big problem that everybody sees and nobody mentions | o assunto que todos evitam | Let's talk about {the elephant in the room}. | address the elephant in the room
-cut corners | idiom | to do something badly in order to save time or money | fazer nas coxas, economizar onde não devia | You can't {cut corners} on brakes. | neutro
-call the shots | idiom | to be the one who decides | mandar, dar as cartas | Who {calls the shots} here? | neutro a informal
-back to square one | idiom | at the beginning again, after a failure | de volta à estaca zero | The cake fell, so it's {back to square one}. | go back to, be back to
+cut corners | idiom | to do something badly in order to save time or money | fazer nas coxas, economizar onde não devia | You can't {cut corners|~skimp} on brakes. | neutro
+call the shots | idiom | to be the one who decides | mandar, dar as cartas | Who {calls the shots|~decides|~is in charge|~is the boss|~makes the decisions} here? | neutro a informal
+back to square one | idiom | at the beginning again, after a failure | de volta à estaca zero | The cake fell, so it's {back to square one|~back to the drawing board|~back to the start}. | go back to, be back to
 
 ~talk Doughnuts
 Whitlock: Team, let's not beat around the bush. The ball's in our court, and we have to hit it out of the park.
@@ -287,10 +287,10 @@ It {wasn't the best} cake that I've ever eaten. We buried it. | Não foi o melho
 "Our results are {somewhat below|slightly below|a little below} expectations." In other words, somebody has turned off the lights. | "Nossos resultados estão um pouco abaixo do esperado." Em outras palavras, cortaram a luz. == "Our results are {a bit|slightly|somewhat|a little} below {expectations|what we expected}." In other words, {somebody has turned off the lights|they've turned off the lights|they've cut off the power|they've cut the power|they cut the power|the power has been cut}. == "Our results are {a bit|slightly|somewhat|a little} below {expectations|what we expected}." In other words, {they cut|they've cut} {the electricity|off the electricity}.
 
 ~words
-veiled | adjective | half hidden, so that you can feel it but not prove it | velado | It was a {veiled} threat. | de veil = véu; thinly veiled = mal disfarçado
-subtext | noun | the meaning under the words | subentendido, subtexto | The {subtext} was louder than the text. | sem plural na maioria dos usos
-condescending | adjective | talking to people as if they were less clever than you | condescendente, com ar de superior | He has a {condescending} smile. | mais forte que em português: é ofensivo
-sarcasm | noun | saying the opposite of what you mean, in order to hurt or amuse | sarcasmo | Is that {sarcasm}? | adjetivo: sarcastic
+veiled | adjective | half hidden, so that you can feel it but not prove it | velado | It was a {veiled|~disguised|~hidden} threat. | de veil = véu; thinly veiled = mal disfarçado
+subtext | noun | the meaning under the words | subentendido, subtexto | The {subtext|~hidden meaning} was louder than the text. | sem plural na maioria dos usos
+condescending | adjective | talking to people as if they were less clever than you | condescendente, com ar de superior | He has a {condescending|~patronizing|~superior} smile. | mais forte que em português: é ofensivo
+sarcasm | noun | saying the opposite of what you mean, in order to hurt or amuse | sarcasmo | Is that {sarcasm|~irony}? | adjetivo: sarcastic
 backhanded | adjective | said as a compliment, but with an insult inside | (elogio) que é uma alfinetada | It was a {backhanded} compliment. | literalmente: de revés, com as costas da mão
 read between the lines | idiom | to find a meaning that isn't said openly | ler nas entrelinhas | You have to {read between the lines}. | igual ao português
 
@@ -403,7 +403,7 @@ He can't put up that noise. => He can't put up with that noise. | He can't stand
 An American gets food to go, and a Brit gets a takeaway. In an American office, a takeaway is the thing that you're supposed to remember, and it can't be eaten.
 
 ~say
-There's been an {outbreak} of good manners, and nobody knows where it {broke out|~started|~began}. | Houve um surto de boas maneiras, e ninguém sabe onde começou. == There was an outbreak of good manners, and nobody knows where it {started|began|broke out}.
+There's been an {outbreak} of good manners, and nobody knows where it {broke out|~started|~began|~originated}. | Houve um surto de boas maneiras, e ninguém sabe onde começou. == There was an outbreak of good manners, and nobody knows where it {started|began|broke out}.
 After the {breakup} he had a {breakdown}, and then a {breakthrough}: he learned to cook. | Depois da separação ele teve um colapso, e depois um grande avanço: aprendeu a cozinhar. == After the {breakup|separation} he had a breakdown, and then a {breakthrough|big breakthrough}: he learned {to|how to} cook.
 The {runaway} bride was {picked up} by the {getaway} car. | A noiva em fuga foi apanhada pelo carro da fuga. == The runaway bride was caught by the getaway car.
 She won't {put up with} any more {put-downs|~insults}. | Ela não vai mais aturar humilhações. == She won't put up with {put-downs|humiliation|insults} {anymore|any longer}. == She won't take {any more humiliation|any more put-downs|any more insults}.
@@ -411,12 +411,12 @@ They {did away with} the old rules, and then with the people who remembered them
 First came the {buyout}, then the {layoffs}, and then the {cover-up}. | Primeiro veio a compra da empresa, depois as demissões, e depois o acobertamento. == First came the {buyout|purchase of the company|acquisition}, then {came the layoffs|the layoffs}, and then the cover-up.
 
 ~words
-layoff | noun | the act of ending somebody's job because there isn't enough work or money | demissão (por corte) | There'll be no {layoffs} this winter. | verbo: lay off; diferente de fire (por culpa)
-setback | noun | a problem that makes something slower or worse | revés, contratempo | It's only a {setback}. | suffer a setback
+layoff | noun | the act of ending somebody's job because there isn't enough work or money | demissão (por corte) | There'll be no {layoffs|~job cuts|~redundancies} this winter. | verbo: lay off; diferente de fire (por culpa)
+setback | noun | a problem that makes something slower or worse | revés, contratempo | It's only a {setback|~hitch|~delay}. | suffer a setback
 turnover | noun | how fast workers leave and are replaced | rotatividade | The {turnover} of babysitters was high. | no Reino Unido também: faturamento
 breakthrough | noun | a sudden, important step forward | avanço, descoberta decisiva | It's a {breakthrough} in soup science. | make a breakthrough
-standoff | noun | a situation in which neither side can win or will move | impasse, queda de braço | There was a {standoff} between the cat and the vacuum cleaner. | end in a standoff
-phase out | phrasal verb | to stop using something little by little | eliminar aos poucos | They're {phasing out} the old boots. | contrário: phase in
+standoff | noun | a situation in which neither side can win or will move | impasse, queda de braço | There was a {standoff|~stalemate|~deadlock|~face-off} between the cat and the vacuum cleaner. | end in a standoff
+phase out | phrasal verb | to stop using something little by little | eliminar aos poucos | They're {phasing out|~getting rid of|~discontinuing} the old boots. | contrário: phase in
 
 ~talk Overdue
 Maya: The lift broke down at nine, the furnace at ten, and Jim at eleven.
@@ -533,11 +533,11 @@ In the kitchen it's {a rumor|gossip}. In the newspaper it's {a source}. | Na coz
 When I do it, it's {a bold investment|~a daring investment}. When he does it, it's {a gamble|~a bet}. | Quando sou eu, é um investimento ousado. Quando é ele, é uma aposta. == When it's me, it's a {bold|daring} investment. When it's him, it's a {gamble|bet}.
 
 ~words
-headstrong | adjective | determined to do what you want, whatever anybody says | cabeça-dura, voluntarioso | She was {headstrong} at five, and she still is. | mais cheio de vida que stubborn
-frugal | adjective | careful to spend and use only what you need | econômico, frugal | They live a {frugal} life. | FROO-gul; positivo
-stingy | adjective | not wanting to spend or share | mão de vaca, sovina | Don't be {stingy} with the butter. | STIN-jee; o g soa j
-nosy | adjective | too interested in other people's private lives | enxerido, bisbilhoteiro | We have very {nosy} neighbors. | de nose: quem mete o nariz
-shrewd | adjective | quick to see how things really are, especially in business | astuto, perspicaz | That was a {shrewd} move. | shrewd investor, guess
+headstrong | adjective | determined to do what you want, whatever anybody says | cabeça-dura, voluntarioso | She was {headstrong|~stubborn|~willful|~strong-willed} at five, and she still is. | mais cheio de vida que stubborn
+frugal | adjective | careful to spend and use only what you need | econômico, frugal | They live a {frugal|~thrifty|~simple} life. | FROO-gul; positivo
+stingy | adjective | not wanting to spend or share | mão de vaca, sovina | Don't be {stingy|~cheap|~mean} with the butter. | STIN-jee; o g soa j
+nosy | adjective | too interested in other people's private lives | enxerido, bisbilhoteiro | We have very {nosy|~curious|~inquisitive} neighbors. | de nose: quem mete o nariz
+shrewd | adjective | quick to see how things really are, especially in business | astuto, perspicaz | That was a {shrewd|~clever|~smart} move. | shrewd investor, guess
 connotation | noun | a feeling or idea that a word carries besides its meaning | conotação | The word has a bad {connotation}. | negative, positive connotations
 
 ~talk One word

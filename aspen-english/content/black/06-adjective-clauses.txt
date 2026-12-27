@@ -46,11 +46,11 @@ It was a summer {when|in which} nobody said what they meant. | Foi um verão em 
 The people {who|that} save the most are often those {to whom} nobody lent anything. | As pessoas que mais poupam são muitas vezes aquelas a quem ninguém emprestou nada. == The people {who|that} save the most are often {those|the ones} nobody {lent|has lent|ever lent} anything to. == The people {who|that} save the most are often {those|the ones} to whom nobody {has lent|ever lent} anything.
 
 ~words
-ancestor | noun | a person in your family who lived long ago | antepassado | My {ancestors} were pirates. | ancestral; contrário: descendant
-heirloom | noun | a precious thing that a family hands down | relíquia de família | This ring is a family {heirloom}. | o h é mudo: AIR-loom
+ancestor | noun | a person in your family who lived long ago | antepassado | My {ancestors|~forefathers} were pirates. | ancestral; contrário: descendant
+heirloom | noun | a precious thing that a family hands down | relíquia de família | This ring is a family {heirloom|~treasure}. | o h é mudo: AIR-loom
 founder | noun | the person who started a company or a town | fundador | The {founder} slept in the barn. | to found, founded, founded = fundar
-notorious | adjective | famous for something bad | famigerado, de má fama | He was a {notorious} cheat. | cuidado: não é "notório" no bom sentido (well-known)
-eccentric | adjective | strange in an interesting way | excêntrico | She had an {eccentric} aunt. | ik-SEN-trik
+notorious | adjective | famous for something bad | famigerado, de má fama | He was a {notorious|~well-known|~known} cheat. | cuidado: não é "notório" no bom sentido (well-known)
+eccentric | adjective | strange in an interesting way | excêntrico | She had an {eccentric|~odd|~unusual} aunt. | ik-SEN-trik
 ally | noun | a person or a country that's on your side | aliado | They needed an {ally}. | verbo: ally yourself with; alley = beco
 
 ~talk The brooch
@@ -179,11 +179,11 @@ I met the twins{, one of whom} was asleep. | Conheci os gêmeos, um dos quais es
 The fund lost money in 2008{, which} it explains on page ninety{, in very small letters|, in very small print|~, in tiny letters}. | O fundo perdeu dinheiro em 2008, o que explica na página noventa, em letras bem pequenas. == The fund lost money in 2008, which it explains on page ninety in {very small|very fine|tiny} {letters|print|type}.
 
 ~words
-loophole | noun | a mistake in a law or a contract that lets you escape it | brecha, lacuna na lei | The lawyers found a {loophole}. | tax loophole = brecha fiscal
-void | adjective | with no legal value | nulo, sem efeito | Without a signature, it's {void}. | null and void; the void = o vazio
+loophole | noun | a mistake in a law or a contract that lets you escape it | brecha, lacuna na lei | The lawyers found a {loophole|~way out}. | tax loophole = brecha fiscal
+void | adjective | with no legal value | nulo, sem efeito | Without a signature, it's {void|~invalid|~worthless|~null and void|~not valid}. | null and void; the void = o vazio
 verdict | noun | the decision of a jury, or an opinion after a test | veredito | What's the {verdict} on the soup? | reach a verdict
-pedantic | adjective | caring too much about small rules | pedante, preciosista | Don't be {pedantic}. | a pedant
-misinterpret | verb | to understand something in the wrong way | interpretar mal | They {misinterpreted} the silence. | misinterpretation; mis- = mal, errado
+pedantic | adjective | caring too much about small rules | pedante, preciosista | Don't be {pedantic|~nitpicky|~picky}. | a pedant
+misinterpret | verb | to understand something in the wrong way | interpretar mal | They {misinterpreted|~misunderstood|~misread} the silence. | misinterpretation; mis- = mal, errado
 semicolon | noun | the mark between a comma and a period | ponto e vírgula | A {semicolon} never hurt anybody. | colon = dois-pontos; period = ponto
 
 ~talk Clause nine
@@ -308,11 +308,11 @@ Anyone {hoping to be understood|~who hopes to be understood|~wanting to be under
 Companies {selling at a loss|~that sell at a loss|~which sell at a loss} hope to be the last ones {left standing|~standing|~still standing}. | As empresas que vendem com prejuízo esperam ser as últimas a ficar de pé. == Companies {that sell|selling} at a loss hope to be {the last ones|the last} {standing|left standing|still standing|to remain standing|to be left standing}.
 
 ~words
-cave | noun | a large hole under the ground or in a hill | caverna, gruta | The cheese sleeps in a {cave}. | cave in = ceder, desabar; adega = cellar
-adjacent | adjective | right next to | adjacente, vizinho | The farms are {adjacent}. | adjacent to
-dimly lit | phrase | with very little light | mal iluminado, à meia-luz | It was a {dimly lit} room. | dim = fraco (luz); lit = particípio de light
-damp | adjective | a little wet, and usually cold | úmido | The walls are {damp}. | humid = úmido (clima); moist = úmido (bolo)
-labyrinth | noun | a place full of confusing passages | labirinto | The cellar is a {labyrinth}. | LAB-uh-rinth; a maze
+cave | noun | a large hole under the ground or in a hill | caverna, gruta | The cheese sleeps in a {cave|~cavern}. | cave in = ceder, desabar; adega = cellar
+adjacent | adjective | right next to | adjacente, vizinho | The farms are {adjacent|~next to each other|~side by side}. | adjacent to
+dimly lit | phrase | with very little light | mal iluminado, à meia-luz | It was a {dimly lit|~poorly lit|~badly lit|~dark|~dim} room. | dim = fraco (luz); lit = particípio de light
+damp | adjective | a little wet, and usually cold | úmido | The walls are {damp|~wet|~moist}. | humid = úmido (clima); moist = úmido (bolo)
+labyrinth | noun | a place full of confusing passages | labirinto | The cellar is a {labyrinth|~maze}. | LAB-uh-rinth; a maze
 inscription | noun | words cut into stone or metal | inscrição (gravada) | There's an {inscription} over the door. | inscrição em curso = registration
 
 ~talk Fifty steps down

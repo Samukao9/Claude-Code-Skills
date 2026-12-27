@@ -46,11 +46,11 @@ Not only he sings, but he also cooks. => Not only does he sing, but he also cook
 {Rarely does|Seldom does} a market {ring} the bell before it falls. | Raramente um mercado toca o sino antes de cair. == A market {rarely|seldom} rings the bell before {it falls|falling}. == {Rarely|Seldom} does a market ring the bell before falling. == {Rarely|Seldom} does a market ring a bell before {it falls|falling}. == A market {rarely|seldom} rings a bell before {it falls|falling}.
 
 ~words
-unprecedented | adjective | never having happened before | sem precedentes, inédito | It was an {unprecedented} silence. | precedent = precedente
+unprecedented | adjective | never having happened before | sem precedentes, inédito | It was an {unprecedented|~unheard-of} silence. | precedent = precedente
 eloquent | adjective | using words beautifully and clearly | eloquente | It was an {eloquent} speech. | eloquence
 understatement | noun | saying less than the truth, often as a joke | atenuação, "dizer o mínimo" | "It's a bit cold" was an {understatement}. | contrário: exaggeration
-scarcely | adverb | almost not; hardly | mal, quase não | I could {scarcely} breathe. | já é negativo; vem de scarce = escasso
-heartfelt | adjective | deeply and honestly felt | sincero, sentido | It was a {heartfelt} apology. | heartfelt thanks
+scarcely | adverb | almost not; hardly | mal, quase não | I could {scarcely|~hardly|~barely} breathe. | já é negativo; vem de scarce = escasso
+heartfelt | adjective | deeply and honestly felt | sincero, sentido | It was a {heartfelt|~sincere|~genuine} apology. | heartfelt thanks
 uproar | noun | a lot of noise and shouting from many people | alvoroço, tumulto | The room was in an {uproar}. | in an uproar; apesar da cara, não vem de roar (rugir)
 
 ~talk The right cup
@@ -170,16 +170,16 @@ He's {capable of} murder and {incapable of} making toast. | Ele é capaz de mata
 I'm {opposed to|~against} mornings and {in favor of|~for} breakfast. | Sou contra as manhãs e a favor do café da manhã.
 She {blamed} the moon {for} {the tides|the tide} and me {for} the rest. | Ela culpou a Lua pelas marés, e a mim pelo resto.
 Nothing can {prevent|stop|~keep} a grandmother {from} feeding you. | Nada pode impedir uma avó de te alimentar.
-They {hid} the truth {from} everyone who {asked for} it. | Eles esconderam a verdade de todos que a pediram. == They hid the truth from all those who asked for it. == They hid the truth from everyone who asked.
+They {hid|~concealed} the truth {from} everyone who {asked for} it. | Eles esconderam a verdade de todos que a pediram. == They hid the truth from all those who asked for it. == They hid the truth from everyone who asked.
 Markets are {prone to} panic and quick to {recover from} it, until they don't. | Os mercados são propensos ao pânico e rápidos em se recuperar dele, até que não.
 
 ~words
 commit to | phrasal verb | to promise to give your time or money to something | comprometer-se com | I'm not ready to {commit to} a goat. | commitment
-adhere to | phrasal verb | to follow a rule exactly; to stick | seguir à risca; aderir | We {adhere to} the rules of the table. | adhesive = adesivo
-refrain from | phrasal verb | to stop yourself from doing something | abster-se de | Please {refrain from} whistling. | formal; um refrain = um refrão
-entitled to | phrase | having the right to something | com direito a | You're {entitled to} a day off. | entitled sozinho = mimado, que se acha
+adhere to | phrasal verb | to follow a rule exactly; to stick | seguir à risca; aderir | We {adhere to|~stick to|~follow|~obey|~abide by|~keep to} the rules of the table. | adhesive = adesivo
+refrain from | phrasal verb | to stop yourself from doing something | abster-se de | Please {refrain from|~stop|~avoid} whistling. | formal; um refrain = um refrão
+entitled to | phrase | having the right to something | com direito a | You're {entitled to|~eligible for|~owed} a day off. | entitled sozinho = mimado, que se acha
 prone to | phrase | likely to do or to suffer something bad | propenso a | He's {prone to} accidents. | accident-prone
-acquainted with | phrase | knowing somebody or something a little | que conhece (superficialmente) | Are you {acquainted with} the rules? | get acquainted with; an acquaintance
+acquainted with | phrase | knowing somebody or something a little | que conhece (superficialmente) | Are you {acquainted with|~familiar with|~aware of} the rules? | get acquainted with; an acquaintance
 
 ~talk Two empty chairs
 Dolores: You're leaving on Friday, and we're used to being five.
@@ -301,12 +301,12 @@ She never apologizes. {Likewise|Similarly|~In the same way}, her parrot admits n
 The company had one real asset, {namely} trust, and it wasn't on the balance sheet. | A empresa tinha um único ativo de verdade, a confiança, e ele não estava no balanço. == The {company|firm} had {one|only one|a single} real asset, trust, and it wasn't on the balance sheet.
 
 ~words
-furthermore | adverb | and there's something more | além disso, ademais | {Furthermore}, he can't cook. | formal; sinônimo: moreover
-namely | adverb | that is to say; used to give the exact names | a saber, isto é | One person knew, {namely} Gus. | não é "por exemplo"
-likewise | adverb | in the same way | do mesmo modo, igualmente | She sat down, and he did {likewise}. | "Nice to meet you." "Likewise."
-thorough | adjective | careful, and leaving nothing out | minucioso, completo | It was a {thorough} report. | não confunda: through, though, thought
-milestone | noun | an important point in a life or a project | marco | It's a {milestone} for both families. | literalmente: marco de estrada
-conclude | verb | to finish; to decide after thinking | concluir | Let me {conclude} with a warning. | in conclusion; jump to conclusions
+furthermore | adverb | and there's something more | além disso, ademais | {Furthermore|~Moreover|~Besides|~In addition|~Also|~What's more|~Plus}, he can't cook. | formal; sinônimo: moreover
+namely | adverb | that is to say; used to give the exact names | a saber, isto é | One person knew, {namely|~that is} Gus. | não é "por exemplo"
+likewise | adverb | in the same way | do mesmo modo, igualmente | She sat down, and he did {likewise|~the same|~too}. | "Nice to meet you." "Likewise."
+thorough | adjective | careful, and leaving nothing out | minucioso, completo | It was a {thorough|~detailed|~careful|~complete|~comprehensive} report. | não confunda: through, though, thought
+milestone | noun | an important point in a life or a project | marco | It's a {milestone|~landmark} for both families. | literalmente: marco de estrada
+conclude | verb | to finish; to decide after thinking | concluir | Let me {conclude|~finish|~end|~close} with a warning. | in conclusion; jump to conclusions
 
 ~talk Two envelopes
 Okafor: I've read your report. It's thorough, it's clear, and it's furthermore the only one that's ever made me hungry.

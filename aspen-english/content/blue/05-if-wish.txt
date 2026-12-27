@@ -42,9 +42,9 @@ I{'d be} grateful if you {would take|took|could take} your foot off my hand. | E
 If the interest rate {goes} up, we{'ll pay} more; if it {doubled}, we{'d have} to sell. | Se a taxa de juros subir, pagaremos mais; se dobrasse, teríamos que vender. == If the interest rate {rises|increases}, we'll pay more; if it doubled, we'd have to sell. == If interest rates {go up|rise|increase}, we'll pay more; if they doubled, we'd have to sell.
 
 ~words
-odds | noun | how likely something is | chances, probabilidade | The {odds} are terrible. | against all odds = contra todas as probabilidades
-likely | adjective | probable | provável | It isn't very {likely}. | unlikely; likelihood
-afford | verb | to have enough money for something | ter dinheiro para | We can't {afford} it. | affordable = acessível
+odds | noun | how likely something is | chances, probabilidade | The {odds|~chances} are terrible. | against all odds = contra todas as probabilidades
+likely | adjective | probable | provável | It isn't very {likely|~probable}. | unlikely; likelihood
+afford | verb | to have enough money for something | ter dinheiro para | We can't {afford|~pay for} it. | affordable = acessível
 double | verb | to become twice as big | dobrar | The price has {doubled}. | a double room; triple
 refund | noun | money that you get back | reembolso | If it's broken, ask for a {refund}. | noun: RE-fund; verb: re-FUND
 investment | noun | money that you put into something to make more | investimento | It's a strange {investment}. | invest in; investor
@@ -161,7 +161,7 @@ I wish there {were|was} a button for this. | Queria que existisse um botão para
 If money {weren't|wasn't} a problem, half of these people {would be} musicians. | Se o dinheiro não fosse problema, metade destas pessoas seria de músicos. == If money {were|was} {no object|not a problem|no problem}, half of these people would be musicians.
 
 ~words
-unbearable | adjective | too bad to accept | insuportável | The noise is {unbearable}. | bear, bore, borne = suportar; can't bear
+unbearable | adjective | too bad to accept | insuportável | The noise is {unbearable|~intolerable|~insufferable}. | bear, bore, borne = suportar; can't bear
 straight | adjective | not curved, not curly | reto, liso | I wish the line were {straight}. | straight hair; go straight ahead
 musician | noun | a person who plays music | músico | She's a real {musician}. | music, musical; CI com som de SH
 insomnia | noun | when you can't sleep | insônia | He has {insomnia}. | in-SOM-ni-a
@@ -282,11 +282,11 @@ If they {had read} the last page, they {wouldn't have bought} the bank, and we{'
 
 ~words
 worm | noun | a long soft animal without legs | minhoca, verme | The early bird gets the {worm}. | rima com term
-consequence | noun | a result of an action | consequência | It had terrible {consequences}. | CON-se-quence
-sooner | adverb | earlier | antes, mais cedo | I should have come {sooner}. | sooner or later; the sooner the better
-seal | verb | to close tightly | lacrar, selar | The envelope was {sealed}. | a seal também = foca
-hurt | adjective | sad because of what someone did | magoado | He was deeply {hurt}. | hurt someone's feelings
-fate | noun | what must happen in your life | destino | Maybe it was {fate}. | fatal, fateful; destination = lugar de destino
+consequence | noun | a result of an action | consequência | It had terrible {consequences|~results|~effects|~repercussions}. | CON-se-quence
+sooner | adverb | earlier | antes, mais cedo | I should have come {sooner|~earlier|~before}. | sooner or later; the sooner the better
+seal | verb | to close tightly | lacrar, selar | The envelope was {sealed|~closed}. | a seal também = foca
+hurt | adjective | sad because of what someone did | magoado | He was deeply {hurt|~wounded|~offended|~upset}. | hurt someone's feelings
+fate | noun | what must happen in your life | destino | Maybe it was {fate|~destiny}. | fatal, fateful; destination = lugar de destino
 
 ~talk Open when you win
 Walt: "Open when you win." I never won. So I never opened it.
@@ -404,11 +404,11 @@ I wish I{'d been} there to see it, and I {hope} somebody filmed it. | Queria ter
 Everybody {wishes} the central bank {would cut|would lower} rates, except the people who live on the interest. | Todo mundo queria que o banco central cortasse os juros, menos quem vive deles. == Everybody {wishes the central bank would|wants the central bank to} {cut|lower} {rates|interest rates|interest}, except {the people|people|those} who live {on|off} {the interest|them|it}. == Everybody wanted the central bank to {cut|lower} {rates|interest rates|interest}, except {the people|people|those} who live {on|off} {the interest|them|it}.
 
 ~words
-commute | noun | the trip between home and work | trajeto para o trabalho | It's a two-hour {commute}. | commuter; commute (verb)
+commute | noun | the trip between home and work | trajeto para o trabalho | It's a two-hour {commute|~trip|~drive|~ride|~journey}. | commuter; commute (verb)
 interest | noun | extra money paid on a loan | juros | We pay six percent {interest}. | interest rate; também = interesse
-interrupt | verb | to speak or act while someone is busy | interromper | I wish you wouldn't {interrupt}. | interruption
+interrupt | verb | to speak or act while someone is busy | interromper | I wish you wouldn't {interrupt|~butt in|~cut in}. | interruption
 original | adjective | the first one, not a copy | original | The judge wants the {original} page. | o-RIG-i-nal
-match | verb | to be the same or go well together | combinar, encaixar | The two halves {match}. | a perfect match
+match | verb | to be the same or go well together | combinar, encaixar | The two halves {match|~fit together|~go together|~fit}. | a perfect match
 court | noun | a place where a judge decides | tribunal; quadra | See you in {court}. | tennis court; go to court
 
 ~talk Two halves

@@ -32,7 +32,7 @@ warm up | aquecer, aquecer-se | Come in and warm {up}. | Entre e se aqueça.
 back up | dar apoio, fazer cópia, dar ré | Back {up} your files. | Faça uma cópia dos seus arquivos.
 beat up | dar uma surra em | Someone beat him {up}. | Alguém deu uma surra nele.
 break up | terminar o namoro | They broke {up} in March. | Eles terminaram em março.
-clean up | limpar tudo | It took two hours to clean {up}. | Levou duas horas para limpar tudo.
+clean up | limpar tudo | It took two hours to clean {up}. | Levou duas horas para fazer a limpeza.
 clear up | melhorar (o tempo), esclarecer | The sky cleared {up} after lunch. | O céu abriu depois do almoço.
 dress up | arrumar-se bem, fantasiar-se | Do we have to dress {up}? | Precisamos ir de roupa social?
 end up | acabar (em um lugar, fazendo algo) | We ended {up} sleeping at the airport. | Acabamos dormindo no aeroporto.
@@ -81,7 +81,7 @@ hand out | distribuir na mão | Can you hand {out} these forms? | Você pode dis
 leave out | deixar de fora | You left {out} the best part. | Você deixou de fora a melhor parte.
 lock out | trancar do lado de fora | I locked myself {out}. | Tranquei a porta e fiquei do lado de fora.
 look out | ficar de olho no perigo | Look {out}! There's a car coming. | Cuidado! Vem vindo um carro.
-point out | chamar a atenção para | She pointed {out} two mistakes. | Ela mostrou dois erros.
+point out | chamar a atenção para | She pointed {out|~to} two mistakes. | Ela mostrou dois erros.
 stay out | ficar fora de casa | He stayed {out} all night. | Ele passou a noite toda fora.
 take out | tirar, levar para fora | Whose turn is it to take {out} the trash? | De quem é a vez de levar o lixo?
 throw out | jogar fora | I threw {out|away} my old gloves. | Joguei fora as minhas luvas velhas.
@@ -134,7 +134,7 @@ call off | cancelar | The race was called {off}. | A corrida foi cancelada.
 cut off | cortar, interromper a ligação | We got cut {off}. | A ligação caiu.
 doze off | cochilar | I dozed {off} on the bus. | Cochilei no ônibus.
 drop off | deixar (alguém em um lugar) | Drop me {off} at the corner. | Me deixe na esquina.
-fall off | cair de cima de | He fell {off} his bike. | Ele caiu da bicicleta.
+fall off | cair de cima de | He fell {off|~from} his bike. | Ele caiu da bicicleta.
 get off | descer (do ônibus, do trem) | Where do we get {off}? | Onde a gente desce?
 go off | tocar (o alarme), explodir | My alarm didn't go {off}. | O meu alarme não tocou.
 lay off | demitir por falta de trabalho | They laid {off} ten people. | Demitiram dez pessoas.
@@ -152,9 +152,9 @@ turn off | desligar | Turn {off} the engine. | Desligue o motor.
 = away e back | Away abre distância, e back desfaz o caminho até o ponto de partida. São duas setas opostas: go away, come back.
 blow away | levar com o vento | My hat blew {away|off}. | O vento levou o meu chapéu.
 call back | retornar a ligação | I'll call you {back} later. | Eu retorno a ligação mais tarde.
-come back | voltar | When are you coming {back}? | Quando você volta?
+come back | voltar | When are you coming {back|~home}? | Quando você volta?
 get away | escapar | The thief got {away}. | O ladrão escapou.
-get back | voltar, chegar de volta | We got {back} at midnight. | Voltamos à meia-noite.
+get back | voltar, chegar de volta | We got {back|~home} at midnight. | Voltamos à meia-noite.
 give away | dar (de graça), doar | I gave {away} my old jacket. | Dei a minha jaqueta velha.
 give back | devolver | Give me {back} my keys. | Devolva as minhas chaves.
 go away | ir embora, viajar | We're going {away} for the weekend. | Vamos viajar no fim de semana.

@@ -48,12 +48,12 @@ For the British a team, a government or a family can be plural: "The team are ti
 {The number of} people out of work {has} fallen, but so {have} wages. | O número de desempregados caiu, mas os salários também. == The number of {people out of work|unemployed people} {has fallen|fell|has dropped|dropped}, but {so have wages|so have salaries|so did wages|so did salaries|wages have too|salaries have too|wages did too|salaries did too}. == The number of {unemployed|unemployed people} {fell|has fallen|dropped}, but wages {fell too|did too|fell as well|did as well}.
 
 ~words
-staff | noun | all the people who work in a place | equipe, quadro de funcionários | The {staff} is very small. | uma pessoa só: a staff member; no singular: the staff is
-discrepancy | noun | a difference between two things that should be the same | discrepância | There's a {discrepancy} of one person. | plural: discrepancies
-data | noun | facts and numbers | dados | The {data} tells a strange story. | ciência: the data are; empresas: the data is
-criterion | noun | a rule for judging something | critério | What's the main {criterion}? | plural: criteria
+staff | noun | all the people who work in a place | equipe, quadro de funcionários | The {staff|~team|~crew|~workforce} is very small. | uma pessoa só: a staff member; no singular: the staff is
+discrepancy | noun | a difference between two things that should be the same | discrepância | There's a {discrepancy|~difference|~mismatch} of one person. | plural: discrepancies
+data | noun | facts and numbers | dados | The {data|~information} tells a strange story. | ciência: the data are; empresas: the data is
+criterion | noun | a rule for judging something | critério | What's the main {criterion|~standard|~requirement}? | plural: criteria
 phenomenon | noun | something that happens, and can be studied | fenômeno | It's a well-known {phenomenon}. | plural: phenomena
-proportion | noun | a part of a whole | proporção, parcela | A large {proportion} of the milk is lost. | out of proportion = desproporcional
+proportion | noun | a part of a whole | proporção, parcela | A large {proportion|~part|~portion|~percentage|~share|~amount} of the milk is lost. | out of proportion = desproporcional
 
 ~talk Eighty-eight on the list
 Harriet: The number of employees is wrong. Do it again.
@@ -184,11 +184,11 @@ It's a {ten-million-dollar} company with a {ten-dollar} chair. | É uma empresa 
 
 ~words
 merger | noun | when two companies become one | fusão | The {merger} will take six months. | M&A = mergers and acquisitions
-acquire | verb | to buy, or to get, something important | adquirir | They {acquired} a smaller company. | acquisition; an acquired taste = gosto que se adquire
-feud | noun | a long and bitter fight between two families or groups | rixa, briga de famílias | The {feud} began in 1961. | rima com "food" e "*rude*"
-household | noun | all the people who live in one house | lar, domicílio | It's a {household} of nine. | a household name = nome que todos conhecem
-heritage | noun | what a family or a country hands down from the past | patrimônio, legado cultural | Cheese is our {heritage}. | dinheiro de herança = inheritance
-counterpart | noun | the person who has the same job on the other side | homólogo, equivalente | Call your {counterpart} at Brandt's. | our counterparts in London
+acquire | verb | to buy, or to get, something important | adquirir | They {acquired|~bought|~purchased|~took over} a smaller company. | acquisition; an acquired taste = gosto que se adquire
+feud | noun | a long and bitter fight between two families or groups | rixa, briga de famílias | The {feud|~dispute|~quarrel|~conflict} began in 1961. | rima com "food" e "*rude*"
+household | noun | all the people who live in one house | lar, domicílio | It's a {household|~family} of nine. | a household name = nome que todos conhecem
+heritage | noun | what a family or a country hands down from the past | patrimônio, legado cultural | Cheese is our {heritage|~legacy|~tradition}. | dinheiro de herança = inheritance
+counterpart | noun | the person who has the same job on the other side | homólogo, equivalente | Call your {counterpart|~opposite number|~equivalent} at Brandt's. | our counterparts in London
 
 ~talk Highway 9
 Inês: This is the Kowalskis' side of the window, and that's the Brandts'.
@@ -314,12 +314,12 @@ She has {an} aunt in every port and {a} deep knowledge of {soup}. | Ela tem uma 
 {Inflation} is {a} number until you go to {the} supermarket. | Inflação é um número até você ir ao supermercado. == Inflation is {a number|just a number} until you go to the {supermarket|grocery store}.
 
 ~words
-cattle | noun | cows and bulls, as a group | gado | The {cattle} are eating. | sempre plural, sem singular
+cattle | noun | cows and bulls, as a group | gado | The {cattle|~cows|~livestock} are eating. | sempre plural, sem singular
 herd | noun | a group of animals that live together | rebanho, manada | The {herd} follows the bell. | herd mentality = comportamento de manada
 barn | noun | a big farm building for animals or hay | celeiro, estábulo | There's a piano in the {barn}. | não confunda com burn
-dairy | noun | a place where milk becomes butter and cheese | laticínio, leiteria | They run a small {dairy}. | dairy products = laticínios; diary = diário
+dairy | noun | a place where milk becomes butter and cheese | laticínio, leiteria | They run a small {dairy|~creamery}. | dairy products = laticínios; diary = diário
 mold | noun | the soft blue or green stuff that grows on old food | mofo; molde | The {mold} is the best part. | break the mold = fugir do padrão; UK: mould
-yield | verb | to produce; to give way | render, produzir; ceder | One cow {yields} eight gallons a day. | a placa YIELD = dê a preferência; the yield = o rendimento
+yield | verb | to produce; to give way | render, produzir; ceder | One cow {yields|~produces|~gives} eight gallons a day. | a placa YIELD = dê a preferência; the yield = o rendimento
 
 ~talk The cow on the box
 Rafael: Good morning! Are you Mr. Kowalski?
@@ -443,12 +443,12 @@ He owns {a great many|~very many|~a lot of} hats and {a great deal of|~a lot of|
 {Little} was saved and {a great deal|~a lot|~much} was spent, and they called it a budget. | Pouco se economizou, muito se gastou, e chamaram aquilo de orçamento. == {Little|Very little|Not much} was saved, {a lot|much|a great deal} was spent, and they called {it|that} a budget.
 
 ~words
-inventory | noun | a complete list of the things in a place | inventário, estoque | We're doing the {inventory}. | take inventory
+inventory | noun | a complete list of the things in a place | inventário, estoque | We're doing the {inventory|~stocktaking}. | take inventory
 surplus | noun | more than is needed | excedente, superávit | There's a {surplus} of one cheese. | trade surplus = superávit comercial
-shortage | noun | less than is needed | escassez, falta | There's a {shortage} of good news. | a housing shortage
-scarce | adjective | hard to find, because there's little of it | escasso | Clean water is {scarce} there. | make yourself scarce = sumir de vista
-abundant | adjective | existing in large quantities | abundante | Mold is {abundant} in the cave. | abundance
-batch | noun | a number of things made at one time | lote, fornada, leva | This {batch} is from 1974. | a batch of cookies
+shortage | noun | less than is needed | escassez, falta | There's a {shortage|~lack|~scarcity} of good news. | a housing shortage
+scarce | adjective | hard to find, because there's little of it | escasso | Clean water is {scarce|~hard to find|~in short supply} there. | make yourself scarce = sumir de vista
+abundant | adjective | existing in large quantities | abundante | Mold is {abundant|~plentiful} in the cave. | abundance
+batch | noun | a number of things made at one time | lote, fornada, leva | This {batch|~lot} is from 1974. | a batch of cookies
 
 ~talk Two thousand, four hundred and one
 Dev: Two thousand, four hundred and one.
@@ -574,12 +574,12 @@ She introduced {herself}, sat down between {him} and {me}, and won. | Ela se apr
 A bank protects {itself} first, and {its} clients later. | Um banco protege primeiro a si mesmo, e depois os seus clientes. == A bank {protects itself first|first protects itself}, and {then its clients|then its customers|its customers later|its clients later}. == A bank protects itself first, and later its {clients|customers}.
 
 ~words
-culprit | noun | the person who did the bad thing | culpado, responsável | We've found the {culprit}. | KUL-prit; culpable = culpável
-committee | noun | a group chosen to decide something | comitê, comissão | The {committee} meets at noon. | dois m, dois t, dois e
-expire | verb | to come to an end; to be too old to use | vencer, expirar | This milk {expired} in March. | expiration date; UK: expiry date
+culprit | noun | the person who did the bad thing | culpado, responsável | We've found the {culprit|~guilty party|~perpetrator|~offender}. | KUL-prit; culpable = culpável
+committee | noun | a group chosen to decide something | comitê, comissão | The {committee|~board|~council|~panel} meets at noon. | dois m, dois t, dois e
+expire | verb | to come to an end; to be too old to use | vencer, expirar | This milk {expired|~went bad|~went off} in March. | expiration date; UK: expiry date
 passive-aggressive | adjective | showing anger in a polite, indirect way | passivo-agressivo | He left a {passive-aggressive} note. | "Per my last email..."
-etiquette | noun | the rules of polite behavior | etiqueta | It's basic office {etiquette}. | etiqueta de roupa = label, *tag*
-contaminate | verb | to make something dirty or dangerous | contaminar | One onion can {contaminate} a whole fridge. | contamination
+etiquette | noun | the rules of polite behavior | etiqueta | It's basic office {etiquette|~protocol|~courtesy}. | etiqueta de roupa = label, *tag*
+contaminate | verb | to make something dirty or dangerous | contaminar | One onion can {contaminate|~spoil|~infect|~ruin} a whole fridge. | contamination
 
 ~talk The committee
 Whitlock: Somebody has eaten Harriet's lunch, and they've left a note.
@@ -702,12 +702,12 @@ Wait {another} five minutes. He always comes back for his hat. | Espere mais cin
 Some investors sell too early, and {others} never sell. The rich do {the other} thing. | Alguns investidores vendem cedo demais, e outros nunca vendem. Os ricos fazem a outra coisa. == Some investors sell too {early|soon}, and others never sell. {The rich|Rich people} do the other thing.
 
 ~words
-identical | adjective | exactly the same | idêntico | The two caves are {identical}. | identical twins = gêmeos idênticos
-duplicate | noun | an exact copy | duplicata, cópia | This key is a {duplicate}. | o substantivo termina em "kit", o verbo em "keit"; in duplicate = em duas vias
-alternate | adjective | every second one; another possible one | alternado; alternativo | We meet on {alternate} Fridays. | verbo: AL-ter-nate
+identical | adjective | exactly the same | idêntico | The two caves are {identical|~the same|~exactly the same|~exactly alike}. | identical twins = gêmeos idênticos
+duplicate | noun | an exact copy | duplicata, cópia | This key is a {duplicate|~copy|~replica}. | o substantivo termina em "kit", o verbo em "keit"; in duplicate = em duas vias
+alternate | adjective | every second one; another possible one | alternado; alternativo | We meet on {alternate|~alternating} Fridays. | verbo: AL-ter-nate
 respectively | adverb | in the same order as before | respectivamente | They're 86 and 85, {respectively}. | não é respectfully (com respeito)
-corridor | noun | a long, narrow passage | corredor | There's a {corridor} behind the door. | em casa, hallway; quem corre = runner
-distinguish | verb | to see the difference between two things | distinguir | I can't {distinguish} one cave from the other. | distinguished = ilustre
+corridor | noun | a long, narrow passage | corredor | There's a {corridor|~passage|~hallway|~passageway} behind the door. | em casa, hallway; quem corre = runner
+distinguish | verb | to see the difference between two things | distinguir | I can't {distinguish|~tell|~differentiate} one cave from the other. | distinguished = ilustre
 
 ~talk A cupboard
 Trudy: One of you is tall, and the other one is hungry. Have a cracker.

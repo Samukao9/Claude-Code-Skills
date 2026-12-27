@@ -41,7 +41,7 @@ It's a book about a man {who eats|that eats} a library. | É um livro sobre um h
 A bubble is a party {that ends|which ends} when somebody asks who's paying. | Uma bolha é uma festa que acaba quando alguém pergunta quem está pagando.
 
 ~words
-trail | noun | a path in the woods or down a ski hill | trilha, pista | There's a {trail} behind the trees. | sinônimo de path; trail map
+trail | noun | a path in the woods or down a ski hill | trilha, pista | There's a {trail|~path|~track} behind the trees. | sinônimo de path; trail map
 chainsaw | noun | a machine that cuts trees | motosserra | She cut it with a {chainsaw}. | saw = serra, serrote
 moss | noun | a small soft green plant on stones and trees | musgo | The sign was covered with {moss}. | rima com boss
 coward | noun | a person who isn't brave | covarde | Only a {coward} would hide it. | cowardly; brave é o oposto
@@ -162,9 +162,9 @@ The risk {you don't see|that you don't see|you can't see} is the one {you've alr
 mosquito | noun | a small insect that bites | mosquito, pernilongo | I killed the {mosquito} that bit me. | mus-KEE-to
 shade | noun | a place where the sun doesn't reach | sombra (lugar fresco) | Let's sit in the {shade}. | shadow = a sombra com forma de alguém
 shortcut | noun | a quicker way | atalho | It's a {shortcut} he never told us about. | short + cut; atalho de teclado também
-souvenir | noun | a thing you keep to remember a place | lembrancinha | This stone is a {souvenir}. | soo-ve-NEER
-rusty | adjective | covered with a brown-red material because of water | enferrujado | The nails are {rusty}. | my English is rusty = está enferrujado
-get rid of | phrasal verb | to throw away or make go away | livrar-se de | I can't {get rid of} this cold. | get rid of it
+souvenir | noun | a thing you keep to remember a place | lembrancinha | This stone is a {souvenir|~keepsake|~memento}. | soo-ve-NEER
+rusty | adjective | covered with a brown-red material because of water | enferrujado | The nails are {rusty|~rusted}. | my English is rusty = está enferrujado
+get rid of | phrasal verb | to throw away or make go away | livrar-se de | I can't {get rid of|~shake|~shake off} this cold. | get rid of it
 
 ~talk Something you're not telling me
 Maya: Jim, do you recognize the sign we found?
@@ -285,8 +285,8 @@ Trust a fund {whose} manager eats what he cooks. | Confie num fundo cujo gestor 
 orphan | noun | a child whose parents are dead | órfão | The {orphan} grew up in the library. | orphanage
 widow | noun | a woman whose husband is dead | viúva | She's a {widow} who learned English alone. | widower = viúvo
 initials | noun | the first letters of your names | iniciais | Whose {initials} are these? | in-ISH-als
-carve | verb | to cut wood or stone into a shape; to cut meat | entalhar, esculpir; trinchar | She {carved} the letters by hand. | carve a pumpkin
-relative | noun | a person in your family | parente | He's a {relative} of mine. | falso amigo: parentes = relatives; parents = pais
+carve | verb | to cut wood or stone into a shape; to cut meat | entalhar, esculpir; trinchar | She {carved|~cut|~engraved} the letters by hand. | carve a pumpkin
+relative | noun | a person in your family | parente | He's a {relative|~relation} of mine. | falso amigo: parentes = relatives; parents = pais
 thumb | noun | the short thick finger | polegar | His {thumb} is in every picture. | B mudo; thumbs up = joinha
 
 ~talk The locked drawer
@@ -402,11 +402,11 @@ The euro, {which} was going to unite us, gave us something to argue about. | O e
 
 ~words
 comma | noun | the mark , in writing | vírgula | One {comma} cost them a million dollars. | dois pontos: colon; ponto e vírgula: semicolon
-gentle | adjective | soft, kind, not steep | suave, delicado | It's a long, {gentle} trail. | falso amigo: gentil = kind; a gentle slope
-expert | noun | a person who knows a lot about something | especialista | She became an {expert} on trees. | EX-pert
+gentle | adjective | soft, kind, not steep | suave, delicado | It's a long, {gentle|~easy} trail. | falso amigo: gentil = kind; a gentle slope
+expert | noun | a person who knows a lot about something | especialista | She became an {expert|~authority} on trees. | EX-pert
 surround | verb | to be all around something | cercar, rodear | The trail is {surrounded} by trees. | surroundings = arredores
 old-fashioned | adjective | not modern | antiquado, à moda antiga | He's an {old-fashioned} liar. | *fashion* = moda
-meanwhile | adverb | while something else is happening | enquanto isso | {Meanwhile}, Walt was on his bench. | in the meantime
+meanwhile | adverb | while something else is happening | enquanto isso | {Meanwhile|~In the meantime|~At the same time}, Walt was on his bench. | in the meantime
 
 ~talk Slowly
 Lucia: So Joan, who knew Walt couldn't ski, built him a trail?
@@ -521,10 +521,10 @@ The fund had forty managers, {most of whom} had never lost money, {which} should
 ~words
 steep | adjective | going up or down very quickly | íngreme | It's too {steep} for beginners. | a steep price = um preço salgado
 blister | noun | a small bubble of water under the skin | bolha (na pele) | Her hands were full of {blisters}. | bolha de sabão = bubble
-by hand | phrase | without a machine | à mão | She cleared it {by hand}. | handmade
-suitable | adjective | right for a person or purpose | adequado, apropriado | It's {suitable} for beginners. | suit (verb) = cair bem; SOO-ta-ble
-proposal | noun | a plan you offer; an offer of marriage | proposta; pedido de casamento | There were two {proposals}, both of which failed. | propose
-applicant | noun | a person who asks for a job | candidato a vaga | We had ten {applicants}. | apply, application = inscrição
+by hand | phrase | without a machine | à mão | She cleared it {by hand|~manually}. | handmade
+suitable | adjective | right for a person or purpose | adequado, apropriado | It's {suitable|~appropriate|~right|~good} for beginners. | suit (verb) = cair bem; SOO-ta-ble
+proposal | noun | a plan you offer; an offer of marriage | proposta; pedido de casamento | There were two {proposals|~offers}, both of which failed. | propose
+applicant | noun | a person who asks for a job | candidato a vaga | We had ten {applicants|~candidates}. | apply, application = inscrição
 
 ~talk A whole morning
 Grace: I've counted thirty-one turns, none of which is steep.
@@ -636,16 +636,16 @@ The man {sitting|seated|~who is sitting} next to me is eating my newspaper. | O 
 A letter {sent|mailed} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência. == A letter sent in 1971 arrived this morning, {looking good|in good shape|in good condition}.
 There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup. == There's something moving around in the soup. == There's something in the soup {moving|that is moving}.
 The woman {painted} on the ceiling is laughing at us. | A mulher pintada no teto está rindo de nós.
-There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it. == There's one cookie left, and two people {smiling|are smiling} at it. == There {was|is} a cookie left, and two people smiling at it.
+There was one cookie {left|~remaining} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it. == There's one cookie left, and two people {smiling|are smiling} at it. == There {was|is} a cookie left, and two people smiling at it.
 Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins. == Money borrowed in good times is {paid back|repaid|returned} by people {living|who live} in bad {ones|times}.
 
 ~words
 bury | verb | to put something under the ground | enterrar | They {buried} it under the sign. | som de BERRY! burial = enterro
-lid | noun | the cover of a box, jar or pot | tampa | The {lid} is sealed. | caneta: cap; olho: eyelid = pálpebra
+lid | noun | the cover of a box, jar or pot | tampa | The {lid|~cover|~top} is sealed. | caneta: cap; olho: eyelid = pálpebra
 wax | noun | what candles are made of | cera | It was closed with {wax}. | ski wax = cera de esqui
-investigate | verb | to try to find the truth about something | investigar | They decided to {investigate}. | an investigation; in-VES-ti-gate
-involved | adjective | taking part in something | envolvido | Everyone {involved} promised to be quiet. | get involved in
-can | noun | a metal container for food or drink | lata | There was a {can} of chocolate in the box. | canned food; British: tin
+investigate | verb | to try to find the truth about something | investigar | They decided to {investigate|~look into it}. | an investigation; in-VES-ti-gate
+involved | adjective | taking part in something | envolvido | Everyone {involved|~concerned} promised to be quiet. | get involved in
+can | noun | a metal container for food or drink | lata | There was a {can|~tin} of chocolate in the box. | canned food; British: tin
 
 ~talk Sit on the box
 Tyler: There's something buried under the sign!

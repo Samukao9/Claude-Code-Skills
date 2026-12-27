@@ -39,17 +39,17 @@ In Britain you can take a decision; in America you can only make one. In both co
 The {discovery} of the tunnel led to the {disappearance} of the cheese. | A descoberta do túnel levou ao desaparecimento do queijo. == The discovery of the tunnel resulted in the disappearance of the cheese.
 Her {refusal} to laugh was his greatest {failure}. | A recusa dela em rir foi o maior fracasso dele. == Her refusal to laugh was his biggest failure.
 There's been a slight {misunderstanding} about the piranhas. | Houve um pequeno mal-entendido a respeito das piranhas. == There {was|has been} a {small|slight|little} misunderstanding {about|regarding|over} the piranhas.
-They reached an {agreement} after the {departure} of the lawyers. | Eles chegaram a um acordo depois da partida dos advogados. == They {reached|came to} an agreement after the {lawyers' departure|lawyers left|departure of the lawyers}. == They {reached|made|came to} a deal after the {departure of the lawyers|lawyers' departure|lawyers left}.
+They reached an {agreement|~understanding} after the {departure} of the lawyers. | Eles chegaram a um acordo depois da partida dos advogados. == They {reached|came to} an agreement after the {lawyers' departure|lawyers left|departure of the lawyers}. == They {reached|made|came to} a deal after the {departure of the lawyers|lawyers' departure|lawyers left}.
 The {arrival} of the baby led to the {cancellation} of sleep. | A chegada do bebê levou ao cancelamento do sono. == The baby's arrival led to the cancellation of sleep.
-A {reduction} in staff means that somebody's mother is going home with a box. | Uma redução de pessoal quer dizer que a mãe de alguém está indo para casa com uma caixa. == A {staff reduction|staff cut|reduction in personnel} means that somebody's mother is going home with a box.
+A {reduction|~decrease} in staff means that somebody's mother is going home with a box. | Uma redução de pessoal quer dizer que a mãe de alguém está indo para casa com uma caixa. == A {staff reduction|staff cut|reduction in personnel} means that somebody's mother is going home with a box.
 
 ~words
-acquisition | noun | the act of buying a company, or of getting something new | aquisição | The {acquisition} cost nine million. | M&A = mergers and acquisitions; language acquisition
-streamline | verb | to make something faster and simpler, often by cutting | enxugar, otimizar | They want to {streamline} the kitchen. | streamlined = aerodinâmico, enxuto
-implementation | noun | the act of putting a plan to work | implementação, execução | The {implementation} begins on Monday. | verbo: implement
-jargon | noun | special words that only the people in one job understand | jargão | Please explain it without {jargon}. | não conta; *legal jargon*
+acquisition | noun | the act of buying a company, or of getting something new | aquisição | The {acquisition|~purchase|~takeover} cost nine million. | M&A = mergers and acquisitions; language acquisition
+streamline | verb | to make something faster and simpler, often by cutting | enxugar, otimizar | They want to {streamline|~simplify} the kitchen. | streamlined = aerodinâmico, enxuto
+implementation | noun | the act of putting a plan to work | implementação, execução | The {implementation|~rollout|~execution} begins on Monday. | verbo: implement
+jargon | noun | special words that only the people in one job understand | jargão | Please explain it without {jargon|~technical terms|~buzzwords}. | não conta; *legal jargon*
 euphemism | noun | a soft word for a hard thing | eufemismo | "Let go" is a {euphemism} for fired. | YOO-fuh-miz-um
-workforce | noun | all the people who work in a place | força de trabalho, quadro de funcionários | The {workforce} is five people and a goat. | também: labor force
+workforce | noun | all the people who work in a place | força de trabalho, quadro de funcionários | The {workforce|~staff|~team} is five people and a goat. | também: labor force
 
 ~talk In English, please
 Harriet: Welcome back. You've got a desk, a badge and a letter. Read it to me.
@@ -166,12 +166,12 @@ He's {arguably|~possibly|~probably|~perhaps} the worst singer who's ever made me
 Prices {tend to} rise just after an expert says that they won't. | Os preços tendem a subir logo depois que um especialista diz que não vão subir. == Prices tend to {rise|go up} {just after|right after|soon after|shortly after} an expert says that they {won't|won't rise|won't go up}.
 
 ~words
-arguably | adverb | used when you could defend an opinion, but others might disagree | possivelmente, pode-se dizer que | It's {arguably} the ugliest bridge in Europe. | não é "discutivelmente": tende para o sim
-tentative | adjective | not certain or final; done carefully, as a first try | provisório; hesitante | We've made a {tentative} plan. | falso amigo: tentativa = attempt
-caveat | noun | a warning that puts a limit on what you've just said | ressalva | There's one {caveat}: it may explode. | latim; KAV-ee-aht
+arguably | adverb | used when you could defend an opinion, but others might disagree | possivelmente, pode-se dizer que | It's {arguably|~probably|~possibly|~perhaps} the ugliest bridge in Europe. | não é "discutivelmente": tende para o sim
+tentative | adjective | not certain or final; done carefully, as a first try | provisório; hesitante | We've made a {tentative|~provisional|~preliminary} plan. | falso amigo: tentativa = attempt
+caveat | noun | a warning that puts a limit on what you've just said | ressalva | There's one {caveat|~warning|~catch}: it may explode. | latim; KAV-ee-aht
 inconclusive | adjective | not leading to a clear answer | inconclusivo | The test was {inconclusive}. | contrário: conclusive
-speculate | verb | to guess without having enough facts; to buy in the hope of a higher price | especular (nos dois sentidos) | I'd rather not {speculate}. | speculation; a speculator
-preliminary | adjective | coming first, before the real thing | preliminar | These are {preliminary} findings. | preliminary findings, results
+speculate | verb | to guess without having enough facts; to buy in the hope of a higher price | especular (nos dois sentidos) | I'd rather not {speculate|~guess}. | speculation; a speculator
+preliminary | adjective | coming first, before the real thing | preliminar | These are {preliminary|~initial|~early|~provisional} findings. | preliminary findings, results
 
 ~talk Nineteen pages
 Okafor: Is it real?
@@ -290,11 +290,11 @@ He's an artist. {I mean}, he lives with his mother. | Ele é artista. Quer dizer
 Nobody knows what the market will do. {Then again|~On the other hand|~But then|~Mind you}, nobody gets paid for saying so. | Ninguém sabe o que o mercado vai fazer. Por outro lado, ninguém é pago para dizer isso. == Nobody knows what the market will do. {Then again|On the other hand}, nobody {is paid|gets paid} to {say so|say that|say it}.
 
 ~words
-ramble | verb | to talk for a long time in a confused way; to walk with no hurry | divagar, falar sem parar; vaguear | He {rambled} about his knees for an hour. | a rambling speech
+ramble | verb | to talk for a long time in a confused way; to walk with no hurry | divagar, falar sem parar; vaguear | He {rambled|~went on|~rambled on|~talked} about his knees for an hour. | a rambling speech
 digress | verb | to leave the subject for a while | fugir do assunto, digressionar | But I {digress}. | substantivo: digression
 tangent | noun | a sudden jump to a different subject | desvio (de assunto), tangente | She went off on a {tangent} about ducks. | go off on a tangent
-segue | noun | a smooth change from one subject to the next | transição, gancho | That's a nice {segue} into dessert. | italiano; SEG-way; também verbo
-hearsay | noun | things that you've heard from others and can't prove | boato, ouvi dizer | That's only {hearsay}, Your Honor. | num tribunal não vale como prova
+segue | noun | a smooth change from one subject to the next | transição, gancho | That's a nice {segue|~transition} into dessert. | italiano; SEG-way; também verbo
+hearsay | noun | things that you've heard from others and can't prove | boato, ouvi dizer | That's only {hearsay|~gossip}, Your Honor. | num tribunal não vale como prova
 grapevine | noun | the way that news travels from person to person | "rádio corredor", boca a boca | I heard it through the {grapevine}. | literalmente: videira
 
 ~talk What was I saying?
@@ -410,12 +410,12 @@ They {reportedly|~allegedly|~apparently|~supposedly} met in an elevator and neve
 The bank was {ostensibly|~supposedly|~theoretically} solid. {Officially}, so was the ship. | O banco era, em tese, sólido. Oficialmente, o navio também era. == The bank was {supposedly|ostensibly|in theory} solid. Officially, the ship was, too.
 
 ~words
-candid | adjective | saying openly what you think, even when it isn't comfortable | franco, sincero | She was {candid} about the money. | falso amigo: cândido = innocent; a candid photo = foto espontânea
-blunt | adjective | direct, without softening anything; not sharp | curto e grosso; sem corte, cego | To be {blunt}, it's awful. | bluntly; a blunt knife
-ostensibly | adverb | according to the reason that's given, which may not be the real one | supostamente, em tese | He was {ostensibly} looking for his glasses. | falso amigo: ostensivamente = openly; ostensibly quase sempre insinua que o motivo é outro
-reportedly | adverb | according to what people say or write | segundo consta | The king is {reportedly} fond of trains. | muito usado em jornais
+candid | adjective | saying openly what you think, even when it isn't comfortable | franco, sincero | She was {candid|~frank|~honest|~open} about the money. | falso amigo: cândido = innocent; a candid photo = foto espontânea
+blunt | adjective | direct, without softening anything; not sharp | curto e grosso; sem corte, cego | To be {blunt|~frank|~honest|~direct}, it's awful. | bluntly; a blunt knife
+ostensibly | adverb | according to the reason that's given, which may not be the real one | supostamente, em tese | He was {ostensibly|~supposedly|~apparently} looking for his glasses. | falso amigo: ostensivamente = openly; ostensibly quase sempre insinua que o motivo é outro
+reportedly | adverb | according to what people say or write | segundo consta | The king is {reportedly|~said to be|~supposedly|~apparently} fond of trains. | muito usado em jornais
 admittedly | adverb | used to accept that something against you is true | é verdade que, admito que | It's {admittedly} a little ugly. | de admit
-dodge | verb | to move quickly so that something doesn't hit you; to avoid | esquivar-se, desviar de | He {dodged} every question. | dodge a question, a ball, taxes
+dodge | verb | to move quickly so that something doesn't hit you; to avoid | esquivar-se, desviar de | He {dodged|~avoided|~evaded|~sidestepped|~ducked} every question. | dodge a question, a ball, taxes
 
 ~talk The sloping one
 Reporter: Mr. Pike, why do you want our hill?
@@ -530,12 +530,12 @@ American business email is short and warm: "Hi, Anne," "Thanks!" and "Best." The
 {In light of|In view of|~Given} recent losses, the fund will be closed. In other words, we {blew it|~messed up|~screwed up|~ruined everything}. | Em vista das perdas recentes, o fundo será encerrado. Em outras palavras, nós estragamos tudo. == {In light of|In view of|Given} the recent losses, the fund will be {closed|shut down}. In other words, we {blew it|messed up|ruined everything}.
 
 ~words
-colloquial | adjective | used in ordinary conversation, and not in formal writing | coloquial | "Gonna" is {colloquial}. | kuh-LOH-kwee-ul
-courteous | adjective | polite and respectful | cortês | The bear was {courteous}. | KUR-tee-us; courtesy = cortesia
-curt | adjective | so short that it's rude | ríspido, seco | He gave me a {curt} nod. | mais frio que terse
-verbatim | adverb | in exactly the same words | palavra por palavra, literalmente | She repeated it {verbatim}. | latim; também adjetivo: a verbatim report
-tone-deaf | adjective | unable to hear notes; blind to how your words will be taken | desafinado; sem noção | It was a {tone-deaf} email. | muito usado para empresas e políticos
-lofty | adjective | noble and high; a little too grand | elevado, grandioso | He has {lofty} ideas and low shoes. | lofty goals; de loft
+colloquial | adjective | used in ordinary conversation, and not in formal writing | coloquial | "Gonna" is {colloquial|~informal|~conversational}. | kuh-LOH-kwee-ul
+courteous | adjective | polite and respectful | cortês | The bear was {courteous|~polite|~respectful|~well-mannered}. | KUR-tee-us; courtesy = cortesia
+curt | adjective | so short that it's rude | ríspido, seco | He gave me a {curt|~brusque|~brief} nod. | mais frio que terse
+verbatim | adverb | in exactly the same words | palavra por palavra, literalmente | She repeated it {verbatim|~word for word}. | latim; também adjetivo: a verbatim report
+tone-deaf | adjective | unable to hear notes; blind to how your words will be taken | desafinado; sem noção | It was a {tone-deaf|~tactless} email. | muito usado para empresas e políticos
+lofty | adjective | noble and high; a little too grand | elevado, grandioso | He has {lofty|~grand|~noble|~high} ideas and low shoes. | lofty goals; de loft
 
 ~talk Four letters
 Harriet: One, to Pike. Courteous, and not a word too many.

@@ -44,11 +44,11 @@ The markets in New York open {at} 9:30 {in} the morning {on} weekdays. | Os merc
 
 ~words
 calendar | noun | a list of the days of the year | calendário | Put it on the {calendar}. | acento em CAL
-noon | noun | twelve o'clock in the day | meio-dia | Let's have lunch at {noon}. | midnight = meia-noite
+noon | noun | twelve o'clock in the day | meio-dia | Let's have lunch at {noon|~midday|~twelve}. | midnight = meia-noite
 weekend | noun | Saturday and Sunday | fim de semana | What are you doing this {weekend}? | on the weekend (EUA)
-holiday | noun | a day when most people don't work | feriado | Is Monday a {holiday}? | nos EUA, férias = vacation; the holidays = festas de fim de ano
+holiday | noun | a day when most people don't work | feriado | Is Monday a {holiday|~day off}? | nos EUA, férias = vacation; the holidays = festas de fim de ano
 birthday | noun | the day you were born, every year | aniversário | My {birthday} is in March. | wedding anniversary = aniversário de casamento
-spring | noun | the season after winter | primavera | The lake opens in {spring}. | também mola, nascente
+spring | noun | the season after winter | primavera | The lake opens in {spring|~the spring|~springtime}. | também mola, nascente
 
 ~talk Everybody's day off
 Lucia: Who wants Christmas off?
@@ -165,11 +165,11 @@ Rates were near zero {for} years, and nobody has slept well {since} they rose. |
 
 ~words
 until | preposition | up to that time | até | I work {until} three. | till na fala; not until = só depois de
-while | noun | an amount of time | um tempo | Sit with me for a {while}. | for a while; while (conjunction) = enquanto
-through | preposition | from the beginning to the end | de ... até (inclusive); através | Monday {through} Friday. | GH mudo; rima com blue
-last | verb | to continue for some time | durar | How long does it {last}? | last (adjective) = último
+while | noun | an amount of time | um tempo | Sit with me for a {while|~bit|~moment|~minute}. | for a while; while (conjunction) = enquanto
+through | preposition | from the beginning to the end | de ... até (inclusive); através | Monday {through|~to} Friday. | GH mudo; rima com blue
+last | verb | to continue for some time | durar | How long does it {last|~go on}? | last (adjective) = último
 desk | noun | a table where you work | mesa, balcão | I work at the front {desk}. | reception desk; na escola = carteira
-quiet | adjective | with little noise | silencioso, calmo | It's {quiet} from two to four. | não confundir com quite (bastante)
+quiet | adjective | with little noise | silencioso, calmo | It's {quiet|~calm|~peaceful} from two to four. | não confundir com quite (bastante)
 
 ~talk The night desk
 Guest: Are you here all night?
@@ -284,8 +284,8 @@ Think {before} you speak, and listen {while} you wait. | Pense antes de falar e 
 ~words
 avalanche | noun | a lot of snow that falls down a mountain | avalanche | What do you do during an {avalanche}? | acento no começo: AV-a-lanch
 date | noun | a romantic meeting; a day of the year | encontro; data | I was nervous before my first {date}. | go on a date; date (verb) = namorar, sair com
-nervous | adjective | worried and a bit afraid | nervoso, ansioso | Were you {nervous} during the interview? | get nervous
-goodbye | noun | what you say when you leave | tchau, despedida | We said {goodbye} after dinner. | say goodbye to
+nervous | adjective | worried and a bit afraid | nervoso, ansioso | Were you {nervous|~anxious|~worried} during the interview? | get nervous
+goodbye | noun | what you say when you leave | tchau, despedida | We said {goodbye|~bye} after dinner. | say goodbye to
 breathe | verb | to take air in and out | respirar | {Breathe} before you answer. | a breath (noun), com TH surdo
 cross | verb | to go from one side to the other | atravessar | Look before you {cross}. | a cross = cruz; crossword
 

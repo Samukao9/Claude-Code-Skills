@@ -48,7 +48,7 @@ security | segurança contra gente mal-intencionada | We went through {security}
 paper | papel de escrever | Do you have a pen and some {paper} (paper / role)? | Você tem caneta e papel?
 role | papel de ator, função | She plays the {role} (paper / role) of the mother. | Ela faz o papel da mãe.
 way | jeito; também caminho | There must be a better {way} (jeito) to do this. | Deve ter um jeito melhor de fazer isto.
-matter | assunto, problema: What's the matter? | You look sad. What's the {matter} (problema: m...)? | Você parece triste. O que foi?
+matter | assunto, problema: What's the matter? | You look sad. What's the {matter|~problem} (problema: m...)? | Você parece triste. O que foi?
 
 = Conta, troco, cliente | No dinheiro, cada papel tem o seu nome: check vem no fim da refeição, bill chega pelo correio, e account é onde o dinheiro mora. Cliente também muda conforme o balcão.
 check | conta do restaurante | Could we have the {check|bill} (conta), please? | Pode trazer a conta, por favor?

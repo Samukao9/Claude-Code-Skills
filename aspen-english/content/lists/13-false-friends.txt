@@ -22,14 +22,14 @@ answer | atender o telefone, responder | Can you {answer|get|pick up} (atender) 
 assist | ajudar; assistir é watch | Our staff can {assist} (ajudar: a...) you with your boots. | Nossa equipe pode ajudar você com as botas.
 watch | assistir a | We {watched|saw} (assistir a, no passado) the race from the deck. | Assistimos à corrida do deque.
 support | apoiar; suportar é stand | My family {supported|backed|stood by} (apoiar, no passado) me from the start. | Minha família me apoiou desde o começo.
-stand | suportar, aguentar | I can't {stand|bear|take|tolerate|endure} (suportar) this song! | Eu não suporto esta música!
+stand | suportar, aguentar | I can't {stand|bear|take|tolerate|endure|~handle} (suportar) this song! | Eu não suporto esta música!
 introduce | apresentar uma pessoa; introduzir é insert | Let me {introduce} (apresentar) you to my sister. | Deixe-me apresentar você à minha irmã.
 ignore | não dar atenção; ignorar, de não saber, é not know | He saw me and {ignored} (fingir que não viu, no passado) me. | Ele me viu e fez que não viu.
 claim | afirmar, alegar; reclamar é complain | He {claims} (afirmar: c...) he can ski with his eyes closed. | Ele afirma que sabe esquiar de olhos fechados.
 complain | reclamar | Nobody {complained} (reclamar, no passado) about the food. | Ninguém reclamou da comida.
 
 = Verbos de quem trabalha e estuda | Realize é tornar real. Em português o plano vira fato, e em inglês a ideia fica real na cabeça. *Record* e *resume* também começaram perto dos nossos e mudaram de tarefa.
-realize | dar-se conta, perceber; realizar é carry out | I {realized} (dar-se conta: r..., no passado) that my pass was in the other jacket. | Percebi que meu passe estava na outra jaqueta.
+realize | dar-se conta, perceber; realizar é carry out | I {realized|~noticed} (dar-se conta: r..., no passado) that my pass was in the other jacket. | Percebi que meu passe estava na outra jaqueta.
 carry out | realizar um plano, executar | They {carried out} (realizar: c... o..., no passado) the plan in one night. | Realizaram o plano em uma noite.
 come true | realizar-se, um sonho | It was her dream, and it finally {came true|happened} (realizar-se, no passado). | Era o sonho dela, e finalmente se realizou.
 record | gravar, registrar; recordar é remember | She {recorded|taped} (gravar, no passado) the whole song on her phone. | Ela gravou a música inteira no celular.
@@ -57,7 +57,7 @@ patron | cliente, frequentador; patrão é boss | The restrooms are for {patrons
 boss | patrão, chefe | I have to ask my {boss|manager|supervisor|employer} (patrão). | Tenho que perguntar ao meu chefe.
 tenant | inquilino; tenente é lieutenant | The new {tenant|renter} (inquilino) pays the rent on the first. | O novo inquilino paga o aluguel no dia primeiro.
 expert | especialista; esperto é smart | Ask Lucia. She's an {expert} (especialista) on boots. | Pergunte à Lucia. Ela é especialista em botas.
-physician | médico, em texto formal; físico é physicist | Please talk to your {physician} (médico: p...) before you take this. | Fale com o seu médico antes de tomar isto.
+physician | médico, em texto formal; físico é physicist | Please talk to your {physician|~doctor} (médico: p...) before you take this. | Fale com o seu médico antes de tomar isto.
 scholar | estudioso, pesquisador; escolar é school | She's a {scholar} (estudiosa: s...) of medieval music. | Ela é uma estudiosa da música medieval.
 mayor | prefeito; maior é bigger | The {mayor} (prefeito) cut the ribbon himself. | O próprio prefeito cortou a fita.
 
@@ -99,7 +99,7 @@ wide | largo | This trail is {wide|broad} (largo) and easy. | Esta pista é larg
 college | faculdade; colégio é school | She's studying art in {college|university} (faculdade). | Ela estuda arte na faculdade.
 high school | ensino médio | They met in {high school} (ensino médio). | Eles se conheceram no ensino médio.
 major | curso principal na faculdade; maior é bigger | "What's your {major} (curso na faculdade)?" "Economics." | "Que curso você faz?" "Economia."
-professor | professor de faculdade; de escola é teacher | My history {professor|instructor} (professor na faculdade) wrote two books. | Meu professor de história na faculdade escreveu dois livros.
+professor | professor de faculdade; de escola é teacher | My history {professor|instructor|~teacher} (professor na faculdade) wrote two books. | Meu professor de história na faculdade escreveu dois livros.
 principal | diretor de escola | The {principal} (diretor da escola) closed the school because of the snow. | O diretor fechou a escola por causa da neve.
 lecture | aula expositiva, palestra; leitura é reading | The {lecture|talk} (palestra) was in a huge room. | A palestra foi numa sala enorme.
 scholarship | bolsa de estudos | He got a {scholarship} (bolsa de estudos) to study music. | Ele ganhou uma bolsa para estudar música.
@@ -126,7 +126,7 @@ prescription | receita médica | You need a {prescription} (receita médica) for
 recipient | quem recebe; recipiente é container | Write the {recipient's} (de quem recebe) address here. | Escreva aqui o endereço de quem vai receber.
 container | recipiente, pote | Put the rest of the soup in a {container} (recipiente). | Ponha o resto da sopa num pote.
 file | arquivo; fila é line | Save the {file|document} (arquivo) before you close it. | Salve o arquivo antes de fechar.
-line | fila | There was a long {line} (fila) for the lift. | Tinha uma fila comprida para o teleférico.
+line | fila | There was a long {line|~queue} (fila) for the lift. | Tinha uma fila comprida para o teleférico.
 data | dados; data é date | All the {data} (dados) from the survey is in this file. | Todos os dados da pesquisa estão neste arquivo.
 date | data | What's today's {date} (data)? | Qual é a data de hoje?
 trade | ofício; office é escritório | He learned the {trade|craft} (ofício) from his father. | Ele aprendeu o ofício com o pai.

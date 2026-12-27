@@ -42,9 +42,9 @@ The report {said} the company {was} healthy. Two weeks later it {was} gone. | O 
 ~words
 say | verb | to speak words | dizer | She didn't {say} anything. | say, said (rima com bed), said; say something to someone
 tell | verb | to give information to a person | contar, dizer a | Don't {tell} her. | tell the truth, tell a story, tell a lie, tell a joke
-message | noun | words you send or leave for someone | recado, mensagem | I have a {message} from Maya. | leave a message, take a message
+message | noun | words you send or leave for someone | recado, mensagem | I have a {message|~note|~text} from Maya. | leave a message, take a message
 snore | verb | to make a noise when you sleep | roncar | Everybody says I {snore}. | a snore (noun)
-exactly | adverb | with no difference; in every detail | exatamente | What {exactly} did she say? | Exactly! = isso mesmo!
+exactly | adverb | with no difference; in every detail | exatamente | What {exactly|~precisely} did she say? | Exactly! = isso mesmo!
 serious | adjective | not joking; important | sério | Was she {serious}? | seriously? = sério?; a serious problem
 
 ~talk What did Maya say?
@@ -153,12 +153,12 @@ He {might know|may know} the answer. He {used to work|worked} there. | Ele talve
 We {should stop spending|ought to stop spending} money we {don't have}. | Devíamos parar de gastar dinheiro que não temos.
 
 ~words
-letter | noun | a message on paper; a, b, c | carta; letra | I need to write a {letter}. | capital letter = maiúscula; cover letter = carta de apresentação
-enjoy | verb | to like doing something | gostar de, curtir | I {enjoy} working with kids. | enjoy + -ing; enjoy yourself = divirta-se
+letter | noun | a message on paper; a, b, c | carta; letra | I need to write a {letter|~note|~message}. | capital letter = maiúscula; cover letter = carta de apresentação
+enjoy | verb | to like doing something | gostar de, curtir | I {enjoy|~like|~love} working with kids. | enjoy + -ing; enjoy yourself = divirta-se
 finish | verb | to come to the end | terminar | Did you {finish} eating? | finish + -ing
 stop | verb | to not do something anymore | parar | It didn't {stop} raining. | stop doing = parar de; stop to do = parar para
-need | verb | must have or must do | precisar | We {need} to talk. | need to do; don't need to = não precisa
-correct | verb | to make something right | corrigir | Can you {correct} my letter? | correct (adjective); a correction
+need | verb | must have or must do | precisar | We {need|~have} to talk. | need to do; don't need to = não precisa
+correct | verb | to make something right | corrigir | Can you {correct|~fix|~edit|~proofread} my letter? | correct (adjective); a correction
 
 ~talk The red pencil
 Mrs. Novak: "I would like invite you." Invite? What is missing?
@@ -268,11 +268,11 @@ Who {suggested eating} outside? | Quem sugeriu comer lá fora? == Who suggested 
 Investors {hate losing|hate to lose} money more than they {enjoy making|like making|like to make|enjoy earning|like earning} it. | Investidores odeiam perder dinheiro mais do que gostam de ganhá-lo.
 
 ~words
-suggest | verb | to give an idea | sugerir | I {suggest} leaving early. | a suggestion; suggest doing ou suggest that we do
+suggest | verb | to give an idea | sugerir | I {suggest|~recommend|~propose|~advise} leaving early. | a suggestion; suggest doing ou suggest that we do
 mind | verb | to feel unhappy about something | importar-se | I don't {mind} waiting. | Do you mind if...?; mind (noun) = mente
 hope | verb | to want something good to happen | esperar, ter esperança | I {hope} to see you soon. | I hope so = espero que sim; expect = esperar (achar que vai)
 refuse | verb | to say no | recusar-se | The dog {refuses} to get out. | refuse to do
-keep | verb | to continue | continuar; manter | {Keep} walking. | keep + -ing; keep, kept, kept
+keep | verb | to continue | continuar; manter | {Keep|~Keep on|~Continue|~Go on} walking. | keep + -ing; keep, kept, kept
 expect | verb | to think something will happen | esperar (contar com) | I didn't {expect} to win. | expect a baby = estar grávida; wait for = aguardar
 
 ~talk In the van
@@ -385,10 +385,10 @@ The government {wants people to spend}, and the central bank {wants them to save
 
 ~words
 let | verb | to allow | deixar, permitir | {Let} her finish. | let, let, let; let me know = me avise
-persuade | verb | to make someone agree to do something | convencer | I {persuaded} him to come. | também convince; opposite: talk someone out of it
-warn | verb | to tell someone about a danger | avisar, alertar | She {warned} me not to go. | a warning = um aviso
+persuade | verb | to make someone agree to do something | convencer | I {persuaded|~convinced|~got} him to come. | também convince; opposite: talk someone out of it
+warn | verb | to tell someone about a danger | avisar, alertar | She {warned|~told|~cautioned|~advised} me not to go. | a warning = um aviso
 laugh | verb | to make a sound because something is funny | rir | Don't make me {laugh}. | GH soa como F; laugh at = rir de
-lend | verb | to give something for a short time | emprestar | Can you {lend} me a pen? | lend, lent, lent; borrow é o outro lado
+lend | verb | to give something for a short time | emprestar | Can you {lend|~loan} me a pen? | lend, lent, lent; borrow é o outro lado
 trouble | noun | problems | problema, encrenca | I don't want you to get into {trouble}. | in trouble = encrencado
 
 ~talk Two days without Maya
@@ -501,10 +501,10 @@ They sold the building {to pay|to pay off} the debt, and then rented it {to have
 
 ~words
 impress | verb | to make someone admire you | impressionar | He's doing it to {impress} her. | impressive, impressed; make a good impression
-fresh air | phrase | clean air from outside | ar fresco | I went out to get some {fresh air}. | a breath of fresh air = um alívio, uma novidade boa
-catch | verb | to get on a bus, train or plane | pegar | We ran to {catch} the bus. | catch, caught, caught; miss é o contrário
+fresh air | phrase | clean air from outside | ar fresco | I went out to get some {fresh air|~air}. | a breath of fresh air = um alívio, uma novidade boa
+catch | verb | to get on a bus, train or plane | pegar | We ran to {catch|~get on|~get|~take} the bus. | catch, caught, caught; miss é o contrário
 ambulance | noun | a car that takes sick people to the hospital | ambulância | Somebody called an {ambulance}. | acento em AM: AM-bu-lance
-chance | noun | an opportunity | oportunidade | This is my {chance} to learn. | a chance to do; by chance = por acaso
+chance | noun | an opportunity | oportunidade | This is my {chance|~opportunity} to learn. | a chance to do; by chance = por acaso
 reason | noun | why something happens | motivo | I have a good {reason} to be here. | the reason why; reasonable = razoável
 
 ~talk Why are you here?

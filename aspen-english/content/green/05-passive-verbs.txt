@@ -39,11 +39,11 @@ Half of the coffee in this country {is grown} in places nobody here can find on 
 
 ~words
 include | verb | to have something as a part | incluir | Is breakfast {included}? | including = inclusive, incluindo
-build | verb | to make a house or a bridge | construir | This place was {built} by farmers. | build, built, built; a building = um prédio
-check | verb | to look at something to be sure it's right | verificar | The brakes are {checked} every morning. | check in, check out; a check = um cheque ou a conta do restaurante
-injured | adjective | hurt in an accident | ferido | Nobody was {injured}. | an injury = uma lesão
+build | verb | to make a house or a bridge | construir | This place was {built|~constructed} by farmers. | build, built, built; a building = um prédio
+check | verb | to look at something to be sure it's right | verificar | The brakes are {checked|~inspected|~examined|~tested} every morning. | check in, check out; a check = um cheque ou a conta do restaurante
+injured | adjective | hurt in an accident | ferido | Nobody was {injured|~hurt|~wounded}. | an injury = uma lesão
 bridge | noun | something you cross to go over a river | ponte | The {bridge} was closed for a week. | burn your bridges = queimar pontes, cortar relações
-invent | verb | to make something new for the first time | inventar | Who was the first snowboard {invented} by? | an invention, an inventor
+invent | verb | to make something new for the first time | inventar | Who was the first snowboard {invented|~created|~made} by? | an invention, an inventor
 
 ~talk Are these safe?
 Guest: Are these skis checked every day?
@@ -154,10 +154,10 @@ My name {has been spelled} wrong on everything since I arrived. | Meu nome é es
 The report {is being reviewed}, and nothing {has been decided}. | O relatório está sendo analisado, e nada foi decidido.
 
 ~words
-repair | verb | to fix something broken | consertar, reparar | The heater is being {repaired}. | mais formal que fix; repairs (noun) = consertos
-renovate | verb | to make an old building new again | reformar | The rooms have been {renovated}. | não use "reform" para casas; reform é para leis
-spell | verb | to say or write the letters of a word | soletrar, escrever | How is your name {spelled}? | a spell (noun) = um feitiço; a cold spell = onda de frio
-ship | verb | to send a package | enviar | Your boots have been {shipped}. | shipping = frete; a ship = um navio
+repair | verb | to fix something broken | consertar, reparar | The heater is being {repaired|~fixed|~mended}. | mais formal que fix; repairs (noun) = consertos
+renovate | verb | to make an old building new again | reformar | The rooms have been {renovated|~remodeled|~redone|~refurbished}. | não use "reform" para casas; reform é para leis
+spell | verb | to say or write the letters of a word | soletrar, escrever | How is your name {spelled|~written}? | a spell (noun) = um feitiço; a cold spell = onda de frio
+ship | verb | to send a package | enviar | Your boots have been {shipped|~sent|~mailed|~dispatched}. | shipping = frete; a ship = um navio
 owner | noun | the person something belongs to | dono | The {owner} has been called. | own (verb) = possuir; my own room = meu próprio quarto
 mess | noun | a dirty or disorganized situation | bagunça | Sorry about the {mess}. We're being renovated. | messy (adjective); mess up = estragar, errar
 
@@ -271,10 +271,10 @@ They {were} married by a pilot. | Eles foram casados por um piloto.
 What {have} we learned, and what {are} we going to do about it? | O que aprendemos, e o que vamos fazer a respeito? == What did we learn, and what {are we going to|will we} do about it?
 
 ~words
-rude | adjective | not polite | grosseiro | He wasn't {rude}. He was tired. | rude to someone; opposite: polite
-joke | verb | to say something funny that isn't serious | brincar, fazer piada | Are you {joking}? | tell a joke; You must be joking!
-pour | verb | to make a liquid go into something | despejar, servir | She's {pouring} the coffee. | It's pouring = está chovendo muito
-sure | adjective | with no doubt | certo, com certeza | Are you {sure} about that? | Sure! = claro!; make sure = certifique-se
+rude | adjective | not polite | grosseiro | He wasn't {rude|~impolite}. He was tired. | rude to someone; opposite: polite
+joke | verb | to say something funny that isn't serious | brincar, fazer piada | Are you {joking|~kidding}? | tell a joke; You must be joking!
+pour | verb | to make a liquid go into something | despejar, servir | She's {pouring|~serving} the coffee. | It's pouring = está chovendo muito
+sure | adjective | with no doubt | certo, com certeza | Are you {sure|~certain|~positive} about that? | Sure! = claro!; make sure = certifique-se
 guess | verb | to give an answer without knowing | adivinhar | Can you {guess} the word? | Guess what! = adivinha!
 half | noun | one of two equal parts | metade | He says {half} of the sentence. | o L é mudo; half an hour
 
@@ -504,8 +504,8 @@ habit | noun | something you do often without thinking | hábito | It's a bad {h
 dream | verb | to see things in your sleep; to want something very much | sonhar | I used to {dream} about snow. | dream of being; a dream come true
 childhood | noun | the time when you are a child | infância | I spent my {childhood} on a farm. | child, children, childish (= infantil, bobo)
 smoke | verb | to use cigarettes | fumar | Everybody used to {smoke} on planes. | smoke (noun) = fumaça; a smoker
-farm | noun | land where people grow food or keep animals | fazenda, sítio | This parking lot used to be a {farm}. | a farmer; farm (verb)
-salary | noun | the fixed pay you get for your job | salário | My {salary} used to be lower. | wage = pagamento por hora; raise = aumento
+farm | noun | land where people grow food or keep animals | fazenda, sítio | This parking lot used to be a {farm|~ranch}. | a farmer; farm (verb)
+salary | noun | the fixed pay you get for your job | salário | My {salary|~pay|~wage|~wages|~income|~paycheck} used to be lower. | wage = pagamento por hora; raise = aumento
 
 ~talk 1987
 Rafael: Is this you, Walt? You used to have hair!

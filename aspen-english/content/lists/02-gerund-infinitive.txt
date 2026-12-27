@@ -26,8 +26,8 @@ justify doing | justificar | How can you justify {charging} (charge) that much? 
 keep doing | continuar fazendo, fazer sem parar | Keep {going} (go)! | Continue!
 keep on doing | não parar de | He keeps on {calling} (call) me. | Ele não para de me ligar.
 mention doing | comentar que fez | She mentioned {seeing|having seen} (see) you there. | Ela comentou que viu você lá.
-mind doing | importar-se de | Would you mind {closing} (close) the door? | Você se importa de fechar a porta?
-miss doing | sentir falta de | I miss {eating} (eat) lunch with my family. | Sinto falta de almoçar com a minha família.
+mind doing | importar-se de | Would you mind {closing|~shutting} (close) the door? | Você se importa de fechar a porta?
+miss doing | sentir falta de | I miss {eating|~having} (eat) lunch with my family. | Sinto falta de almoçar com a minha família.
 postpone doing | adiar | They postponed {leaving} (leave) until noon. | Eles adiaram a saída para o meio-dia.
 practice doing | praticar | Practice {stopping} (stop) before you go up. | Pratique a parada antes de subir.
 put off doing | deixar para depois | Don't put off {fixing} (fix) it. | Não deixe o conserto para depois.
@@ -189,7 +189,7 @@ make someone do | obrigar alguém a, fazer alguém | That movie made me {cry} (c
 have someone do | pedir a alguém que faça (serviço) | I'll have Walt {check} (check) the brakes. | Vou pedir para o Walt verificar os freios.
 help someone do | ajudar alguém a | She helped me {carry|to carry} (carry) the bags. | Ela me ajudou a carregar as malas.
 see someone do | ver alguém fazer | I saw him {fall|falling} (fall). | Eu o vi cair.
-hear someone do | ouvir alguém fazer | We heard the door {close|closing} (close). | Ouvimos a porta se fechar.
+hear someone do | ouvir alguém fazer | We heard the door {close|closing|~shut} (close). | Ouvimos a porta se fechar.
 watch someone do | observar alguém fazer | Watch me {turn|turning} (turn). | Olhe como eu viro.
 had better do | é melhor que | We'd better {go} (go) now. | É melhor a gente ir agora.
 would rather do | preferir | I'd rather {stay} (stay) in. | Prefiro ficar em casa.

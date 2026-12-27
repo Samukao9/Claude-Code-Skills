@@ -33,7 +33,7 @@ We went in a trip to the lake. => We went on a trip to the lake. | We took a tri
 Americans go "on vacation"; the British go "on holiday." Americans also say "go to the movies"; the British say "go to the cinema."
 
 ~say
-Do you want to {go for|go get|go grab|go out for|go have|get|grab} a coffee? | Quer ir tomar um café? == Do you want to {go get|go have|go grab|get|grab} {a coffee|some coffee}?
+Do you want to {go for|go get|go grab|go out for|go have|get|grab|~have} a coffee? | Quer ir tomar um café? == Do you want to {go get|go have|go grab|get|grab} {a coffee|some coffee}?
 She {went shopping} for one hat and came back with a dog. | Ela foi comprar um gorro e voltou com um cachorro. == She {went to buy|went out to buy|went shopping for} {a|one} hat and came back with a dog.
 My grandparents have never {gone abroad|been abroad|traveled abroad}. | Meus avós nunca foram ao exterior. == My grandparents {never went|have never been|have never gone} {abroad|overseas}.
 We're {going camping} in February. Yes, on purpose. | Vamos acampar em fevereiro. Sim, de propósito. == {Let's go|We're going to go} camping in February. Yes, on purpose.
@@ -41,9 +41,9 @@ I'm going {to bed|to sleep}. Wake me up in March. | Vou dormir. Me acorde em mar
 The pilots {went on strike}, so nobody {went anywhere}. | Os pilotos entraram em greve, então ninguém foi a lugar nenhum.
 
 ~words
-abroad | adverb | in or to another country | no/para o exterior | She wants to study {abroad}. | go abroad, live abroad (sem to/in)
+abroad | adverb | in or to another country | no/para o exterior | She wants to study {abroad|~overseas}. | go abroad, live abroad (sem to/in)
 strike | noun | when workers stop working to ask for something | greve | The drivers are on {strike}. | go on strike; strike (verb) = golpear
-hike | noun | a long walk in nature | trilha, caminhada | We went for a {hike}. | go hiking; "trekking" é menos comum nos EUA
+hike | noun | a long walk in nature | trilha, caminhada | We went for a {hike|~walk|~trek}. | go hiking; "trekking" é menos comum nos EUA
 camp | verb | to sleep outside in a tent | acampar | They {camped} near the lake. | go camping; a tent = barraca
 fishing | noun | trying to catch fish | pesca | Do you want to go {fishing}? | ice fishing = pesca no gelo, paixão em Wisconsin
 errand | noun | a short trip to do a small job | tarefa na rua | I have to run some {errands}. | run errands = resolver coisas na rua
@@ -157,12 +157,12 @@ We {got off} the bus at the wrong stop. | Descemos do ônibus no ponto errado.
 Things {got better} for investors and {got worse} for everyone else. | As coisas melhoraram para os investidores e pioraram para todos os outros. == Things got better for investors and worse for everyone else. == Things have gotten better for investors and {worse|gotten worse} for everyone else. == Things improved for investors and got worse for everyone else.
 
 ~words
-get lost | phrase | to not know where you are | perder-se | We {got lost} in the snow. | Get lost! = cai fora! (rude)
-get married | phrase | to become husband and wife | casar-se | They {got married} in June. | get married to; get divorced
-get dressed | phrase | to put your clothes on | vestir-se | It takes me an hour to {get dressed}. | get undressed; dress up = arrumar-se bem
-wet | adjective | with water on it | molhado | My socks got {wet}. | opposite: dry; soaking wet = encharcado
-grade | noun | a number or letter for your work at school | nota | She got a good {grade}. | get good grades
-upset | adjective | sad, worried or angry | chateado | Don't get {upset}. | get upset about something
+get lost | phrase | to not know where you are | perder-se | We {got lost|~lost our way} in the snow. | Get lost! = cai fora! (rude)
+get married | phrase | to become husband and wife | casar-se | They {got married|~were married|~married|~wed} in June. | get married to; get divorced
+get dressed | phrase | to put your clothes on | vestir-se | It takes me an hour to {get dressed|~dress}. | get undressed; dress up = arrumar-se bem
+wet | adjective | with water on it | molhado | My socks got {wet|~soaked|~damp}. | opposite: dry; soaking wet = encharcado
+grade | noun | a number or letter for your work at school | nota | She got a good {grade|~mark|~score}. | get good grades
+upset | adjective | sad, worried or angry | chateado | Don't get {upset|~angry|~mad|~sad}. | get upset about something
 
 ~talk One verb
 Tyler: I got up at six, got dressed, got a coffee, and got on the bus.
@@ -266,7 +266,7 @@ Can you make me a favor? => Can you do me a favor? :: Favor: do.
 Americans "take a shower" and "do the dishes"; the British "have a shower" and "do the washing-up."
 
 ~say
-I'll {do|wash} the dishes if you {make|cook} dinner. | Eu lavo a louça se você fizer o jantar.
+I'll {do|wash} the dishes if you {make|cook|fix} dinner. | Eu lavo a louça se você fizer o jantar.
 It's hard to {make} friends as an adult. | É difícil fazer amigos na vida adulta. == It's hard to make friends {in adult life|in adulthood|when you're an adult}.
 {Did} you {do} your best? Then don't worry. | Você fez o seu melhor? Então não se preocupe.
 Who's {making} all that noise? | Quem está fazendo todo esse barulho? == Who's making all the noise?
@@ -274,9 +274,9 @@ We need to {make} a decision tonight. | Precisamos tomar uma decisão hoje à no
 They {do} business with everyone and {make} money with no one. | Eles fazem negócio com todo mundo e não ganham dinheiro com ninguém.
 
 ~words
-chore | noun | a small job you do at home | tarefa doméstica | I have three {chores} today. | do chores; CH de cheese
-dishes | noun | plates, cups and forks after a meal | louça | It's your turn to do the {dishes}. | a dish = um prato (também de comida)
-laundry | noun | dirty or clean clothes for washing | roupa para lavar | I'm doing the {laundry}. | a laundromat = lavanderia automática
+chore | noun | a small job you do at home | tarefa doméstica | I have three {chores|~tasks|~jobs} today. | do chores; CH de cheese
+dishes | noun | plates, cups and forks after a meal | louça | It's your turn to do the {dishes|~washing-up}. | a dish = um prato (também de comida)
+laundry | noun | dirty or clean clothes for washing | roupa para lavar | I'm doing the {laundry|~washing|~wash}. | a laundromat = lavanderia automática
 favor | noun | something you do to help someone | favor | Can I ask you a {favor}? | *do someone a favor*; no inglês britânico: favour
 effort | noun | the energy you use to do something | esforço | Please make an {effort}. | make an effort; worth the effort
 business | noun | work that makes money; a company | negócio, empresa | They do {business} with Canada. | none of your business = não é da sua conta; BIZ-ness
@@ -385,7 +385,7 @@ Americans "take a break," "take a shower," "take a nap"; the British often "have
 We {had} an amazing time. | A gente se divertiu muito. == We had {a great time|a really good time|a good time|a wonderful time|such a good time|such a great time|a lot of fun|so much fun|lots of fun|great fun|a blast}.
 Can I {have} a word with you? | Posso falar com você um instante? == {Can|Could|May} I {talk to|speak to|speak with|talk with} you for a {second|minute|moment|sec}?
 She's {having|going to have|expecting} a baby in April. | Ela vai ter um bebê em abril.
-I {have} a sore throat, but I'm {having|eating|going to have} ice cream anyway. | Estou com dor de garganta, mas vou tomar sorvete mesmo assim.
+I {have} a sore throat, but I'm {having|eating|going to have|~getting} ice cream anyway. | Estou com dor de garganta, mas vou tomar sorvete mesmo assim.
 We {had} a long discussion, and nobody {had} an answer. | Tivemos uma longa discussão, e ninguém tinha uma resposta.
 
 ~words
@@ -393,8 +393,8 @@ headache | noun | pain in your head | dor de cabeça | I have a {headache}. | st
 sore throat | noun | pain in your throat | dor de garganta | She has a {sore throat}. | sore = dolorido
 cold | noun | an illness that makes you cough | resfriado | I have a {cold}. | catch a cold; the flu = gripe
 argument | noun | when people talk angrily | discussão, briga | They had an {argument} about money. | have an argument; discussion é só conversa
-nap | noun | a short sleep during the day | soneca | I need a {nap}. | take a nap
-nice | adjective | pleasant, kind | agradável, gentil | Have a {nice} flight! | be nice to someone
+nap | noun | a short sleep during the day | soneca | I need a {nap|~snooze|~siesta}. | take a nap
+nice | adjective | pleasant, kind | agradável, gentil | Have a {nice|~good|~great|~pleasant} flight! | be nice to someone
 
 ~talk At the wedding
 Rafael: Are you having fun?

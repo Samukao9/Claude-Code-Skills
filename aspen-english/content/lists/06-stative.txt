@@ -64,7 +64,7 @@ look like | parecer-se com | He {looks} (look) like his father. | Ele se parece 
 matter | importar | It {doesn't matter} (not / matter). | Não importa.
 owe | dever (dinheiro) | I {owe} (owe) you ten dollars. | Devo dez dólares a você.
 resemble | parecer-se com
-seem | parecer | Everybody {seems} (seem) happy. | Todo mundo parece feliz.
+seem | parecer | Everybody {seems|~looks} (seem) happy. | Todo mundo parece feliz.
 sound | soar, parecer (de ouvir) | That {sounds} (sound) good. | Parece uma boa ideia.
 weigh | pesar | My bag {weighs} (weigh) fifty pounds. | A minha mala pesa cinquenta libras.
 
@@ -73,7 +73,7 @@ weigh | pesar | My bag {weighs} (weigh) fifty pounds. | A minha mala pesa cinque
 
 = Get + adjetivo | O português diz isso com "ficar" ou com um verbo em -ecer: ficar com fome, escurecer. O inglês resolve quase tudo com uma peça só. Alguns adjetivos preferem go ou turn: go crazy, turn red.
 get angry | ficar com raiva | Don't get {angry|mad}. | Não fique com raiva.
-get anxious | ficar com ansiedade | I get {anxious} before a test. | Fico com ansiedade antes de uma prova.
+get anxious | ficar com ansiedade | I get {anxious|~nervous} before a test. | Fico com ansiedade antes de uma prova.
 get bald | ficar careca | My dad is getting {bald}. | Meu pai está ficando careca.
 get better | melhorar | Your English is getting {better}. | O seu inglês está melhorando.
 get big | crescer, ficar grande | That dog is getting {big}. | Aquele cachorro está ficando grande.
@@ -91,7 +91,7 @@ get hot | esquentar | Be careful, the pan gets {hot}. | Cuidado, a panela esquen
 get hungry | ficar com fome | I'm getting {hungry}. | Estou ficando com fome.
 get late | ficar tarde | It's getting {late}. | Está ficando tarde.
 get light | clarear | It gets {light} around seven. | Clareia por volta das sete.
-get mad | ficar bravo (informal) | Mom got {mad|angry} at me. | A mãe ficou brava comigo.
+get mad | ficar bravo (informal) | Mom got {mad|angry|~upset} at me. | A mãe ficou brava comigo.
 get nervous | ficar nervoso | I got {nervous} and forgot my line. | O nervosismo me fez esquecer a fala.
 get old | envelhecer, perder a graça | That joke is getting {old}. | Essa piada está perdendo a graça.
 get rich | enriquecer | Nobody gets {rich} here. | Ninguém enriquece aqui.
@@ -108,7 +108,7 @@ get worse | piorar | The wind is getting {worse}. | O vento está piorando.
 get bored | entediar-se | The kids got {bored}. | As crianças se entediaram.
 get broken | quebrar-se | How did it get {broken}? | Como isso quebrou?
 get caught | ser pego | He got {caught} in the rain. | Ele foi pego pela chuva.
-get confused | confundir-se | I get {confused|mixed up} when you talk fast. | Eu me confundo quando você fala rápido.
+get confused | confundir-se | I get {confused|mixed up|~lost} when you talk fast. | Eu me confundo quando você fala rápido.
 get divorced | divorciar-se | They got {divorced} last year. | Eles se divorciaram no ano passado.
 get dressed | vestir-se | Get {dressed}, we're leaving. | Vista-se, estamos de saída.
 get engaged | ficar noivos | They got {engaged} on the lift. | Eles ficaram noivos no teleférico.
@@ -121,8 +121,8 @@ get lost | perder-se | We got {lost} in the woods. | Nós nos perdemos no bosque
 get married | casar-se | They're getting {married} in May. | Eles vão se casar em maio.
 get paid | receber o pagamento | We get {paid} on Fridays. | Recebemos às sextas.
 get rid of | livrar-se de | I got {rid} of the old boots. | Eu me livrei das botas velhas.
-get started | começar | Let's get {started}. | Vamos começar.
+get started | começar | Let's get {started|~going}. | Vamos começar.
 get stuck | ficar preso | The truck got {stuck} in the snow. | O caminhão ficou preso na neve.
 get tired | cansar-se | I got {tired|sick} of waiting. | Eu me cansei de esperar.
 get used to | acostumar-se a | You'll get {used|accustomed} to the cold. | Você vai se acostumar com o frio.
-get worried | preocupar-se | She got {worried} because he was late. | Ela se preocupou porque ele se atrasou.
+get worried | preocupar-se | She got {worried|~concerned} because he was late. | Ela se preocupou porque ele se atrasou.

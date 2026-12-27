@@ -38,11 +38,11 @@ How many days {are there} until spring? | Quantos dias faltam para a primavera?
 {There's} no free lunch, but {there's} free coffee in the lobby. | Não existe almoço grátis, mas tem café grátis no saguão.
 
 ~words
-yard | noun | the land around a house | quintal | There's a snowman in the {yard}. | front yard, backyard; no inglês britânico: garden
+yard | noun | the land around a house | quintal | There's a snowman in the {yard|~garden|~backyard}. | front yard, backyard; no inglês britânico: garden
 hill | noun | a high piece of land, smaller than a mountain | colina, ladeira | There's a church on the {hill}. | uphill, downhill; over the hill = velho demais
-closet | noun | a small room for clothes | armário embutido | There's a mouse in my {closet}. | no inglês britânico: wardrobe
+closet | noun | a small room for clothes | armário embutido | There's a mouse in my {closet|~wardrobe}. | no inglês britânico: wardrobe
 downtown | adverb | in the center of a city | no centro | There are two banks {downtown}. | go downtown (sem to)
-nearby | adverb | not far away | por perto | Is there a pharmacy {nearby}? | near + lugar; nearby sozinho
+nearby | adverb | not far away | por perto | Is there a pharmacy {nearby|~near here|~close by|~around here}? | near + lugar; nearby sozinho
 people | noun | more than one person | pessoas | There are too many {people} here. | plural de person; nunca "people is". Peoples existe, mas são os povos
 
 ~talk The house tour
@@ -268,10 +268,10 @@ Americans use miles and Fahrenheit: thirty-two degrees is freezing, seventy is a
 
 ~words
 freezing | adjective | very, very cold | congelante | It's {freezing} in here! | freeze, froze, frozen; frozen food
-fog | noun | a thick cloud near the ground | neblina | There's a lot of {fog} this morning. | foggy (adjective)
+fog | noun | a thick cloud near the ground | neblina | There's a lot of {fog|~mist} this morning. | foggy (adjective)
 degree | noun | a unit for temperature | grau | It's ten {degrees} below zero. | também = diploma universitário: a degree in economics
 mild | adjective | not very cold, not very strong | ameno; suave | It's a {mild} day for January. | mild cheese, a mild cold
-far | adjective | a long distance away | longe | Is it {far}? | como pergunta e negativa: It isn't far; na afirmativa: It's a long way
+far | adjective | a long distance away | longe | Is it {far|~a long way|~far away}? | como pergunta e negativa: It isn't far; na afirmativa: It's a long way
 ice | noun | water that is frozen and hard | gelo | Be careful, there's {ice} on the steps. | icy (adjective); break the ice = quebrar o gelo
 
 ~talk Elevator weather

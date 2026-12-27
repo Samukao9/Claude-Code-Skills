@@ -43,12 +43,12 @@ I {should have kept} the horse and {sold} the hat. | Eu devia ter ficado com o c
 Banks {must keep|have to keep} records, but nobody {has to read|needs to read} them. | Os bancos têm que guardar registros, mas ninguém é obrigado a lê-los. == Banks {must|have to} keep records, but nobody is {obliged|forced|required} to read them.
 
 ~words
-mandatory | adjective | required by a rule | obrigatório | Ties are {mandatory}. | contrário: optional
-confidential | adjective | secret, and only for certain people | confidencial | This dinner is {confidential}. | confident = confiante
-discretion | noun | the ability to keep quiet; the freedom to decide | discrição; critério | I count on your {discretion}. | at your discretion = a seu critério
+mandatory | adjective | required by a rule | obrigatório | Ties are {mandatory|~compulsory|~required|~obligatory}. | contrário: optional
+confidential | adjective | secret, and only for certain people | confidencial | This dinner is {confidential|~secret|~private|~classified}. | confident = confiante
+discretion | noun | the ability to keep quiet; the freedom to decide | discrição; critério | I count on your {discretion|~silence}. | at your discretion = a seu critério
 comply | verb | to do what a rule or an order says | cumprir, obedecer | We have to {comply} with rule nine. | comply with
-breach | noun | the breaking of a rule or a promise | violação, quebra | It's a {breach} of contract. | a data breach = vazamento de dados
-attire | noun | clothes, in formal English | traje | Formal {attire} is required. | business attire = traje social
+breach | noun | the breaking of a rule or a promise | violação, quebra | It's a {breach|~violation} of contract. | a data breach = vazamento de dados
+attire | noun | clothes, in formal English | traje | Formal {attire|~dress|~clothing|~wear} is required. | business attire = traje social
 
 ~talk Forty-one rules
 Harriet: Rule one. Dinner is confidential. You must not tell anybody where you're going.
@@ -175,12 +175,12 @@ Cats {are supposed to be|~are said to be} proud, but ours apologizes. | Dizem qu
 The merger {was supposed to save|was meant to save} money, and so far it's {cost} three dinners. | A fusão era para economizar dinheiro, e até agora custou três jantares. == The merger was supposed to save money, and {so far|until now|up to now} it {cost|has cost} three dinners. == The merger was supposed to save money, and it's so far cost three dinners.
 
 ~words
-taboo | adjective | that people never talk about or never do | tabu | That year is {taboo}. | substantivo: a taboo
-grudge | noun | old anger that you keep and take care of | rancor, mágoa | He holds a {grudge} against the judge. | hold a grudge
-truce | noun | an agreement to stop fighting for a while | trégua | Let's call a {truce}. | call a truce
-small talk | noun | polite talk about nothing important | conversa fiada, amenidades | I'm terrible at {small talk}. | make small talk; nada a ver com "falar baixo"
+taboo | adjective | that people never talk about or never do | tabu | That year is {taboo|~off limits}. | substantivo: a taboo
+grudge | noun | old anger that you keep and take care of | rancor, mágoa | He holds a {grudge|~grievance} against the judge. | hold a grudge
+truce | noun | an agreement to stop fighting for a while | trégua | Let's call a {truce|~ceasefire}. | call a truce
+small talk | noun | polite talk about nothing important | conversa fiada, amenidades | I'm terrible at {small talk|~chitchat}. | make small talk; nada a ver com "falar baixo"
 icebreaker | noun | something that helps strangers to start talking | quebra-gelo | We need an {icebreaker}. | break the ice = quebrar o gelo
-mediate | verb | to help two sides to agree | mediar, intermediar | Who's going to {mediate}? | mediator; mediation
+mediate | verb | to help two sides to agree | mediar, intermediar | Who's going to {mediate|~arbitrate}? | mediator; mediation
 
 ~talk Table four and table five
 Dev: They're not supposed to be here together. The Brandts are supposed to be here tomorrow.
@@ -302,12 +302,12 @@ The answer {should be|must be|ought to be|~is probably} on the last page. It {co
 Somebody {must have known} that the bank {couldn't pay|~wasn't able to pay}. | Alguém devia saber que o banco não tinha como pagar. == Somebody must have known that the bank had no way {to pay|of paying}. == Somebody should have known that the bank {couldn't pay|had no way to pay}.
 
 ~words
-plausible | adjective | that could easily be true | plausível | It's a {plausible} story. | contrário: implausible
-infer | verb | to work something out from the clues | inferir, deduzir | What can we {infer} from the dollar? | quem fala implies; quem ouve infers
-hunch | noun | a strong feeling that something is true, without proof | palpite, intuição | I have a {hunch} about the wives. | play a hunch = seguir um palpite
-presumably | adverb | probably, as you'd expect | presumivelmente, ao que tudo indica | {Presumably} they had a key. | de *presume* = supor; pessoa presunçosa = arrogant
-far-fetched | adjective | very hard to believe | mirabolante, forçado | Your theory is {far-fetched}. | fetch = ir buscar
-forge | verb | to make a false copy of a document or a name | falsificar | Somebody {forged} the signature. | também: forjar metal; forge ahead = seguir em frente
+plausible | adjective | that could easily be true | plausível | It's a {plausible|~believable|~credible|~convincing} story. | contrário: implausible
+infer | verb | to work something out from the clues | inferir, deduzir | What can we {infer|~deduce|~conclude|~work out|~gather} from the dollar? | quem fala implies; quem ouve infers
+hunch | noun | a strong feeling that something is true, without proof | palpite, intuição | I have a {hunch|~feeling|~gut feeling|~suspicion} about the wives. | play a hunch = seguir um palpite
+presumably | adverb | probably, as you'd expect | presumivelmente, ao que tudo indica | {Presumably|~Probably|~I suppose|~I guess} they had a key. | de *presume* = supor; pessoa presunçosa = arrogant
+far-fetched | adjective | very hard to believe | mirabolante, forçado | Your theory is {far-fetched|~unlikely|~unbelievable|~implausible|~hard to believe}. | fetch = ir buscar
+forge | verb | to make a false copy of a document or a name | falsificar | Somebody {forged|~faked|~falsified} the signature. | também: forjar metal; forge ahead = seguir em frente
 
 ~talk The wall of clues
 Dev: Fact one. A dollar from each company, every year. It must be rent.
@@ -430,12 +430,12 @@ One day you {won't be able to find} this café, and you{'ll have to invent} it. 
 Investors {would rather hear} bad news today than good news late. | Os investidores preferem ouvir notícias ruins hoje a boas notícias tarde. == Investors {prefer|would prefer} to hear bad news today {than|rather than} good news late. == Investors prefer hearing bad news today to {good news late|hearing good news late}.
 
 ~words
-reminisce | verb | to talk happily about the past | relembrar, recordar | They sat and {reminisced} until two. | rem-uh-NISS; reminisce about
-reluctant | adjective | not wanting to do something | relutante | She was {reluctant} to talk about it. | reluctantly = a contragosto
-endure | verb | to live through something hard, for a long time | suportar, aguentar | He {endured} the cold for twenty-two winters. | enduring = duradouro
+reminisce | verb | to talk happily about the past | relembrar, recordar | They sat and {reminisced|~talked about the past} until two. | rem-uh-NISS; reminisce about
+reluctant | adjective | not wanting to do something | relutante | She was {reluctant|~unwilling|~hesitant} to talk about it. | reluctantly = a contragosto
+endure | verb | to live through something hard, for a long time | suportar, aguentar | He {endured|~survived|~bore|~put up with|~withstood|~stood} the cold for twenty-two winters. | enduring = duradouro
 predecessor | noun | the person who had the job before | antecessor | Your {predecessor} left you a plant. | contrário: successor
-stroll | noun | a slow walk for pleasure | passeio, caminhada | We went for a {stroll}. | a stroller = um carrinho de bebê
-sentimental | adjective | full of soft feelings, sometimes too many | sentimental | It has {sentimental} value. | don't get sentimental on me
+stroll | noun | a slow walk for pleasure | passeio, caminhada | We went for a {stroll|~walk}. | a stroller = um carrinho de bebê
+sentimental | adjective | full of soft feelings, sometimes too many | sentimental | It has {sentimental|~emotional} value. | don't get sentimental on me
 
 ~talk Forty-four floors of homework
 Gus: You should be sleeping, Ms. Okafor.

@@ -11,7 +11,7 @@ make a decision | tomar uma decisão | We have to {make} (do / make) a decision 
 make a reservation | fazer uma reserva | I'd like to {make} (do / make) a reservation for four. | Eu gostaria de fazer uma reserva para quatro.
 make an appointment | marcar hora | Do I need to {make} (do / make) an appointment? | Preciso marcar hora?
 make a list | fazer uma lista | Let's {make} (do / make) a list before we go. | Vamos fazer uma lista antes de ir.
-make money | ganhar dinheiro | Nobody {makes} (do / make) much money here in May. | Ninguém ganha muito dinheiro aqui em maio.
+make money | ganhar dinheiro | Nobody {makes|~earns} (do / make) much money here in May. | Ninguém ganha muito dinheiro aqui em maio.
 make friends | fazer amigos | He {made} (do / make) a lot of friends last winter. | Ele fez muitos amigos no inverno passado.
 make a phone call | fazer uma ligação | Excuse me, I have to {make} (do / make) a phone call. | Com licença, tenho que fazer uma ligação.
 make noise | fazer barulho | Please don't {make} (do / make) any noise. The baby is asleep. | Por favor, não faça barulho. O bebê está dormindo.
@@ -26,7 +26,7 @@ make progress | progredir | You're {making} (do / make) progress. | Você está 
 
 = Fazer: do | Do é gastar energia numa tarefa. No fim não sobra objeto novo: a louça já existia, e a lição só foi cumprida.
 do homework | fazer a lição de casa | The kids are {doing} (do / make) their homework. | As crianças estão fazendo a lição.
-do the dishes | lavar a louça | You cooked, so I'll {do} (do / make) the dishes. | Você cozinhou, então eu lavo a louça.
+do the dishes | lavar a louça | You cooked, so I'll {do|~wash} (do / make) the dishes. | Você cozinhou, então eu lavo a louça.
 do the laundry | lavar a roupa | I {do} (do / make) the laundry on Mondays. | Lavo a roupa às segundas.
 do a favor | fazer um favor | Could you {do} (do / make) me a favor? | Você pode me fazer um favor?
 do your best | fazer o melhor possível | Just {do} (do / make) your best. | Só faça o seu melhor.
@@ -97,7 +97,7 @@ grab a coffee | pegar um café, rapidinho | Let's {grab|get} (pegar: g...) a cof
 take a left | pegar a esquerda, virar | {Take|Make|Hang} (pegar) a left at the light. | Vire à esquerda no semáforo.
 
 = Emprestar, alugar, roubar | Emprestar serve para os dois lados em português. O inglês pergunta para onde a coisa vai: lend sai de quem tem, e borrow chega a quem precisa. Steal leva a coisa, e rob ataca a pessoa ou o lugar.
-lend | emprestar a alguém | Could you {lend} (lend / borrow) me ten dollars? | Você pode me emprestar dez dólares?
+lend | emprestar a alguém | Could you {lend|~loan} (lend / borrow) me ten dollars? | Você pode me emprestar dez dólares?
 borrow | pegar emprestado | Can I {borrow} (lend / borrow) your phone for a second? | Você me empresta o telefone um segundo?
 owe | dever dinheiro | I {owe} (dever) you five dollars. | Eu lhe devo cinco dólares.
 rent | alugar, para os dois lados | We {rent|rent out} (alugar) skis by the hour or by the day. | Alugamos esquis por hora ou por dia.
@@ -116,7 +116,7 @@ get lost | perder-se | It's easy to {get} (get / lose) lost in these woods. | É
 
 = Ganhar | Win vem de competir, earn de trabalhar e get de receber. Beat olha para o adversário: você ganha dele. Gain é aumentar o que já tinha.
 win a race | ganhar uma corrida | Who {won} (win / earn / get) the race yesterday? | Quem ganhou a corrida ontem?
-earn | ganhar trabalhando | He {earns} (win / earn) fifteen dollars an hour. | Ele ganha quinze dólares por hora.
+earn | ganhar trabalhando | He {earns|~makes} (win / earn) fifteen dollars an hour. | Ele ganha quinze dólares por hora.
 earn trust | conquistar confiança | You have to {earn|win|gain} (ganhar) their trust. | Você precisa ganhar a confiança deles.
 get a present | ganhar um presente | What did you {get} (win / earn / get) for your birthday? | O que você ganhou de aniversário?
 beat | ganhar de alguém | They {beat} (win / beat) us by ten points last night. | Eles ganharam de nós por dez pontos ontem à noite.
@@ -190,7 +190,7 @@ throw a party | dar uma festa | They're {throwing|having|giving} (dar) a party o
 teach | dar aula | She {teaches} (give / teach) math in the mornings. | Ela dá aula de matemática de manhã.
 
 = Tomar, tirar, fazer: take e have | Take é pegar para si, e por isso serve para o banho, o remédio, a foto e a pausa. Refeição é have: você vive aquele momento. Prova também se faz com take, porque quem cria a prova é o professor.
-take a shower | tomar banho | I'm going to {take} (take / make) a shower. | Vou tomar banho.
+take a shower | tomar banho | I'm going to {take|~have} (take / make) a shower. | Vou tomar banho.
 take medicine | tomar remédio | {Take} (take / drink) this medicine twice a day. | Tome este remédio duas vezes por dia.
 take a nap | tirar um cochilo | I {took} (take / make) a nap after lunch yesterday. | Tirei um cochilo depois do almoço ontem.
 take a picture | tirar uma foto | Could you {take} (take / make) a picture of us? | Você pode tirar uma foto nossa?
@@ -198,7 +198,7 @@ take a break | fazer uma pausa | Let's {take} (take / make) a break. | Vamos faz
 take a test | fazer uma prova | We {took} (take / make) the test last Friday. | Fizemos a prova na sexta passada.
 take notes | fazer anotações | She always {takes} (take / make) notes in class. | Ela sempre faz anotações na aula.
 take care of | cuidar de | Who's {taking} (take / make) care of the dog? | Quem está cuidando do cachorro?
-have breakfast | tomar café da manhã | We usually {have} (take / have) breakfast at six. | Costumamos tomar café da manhã às seis.
+have breakfast | tomar café da manhã | We usually {have|~eat} (take / have) breakfast at six. | Costumamos tomar café da manhã às seis.
 drink coffee | tomar café | I don't {drink} (take / drink) coffee after noon. | Não tomo café depois do meio-dia.
 
 = Pedir, perguntar, mandar | Ask serve para a pergunta e para o pedido. Order é pedir comida ou mercadoria. Mandar alguém fazer algo é tell, e mandar uma coisa é send.

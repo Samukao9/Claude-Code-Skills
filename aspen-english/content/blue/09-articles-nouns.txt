@@ -41,7 +41,7 @@ She packed {two loaves of bread}, {a piece of} rope and no explanation. | Ela p�
 
 ~words
 sandwich | noun | bread with something inside | sanduíche | Who wants a {sandwich}? | sandwiches; o d é quase mudo
-slice | noun | a thin flat piece of food | fatia | One more {slice} of cheese? | slice (verb) = fatiar
+slice | noun | a thin flat piece of food | fatia | One more {slice|~piece} of cheese? | slice (verb) = fatiar
 loaf | noun | a whole piece of bread | pão (inteiro) | She baked a {loaf} of bread. | loaves (plural)
 knowledge | noun | what you know | conhecimento | Her {knowledge} of trains is amazing. | K mudo: NOL-idge
 crumb | noun | a very small piece of bread or cake | migalha | There are {crumbs} in my bed. | B mudo
@@ -163,12 +163,12 @@ I had {such a|~a very|~a really} strange {dream} about {work}. | Tive um sonho t
 The bank had {experience} with {paper|paperwork}, but none with {people} who arrived with {sandwiches}. | O banco tinha experiência com papelada, mas nenhuma com gente que chegava com sanduíches. == The bank had experience with {paper|paperwork}, but none with people who {came|showed up} with sandwiches.
 
 ~words
-scenery | noun | what you see in the country: hills, trees, water | paisagem | The {scenery} is beautiful. | incontável; a view = uma vista
-chaos | noun | when everything is out of order | caos | It was total {chaos}. | CH com som de K; incontável
+scenery | noun | what you see in the country: hills, trees, water | paisagem | The {scenery|~landscape|~view} is beautiful. | incontável; a view = uma vista
+chaos | noun | when everything is out of order | caos | It was total {chaos|~confusion|~disorder|~mayhem}. | CH com som de K; incontável
 sleeve | noun | the part of a shirt that covers your arm | manga | There's a hair on your {sleeve}. | up your sleeve = na manga; manga (fruta) = mango
-permanent | adjective | forever, not temporary | permanente, fixo | It isn't a {permanent} job. | permanently
+permanent | adjective | forever, not temporary | permanente, fixo | It isn't a {permanent|~steady} job. | permanently
 essay | noun | a short piece of writing about a subject | redação, ensaio | She wrote an {essay} on trains. | ES-say
-rehearse | verb | to practice before a performance | ensaiar | He's {rehearsing} his answers. | rehearsal
+rehearse | verb | to practice before a performance | ensaiar | He's {rehearsing|~practicing} his answers. | rehearsal
 
 ~talk Interview with himself
 Dev: "So, Dev, do you have any experience?"
@@ -283,11 +283,11 @@ He was {an} honest man in {a} dishonest hat. | Era um homem honesto com um chap�
 
 ~words
 conductor | noun | a person who checks tickets on a train; who leads an orchestra | cobrador do trem; maestro | The {conductor} looked at me. | falso amigo: condutor de carro = driver
-vet | noun | a doctor for animals | veterinário | He's a {vet} from Ohio. | veterinarian; também veteran = veterano
+vet | noun | a doctor for animals | veterinário | He's a {vet|~veterinarian} from Ohio. | veterinarian; também veteran = veterano
 surgeon | noun | a doctor who does operations | cirurgião | She has the hands of a {surgeon}. | surgery = cirurgia
-early riser | phrase | a person who gets up early | madrugador | Farmers are {early risers}. | oposto: night owl
-unemployed | adjective | without a job | desempregado | I'm temporarily {unemployed}. | unemployment; employee, employer
-occupation | noun | a job or profession (formal) | profissão | Please write your {occupation}. | occupy, occupied
+early riser | phrase | a person who gets up early | madrugador | Farmers are {early risers|~early birds|~morning people}. | oposto: night owl
+unemployed | adjective | without a job | desempregado | I'm temporarily {unemployed|~out of work|~jobless|~out of a job}. | unemployment; employee, employer
+occupation | noun | a job or profession (formal) | profissão | Please write your {occupation|~profession|~job}. | occupy, occupied
 
 ~talk The guessing conductor
 Conductor: Tickets, please. Don't tell me. You're a teacher.
@@ -530,12 +530,12 @@ What's on {TV|television}? {The} cat. | O que tem na TV? O gato.
 {The} environment isn't {an} external cost. It's {the} building we're standing in. | O meio ambiente não é um custo externo. É o prédio em que estamos. == The environment isn't an external cost. It's the building we're in.
 
 ~words
-elevator | noun | a machine that carries people up and down | elevador | The {elevator} is out of order. | British: lift; EL-e-va-tor
+elevator | noun | a machine that carries people up and down | elevador | The {elevator|~lift} is out of order. | British: lift; EL-e-va-tor
 universe | noun | everything that exists | universo | Are we alone in the {universe}? | universal
 environment | noun | the natural world around us | meio ambiente, ambiente | We have to protect the {environment}. | en-VI-ron-ment
 horizon | noun | the line where the sky meets the earth | horizonte | You can see the {horizon} from here. | ho-RI-zon
-sidewalk | noun | the path beside a street for walking | calçada | Stay on the {sidewalk}. | British: pavement
-lobby | noun | the entrance hall of a big building | saguão | Meet me in the {lobby}. | a lobby também = grupo de pressão
+sidewalk | noun | the path beside a street for walking | calçada | Stay on the {sidewalk|~pavement}. | British: pavement
+lobby | noun | the entrance hall of a big building | saguão | Meet me in the {lobby|~foyer|~entrance hall}. | a lobby também = grupo de pressão
 
 ~talk The forty-fourth floor
 Eleanor: Where's the button for the top?
@@ -657,12 +657,12 @@ We were in {church} when the roof went {home|~away}. | Estávamos na igreja quan
 He went to {college} to study risk, and to {prison|jail} for understanding it too well. | Ele foi para a faculdade estudar risco, e para a prisão por entender bem demais.
 
 ~words
-jail | noun | a place where people are locked up for a short time | cadeia | He spent a night in {jail}. | prison = penas longas
+jail | noun | a place where people are locked up for a short time | cadeia | He spent a night in {jail|~prison}. | prison = penas longas
 high school | noun | school for ages 14 to 18 in the US | ensino médio | We met in {high school}. | falso amigo: college = faculdade
-visitor | noun | a person who visits | visitante | {Visitors} must leave at eight. | visiting hours = horário de visita
-operation | noun | when a doctor cuts and repairs a body | cirurgia, operação | The {operation} went well. | surgery (incontável); operate on
-flower shop | noun | a store that sells flowers | floricultura | I stopped at the {flower shop}. | florist
-prisoner | noun | a person who is locked up | preso, prisioneiro | A {prisoner} has escaped. | prison
+visitor | noun | a person who visits | visitante | {Visitors|~Guests} must leave at eight. | visiting hours = horário de visita
+operation | noun | when a doctor cuts and repairs a body | cirurgia, operação | The {operation|~surgery|~procedure} went well. | surgery (incontável); operate on
+flower shop | noun | a store that sells flowers | floricultura | I stopped at the {flower shop|~florist's|~florist}. | florist
+prisoner | noun | a person who is locked up | preso, prisioneiro | A {prisoner|~convict} has escaped. | prison
 
 ~talk At the hospital
 Maya: "I'm at the hospital." That's all she wrote?
@@ -779,11 +779,11 @@ I love {people}. It's {the people} upstairs I can't stand. | Eu amo as pessoas. 
 
 ~words
 poverty | noun | when people are very poor | pobreza | {Poverty} isn't a crime. | poor; opposite: wealth
-wealth | noun | a lot of money or valuable things | riqueza | {Wealth} isn't always visible. | wealthy; rima com health
+wealth | noun | a lot of money or valuable things | riqueza | {Wealth|~Money} isn't always visible. | wealthy; rima com health
 crime | noun | actions against the law | crime | {Crime} is falling here. | criminal; commit a crime
-generally | adverb | usually, in most cases | geralmente | {Generally}, waiters know everything. | in general
+generally | adverb | usually, in most cases | geralmente | {Generally|~Usually|~Normally|~In general|~Typically}, waiters know everything. | in general
 wisdom | noun | the ability to make good decisions, from experience | sabedoria | {Wisdom} comes with soup. | wise; wisdom tooth = dente do siso
-sunshine | noun | light and heat from the sun | luz do sol | We ate in the {sunshine}. | sunny, sunlight
+sunshine | noun | light and heat from the sun | luz do sol | We ate in the {sunshine|~sun|~sunlight}. | sunny, sunlight
 
 ~talk Theories at lunch
 Rafael: Money makes people strange.
@@ -903,8 +903,8 @@ giraffe | noun | a tall African animal with a long neck | girafa | The {giraffe}
 species | noun | a type of animal or plant | espécie | It's an endangered {species}. | igual no singular e no plural: SPEE-sheez
 tongue | noun | the soft part in your mouth | língua | Its {tongue} is blue. | mother tongue = língua materna; rima com young
 homeless | adjective | without a home | sem-teto | The city helps the {homeless}. | home + less; the homeless
-invention | noun | something new that somebody made | invenção | The wheel was a great {invention}. | invent, inventor
-wise | adjective | with good judgment from experience | sábio | Owls look {wise}. | wisdom (noun), wisely (adverb)
+invention | noun | something new that somebody made | invenção | The wheel was a great {invention|~innovation}. | invent, inventor
+wise | adjective | with good judgment from experience | sábio | Owls look {wise|~smart|~intelligent}. | wisdom (noun), wisely (adverb)
 
 ~talk Looking a giraffe in the eye
 Eleanor: The giraffe sleeps for two hours a day. Like the old.
@@ -1023,7 +1023,7 @@ When {the Suez Canal} was blocked, a store in {Ohio} ran out of chairs. | Quando
 desert | noun | a hot dry place with sand | deserto | The {desert} is cold at night. | DE-sert; dessert (sobremesa): de-SSERT
 canal | noun | a river made by people | canal | They took a boat through the {canal}. | ca-NAL; canal de TV = channel
 sail | verb | to travel by boat with wind | velejar, navegar | They {sailed} to Cuba. | sailor = marinheiro
-mountain range | noun | a line of mountains | cordilheira | The Andes are a {mountain range}. | range = faixa, série
+mountain range | noun | a line of mountains | cordilheira | The Andes are a {mountain range|~mountain chain}. | range = faixa, série
 map | noun | a drawing of a place | mapa | There's a {map} on the wall. | put it on the map
 southern | adjective | in or from the south | do sul | She has a {southern} accent. | TH vozeado: SUH-thern; northern, eastern, western
 
@@ -1143,9 +1143,9 @@ Everybody at {Joe's} knows your name and your blood pressure. | Todo mundo no Jo
 
 ~words
 avenue | noun | a wide street in a city | avenida | The bank's on Michigan {Avenue}. | Ave. na escrita
-square | noun | an open place in a town; a shape with four equal sides | praça; quadrado | Meet me in the {square}. | square meters = metros quadrados
+square | noun | an open place in a town; a shape with four equal sides | praça; quadrado | Meet me in the {square|~plaza|~town square}. | square meters = metros quadrados
 tourist | noun | a person who visits a place on vacation | turista | He looks like a {tourist}. | tourism; tourist trap = arapuca
-guidebook | noun | a book for tourists | guia de viagem | My {guidebook} is from 1987. | a guide = guia (pessoa)
+guidebook | noun | a book for tourists | guia de viagem | My {guidebook|~guide} is from 1987. | a guide = guia (pessoa)
 landmark | noun | a famous or easy-to-see place | marco, ponto de referência | It's a famous {landmark}. | land + mark
 statue | noun | a figure of a person made of stone or metal | estátua | The {statue} pointed to the lake. | STACH-oo; estatuto = statute
 
@@ -1267,11 +1267,11 @@ The {news is} that there {isn't} any. | A notícia é que não há nenhuma. == T
 
 ~words
 pajamas | noun | clothes for sleeping | pijama | He came down in his {pajamas}. | British: pyjamas; sempre plural
-means | noun | a way of doing something | meio | By what {means}? | by all means = claro, à vontade
-series | noun | things that come one after another | série | It was a {series} of mistakes. | plural igual: two series
+means | noun | a way of doing something | meio | By what {means|~method}? | by all means = claro, à vontade
+series | noun | things that come one after another | série | It was a {series|~string|~sequence|~chain} of mistakes. | plural igual: two series
 security | noun | people or actions that keep a place safe | segurança | Call {security}! | security guard = o segurança
 physics | noun | the science of matter and energy | física | {Physics} is hard. | a physicist = físico; physician = médico
-suspicious | adjective | making you think something is wrong | suspeito, desconfiado | It looks very {suspicious}. | suspect, suspicion
+suspicious | adjective | making you think something is wrong | suspeito, desconfiado | It looks very {suspicious|~fishy|~shady}. | suspect, suspicion
 
 ~talk At the security desk
 Guard: Whose scissors are these?
@@ -1392,12 +1392,12 @@ There's a {spelling mistake|spelling error} in your {wedding invitation}. You've
 The {interest rate decision} moved the {bond market}, and the {bond market} moved my {rent}. | A decisão sobre a taxa de juros mexeu com o mercado de títulos, e o mercado de títulos mexeu com o meu aluguel. == The {interest rate decision|decision on the interest rate|decision on interest rates|decision about the interest rate} {moved|affected|shook} the bond market, and the bond market {moved|affected|shook} my rent.
 
 ~words
-shareholder | noun | a person who owns part of a company | acionista | She's the oldest {shareholder}. | share + holder
+shareholder | noun | a person who owns part of a company | acionista | She's the oldest {shareholder|~stockholder|~investor}. | share + holder
 cheesecake | noun | a sweet cake made with soft cheese | cheesecake, torta de queijo | One slice of {cheesecake}, please. | cheese + cake
 bond | noun | a paper that says someone will pay you back with interest; a strong connection | título de dívida; laço | He bought a ten-year {bond}. | bond market
-invoice | noun | a paper that says how much to pay | fatura, nota | Here's the {invoice}. | IN-voice
+invoice | noun | a paper that says how much to pay | fatura, nota | Here's the {invoice|~bill}. | IN-voice
 page number | phrase | the number at the foot of a page | número da página | Check the {page number}. | noun + noun
-chain | noun | a line of things joined together | corrente, cadeia | It's a long {chain} of words. | a hotel chain = rede de hotéis
+chain | noun | a line of things joined together | corrente, cadeia | It's a long {chain|~string|~line|~sequence} of words. | a hotel chain = rede de hotéis
 
 ~talk Page thirty-three
 Okafor: It's a forty-one-page purchase contract. Nobody reads page thirty-three.
@@ -1521,10 +1521,10 @@ What was the name {of} the woman who sold you {the king's} teeth? | Como era o n
 ~words
 nickname | noun | an informal name | apelido | Her {nickname} was Rocket. | apelido ≠ surname (sobrenome)
 fountain pen | noun | a pen with ink inside | caneta-tinteiro | It was my father's {fountain pen}. | fountain = fonte
-author | noun | the person who wrote something | autor | Who's the {author} of this book? | som de *O* longo; authority
+author | noun | the person who wrote something | autor | Who's the {author|~writer} of this book? | som de *O* longo; authority
 heir | noun | a person who receives money when someone dies | herdeiro | She was the owner's only {heir}. | H mudo: som de air; heiress
 corner | noun | the place where two edges meet | canto | Sign in the {corner} of the page. | around the corner = virando a esquina
-bravo | phrase | well done! | muito bem! | "{Bravo}!" said a voice from the back. | brave = corajoso
+bravo | phrase | well done! | muito bem! | "{Bravo|~Well done|~Excellent}!" said a voice from the back. | brave = corajoso
 
 ~talk The signing
 Okafor: Mr. Lindgren's signature here. The town's here.

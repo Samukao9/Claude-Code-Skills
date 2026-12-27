@@ -38,12 +38,12 @@ Is {this} seat taken? | Este lugar está ocupado? == Is this {spot|place} taken?
 {These} prices are high, but {those} salaries are higher. | Estes preços são altos, mas aqueles salários são maiores.
 
 ~words
-kind | noun | a type | tipo | What {kind} of boot is this? | this kind of thing; these kinds of things
+kind | noun | a type | tipo | What {kind|~type|~sort} of boot is this? | this kind of thing; these kinds of things
 heel | noun | the back part of your foot or shoe | calcanhar; salto | This boot hurts my {heel}. | high heels = salto alto; rima com feel
 strap | noun | a long thin piece that closes something | tira, correia | That {strap} is broken. | strap in = prender
 brand | noun | the name of a company on a product | marca | I love this {brand}. | brand-new = novinho em folha
 stuff | noun | things, in general | coisas | What's all this {stuff}? | incontável, informal: my stuff
-taken | adjective | already used by someone | ocupado | Is this seat {taken}? | He's taken = ele é comprometido
+taken | adjective | already used by someone | ocupado | Is this seat {taken|~occupied}? | He's taken = ele é comprometido
 
 ~talk Boot school
 Maya: This is a rental boot. That, on the wall, is a racing boot. Never give that to a guest.
@@ -155,12 +155,12 @@ I had an idea, but it wasn't a good {one}. | Tive uma ideia, mas não era boa. =
 There are safe investments and exciting {ones}, and people confuse the two. | Há investimentos seguros e investimentos emocionantes, e as pessoas confundem os dois. == There are safe investments and exciting investments, and people confuse {the two|them|both of them}.
 
 ~words
-wool | noun | warm material from sheep | lã | Do you have a {wool} one? | rima com full; a wool hat
+wool | noun | warm material from sheep | lã | Do you have a {wool|~woolen} one? | rima com full; a wool hat
 striped | adjective | with lines of color | listrado | I like the {striped} one. | a stripe = listra; uma sílaba: "straipt"
-plain | adjective | simple, without decoration | liso, simples | I want a {plain} one. | plain English = inglês simples
-try on | phrasal verb | to put on clothes to see if they fit | experimentar (roupa) | Can I {try on} the green one? | try it on (o pronome vai no meio)
+plain | adjective | simple, without decoration | liso, simples | I want a {plain|~simple} one. | plain English = inglês simples
+try on | phrasal verb | to put on clothes to see if they fit | experimentar (roupa) | Can I {try on|~try} the green one? | try it on (o pronome vai no meio)
 fit | verb | to be the right size | servir (tamanho) | The other one didn't {fit}. | fit, fit, fit; match = combinar
-choose | verb | to decide which one you want | escolher | I can't {choose}. | choose, chose, chosen; a choice
+choose | verb | to decide which one you want | escolher | I can't {choose|~decide|~pick}. | choose, chose, chosen; a choice
 
 ~talk The hat wall
 Guest: I'd like a hat. A warm one.
@@ -268,13 +268,13 @@ I need {some|a little} sleep. | Preciso dormir um pouco. == I need to {sleep a l
 Can I have {some|a little} of that? | Posso pegar um pouco disso? == {Can|Could|May} I {have|get|take|grab} {some|a little|a bit} of {that|this}?
 We didn't have {any} problems at {any} point. | Não tivemos nenhum problema em nenhum momento.
 {Any} fool can criticize. {Some} fools do it for money. | Qualquer tolo consegue criticar. Alguns fazem isso por dinheiro.
-If you have {any} savings, put {some|a little} away for bad years. | Se você tem alguma economia, guarde um pouco para os anos ruins.
+If you have {any|~some} savings, put {some|a little} away for bad years. | Se você tem alguma economia, guarde um pouco para os anos ruins.
 
 ~words
 candle | noun | a stick of wax that gives light | vela | Do we have any {candles}? | birthday candles
 flour | noun | white powder for making bread | farinha | There isn't any {flour}. | soa igual a flower
 spoon | noun | a tool for eating soup | colher | Are there any clean {spoons}? | teaspoon, tablespoon; fork, knife
-stove | noun | the thing you cook on | fogão | The {stove} doesn't have any gas. | oven = forno
+stove | noun | the thing you cook on | fogão | The {stove|~cooker} doesn't have any gas. | oven = forno
 wish | noun | something you want to happen | desejo | Make a {wish}! | make a wish; best wishes
 hungry | adjective | wanting food | com fome | I'm not {hungry}, but I'll have some. | be hungry; "hangry" = irritado de fome
 
@@ -389,11 +389,11 @@ It's {none} of your business. | Não é da sua conta. == {It's|That's} none of y
 With {no} trust, there is {no} market. | Sem confiança, não há mercado. == {Without|With no} {trust|confidence}, {there's no market|there isn't a market}.
 
 ~words
-heat | noun | when something is hot; what warms a house | calor; aquecimento | There's no {heat} upstairs. | heater = aquecedor; heat up = esquentar
+heat | noun | when something is hot; what warms a house | calor; aquecimento | There's no {heat|~heating} upstairs. | heater = aquecedor; heat up = esquentar
 inspector | noun | a person who checks if everything is right | fiscal, inspetor | The {inspector} has no smile. | inspect (verb), inspection
-smoke detector | noun | a thing that makes a noise when there's a fire | detector de fumaça | There's no {smoke detector}. | também smoke alarm
+smoke detector | noun | a thing that makes a noise when there's a fire | detector de fumaça | There's no {smoke detector|~smoke alarm}. | também smoke alarm
 rule | noun | what you must or mustn't do | regra | There are no {rules} here. | break a rule; as a rule = em geral
-excuse | noun | a reason you give for doing something wrong | desculpa | There's no {excuse} for that. | verbo: Excuse me; o S muda de som
+excuse | noun | a reason you give for doing something wrong | desculpa | There's no {excuse|~justification} for that. | verbo: Excuse me; o S muda de som
 hope | noun | the feeling that something good will happen | esperança | There's still {hope}. | hopeless = sem esperança; hopeful
 
 ~talk The inspector
@@ -504,12 +504,12 @@ I have {nothing} against him. I have {nothing} for him either. | Não tenho nada
 {Nobody} saw the crisis coming, they say, but {nobody} was asked either. | Ninguém viu a crise chegando, dizem, mas também ninguém foi consultado. == Nobody saw the crisis coming, they say, but nobody was consulted either.
 
 ~words
-strange | adjective | unusual, not normal | estranho | There's a {strange} smell in here. | a stranger = um desconhecido; weird é mais informal
-ghost | noun | the spirit of a dead person | fantasma | There's no {ghost} here. | GH soa como G; ghost (verb) = sumir sem responder
-footsteps | noun | the sound of someone walking | passos | I heard {footsteps} on the stairs. | a footprint = pegada
-empty | adjective | with nothing or nobody inside | vazio | The hallway was {empty}. | opposite: full
+strange | adjective | unusual, not normal | estranho | There's a {strange|~weird|~funny|~peculiar} smell in here. | a stranger = um desconhecido; weird é mais informal
+ghost | noun | the spirit of a dead person | fantasma | There's no {ghost|~spirit} here. | GH soa como G; ghost (verb) = sumir sem responder
+footsteps | noun | the sound of someone walking | passos | I heard {footsteps|~steps} on the stairs. | a footprint = pegada
+empty | adjective | with nothing or nobody inside | vazio | The hallway was {empty|~deserted}. | opposite: full
 hide | verb | to put yourself where nobody can see you | esconder(-se) | Somebody is {hiding} in the closet. | hide, hid, hidden; hide-and-seek
-calm | adjective | relaxed, not worried | calmo | Everybody stay {calm}. | L mudo; calm down = acalme-se
+calm | adjective | relaxed, not worried | calmo | Everybody stay {calm|~cool}. | L mudo; calm down = acalme-se
 
 ~talk Nobody did it
 Grace: Who's there?
@@ -622,12 +622,12 @@ Can I get you {anything|something} else? | Posso trazer mais alguma coisa? == {C
 Money always goes {somewhere}. Your job is to find out where. | O dinheiro sempre vai para algum lugar. Seu trabalho é descobrir para onde. == Money always goes somewhere. Your job is to {find out|figure out|discover} where.
 
 ~words
-smell | noun | what your nose notices | cheiro | There's something strange about that {smell}. | smell (verb): It smells good
+smell | noun | what your nose notices | cheiro | There's something strange about that {smell|~odor|~scent}. | smell (verb): It smells good
 drawer | noun | a box in a desk that you pull out | gaveta | There's nothing in the {drawer}. | pull out a drawer
-everywhere | adverb | in all places | em todo lugar | I looked {everywhere}. | everywhere else = em todos os outros lugares
+everywhere | adverb | in all places | em todo lugar | I looked {everywhere|~all over|~all over the place}. | everywhere else = em todos os outros lugares
 nowhere | adverb | in no place | lugar nenhum | We're getting {nowhere}. | in the middle of nowhere = no fim do mundo
 someone | pronoun | a person, we don't know who | alguém | {Someone} left this for you. | someone = somebody
-else | adverb | more; different | mais, outro | Is there anything {else}? | someone else = outra pessoa; what else? = o que mais?
+else | adverb | more; different | mais, outro | Is there anything {else|~more}? | someone else = outra pessoa; what else? = o que mais?
 
 ~talk Eleanor's something
 Eleanor: I've lost something.
@@ -737,15 +737,15 @@ It rained {all|the whole} night. | Choveu a noite toda.
 {Everything} is fine. Stop asking. | Está tudo bem. Pare de perguntar. == {Everything's okay|Everything is all right|It's all right|It's okay|It's fine}. Stop asking.
 I call my mother {every} other day. | Ligo para a minha mãe dia sim, dia não.
 {Everybody} wants to change the world. {Nobody} wants to change the toilet paper. | Todo mundo quer mudar o mundo. Ninguém quer trocar o papel higiênico.
-{Every} boom ends, and {every|each} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende. == Every {boom|period of euphoria} ends, and {every time everybody is surprised|every time everybody gets surprised|everybody is surprised every time|everybody gets surprised every time}.
+{Every|~Each} boom ends, and {every|each} time {everybody} is surprised. | Todo período de euforia termina, e toda vez todo mundo se surpreende. == Every {boom|period of euphoria} ends, and {every time everybody is surprised|every time everybody gets surprised|everybody is surprised every time|everybody gets surprised every time}.
 
 ~words
-everyday | adjective | normal, not special | do dia a dia | These are my {everyday} shoes. | não confundir com every day
-whole | adjective | all of something | inteiro | I slept the {whole} day. | the whole day = all day
-reason | noun | why something happens | motivo | Every rule has a {reason}. | for some reason = por algum motivo
+everyday | adjective | normal, not special | do dia a dia | These are my {everyday|~normal|~ordinary|~regular|~usual} shoes. | não confundir com every day
+whole | adjective | all of something | inteiro | I slept the {whole|~entire} day. | the whole day = all day
+reason | noun | why something happens | motivo | Every rule has a {reason|~purpose}. | for some reason = por algum motivo
 sign | verb | to write your name on a paper | assinar | Everybody has to {sign} the form. | o G é mudo em sign, mas se ouve em signature = assinatura
 member | noun | a person in a group | membro | Every {member} gets a free drink. | a gym member; membership
-almost | adverb | nearly, not completely | quase | {Almost} everybody was there. | almost every = quase todo
+almost | adverb | nearly, not completely | quase | {Almost|~Nearly|~Practically|~Virtually} everybody was there. | almost every = quase todo
 
 ~talk One rule
 Maya: Every morning we count. Every evening we count again.
@@ -856,11 +856,11 @@ Have you eaten {all of} it? | Você comeu tudo? == {Did you eat|Have you eaten} 
 {Most of} the money belongs to {some of|a few of} the people. | A maior parte do dinheiro pertence a algumas das pessoas.
 
 ~words
-survey | noun | questions you ask many people | pesquisa de opinião | Most of them answered the {survey}. | take a survey; SUR-vey
+survey | noun | questions you ask many people | pesquisa de opinião | Most of them answered the {survey|~questionnaire|~poll}. | take a survey; SUR-vey
 percent | noun | parts in a hundred | por cento | Eighty {percent} of us drink coffee. | percentage = porcentagem
 group | noun | people or things together | grupo | Some of the {group} went home. | a group of friends
-statistics | noun | facts in numbers | estatística | {Statistics} can lie. | stats; tônica em *TIS*
-average | adjective | normal, in the middle of a group | médio | The {average} person drinks two cups. | on average = em média
+statistics | noun | facts in numbers | estatística | {Statistics|~Stats} can lie. | stats; tônica em *TIS*
+average | adjective | normal, in the middle of a group | médio | The {average|~typical|~ordinary} person drinks two cups. | on average = em média
 hole | noun | an empty space in something | buraco, furo | There's a {hole} in my glove. | soa igual a whole
 
 ~talk The survey
@@ -971,12 +971,12 @@ I asked two doctors, and {neither of} them agreed with the other. | Perguntei a 
 In a good deal {both} sides win. In a bad one, {neither} does. | Num bom negócio, os dois lados ganham. Num ruim, nenhum.
 
 ~words
-invitation | noun | when someone asks you to come | convite | I got two {invitations}. | invite (verb)
+invitation | noun | when someone asks you to come | convite | I got two {invitations|~invites}. | invite (verb)
 twin | adjective | born at the same time; one of two equal things | gêmeo | They share a room with {twin} beds. | twin bed = cama de solteiro
 couple | noun | two people together; two things | casal; dois, uns | Both {couples} are getting married. | a couple of days = uns dois dias
 side | noun | one part, left or right | lado | There are two {sides} to every story. | on my side = do meu lado
-deal | noun | an agreement, often in business | acordo, negócio | It's a good {deal} for both of us. | It's a deal! = fechado!; a big deal
-prefer | verb | to like one thing more | preferir | Which one do you {prefer}? | tônica no fim; prefer X to Y
+deal | noun | an agreement, often in business | acordo, negócio | It's a good {deal|~bargain} for both of us. | It's a deal! = fechado!; a big deal
+prefer | verb | to like one thing more | preferir | Which one do you {prefer|~like better|~like more}? | tônica no fim; prefer X to Y
 
 ~talk Two invitations
 Lucia: Grace invited me to a concert, and Dev invited me to a movie. Both on Friday.
@@ -1087,12 +1087,12 @@ We've been through {a lot|so much} together. | Passamos por muita coisa juntos. 
 He earns {a lot}, spends {a lot} and doesn't have {much|a lot} to show for it. | Ele ganha muito, gasta muito e não tem muita coisa para mostrar. == He {earns|makes} a lot, {spends|he spends} a lot, and {doesn't|he doesn't} have much to show for it.
 
 ~words
-paycheck | noun | the money you get from work, or the check with it | salário, cheque do salário | My first {paycheck}! | pay stub = contracheque; live paycheck to paycheck = viver no aperto
+paycheck | noun | the money you get from work, or the check with it | salário, cheque do salário | My first {paycheck|~salary|~pay}! | pay stub = contracheque; live paycheck to paycheck = viver no aperto
 hour | noun | sixty minutes | hora | How many {hours} did you work? | H mudo; rush hour = horário de pico
 bill | noun | a paper that says how much to pay | conta | I have a lot of {bills}. | também cédula: a five-dollar bill
 fun | noun | something you enjoy | diversão | We had a lot of {fun}. | It was fun; funny = engraçado
-plenty | pronoun | more than enough | bastante, de sobra | We have {plenty} of time. | plenty of + substantivo
-per | preposition | for each | por | Fifteen dollars {per} hour. | percent; miles per hour
+plenty | pronoun | more than enough | bastante, de sobra | We have {plenty|~lots|~loads|~tons} of time. | plenty of + substantivo
+per | preposition | for each | por | Fifteen dollars {per|~an} hour. | percent; miles per hour
 
 ~talk Where the money goes
 Rafael: I worked a lot of hours. This isn't much money.
@@ -1203,12 +1203,12 @@ I've made {quite a few|a lot of|many} mistakes, and I remember {very few|hardly 
 With {a little|some|a bit of} discipline and {a few|some} years, small savings become freedom. | Com um pouco de disciplina e alguns anos, pequenas economias viram liberdade.
 
 ~words
-lonely | adjective | sad because you're alone | solitário, sozinho | I felt a little {lonely} at first. | alone = sem companhia; lonely = com tristeza
+lonely | adjective | sad because you're alone | solitário, sozinho | I felt a little {lonely|~alone|~lonesome} at first. | alone = sem companhia; lonely = com tristeza
 patience | noun | waiting without getting angry | paciência | Have a little {patience}. | patient (adjective); a patient = um paciente
-cozy | adjective | warm and comfortable | aconchegante | It's a {cozy} little bar. | no inglês britânico: cosy
+cozy | adjective | warm and comfortable | aconchegante | It's a {cozy|~comfortable|~comfy|~snug} little bar. | no inglês britânico: cosy
 crowd | noun | a lot of people together | multidão | There was a small {crowd} outside. | crowded = lotado
-regular | noun | a person who goes to the same place often | cliente habitual | He's a {regular} here. | regular (adjective) = normal
-sip | noun | a very small drink | gole | Can I have a {sip}? | sip (verb); shot = dose
+regular | noun | a person who goes to the same place often | cliente habitual | He's a {regular|~regular customer} here. | regular (adjective) = normal
+sip | noun | a very small drink | gole | Can I have a {sip|~taste}? | sip (verb); shot = dose
 
 ~talk The same bar
 Dev: How was the bar?

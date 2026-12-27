@@ -40,12 +40,12 @@ In both countries, friends drop words in fast speech: "You coming?" "Want some?"
 {Who will} pay for this if the plan {doesn't work}? | Quem vai pagar por isso se o plano não funcionar?
 
 ~words
-beginner | noun | a person who is starting to learn something | iniciante | Is this class for {beginners}? | beginner's luck = sorte de principiante
-coach | noun | a person who trains a team | treinador | Who is your {coach}? | coach (verb); em avião, coach = classe econômica
-dangerous | adjective | that can hurt you | perigoso | Isn't it {dangerous}? | danger (noun)
+beginner | noun | a person who is starting to learn something | iniciante | Is this class for {beginners|~novices}? | beginner's luck = sorte de principiante
+coach | noun | a person who trains a team | treinador | Who is your {coach|~trainer|~instructor}? | coach (verb); em avião, coach = classe econômica
+dangerous | adjective | that can hurt you | perigoso | Isn't it {dangerous|~risky|~unsafe}? | danger (noun)
 interview | noun | a meeting with questions | entrevista | I have an {interview} at ten. | interview (verb); interviewer, interviewee
-advice | noun | an opinion about what to do | conselho | Do you have any {advice} for me? | incontável
-train | verb | to practice for a sport; to teach a job | treinar | How often do you {train}? | training (noun)
+advice | noun | an opinion about what to do | conselho | Do you have any {advice|~tips|~suggestions} for me? | incontável
+train | verb | to practice for a sport; to teach a job | treinar | How often do you {train|~practice|~work out|~exercise}? | training (noun)
 
 ~talk Ninety seconds
 Dev: Hi! How long have you been skiing?
@@ -155,11 +155,11 @@ What did happen after that? => What happened after that? :: What como sujeito: w
 
 ~words
 kiss | verb | to touch with your lips | beijar | Who {kissed} the snowman? | a kiss (noun)
-invite | verb | to ask someone to come | convidar | Who did you {invite}? | an invitation = um convite
+invite | verb | to ask someone to come | convidar | Who did you {invite|~ask}? | an invitation = um convite
 secret | noun | something you don't tell people | segredo | Who can keep a {secret}? | keep a secret; in secret
 gossip | noun | talk about other people's lives | fofoca | I love {gossip}. | gossip (verb); a gossip = fofoqueiro
 win | verb | to be the best in a game | ganhar, vencer | Who {won}? | win, won, won; win a prize, beat a person
-steal | verb | to take what isn't yours | roubar | Who {stole} my chair? | steal something; rob someone
+steal | verb | to take what isn't yours | roubar | Who {stole|~took} my chair? | steal something; rob someone
 
 ~talk The investigation
 Grace: Who kissed Tyler?
@@ -269,11 +269,11 @@ Who does this company really belong {to}? | A quem esta empresa pertence de verd
 
 ~words
 belong | verb | to be somebody's property | pertencer | Who does it {belong} to? | belong to
-strict | adjective | wanting people to follow the rules | rigoroso | What's she like? Is she {strict}? | strict with
-friendly | adjective | kind and pleasant | simpático | He's very {friendly}. | é adjetivo, mesmo com -ly
-kind | noun | a type of something | tipo | What {kind} of music is it? | adjetivo kind = gentil
-look for | phrasal verb | to try to find | procurar | What are you {looking for}? | look at = olhar para; look after = cuidar de
-nervous | adjective | worried or afraid | nervoso, ansioso | What are you {nervous} about? | angry é "bravo"; nervous é ansioso
+strict | adjective | wanting people to follow the rules | rigoroso | What's she like? Is she {strict|~tough|~firm|~demanding}? | strict with
+friendly | adjective | kind and pleasant | simpático | He's very {friendly|~nice|~kind|~pleasant}. | é adjetivo, mesmo com -ly
+kind | noun | a type of something | tipo | What {kind|~type|~sort|~style|~genre} of music is it? | adjetivo kind = gentil
+look for | phrasal verb | to try to find | procurar | What are you {looking for|~searching for|~trying to find}? | look at = olhar para; look after = cuidar de
+nervous | adjective | worried or afraid | nervoso, ansioso | What are you {nervous|~worried|~anxious|~concerned} about? | angry é "bravo"; nervous é ansioso
 
 ~talk The full report
 Dev: So who were you having coffee with?
@@ -389,7 +389,7 @@ Americans give height in feet and inches ("I'm five ten") and weight in pounds. 
 weigh | verb | to have a weight | pesar | How much do you {weigh}? | weight (noun); GH mudo; rima com way
 height | noun | how tall someone is | altura | What's your {height}? | rima com night
 thick | adjective | not thin | grosso, espesso | How {thick} is the ice? | thick socks; opposite: thin
-wide | adjective | big from one side to the other | largo | How {wide} is your foot? | width (noun); opposite: narrow
+wide | adjective | big from one side to the other | largo | How {wide|~broad} is your foot? | width (noun); opposite: narrow
 deep | adjective | going far down | fundo, profundo | How {deep} is the snow? | deep sleep, deep question
 pound | noun | a unit of weight, about half a kilo | libra (peso) | I weigh a hundred and fifty {pounds}. | escreve-se lb ou lbs
 
@@ -504,12 +504,12 @@ How long does {it take} to learn a language? | Quanto tempo leva para aprender u
 {It took} the company ten years to make a profit and a week to lose it. | A empresa levou dez anos para dar lucro e uma semana para perdê-lo.
 
 ~words
-hurry | noun | when you need to do something quickly | pressa | I'm in a {hurry}. | hurry (verb): Hurry up!
-journey | noun | a trip, usually a long one | viagem, jornada | The {journey} takes two days. | nos EUA, trip é mais comum; journey soa longo ou poético
-at least | phrase | not less than | pelo menos | It takes {at least} an hour. | opposite: at most
-cook | verb | to make food | cozinhar | It takes hours to {cook} this. | a cook = cozinheiro; cooker (britânico) = fogão
-forever | adverb | for all time; a very long time | para sempre; uma eternidade | It took {forever}! | exagero comum: This is taking forever
-practice | noun | doing something again and again | prática, treino | It takes {practice}. | be out of practice = estar enferrujado
+hurry | noun | when you need to do something quickly | pressa | I'm in a {hurry|~rush}. | hurry (verb): Hurry up!
+journey | noun | a trip, usually a long one | viagem, jornada | The {journey|~trip} takes two days. | nos EUA, trip é mais comum; journey soa longo ou poético
+at least | phrase | not less than | pelo menos | It takes {at least|~a minimum of} an hour. | opposite: at most
+cook | verb | to make food | cozinhar | It takes hours to {cook|~make|~prepare} this. | a cook = cozinheiro; cooker (britânico) = fogão
+forever | adverb | for all time; a very long time | para sempre; uma eternidade | It took {forever|~ages|~an eternity}! | exagero comum: This is taking forever
+practice | noun | doing something again and again | prática, treino | It takes {practice|~training}. | be out of practice = estar enferrujado
 
 ~talk Two hours
 Dad: We have two hours. Can we ski?
@@ -620,12 +620,12 @@ Nobody remembers {who had} the key. | Ninguém se lembra de quem estava com a ch
 Before you invest, ask {how they make} money and {who checks} the numbers. | Antes de investir, pergunte como eles ganham dinheiro e quem confere os números. == {Before you invest|Before investing}, ask how they {earn money|make money|earn their money|make their money} and who checks the numbers.
 
 ~words
-wonder | verb | to want to know something | perguntar-se | I {wonder} if it's open. | no wonder = não é à toa; wonderful
-idea | noun | a thought | ideia | I have no {idea}. | I have no idea = não faço ideia
-pharmacy | noun | a store that sells medicine | farmácia | Is there a {pharmacy} near here? | também drugstore
-polite | adjective | with good manners | educado | She's too {polite} to complain. | politely (adverb)
-bother | verb | to interrupt or annoy someone | incomodar | Sorry to {bother} you. | Don't bother = não precisa; It bothers me
-exit | noun | the way out | saída | Do you know where the {exit} is? | emergency exit; exit (verb)
+wonder | verb | to want to know something | perguntar-se | I {wonder|~want to know} if it's open. | no wonder = não é à toa; wonderful
+idea | noun | a thought | ideia | I have no {idea|~clue}. | I have no idea = não faço ideia
+pharmacy | noun | a store that sells medicine | farmácia | Is there a {pharmacy|~drugstore|~chemist} near here? | também drugstore
+polite | adjective | with good manners | educado | She's too {polite|~well-mannered|~courteous} to complain. | politely (adverb)
+bother | verb | to interrupt or annoy someone | incomodar | Sorry to {bother|~disturb|~trouble|~interrupt} you. | Don't bother = não precisa; It bothers me
+exit | noun | the way out | saída | Do you know where the {exit|~way out} is? | emergency exit; exit (verb)
 
 ~talk The polite guest
 Guest: Excuse me. I don't want to bother you, but I wonder if you know where the ski school is.

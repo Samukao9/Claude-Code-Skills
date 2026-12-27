@@ -43,11 +43,11 @@ He slept well {despite|in spite of} the parade. | Ele dormiu bem apesar do desfi
 {Despite|In spite of} the crisis, the crisis consultants had an excellent year. | Apesar da crise, os consultores de crise tiveram um ano excelente. == Despite the crisis, the crisis consultants had a great year. == {Despite|In spite of} the crisis, crisis consultants had {an excellent|a great} year.
 
 ~words
-turnout | noun | the number of people who come to something | comparecimento | It was a great {turnout}. | to turn out = acabar sendo
-sold out | phrase | with no tickets or things left | esgotado | The soup is {sold out}. | sell, sold, sold
-advantage | noun | something that helps you or makes a thing better | vantagem | Being slow has one {advantage}. | oposto: disadvantage; take advantage of
-thrilled | adjective | very happy and excited | muito empolgado | She's {thrilled} with the line. | a thrill = emoção; a thriller
-chilly | adjective | a little too cold | friozinho | It's {chilly} up there. | não confundir com chili, a comida
+turnout | noun | the number of people who come to something | comparecimento | It was a great {turnout|~crowd}. | to turn out = acabar sendo
+sold out | phrase | with no tickets or things left | esgotado | The soup is {sold out|~gone}. | sell, sold, sold
+advantage | noun | something that helps you or makes a thing better | vantagem | Being slow has one {advantage|~benefit|~plus|~upside}. | oposto: disadvantage; take advantage of
+thrilled | adjective | very happy and excited | muito empolgado | She's {thrilled|~delighted|~overjoyed} with the line. | a thrill = emoção; a thriller
+chilly | adjective | a little too cold | friozinho | It's {chilly|~cold|~cool|~nippy} up there. | não confundir com chili, a comida
 grand opening | noun | the first day of a new place, with a party | grande inauguração | We're having a {grand opening}. | opening hours = horário de funcionamento
 
 ~talk Because of that
@@ -170,7 +170,7 @@ insurance | noun | money you pay so that somebody pays when things go wrong | se
 emergency | noun | a sudden dangerous situation | emergência | This isn't an {emergency} yet. | emergency exit; ER = emergency room
 spare | adjective | extra, not being used | de reserva, sobrando | There's a {spare} key under the frog. | spare time, spare room; Can you spare a minute?
 first aid | noun | simple medical help given immediately | primeiros socorros | Grace teaches {first aid}. | *a first-aid kit*
-thermos | noun | a bottle that keeps drinks hot or cold | garrafa térmica | The soup's in the {thermos}. | THUR-mus
+thermos | noun | a bottle that keeps drinks hot or cold | garrafa térmica | The soup's in the {thermos|~flask}. | THUR-mus
 
 ~talk A nineteen-minute ride
 Lucia: You're going up on a chair lift, Mrs. Novak, not across the ocean.
@@ -290,11 +290,11 @@ The debt isn't a problem {as long as|so long as|provided|provided that|providing
 
 ~words
 exception | noun | something that doesn't follow the rule | exceção | I can't make an {exception}. | make an exception; except
-condition | noun | something that must happen first; the state of a thing | condição; estado | I have one {condition}. | in good condition; on one condition
-urgent | adjective | needing attention now | urgente | Is it {urgent}? | urgently; urgency
-valid | adjective | that can be used, accepted by the rules | válido | That isn't a {valid} reason. | oposto: invalid; valid until June
-limit | noun | the most that is allowed | limite | There's a {limit} of two people. | speed limit; limited
-companion | noun | a person or animal that spends time with you | companhia, acompanhante | You need a {companion}. | travel companion; company = empresa e companhia
+condition | noun | something that must happen first; the state of a thing | condição; estado | I have one {condition|~requirement}. | in good condition; on one condition
+urgent | adjective | needing attention now | urgente | Is it {urgent|~pressing|~an emergency}? | urgently; urgency
+valid | adjective | that can be used, accepted by the rules | válido | That isn't a {valid|~legitimate|~good} reason. | oposto: invalid; valid until June
+limit | noun | the most that is allowed | limite | There's a {limit|~maximum} of two people. | speed limit; limited
+companion | noun | a person or animal that spends time with you | companhia, acompanhante | You need a {companion|~partner}. | travel companion; company = empresa e companhia
 
 ~talk A very good reason
 Man: One ticket, please.
@@ -412,12 +412,12 @@ She got kinder {as} the bill got longer. | Ela ia ficando mais gentil à medida 
 {As} prices rose, so did the number of geniuses. | À medida que os preços subiam, subia também o número de gênios. == As prices {rose|went up}, {so did the number of geniuses|the number of geniuses also rose|the number of geniuses rose too|the number of geniuses also went up|the number of geniuses went up too}.
 
 ~words
-gradually | adverb | slowly, little by little | gradualmente, aos poucos | It {gradually} got dark. | gradual
-halfway | adverb | in the middle of a distance or a job | na metade do caminho | We're {halfway} up. | meet me halfway = ceder um pouco cada um
-sway | verb | to move slowly from side to side | balançar, oscilar | The chair {swayed} in the wind. | swing = balançar com mais força
-jolt | noun | a sudden strong movement | solavanco | It stopped with a {jolt}. | to jolt; J como em jump
+gradually | adverb | slowly, little by little | gradualmente, aos poucos | It {gradually|~slowly} got dark. | gradual
+halfway | adverb | in the middle of a distance or a job | na metade do caminho | We're {halfway|~midway} up. | meet me halfway = ceder um pouco cada um
+sway | verb | to move slowly from side to side | balançar, oscilar | The chair {swayed|~swung|~rocked} in the wind. | swing = balançar com mais força
+jolt | noun | a sudden strong movement | solavanco | It stopped with a {jolt|~jerk|~bump}. | to jolt; J como em jump
 mitten | noun | a glove with one part for all four fingers | luva sem dedos separados | She took off one {mitten}. | o T some: MI-n; gloves têm dedos
-dusk | noun | the time when it's getting dark | anoitecer | We'll be down before {dusk}. | oposto: dawn = amanhecer
+dusk | noun | the time when it's getting dark | anoitecer | We'll be down before {dusk|~nightfall|~sunset|~sundown|~dark}. | oposto: dawn = amanhecer
 
 ~talk Chair number nine
 Jim: As I'm the only mechanic, I never get to ride this thing.
@@ -534,12 +534,12 @@ It's {like} talking to a wall, but the wall listens. | É como falar com uma par
 He sounded {like} an expert, so the bank hired him {as} one. | Ele parecia um especialista, então o banco o contratou como um. == He {seemed like|looked like|sounded like|seemed to be} {an expert|a specialist}, so the bank hired him as one.
 
 ~words
-shiver | verb | to shake a little because you're cold or afraid | tremer de frio, arrepiar-se | She never {shivers}. | noun: a shiver
+shiver | verb | to shake a little because you're cold or afraid | tremer de frio, arrepiar-se | She never {shivers|~trembles|~shakes}. | noun: a shiver
 numb | adjective | not able to feel anything | dormente | My toes are {numb}. | B mudo: num
 icicle | noun | a long pointed piece of ice that hangs down | pingente de gelo | There's an {icicle} on your nose. | EYE-si-kul
-walkie-talkie | noun | a small radio for talking to someone nearby | rádio comunicador | Give me the {walkie-talkie}. | Over = câmbio
+walkie-talkie | noun | a small radio for talking to someone nearby | rádio comunicador | Give me the {walkie-talkie|~radio}. | Over = câmbio
 hero | noun | a very brave person | herói, heroína | I don't want to be a {hero}. | plural: heroes; HEER-oh
-double | noun | a person who does dangerous scenes for an actor | dublê | In the movies they use a {double}. | adjective: duplo; to double = dobrar
+double | noun | a person who does dangerous scenes for an actor | dublê | In the movies they use a {double|~stunt double|~stuntman|~stand-in}. | adjective: duplo; to double = dobrar
 
 ~talk Not again
 Tyler: Jim? It's Tyler. The lift has stopped.
@@ -658,11 +658,11 @@ It feels {like|as if|as though} I've known you since lunch. | Parece que te conh
 They borrowed {as if|as though|like} tomorrow belonged to somebody else. | Pegavam emprestado como se o amanhã fosse de outra pessoa. == They {borrowed|were borrowing|used to borrow} {as if|as though|like} tomorrow {belonged to somebody else|was somebody else's|were somebody else's}.
 
 ~words
-act | verb | to behave; to do something; to play a part | agir; atuar | He's {acting} like a child. | actor, action
+act | verb | to behave; to do something; to play a part | agir; atuar | He's {acting|~behaving} like a child. | actor, action
 pale | adjective | with less color than usual | pálido | You look {pale}. | pale blue = azul-claro
-creak | verb | to make a long high noise, like an old door | ranger | The chair {creaked}. | rima com speak; a creaky floor
-gust | noun | a sudden strong wind | rajada | A {gust} took her hat. | a gust of wind; gusty
-stammer | verb | to speak with stops and repeated sounds | gaguejar | He {stammers} when he's nervous. | também stutter
+creak | verb | to make a long high noise, like an old door | ranger | The chair {creaked|~squeaked}. | rima com speak; a creaky floor
+gust | noun | a sudden strong wind | rajada | A {gust|~gust of wind} took her hat. | a gust of wind; gusty
+stammer | verb | to speak with stops and repeated sounds | gaguejar | He {stammers|~stutters} when he's nervous. | também stutter
 queen | noun | a female king; the strongest chess piece | rainha; dama (no xadrez) | She's lost her {queen}. | chess: king, queen, knight, pawn
 
 ~talk Check
@@ -776,16 +776,16 @@ Americans also use in after a negative: "I haven't slept in two days." "I haven'
 I was king {for} eleven minutes, {during} the king's nap. | Fui rei por onze minutos, durante a soneca do rei. == For eleven minutes I was king, during the king's nap.
 {While|As} he was explaining the problem, it left. | Enquanto ele explicava o problema, o problema foi embora. == While he {was explaining|explained} the problem, {it|the problem} {left|went away}.
 She held her breath {for} a minute and her tongue {for} a year. | Ela segurou o fôlego por um minuto e a língua por um ano.
-Somebody was knitting {during|throughout} the whole trial. | Alguém ficou tricotando durante o julgamento inteiro. == Somebody {was knitting|kept knitting|knitted|sat knitting} {during|throughout} the {whole|entire} trial.
+Somebody was knitting {during|throughout|~through} the whole trial. | Alguém ficou tricotando durante o julgamento inteiro. == Somebody {was knitting|kept knitting|knitted|sat knitting} {during|throughout} the {whole|entire} trial.
 Please look at the wall {while} I'm lying. | Por favor, olhe para a parede enquanto eu estiver mentindo.
 The shares slept {for} ten years and ran away {during} lunch. | As ações dormiram por dez anos e fugiram durante o almoço.
 
 ~words
-grip | verb | to hold something very tightly | segurar firme, agarrar | He's {gripping} the ladder. | noun: Get a grip! = controle-se!
-rung | noun | one step of a ladder | degrau (de escada de mão) | He's on the ninth {rung}. | ring, rang, rung = tocar
-courage | noun | being brave when you're afraid | coragem | It takes {courage} to look up. | KUR-ij; encourage
-blizzard | noun | a storm with a lot of snow and wind | nevasca | We're in the middle of a {blizzard}. | snowstorm
-intermission | noun | a short break in the middle of a show | intervalo | We met during the {intermission}. | Britain: interval
+grip | verb | to hold something very tightly | segurar firme, agarrar | He's {gripping|~holding|~clutching|~grasping} the ladder. | noun: Get a grip! = controle-se!
+rung | noun | one step of a ladder | degrau (de escada de mão) | He's on the ninth {rung|~step}. | ring, rang, rung = tocar
+courage | noun | being brave when you're afraid | coragem | It takes {courage|~bravery|~guts} to look up. | KUR-ij; encourage
+blizzard | noun | a storm with a lot of snow and wind | nevasca | We're in the middle of a {blizzard|~snowstorm|~storm}. | snowstorm
+intermission | noun | a short break in the middle of a show | intervalo | We met during the {intermission|~break|~interval}. | Britain: interval
 glove | noun | something you wear on your hand | luva | I dropped a {glove}. | *GLUV*; uma luva, a pair of gloves
 
 ~talk Keep talking
@@ -906,9 +906,9 @@ You're rich {until} Friday, and you have to notice it {by} Thursday. | Você é 
 
 ~words
 engaged | adjective | having promised to marry somebody | noivo(a) | They're {engaged}. | get engaged; engagement ring
-nearly | adverb | almost | quase | We're {nearly} at the bottom. | = almost; near = perto
-yell | verb | to shout very loudly | gritar | Somebody's {yelling} our names. | yell at someone = gritar com alguém
-sunset | noun | when the sun goes down | pôr do sol | We'll be there by {sunset}. | oposto: sunrise
+nearly | adverb | almost | quase | We're {nearly|~almost|~practically} at the bottom. | = almost; near = perto
+yell | verb | to shout very loudly | gritar | Somebody's {yelling|~shouting|~screaming|~calling} our names. | yell at someone = gritar com alguém
+sunset | noun | when the sun goes down | pôr do sol | We'll be there by {sunset|~sundown|~nightfall}. | oposto: sunrise
 overnight | adverb | during the night; suddenly | durante a noite; da noite para o dia | You can't learn it {overnight}. | an overnight train
 checkmate | noun | the end of a chess game: the king can't escape | xeque-mate | It took her thirty years to say {checkmate}. | check = xeque
 

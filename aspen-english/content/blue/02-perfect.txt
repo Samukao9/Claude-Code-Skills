@@ -44,12 +44,12 @@ The rain {hasn't stopped}, but the band {has|has stopped}. | A chuva não parou,
 The central bank {has raised|has increased|~raised|~increased} rates, and the dollar {has already jumped|has already shot up|~already jumped}. | O banco central subiu os juros, e o dólar já disparou.
 
 ~words
-rumor | noun | a story that may not be true | boato | I've heard a {rumor}. | nos EUA, rumor; na Inglaterra, rumour
+rumor | noun | a story that may not be true | boato | I've heard a {rumor|~story}. | nos EUA, rumor; na Inglaterra, rumour
 version | noun | one way of telling or making something | versão | That's the third {version} today. | latest version
-arrest | verb | to take someone to the police | prender | They've {arrested} the wrong man. | under arrest
-apparently | adverb | it seems, I've heard | pelo visto, parece que | {Apparently}, he's bought everything. | excelente para passar boato sem garantir
+arrest | verb | to take someone to the police | prender | They've {arrested|~caught|~detained} the wrong man. | under arrest
+apparently | adverb | it seems, I've heard | pelo visto, parece que | {Apparently|~Evidently|~Seemingly|~It seems}, he's bought everything. | excelente para passar boato sem garantir
 announce | verb | to tell everybody officially | anunciar | They haven't {announced} it yet. | an announcement; ad = anúncio de propaganda
-rush | verb | to do something very quickly | correr, apressar-se | Everybody has {rushed} to the lodge. | rush hour; in a rush = com pressa
+rush | verb | to do something very quickly | correr, apressar-se | Everybody has {rushed|~hurried|~raced|~dashed|~run} to the lodge. | rush hour; in a rush = com pressa
 
 ~talk Three versions
 Rafael: Have you heard? They've sold the mountain!
@@ -155,7 +155,7 @@ Albert Einstein has been born in Germany. => Albert Einstein was born in Germany
 British English keeps the difference more strictly. In the US, "Did you hear the news?" is as normal as "Have you heard?"
 
 ~say
-{They've closed|~They closed} the bridge. A truck {hit} it this morning. | Fecharam a ponte. Um caminhão bateu nela hoje de manhã.
+{They've closed|~They closed} the bridge. A truck {hit|~struck} it this morning. | Fecharam a ponte. Um caminhão bateu nela hoje de manhã.
 {I've found|~I found} your ring! It {was} in the sugar. | Achei a sua aliança! Estava no açúcar.
 She {lived} here for a year, and then she {disappeared|vanished}. | Ela morou aqui por um ano e depois sumiu. == She lived here for a year and then {vanished|she vanished}.
 Who {invented} Mondays? | Quem inventou as segundas-feiras?
@@ -163,11 +163,11 @@ The rain {has stopped|~stopped}. It {stopped} the minute you opened the umbrella
 The bank {has finally admitted|~finally admitted} the loss. It {hid} the numbers for two years. | O banco finalmente admitiu o prejuízo. Escondeu os números por dois anos.
 
 ~words
-spill | verb | to let a liquid fall by accident | derramar | Who {spilled} the soup? | spill the beans = contar o segredo
+spill | verb | to let a liquid fall by accident | derramar | Who {spilled|~knocked over} the soup? | spill the beans = contar o segredo
 composer | noun | a person who writes music | compositor | He was a great {composer}. | compose (verb)
-hesitate | verb | to stop because you aren't sure | hesitar | He {hesitated} and sat down. | hesitation; Don't hesitate to call
+hesitate | verb | to stop because you aren't sure | hesitar | He {hesitated|~paused} and sat down. | hesitation; Don't hesitate to call
 envelope | noun | a paper cover for a letter | envelope | He opened the {envelope}. | EN-ve-lope
-figure | noun | a number; a shape | número, cifra; figura | The {figure} surprised everyone. | six figures = salário de cem mil ou mais; figure out = descobrir
+figure | noun | a number; a shape | número, cifra; figura | The {figure|~number|~amount|~sum} surprised everyone. | six figures = salário de cem mil ou mais; figure out = descobrir
 debt | noun | money that you owe | dívida | The {debt} is bigger than the hill. | B mudo; in debt = endividado
 
 ~talk The paper
@@ -286,10 +286,10 @@ Prices {have been rising|have been going up} for a year, and wages {haven't been
 ~words
 shovel | verb | to move snow or earth with a tool | tirar neve com pá | I've been {shoveling} since five. | a shovel = pá
 breath | noun | the air you take in and out | fôlego, respiração | He's out of {breath}. | TH surdo; breathe (verb) com TH sonoro
-lately | adverb | in the recent past | ultimamente | What have you been reading {lately}? | recently = recentemente; late = tarde, atrasado
-sweat | verb | to produce water through your skin | suar | Why are you {sweating}? | sweater = suéter (não confunda com sweet)
-wages | noun | money you are paid by the hour or week | salário (por hora) | {Wages} haven't changed. | minimum wage; salary = anual
-wonder | verb | to ask yourself | perguntar-se | I've been {wondering} about that. | no wonder = não é à toa
+lately | adverb | in the recent past | ultimamente | What have you been reading {lately|~recently|~these days}? | recently = recentemente; late = tarde, atrasado
+sweat | verb | to produce water through your skin | suar | Why are you {sweating|~perspiring}? | sweater = suéter (não confunda com sweet)
+wages | noun | money you are paid by the hour or week | salário (por hora) | {Wages|~Salaries} haven't changed. | minimum wage; salary = anual
+wonder | verb | to ask yourself | perguntar-se | I've been {wondering|~thinking} about that. | no wonder = não é à toa
 
 ~talk Two days of snow
 Maya: How long has it been snowing?
@@ -407,7 +407,7 @@ They{'ve been digging} for a month and {haven't found} anything but a spoon. | E
 The fund {has been buying} land here since May, and it{'s} already {bought} half the valley. | O fundo vem comprando terras aqui desde maio e já comprou metade do vale. == The fund has been buying land here since May and has already bought {half the|half of the} valley. == The fund has been buying land here since May, and it's already bought half of the valley.
 
 ~words
-so far | phrase | until now | até agora | {So far}, nobody has complained. | so far, so good = até aqui, tudo bem
+so far | phrase | until now | até agora | {So far|~Until now|~Up to now|~Thus far}, nobody has complained. | so far, so good = até aqui, tudo bem
 notebook | noun | a book for writing notes | caderno | He's filled two {notebooks}. | laptop = computador portátil; falso amigo!
 dig | verb | to make a hole in the ground | cavar | They've been {digging} all day. | dig, dug, dug
 fund | noun | money collected for a purpose | fundo | The {fund} has bought the lake. | funding = financiamento; mutual fund
@@ -527,12 +527,12 @@ I{'ve} always {been} bad at goodbyes. | Sempre fui ruim em despedidas. == I was 
 He{'s had} the same bank, the same coat and the same doubts for forty years. | Ele tem o mesmo banco, o mesmo casaco e as mesmas dúvidas há quarenta anos. == For forty years he's had the same bank, the same coat and the same doubts.
 
 ~words
-reporter | noun | a person who writes the news | repórter | The {reporter} has a small notebook. | report (verb), journalist
-rival | noun | a person who competes with you | rival | They've been {rivals} since school. | RI-val; rivalry
-childhood friend | phrase | a friend since you were a child | amigo de infância | She's my {childhood friend}. | também: we go way back = nos conhecemos há séculos
-asleep | adjective | sleeping | dormindo | He's been {asleep} since noon. | fall asleep = adormecer; opposite: awake
-ages | noun | a very long time (informal) | séculos (informal) | I haven't seen you in {ages}! | também: for ages; It's been ages!
-loyal | adjective | always faithful to someone or something | leal, fiel | They've been {loyal} for years. | loyalty; a loyal customer
+reporter | noun | a person who writes the news | repórter | The {reporter|~journalist} has a small notebook. | report (verb), journalist
+rival | noun | a person who competes with you | rival | They've been {rivals|~competitors|~opponents} since school. | RI-val; rivalry
+childhood friend | phrase | a friend since you were a child | amigo de infância | She's my {childhood friend|~oldest friend}. | também: we go way back = nos conhecemos há séculos
+asleep | adjective | sleeping | dormindo | He's been {asleep|~sleeping} since noon. | fall asleep = adormecer; opposite: awake
+ages | noun | a very long time (informal) | séculos (informal) | I haven't seen you in {ages|~years|~forever|~a long time}! | também: for ages; It's been ages!
+loyal | adjective | always faithful to someone or something | leal, fiel | They've been {loyal|~faithful} for years. | loyalty; a loyal customer
 
 ~talk The Gazette is asking
 Reporter: How long have you lived in Badger Bluff, Mrs. Novak?
@@ -647,12 +647,12 @@ Nobody {has opened} this door {since} the war. | Ninguém abre esta porta desde 
 It{'s been} ten years {since} the bank {failed|collapsed|went under|went bankrupt}, and they {haven't} paid us back yet. | Faz dez anos que o banco quebrou, e ainda não nos devolveram o dinheiro. == It's been ten years since the bank {failed|collapsed|went under|went bankrupt}, and they {still haven't paid us back|haven't given us our money back yet|still haven't given us our money back|haven't returned our money yet|still haven't returned our money|haven't returned the money yet|still haven't returned the money}. == The bank {failed|collapsed|went under|went bankrupt} ten years ago, and they {haven't paid us back yet|still haven't paid us back|still haven't given us our money back|still haven't returned our money|still haven't returned the money}.
 
 ~words
-length | noun | how long something is | duração, comprimento | The {length} of the film is a problem. | long (adjective); pronuncie o G: "lengkth"
-apart | adverb | not together | separados | They've been {apart} for years. | fall apart = desmoronar; apart from = exceto
+length | noun | how long something is | duração, comprimento | The {length|~duration|~running time} of the film is a problem. | long (adjective); pronuncie o G: "lengkth"
+apart | adverb | not together | separados | They've been {apart|~separated} for years. | fall apart = desmoronar; apart from = exceto
 stamp | noun | small paper on a letter | selo | The {stamp} is from 2006. | também carimbo; a passport stamp
 address | verb | to write a name and place on a letter | endereçar | The letter was {addressed} to no one. | address the problem = tratar do problema
 anniversary | noun | a date that repeats a past event | aniversário (de um fato) | It's our tenth {anniversary}. | não use para o dia em que alguém nasceu (birthday)
-fail | verb | to not succeed; to close (a bank) | fracassar; quebrar | The business {failed}. | a failure; fail a test = ser reprovado
+fail | verb | to not succeed; to close (a bank) | fracassar; quebrar | The business {failed|~collapsed|~went under|~went bust|~went bankrupt}. | a failure; fail a test = ser reprovado
 
 ~talk Nineteen years in a pocket
 Rafael: Look what was in this jacket. A letter.
@@ -767,9 +767,9 @@ Americans also say "Did you ever...?" in conversation: "Did you ever eat octopus
 {Have} you ever {told} a secret by mistake? | Você já contou um segredo sem querer? == {Have you ever told|Did you ever tell} a secret {by mistake|by accident|accidentally|unintentionally|without meaning to}? == Have you ever accidentally {told|let out|revealed} a secret?
 I{'ve never been} so happy to be wrong. | Nunca fiquei tão feliz por estar errado. == I've never been {this|so} {happy|glad} to be wrong. == I was never {this|so} {happy|glad} to be wrong.
 We {met} in March, and we{'ve argued|'ve fought|~'ve been arguing} every day since. | Nos conhecemos em março e discutimos todos os dias desde então. == We met in March, {and we've|and have} {argued|fought|been arguing|been fighting} every day {since|since then|ever since}. == We met in March, and we've had an argument every day {since|since then}. == We met in March, and every day since we've {argued|fought}.
-It{'s} the worst movie I{'ve ever seen}, and I{'ve seen|~saw} it twice. | É o pior filme que já vi, e já vi duas vezes.
+It{'s} the worst movie I{'ve ever seen}, and I{'ve seen|~saw|~'ve watched|~watched} it twice. | É o pior filme que já vi, e já vi duas vezes.
 She {didn't call} yesterday, and she {hasn't called} today. | Ela não ligou ontem e ainda não ligou hoje. == She didn't call yesterday, and she hasn't called {yet today|today yet}. == She didn't call yesterday, and she still hasn't called today. == She didn't call yesterday, and she still hasn't called today.
-The market {fell|dropped|went down} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano. == The market {fell|dropped|went down} five percent last week, but it's already gained seven this year. == The market {fell|dropped|went down} five percent last week, but {it's gained seven|it's already gained seven} percent {so far this year|this year}. == The market {fell|dropped|went down} five percent last week, but this year it's {gained seven so far|already gained seven|gained seven}.
+The market {fell|dropped|went down|~sank|~shed} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano. == The market {fell|dropped|went down} five percent last week, but it's already gained seven this year. == The market {fell|dropped|went down} five percent last week, but {it's gained seven|it's already gained seven} percent {so far this year|this year}. == The market {fell|dropped|went down} five percent last week, but this year it's {gained seven so far|already gained seven|gained seven}.
 
 ~words
 archive | noun | a place where old documents are kept | arquivo | The {archive} is under the church. | CH com som de K; archivist = arquivista
@@ -888,15 +888,15 @@ By the time he {apologized}, she{'d learned|'d already learned} to dance without
 We {found} the house, but the party {had ended|had finished|~ended} in 1998. | Encontramos a casa, mas a festa tinha acabado em 1998. == We found the house, but the party {had been over since|was over in|ended in|finished in} 1998.
 He{'d never cooked} before, and it {showed}. | Ele nunca tinha cozinhado, e dava para perceber. == He'd never {cooked before|cooked}, and {it showed|you could tell|it was obvious|you could see it}. == He'd never {cooked before|cooked}, and {I could tell|you could see that|it was clear}.
 Nobody {told} me you{'d gotten|~got} married! | Ninguém me contou que você tinha se casado! == Nobody told me you were married!
-When the news {came} out, the directors {had} already {sold} their shares. | Quando a notícia saiu, os diretores já tinham vendido as ações deles. == {When|By the time} the news {came out|broke}, the directors had already sold their {shares|stock|stocks}.
+When the news {came|~got} out, the directors {had} already {sold} their shares. | Quando a notícia saiu, os diretores já tinham vendido as ações deles. == {When|By the time} the news {came out|broke}, the directors had already sold their {shares|stock|stocks}.
 
 ~words
-by the time | phrase | when, at the latest (something has already happened) | quando finalmente | {By the time} we arrived, it was over. | seguido de sujeito + verbo
-vault | noun | a strong room for money and documents | cofre-forte | The papers were in the {vault}. | bank vault; pole vault = salto com vara
-director | noun | a person who manages a company | diretor | The {directors} had left. | a força fica no REC; o começo soa "di" ou "dai"
+by the time | phrase | when, at the latest (something has already happened) | quando finalmente | {By the time|~When} we arrived, it was over. | seguido de sujeito + verbo
+vault | noun | a strong room for money and documents | cofre-forte | The papers were in the {vault|~safe}. | bank vault; pole vault = salto com vara
+director | noun | a person who manages a company | diretor | The {directors|~managers|~executives} had left. | a força fica no REC; o começo soa "di" ou "dai"
 relief | noun | the good feeling when a problem ends | alívio | What a {relief}! | relieved = aliviado; relieve (verb)
-previous | adjective | before this one | anterior | He'd called the {previous} day. | previously; opposite: next, following
-key ring | noun | a ring that holds keys | chaveiro | She had left her {key ring}. | também keychain
+previous | adjective | before this one | anterior | He'd called the {previous|~preceding} day. | previously; opposite: next, following
+key ring | noun | a ring that holds keys | chaveiro | She had left her {key ring|~keychain}. | também keychain
 
 ~talk Box 14
 Dev: We'd like to see box 14, please. The archive copy.
@@ -1011,12 +1011,12 @@ They{'d been arguing|~were arguing} about the map when they {drove} into the lak
 The company {had been losing} money for years before anyone {asked} to see the books. | A empresa vinha perdendo dinheiro havia anos quando alguém pediu para ver as contas. == The company had been losing money for years {when|before} {someone|anyone} {asked|finally asked} to see the {books|accounts}. == The company had been losing money for years {when|before} {someone|anyone} asked to {see|look at|check} the {books|accounts}.
 
 ~words
-diary | noun | a book where you write about your days | diário | She'd been keeping a {diary}. | keep a diary; journal é comum nos EUA
+diary | noun | a book where you write about your days | diário | She'd been keeping a {diary|~journal}. | keep a diary; journal é comum nos EUA
 promote | verb | to give someone a better job | promover | He was {promoted} last year. | promotion; falso amigo: promoção de loja = sale
 ink | noun | the liquid in a pen | tinta (de caneta) | The {ink} had turned brown. | paint = tinta de parede
-deed | noun | a legal paper that shows who owns a property | escritura | The {deed} had two names on it. | também good deed = boa ação
-exhaustion | noun | the state of being extremely tired | exaustão | She fell asleep from {exhaustion}. | exhausted, exhausting
-patiently | adverb | calmly, without getting angry | pacientemente | He'd been waiting {patiently}. | opposite: impatiently
+deed | noun | a legal paper that shows who owns a property | escritura | The {deed|~title} had two names on it. | também good deed = boa ação
+exhaustion | noun | the state of being extremely tired | exaustão | She fell asleep from {exhaustion|~tiredness|~fatigue}. | exhausted, exhausting
+patiently | adverb | calmly, without getting angry | pacientemente | He'd been waiting {patiently|~calmly}. | opposite: impatiently
 
 ~talk The diary of 1961
 Lucia: It isn't the page. It's a diary!
@@ -1127,15 +1127,15 @@ We{'re having} a baby! | A gente vai ter um bebê! == We're going to have a baby
 I {had} a dream about you, and you {had} a tail. | Sonhei com você, e você tinha um rabo. == I {dreamed|dreamt} {about|of} you, and you had a tail.
 {Have|~Take} a seat. {Have|~Take} a cookie. {Have|~Show} some respect. | Sente-se. Pegue um biscoito. Tenha respeito. == {Sit down|Take a seat|Have a seat}. {Take|Have|Grab} a cookie. {Have|Show} {some respect|respect}. == {Sit down|Take a seat|Have a seat}. Get a cookie. {Have|Show} {some respect|respect}.
 I{'ve got|have} good news and bad news. | Tenho uma notícia boa e uma ruim. == I {have|'ve got} {some good|good} news and {some bad|bad} news.
-A company can {have} huge profits and still {not have} any cash. | Uma empresa pode ter lucros enormes e ainda assim não ter dinheiro em caixa. == A company can have {huge|enormous} profits and still {not have any cash|not have cash|have no cash}. == A company can {have|make} {huge|enormous} profits and still {not have any cash on hand|not have cash on hand|have no cash on hand}.
+A company can {have|~make} huge profits and still {not have} any cash. | Uma empresa pode ter lucros enormes e ainda assim não ter dinheiro em caixa. == A company can have {huge|enormous} profits and still {not have any cash|not have cash|have no cash}. == A company can {have|make} {huge|enormous} profits and still {not have any cash on hand|not have cash on hand|have no cash on hand}.
 
 ~words
-blackboard | noun | a board for writing with chalk | lousa | She has a {blackboard} in the basement. | chalk = giz; whiteboard
-chairs | noun | seats for one person | cadeiras | We don't have enough {chairs}. | chair (verb) a meeting = presidir uma reunião
-profit | noun | money left after costs | lucro | They have no {profits} this year. | profitable = lucrativo; loss = prejuízo
-cash | noun | money you can use now | dinheiro vivo, caixa | Do you have any {cash}? | cash flow = fluxo de caixa; pay cash
-have a point | phrase | to be right about something | ter razão (num ponto) | You {have a point}. | what's your point? = aonde quer chegar?
-look | noun | the act of looking | olhada | Have a {look} at this. | have a look, take a look
+blackboard | noun | a board for writing with chalk | lousa | She has a {blackboard|~chalkboard} in the basement. | chalk = giz; whiteboard
+chairs | noun | seats for one person | cadeiras | We don't have enough {chairs|~seats}. | chair (verb) a meeting = presidir uma reunião
+profit | noun | money left after costs | lucro | They have no {profits|~earnings} this year. | profitable = lucrativo; loss = prejuízo
+cash | noun | money you can use now | dinheiro vivo, caixa | Do you have any {cash|~money|~change}? | cash flow = fluxo de caixa; pay cash
+have a point | phrase | to be right about something | ter razão (num ponto) | You {have a point|~are right}. | what's your point? = aonde quer chegar?
+look | noun | the act of looking | olhada | Have a {look|~glance|~peek} at this. | have a look, take a look
 
 ~talk The first meeting
 Mrs. Novak: Sit. Have a cookie. We have one hour and eleven people.
@@ -1252,12 +1252,12 @@ My father {would|used to} sing while he shaved, and the neighbors {would|used to
 People {used to} trust banks more than mattresses. Then came 1929. | As pessoas confiavam mais nos bancos do que nos colchões. Aí veio 1929. == People {used to trust|trusted} banks more than mattresses. Then {came 1929|1929 came}. == People {used to trust|trusted} banks more than mattresses. Then {along came 1929|came the year 1929|1929 happened}.
 
 ~words
-factory | noun | a building where things are made | fábrica | That {factory} used to make shoes. | falso amigo: fabric = tecido
+factory | noun | a building where things are made | fábrica | That {factory|~plant} used to make shoes. | falso amigo: fabric = tecido
 cherry | noun | a small round red fruit | cereja | They used to grow {cherries} here. | the cherry on top = a cereja do bolo
 shave | verb | to cut the hair from your face | fazer a barba | He didn't use to {shave}. | shaving cream; a close shave = por um triz
 mattress | noun | the soft part of a bed | colchão | She kept money under the {mattress}. | MAT-tress
 electric | adjective | using electricity | elétrico | The {electric} lift came in 1971. | electricity; electrician
-nowadays | adverb | now, compared with the past | hoje em dia | {Nowadays} nobody writes letters. | mais falado: these days
+nowadays | adverb | now, compared with the past | hoje em dia | {Nowadays|~These days|~Today|~Now} nobody writes letters. | mais falado: these days
 
 ~talk The wall of photos
 Rafael: Who's this girl on the horse?
