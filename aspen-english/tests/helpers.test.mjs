@@ -193,6 +193,24 @@ test('practice made from the bench: it goes both ways, and every natural answer 
   assert.equal(new Set(benchDrill({}, 3).map(a => a.id)).size, benchDrill({}, 3).length);
 });
 
+test('when the Portuguese of the bench can be read in two ways, or English has more than one, all of them count', () => {
+  const asked = new Map();
+  for (let r = 0; r < 1500; r++) for (const a of benchDrill({}, r, 15)) if (a.q.lang === 'pt') asked.set(`${a.label.replace('Diga em inglês', '').replace(', ', '')}|${a.q.stem}`, a.q);
+  const verdict = (name, typed) => { const q = asked.get(name); assert.ok(q, name); return checkAnswer(typed, q.answers, { from: q.stem }).verdict; };
+  // "Trabalhamos" and "comemos" are the present and the past. Where the request does not name one, both are right.
+  assert.equal(verdict('|Nós trabalhamos aqui.', 'We work here.'), 'right');
+  assert.equal(verdict('|Nós trabalhamos aqui.', 'We worked here.'), 'right');
+  assert.equal(verdict('|Nós comemos aqui?', 'Did we eat here?'), 'right');
+  assert.equal(verdict('no passado simples|Nós comemos aqui.', 'We eat here.'), 'wrong');
+  assert.equal(verdict('no passado simples|Nós comemos aqui.', 'We ate here.'), 'right');
+  assert.equal(verdict('|Eles podem trabalhar aqui?', 'Are they allowed to work here?'), 'right');
+  assert.equal(verdict('|Eles podem trabalhar aqui?', 'May they work here?'), 'right');
+  assert.equal(verdict('|Eu posso comer aqui?', 'Am I able to eat here?'), 'right');
+  assert.equal(verdict('|Você pode comer aqui?', 'May you eat here?'), 'wrong', 'nobody asks the other person for their own permission');
+  assert.equal(verdict('com *had*|Ela ainda não tinha trabalhado aqui.', "She still hadn't worked here."), 'right');
+  assert.equal(verdict('com *have*|Eles ainda não comeram aqui.', "They haven't eaten here so far."), 'right');
+});
+
 test('the practice of a page stays with the helpers of that page, and be is practised with the verb be too', () => {
   const of = page => Array.from({ length: 30 }, (_, r) => benchDrill({}, r, 8, page)).flat();
   for (const a of of('be')) for (const s of a.q.answers) assert.match(s, /\b(am|is|are|was|were)\b/i);

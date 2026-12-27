@@ -206,9 +206,10 @@ export const helpersOf = (words, unit) => words.filter(w => w.units.includes(uni
 /** Portuguese that more than one English helper says. The request names the one to use, except where all of them count. */
 const NAMED = { past: 'no passado simples', could: 'com *could*', may: 'com *may*', might: 'com *might*', must: 'com *must*', should: 'com *should*', 'used-to': 'com *used to*', have: 'com *have*', had: 'com *had*' };
 const EXTRA = {
-  have: { '+': s => [s.replace(/ (has|have) /, ' $1 already '), s.replace(/\.$/, ' before.'), s.replace(/\.$/, ' already.')], '-': s => [s.replace(/\.$/, ' yet.'), s.replace(' not ', ' not yet ')], '?': s => [s.replace(/^(\w+ \w+) /, '$1 ever '), s.replace(/^(\w+ \w+) /, '$1 already '), s.replace('?', ' before?'), s.replace('?', ' yet?')] },
-  had: { '+': s => [s.replace(' had ', ' had already '), s.replace(/\.$/, ' before.')], '-': s => [s.replace(/\.$/, ' yet.'), s.replace(' not ', ' not yet ')], '?': s => [s.replace(/^(\w+ \w+) /, '$1 already '), s.replace(/^(\w+ \w+) /, '$1 ever ')] },
-  can: { '+': (s, be) => [s.replace(' can ', ' may '), s.replace(' can ', ` ${be} allowed to `), s.replace(' can ', ` ${be} able to `)], '-': (s, be) => [s.replace(' cannot ', ' may not '), s.replace(' cannot ', ` ${be} not allowed to `), s.replace(' cannot ', ` ${be} not able to `)] },
+  have: { '+': s => [s.replace(/ (has|have) /, ' $1 already '), s.replace(/\.$/, ' before.'), s.replace(/\.$/, ' already.')], '-': s => [s.replace(/\.$/, ' yet.'), s.replace(' not ', ' not yet '), s.replace(/\.$/, ' so far.')], '?': s => [s.replace(/^(\w+ \w+) /, '$1 ever '), s.replace(/^(\w+ \w+) /, '$1 already '), s.replace('?', ' before?'), s.replace('?', ' yet?')] },
+  had: { '+': s => [s.replace(' had ', ' had already '), s.replace(/\.$/, ' before.')], '-': s => [s.replace(/\.$/, ' yet.'), s.replace(' not ', ' not yet '), s.replace(' had not ', ' still had not ')], '?': s => [s.replace(/^(\w+ \w+) /, '$1 already '), s.replace(/^(\w+ \w+) /, '$1 ever ')] },
+  can: { '+': (s, be) => [s.replace(' can ', ' may '), s.replace(' can ', ` ${be} allowed to `), s.replace(' can ', ` ${be} able to `)], '-': (s, be) => [s.replace(' cannot ', ' may not '), s.replace(' cannot ', ` ${be} not allowed to `), s.replace(' cannot ', ` ${be} not able to `)],
+    '?': (s, be) => ['allowed', 'able'].map(x => s.replace(/^Can (\w+) /, `${cap(be)} $1 ${x} to `)) },
   'have-to': { '+': s => [s.replace(/ (has|have) to /, ' $1 got to '), s.replace(/ (has|have) to /, ' must '), s.replace(' has to ', ' needs to ').replace(' have to ', ' need to ')], '-': s => [s.replace(' have to ', ' need to ')], '?': s => [s.replace(' have to ', ' need to ')] },
 };
 const ASKS = [['pt', 'Diga em inglês'], ['-', 'Passe para a negativa'], ['?', 'Faça a pergunta']];
@@ -232,8 +233,8 @@ export function benchDrill(mem, round, n = 8, page) {
     // Nobody asks these with may, might and must, so they stay out of the questions.
     const rare = GUESS.includes(key), form = to === 'pt' ? pick(rare ? ['+', '-'] : ['+', '-', '?'], 'form') : rare ? '-' : to, ask = to === 'pt' ? instr : form === '-' ? ASKS[1][1] : ASKS[2][1];
     const say = (k, w = who) => written(sentence({ helper: k, form, who: w, verb }).en), s = sentence({ helper: key, form, who, verb });
-    // "vai" is will and going to: whatever has the same Portuguese is right, unless the request names a helper.
-    const same = to !== 'pt' ? [key] : HELPERS.map(x => x.key).filter(k => k === key || (!NAMED[key] && !NAMED[k] && sentence({ helper: k, form, who, verb })?.pt.flat().join('') === s.pt.flat().join('')));
+    // "vai" is will and going to, and "comemos" is today and yesterday: whatever has the same Portuguese is right, unless the request names a helper. Nobody asks "may you?".
+    const same = to !== 'pt' ? [key] : HELPERS.map(x => x.key).filter(k => k === key || (!NAMED[key] && !(k === 'may' && who === 'You') && sentence({ helper: k, form, who, verb })?.pt.flat().join('') === s.pt.flat().join('')));
     const answers = same.flatMap(k => [say(k), ...(to === 'pt' ? EXTRA[k]?.[form]?.(say(k), BE[who]) ?? [] : [])]);
     // "Do you work here?" is also a question for "I work here."
     if (form === '?' && to !== 'pt' && ASKED[who][0] !== who) answers.push(say(key, ASKED[who][0]));
