@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 /** A browser with a microphone: enough of it to see when it is on. */
-class Recognition { start() { Recognition.on = this; } stop() { Recognition.on = null; this.onend?.(); } }
+class Recognition { start() { Recognition.on = this; } stop() { Recognition.on = null; this.onend?.(); } abort() { this.gone = true; } }
 class Recorder { constructor(stream) { this.stream = stream; this.state = 'inactive'; } start() { this.state = 'recording'; } stop() { this.state = 'inactive'; this.onstop?.(); } }
 const track = { on: false, stop() { this.on = false; } };
 class Player { constructor(url) { this.url = url; Player.last = this; } async play() { this.on = true; } pause() { this.on = false; } }
@@ -61,6 +61,33 @@ test('leaving the activity turns the microphone off, whether it was listening or
   assert.equal(Player.last.on, true);
   stop();
   assert.equal(Player.last.on, false);
+});
+
+test('what the browser understood after its dictation was dropped changes nothing', async () => {
+  const heard = [];
+  const s = listen({ onText: t => heard.push(t), onEnd() {} }), ear = Recognition.on, say = text => ear.onresult({ results: [Object.assign([{ transcript: text }], { isFinal: true })] });
+  say('I am');
+  s.drop();
+  say('I am red');
+  await s.ended;
+  assert.deepEqual([heard, Recognition.on], [['I am'], null]);
+});
+
+test('Chrome on Android hands over a stretch again each time it grows, and it is written once', () => {
+  const heard = [], s = listen({ onText: t => heard.push(t), onEnd() {} });
+  const piece = (transcript, confidence, isFinal = true) => Object.assign([{ transcript, confidence }], { isFinal });
+  Recognition.on.onresult({ results: [piece('I', 0), piece('I am', 0), piece('I am new here', 0.9)] });
+  assert.equal(heard.at(-1), 'I am new here');
+  Recognition.on.onresult({ results: [piece('I am new here', 0.9), piece('No', 0.8), piece('no problem', 0.9), piece('and', 0, false), piece('and you', 0, false)] });
+  assert.equal(heard.at(-1), 'I am new here No no problem and you', 'what was really said twice stays');
+  s.stop();
+});
+
+test('a dictation that is over lets go of the microphone, also in a browser that goes on listening', async () => {
+  const s = listen({ onText() {}, onEnd() {} }), ear = Recognition.on;
+  s.stop();
+  await s.ended;
+  assert.ok(ear.gone);
 });
 
 test('leaving while the browser still asks for the microphone does not leave it on afterwards', async () => {

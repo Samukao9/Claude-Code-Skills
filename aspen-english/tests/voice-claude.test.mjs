@@ -133,6 +133,42 @@ test('the voice waits for the microphone to close instead of changing to the one
   assert.deepEqual([mouth.said, robot], [['Your turn.'], []], 'left before the microphone closed');
 });
 
+test('a voice asked while the microphone is still closing waits for it, whoever closed it', async () => {
+  const v = await visit();
+  await listening(v);
+  v.stop();
+  await v.speak('Your turn.');
+  assert.deepEqual([mouth.said, robot], [['Your turn.'], []]);
+});
+
+test('an answer can wait for the last words, and a dictation that never ends keeps it waiting for a moment only', async t => {
+  const v = await visit(), heard = [], ends = [];
+  const one = await listening(v, { onText: x => heard.push(x) });
+  ear.last = 'I am ready.';
+  one.stop();
+  await one.ended;
+  assert.deepEqual(heard, ['I am ready.']);
+  const two = await listening(v, { onEnd: code => ends.push(code) });
+  t.mock.method(ear, 'stop', () => new Promise(() => {}));
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  two.stop();
+  assert.deepEqual(ends, []);
+  t.mock.timers.tick(5000);
+  await two.ended;
+  assert.deepEqual(ends, [undefined]);
+});
+
+test('a dictation that was dropped is over at once, and what it says after that is lost', async () => {
+  const v = await visit(), heard = [], ends = [];
+  const s = await listening(v, { onText: x => heard.push(x), onEnd: code => ends.push(code) });
+  ear.onPartial.tell({ text: 'I am' });
+  ear.last = 'I am red.';
+  s.drop();
+  assert.deepEqual(ends, [undefined]);
+  await settled();
+  assert.deepEqual([heard, ear.state], [['I am'], 'idle']);
+});
+
 test('a device without a microphone is told that, and not to change a permission', async () => {
   const trouble = [];
   Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { mediaDevices: { getUserMedia: async () => { throw Object.assign(new Error('none'), { name: 'NotFoundError' }); } } } });

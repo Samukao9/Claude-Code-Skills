@@ -63,8 +63,11 @@ export const message = text => rich(text).map(b => (b.k === 'p' ? h('p', {}, dra
 /** The note that takes the place of the sound buttons, with what to do instead. */
 export const silent = instead => h('p', { class: 'muted small' }, `${explainSilence()} ${instead}`);
 
-/** Speech to text into `onText`. Null when the browser cannot do it. */
-export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
+/**
+ * Speech to text into `onText`. Null when the browser cannot do it.
+ * `close()` ends what is being heard, with its last words, and returns a promise for them, or null when nothing was on. `drop()` ends it without them.
+ */
+export function micButton({ onStart, onText, onEnd, label = 'Falar', kind = '' }) {
   if (!canListen()) return null;
   let session = null;
   const text = h('span', {}, label);
@@ -72,14 +75,26 @@ export function micButton({ onText, onEnd, label = 'Falar', kind = '' }) {
   const show = on => { b.classList.toggle('live', on); text.textContent = on ? 'Parar de ouvir' : label; b.setAttribute('aria-pressed', on); };
   function toggle() {
     if (session) { session.stop(); return; }
-    let heard = '';
-    session = listen({
+    let heard = '', over = false;
+    onStart?.();
+    const mine = listen({
       onText: t => { heard = t; onText(t); },
-      onEnd: code => { session = null; show(false); if (code) toast(explainListen(code)); if (!canListen()) b.hidden = true; onEnd?.(heard, code); },
+      onEnd: code => { over = true; session = null; show(false); if (code) toast(explainListen(code)); if (!canListen()) b.hidden = true; onEnd?.(heard, code); },
     });
+    // A browser may refuse before it even begins.
+    if (over) return;
+    session = mine;
     show(true);
   }
-  return b;
+  return Object.assign(b, { close() { const s = session; s?.stop(); return s ? s.ended : null; }, drop() { session?.drop(); } });
+}
+
+/** The microphone of a text field. What is said goes after what was written, and whoever types over it has finished speaking. */
+export function dictate(field, { onText, onEnd } = {}) {
+  let before = '';
+  const mic = micButton({ onStart() { before = field.value; }, onText: t => { onText?.(); field.put(`${before} ${t}`.trim()); }, onEnd });
+  field.addEventListener('input', () => mic?.drop());
+  return mic;
 }
 
 /** Records the learner and plays the model and the recording one after the other. */

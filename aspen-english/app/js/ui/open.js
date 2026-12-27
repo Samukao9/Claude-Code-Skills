@@ -1,6 +1,6 @@
 // Free production: writing, speaking freely, translating into Portuguese and role play.
 import { h, button, textbox, coarse, toast, copyText, bring, take } from './dom.js';
-import { en, mixed, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
+import { en, mixed, hear, dictate, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
 import { readingBox } from './question.js';
 import { tokens } from '../core/check.js';
 import { correctionPrompt, readCorrection, stillOff, translationPrompt, reasonPrompt, readJudge, rolePrompt } from '../core/prompts.js';
@@ -30,18 +30,21 @@ function selfCheck({ checks, checksLang, unit, make, onDone }) {
       copyForClaude(make, 'Copiar o pedido de correção')));
 }
 
-/** A text field that keeps what was written and can be filled by voice. `send`, by button or shortcut, runs one at a time. */
+/** A text field that keeps what was written and can be filled by voice. `send`, by button or shortcut, runs one at a time, after the last words of a dictation. */
 function composer(env, { key, rows, lang = 'en', label, onSend }) {
-  let before = '', spoken = false, sending = false;
+  let spoken = false, sending = false;
   async function send() {
     if (sending) return;
     sending = true;
-    try { await onSend(); } finally { sending = false; }
+    try {
+      const last = mic?.close();
+      if (last) await last;
+      await onSend();
+    } finally { sending = false; }
   }
   const field = textbox({ rows, lang, 'aria-label': label, onInput: v => key && env.draft(key, v) });
   if (key && typeof env.draftOf(key) === 'string') field.value = env.draftOf(key);
-  const mic = lang === 'en' ? micButton({ onText: t => { spoken = true; field.put(`${before} ${t}`.trim()); } }) : null;
-  mic?.addEventListener('click', () => { before = field.value; }, { capture: true });
+  const mic = lang === 'en' ? dictate(field, { onText() { spoken = true; } }) : null;
   field.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); send(); } });
   requestAnimationFrame(() => field.fit());
   return { field, mic, send, get spoken() { return spoken; }, text: () => field.value.trim() };
@@ -216,7 +219,7 @@ export function role(a, env) {
     if (!turns.length && !busy) { bar.replaceChildren(h('div', { class: 'row' }, button('Começar a cena', { kind: 'main', on: theirTurn }))); return; }
     if (busy) { bar.replaceChildren(h('p', { class: 'muted', role: 'status' }, mixed(`*${name}* está respondendo.`))); return; }
     const pen = composer(env, { rows: 1, label: 'Sua fala em inglês', onSend: () => reply() });
-    pen.field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); reply(); } });
+    pen.field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); pen.send(); } });
     function reply() {
       if (busy) return;
       const text = pen.text();
@@ -231,7 +234,7 @@ export function role(a, env) {
     bar.replaceChildren(
       over && h('p', { class: 'muted' }, 'A cena chegou ao fim. Encerre para ver a correção das suas falas.') || '',
       over ? '' : pen.field,
-      h('div', { class: 'row' }, ...[!over && button('Responder', { icon: 'send', kind: 'main', on: reply }), !over && pen.mic, last && hear([[name, last]], { label: 'Ouvir de novo' }),
+      h('div', { class: 'row' }, ...[!over && button('Responder', { icon: 'send', kind: 'main', on: pen.send }), !over && pen.mic, last && hear([[name, last]], { label: 'Ouvir de novo' }),
         mine().length >= 2 && button('Encerrar e corrigir', { icon: 'flag', kind: over ? 'main' : '', on: end }), halfway && button('Começar do zero', { kind: 'quiet', on: afresh })].filter(Boolean)),
       over || noVoice() ? '' : h('div', { class: 'checks' }, h('label', {}, h('input', { type: 'checkbox', checked: aloud, on: { change: e => { aloud = e.target.checked; if (aloud) say(last); else stop(); } } }), h('span', {}, 'Ouvir as falas em voz alta'))));
     if (!coarse() && !over) take(pen.field);

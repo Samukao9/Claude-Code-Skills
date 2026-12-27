@@ -1,6 +1,6 @@
 // Questions with an answer the app can check: gaps, options, whole sentences, word order, dictation.
 import { h, icon, button, textbox, coarse, bring, take } from './dom.js';
-import { en, mixed, hear, hearSlow, noVoice, silent, micButton, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
+import { en, mixed, hear, hearSlow, noVoice, silent, dictate, verdict, hintLine, fixList, marked, wordCard, speechNotes, more, waiting, tapWords, formTable } from './parts.js';
 import { startAttempt, submit, askHint, hintLeft, reveal, evidence, solutionOf, ownWords, fromOf } from '../core/attempt.js';
 import { optionsOf } from '../core/steps.js';
 import { diffWords } from '../core/check.js';
@@ -138,18 +138,15 @@ const CONTROL = {
   full(a, check) {
     const pt = (a.stemLang ?? a.q.lang) === 'pt';
     const field = textbox({ lang: 'en', 'aria-label': 'Sua resposta em inglês', enterkeyhint: 'done' });
-    const typed = () => { let before = ''; return { start() { before = field.value; }, put: t => field.put(`${before} ${t}`.trim()) }; };
-    const hold = typed();
-    const mic = micButton({ onText: t => hold.put(t), onEnd: () => field.focus() });
-    mic?.addEventListener('click', () => hold.start(), { capture: true });
-    field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!e.repeat) check(field.value); } });
+    const mic = dictate(field, { onEnd: () => { if (!coarse() && !field.readOnly) take(field); } });
+    field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!e.repeat) check(); } });
     return {
       el: h('div', { class: 'act' }, a.q.stem && h('p', { class: `stem ${pt ? 'pt' : ''} ${a.wrongStem ? 'wrong' : ''}`.trim(), lang: pt ? 'pt-BR' : 'en' }, clued(a.q.stem, a)), field),
       mic,
       read: () => field.value,
       focus: () => take(field),
       paint() {},
-      lock: () => { field.readOnly = true; if (mic) mic.hidden = true; },
+      lock: () => { field.readOnly = true; if (mic) { mic.drop(); mic.hidden = true; } },
     };
   },
   order(a) {
@@ -184,7 +181,7 @@ export function question(a, env, { practice = false } = {}) {
   /** `miss` is the first answer the app did not recognise. `judged` is on it when Aspen said that it is wrong. */
   let at = startAttempt(q, { mode: test ? 'test' : 'learn', isWord }), miss = null, closed = false, asking = null;
   const top = context(a, env);
-  const control = CONTROL[q.k](a, check);
+  const control = CONTROL[q.k](a, q.k === 'full' ? () => read(check) : check);
   const feedback = h('div', { 'aria-live': 'polite' }), tools = h('div', { class: 'row' }), body = h('div', { class: 'act' }, top, control.el, tools, feedback);
   const tell = (...said) => { feedback.replaceChildren(...said); if (said.length) bring(feedback); };
   body.start = () => { if (!coarse() && !control.auto && !a.ctx.audio) control.focus(); };
@@ -194,6 +191,15 @@ export function question(a, env, { practice = false } = {}) {
     const next = control.inputs.slice(i + 1).find(x => !x.value);
     if (next) next.focus(); else check(control.read());
   }));
+
+  let reading = false;
+  /** What was being said when the button was pressed is part of the answer: it is read when the microphone has closed. */
+  async function read(then) {
+    if (reading) return;
+    const last = control.mic?.close();
+    if (last) { reading = true; await last; reading = false; }
+    then(control.read());
+  }
 
   function check(answer) {
     if (closed) return;
@@ -230,11 +236,11 @@ export function question(a, env, { practice = false } = {}) {
   function drawTools() {
     if (at.status !== 'open' || closed) { tools.replaceChildren(); return; }
     tools.replaceChildren(...[
-      !control.auto && button(at.tries ? 'Conferir de novo' : test ? 'Responder' : 'Conferir', { kind: 'main', on: () => check(control.read()) }),
+      !control.auto && button(at.tries ? 'Conferir de novo' : test ? 'Responder' : 'Conferir', { kind: 'main', on: () => read(check) }),
       control.mic,
       hintLeft(at) && button('Pista', { icon: 'hint', on: () => { at = askHint(at); paint(); } }),
       !test && at.tries > 0 && button('Ver a resposta', { on: () => { at = reveal(at); paint(); } }),
-      !test && at.tries > 0 && q.k !== 'pick' && button('Minha resposta também vale', { kind: ownWords(q) ? '' : 'quiet', on: dispute }),
+      !test && at.tries > 0 && q.k !== 'pick' && button('Minha resposta também vale', { kind: ownWords(q) ? '' : 'quiet', on: () => read(dispute) }),
     ].filter(Boolean));
   }
 
@@ -295,8 +301,7 @@ export function question(a, env, { practice = false } = {}) {
   }
 
   /** What is judged is the answer on the screen. One that changed after the last check may be known to the app already. */
-  async function dispute() {
-    const now = control.read();
+  async function dispute(now) {
     if (JSON.stringify(now) !== JSON.stringify(at.answer)) { check(now); if (at.status !== 'open' || at.last.verdict !== 'wrong') return; }
     const answer = q.k === 'gap' ? solutionWith(now) : now;
     const accept = (code, title, ...notes) => { at = { ...at, status: 'right', gaps: at.gaps?.map(() => 'right') }; control.paint(at); control.lock(); tools.replaceChildren(); tell(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };

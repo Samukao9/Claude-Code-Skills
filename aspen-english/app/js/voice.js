@@ -33,8 +33,8 @@ export function pickBrowserVoices(list) {
 
 const synth = globalThis.speechSynthesis ?? null;
 const listeners = new Set();
-// `halt` ends whatever has the microphone or the learner's own recording playing.
-let tts = null, dictation = null, playing = false, denied = false, run = 0, halt = null;
+// `halt` ends whatever has the microphone or the learner's own recording playing. `closing` is a microphone on its way to being off.
+let tts = null, dictation = null, playing = false, denied = false, run = 0, halt = null, closing = null;
 // On a phone the platform draws a sound button and a reading waits until the learner turns it on. `waiting` tells them, once per reading.
 let muted = false, waiting = null;
 const tellWait = () => { const tell = waiting; waiting = null; tell?.(); };
@@ -92,12 +92,12 @@ async function speakInBrowser(lines, rate, mine, onLine) {
  */
 export async function speak(what, { rate = 1, onLine, onWait } = {}) {
   const lines = (typeof what === 'string' ? [{ text: what }] : what).map(l => ({ who: '', ...l }));
-  const closing = stop();
+  const busy = stop();
   const mine = ++run, pace = Math.max(0.7, Math.min(1.5, rate * prefs.rate));
   setPlaying(true);
   try {
     // Claude's voice is refused while the microphone is on. With it off nothing is awaited: the voice has to come straight from the click.
-    if (closing) { await closing; if (mine !== run) return; }
+    if (busy) { await busy; if (mine !== run) return; }
     if (voiceSource() === 'claude') {
       const cast = castVoices(lines.map(l => l.who).filter(Boolean));
       const off = onLine ? tts.onLine?.(({ line }) => mine === run && onLine(line)) : null;
@@ -118,12 +118,13 @@ export async function speak(what, { rate = 1, onLine, onWait } = {}) {
   } finally { if (mine === run) setPlaying(false); }
 }
 
-/** Silence: nothing is played, heard or recorded after this. Returns a promise when the microphone was on, kept once it has closed. */
+/** Silence: nothing is played, heard or recorded after this. Returns a promise while the microphone is still closing, kept once it has closed. */
 export function stop() {
   run++;
   const end = halt;
   halt = null;
-  const closing = end?.();
+  const last = end?.();
+  if (last) { closing = last; last.then(() => { if (closing === last) closing = null; }); }
   Promise.resolve(tts?.stop()).catch(() => { /* nothing was playing */ });
   // Safari can lose what is said right after a cancel, so a browser that is quiet is left alone.
   if (synth?.speaking || synth?.pending) synth.cancel();
@@ -149,23 +150,37 @@ export const canListen = () => !refused && !!(dictation || Recognition);
 
 // Ways a dictation ends without anything having gone wrong.
 const ENDED = ['stopped', 'viewer_stopped', 'hidden', 'time_limit'];
+/** How long the last words may take, in milliseconds. After that a dictation is over, whatever the platform says. */
+const LAST_WORDS = 2000;
 
-/** Call straight from a click. `onText` gets the whole text so far, `onEnd` a code only when something went wrong. */
+/** Chrome on Android hands over a stretch again each time it grows, always as if it were finished, but without any confidence in it. */
+const grew = (one, next) => one[0].confidence === 0 && next?.[0].transcript.trim().toLowerCase().startsWith(one[0].transcript.trim().toLowerCase());
+
+/**
+ * Call straight from a click. `onText` gets the whole text so far, `onEnd` a code only when something went wrong.
+ * `stop` closes the microphone and still takes the last words, `ended` is kept when they are in, and `drop` ends at once and takes nothing more.
+ */
 export function listen({ onText, onEnd }) {
   stop();
-  let settled = '', closed = false;
+  let settled = '', closed = false, limit, over;
+  const ended = new Promise(ok => { over = ok; });
   const join = extra => `${settled} ${extra}`.trim().replace(/\s+/g, ' ');
   const off = [];
   const end = code => {
     if (closed) return;
     closed = true;
+    clearTimeout(limit);
+    over();
     if (halt === session) halt = null;
     off.forEach(f => f());
     if (['not_granted', 'no_service'].includes(code)) refused = true;
     if (code === 'unavailable') dictation = null;
     onEnd?.(ENDED.includes(code) ? undefined : code);
   };
-  let session;
+  let hush;
+  const finish = () => { if (closed) return; limit ??= setTimeout(end, LAST_WORDS); hush(); };
+  // Claude's voice is refused until Claude's microphone has closed. The voice of the browser does not wait for the one of the browser.
+  const session = dictation ? () => { finish(); return ended; } : finish;
   if (dictation) {
     const ear = dictation;
     // Listens to the platform only once this session is on: what comes earlier belongs to the one that is still finishing.
@@ -174,22 +189,25 @@ export function listen({ onText, onEnd }) {
       off.push(ear.onPartial(({ text }) => onText(join(text))), ear.onFinal(({ text }) => { settled = join(text); onText(settled); }), ear.onState(({ state, reason }) => { if (state === 'idle') end(reason); }));
     };
     ear.start({ language: 'en-US' }).then(begin).catch(e => end(e?.code ?? 'failed'));
-    session = () => ear.stop().catch(() => {}).then(() => end());
+    hush = () => ear.stop().catch(() => {}).then(() => end());
   } else {
     const r = new Recognition();
     Object.assign(r, { lang: 'en-US', interimResults: true, continuous: true });
     r.onresult = e => {
-      const all = [...e.results];
+      if (closed) return;
+      const all = [...e.results].filter((x, i, list) => !grew(x, list[i + 1]));
       settled = all.filter(x => x.isFinal).map(x => x[0].transcript).join(' ').trim();
       onText(join(all.filter(x => !x.isFinal).map(x => x[0].transcript).join(' ')));
     };
     r.onerror = e => end({ 'not-allowed': 'not_granted', 'service-not-allowed': 'no_service', 'audio-capture': 'no_mic', 'no-speech': 'silent' }[e.error] ?? 'failed');
     r.onend = () => end();
+    hush = () => r.stop();
+    // Some browsers say that it ended and go on listening.
+    off.push(() => r.abort?.());
     try { r.start(); } catch { end('failed'); }
-    session = () => r.stop();
   }
   if (!closed) halt = session;
-  return { stop: session };
+  return { stop: session, drop() { finish(); end(); }, ended };
 }
 
 const MIC_TROUBLE = {

@@ -17,7 +17,8 @@ const opened = new AsyncLocalStorage();
 /**
  * What claude.ai gives a page, reduced to what the app uses. `docs` survives between contexts to play a second device; `slow` is how long the database takes.
  * `reply.wait` holds each answer until __let() is called; `reply.deaf` ignores a cancelled request, as a late answer would.
- * `voice` turns Claude's voice on: `said` is what it read, `refuse` the code of its next refusals.
+ * `voice` turns Claude's voice on: `said` is what it read, `refuse` the code of its next refusals. `voice.ear` gives it a microphone too, `window.__ear`:
+ * `hear(now, last)` puts words on the page, and `last` is what they become when it closes. The voice is refused while it is not closed.
  */
 const FAKE = ({ docs, reply, voice, slow = 0 }) => {
   window.__reply = reply;
@@ -29,7 +30,16 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
   const snap = (id, d) => ({ id, exists: !!d, data: () => d });
   const reach = () => { if (!navigator.onLine) throw Object.assign(new Error('no network'), { code: 'unavailable' }); };
   window.__docs = docs;
+  const event = () => { const all = new Set(); return Object.assign(fn => { all.add(fn); return () => all.delete(fn); }, { tell: e => [...all].forEach(fn => fn(e)) }); };
+  const ear = window.__ear = {
+    state: 'idle', last: '', onPartial: event(), onFinal: event(), onState: event(),
+    be(state, reason) { this.state = state; this.onState.tell({ state, ...(reason && { reason }) }); },
+    hear(now, last = now) { this.last = last; this.onPartial.tell({ text: now }); },
+    async start() { await this.closing; this.be('starting'); await new Promise(ok => setTimeout(ok, 5)); this.be('listening'); },
+    async stop() { if (this.state !== 'idle') await (this.closing ??= (async () => { this.be('finishing'); await new Promise(ok => setTimeout(ok, 60)); if (this.last) this.onFinal.tell({ text: this.last }); this.last = ''; this.closing = null; this.be('idle', 'stopped'); })()); },
+  };
   const kinds = {
+    dictation: voice?.ear && ear,
     user: { id: async () => 'u1' },
     db: {
       collection: () => ({ get: async () => (reach(), await new Promise(ok => setTimeout(ok, slow)), { metadata: { fromCache: false }, docs: Object.entries(window.__docs).map(([id, d]) => snap(id, d)) }) }),
@@ -44,7 +54,7 @@ const FAKE = ({ docs, reply, voice, slow = 0 }) => {
       return { text: /role play/i.test(text) && !/JSON/.test(text) ? 'No kidding! Is this your first winter?' : reply.text, truncated: false };
     }, { limits: async () => ({ maxPromptBytes: 262144, ...(reply.images && { images: { maxCount: reply.images } }) }) }),
     tts: voice && {
-      speak: async lines => { if (voice.refuse) throw Object.assign(new Error(voice.refuse), { code: voice.refuse }); voice.said.push(...lines.map(l => l.text)); return { playedMs: 1 }; },
+      speak: async lines => { if (ear.state !== 'idle') throw Object.assign(new Error('the microphone is on'), { code: 'busy' }); if (voice.refuse) throw Object.assign(new Error(voice.refuse), { code: voice.refuse }); voice.said.push(...lines.map(l => l.text)); return { playedMs: 1 }; },
       stop: async () => {}, onLine: () => () => {}, onSound: () => () => {},
     },
   };
@@ -72,8 +82,8 @@ async function run() {
   const server = spawn(process.execPath, [path.join(__dirname, '../tools/serve.mjs'), String(PORT)], { stdio: 'ignore' });
   const browser = await chromium.launch();
   const log = [];
-  const screen = async ({ width = 1280, height = 900, dark = false, claude, storage, touch = false } = {}) => {
-    const context = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: 'reduce', hasTouch: touch });
+  const screen = async ({ width = 1280, height = 900, dark = false, claude, storage, touch = false, from = browser } = {}) => {
+    const context = await from.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: 'reduce', hasTouch: touch });
     if (PDFJS) await context.route('https://cdnjs.cloudflare.com/**', r => r.fulfill({ path: path.join(PDFJS, r.request().url().split('/').pop()), contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' } }));
     await context.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
     if (process.env.DELAY) await context.route('**/data/**', async r => { await new Promise(ok => setTimeout(ok, +process.env.DELAY)); await r.fallback().catch(() => {}); });
@@ -708,6 +718,37 @@ async function run() {
       await toStep(page, 'Writing');
       await page.locator('.stage textarea').first().fill("I'm new here.");
     },
+    async 'the learner records, plays it back beside the model, and the microphone closes each time'() {
+      const own = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
+      try {
+        const page = await screen({ from: own });
+        await page.addInitScript(() => {
+          window.__tracks = [];
+          window.__heard = [];
+          const ask = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices), Real = window.Audio;
+          navigator.mediaDevices.getUserMedia = async what => { const s = await ask(what); window.__tracks.push(...s.getTracks()); return s; };
+          window.Audio = function (url) { const a = new Real(url); window.__heard.push(a); return a; };
+        });
+        await page.go('aula');
+        await toStep(page, 'Shadowing');
+        const stage = page.locator('.stage'), mic = () => page.evaluate(() => window.__tracks.map(t => t.readyState));
+        await press(page, 'Gravar e comparar');
+        await stage.getByRole('button', { name: 'Terminar gravação' }).waitFor();
+        assert.deepEqual(await mic(), ['live']);
+        await page.waitForTimeout(500);
+        await press(page, 'Terminar gravação');
+        await stage.getByRole('button', { name: 'Minha gravação' }).waitFor();
+        assert.deepEqual(await mic(), ['ended']);
+        assert.equal(await stage.getByRole('button', { name: 'Modelo', exact: true }).count(), 1);
+        await press(page, 'Minha gravação');
+        await page.waitForFunction(() => window.__heard[0]?.currentTime > 0);
+        await press(page, 'Gravar de novo');
+        await stage.getByRole('button', { name: 'Terminar gravação' }).waitFor();
+        assert.ok(await page.evaluate(() => window.__heard[0].paused), 'the old recording does not get into the new one');
+        await toStep(page, 'Reading');
+        await page.waitForFunction(() => window.__tracks.every(t => t.readyState === 'ended'));
+      } finally { await own.close(); }
+    },
     async 'a note in English, the word that was heard and what is copied from a book come without a foreign mark'() {
       const first = await screen();
       await first.go('mapa');
@@ -795,6 +836,69 @@ async function run() {
       await box.uncheck();
       await box.check();
       assert.deepEqual(await heard(), [2, 0, true]);
+    },
+    async 'an answer checked with the microphone on is judged with its last words, and the microphone goes off with it'() {
+      const page = await screen({ claude: { voice: { said: [], ear: true } } });
+      await page.go('aula');
+      await toStep(page, 'Translation');
+      const stage = page.locator('.stage'), field = stage.locator('textarea').first(), a = await current(page), right = a.q.answers[0], ear = () => page.evaluate(() => window.__ear.state);
+      const talk = async (now, last) => { await press(page, 'Falar'); await page.waitForFunction(() => window.__ear.state === 'listening'); await page.evaluate(said => window.__ear.hear(...said), [now, last]); };
+      await talk(right.replace(/\w+[.?!]$/, 'banana'), right);
+      await press(page, 'Conferir');
+      await stage.locator('.fb').waitFor();
+      assert.equal(await field.inputValue(), right, 'the last words are in the field');
+      assert.match(await stage.locator('.fb').innerText(), /^(Certo|Boa|Isso|Perfeito)/);
+      assert.equal(await ear(), 'idle');
+      await forward(page);
+      const b = await current(page);
+      await field.fill('Well,');
+      await talk('it is sunny', 'it is Sunday.');
+      await press(page, 'Parar de ouvir');
+      await page.waitForFunction(() => window.__ear.state === 'idle');
+      assert.equal(await field.inputValue(), 'Well, it is Sunday.', 'the last words take the place of the ones that were there');
+      await field.fill('Banana');
+      await press(page, 'Conferir');
+      await talk('What I say now', 'What I say now is nothing');
+      await press(page, 'Ver a resposta');
+      await page.waitForFunction(() => window.__ear.state === 'idle');
+      assert.ok(!/is nothing/.test(await field.inputValue()), 'an answer that is closed does not change any more');
+      assert.ok((await stage.locator('.fb').innerText()).includes(b.q.answers[0]));
+    },
+    async 'what is typed over a dictation stays, and a text is sent with the words that were still coming'() {
+      const reply = { text: JSON.stringify({ praise: '', corrected: 'My boss is nice.', natural: '', fixes: [], retry: '' }) };
+      const page = await screen({ claude: { voice: { said: [], ear: true }, reply } });
+      await page.go('aula');
+      await toStep(page, 'Writing');
+      const field = page.locator('.stage textarea').first(), listening = async () => { await press(page, 'Falar'); await page.waitForFunction(() => window.__ear.state === 'listening'); };
+      await listening();
+      await page.evaluate(() => window.__ear.hear('My boss is nine', 'My boss is nine.'));
+      await field.press('End');
+      for (const k of ['Backspace', 'Backspace']) await field.press(k);
+      await field.pressSequentially('ce.');
+      await page.waitForFunction(() => window.__ear.state === 'idle');
+      assert.equal(await field.inputValue(), 'My boss is nice.');
+      await listening();
+      await page.evaluate(() => window.__ear.hear('She is thirsty', 'She is thirty.'));
+      await press(page, 'Corrigir');
+      await page.waitForFunction(() => window.__asked?.length);
+      assert.equal(await field.inputValue(), 'My boss is nice. She is thirty.');
+      assert.ok(JSON.stringify(await page.evaluate(() => window.__asked)).includes('My boss is nice. She is thirty.'), 'and not what was on the screen when the button was pressed');
+    },
+    async 'in a scene answered by voice, the next line comes from the same voice as the others'() {
+      const page = await screen({ claude: { voice: { said: [], ear: true } } });
+      await page.go('aula');
+      await toStep(page, 'Speaking');
+      const stage = page.locator('.stage'), field = stage.locator('textarea').first();
+      await press(page, 'Começar a cena');
+      await field.waitFor();
+      await press(page, 'Falar');
+      await page.waitForFunction(() => window.__ear.state === 'listening');
+      await page.evaluate(() => window.__ear.hear("I'm new", "I'm new here."));
+      await field.press('Enter');
+      await page.waitForFunction(() => window.__voice.said.length === 2 || window.__spoken.length);
+      assert.deepEqual(await page.evaluate(() => [window.__voice.said.length, window.__spoken.length]), [2, 0]);
+      assert.match(await stage.locator('.bubble').nth(1).innerText(), /I'm new here\.$/);
+      assert.equal(await field.inputValue(), '');
     },
     async 'Escape closes one thing at a time, the word card before the pane, and only an idle one is left for the voice to stop'() {
       const page = await screen({ width: 1440, claude: { reply: { text: 'Because age uses be.' } } });
