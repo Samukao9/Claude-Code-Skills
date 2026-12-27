@@ -1,15 +1,10 @@
 // Compares a typed answer with the accepted answers. Pure functions, no DOM.
 import { alike, thatless, headsFor, wordsFor } from './alike.js';
 import { acts, begins, isBase } from './clause.js';
+import { between, isOrHas, isParticiple } from './contracted.js';
 
-const PARTICIPLES = new Set(('been gone done had got gotten made seen taken given come become begun broken brought built bought caught chosen cut driven eaten ' +
-  'fallen felt found flown forgotten heard held hidden hit hurt kept known left lent let lost meant met paid put read ridden rung risen run said sold sent ' +
-  'shown shut sung sat slept spoken spent stolen stood swum taught told thought thrown understood woken worn won written grown drawn drunk led set').split(' '));
-const NOT_PARTICIPLE = new Set(('tired red bed excited interested bored scared worried married surprised annoyed disappointed embarrassed confused ' +
-  'need feed speed breed bleed heed weed seed succeed proceed exceed').split(' '));
 /** One form for the base and the participle: "I'd put" is "I would put" or "I had put". */
 const ONE_FORM = new Set('put let cut hit hurt shut set read run come become overcome cost bet quit split beat spread bid burst cast upset'.split(' '));
-const ADVERBS = new Set('not never always already just ever also probably really still only often usually recently finally'.split(' '));
 
 const IRREGULAR_NEGATIVES = { "can't": 'can not', cannot: 'can not', "won't": 'will not', "shan't": 'shall not' };
 /** British word, American word. The endings -our, -ise and -ll- come in many words, so these go by family and with their other forms. */
@@ -42,11 +37,9 @@ export function tokens(s) {
     .filter(w => /[\p{L}\p{N}]/u.test(w));
 }
 
-const isParticiple = w => w && !NOT_PARTICIPLE.has(w) && (PARTICIPLES.has(w) || /[^aeiou]ed$|[aeiou]yed$|[ei]ed$/.test(w));
-
 function nextMeaningful(list, i) {
   let j = i + 1;
-  while (j < list.length && ADVERBS.has(list[j])) j++;
+  while (j < list.length && (between(list[j]) || list[j] === 'only')) j++;
   return list[j];
 }
 
@@ -108,6 +101,17 @@ const lowered = s => canonical(tokens(spelled(s)).map(w => w.toLowerCase()));
 const QUESTION = new Set('what where who how why when'.split(' '));
 const behindSubject = (list, i) => nextMeaningful(list, /^(the|an?|my|your|his|her|our|their)$/.test(list[i + 1]) ? i + 2 : i + 1);
 
+const ASKING = /^(?:do|does|did|can|could|will|would|shall|should|may|might|must)$/;
+const BEHIND = /^(?:to|at|from|near|by|in|on|of|with|for|about|under|behind|inside|see|seeing|saw|visit|visiting|visited|leave|leaving|left)$/;
+const PART_OF = /^(?:half|all|some|most|one|none|any|rest|much|many|lots?|part|both|each|several|few|\d+)$/, WITH_PARTICLE = /^(?:come|go|get|hold|hang|move|keep|carry|stop)$/;
+/** Whether what is somebody's stands there, behind a preposition or "see": "at the dentist's". In "hold on, the phone's ringing" and "half of the soup's gone" it is a verb. */
+function placed(list, i, who) {
+  const first = list[i - 3], link = list[i - 2], the = list[i - 1];
+  if (who === 'who' || !/^(?:the|an?|my|your|his|her|our|their)$/.test(the) || !BEHIND.test(link)) return false;
+  if (link === 'of') return !PART_OF.test(first);
+  return !(/^(?:on|in|by|about|inside)$/.test(link) && (!first || WITH_PARTICLE.test(first)));
+}
+
 /** Nothing belongs to these with 's: "he's" is always "he is" or "he has". */
 const NOBODY_S = /^(?:he|she|it|that|this|there|here|what|where|when|how|why)$/;
 /** Every full form a sentence can stand for: "he's gone" -> "he is gone", "he has gone". A piece of a sentence may start with
@@ -125,10 +129,13 @@ function readings(s, after = '') {
     else if (!m || i === ahead.length - 1) add([w]);
     else if (m[2] === 'm') add([full('am')]);
     else if (m[2] === 're') add([full('are')]);
-    else if (m[2] === 've') add([full('have')]);
+    // In "do you've a minute?" and "can I've a word?" the have is no helper, and stays whole.
+    else if (m[2] === 've') add([ASKING.test(merged[i - 1]) && !isParticiple(next) ? w : full('have')]);
     else if (m[2] === 'll') add([full('will')]);
     else if (m[2] === 'd') add([...(ONE_FORM.has(next) ? [full('had'), full('would')] : [full(next === 'better' || isParticiple(next) ? 'had' : 'would')]), ...(QUESTION.has(m[1]) ? [full('did')] : [])]);
-    else add([full('is'), ...(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(ahead, i))) ? [full('has')] : []), ...(NOBODY_S.test(m[1]) ? [] : [w])]);
+    // "At the dentist's" is his place, and "in a child's drawing" the child draws: no verb hides there.
+    else if (placed(merged, i, m[1])) add([w]);
+    else add([...(QUESTION.has(m[1]) && !isParticiple(next) && isParticiple(behindSubject(ahead, i)) ? ['is', 'has'] : isOrHas(m[1], ahead.slice(i + 1))).map(full), ...(NOBODY_S.test(m[1]) ? [] : [w])]);
   });
   return out.map(r => r.join(' '));
 }

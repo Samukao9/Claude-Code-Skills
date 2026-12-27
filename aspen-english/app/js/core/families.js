@@ -101,7 +101,7 @@ volt*; return~|come~came~come back
 volt*; return~|go~went~gone back
 compr*; buy~bought~bought|purchase~
 pare[cç]*; look~|seem~; _ at|for|to|that|i|you|he|she|it|we|they|there|nobody|somebody|everybody
-brinc*; joking|kidding
+brinc*; joking|kidding; _ me|you|him|her|us|them
 consert*; fix~|repair~
 ador*; love~|adore~
 odei*|odi*|detest*; hate~|detest~
@@ -206,8 +206,8 @@ bob*|besteira*|tol[oa]*|idiot*|burr*; silly|foolish|stupid|dumb
 aqui perto|perto daqui|por perto; near here|nearby|around here|close by
 mais cedo; earlier|early
 mais devagar; more slowly|slower
-mais tarde; later|later on
-depois(?! (?:d*|que)(?!\\p{L})); later|afterward
+mais tarde; later|later on; sooner or _
+depois(?! (?:d*|que)(?!\\p{L})); later|later on|afterward
 logo depois(?! (?:d*|que)(?!\\p{L})); soon after|shortly after|soon afterward|shortly afterward|right after|soon thereafter|shortly thereafter
 logo depois (?:d*|que); right after|shortly after|soon after|just after
 assim que|logo que; as soon as|once|the minute|the moment|the second|the instant

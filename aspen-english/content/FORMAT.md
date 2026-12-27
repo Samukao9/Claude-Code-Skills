@@ -125,11 +125,12 @@ Recusar uma resposta certa é defeito. Antes de escrever a única resposta, proc
 |---|---|
 | Lacuna | `The snow {starts\|begins} at five.` A primeira opção é a que o app mostra. |
 | Frase inteira, `~watch` e depois de `==` | As chaves valem nas respostas: `=> He {came\|got} {back\|home} late. \| He returned late.` são cinco respostas. |
-| Tradução das frases de `~say` | Tudo que a lacuna aceita já vale na frase inteira. Depois de `==` vão as outras maneiras de dizer. |
+| Tradução das frases de `~say` | Tudo que a lacuna aceita já vale na frase inteira. Depois de `==` vão as outras maneiras de dizer. Elas também contam em "Complete a frase": uma palavra que deixa a frase inteira certa volta como inglês certo, sem contar a tentativa. |
+| Cartões de `~words` | O exercício "Que palavra é esta?" mostra o exemplo com a lacuna. Escreva com til todo sinônimo que cabe ali: `The crowd {disappeared\|~vanished}.` Fica de fora o que pediria outro artigo (*a lawyer*, mas *an attorney*). |
 
 O til abre uma opção que é inglês certo e não é a forma em treino: `They {have sold\|~sold} the house.` numa unidade de present perfect. Na lacuna, o app responde "Também é inglês certo", não conta a tentativa e pede a outra forma. Na frase inteira, ela é aceita. O til fica dentro das chaves e nunca na primeira opção. Há dois outros usos: no exemplo de `~words`, os sinônimos que servem ali, porque o exercício pede a palavra da unidade (`I'm {afraid\|~scared} of heights.`), e em "Ponha em ordem", no começo da frase, uma ordem certa que não é a que a unidade treina (`=> They sold it at the market on Friday. \| ~They sold it on Friday at the market.`).
 
-O app já resolve sozinho, e a frase não se repete por causa disso:
+O app já resolve sozinho, e a resposta não se repete por causa disso:
 
 - em qualquer resposta: contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, e a grafia da fala (*gonna*, *wanna*, *gotta*), que é aceita com a forma escrita ao lado. Uma expressão de tempo (*yesterday*, *in five minutes*) ou uma oração com *if* e *when* abre ou fecha cada frase, e também cada oração depois de vírgula e *and*, *but*, *or* ou *so*;
 - numa tradução e na resposta a uma pergunta sobre o texto: *that* a mais ou a menos antes de um sujeito, *that* no lugar de *who* ou *which*, *kids* e *children*, *movie* e *film*, *I have* e *I've got*, *all my* e *all of my*, *don't need to* e *don't have to*, a partícula de um phrasal verb antes ou depois do objeto (*turn off the light*, *turn the light off*), *both* e *all* antes ou depois do primeiro auxiliar (*we both are*, *we are both*) e os outros pares de `app/js/core/alike.js`. Com "esse" ou "isso" no português valem *this* e *that*; com "vou fazer", valem *will* e *be going to*; com "só" ou "apenas", valem *only* e *just*.

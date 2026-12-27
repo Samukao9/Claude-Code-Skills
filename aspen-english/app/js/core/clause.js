@@ -25,7 +25,7 @@ const BETWEEN = words('not never always ever already still also just only even r
 const LIKENESS = words('old new red blue black white green yellow big small little long short good bad best worst first last other same whole own next cheap expensive wet dry cold hot heavy light favorite rented broken empty full nice great young real free');
 /** No verb is one of these. */
 const CLOSED = words('the a an my your his her its our their this that these those some any no every each all both half me him us them i you he she it we they there here nobody somebody everybody anybody nothing something everything anything people children kids ' +
-  'about after as at before by for from in into of off on onto out over to too under up with without down away back and but or so because when if while until who whom whose which what where why how today tomorrow yesterday tonight again either neither yes enough much many more most less least few several another');
+  'about above across after against along among around as at before behind below beneath beside besides between beyond by despite during except for from in including inside into like near of off on onto opposite out outside over past per since than through throughout to too toward towards under underneath until up upon versus via with within without down away back and but or so because when if while until who whom whose which what where why how today tomorrow yesterday tonight again either neither yes enough much many more most less least few several another');
 const STOPS = words('and but or so because when if while until unless although though where wherever whenever whatever why how what'), OPENS = words('who whom which that i he she we they you it');
 /** After these the verb is bare whoever does it: "I suggest that he go". */
 const BARE = /^(?:(?:suggest|recommend|insist|demand|ask|request|propose|require|order)(?:s|ed)?|proposes|requires|required|essential|vital|important|crucial|necessary|imperative|critical|better|best)$/;
@@ -40,28 +40,42 @@ export const acts = w => HELPERS.has(w.replace(/n't$/, '')) || /^(?:can't|won't|
 /** The helpers that change with who does it. */
 const HELPED = { am: who => who === 'i', is: who => who !== 'i' && agrees('is', who), are: who => who !== 'i' && agrees('are', who), was: who => who === 'i' || agrees('is', who), does: third, has: third, do: who => !third(who) || agrees('are', who), have: who => !third(who) || agrees('are', who) };
 /** Does the verb in that form go with `who`? `bare`: the clause takes the bare verb, whoever does it. */
-const goes = (who, verb, bare, next) => (HELPERS.has(verb) && (HELPED[verb]?.(who) ?? true)) || isPast(verb, next) || (third(who) ? WITH_S.has(verb) || /[^su]s$/.test(verb) && !CLOSED.has(verb) && !ALONE.has(verb) : isBase(verb) || who !== 'you' && !CLOSED.has(verb) && !/(?:ing|ly|[^s]s)$/.test(verb) && !NOT_DONE.has(verb) && !LIKENESS.has(verb)) || (bare && (verb === 'be' || isBase(verb)));
+const goes = (who, verb, bare, next) => (HELPERS.has(verb) && (HELPED[verb]?.(who) ?? true)) || isPast(verb, next) || (third(who) ? WITH_S.has(verb) || /[^su]s$/.test(verb) && !CLOSED.has(verb) && !ALONE.has(verb) : isBase(verb) || who !== 'you' && !CLOSED.has(verb) && !ADVERBS.has(verb) && !COMPARED.has(verb) && !/(?:ing|ly|[^s]s)$/.test(verb) && !NOT_DONE.has(verb) && !LIKENESS.has(verb)) || (bare && (verb === 'be' || isBase(verb)));
 
-/** Whether a clause with its own subject and verb begins at that word of the list. */
-export function begins(list, i) {
+/** No subject is one of these, nor begins with it: "that to have", "that who had". */
+const NO_SUBJECT = words('to than of and or but me him us them who whom which enough'), MANY = words('many much few little');
+/** What comes after these is a noun or what it is like, and no verb: "the united states", "my lost keys". */
+const DETERMINERS = words('the a an my your his her its our their');
+
+/**
+ * Whether a clause with its own subject and verb begins at that word of the list. `mark(a, b, c)`: the mark between the first two of these words. The clause does not go over a full stop, and no comma parts who does it from the verb.
+ * `reported`: somebody tells what he saw or heard, "I heard that you work here". Without it, "you cry" in "I have never seen you cry" is no clause.
+ */
+export function begins(list, i, mark = () => '', reported = true) {
   const who = list[i], opener = /^(?:that|who|whom|which)$/.test(list[i - 1] ?? '') ? list[i - 2] ?? '' : '', bare = BARE.test(opener);
-  let at = i + 1;
-  if (who === undefined) return false;
+  const over = (...three) => /[.!?;:]/.test(mark(...three));
+  let at = i + 1, commas = 0;
+  if (who === undefined || NO_SUBJECT.has(who) || (who === 'so' && !MANY.has(list[at]))) return false;
+  if (at < list.length && over(who, list[at], list[at + 1])) return false;
   while (BETWEEN.has(list[at])) at++;
-  if (PRONOUNS.has(who)) return at < list.length && goes(who === 'there' ? 'it' : who, list[at], bare, list[at + 1]);
+  if (PRONOUNS.has(who)) return at < list.length && (reported || !MADE.has(opener) || !isBase(list[at])) && goes(who === 'there' ? 'it' : who, list[at], bare, list[at + 1]);
   const alone = !BEFORE_NOUN.has(who);
   if (alone && at < list.length && goes(who, list[at], bare, list[at + 1])) return true;
   // The noun and what belongs to it come first: "the man who lives here is nice", "everybody I know likes it".
-  let head = alone ? who : list[i + 1], main = head, whole = true, inside = 0;
+  let head = alone ? who : list[i + 1], main = head, whole = true, inside = 0, led = false;
   for (let k = i + (alone ? 1 : 2); k < list.length; k++) {
-    const w = list[k], before = list[k - 1];
-    if (STOPS.has(w)) return false;
+    const w = list[k], before = list[k - 1], sign = mark(before, w, list[k + 1]), joined = sign !== ',' || commas > 0;
+    if (STOPS.has(w) || /[.!?;:]/.test(sign)) return false;
+    commas += sign === ',';
     if (BETWEEN.has(w)) continue;
+    // "People who do not like dogs": the verb belongs to the helper before it.
+    if (led && (isBase(w) || isPast(w) || /ing$/.test(w))) { led = HELPERS.has(w); head = main; continue; }
+    led = false;
     if (OPENS.has(w)) { inside++; head = w; whole = false; continue; }
     const subjects = inside ? [head] : [head, main], one = subjects.some(x => third(x) || x === 'who'), several = subjects.some(x => !third(x) && x !== 'who');
-    if (!LIKENESS.has(before) && (HELPERS.has(w) || isPast(w, list[k + 1]) || (one && WITH_S.has(w)) || (isBase(w) && (!CLOSED.has(before) || ALONE.has(before) || OPENS.has(before)) && (bare || (several && !MADE.has(opener)))))) {
-      if (!inside) return true;
-      inside--; head = main;
+    if (!LIKENESS.has(before) && !DETERMINERS.has(before) && before !== 'to' && (HELPERS.has(w) || isPast(w, list[k + 1]) || (one && WITH_S.has(w)) || (isBase(w) && (!CLOSED.has(before) || ALONE.has(before) || OPENS.has(before)) && (bare || (several && !MADE.has(opener)))))) {
+      if (!inside) return joined;
+      inside--; head = main; led = HELPERS.has(w);
       continue;
     }
     if (CLOSED.has(w)) whole = false;
@@ -75,41 +89,74 @@ const formsOf = list => new Set(list.split(' ').flatMap(v => [v, sOf(v), ingOf(v
 /** What somebody says, thinks, sees or wants, and what seems or happens to be so. */
 const SAYS = formsOf('say think know hope believe guess suppose wish feel see hear find discover realize notice remember forget swear promise bet dream mean show prove pretend admit agree argue claim decide doubt explain expect fear imagine insist learn mention read understand ' +
   'worry write announce assume answer reply repeat state suspect suggest recommend request demand propose require conclude confess confirm complain concede consider declare deny determine ensure estimate figure foresee gather guarantee hint imply indicate joke judge note observe point pray predict ' +
-  'presume recall reckon recognize regret report reveal sense shout stress teach tell text trust vow warn whisper scream seem appear happen turn matter care mind hate love like order rule sign thank');
+  'presume recall reckon recognize regret report reveal sense shout stress teach tell text trust vow warn whisper scream seem appear happen matter care mind hate love like order rule sign thank');
 /** These name first who hears it: "she told Dev that he was late". */
-const TELLS = formsOf('tell promise warn remind assure convince inform show teach text persuade notify advise bet write');
+export const TELLS = formsOf('tell promise warn remind assure convince inform show teach text persuade notify advise bet write');
 /** How somebody feels about something, how true it is, and what sets it as a condition. */
 const FEELS = words('sure certain positive glad happy pleased delighted thrilled excited sorry sad afraid scared worried nervous anxious proud lucky fortunate surprised amazed shocked impressed embarrassed ashamed disappointed annoyed angry mad furious upset frustrated aware confident convinced hopeful ' +
   'grateful thankful relieved satisfied clear obvious evident true false possible impossible probable likely unlikely good great nice wonderful fantastic bad terrible awful strange weird odd funny interesting important essential vital necessary crucial imperative critical unfair fair natural normal ' +
   'incredible unbelievable amazing rather provided providing given granted assuming supposing seeing except');
 const TIMES = words('second minute hour day night morning afternoon evening week weekend month year decade century summer winter spring fall monday tuesday wednesday thursday friday saturday sunday'), LATER = words('this last next');
 /** Words that name nothing: no "that" comes after them. */
-const ADVERBS = words('then now here there again also maybe perhaps ago later early late soon well oh yeah hey hi hello please thanks okay ok anyway instead yet once twice outside inside home upstairs downstairs downtown abroad alone together apart forever tonight noon midnight mr mrs ms dr');
+const ADVERBS = words('then now here there again also maybe perhaps ago later early late soon well oh yeah hey hi hello please thanks okay ok anyway instead yet once twice outside inside home upstairs downstairs downtown abroad alone together apart forever tonight noon midnight mr mrs ms dr quite rather very so someday sometime such having');
+/** The name of a month takes no clause: "in March he said". With "the", it is a month like another: "the March that we met". */
+const MONTHS = words('january february march april may june july august september october november december');
+/** What is compared is no thing: "the older that I get", never "the older which I get". */
+const COMPARED = words('older younger newer better worse bigger smaller larger longer shorter faster slower higher lower later earlier sooner richer poorer hotter colder warmer cooler closer farther further stronger weaker harder softer easier happier sadder more less');
+/** "The day I left" and "the way he walks" say when and how, and take "that" or nothing. With one of these verbs the time is a thing: "the time which we spent". */
+const WHEN = words('time moment instant way reason someday'), SPENT = words('spend spent need needed lose lost waste wasted save saved');
 const LY = /ly$/, NAMED = words('family fly july italy belly jelly bully supply reply butterfly assembly ally');
 const STANDS = words('everything something anything nothing all everybody somebody nobody anybody those people children kids');
 
 const namesNothing = w => CLOSED.has(w) || HELPERS.has(w) || STOPS.has(w) || BETWEEN.has(w) || ADVERBS.has(w) || (LY.test(w) && !NAMED.has(w)) || happened(w);
 
+/** After "what time" and "how short" comes who does it, and nothing between. */
+const ASKED = words('what how which whose'), TURNS = words('turn turns turned turning');
+
 /** Whether "that", "who" or "which" may open a clause after that word of the list: "I think that", "she told Dev that", "so cold that", "the book that". */
 export function governs(list, k, link) {
   const w = list[k], before = list[k - 1], near = list.slice(Math.max(0, k - 5), k);
-  if (w === undefined) return false;
+  if (w === undefined || (MONTHS.has(w) && !DETERMINERS.has(before)) || (w === 'case' && before === 'in')) return false;
+  if (link !== 'that' && NOT_DONE.has(w)) return false;
   if (link === 'that') {
+    if (ASKED.has(before)) return false;
     if (SAYS.has(w) || FEELS.has(w)) return true;
-    if (w === 'out') return SAYS.has(before);
+    if (w === 'out') return SAYS.has(before) || TURNS.has(before);
     if (near.some((x, n) => x === 'such' || (x === 'so' && !PRONOUNS.has(near[n + 1] ?? w) && !BEFORE_NOUN.has(near[n + 1] ?? w)))) return true;
     if (near.some(x => TELLS.has(x)) && !HELPERS.has(w) && !STOPS.has(w)) return true;
     if (before === 'to' && CLOSED.has(w)) return near.some(x => SAYS.has(x));
   }
-  if (link === 'which' && near.some(x => x === 'such' || x === 'so')) return false;
+  if (link === 'which' && (near.some(x => x === 'such' || x === 'so') || COMPARED.has(w) || (/\w{2}est$/.test(w) && before === 'the') || ((TIMES.has(w) || WHEN.has(w)) && !list.slice(k + 2, k + 5).some(x => SPENT.has(x))))) return false;
+  // "Don't tell anyone I said so": what he hears, and not who he is. And a way is nobody: "there is no way that is true".
+  if (link === 'who' && ((STANDS.has(w) && TELLS.has(before)) || TIMES.has(w) || WHEN.has(w))) return false;
   if (STANDS.has(w)) return link !== 'which';
+  if (/ing$/.test(w) && /^(?:am|is|are|was|were|be|been)$/.test(before ?? '')) return false;
   if (/^(?:\d+|ones?|\d+th|first|last|best|worst|same|only)$/.test(w)) return w === 'ones' || BEFORE_NOUN.has(before) || LIKENESS.has(before) || /^(?:this|that)$/.test(before ?? '');
   if (namesNothing(w) || LIKENESS.has(w) || SAYS.has(w)) return false;
   if (TIMES.has(w) && LATER.has(before) && list[k - 2] !== 'the') return false;
   // "The work" and "a phone call" are things, "I work" and "not eat" are not.
   if ((isBase(w) || WITH_S.has(w)) && !BEFORE_NOUN.has(before) && !LIKENESS.has(before) && (before === undefined || isBase(before) || namesNothing(before))) return false;
   // After "the best" and "the only", it is "that".
-  return link !== 'which' || !near.slice(-3).some(x => /^(?:only|first|last|most|least|best|worst|every|all|any|\w{2,}est)$/.test(x));
+  return link !== 'which' || !near.slice(-3).some(x => /^(?:only|1th|last|most|least|best|worst|every|all|any|\w{2,}est)$/.test(x));
+}
+
+/** How many times somebody does something in these words: "looks like the sea" once, "he says is a lie" twice. A word that could be either counts. */
+function done(list) {
+  let times = 0, led = false, verb = false;
+  list.filter(w => !BETWEEN.has(w)).forEach((w, k, list) => {
+    const before = list[k - 1] ?? '';
+    if (led && PRONOUNS.has(w)) return;
+    if (led && (isBase(w) || isPast(w) || /ing$/.test(w))) { led = HELPERS.has(w); return; }
+    const does = !DETERMINERS.has(before) && !LIKENESS.has(before) && before !== 'to' && (HELPERS.has(w) || isPast(w, list[k + 1]) || WITH_S.has(w) || (isBase(w) && !verb && (k === 0 || before === 'please' || !CLOSED.has(before) || PRONOUNS.has(before) || ALONE.has(before) || OPENS.has(before))));
+    times += does; verb = does; led = does && HELPERS.has(w);
+  });
+  return times;
+}
+const OPENER = /^(?:that|who|whom|which)$/;
+/** Whether the sentence keeps a verb for itself when a clause opens at `link`: "the food that you made is cold" does, and "one day that you'll thank me" does not. */
+export function stands(before, after) {
+  if (done(before) > 0) return true;
+  return done(after) > 1 + after.filter((w, i) => OPENER.test(w) && (acts(after[i + 1] ?? '') || begins(after, i + 1))).length;
 }
 
 /** Whether another sentence begins in the middle of these words: "was not my fault the door was open". What a question word or "that" opens belongs to them. */

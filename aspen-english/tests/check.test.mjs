@@ -40,6 +40,52 @@ test('when the verb has one form for both, \'d can be "would" or "had"', () => {
   assert.equal(verdict('We had agreed on it', "We'd agreed on it."), 'right');
 });
 
+/** The course's sentence with a contraction, what else it can be in full, and what it never is. */
+const IN_FULL = [
+  ["She's been sick since Tuesday.", ['She has been sick since Tuesday.'], ['She is been sick since Tuesday.']],
+  ["He's had breakfast.", ['He has had breakfast.'], ['He is had breakfast.']],
+  ["He's lost his keys.", ['He has lost his keys.'], ['He is lost his keys.']],
+  ["He's lost.", ['He is lost.', 'He has lost.'], []],
+  ["He's opened three companies.", ['He has opened three companies.'], ['He is opened three companies.']],
+  ["She's become famous.", ['She has become famous.'], ['She is become famous.']],
+  ["It's rained all day.", ['It has rained all day.'], ['It is rained all day.']],
+  ["What's happened?", ['What has happened?'], ['What is happened?']],
+  ["He's gone home.", ['He has gone home.'], ['He is gone home.']],
+  ["The cake's gone, so we eat the candles.", ['The cake is gone, so we eat the candles.', 'The cake has gone, so we eat the candles.'], []],
+  ["He's finished the job.", ['He has finished the job.'], ['He is finished the job.']],
+  ["He's almost finished.", ['He is almost finished.', 'He has almost finished.'], []],
+  ["She's just left.", ['She has just left.'], ['She is just left.']],
+  ["What's left?", ['What is left?'], []],
+  ["The cable's come off a wheel.", ['The cable has come off a wheel.'], ['The cable is come off a wheel.']],
+  ["You're the best thing that's ever interrupted me.", ["You are the best thing that has ever interrupted me."], ['You are the best thing that is ever interrupted me.']],
+  ["He's told me.", ['He has told me.'], ['He is told me.']],
+  ["She's changed a lot.", ['She has changed a lot.'], ['She is changed a lot.']],
+  ["He's moved to Chicago.", ['He has moved to Chicago.'], ['He is moved to Chicago.']],
+  ["It's used a lot.", ['It is used a lot.'], ['It has used a lot.']],
+  ["He's used to driving on the left.", ['He is used to driving on the left.'], ['He has used to driving on the left.']],
+  ["He's used my pen.", ['He has used my pen.'], ['He is used my pen.']],
+  ["It's forbidden to feed the bears.", ['It is forbidden to feed the bears.'], ['It has forbidden to feed the bears.']],
+  ["It's made in Wisconsin.", ['It is made in Wisconsin.'], ['It has made in Wisconsin.']],
+  ["He's supposed to be here.", ['He is supposed to be here.'], ['He has supposed to be here.']],
+  ["It's said that he ate nine eggs.", ['It is said that he ate nine eggs.'], ['It has said that he ate nine eggs.']],
+  ["He's said to have eaten nine eggs.", ['He is said to have eaten nine eggs.'], ['He has said to have eaten nine eggs.']],
+  ["He's said that he's sorry.", ["He has said that he's sorry."], ["He is said that he's sorry."]],
+  ["She's known for being late.", ['She is known for being late.'], ['She has known for being late.']],
+  ["He's terrified.", ['He is terrified.'], ['He has terrified.']],
+  ["She's married a doctor.", ['She has married a doctor.'], ['She is married a doctor.']],
+  ["She's married to a doctor.", ['She is married to a doctor.'], ['She has married to a doctor.']],
+  ["He'd married a doctor.", ['He had married a doctor.'], ['He would married a doctor.']],
+  ["The cake she's made is good.", ['The cake she has made is good.'], []],
+];
+test('what a contraction stands for depends on what comes after it', () => {
+  const off = [];
+  for (const [short, right, wrong] of IN_FULL) {
+    for (const full of right) for (const [a, b] of [[full, short], [short, full]]) if (verdict(a, b) !== 'right') off.push(`${verdict(a, b)}: ${a}  (${b})`);
+    for (const full of wrong) if (verdict(full, short) !== 'wrong') off.push(`${verdict(full, short)}: ${full}  (${short})`);
+  }
+  assert.deepEqual(off, []);
+});
+
 test('a question with \'s can stand for "has" when a participle comes later', () => {
   assert.equal(verdict('What has he done?', "What's he done?"), 'right');
   assert.equal(verdict("Where's she gone?", 'Where has she gone?'), 'right');
