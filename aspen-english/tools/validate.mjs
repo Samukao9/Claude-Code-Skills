@@ -41,7 +41,7 @@ function* english(u) {
 
 export function* questionText(where, q) {
   if (q.k === 'gap') yield [where, q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('')];
-  else if (q.k === 'pick') { yield [where, q.stem]; for (const o of q.options) yield [where, o]; } else {
+  else if (q.k === 'pick') { yield [where, q.stem]; for (const [i, o] of q.options.entries()) yield [where, o, i > 0]; } else {
     if (q.stem && q.lang !== 'pt') yield [where, q.stem];
     for (const a of q.answers) yield [where, a];
   }
@@ -64,10 +64,12 @@ export function collectWords(u) {
 
 /** The punctuation of a keyboard, in the two languages. */
 export const markProblem = (s = '') => (FANCY.test(s) ? `use plain quotes and no dashes: "${s.slice(0, 50)}"` : '');
-/** What is wrong with an English text the learner will read, or ''. The course is in American English. */
-export function textProblem(s = '') {
+/** In American English the period and the comma go inside the quotation marks, and no sentence ends with two periods. */
+const stopProblem = (s = '') => (/"[.,](?!\.)/.test(s) ? `the period and the comma go inside the quotation marks: "${s.slice(0, 80)}"` : /(?<!\.)\.\.(?!\.)/.test(s) ? `two periods: "${s.slice(0, 80)}"` : '');
+/** What is wrong with an English text the learner will read, or ''. The course is in American English. `wrong` is for an option that is not the answer: it may have its periods in the wrong place. */
+export function textProblem(s = '', wrong = false) {
   const british = BRITISH.exec(s)?.[0];
-  return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : markProblem(s);
+  return british && BRITISH_ONLY(british) ? `British spelling "${british}"` : markProblem(s) || (wrong ? '' : stopProblem(s));
 }
 
 /** Words that an answer shares with the text right beside its gap: "have to be" before " be to drive". */
@@ -149,8 +151,9 @@ export function validateUnit(u, { sounds }) {
   }
   for (const [where, s] of answers(u)) if (s[0] === '~') bad(where, `"~" outside the braces, in "${s}"`);
   for (const [where, s] of requests(u)) if (CLOCK.test(s ?? '')) bad(where, `no clock on the learner: "${s.slice(0, 60)}"`);
-  for (const [where, s] of english(u)) {
-    const problem = textProblem(s);
+  if (stopProblem(u.usuk)) bad('usuk', stopProblem(u.usuk));
+  for (const [where, s, wrong] of english(u)) {
+    const problem = textProblem(s, wrong);
     if (problem) bad(where, problem);
     if (/[{}|]| =>| ::/.test(s ?? '')) bad(where, `stray mark in "${s.slice(0, 60)}"`);
   }

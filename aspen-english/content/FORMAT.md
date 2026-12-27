@@ -261,9 +261,10 @@ A Sondagem não tem arquivo próprio: ela sorteia uma frase de `~say`, uma pergu
 - Lacuna cuja resposta repete a palavra ao lado: `We {have to be} be there` ensina a escrever o verbo duas vezes.
 - `{lacuna}` e `__` na mesma pergunta, `{}` vazio ou célula vazia em `~form`.
 - Aspas curvas e travessões no inglês.
+- Ponto ou vírgula depois de fechar aspas em inglês, `He said "no".`, e dois pontos-finais seguidos, `at {9 p.m.}.`. O americano escreve `He said "no."`. A alternativa errada de uma escolha e o lado errado de `~watch` podem errar isso de propósito.
 - Som anunciado em `use:` que não está nas palavras nem na frase de `~sound`.
 - Um pedido com o relógio correndo, como `Give a two-minute speech` ou `You have ten minutes to...`. Nada no curso tem tempo marcado.
-- Asterisco sem par ou num campo que a página não desenha, como uma frase em inglês. Em `tongues.txt`, palavra repetida ou lista que não existe.
+- Asterisco sem par ou num campo que a página não desenha, como uma frase em inglês. Em `tongues.txt`, palavra repetida, lista que não existe, ou a falta de uma palavra que o curso diz nas duas línguas: `usa` virou inglês no dia em que uma resposta passou a aceitar `in the USA`.
 - Palavra sem pronúncia ou com duas sílabas tônicas principais. Decida em `pronunciation.txt`: `palavra | ARPABET`, ou `palavra | -` para o que não é inglês. Uma linha resolve a palavra e as formas regulares dela (`record, records | R EH1 K ER0 D | R IH0 K AO1 R D | verbo: gravar | substantivo: registro, recorde`): as formas tiram o final da primeira. Quem tem duas leituras diz quando se usa cada uma, e a nota começa pela classe (`verbo`, `substantivo`, `adjetivo`) quando é ela que decide: o cartão de vocabulário mostra a leitura da classe dele. `+ week|end` marca onde uma palavra composta se divide, para o sinal da sílaba forte cair no começo da segunda parte.
 - Par de `sounds.txt` que não ensina nada: as duas palavras soam iguais ou, em um som de tonicidade, têm a força na mesma sílaba.
 

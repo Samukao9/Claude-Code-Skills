@@ -76,7 +76,7 @@ export function validateHelpers({ door, words }, ids, bench) {
     const name = x === door ? 'the door' : x.key, bad = (where, why) => out.push(`helpers ${name}, ${where}: ${why}`);
     const marked = (where, s) => { if (!/\{[^}]+\}/.test(s)) bad(where, 'mark the form with {}'); };
     if (x.why) checkWhy(x, bad); else bad('why', 'missing');
-    for (const [where, s] of english(x)) { const problem = textProblem(s); if (problem) bad(where, problem); }
+    for (const [where, s, wrong] of english(x)) { const problem = textProblem(s, wrong); if (problem) bad(where, problem); }
     for (const r of (x.form ?? []).slice(1)) for (const c of r) { const problem = textProblem(c); if (problem) bad('form', problem); }
     (x.weak ?? []).forEach((w, i) => marked(`weak ${i + 1}`, w.ex));
     (x.pairs ?? []).forEach((p, i) => p.ex.forEach(s => marked(`pairs ${i + 1}`, s)));

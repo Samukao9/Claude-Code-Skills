@@ -82,6 +82,9 @@ test('the build stops at what would teach something wrong', () => {
     ['~weak\ndo you | djə | {Do you} ski? | as duas palavras viram uma\n', '~weak\ndo you | djə\n', /expected "words \| sound/],
   ]) assert.match(wrong(a, b), why, b);
   assert.match(wrong('? [Faça a pergunta] They live here. => Do they live here? || Falta alguém antes do sujeito.\n', '? They live here\n'), /unreadable question/);
+  // The option that is wrong on purpose may be wrong in its punctuation, and the right one may not.
+  assert.equal(wrong('Are | Do | Does ||', 'Are | Say "do". | Does ||'), '');
+  assert.match(wrong('Are | Do | Does ||', 'Say "do". | Do | Does ||'), /inside the quotation marks/);
 });
 
 test('every English word of the pages is read aloud, so every one needs a pronunciation', () => {

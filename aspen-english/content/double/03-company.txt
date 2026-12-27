@@ -195,7 +195,7 @@ Whitlock: So it's back to square one, and the cat's out of the oven.
 
 ~read Breaking the ice
 I was the only interpreter whom both sides hated equally, and so I got the job. Two generals, one lake, eleven years of war. They'd sat down at opposite ends of a very long table, and neither had said a word since breakfast. At last ours cleared his throat. "Well," he said, "somebody's got to break the ice." I should explain that in their language there's no such expression. I should explain, too, that I hadn't slept. "The general," I told the other one, "proposes to break the ice." He turned and looked out the window, at the lake. It was January. "Is he serious?" he asked me. "He'd like to know if you're serious," I said to ours. "Dead serious," said ours. So they put on their coats, and out they went with an ax, each waiting for the other to lose his nerve. We watched from the shore. They got smaller and smaller. After an hour we could see that one of them was cutting, and that the other was holding his hat for him. They came back with a fish. I translated the treaty the same night, forty pages, without one mistake, and I don't believe that anybody's ever read it. They still talk about the fish.
-? Which expression did the interpreter translate word for word? => Break the ice. | To break the ice. | Somebody's got to break the ice. | "Break the ice." | Breaking the ice. | {The interpreter|He|She} translated {"break the ice"|"to break the ice"|"somebody's got to break the ice"}. | "{Somebody has|Somebody's got|Someone has|Someone's got} to break the ice." | It was "break the ice".
+? Which expression did the interpreter translate word for word? => Break the ice. | To break the ice. | Somebody's got to break the ice. | "Break the ice." | Breaking the ice. | {The interpreter|He|She} translated "{break the ice|to break the ice|somebody's got to break the ice}." | "{Somebody has|Somebody's got|Someone has|Someone's got} to break the ice." | It was "break the ice."
 ? What ended the war, according to the interpreter? :: an hour on the lake | the forty pages | a good breakfast
 ? "Somebody's got to {break} the ice."
 
@@ -253,11 +253,11 @@ People often say one thing and mean another, and the facts tell you which. || Mu
 ? He's three hours late, and she says, "How nice of you to come." She means that __ :: he's late | it was kind of him | she's pleased || Olhe os fatos. || She means that he's late.
 A question can be an order, a request or a door closing. || Uma pergunta pode ser uma ordem ou um pedido.
 ? "Is that your coat on the floor?" It's __ :: an order | a compliment | a real question || Quer dizer: pegue o casaco. || It's an order.
-Softeners announce a blow: "With all due respect", "No offense, but", "I'm sure you meant well." || Fórmulas gentis que anunciam o golpe.
+Softeners announce a blow: "With all due respect," "No offense, but," "I'm sure you meant well." || Fórmulas gentis que anunciam o golpe.
 ? With all due {respect}, that's my foot. (r...) || Com todo o respeito. || With all due respect.
 A backhanded compliment has teeth on the back. || Elogio que morde: elogia e insulta ao mesmo tempo.
 ? Which compliment bites? __ :: You look great for your age. | You look great. | You look great in green. || Procure o "para". || You look great for your age.
-Understatement makes big things small: "We have a bit of a problem", said on a sinking ship. || Atenuar de propósito: "um probleminha", num navio que afunda.
+Understatement makes big things small: "We have a bit of a problem," said on a sinking ship. || Atenuar de propósito: "um probleminha", num navio que afunda.
 ? "It wasn't his best idea" means that it was __ :: a terrible idea | his second-best idea | a good idea || Atenuação. || a terrible idea.
 To answer, you can take the words at face value, or put the knife on the table: "What do you mean by that?" || Para responder: leve ao pé da letra, com um sorriso, ou pergunte: What do you mean by that?
 ? What do you {mean} by that? (mean) || O que você quer dizer com isso? || What do you mean by that?
@@ -276,7 +276,7 @@ It was a joke of bad taste. => It was a joke in bad taste. | It was a tasteless 
 They laughed of me. => They laughed at me. | They made fun of me. :: Rir de = laugh at.
 
 ~usuk
-When an Englishman says "with the greatest respect", he has none left. In the American South, the same knife is called "Bless your heart."
+When an Englishman says "with the greatest respect," he has none left. In the American South, the same knife is called "Bless your heart."
 
 ~say
 {How kind of you|How nice of you|~How sweet of you|~How thoughtful of you} to finish my dessert. I was getting worried about it. | Que gentileza a sua terminar a minha sobremesa. Eu já estava preocupado com ela. == {How kind|How nice} of you to finish my dessert. I was {already worried|already getting worried|starting to worry|beginning to worry} about it.
@@ -376,7 +376,7 @@ Many phrasal verbs have a noun, and it's one word: break down, a breakdown; lay 
 ? The furnace has had a {breakdown}. (break down) || Uma palavra só. || a breakdown.
 ? Which one is written correctly? __ :: Please back up your files. | Please backup your files. | Please back-up your files. || Verbo: duas palavras. || Please back up your files.
 The stress moves, too. In the verb, the second half is loud: he walked OUT. In the noun, it's the first: a WALKout. || No verbo, a força cai na segunda parte; no substantivo, na primeira.
-? In "They had a breakup", the loud half is __ :: break | up | neither || Substantivo: primeira parte. || BREAKup.
+? In "They had a breakup," the loud half is __ :: break | up | neither || Substantivo: primeira parte. || BREAKup.
 In some nouns, the small word goes first: an outbreak, an outcome, upkeep, input. || Às vezes a partícula vem na frente: outbreak, outcome, upkeep.
 ? There's been an __ of yawning in the third row. :: outbreak | breakout | break || Surto = outbreak. || an outbreak of yawning.
 They can be adjectives: a worn-out coat, a run-down hotel, a made-up name. || Também viram adjetivos, com hífen antes do substantivo.
@@ -608,7 +608,7 @@ Esse julgamento se chama conotação, e some na tradução, porque "magro" serve
 = skinny, stingy, nosy | quero criticar, ou brincar com alguém próximo | A mesma qualidade, vista por quem se irrita. | My neighbors are {nosy}. | Meus vizinhos são bisbilhoteiros. | Don't be {stingy}!
 = shrewd, cunning, wise | escolho o tipo de inteligência | Shrewd nos negócios, cunning num plano, wise com os anos. | She's a {shrewd} buyer. | Ela tem tino para comprar. | A fox is {cunning}.
 = house, home; childish, childlike | duas palavras comuns têm temperaturas diferentes | House é o prédio, e home é onde alguém espera. | Let's go {home}. | Vamos para casa. | He has a {childlike} smile.
-? Como descubro o que uma palavra insinua? || Veja com quem ela anda. Notorious anda com criminal e com case. Famous anda com actor e com recipe.
+? Como descubro o que uma palavra insinua? || Veja com quem ela anda. Notorious anda com *criminal* e com case. Famous anda com actor e com recipe.
 ? Por que sympathetic não é "simpático"? || Sympathetic é quem sente com você quando algo dói. Para "simpático", friendly ou nice.
 ? Childish ou childlike? || As duas lembram uma criança. Childish reclama da birra, e childlike admira a pureza.
 ? Posso usar as palavras duras? || Pode, sabendo que são duras. Stingy, dito rindo a um amigo, é brincadeira. Numa reunião, vira acusação.

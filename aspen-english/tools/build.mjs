@@ -10,7 +10,7 @@ import { parseVerbs, parsePlaces, parseTenses, parseTopics, parseLists, parseShe
 import { parseHelpers, validateHelpers, helperWords, helperRows } from './helpers.mjs';
 import { pageRows, topicRows, listRows } from '../app/js/core/pages.js';
 import { parseFree, freeWords } from './free.mjs';
-import { parseTongues, marker, setApart } from './tongue.mjs';
+import { parseTongues, marker, setApart, dictionaryOf } from './tongue.mjs';
 import { HELPERS } from '../app/js/core/helpers.js';
 import { bare, unclued } from '../app/js/core/markup.js';
 
@@ -100,17 +100,19 @@ errors.push(...owned.errors);
 if (owned.loose.length) errors.push(`${owned.loose.length} sections of the books taught in no activity: ${owned.loose.join(', ')}`);
 if (noWhy.length) errors.push(`${noWhy.length} units without ~why: ${noWhy.join(' ')}`);
 
-// The English inside the explanations in Portuguese. A word is English when the course says it in English, or when only the English dictionary has it
-// and no translation of the course uses it.
+// The English inside the explanations in Portuguese.
 const { errors: e6, ...tongues } = parseTongues(read('tongues.txt'));
 errors.push(...e6);
 const portuguese = new Set([...units.flatMap(u => [...u.say.map(s => s.pt), ...(u.why?.uses ?? []).map(x => x.pt), ...u.words.map(w => w.pt)]), ...lists.flatMap(l => itemsOf(l).map(x => x.tr))].flatMap(s => s?.toLowerCase().match(/\p{L}+(?:-\p{L}+)*/gu) ?? []));
-const isEnglish = w => !!pron[w] || (w in dictionary && !portuguese.has(w));
+const { isEnglish, undecided } = dictionaryOf({ course: w => !!pron[w], english: w => w in dictionary, portuguese });
 const told = setApart(marker({ isEnglish, ...tongues }));
 // A mark written by hand is only for a text that the pages draw with it.
 const plainly = setApart(s => s.replace(/\*([^*]+)\*/g, '$1'));
 const everything = f => ({ units: units.map(f.unit), segments: segments.map(f.segment), verbs: verbs.map(f.family), places: places.map(f.place), tenses: Object.fromEntries(Object.entries(tenses).map(([k, t]) => [k, f.tense(t)])), topics: topics.map(f.topic), lists: lists.map(f.list), sounds: Object.fromEntries(Object.entries(sounds).map(([k, s]) => [k, f.sound(s)])), door: helpers.door && f.helper(helpers.door), helpers: helpers.words.map(f.helper) });
 for (const stray of JSON.stringify([everything(plainly), free]).match(/"[^"]*\*[^"]*"/g) ?? []) errors.push(`an asterisk where the page does not draw it, or without its pair: ${stray.slice(0, 120)}`);
+/** What the pages show, with the English marked. */
+const set = everything(told);
+if (undecided.size) errors.push(`words that the course says in English and in Portuguese, and that tongues.txt has in no list: ${[...undecided].join(' ')}`);
 
 if (process.argv.includes('--warnings')) for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
@@ -119,8 +121,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-/** What the pages show, with the English marked. */
-const set = everything(told);
 const rows = list => `[\n${list.map(x => JSON.stringify(x)).join(',\n')}\n]\n`;
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'units'), { recursive: true });

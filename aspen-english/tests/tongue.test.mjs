@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { marker, parseTongues, setApart } from '../tools/tongue.mjs';
+import { marker, parseTongues, setApart, dictionaryOf } from '../tools/tongue.mjs';
 import { tonguesIn, unmarked, capital } from '../app/js/core/markup.js';
+import { VOWELS, GLIDES, CONSONANTS } from '../app/js/core/ipa.js';
 
 // A small dictionary: what the build takes from CMUdict and from the course.
-const EN = new Set(`be you are am is i he she they we it not don't doesn't would will should can could must had have has been do does did the an of in on at to for from with by like look wait want help tell said told give call friend mine tired trip children tag name dog book car chance happy money friends one since until after before this that these those who what why when where how tall if as so some any many much few little lot said to soon long well good same such like maya dev lake time late case live tv hospital plural singular normal formal decide use no me come a and or but shoe store ten-dollar bill three hour meeting problem has arisen know where her him them us my mr stop here window something reason point fight bench chair park plan hope promise resume data shows perfect present past simple continuous tom go went gone aren't isn't i'm it's he'll getting doing sleeping waiting ing pay thank care speak english general real sorry looking because picture work way dishes yoga every other day prefer music coffee tastes warm nobody none whom bus fewer better besides also there buy being pick up ex anime se 3rd day mrs title s z x`.split(/\s+/));
+const EN = new Set(`dj be you are am is i he she they we it not don't doesn't would will should can could must had have has been do does did the an of in on at to for from with by like look wait want help tell said told give call friend mine tired trip children tag name dog book car chance happy money friends one since until after before this that these those who what why when where how tall if as so some any many much few little lot said to soon long well good same such like maya dev lake time late case live tv hospital plural singular normal formal decide use no me come a and or but shoe store ten-dollar bill three hour meeting problem has arisen know where her him them us my mr stop here window something reason point fight bench chair park plan hope promise resume data shows perfect present past simple continuous tom go went gone aren't isn't i'm it's he'll getting doing sleeping waiting ing pay thank care speak english general real sorry looking because picture work way dishes yoga every other day prefer music coffee tastes warm nobody none whom bus fewer better besides also there buy being pick up ex anime se 3rd day mrs title s z x`.split(/\s+/));
 const { errors, ...words } = parseTongues(fs.readFileSync(new URL('../content/tongues.txt', import.meta.url), 'utf8'));
 const mark = marker({ isEnglish: w => EN.has(w), ...words });
 const same = (...lines) => { for (const s of lines) assert.equal(mark(s.replace(/\*/g, '')), s); };
@@ -22,6 +23,19 @@ test('English words, sentences and endings are set apart, with their own punctua
     '*You\'re* = *you are*.',
     '*I\'m tired.*',
   );
+});
+
+test('a verb of Portuguese stays Portuguese after the course says "in the USA"', () => {
+  const mark = marker({ isEnglish: w => EN.has(w) || w === 'usa', ...words });
+  for (const s of ['O português usa "tem", e o inglês usa *do* e *did*.', 'Quando a pergunta com *who* não usa *do*?', 'Com *be* não se usa *do*.']) assert.equal(mark(s.replace(/\*/g, '')), s);
+});
+
+test('a word that the course says in the two languages has to be in a list', () => {
+  const { isEnglish, undecided } = dictionaryOf({ course: w => ['usa', 'home'].includes(w), english: w => ['usa', 'home', 'sale', 'owl'].includes(w), portuguese: new Set(['usa', 'sale']) });
+  assert.deepEqual(['home', 'owl', 'sale', 'casa'].map(isEnglish), [true, true, false, false]);
+  assert.deepEqual([...undecided], []);
+  assert.equal(isEnglish('usa'), true);
+  assert.deepEqual([...undecided], ['usa']);
 });
 
 test('a word of both languages is English beside English, unless the grammar of Portuguese says otherwise', () => {
@@ -114,7 +128,13 @@ test('a stretch that the file names stays Portuguese, and one word alone counts 
   same('home; *home* é a casa', 'fazer home call; *a home call* é outra coisa', 'eu, me, mim', '*call me* e *me*', 'em um time bom', 'um *timer*', 'timer');
 });
 
+test('the notes of the sounds set their English apart', () => {
+  const mark = marker({ isEnglish: w => EN.has(w) || ['pen', 'ben', 'hot', 'tree', 'team', 'deep'].includes(w), ...words });
+  for (const x of [...VOWELS, ...GLIDES, ...CONSONANTS.flatMap(c => c.items)]) assert.equal(x.at(-1), mark(x.at(-1)));
+});
+
 test('what the writer marked stays as it is, and the rest is still found', () => {
+  assert.equal(mark('O particípio perdeu o *e* do -en, e o n colou no r.'), 'O particípio perdeu o *e* do *-en*, e o *n* colou no *r*.');
   assert.equal(mark('A forma *some* cai depois de do, e the fica.'), 'A forma *some* cai depois de *do*, e *the* fica.');
   assert.equal(mark(''), '');
   assert.equal(mark(undefined), undefined);
@@ -152,11 +172,13 @@ test('letters, sounds and pieces of words are set apart like the words, unless q
     '*ɪ* é curto, *i* é longo. Virou */ɛ/*, e *to* = *tə*. Uma sílaba extra *ɪz*.',
     'O *in-* que não nega. O *-rr-* no passado.',
     '*pick‿it‿up* vira "pi-ki-tup".',
+    '*DD* no meio. O *D* e o *Y* se juntam num "dj". *SC* com som de *S*, e *CI* com som de *SH*.',
   );
 });
 
 test('hours, abbreviations and the question at the end of a sentence', () => {
   same(
+    'A lista fica completa. *I.e.* é "isto é", e *e.g.* é "por exemplo".',
     'Às 10h: aberto. A 1ª e o 2º. Mas *the 3rd day*.',
     'O relógio tem doze horas, e *a.m.* ou *p.m.* completa: *12 a.m.* confunde.',
     'Funciona como título, igual a *Mr.* ou *Mrs.* antes do nome.',

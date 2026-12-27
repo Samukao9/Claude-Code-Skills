@@ -1,5 +1,5 @@
 // Reads what the guide has besides the units: irregular verbs by family, prepositions of place, what each tense is for, and the lists.
-import { bare, gapsIn } from '../app/js/core/markup.js';
+import { bare, gapsIn, unclued } from '../app/js/core/markup.js';
 import { parseDrawing } from './parse.mjs';
 import { textProblem, markProblem, questionProblems } from './validate.mjs';
 
@@ -135,7 +135,7 @@ export function parseLists(text, file, ids) {
     if (seen.has(name)) fail(`"${name}" is here twice`);
     seen.add(name);
     // What is taught is American. Another accepted answer may be British.
-    for (const s of [en, ex]) { const problem = textProblem(s && bare(s)) || markProblem(s); if (problem) fail(problem); }
+    for (const s of [en, ex, ex && unclued(ex)]) { const problem = textProblem(s && bare(s)) || markProblem(s); if (problem) { fail(problem); break; } }
     if (ex) questionProblems({ k: 'gap', stem: gapsIn(ex) }).forEach(fail);
     if (not) {
       const right = bare(ex), letters = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');

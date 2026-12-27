@@ -168,7 +168,7 @@ const BUILD = {
       out.push(...group.map(meet), ...group.map(w => ({ ...wordRecall(u, w, id(`recall:${w.w}`)), say: bare(w.ex) })));
     }
     const [a, b, c] = shuffle(u.words, u.id);
-    out.push(open(id('use'), `Use "${a.w}", "${b.w}" and "${c.w}" in sentences about something that really happened to you.`, { label: 'Use as palavras do seu jeito', checks: ['cada palavra aparece com o sentido certo', 'as frases são suas, não as do exemplo'] }));
+    out.push(open(id('use'), `Use "${a.w}," "${b.w}," and "${c.w}" in sentences about something that really happened to you.`, { label: 'Use as palavras do seu jeito', checks: ['cada palavra aparece com o sentido certo', 'as frases são suas, não as do exemplo'] }));
     return out;
   },
   book(u, id, env) {

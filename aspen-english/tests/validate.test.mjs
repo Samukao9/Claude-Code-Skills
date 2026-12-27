@@ -46,6 +46,26 @@ test('repeated options, British spelling, unknown sounds and stray marks are rep
   assert.match(problems(u => { u.test.qs[0] = { k: 'gap', stem: ['My phone __ old, but the photos ', ['are'], ' good.'] }; }), /stray blank/);
 });
 
+test('American English puts the period and the comma inside the quotation marks', () => {
+  const said = s => problems(u => { u.scene = s; });
+  assert.match(said('The sign says "Room".'), /scene: the period and the comma go inside the quotation marks/);
+  assert.match(said('The sign says "Room", and nothing else.'), /inside the quotation marks/);
+  assert.equal(said('The sign says "Room," and nothing else. She read "Room."'), '');
+  assert.equal(said('Is it "Room"? It is "Room"; it was "Boom": look.'), '');
+  assert.match(problems(u => { u.usuk = 'The British say "at the weekend".'; }), /usuk: .*inside the quotation marks/);
+  // A wrong option can be wrong in exactly that.
+  const pick = options => problems(u => { u.test.qs[0] = { k: 'pick', stem: 'Which one is written the American way? __', options }; });
+  assert.equal(pick(['She said, "Come in."', 'She said "come in".']), '');
+  assert.match(pick(['She said "come in".', 'She said, "Come in."']), /inside the quotation marks/);
+});
+
+test('one period ends a sentence, after a short form too', () => {
+  const gap = stem => problems(u => { u.test.qs[0] = { k: 'gap', stem }; });
+  assert.match(gap(['The snowplow comes at four ', ['a.m.'], '.']), /two periods: "The snowplow comes at four a\.m\.\."/);
+  assert.equal(gap(['The snowplow comes at four ', ['a.m.'], ' every day. Wait...']), '');
+  assert.match(problems(u => { u.say[0].alt = ['The bus {leaves|is leaving} at four {in the morning|a.m.}.']; }), /say 1: two periods/);
+});
+
 test('a choice with two blanks needs two parts in each option', () => {
   const two = options => problems(u => { u.test.qs[0] = { k: 'pick', stem: 'I need __ information and __ map.', options }; });
   assert.match(two(['some, a', 'some']), /"some" does not fill the 2 blanks/);

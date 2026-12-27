@@ -28,6 +28,10 @@ test('the words out of order come with the Portuguese: the same words can say tw
   for (const a of inReview) assert.equal(a.ctx.pt, u1.say[+a.mem.split(':s')[1]].pt);
 });
 
+test('the three words to use come the American way, with the comma inside the quotation marks', () => {
+  assert.match(buildStep(u1, 'vocab', env).at(-1).prompt, /^Use "[^"]+," "[^"]+," and "[^"]+" in sentences /);
+});
+
 test('activity ids are unique and do not change between visits', () => {
   const ids = all(u1).flatMap(([, l]) => l.map(a => a.id));
   assert.equal(new Set(ids).size, ids.length);

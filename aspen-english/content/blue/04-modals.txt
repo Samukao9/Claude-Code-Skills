@@ -11,7 +11,7 @@ Can = ability or possibility now. Where can has no form, use be able to: "I have
 ? I haven't __ sleep well lately. :: been able to | could | can || Depois de haven't. || been able to.
 Could = general ability in the past: "She could read at four." || Sabia, conseguia (em geral): could.
 ? My grandfather {could|~was able to|~used to} speak five languages. (general ability in the past) || Capacidade geral. || could speak.
-One occasion, with success: "was able to" or "managed to", not could. "The fire spread, but everybody was able to escape." || Conseguiu naquela vez: was able to, managed to. Could soa errado aqui.
+One occasion, with success: "was able to" or "managed to," not could. "The fire spread, but everybody was able to escape." || Conseguiu naquela vez: was able to, managed to. Could soa errado aqui.
 ? The door was locked, but we __ get in through a window. :: were able to | could | can || Uma situação, com sucesso. || were able to get in.
 But couldn't works for everything: "I looked everywhere, but I couldn't find it." || Negativa: couldn't serve sempre.
 ? He {couldn't|could not|~wasn't able to} open the jar, so he broke it. (not able) || Negativa. || couldn't open.
@@ -51,7 +51,7 @@ line up | phrasal verb | to stand in a line | fazer fila | People {lined up} at 
 
 ~talk One pen
 Lucia: How many have we sold?
-Dev: The website can't tell me. It says "minus four".
+Dev: The website can't tell me. It says "minus four."
 Lucia: Weren't you able to test it?
 Dev: I tested it with two people. There are forty.
 Grace: I managed to find another pen!
@@ -151,7 +151,7 @@ We can go to the beach, if you want. Or we can to stay here. => We could go to t
 I could have went with you. => I could have gone with you. | I could've gone with you. :: Particípio: gone.
 
 ~usuk
-In American speech "could have" becomes "coulda" or "could've". Many natives write "could of". It's always wrong.
+In American speech "could have" becomes "coulda" or "could've." Many natives write "could of." It's always wrong.
 
 ~say
 We {could} order a pizza and {pretend} we cooked it. | Podíamos pedir uma pizza e fingir que cozinhamos. == We could order a pizza and pretend that we {cooked|made} it. == We could order a pizza and pretend we made it. == We could order a pizza and pretend {we|that we} cooked.
@@ -249,7 +249,7 @@ Com have e particípio, a porta fica para trás, fechada. You could have called 
 refs: int 27
 pt: deve ser, não pode ser (dedução)
 goal: Deduce from evidence with must and can't, in the present and in the past.
-scene: Someone has bought two hundred shares in cash. The name on the form is "A Friend".
+scene: Someone has bought two hundred shares in cash. The name on the form is "A Friend."
 
 ~teach
 Must = I'm sure, because the evidence says so. "You've been driving all day. You must be tired." || Deve estar (tenho quase certeza): must + verbo.
@@ -448,7 +448,7 @@ goal: Discuss what it might be, what may have happened and what you might not kn
 twist: The noise answers.
 > It might be the pipes. Or it may be a very large cat.
 > Did you lock the door? You might have forgotten.
-> Shh. It just said my name. Or it might have said "cheese".
+> Shh. It just said my name. Or it might have said "cheese."
 
 ~write
 Write five theories about someone who left without saying goodbye.
@@ -489,7 +489,7 @@ Might é, na origem, o passado de may. Como could e would, ele recua um passo da
 refs: int 29
 pt: pode ser que (futuro); já que é assim
 goal: Talk about possible plans and events, and use might as well when there's no better choice.
-scene: The race is tomorrow. The forecast says "maybe". Maya has to decide by six.
+scene: The race is tomorrow. The forecast says "maybe." Maya has to decide by six.
 
 ~teach
 May/might for possible actions in the future: "I might go to Lima in May." || Talvez eu vá: I might go. Diferente de I'm going.
@@ -565,7 +565,7 @@ you: a person who never commits to a plan
 they: a friend who needs a clear answer by six
 goal: Talk about what you might do and why it's difficult to decide, until you both settle for might as well.
 twist: Your friend is asking because of a surprise.
-> Are you coming on Saturday, yes or no? Not "maybe".
+> Are you coming on Saturday, yes or no? Not "maybe."
 > And if it rains? And if your cousin comes? What might you do then?
 > Fine. I might as well tell you. It's your birthday party.
 
@@ -635,7 +635,7 @@ Yesterday I must work late. => Yesterday I had to work late. :: Passado: had to.
 Have you to go now? => Do you have to go now? :: Do you have to.
 
 ~usuk
-"I've got to" (gotta) is very American: "I gotta go." "You needn't" is British; Americans say "You don't have to".
+"I've got to" (gotta) is very American: "I gotta go." "You needn't" is British; Americans say "You don't have to."
 
 ~say
 {Do} I {have to|~need to} answer that? | Tenho que responder a isso?
@@ -647,7 +647,7 @@ Banks {have to|~must|~need to} keep part of the money, and in 2008 many {had to}
 
 ~words
 contract | noun | a legal agreement on paper | contrato | You have to sign the {contract}. | noun: CON-tract; verb: con-TRACT (contrair)
-clause | noun | one part of a contract | cláusula | Read {clause} nine. | CLAWZ; non-compete clause
+clause | noun | one part of a contract | cláusula | Read {clause} nine. | *CLAWZ*; non-compete clause
 allow | verb | to let someone do something | permitir | Dogs aren't {allowed}. | be allowed to = ter permissão
 required | adjective | necessary by rule | obrigatório | A helmet is {required}. | require (verb); requirement
 logo | noun | a symbol of a company | logotipo | We must not cover the {logo}. | LOH-go
@@ -659,7 +659,7 @@ Eleanor: I've worn my mother's hat since 1946.
 Dev: You have to wear theirs, Miss Pratt.
 Eleanor: I don't have to do anything. I'm eighty-six.
 Grace: Do we have to use skis? It doesn't say so.
-Dev: It says "equipment".
+Dev: It says "equipment."
 Rafael: A door is equipment!
 Dev: Clause nine: "Spectators must not eat food from other companies."
 Mrs. Novak: They want people to throw away my soup?
@@ -737,7 +737,7 @@ scene: The race is over. It was a beautiful disaster, and everyone has an opinio
 ~teach
 Should = in my opinion it's a good idea. It's weaker than must and have to. || Deveria: conselho, opinião. Não é ordem.
 ? You look tired. You __ to bed. :: should go | should to go | should going || Should + verbo puro. || You should go to bed.
-"I think", "I don't think", "Do you think" often come first: "I don't think you should go." || Eu acho que você não deveria ir: I don't think you should go.
+"I think," "I don't think," "Do you think" often come first: "I don't think you should go." || Eu acho que você não deveria ir: I don't think you should go.
 ? {Do you think} I should tell her? (ask for an opinion) || Pergunta natural. || Do you think I should...?
 Should also = I expect it: "She should be here by now." "The key shouldn't be on the floor." || Já devia estar aqui; isto não está certo: should.
 ? It's nine. The bus {should be|ought to be} here by now. (be) || Expectativa. || should be here by now.
@@ -863,7 +863,7 @@ Negative: not + base form: "I suggest you not tell him." With be: "She insisted 
 ? It's essential that everyone {be} on time. (be) || Be puro. || that everyone be on time.
 Also after it's essential, important, necessary, vital that. || Também depois de é essencial que, é importante que.
 ? [Diga em inglês] Eu sugiro que você ligue para ela. => I suggest you call her. | I suggest that you call her. | I suggest calling her. || Suggest nunca leva to nem pessoa direto. || I suggest you call her.
-Suggest never takes "to" or a person right after it: not "He suggested me to go". || Nunca "suggested me to".
+Suggest never takes "to" or a person right after it: not "He suggested me to go." || Nunca "suggested me to".
 ? [Corrija] She suggested me to sell the car. => She suggested {that I sell|I sell|selling|that I should sell|I should sell} the car. || Suggest that I... || She suggested I sell the car.
 
 ~form
@@ -1001,7 +1001,7 @@ You'd not better go there. => You'd better not go there. :: Better not.
 It's time you tell him the truth. => It's time you told him the truth. | It's time to tell him the truth. :: It's time + passado.
 
 ~usuk
-Americans drop the "had" in speech: "You better run!" Write "You'd better". "It's about time!" = finally!
+Americans drop the "had" in speech: "You better run!" Write "You'd better." "It's about time!" = finally!
 
 ~say
 You{'d better} have a good explanation. | É bom você ter uma boa explicação.
@@ -1244,7 +1244,7 @@ May you open the door? => Could you open the door? | Can you open the door? | Wo
 I want a coffee. (to a waiter) => Can I have a coffee, please? | Could I get a coffee, please? | I'd like a coffee, please. | Could I have a coffee, please? | Can I get a coffee, please? :: I want soa rude.
 
 ~usuk
-"Can I get...?" is the American classic at a counter. "Shall I...?" is British. "Shall we?" survives in the US as a polite "let's go".
+"Can I get...?" is the American classic at a counter. "Shall I...?" is British. "Shall we?" survives in the US as a polite "let's go."
 
 ~say
 {Could you|~Can you|~Would you} speak up a little? | Você poderia falar um pouco mais alto? == {Could|Can|Would} you speak {a little louder|a bit louder|up a bit|louder|a little more loudly}?

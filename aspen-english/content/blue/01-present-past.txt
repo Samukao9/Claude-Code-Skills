@@ -60,7 +60,7 @@ Maya: He's stopping. He's looking at the sign. He's taking a picture of it.
 Rafael: Something is changing here, and I'm not liking it.
 Maya: "I don't like it." Welcome back, Rafael.
 ? What is the man doing before he looks at the sign? :: measuring, writing and counting | buying a ticket | talking to Tyler
-? What does Maya correct at the end? => He said "I'm not liking it." | "I'm not liking it". | Rafael said "I'm not liking it." | I'm not liking it. | {Maya|She} corrects {"I'm not liking it"|Rafael's sentence|his sentence|his English}.
+? What does Maya correct at the end? => He said "I'm not liking it." | "I'm not liking it." | Rafael said "I'm not liking it." | {Maya|She} corrects {Rafael's sentence|his sentence|his English}. | {Maya|She} corrects "I'm not liking it."
 ? Why does everybody pretend to work? :: They're afraid of the stranger. | They're bored. | It's cold.
 
 ~read The street is learning my name
@@ -130,7 +130,7 @@ Use the simple present for things that are true in general or happen again and a
 ? Nurses __ care of patients. :: take | are taking | takes || Definição, verdade geral. || Nurses take care...
 He, she, it: -s. Questions and negatives: do/does. "What does it mean?" "It doesn't matter." || O -s passa para o does: does it mean, nunca does it means.
 ? What {does} this word {mean}? (mean) || Does + verbo puro. || What does this word mean?
-"How often" and "twice a year", "every three days": "How often do you go home?" "Twice a year." || Com que frequência: how often. Duas vezes por ano: twice a year.
+"How often" and "twice a year," "every three days": "How often do you go home?" "Twice a year." || Com que frequência: how often. Duas vezes por ano: twice a year.
 ? [Diga em inglês] Com que frequência você vai ao dentista? => How often do you go to the dentist? || How often + do you. || How often do you go...?
 Some verbs do the action when you say them: "I promise." "I apologize." "I suggest..." "I agree." || Ao dizer "prometo", você já prometeu. Nunca "I'm promising".
 ? It was my fault. I __. :: apologize | am apologizing | apologizes || Dizer é fazer. || I apologize.
@@ -148,7 +148,7 @@ The bank don't open on Sundays. => The bank doesn't open on Sundays. :: Bank = i
 What does he does for a living? => What does he do for a living? :: Depois de does, verbo puro.
 
 ~usuk
-For work, Americans ask "What do you do?" It means "What's your job?", not "What are you doing?" Same in the UK.
+For work, Americans ask "What do you do?" It means "What's your job?" and not "What are you doing?" Same in the UK.
 
 ~say
 What {do you do} when you can't sleep? | O que você faz quando não consegue dormir?
@@ -222,7 +222,7 @@ open: Explain the secret system behind something ordinary: how a line at the ban
 ~covers
 int 2A | o presente simples não diz o que se faz agora | t1 q1
 int 2B | verdades gerais e o que se repete; work e works | t1 t2 form w1 w2
-int 2C | do e does; do como verbo principal | t2 x1 x2 x3 q3
+int 2C | do e does; *do* como verbo principal | t2 x1 x2 x3 q3
 int 2D | how often, twice a week | t3 form w3
 int 2E | I promise, I suggest, I apologize | t4 form w4 q2
 
@@ -369,7 +369,7 @@ State verbs don't usually take -ing: like, want, need, know, believe, understand
 ? What __ about my idea? (your opinion) :: do you think | are you thinking | do you thinking || Opinião. || What do you think about...?
 "Have" = possess: no -ing. In phrases it can: "We're having dinner / a great time." || Ter: I have. Jantar, se divertir: I'm having.
 ? We {are having|'re having} a great time, but we {don't have} any money left. (have, not / have) || Expressão com -ing; posse sem. || are having... don't have.
-See, hear, smell, taste: no -ing, often with "can". "I can smell gas." But "I'm seeing the dentist at two." || Sentidos: can + verbo. I'm seeing = vou encontrar.
+See, hear, smell, taste: no -ing, often with "can." "I can smell gas." But "I'm seeing the dentist at two." || Sentidos: can + verbo. I'm seeing = vou encontrar.
 ? [Diga em inglês] Estou sentindo cheiro de fumaça. => I can smell smoke. | I smell smoke. || Sentidos: can smell. || I can smell smoke.
 "You're being selfish" = behaving like that now. "He's selfish" = always. || "Está sendo" (agora) e "é" (sempre).
 ? He's a nice man, really. I don't know why he __ so rude today. :: 's being | is been | does be || Comportamento de hoje. || he's being so rude.
@@ -494,7 +494,7 @@ Regular: -ed. Watch the spelling: stop, stopped; try, tried. Irregular verbs mus
 ? [Escreva a forma no passado] prefer => preferred || Tônica no fim: dobra o R. || preferred.
 Questions and negatives: did/didn't + base verb. "Did you see it?" "I didn't understand." || Did já leva o passado: did you went está errado.
 ? How much {did} it {cost}? (cost) || Did + verbo puro. || How much did it cost?
-Was/were don't use did: "Were you at home?" "The weather wasn't good." But the verb do does: "What did you do?" || Be não usa did. Mas o verbo do usa: What did you do?
+Was/were don't use did: "Were you at home?" "The weather wasn't good." But the verb do does: "What did you do?" || Be não usa did. Mas o verbo *do* usa: What did you do?
 ? Why {weren't you|were you not} at the meeting? (you / not / be) || Be: sem did. || Why weren't you...?
 Tell a story by lining up past actions: "He opened the door, looked inside and ran." || Ações em sequência: todas no simple past.
 ? [Diga em inglês] Ela pegou o casaco, apagou a luz e foi embora. => She {took|grabbed|got|picked up} her {coat|jacket}, {turned off the light|turned the light off|turned off the lights|turned the lights off} and {left|went away}. || Três ações em fila. || took, turned off, left.
@@ -511,7 +511,7 @@ I was agree with him. => I agreed with him. :: Agree é verbo comum.
 What did you yesterday? => What did you do yesterday? :: Falta o verbo do.
 
 ~usuk
-"He dove in", "it snuck out": Americans often say "dove" for "dived" and "snuck" for "sneaked". Both forms are correct in the US.
+"He dove in," "it snuck out": Americans often say "dove" for "dived" and "snuck" for "sneaked." Both forms are correct in the US.
 
 ~say
 Who {told} you that? | Quem te contou isso? == Who told you about {that|this}? == Who told you?
@@ -586,7 +586,7 @@ open: Tell the story of how something began: a family, a business, a war between
 ~covers
 int 5A | uma vida contada no passado simples | t1 w1
 int 5B | regulares e irregulares | t2 form w2
-int 5C | did e didn't + verbo na forma simples; do como verbo principal | t3 form x1 x3 q1
+int 5C | did e didn't + verbo na forma simples; *do* como verbo principal | t3 form x1 x3 q1
 int 5D | was e were | t4 form w3 x2
 
 ~why
@@ -615,7 +615,7 @@ The long action is the background, the short one interrupts it: "I was walking h
 ? I {burned} my hand while I {was cooking}. (burn, cook) || Fato curto + cenário. || burned... was cooking.
 Compare: "When Karen arrived, we were having dinner" (already eating). "When Karen arrived, we had dinner" (she arrived, then we ate). || Já estávamos jantando / jantamos depois que ela chegou.
 ? When the phone rang, she __ it. (reaction) :: answered | was answering | answers || Ação seguinte, não cenário. || answered.
-State verbs stay in the simple past: "I wanted", "I knew", not "was wanting". || Estados: know, want, believe ficam no simple past.
+State verbs stay in the simple past: "I wanted," "I knew," not "was wanting." || Estados: know, want, believe ficam no simple past.
 ? [Diga em inglês] Eu estava com fome, mas não queria cozinhar. => I was hungry, but I didn't {want to cook|feel like cooking}. || Want é estado. || didn't want to cook.
 Two backgrounds at the same time: "While I was working, he was singing." || Duas cenas ao mesmo tempo: as duas com -ing.
 ? While we {were arguing}, the soup {was burning}. (argue, burn) || Ao mesmo tempo. || were arguing... was burning.
@@ -643,7 +643,7 @@ He {slipped} while he {was trying} to look elegant. | Ele escorregou enquanto te
 Everybody {was buying} when the old man {sold}, and everybody {was selling} when he {bought}. | Todos estavam comprando quando o velho vendeu, e todos vendendo quando ele comprou.
 
 ~words
-alibi | noun | proof that you were in another place | álibi | Tyler has no {alibi}. | AL-i-bi, com bi = "bai"
+alibi | noun | proof that you were in another place | álibi | Tyler has no {alibi}. | AL-i-bi, com *bi* = "bai"
 suspect | noun | a person who may have done something wrong | suspeito | We have four {suspects}. | noun: SUS-pect; verb: sus-PECT
 burn | verb | to hurt or destroy with fire | queimar | I {burned} the toast. | burned ou burnt; a burn = queimadura
 footprint | noun | a mark that a foot leaves | pegada | There were {footprints} in the snow. | carbon footprint

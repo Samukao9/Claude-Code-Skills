@@ -627,3 +627,57 @@ test('little words that English puts in more than one place', () => {
   const said = checkAnswer('Depends on the weather.', ['It depends on the weather.'], { from: 'Depende do tempo.' });
   assert.deepEqual([said.verdict, said.typos[0]], ['typo', { got: 'Depends', want: 'It depends', spoken: true }]);
 });
+
+test('ways to say the same that no other row goes through', () => {
+  right([
+    ['Talvez ele saiba.', 'He might know.', 'Maybe he knows.'],
+    ['Talvez eles precisem de ajuda.', 'They might need help.', 'Maybe they need help.'],
+    ['Você sabe nadar?', 'Can you swim?', 'Do you know how to swim?'],
+    ['Ela sabe nadar?', 'Can she swim?', 'Does she know how to swim?'],
+    ['Ela sabe nadar?', 'Does she know how to swim?', 'Can she swim?'],
+    ['Ele tem que sair.', 'He must leave.', 'He has to leave.'],
+    ['Eu tenho que sair.', 'I must leave.', 'I have to leave.'],
+    ['Eu também não.', 'Me neither.', 'Neither do I.'],
+    ['Eu também não.', 'Me neither.', "I don't either."],
+    ['Eu também.', 'Me too.', 'So do I.'],
+    ['Eu também.', 'Me too.', 'I do too.'],
+    ['Ele não foi demitido.', "He didn't get fired.", "He wasn't fired."],
+    ['Eles não foram demitidos.', "They didn't get fired.", "They weren't fired."],
+    ['Ela foi demitida?', 'Did she get fired?', 'Was she fired?'],
+    ['Eles foram demitidos?', 'Did they get fired?', 'Were they fired?'],
+    ['Antes ele era tímido.', 'He used to be shy.', 'He was shy.'],
+    ['Antes eles eram tímidos.', 'They used to be shy.', 'They were shy.'],
+    ['Antes tinha um moinho aqui.', 'There used to be a mill here.', 'There was a mill here.'],
+    ['Quanto custou?', 'How much did it cost?', 'How much was it?'],
+    ['Quanto custou?', 'How much was it?', 'How much did it cost?'],
+    ['Quanto custaram os ingressos?', 'How much did the tickets cost?', 'How much were the tickets?'],
+    ['Quanto custam os ingressos?', 'How much are the tickets?', 'How much do the tickets cost?'],
+    ['Ele não vai conseguir achar a chave.', "He won't find the key.", "He won't be able to find the key."],
+    ['Com quem você conversou?', 'Who did you talk to?', 'With whom did you talk?'],
+    ['Se ele estivesse aqui, eu saberia.', "If he were here, I'd know.", "If he was here, I'd know."],
+    ['Ele está respondendo a carta.', "He's replying to the letter.", "He's answering the letter."],
+    ['Ela responde todas as cartas.', 'She replies to every letter.', 'She answers every letter.'],
+    ['Ele respondeu a carta.', 'He replied to the letter.', 'He answered the letter.'],
+    ['Ele se divertiu.', 'He had fun.', 'He enjoyed himself.'],
+    ['Ela se diverte lá.', 'She has fun there.', 'She enjoys herself there.'],
+    ['Eles se divertiram.', 'They had fun.', 'They enjoyed themselves.'],
+  ]);
+  wrong([
+    ['Talvez ele saiba.', 'He might know.', 'Maybe he know.'],
+    ['Ela sabe nadar?', 'Can she swim?', 'Does she knows how to swim?'],
+    ['Ele tem que sair.', 'He must leave.', 'He have to leave.'],
+    ['Eu também não.', 'Me neither.', "I don't too."],
+    ['Eu também não.', 'Me neither.', 'So do I.'],
+    ['Eu também.', 'Me too.', 'Neither do I.'],
+    ['Eles não foram demitidos.', "They didn't get fired.", "They wasn't fired."],
+    ['Ela foi demitida?', 'Did she get fired?', 'Did she was fired?'],
+    ['Antes eles eram tímidos.', 'They used to be shy.', 'They was shy.'],
+    ['Quanto custaram os ingressos?', 'How much did the tickets cost?', 'How much was the tickets?'],
+    ['Quanto custaram os ingressos?', 'How much did the tickets cost?', 'How much the tickets cost?'],
+    ['Ele não vai conseguir achar a chave.', "He won't find the key.", "He won't can find the key."],
+    ['Ela responde todas as cartas.', 'She replies to every letter.', 'She answer every letter.'],
+    ['Ele está respondendo a carta.', "He's replying to the letter.", "He's answering to the letter."],
+    ['Ele se divertiu.', 'He had fun.', 'He enjoyed.'],
+    ['Eles se divertiram.', 'They had fun.', 'They enjoyed theirselves.'],
+  ]);
+});

@@ -28,7 +28,7 @@ const ABBREVIATED = list('eg ie aka');
 const SOUNDED = /^(?=.*[a-z])(?:.*-)?(?:[A-Z]{2,}(?:-|$)|(?<=^)[A-Z]-[a-z])/;
 
 /** Letters cited two by two. One alone is a letter too, but for "a", "e" and "o", which are words of Portuguese: those are marked by hand. */
-const LETTERS = list('ch sh th gh ph ck ng tch ll rr ss tt ii ie ee oo ea');
+const LETTERS = list('ch sh th gh ph ck ng tch dj sc ci dd ll rr ss tt ii ie ee oo ea');
 /** Phonetic signs that no alphabet of the two languages has. */
 const SIGN = /[ɪɛæʊʌɑɔəɚɝʃʒŋθðɡ]/;
 /** Portuguese hours and ordinals: 10h, 16h30, 1ª, 2º. */
@@ -71,6 +71,7 @@ const RULES = {
   as: ({ left, right, next, then, before, shut, quoted }) => !quoted && (left || (right && next.k !== 'tags') || shut || THEN.as.has(then) || /\.\.\. ?$/.test(before)),
   do: ({ w, left, right, prev, next, second, since, then, shut }) => {
     if (left && prev.kind !== 'letter' && (PERSON.has(prev.k) || prev.k === 'rather')) return true;
+    if (right && next.w[0] === '-') return false;
     if (right) return left || w === 'Do' || PERSON.has(next.k) || CHORES.has(next.k) || (DO_WITH.has(next.k) && (second || next.k === 'something'));
     return shut || (THEN.do.has(then) && since !== 'depois' && since !== 'antes');
   },
@@ -99,9 +100,24 @@ const RULES = {
   letter: ({ quoted }) => !quoted,
 };
 
-const TOKEN = /\*[^*]+\*|(?<![\p{L}\d])\/[^\s/*]{1,12}\/(?![\p{L}\d])|\b(?:[ap]\.m|Mrs?|Ms)\.(?![\p{L}\d])|(?<![\p{L}\d])[-'’]?[\p{L}\d]+(?:['’.:-][\p{L}\d]+)*(?:['’](?!\p{L})|-(?![\p{L}\d-]))?/gu;
+const TOKEN = /\*[^*]+\*|(?<![\p{L}\d])\/[^\s/*]{1,12}\/(?![\p{L}\d])|\b(?:[ap]\.m|[Ii]\.e|[Ee]\.g|Mrs?|Ms)\.(?![\p{L}\d])|(?<![\p{L}\d])[-'’]?[\p{L}\d]+(?:['’.:-][\p{L}\d]+)*(?:['’](?!\p{L})|-(?![\p{L}\d-]))?/gu;
 const key = w => w.toLowerCase().replace(/’/g, "'").replace(/[^\p{L}\d'-]/gu, '').replace(/^['-]+|['-]+$/g, '');
 const TOGETHER = /^(?: |, |; | ?\/ ?| ?\.\.\. ?|‿)$/;
+
+/**
+ * A word is English when the course says it in English, or when only the English dictionary has it and no translation of the course uses it.
+ * One that the course says in the two languages would pass for English in every explanation, so it is kept in `undecided` until content/tongues.txt has it.
+ * @param {{course: (word: string) => boolean, english: (word: string) => boolean, portuguese: Set<string>}} words
+ */
+export function dictionaryOf({ course, english, portuguese }) {
+  const undecided = new Set();
+  const isEnglish = w => {
+    if (!course(w)) return english(w) && !portuguese.has(w);
+    if (portuguese.has(w) && w.length > 1) undecided.add(w);
+    return true;
+  };
+  return { isEnglish, undecided };
+}
 
 /** @param {{isEnglish: (word: string) => boolean}} dictionary whether a word, in lower case, is English; the rest comes from parseTongues */
 export function marker({ isEnglish, pt, en, beside, inside, listed, stretches = [] }) {
@@ -124,7 +140,7 @@ export function marker({ isEnglish, pt, en, beside, inside, listed, stretches = 
     if (inside.has(k)) return 'inside';
     if (listed.has(k)) return 'listed';
     if (k.includes("'")) return 'en';
-    if (k.includes('-')) return isEnglish(k) || k.split('-').every(p => !pt.has(p) && (isEnglish(p) || GLUE.has(p) || beside.has(p))) ? 'en' : 'pt';
+    if (k.includes('-')) return isEnglish(k) || k.split('-').every(p => !pt.has(p) && (GLUE.has(p) || beside.has(p) || en.has(p) || isEnglish(p))) ? 'en' : 'pt';
     return isEnglish(k) ? 'en' : 'pt';
   };
 

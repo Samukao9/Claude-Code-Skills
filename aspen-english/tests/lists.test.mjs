@@ -118,6 +118,12 @@ test('the gaps of a list follow the rules of the other gaps', () => {
   assert.match(list('Look {at|} the door.'), /empty gap/);
 });
 
+test('the sentence of a list is well written without its clue too', () => {
+  const list = ex => parseLists(`# casa | Casa | Palavras. | g001\n= Um | Porque sim.\np.m. | da noite | ${ex} | Fechamos às nove.`, 'x.txt', ['g001']).errors.join();
+  assert.match(list('We close at nine {p.m.|at night} (da noite).'), /two periods/);
+  assert.equal(list('We close at nine {p.m.|at night} (da noite) on Fridays.'), '');
+});
+
 test('a list says the other names that it has in books and classes', () => {
   const { lists, errors } = parseLists('# falsos | Falsos amigos | Cara de português. | g001\n~also falsos cognatos, false friends\n\n= Um | Porque sim.\npretend | fingir | I {pretend}. | Eu finjo.', 'x.txt', ['g001']);
   assert.deepEqual([errors, lists[0].also, lists[0].groups.length], [[], 'falsos cognatos, false friends', 1]);

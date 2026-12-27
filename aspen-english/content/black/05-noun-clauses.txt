@@ -2,7 +2,7 @@
 
 # k019 | C1 | We know who, but we don't know why
 refs: azar c12 p239-247 e1-10; azar c21 pA8-A16 e10-16
-pt: perguntas indiretas, whether, question tags e perguntas negativas
+pt: perguntas indiretas, *whether, question tags* e perguntas negativas
 goal: Put a question inside a sentence without turning it around, and ask in ways that already hope for an answer.
 scene: Dev draws two columns on the window: what we know, and what we don't know. The second one needs another window.
 
@@ -16,7 +16,7 @@ The whole clause can be the subject, and then the verb is singular: "What they d
 ? What she wrote on the last pages {is} the best part. (be, present) || Oração como sujeito: singular. || What she wrote is the best part.
 Question word + to = what we should or can do: "I don't know what to say." || Question word + to: what to say = o que dizer.
 ? They told us when {to come}, but not what {to bring}. (come, bring) || When to, what to. || when to come; what to bring.
-A tag turns a sentence into "don't you agree?". Positive sentence, negative tag, and the other way around. || Tag: frase positiva, tag negativa, e vice-versa.
+A tag turns a sentence into "don't you agree?" Positive sentence, negative tag, and the other way around. || Tag: frase positiva, tag negativa, e vice-versa.
 ? She's never lost a game, __ she? :: has | hasn't | isn't || Never já é negativo. || has she?
 ? You didn't tell Harriet, {did} you? || Negativa, tag positiva. || did you?
 A negative question already hopes for a yes, or can't believe a no. || Pergunta negativa: já se espera o sim, ou se estranha o não.
@@ -25,7 +25,7 @@ A negative question already hopes for a yes, or can't believe a no. || Pergunta 
 How joins another word to measure almost anything: how far, how fast, how often, how long, how soon. Which chooses from a known group, whose asks for the owner, and what is open. || How + outra palavra mede quase tudo. Which escolhe dentro de um grupo conhecido, whose pergunta o dono, what deixa em aberto.
 ? How __ do you write home? About once a week. :: often | long | far || A resposta diz quantas vezes. || How often do you write home?
 ? There are two keys. __ one opens the cellar? :: Which | What | Whose || O grupo é conhecido: duas chaves. || Which one opens the cellar?
-In speech, a yes-or-no question can drop its helping verb and its you: "Going out?", "Want some tea?", "Finish your work?" || Na fala, a pergunta de sim ou não pode perder o auxiliar e o you.
+In speech, a yes-or-no question can drop its helping verb and its you: "Going out?" "Want some tea?" "Finish your work?" || Na fala, a pergunta de sim ou não pode perder o auxiliar e o you.
 ? "__ to see the cave?" In full: "Do you want to see the cave?" :: Want | Wanting | You wants || Caem o do e o you, e o verbo fica na base. || Want to see the cave?
 
 ~form
@@ -42,7 +42,7 @@ I don't know if do they like cheese. => I don't know if they like cheese. | I do
 You're from Porto, isn't it? => You're from Porto, aren't you? :: "Né?" vira a tag certa: aren't you?
 
 ~usuk
-"Innit?" can end any sentence in London, whatever the verb was. In Chicago you'll hear "right?" and, from people who grew up near Canada, "eh?". They save you from grammar, and they give away your address.
+"Innit?" can end any sentence in London, whatever the verb was. In Chicago you'll hear "right?" and, from people who grew up near Canada, "eh?" They save you from grammar, and they give away your address.
 
 ~say
 Nobody remembers {who invited} him, and he's been here since May. | Ninguém se lembra de quem o convidou, e ele está aqui desde maio.
@@ -91,7 +91,7 @@ line: You know where it is, don't you? You don't know where it is, do you?
 ~role
 you: a detective who's not allowed to ask a direct question
 they: a gardener who answers only what they're asked
-goal: Find out who, where and whether with "I was wondering", "Do you happen to know" and tags.
+goal: Find out who, where and whether with "I was wondering," "Do you happen to know" and tags.
 twist: The gardener isn't sure who they are, either.
 > I know where the knife is. You didn't ask me that, did you?
 > Whether I saw anybody depends on what you call "anybody."
@@ -122,7 +122,7 @@ azar 12-4 | palavra de pergunta + to | t4 form w4
 azar B-2 | palavras de pergunta | t7
 azar B-3 | perguntas encurtadas da fala | t8
 azar B-4 | perguntas negativas | t6 w6 q3
-azar B-5 | question tags | t5 form w5 x3 q4
+azar B-5 | *question tags* | t5 form w5 x3 q4
 
 ~why
 Uma pergunta guardada dentro de outra frase deixa de perguntar. Ela vira um bloco que ocupa o lugar de um nome: I know the answer, I know what she said. Por isso perde a ordem de pergunta e o do. O sinal de interrogação só fica se a frase de fora perguntar: Do you know what she said?
@@ -147,7 +147,7 @@ goal: Report what people said, move the tenses back, and choose a verb that show
 scene: It's Thursday. Rafael has called both wives, and Harriet has been listening on the other line.
 
 ~teach
-Tell needs a person, and say doesn't. "She told me", "She said to me", never "She said me". || Tell somebody; say something (to somebody). Nunca "said me".
+Tell needs a person, and say doesn't. "She told me," "She said to me," never "She said me." || Tell somebody; say something (to somebody). Nunca "said me".
 ? She {told} me that she'd be late, and she {said} it twice. (say or tell) || Tell + pessoa; say + coisa. || She told me; she said it twice.
 When the report is in the past, the tenses take one step back: is becomes was, did becomes had done, will becomes would. || No passado, os tempos recuam: is > was; did > had done; will > would.
 ? "I'm at the dentist's." She said that she __ at the dentist's. :: was | is being | were || Um passo atrás. || She said that she was at the dentist's.
@@ -283,7 +283,7 @@ The negative is just not in front of it: "He asked that we not laugh." || Negati
 ? They demanded that the meeting {not} be filmed. (negative) || Not + be. || that the meeting not be filmed.
 The same thing happens after it's important, essential or vital that. || O mesmo com it's important / essential / vital that.
 ? It's essential that everybody __ awake at the end. :: be | is being | were || Forma base. || It's essential that everybody be awake.
-Suggest and recommend never take a person + to: "She suggested that I go", not "suggested me to go". || Suggest e recommend não aceitam pessoa + to.
+Suggest and recommend never take a person + to: "She suggested that I go," not "suggested me to go." || Suggest e recommend não aceitam pessoa + to.
 ? [Corrija] He suggested me to buy a cow. => He suggested that I {buy|~should buy} a cow. | He suggested I buy a cow. | He suggested buying a cow. || Suggest that + sujeito + forma base. || He suggested that I buy a cow.
 -ever = it doesn't matter which: whoever, whatever, whichever, whenever, wherever, however. || -ever = qualquer que seja: quem quer que, o que quer que, por mais que.
 ? __ wins, they'll both say that it was their idea. :: Whoever | Whatever | However || Quem quer que. || Whoever wins.
@@ -302,7 +302,7 @@ It's important that he arrives on time and be quiet. => It's important that he a
 However happens, call me. => Whatever happens, call me. :: O que quer que aconteça = whatever.
 
 ~usuk
-Americans keep this old form alive: "They insisted that he leave." The British often add should, "that he should leave", or simply say "that he left". If you want to sound educated in Boston, drop the s.
+Americans keep this old form alive: "They insisted that he leave." The British often add should, "that he should leave," or simply say "that he left." If you want to sound educated in Boston, drop the s.
 
 ~say
 The queen {asked that nobody look|~asked nobody to look|~asked everybody not to look} at her feet. | A rainha pediu que ninguém olhasse para os seus pés.

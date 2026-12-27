@@ -60,7 +60,7 @@ Maya: That woman over there, with those huge sunglasses. That's our owner. Stand
 ? Who is the woman with the sunglasses? => The owner. | Their owner. | She's the owner. | The owner of the shop. | {She is|The woman with the sunglasses is|The woman is} the owner. | She's {the owner of the shop|their owner}.
 
 ~read This and that
-"What's this?" is the first question my son learned. He pointed at everything: this, this, this. The world was small then, and it was all near. Then he learned "that". He stood on a chair at the window. "What's that?" "That's the moon." "I want this," he said. "It isn't this," I told him. "It's that. You can't touch it." He thought about it for a long time. That was twenty years ago. These days he works with telescopes, in a desert, in a country far from here. When he calls, he says, "Hi, Mom, this is your son." And I think: no, my love. That's my son.
+"What's this?" is the first question my son learned. He pointed at everything: this, this, this. The world was small then, and it was all near. Then he learned "that." He stood on a chair at the window. "What's that?" "That's the moon." "I want this," he said. "It isn't this," I told him. "It's that. You can't touch it." He thought about it for a long time. That was twenty years ago. These days he works with telescopes, in a desert, in a country far from here. When he calls, he says, "Hi, Mom, this is your son." And I think: no, my love. That's my son.
 ? What was the difference between "this" and "that" for the child? :: things he could touch and things he couldn't | big things and small things | new things and old things
 ? Why does the mother say "That's my son" to herself? :: Her son is far away now. | She doesn't recognize his voice. | She is angry.
 ? {These} days he works with telescopes. (this / these)
@@ -124,7 +124,7 @@ scene: The hat wall. A customer who can't decide and a clerk who has all day.
 ~teach
 Use "one" for a thing you've already named: "I need a hat. A warm one." || One substitui o substantivo que já apareceu.
 ? This cup is dirty. Can I have a clean __? :: one | cup one | ones || Um copo. || a clean one.
-Plural: "ones". "I like the green boots, not the black ones." || Plural: ones.
+Plural: "ones." "I like the green boots, not the black ones." || Plural: ones.
 ? Which cookies do you want, these or the big {ones}? (one / ones) || Cookies é plural. || the big ones.
 "Which one?" "This one." "The one on the left." "The one with the cat." || Qual? Este. O da esquerda. O que tem o gato.
 ? [Diga em inglês] Eu prefiro o azul. (hat) => I prefer the blue one. | I like the blue one better. || Adjetivo sozinho não basta em inglês. || the blue one.
@@ -156,7 +156,7 @@ There are safe investments and exciting {ones}, and people confuse the two. | H�
 
 ~words
 wool | noun | warm material from sheep | lã | Do you have a {wool} one? | rima com full; a wool hat
-striped | adjective | with lines of color | listrado | I like the {striped} one. | a stripe = listra; uma sílaba: straipt
+striped | adjective | with lines of color | listrado | I like the {striped} one. | a stripe = listra; uma sílaba: "straipt"
 plain | adjective | simple, without decoration | liso, simples | I want a {plain} one. | plain English = inglês simples
 try on | phrasal verb | to put on clothes to see if they fit | experimentar (roupa) | Can I {try on} the green one? | try it on (o pronome vai no meio)
 fit | verb | to be the right size | servir (tamanho) | The other one didn't {fit}. | fit, fit, fit; match = combinar
@@ -180,7 +180,7 @@ Guest: It had ears.
 There are two doors in the wall, a green one and a gray one. The green one is new. There's a sign on it: "This one." There's nothing on the gray one, only a small hole for a key that nobody has. Most people take the green one, and they find a garden, a nice one, with chairs. I took it too. I sat in one of the chairs, an uncomfortable one, and I looked back at the wall. From the garden you can see that the gray door isn't a door at all. It's a painting of one, a very good one. And under it somebody has written, in letters so small that you have to come close: "I knew you'd ask."
 ? What does the green door lead to? => A garden. | A nice garden. | To a garden. | {It|The green door} leads to {a garden|a nice garden}.
 ? What is the gray door really? :: a painting | the entrance to a house | a window
-? Who wrote "I knew you'd ask", probably? :: the artist, for curious people | the gardener, for lost people | the police
+? Who wrote "I knew you'd ask," probably? :: the artist, for curious people | the gardener, for lost people | the police
 
 ~sound
 use: w, final-nasals
@@ -237,11 +237,11 @@ goal: Choose between some and any in statements, questions, offers and condition
 scene: The staff kitchen on Sunday night: there's some rice, there isn't any gas, and there's a birthday.
 
 ~teach
-Positive sentence: "some". "We have some eggs." || Alguns, um pouco de: some.
+Positive sentence: "some." "We have some eggs." || Alguns, um pouco de: some.
 ? There's {some} cake on the table for you. (some / any) || Frase positiva. || some cake.
-Negative sentence: "any". "We don't have any eggs." || Nenhum, nada de: not any.
+Negative sentence: "any." "We don't have any eggs." || Nenhum, nada de: not any.
 ? I didn't buy __ milk. :: any | some | no || A frase é negativa. || didn't... any.
-Questions: usually "any". But for offers and requests, "some": "Would you like some tea?" "Can I have some water?" || Pergunta real: any. Oferecer ou pedir: some.
+Questions: usually "any." But for offers and requests, "some": "Would you like some tea?" "Can I have some water?" || Pergunta real: any. Oferecer ou pedir: some.
 ? Would you like __ soup? :: some | many | an || É uma oferta. || Would you like some...?
 "Any" in a positive sentence means "it doesn't matter which": "Come any day." || Any afirmativo = qualquer.
 ? [Diga em inglês] Você pode pegar qualquer ônibus. => You can take any bus. | You can catch any bus. || Qualquer, tanto faz. || any bus.
@@ -296,7 +296,7 @@ Dev: I wish for some cake.
 
 ~read Any window
 There are some houses you know from their windows. In this one there are some plants, some of them dead, and a cat that never moves. I pass it every night. I've never seen any people. One evening there was a card behind the glass. "Do you have any time?" it said. There wasn't any name on it, or any number. I stood there for some minutes. The next night I put a card on the wall outside. "Some," I wrote. On the third night the plants had been watered, and there were two cups on the table. The cat was asleep. The door was open. Any other person, I think, would have kept walking.
-? What did the writer answer? => Some. | "Some." | {The writer|He|She} answered, "Some." | {The writer|He|She} said {some|"some"}.
+? What did the writer answer? => Some. | "Some." | {The writer|He|She} answered, "Some." | {The writer|He|She} said "some."
 ? What do the two cups mean? :: The writer is invited in. | Two people live there. | The house is for sale.
 ? The writer has never seen {any} people in the house. (some / any)
 
@@ -354,10 +354,10 @@ Essa ideia explica as exceções. Quem oferece café já tem o café e espera um
 refs: ess 76; bas 75; int 84
 pt: nenhum
 goal: Say there is nothing of something in three ways, without doubling the negative.
-scene: Mr. Kerr, the hotel inspector, visits the staff house. The answers are all "none".
+scene: Mr. Kerr, the hotel inspector, visits the staff house. The answers are all "none."
 
 ~teach
-"No" + noun = "not any" + noun: "There's no heat" = "There isn't any heat". || Duas formas, um sentido. O verbo fica positivo com no.
+"No" + noun = "not any" + noun: "There's no heat" = "There isn't any heat." || Duas formas, um sentido. O verbo fica positivo com no.
 ? We have __ time. :: no | any | none || O verbo está no positivo e há um substantivo depois. || We have no time.
 Never use both: "I don't have no money" is wrong in standard English. || "Não tenho nenhum": uma negação só.
 ? [Diga em inglês] Não tem nenhum problema. => There's no problem. | There isn't any problem. | There are no problems. | There aren't any problems. | There is no problem. || No ou not any, nunca os dois. || There's no problem.
@@ -476,7 +476,7 @@ scene: A strange noise in the lodge at night. Nobody did it. Nobody saw anything
 ? Nobody __ the answer. :: knows | doesn't know | don't know || Nobody já é negativo. || Nobody knows.
 After a negative verb, use "anybody" and "anything": "I didn't see anybody." || Não vi ninguém: didn't... anybody.
 ? She didn't say {anything}. (anything / nothing) || O verbo já é negativo. || didn't say anything.
-If the sentence begins with the negative word, use "nobody" and "nothing": "Nobody came", never "Anybody didn't come". || Se o "ninguém" ou o "nada" abre a frase, só nobody e nothing.
+If the sentence begins with the negative word, use "nobody" and "nothing": "Nobody came," never "Anybody didn't come." || Se o "ninguém" ou o "nada" abre a frase, só nobody e nothing.
 ? [Diga em inglês] Ninguém me contou nada. => Nobody told me anything. | No one told me anything. || Uma negação só: nobody... anything. || Nobody told me anything.
 They take a singular verb, but we say "they" after: "Nobody forgot their coat, did they?" || Verbo no singular, pronome they.
 ? Nobody {wants} to go first. (want) || Singular. || Nobody wants.
@@ -594,9 +594,9 @@ Same rule as some and any. Positive: somebody, something, somewhere. || Alguém,
 ? {Something} smells good. What is it? (something / anything) || Frase positiva. || Something smells good.
 Negative and questions: anybody, anything, anywhere. || Ninguém, nada, lugar nenhum: depois de verbo negativo.
 ? I can't find my glasses __. :: anywhere | nowhere | somewhere || O verbo é negativo. || can't... anywhere.
-Add an adjective after them: "something hot", "nobody interesting", "somewhere quiet". || Em português "alguma coisa quente". Em inglês, a mesma ordem, sem "de".
+Add an adjective after them: "something hot," "nobody interesting," "somewhere quiet." || Em português "alguma coisa quente". Em inglês, a mesma ordem, sem "de".
 ? [Ponha em ordem] go / somewhere / let's / warm => Let's go somewhere warm. || O adjetivo vem depois. || somewhere warm.
-Add "to" + verb: "something to do", "nowhere to sit", "somebody to talk to". || Algo para fazer, ninguém com quem falar.
+Add "to" + verb: "something to do," "nowhere to sit," "somebody to talk to." || Algo para fazer, ninguém com quem falar.
 ? [Diga em inglês] Eu preciso de alguém para me ajudar. => I need somebody to help me. | I need someone to help me. || Somebody + to + verbo. || I need somebody to help me.
 
 ~form
@@ -729,7 +729,7 @@ Everybody are happy. => Everybody is happy. :: Singular.
 All was closed. => Everything was closed. :: Tudo, como sujeito: everything.
 
 ~usuk
-Same in both. Careful with spelling: "every day" (two words) says how often; "everyday" (one word) is an adjective: "everyday clothes".
+Same in both. Careful with spelling: "every day" (two words) says how often; "everyday" (one word) is an adjective: "everyday clothes."
 
 ~say
 {Every} child is an artist. | Toda criança é um artista.
@@ -823,13 +823,13 @@ goal: Talk about parts of a group: most people, most of my friends, none of them
 scene: The staff survey. Dev turns coffee habits into statistics.
 
 ~teach
-In general: "most people", "some dogs", "all children". No "of". || Em geral, sem of: most people.
+In general: "most people," "some dogs," "all children." No "of." || Em geral, sem of: most people.
 ? __ birds can fly. :: Most | Most of | The most || Pássaros em geral. || Most birds.
-A specific group: "most of my friends", "some of the people here", "all of these". || Grupo específico (my, the, these): com of.
+A specific group: "most of my friends," "some of the people here," "all of these." || Grupo específico (my, the, these): com of.
 ? Most {of} my friends live far away. (of / -) || My friends é um grupo específico. || most of my friends.
-With pronouns, "of" is obligatory: "all of us", "none of them", "some of it". || Com us, you, them, it: sempre of.
+With pronouns, "of" is obligatory: "all of us," "none of them," "some of it." || Com us, you, them, it: sempre of.
 ? [Diga em inglês] Alguns de nós falam espanhol. => Some of us speak Spanish. || Us pede of. || Some of us.
-After "none of" + plural, the verb can be singular or plural: "None of them is ready" or "None of them are ready". || As duas formas são aceitas; na conversa, o plural é mais comum.
+After "none of" + plural, the verb can be singular or plural: "None of them is ready" or "None of them are ready." || As duas formas são aceitas; na conversa, o plural é mais comum.
 ? I invited six people, and __ of them came. :: none | no | nobody || Antes de "of them". || none of them.
 
 ~form
@@ -845,7 +845,7 @@ Some my friends are here. => Some of my friends are here. :: Com my, use of.
 The most of them are students. => Most of them are students. :: Most sem the.
 
 ~usuk
-Same in both. "All the" and "all of the" are both fine: "all the people", "all of the people".
+Same in both. "All the" and "all of the" are both fine: "all the people," "all of the people."
 
 ~say
 {All of|All} my socks have holes. | Todas as minhas meias têm furos. == All my socks have holes in them.
@@ -859,7 +859,7 @@ Have you eaten {all of} it? | Você comeu tudo? == {Did you eat|Have you eaten} 
 survey | noun | questions you ask many people | pesquisa de opinião | Most of them answered the {survey}. | take a survey; SUR-vey
 percent | noun | parts in a hundred | por cento | Eighty {percent} of us drink coffee. | percentage = porcentagem
 group | noun | people or things together | grupo | Some of the {group} went home. | a group of friends
-statistics | noun | facts in numbers | estatística | {Statistics} can lie. | stats; tônica em TIS
+statistics | noun | facts in numbers | estatística | {Statistics} can lie. | stats; tônica em *TIS*
 average | adjective | normal, in the middle of a group | médio | The {average} person drinks two cups. | on average = em média
 hole | noun | an empty space in something | buraco, furo | There's a {hole} in my glove. | soa igual a whole
 
@@ -945,7 +945,7 @@ scene: Lucia has two invitations for the same Friday night.
 ? "Tea or coffee?" "__ is fine." :: Either | Both of | None || Tanto faz: um dos dois. || Either is fine.
 "Neither" = not one and not the other: "Neither bus stops here." || Nenhum dos dois. O verbo fica positivo.
 ? I tried two keys, but __ of them worked. :: neither | either | both || Zero de dois. || neither of them.
-With "not", use "either": "I don't like either of them." || Verbo negativo: not... either.
+With "not," use "either": "I don't like either of them." || Verbo negativo: not... either.
 ? [Diga em inglês] Eu gosto dos dois. => I like both. | I like both of them. | I like them both. || Dois itens. || I like both of them.
 
 ~form
@@ -993,7 +993,7 @@ Dev: The movie was terrible anyway.
 ? Rafael suggests saying no to {both} of them. (two)
 
 ~read Two brothers and a boat
-My uncles bought a boat together, and both of them wanted to be the captain. So on even days it was one, and on odd days it was the other, and neither of them ever washed it. They argued about the name. In the end it had two, one on either side. From the beach it was called "Rosa"; from the sea it was "Freedom". Both of their wives said the same thing: sell it. They didn't listen to either of them. Then one winter one uncle died. The other one repainted the boat. I went to see it in spring. It's blue now, and it says "Rosa" on both sides.
+My uncles bought a boat together, and both of them wanted to be the captain. So on even days it was one, and on odd days it was the other, and neither of them ever washed it. They argued about the name. In the end it had two, one on either side. From the beach it was called "Rosa"; from the sea it was "Freedom." Both of their wives said the same thing: sell it. They didn't listen to either of them. Then one winter one uncle died. The other one repainted the boat. I went to see it in spring. It's blue now, and it says "Rosa" on both sides.
 ? Why did the boat have two names? :: They couldn't agree on one. | It had two owners before. | It was a mistake.
 ? What does the last sentence show? :: respect and love for his brother | that Rosa was his wife | that he sold the boat
 ? {Neither} of them ever washed it. (zero of two)
@@ -1059,7 +1059,7 @@ scene: The first real paycheck. Rafael learns where money goes.
 ? We don't have __ time. :: much | many | lots || Time é incontável aqui. || much time.
 "A lot of" works with both, and it's the natural choice in positive sentences: "She has a lot of friends." || Na afirmativa, soe natural: a lot of. "I have much money" soa estranho.
 ? Yesterday was great. We had {a lot of} fun. (a lot of / much) || Frase afirmativa. || a lot of fun.
-Without a noun: "a lot", no "of": "I eat a lot." "Do you travel much?" || Sem substantivo, cai o of.
+Without a noun: "a lot," no "of": "I eat a lot." "Do you travel much?" || Sem substantivo, cai o of.
 ? Thanks __! :: a lot | a lot of | many || Não há substantivo depois. || Thanks a lot!
 "Too much/many" = more than you want; "so much/many" = a very big quantity; "very" goes with adjectives and adverbs, never with a noun. || Very + adjetivo ou advérbio: very cold, very well. Muito + substantivo: a lot of, so much.
 ? [Diga em inglês] Eu trabalho muito. => I work a lot. | I work hard. || Verbo + muito, no fim da frase. || I work a lot.
@@ -1076,7 +1076,7 @@ I like very much this song. => I like this song very much. | I really like this 
 There is a lot people here. => There are a lot of people here. :: A lot of + are.
 
 ~usuk
-Same in both. "Lots of" is a little more informal than "a lot of". "Plenty of" means more than enough.
+Same in both. "Lots of" is a little more informal than "a lot of." "Plenty of" means more than enough.
 
 ~say
 {How much|What} do I owe you? | Quanto eu te devo?
@@ -1168,17 +1168,17 @@ Há um detalhe de registro. Em afirmativas, much soa como discurso de formatura.
 # g083 | A2 | a little, a few, little, few
 refs: ess 83; bas 82; int 85
 pt: um pouco, alguns, pouco, poucos
-goal: Hear and use the difference between "I have a little time" and "I have little time".
+goal: Hear and use the difference between "I have a little time" and "I have little time."
 scene: Two people describe the same bar on the same night. One sees a few friends, the other sees few.
 
 ~teach
-"A little" + uncountable, "a few" + plural: some, not a lot. "A little milk", "a few eggs". || Um pouco de leite, alguns ovos.
+"A little" + uncountable, "a few" + plural: some, not a lot. "A little milk," "a few eggs." || Um pouco de leite, alguns ovos.
 ? I speak {a little} French. (a little / a few) || Idioma é incontável. || a little French.
-Without "a", the meaning is negative: "little time" and "few friends" = not enough. || Pouco tempo, poucos amigos: soa como falta.
+Without "a," the meaning is negative: "little time" and "few friends" = not enough. || Pouco tempo, poucos amigos: soa como falta.
 ? He's lonely. He has __ friends. :: few | a few | a little || Ele se sente sozinho. || few friends: quase nenhum.
-With "a", the feeling is positive: "I have a few friends here, so I'm okay." || Com a: alguns, o suficiente.
+With "a," the feeling is positive: "I have a few friends here, so I'm okay." || Com a: alguns, o suficiente.
 ? We have __ minutes. Let's have a coffee. :: a few | few | little || Dá tempo de um café. || a few minutes.
-In conversation, "very little" and "very few", or "not much" and "not many", are more natural than "little" and "few" alone. || Na fala, diga very little, very few, not much, not many.
+In conversation, "very little" and "very few," or "not much" and "not many," are more natural than "little" and "few" alone. || Na fala, diga very little, very few, not much, not many.
 ? [Diga em inglês] Você pode esperar alguns minutos? => Can you wait a few minutes? | Can you wait for a few minutes? | Could you wait a few minutes? || Alguns, plural. || a few minutes.
 
 ~form
@@ -1192,7 +1192,7 @@ Few people came, so the party was full. => A lot of people came, so the party wa
 Give me little minutes. => Give me a few minutes. :: Alguns minutos: a few.
 
 ~usuk
-Same in both. "Quite a few" is a trap: it means "a lot", not "a small number".
+Same in both. "Quite a few" is a trap: it means "a lot," not "a small number."
 
 ~say
 I'm {a little|a bit} tired, but I'm okay. | Estou um pouco cansado, mas estou bem.

@@ -59,7 +59,7 @@ Skier: Usually a hospital. What's yours?
 Dev: Usually "We'll call you."
 ? How long has she been skiing? => Since she was three. | Since she was 3. | She's been skiing since she was three.
 ? What does Dev fear? :: job interviews | hospitals | skiing
-? Why is "We'll call you" the worst thing for Dev? :: It usually means "no". | He doesn't have a phone. | He hates phone calls.
+? Why is "We'll call you" the worst thing for Dev? :: It usually means "no." | He doesn't have a phone. | He hates phone calls.
 
 ~read The girl with a hundred questions
 Mia is six, and she never walks. She floats behind you and asks. "Why is snow white? Does the moon follow our car? Have you ever eaten a crayon? What will happen if I don't blink?" Her father is a quiet man. "How do you answer all of them?" I asked him. "I don't," he said. "I ask her one back." Then he turned to her. "Mia, what do you think is under the snow?" She stopped. She was silent for eleven minutes. "Summer," she said at last.
@@ -232,7 +232,7 @@ A pergunta respeita isso. Se falta quem faz, who entra direto na primeira cadeir
 # g045 | A2 | Who is she talking to? What is it like?
 refs: ess 45; bas 44; int 47
 pt: a preposição no fim da pergunta
-goal: Ask questions that end in a preposition and ask for descriptions with "like".
+goal: Ask questions that end in a preposition and ask for descriptions with "like."
 scene: Lucia has a new friend, and Dev wants the full report.
 
 ~teach
@@ -359,7 +359,7 @@ scene: Fitting skis is a science: height, weight, age, level. You need numbers.
 ? These are both good. {Which one} is cheaper? (which / one) || Qual (deles)? || Which one...?
 "How" + adjective or adverb asks for a measure: how old, how tall, how far, how often, how fast. || How + adjetivo substitui "qual é a altura", "qual é a distância".
 ? [Faça a pergunta] The mountain is 1,200 feet high. => How high is the mountain? | How tall is the mountain? || How + o adjetivo da frase. || How high is it?
-"What kind of", "what size", "what color", "what time": fixed pairs. || O substantivo vem colado em what.
+"What kind of," "what size," "what color," "what time": fixed pairs. || O substantivo vem colado em what.
 ? [Diga em inglês] Que tipo de música você ouve? => What kind of music do you listen to? | What type of music do you listen to? | What kind of music do you like to listen to? || Listen pede uma preposição no fim. || What kind of music do you listen to?
 
 ~form
@@ -584,7 +584,7 @@ Quem perde o tempo entra logo depois do verbo, como quem recebe a conta: It take
 # g048 | A2 | Do you know where it is?
 refs: ess 48; bas 47; int 48
 pt: perguntas dentro de perguntas
-goal: Ask politely with "Do you know...?", "Can you tell me...?" and "I wonder...".
+goal: Ask politely with "Do you know...?" "Can you tell me...?" and "I wonder..."
 scene: A lost guest is too polite to ask a direct question.
 
 ~teach
@@ -630,7 +630,7 @@ exit | noun | the way out | saída | Do you know where the {exit} is? | emergenc
 ~talk The polite guest
 Guest: Excuse me. I don't want to bother you, but I wonder if you know where the ski school is.
 Rafael: Sure. Do you see the red building?
-Guest: I'm not sure what you mean by "red".
+Guest: I'm not sure what you mean by "red."
 Rafael: Oh, are you color-blind?
 Guest: Yes. Do you know if it has a big sign?
 Rafael: It does. Can you tell me what time your lesson starts?

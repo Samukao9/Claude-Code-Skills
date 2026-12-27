@@ -63,7 +63,7 @@ Maya: So yesterday a man bought a pie, and today I've lost a mountain.
 Lucia: She also said he was leaving town.
 Maya: Leaving town? He has to sign by midnight!
 ? What did Mr. Lindgren really buy? => A pie. | He bought a pie. | Mr. Lindgren really bought a pie. | Mr. Lindgren bought a pie.
-? Why did the story change? :: Rafael heard "pen" instead of "pie". | The baker lied. | Maya made it up.
+? Why did the story change? :: Rafael heard "pen" instead of "pie." | The baker lied. | Maya made it up.
 ? Mr. Lindgren said he {was} leaving town. (is, one step back)
 
 ~read What the baker's cousin said
@@ -517,7 +517,7 @@ hope, guess, afraid | I hope {so}. | I hope {not}.
 I think that yes. => I think so. :: Acho que sim: I think so.
 
 ~usuk
-"Me too" and "Me neither" are the everyday American answers. "So do I" is a little more careful. "I suppose so" is more British; Americans say "I guess so".
+"Me too" and "Me neither" are the everyday American answers. "So do I" is a little more careful. "I suppose so" is more British; Americans say "I guess so."
 
 ~say
 "I love you." "{So does} my dentist." | "Eu te amo." "Meu dentista também." == "I love you." "My dentist does too."
@@ -623,7 +623,7 @@ Negative sentence, positive tag: "You don't smoke, do you?" || Frase negativa, t
 ? She hasn't left yet, __? :: has she | hasn't she | did she || Hasn't pede has. || has she?
 No auxiliary? Use do, does, did: "They won, didn't they?" || Sem auxiliar: do, does, did.
 ? He drives a truck, {doesn't} he? || Drives: does. || doesn't he?
-Special ones: "I'm late, aren't I?" "Nobody called, did they?" "Let's go, okay?" In movies you'll also hear "Let's go, shall we?", which sounds formal or playful in the US. || Casos especiais: I'm... aren't I? Nobody... did they? Com let's, okay? na conversa americana; shall we? soa formal ou brincalhão.
+Special ones: "I'm late, aren't I?" "Nobody called, did they?" "Let's go, okay?" In movies you'll also hear "Let's go, shall we?" It sounds formal or playful in the US. || Casos especiais: I'm... aren't I? Nobody... did they? Com let's, okay? na conversa americana; shall we? soa formal ou brincalhão.
 ? I'm on the list, {aren't} I? || Com I am, a tag é aren't I. || aren't I?
 Voice down = I'm sure, agree with me. Voice up = a real question. || Voz descendo: só confirme. Voz subindo: quero saber mesmo.
 ? You want a real answer. Your voice at the end goes __. :: up | down | nowhere || Pergunta de verdade: sobe. || up
@@ -719,7 +719,7 @@ open: You're stuck in an elevator with someone famous, and you don't want to ask
 
 ~covers
 int 50A | o que é uma tag e como se monta | t1 t3 form w1 x1 x2
-int 50B | afirmativa com tag negativa e o contrário; yes e no na resposta | t1 t2 form w1 w2 q2 x3
+int 50B | afirmativa com tag negativa e o contrário; yes e *no* na resposta | t1 t2 form w1 w2 q2 x3
 int 50C | a melodia: voz que desce, voz que sobe; pedir com you don't have, do you? | t5 w3 w4
 int 50D | will you?; aren't I? | t4 q3 w5
 

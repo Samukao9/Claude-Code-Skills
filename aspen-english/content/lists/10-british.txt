@@ -47,7 +47,7 @@ flashlight | lanterna; britânico: torch | Bring a {flashlight|torch}. | Traga u
 french fries | batata frita; britânico: chips | A burger and {french fries|fries|chips}, please. | Um hambúrguer com batata frita, por favor.
 garbage | lixo; britânico: rubbish | Take out the {garbage|trash|rubbish}. | Leve o lixo para fora.
 gas | gasolina; britânico: petrol | We need {gas|gasoline|petrol|fuel}. | Precisamos de gasolina.
-highway | rodovia; britânico: motorway | The {highway|freeway|expressway|interstate|motorway} is closed. | A rodovia está fechada.
+highway | rodovia; britânico: *motorway* | The {highway|freeway|expressway|interstate|motorway} is closed. | A rodovia está fechada.
 line | fila; britânico: queue | Is this the {line|queue} for tickets? | Esta é a fila dos ingressos?
 mail | correio; britânico: post | It came in the {mail|post}. | Chegou pelo correio.
 movie theater | cinema; britânico: cinema | The movie {theater} is downtown. | O cinema fica no centro.

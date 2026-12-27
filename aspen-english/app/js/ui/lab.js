@@ -98,7 +98,7 @@ export function soundsPart(app, actions, [id]) {
     for (const x of document.querySelectorAll('.sound-btn')) x.setAttribute('aria-pressed', 'false');
     b.setAttribute('aria-pressed', 'true');
     const near = list.filter(x => x.ipa.split(' ').includes(symbol));
-    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, how), h('div', { class: 'row' }, !noVoice() && hear(aloud(word), { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, mixed(x.name))))].filter(Boolean));
+    told.replaceChildren(...[h('p', { class: 'big' }, h('span', { class: 'ipa' }, `/${symbol}/`), ' ', en(word, 'b'), ' ', h('span', { class: 'ipa' }, `/${ipaOf(word)}/`)), h('p', {}, mixed(how)), h('div', { class: 'row' }, !noVoice() && hear(aloud(word), { label: `Ouvir ${word}` }), near.map(x => h('a', { class: 'btn', href: `#guia/sons/${x.id}` }, mixed(x.name))))].filter(Boolean));
   };
   const touch = (v, style, ...kids) => { const b = h('button', { type: 'button', class: 'sound-btn', style, 'aria-pressed': 'false', on: { click: () => { tell(v, b); if (!noVoice()) told.querySelector('.btn')?.click(); } } }, h('span', { class: 'ipa' }, v[0]), h('span', { class: 'en small', lang: 'en' }, v[1]), kids); return b; };
   const pc = x => `${(x * 100).toFixed(1)}%`;

@@ -7,7 +7,7 @@ goal: Use a and an before one thing, one job or one description.
 scene: A guessing game: Dev draws, Rafael guesses, and nobody can draw.
 
 ~teach
-Use "a" or "an" for one thing, not a special one: "a hat", "an egg". || Um/uma. Em inglês não há masculino nem feminino.
+Use "a" or "an" for one thing, not a special one: "a hat," "an egg." || Um/uma. Em inglês não há masculino nem feminino.
 ? I need __ umbrella. :: an | a | one of || Qual é o som inicial? || Som de vogal: an umbrella.
 It's the sound that counts, not the letter: "an hour" (silent H), "a university" (sounds like "you"). || Hour começa com som de vogal; university começa com som de "iu".
 ? She's {an} honest person. (a / an) || O H de honest é mudo. || an honest.
@@ -122,13 +122,13 @@ goal: Make and hear plurals, including the ones that don't follow the rule.
 scene: Counting day. Everything in the shop must have a number.
 
 ~teach
-Most nouns add -s: "one boot, two boots". After -s, -sh, -ch, -x: -es: "boxes". || O -es cria uma sílaba a mais: box, box-es.
+Most nouns add -s: "one boot, two boots." After -s, -sh, -ch, -x: -es: "boxes." || O -es cria uma sílaba a mais: box, box-es.
 ? We have forty {boxes}. (box) || Termina em X. || boxes.
-Consonant + y becomes -ies: "one baby, two babies". Many -f words become -ves: "knives", "shelves". || City, cities; shelf, shelves. Mas roof, roofs.
+Consonant + y becomes -ies: "one baby, two babies." Many -f words become -ves: "knives," "shelves." || City, cities; shelf, shelves. Mas roof, roofs.
 ? Put them on the top {shelves}. (shelf) || F vira... || shelves.
 Irregular: man/men, woman/women, child/children, foot/feet, tooth/teeth, mouse/mice, person/people. || Não existe "mans" nem "childs".
 ? Three __ are waiting outside. :: women | womans | womens || Plural irregular de woman. || women (soa "uímin").
-Some words are always plural: jeans, scissors, pants, glasses, pajamas. "These jeans are new." For one: "a pair of jeans". || Uma calça = a pair of pants. O verbo fica no plural.
+Some words are always plural: jeans, scissors, pants, glasses, pajamas. "These jeans are new." For one: "a pair of jeans." || Uma calça = a pair of pants. O verbo fica no plural.
 ? My pants {are} wet. (be) || Pants é sempre plural. || are.
 
 ~form
@@ -145,7 +145,7 @@ The people is waiting. => The people are waiting. :: People é plural.
 I bought a new jeans. => I bought new jeans. | I bought a new pair of jeans. | I bought a pair of new jeans. :: Jeans é plural: a pair of.
 
 ~usuk
-Americans say "pants" for what goes over your legs. In Britain "pants" are underwear and the American word is "trousers". Be careful with compliments.
+Americans say "pants" for what goes over your legs. In Britain "pants" are underwear and the American word is "trousers." Be careful with compliments.
 
 ~say
 How many {people} are in line? | Quantas pessoas estão na fila?
@@ -217,16 +217,16 @@ open: Describe a family gathering or a market by numbers: how many people, child
 
 ~covers
 ess 65A, bas 64A | plural com -s, -es, -ies, -ves | t1 t2 form w1 w2
-ess 65B, bas 64B | jeans, scissors, a pair of | t4 w4 x3
+ess 65B, bas 64B | *jeans, scissors, a pair of* | t4 w4 x3
 ess 65C, bas 64C | men, women, children, feet, mice, people | t3 form w3 x1
 ess 65D, bas 64D | people e police pedem verbo no plural | x2 q1
 
 ~why
-O plural regular segue o conforto da boca. Boots sai de uma vez. Em boxs a língua travaria entre dois chiados, então entra uma vogal: boxes. Você ouve uma sílaba a mais, e a escrita só registra isso.
+O plural regular segue o conforto da boca. Boots sai de uma vez. Em *boxs* a língua travaria entre dois chiados, então entra uma vogal: boxes. Você ouve uma sílaba a mais, e a escrita só registra isso.
 
 Os irregulares vêm do inglês antigo, que fazia alguns plurais trocando a vogal de dentro: foot, feet. São poucos, e são palavras do dia a dia: gente, corpo, bicho. O uso constante guardou a forma velha.
 = boots, boxes, dishes | a palavra é regular | -s em geral, -es depois de *s, sh, ch, x*. O ouvido avisa: se precisa de sílaba nova, é -es. | We need more {boxes}. | Precisamos de mais caixas. | The {buses} are late.
-= cities, knives | a palavra termina em consoante e y, ou em f | O y vira i antes do -es. Em muitas palavras o f vira v, porque no inglês antigo ele ficava entre duas vogais e ganhava voz. Em roofs e chefs ele não muda. | Those {knives} are sharp. | Aquelas facas estão afiadas. | She has two {babies}.
+= cities, knives | a palavra termina em consoante e y, ou em f | O y vira i antes do -es. Em muitas palavras o f vira v, porque no inglês antigo ele ficava entre duas vogais e ganhava voz. Em roofs e *chefs* ele não muda. | Those {knives} are sharp. | Aquelas facas estão afiadas. | She has two {babies}.
 = men, children, feet, people | a palavra é uma das antigas | A mudança já é o plural. Pôr -s por cima seria dizer duas vezes. | My {feet} are frozen. | Meus pés estão congelados. | Three {women} were waiting.
 = jeans, scissors, glasses | a coisa tem duas partes iguais | Duas pernas, duas lâminas, duas lentes: sempre plural. Para contar, use pair. | These {jeans} are too long. | Este jeans está comprido demais. | I need {a pair of} scissors.
 ? Por que people are, se "o povo está" é singular? || People é o plural de person: são várias pessoas. Police segue a mesma ideia, porque se pensa nos policiais: The police are here.
@@ -243,9 +243,9 @@ scene: Lucia writes the shopping list, and Dev corrects the grammar and the budg
 ~teach
 Some nouns have a plural: one egg, two eggs. Others don't: rice, water, money, snow. || Contável tem plural. Incontável é massa, líquido ou ideia: sempre singular.
 ? We don't have __ milk. :: any | a | many || Milk não se conta. || any milk.
-Never use a/an with uncountable nouns: "I need money", "some bread". || Nada de "a money" nem "a bread". Use some ou nada.
+Never use a/an with uncountable nouns: "I need money," "some bread." || Nada de "a money" nem "a bread". Use some ou nada.
 ? There's {some} rice in the kitchen. (a / some) || Rice é incontável. || some rice.
-To count them, use a container or a piece: "a bottle of water", "a loaf of bread", "two bars of soap". || Para contar, conte o recipiente: uma garrafa de, um pedaço de.
+To count them, use a container or a piece: "a bottle of water," "a loaf of bread," "two bars of soap." || Para contar, conte o recipiente: uma garrafa de, um pedaço de.
 ? Could I have a {glass|cup|bottle} of water? (container) || Um recipiente para bebida. || a glass of water.
 Some nouns can be both: "I like coffee" (in general), "Two coffees, please" (two cups). || No bar, "two coffees" quer dizer dois cafés servidos.
 ? [Diga em inglês] Dois cafés, por favor. => Two coffees, please. | Two cups of coffee, please. || Duas xícaras servidas. || Two coffees, please.
@@ -359,12 +359,12 @@ Uncountable in English: advice, news, information, furniture, luggage, work, hom
 ? She gave me some good __. :: advice | advices | an advice || Conselho não tem plural. || some advice.
 They take a singular verb: "The news is good." "My luggage is lost." || News parece plural, mas é singular.
 ? The news {is} terrible. (be) || Verbo no singular. || The news is...
-To count: "a piece of advice", "two pieces of luggage", "a piece of furniture". || Um conselho = a piece of advice.
+To count: "a piece of advice," "two pieces of luggage," "a piece of furniture." || Um conselho = a piece of advice.
 ? [Diga em inglês] Posso te dar um conselho? => Can I give you a piece of advice? | Can I give you some advice? | May I give you some advice? | May I give you a piece of advice? || A piece of... || a piece of advice.
-"Work" is uncountable; "job" is countable: "I need work", "I need a job". "Hair" is singular: "Her hair is long." || Um trabalho = a job. Cabelo = hair, singular; "a hair" é um fio.
+"Work" is uncountable; "job" is countable: "I need work," "I need a job." "Hair" is singular: "Her hair is long." || Um trabalho = a job. Cabelo = hair, singular; "a hair" é um fio.
 ? He's looking for __. :: a job | a work | jobs work || Com artigo a. || a job.
 
-Use a/an for one thing you can count. Use "some" for plurals and for nouns you can't count: "a towel", "some towels", "some advice". || "*Some*" serve aos dois grupos: vários que se contam (some towels) e o que não se conta (some advice).
+Use a/an for one thing you can count. Use "some" for plurals and for nouns you can't count: "a towel," "some towels," "some advice." || "*Some*" serve aos dois grupos: vários que se contam (some towels) e o que não se conta (some advice).
 ? I need __ information and __ map. :: some, a | an, a | some, some || Qual dos dois dá para contar? || Information não se conta: some information. Map se conta e é um só: a map.
 
 ~form
@@ -405,7 +405,7 @@ Agent: We found your luggage.
 Rafael: Great! Where is it?
 Agent: That's the bad news. We have no information about that.
 Rafael: How can you find it and not know where it is?
-Agent: The computer says it's in "MKX". That's not an airport.
+Agent: The computer says it's in "MKX." That's not an airport.
 Rafael: So what do I do?
 Agent: Can I give you some advice? Buy a toothbrush. And hope.
 ? What is the problem? :: They don't know where the luggage is. | The luggage is too heavy. | The computer is broken.
@@ -480,7 +480,7 @@ Use "the" when there is only one possible: the door, the sun, the kitchen (in a 
 ? Can you turn off {the} light, please? (a / the) || Nós dois sabemos qual luz. || the light.
 Use "a" for "one of many" or "any": "I need a pen." "Is there a bank near here?" || Qualquer um serve: a.
 ? Is there __ gas station near here? :: a | the | an || Qualquer posto serve. || a gas station.
-"The" explains which one: "the woman at the door", "the book on the table". || O detalhe depois do substantivo diz qual é.
+"The" explains which one: "the woman at the door," "the book on the table." || O detalhe depois do substantivo diz qual é.
 ? [Diga em inglês] O homem de chapéu é meu tio. => The man with the hat is my uncle. | The man in the hat is my uncle. | The man {in|wearing} {the|a} hat is my uncle. || Qual homem? O de chapéu. || The man in/with the hat.
 
 ~form
@@ -496,7 +496,7 @@ Where's a bathroom? (in a small house) => Where's the bathroom? | Where is the b
 Look at a moon! => Look at the moon! :: Lua só há uma.
 
 ~usuk
-Same in both. Jokes and stories often begin with "this" in speech: "So this guy walks into a bar..." It means "a guy".
+Same in both. Jokes and stories often begin with "this" in speech: "So this guy walks into a bar..." It means "a guy."
 
 ~say
 There's {a} man at {the} door. | Tem um homem na porta.
@@ -593,9 +593,9 @@ Use "the" when there is only one: the sky, the sun, the sea, the world, the inte
 ? I've never seen so many stars in {the} sky. (a / the) || Céu só há um. || the sky.
 Use it with positions and order: the top, the end, the left, the first time, the same. || The same = o mesmo, sempre com the.
 ? We live in __ street. :: the same | same | a same || Same pede... || the same street.
-Musical instruments: "She plays the violin." Media: "on the radio", "on the internet". But: "watch TV", "on TV". || Tocar violão: play the guitar. Na TV: on TV, sem the.
+Musical instruments: "She plays the violin." Media: "on the radio," "on the internet." But: "watch TV," "on TV." || Tocar violão: play the guitar. Na TV: on TV, sem the.
 ? Turn on {the} radio, please. (the / -) || Radio leva artigo. || the radio.
-No "the" before meals and "next/last" with time: "have breakfast", "last week", "next Monday". || Almoço, jantar, semana passada, mês que vem: sem the.
+No "the" before meals and "next/last" with time: "have breakfast," "last week," "next Monday." || Almoço, jantar, semana passada, mês que vem: sem the.
 ? [Diga em inglês] Nós jantamos com eles na semana passada. => We had dinner with them last week. | Last week we had dinner with them. || Dinner e last week sem artigo. || We had dinner with them last week.
 
 ~form
@@ -611,7 +611,7 @@ I saw it in the TV. => I saw it on TV. | I saw it on the TV. :: Na TV: on TV.
 She goes to the bed at ten. => She goes to bed at ten. :: Go to bed, sem the.
 
 ~usuk
-Musicians in both countries often drop the article: "He plays guitar in a band." At school and in your book, it's "play the guitar".
+Musicians in both countries often drop the article: "He plays guitar in a band." At school and in your book, it's "play the guitar."
 
 ~say
 Look at {the sky}! | Olhe para o céu!
@@ -706,11 +706,11 @@ goal: Know when places like school, work, bed and prison have no article.
 scene: Rafael explains his family by video: who is in school, in bed, in the hospital, in prison.
 
 ~teach
-No "the" for the normal purpose: "go to work", "go to school", "be in bed", "go to church". || Vou à escola (estudar) = go to school. O lugar vira atividade.
+No "the" for the normal purpose: "go to work," "go to school," "be in bed," "go to church." || Vou à escola (estudar) = go to school. O lugar vira atividade.
 ? It's eleven. The kids are in __. :: bed | the bed | a bed || Atividade: dormir. || in bed.
 Use "the" when you mean the building: "I went to the school to talk to the teacher." || O prédio, por outro motivo: the school.
 ? She went to {the} school to pick up her son. (the / -) || Ela não estuda lá. || the school.
-"Home" has no "the" and no "to" after go: "go home", "be at home", "get home". || Ir para casa: go home.
+"Home" has no "the" and no "to" after go: "go home," "be at home," "get home." || Ir para casa: go home.
 ? [Diga em inglês] Eu quero ir para casa. => I want to go home. || Sem to e sem the. || I want to go home.
 But these take "the": the bank, the post office, the doctor, the station, the movies, the bathroom. || Banco, correio, médico, cinema: go to the bank, go to the doctor.
 ? I'm sick. I have to go to {the} doctor. (the / -) || Doctor leva artigo. || the doctor.
@@ -728,7 +728,7 @@ She went to home and to bank. => She went home and to the bank. :: Home sem to; 
 He's in the prison for robbery. => He's in prison for robbery. | He's in jail for robbery. :: Como preso: in prison.
 
 ~usuk
-Americans say "in the hospital" and "go to the hospital"; the British say "in hospital". Americans say "in school" for any student, even at a university.
+Americans say "in the hospital" and "go to the hospital"; the British say "in hospital." Americans say "in school" for any student, even at a university.
 
 ~say
 What time do you get {home}? | A que horas você chega em casa? == What time do you {come|arrive} home?
@@ -822,9 +822,9 @@ goal: Talk about things and people in general without the.
 scene: Late-night talk in the kitchen: love, cheese, politics, dogs and death.
 
 ~teach
-In general: no "the". "I love cheese." "Dogs are loyal." "Life is short." || Em português: "a vida é curta", "eu adoro queijo". Em inglês, ideia geral não leva artigo.
+In general: no "the." "I love cheese." "Dogs are loyal." "Life is short." || Em português: "a vida é curta", "eu adoro queijo". Em inglês, ideia geral não leva artigo.
 ? __ is short. :: Life | The life | A life || A vida em geral. || Life is short.
-Specific ones: use "the". "The cheese on this pizza is cold." || Este queijo aqui, não o queijo em geral.
+Specific ones: use "the." "The cheese on this pizza is cold." || Este queijo aqui, não o queijo em geral.
 ? {The} people in this house never sleep. (the / -) || Quais pessoas? As desta casa. || The people in this house...
 Subjects, sports, languages and ideas: no "the": "I study history." "She plays tennis." "He speaks French." || Matérias, esportes, línguas e ideias: sem the.
 ? [Diga em inglês] Eu estudo economia e jogo tênis. => I study economics and I play tennis. | I study economics and play tennis. || Matéria e esporte sem artigo. || I study economics and play tennis.
@@ -843,7 +843,7 @@ I love the animals. => I love animals. :: Animais em geral.
 The most people don't vote. => Most people don't vote. :: Most people, sem the.
 
 ~usuk
-Same in both. "The" + a whole group of people can sound cold. "Poor people" and "immigrants" are kinder than "the poor" and "the immigrants".
+Same in both. "The" + a whole group of people can sound cold. "Poor people" and "immigrants" are kinder than "the poor" and "the immigrants."
 
 ~say
 I don't trust {people} who don't like {dogs}. | Não confio em gente que não gosta de cachorro.
@@ -895,13 +895,13 @@ twist: The person agrees with you, but for a terrible reason.
 > You're right. Money isn't everything. That's why I never pay my friends back.
 
 ~write
-Write "Things I believe" and "Things I don't understand".
+Write "Things I believe" and "Things I don't understand."
 - ten general sentences, all without the
 - three specific sentences with the, to contrast
 - one idea most people wouldn't agree with
 
 ~think
-Complete and explain: "Life is...", "Work is...", "People are...", "Friends are..."
+Complete and explain: "Life is..." "Work is..." "People are..." "Friends are..."
 What do most Brazilians believe about Americans? And the other way around?
 
 ~test
@@ -957,7 +957,7 @@ We swam in the Lake Michigan. => We swam in Lake Michigan. :: Lagos sem the.
 Amazon is in the South America. => The Amazon is in South America. :: Rio com the; continente sem.
 
 ~usuk
-Americans say "the Mississippi River" or "the Mississippi"; the British put "River" first: "the River Thames".
+Americans say "the Mississippi River" or "the Mississippi"; the British put "River" first: "the River Thames."
 
 ~say
 Have you ever been to {the} Grand Canyon? | Você já foi ao Grand Canyon?

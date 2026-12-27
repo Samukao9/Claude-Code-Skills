@@ -67,7 +67,7 @@ Producer: Forty-nine seconds. You're hired.
 ? Why does the producer like Grace's last line? :: It's short and strong. | It's a joke. | It's about cows.
 
 ~read The museum of small things
-This spoon was used by a man who crossed the ocean twice and never learned to swim. It was found in his coat. This ticket was bought and not used. The shoes in case four were worn at one wedding, by the bride, and at eleven funerals, by her sisters. Nothing here is expensive; nothing was ever insured. The rooms are cleaned on Mondays, and the glass is touched all week. The radio in the corner was dropped from a window on the night the war was declared, and it still works, but only one station is received, and only when it rains. Visitors are asked to leave something. That's how it's done: a drawer is opened, a card is written. "What if I have nothing?" a girl asked. She was given a pencil. The card says "Nothing", and it's kept in case nine, between a key that was made for no door and a photograph from which somebody has been carefully cut.
+This spoon was used by a man who crossed the ocean twice and never learned to swim. It was found in his coat. This ticket was bought and not used. The shoes in case four were worn at one wedding, by the bride, and at eleven funerals, by her sisters. Nothing here is expensive; nothing was ever insured. The rooms are cleaned on Mondays, and the glass is touched all week. The radio in the corner was dropped from a window on the night the war was declared, and it still works, but only one station is received, and only when it rains. Visitors are asked to leave something. That's how it's done: a drawer is opened, a card is written. "What if I have nothing?" a girl asked. She was given a pencil. The card says "Nothing," and it's kept in case nine, between a key that was made for no door and a photograph from which somebody has been carefully cut.
 ? How does the museum get its objects? => Visitors leave them. | Visitors leave something. | From visitors. | They are left by visitors. | {The museum|It} gets {its objects|them} from {visitors|its visitors}. | {Its|The} visitors leave {them|something|things}. | {People|The people who visit it} leave {them|something}.
 ? What was dropped from a window? => A radio. | The radio. | A radio was {dropped|dropped from a window}. | {Somebody|Someone} dropped a radio from a window.
 ? The spoon {was found} in his coat. (find)
@@ -152,7 +152,7 @@ This door must to be locked. => This door must be locked. | This door has to be 
 A solution has to find quickly. => A solution has to be found quickly. :: Has to be found.
 
 ~usuk
-Same in both. "Being" and "been" sound close in fast American speech: BEE-ing (two syllables) and "bin".
+Same in both. "Being" and "been" sound close in fast American speech: BEE-ing (two syllables) and "bin."
 
 ~say
 You{'re being watched}. | Você está sendo observado.
@@ -274,7 +274,7 @@ I was said to wait here. => I was told to wait here. :: Tell, não say.
 I don't like to be laugh at. => I don't like being laughed at. | I don't like to be laughed at. :: Being + laughed at.
 
 ~usuk
-Americans use the get-passive a lot in conversation: "He got fired", "We got robbed". In formal writing use be.
+Americans use the get-passive a lot in conversation: "He got fired," "We got robbed." In formal writing use be.
 
 ~say
 I {was told} there would be cake. | Me disseram que haveria bolo. == {They told me|I was told|Someone told me} there {would be|was going to be} {cake|a cake}.
@@ -430,7 +430,7 @@ Accountant: That isn't a ghost. That's an old thermostat.
 Jim: That's what the last accountant is supposed to have said.
 ? What are the accountants supposed to do by tomorrow? => Check the numbers. | They're supposed to check the numbers. | {They're|The accountants are} supposed to check the numbers {by tomorrow|by then}. | The accountants are supposed to check the numbers.
 ? What's wrong with the story of the bride? :: She was waiting before the hotel existed. | She was an accountant. | She never married.
-? When does the heat come on? => At three in the morning. | At 3 in the morning. | At three a.m. | By itself at three in the morning. | {The heat|It} comes on at three {in the morning|a.m.}. | {The heat|It} comes on by itself at three in the morning.
+? When does the heat come on? => At three in the morning. | At 3 in the morning. | At three a.m. | By itself at three in the morning. | {The heat|It} comes on at three in the morning. | {The heat|It} comes on at three a.m. | {The heat|It} comes on by itself at three in the morning.
 
 ~read What's known about my aunt
 Very little is known about my aunt Celeste. She's said to have been beautiful, but that's said of anyone who leaves. She was supposed to marry a dentist. She's believed to have taken the night boat, with a cage; nobody agrees on what was in it. In the version I was told as a child, a parrot; in my cousins' version, the dentist's mother's silver. She's reported to have been seen in Lisbon in 1959, dancing on a table that was supposed to hold six, and in 1971 in a post office, buying one stamp. It's thought that she wrote. My grandmother is known to have burned things in the garden. I was supposed to be asleep last night when the phone rang. "This is supposed to be the house with the green gate," said a voice, very old, amused, with a bird shouting behind it. I looked at the gate. We'd painted it that morning. "It still is," I said.

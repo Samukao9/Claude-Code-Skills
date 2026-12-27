@@ -119,11 +119,11 @@ goal: Say what existed, what has happened and what is going to exist in a place.
 scene: The town meeting. One group talks about what there was; the other talks about what there will be.
 
 ~teach
-Past: "there was" and "there were". "There was a storm last night." || Havia, tinha, houve: tudo isso é there was/were.
+Past: "there was" and "there were." "There was a storm last night." || Havia, tinha, houve: tudo isso é there was/were.
 ? There __ no phones in the rooms in 1961. :: were | was | had || Phones é plural. || There were no phones.
-Until now: "there has been" and "there have been". "There have been three accidents this month." || Desde então até agora: has/have been. É assim que se dão notícias.
+Until now: "there has been" and "there have been." "There have been three accidents this month." || Desde então até agora: has/have been. É assim que se dão notícias.
 ? {There has been|There's been|~There was} an accident! Call somebody! (there / be) || Resultado agora, singular. || There has been an accident.
-Future: "there will be" or "there's going to be". || Vai ter = there will be. Nunca "will have".
+Future: "there will be" or "there's going to be." || Vai ter = there will be. Nunca "will have".
 ? [Diga em inglês] Vai ter uma festa no sábado. => There will be a party on Saturday. | There's going to be a party on Saturday. | There'll be a party on Saturday. | There's a party on Saturday. || Existir, no futuro. Nada de have. || There will be / There's going to be.
 Also with modals: "There might be a problem." "There must be a mistake." "There used to be a lake here." || There combina com qualquer ajudante + be.
 ? There __ a movie theater here. Now it's a bank. :: used to be | used to have | was use to be || Existia e não existe mais. || There used to be.
@@ -140,7 +140,7 @@ There was many people at the meeting. => There were many people at the meeting. 
 Will have a test on Monday. => There will be a test on Monday. | There's going to be a test on Monday. :: "Vai ter" é there will be.
 
 ~usuk
-Same in both. News in the US often begins with "There's been...": "There's been a shooting", "There's been a change of plans".
+Same in both. News in the US often begins with "There's been...": "There's been a shooting," "There's been a change of plans."
 
 ~say
 {There was} a line around the block. | Tinha uma fila que dava a volta no quarteirão. == There was a line {going|running|wrapping|wrapped|that went|that ran|that wrapped} around the block.
@@ -230,7 +230,7 @@ draw: ontem, até agora e amanhã :: dot -4 there was ; bar -2 0 there has been 
 # g038 | A1 | it: weather, time, distance
 refs: ess 38; bas 37; int 82
 pt: o sujeito it
-goal: Talk about weather, time, distance and situations with "it".
+goal: Talk about weather, time, distance and situations with "it."
 scene: Everyone who walks in talks about the weather. You need to answer.
 
 ~teach
