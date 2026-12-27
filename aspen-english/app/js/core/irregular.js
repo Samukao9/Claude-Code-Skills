@@ -12,6 +12,7 @@ const TABLE = new Map(('arise arose arisen|bear bore borne|beat beat beaten|beco
   'think thought thought|throw threw thrown|understand understood understood|undertake undertook undertaken|undo undid undone|wake woke woken|wear wore worn|weep wept wept|win won won|withdraw withdrew withdrawn|write wrote written')
   .split('|').map(v => v.split(' ')).map(([base, ...forms]) => [base, forms]));
 
+export const isIrregular = base => TABLE.has(base), irregularVerbs = () => [...TABLE.keys()];
 export const pastOf = base => TABLE.get(base)?.[0] ?? edOf(base);
 export const participleOf = base => TABLE.get(base)?.[1] ?? edOf(base);
 

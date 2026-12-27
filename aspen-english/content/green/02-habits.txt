@@ -549,7 +549,7 @@ Explain the difference between "He's being nice" and "He's nice."
 
 ~test
 ? Shh, I __ to hear the announcement. :: 'm trying | try | tries
-? [Diga em inglês] Ela trabalha num banco, mas este mês está estudando em casa. => She works at a bank, but this month she's studying at home. | She works in a bank, but this month she's studying at home. | She works at a bank, but she's studying at home this month. | She works in a bank, but she's studying at home this month.
+? [Diga em inglês] Ela trabalha num banco, mas este mês está estudando em casa. => She works at a bank, but this month she's studying at home. | She works in a bank, but this month she's studying at home. | She works at a bank, but she's studying at home this month. | She works in a bank, but she's studying at home this month. | She works at a bank, but this month she's at home studying.
 ? [Corrija] I am knowing this song, but I don't remember the name. => I know this song, but I don't remember the name.
 ? This jacket {belongs} to a guest. (belong)
 open: Your grandmother calls. Explain your normal life here and everything unusual that is happening this week.

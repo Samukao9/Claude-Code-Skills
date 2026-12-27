@@ -6,13 +6,16 @@ import { third } from './agree.js';
 /** What goes up and down: "os preços caíram". A box, "caixa", does not. */
 const PRICED = '(?:preços?|aç(?:ão|ões)|mercados?|dólar*|vendas?|juros|taxas?|salários?|lucros?|alugu(?:el|éis)|gasolina|inflação|custos?|número*)(?: \\p{L}+){0,3}? ';
 const FALLS = `${PRICED}(?!caix)(?:ca[ií]*|caem)`, RISES = `${PRICED}(?:sub*|aument*|cresc*)`, RAISES = '(?:sub*|aument*) (?:\\p{L}+ ){0,2}?(?:preços?|juros|taxas?|salários?|alugu(?:el|éis)|impostos?)';
+/** What somebody raises, and nobody "rises": "its prices", "the rent again". Before a verb it is another sentence: "when rates rose, the prices fell". */
+const THESE_PRICES = '(?:(?:the|my|your|his|her|its|our|their) )?(?:\\w+ )?(?:prices?|rates?|wages?|tax(?:es)?|rents?|salar(?:y|ies))(?=$| (?:and|but|or|because|when|again|so|in|on|at|last|this|every|yesterday|by|to|too|after|before|for|from|for)\\b)';
 /** The verbs after which "rápido" says how something is done. */
 const QUICKLY = '(?:cresc*|dirig*|fal*|corr*|ca[ií]*|and*|com[aei]*|aprend*|pass*|mud*|vend*|trabalh*|respond*|desc*|acontec*|termin*|v[aá]|vai|foi|beb*|escrev*|leia*|leu)(?: (?:muito|tão|mais|bem|bastante))? (?:rápido|depressa)|rapidamente|rapidinho';
 
 /**
  * Each row: what the Portuguese says; what English may say for it, the first one standing for all; where that does not go.
  * In Portuguese, "*" is any ending. In English, "gift+" is one and more than one, "look~" a verb in all its forms, "speak~spoke~spoken" one that is irregular, "hard/harder/hardest" forms in the same order.
- * "in|to _ at" leaves alone what comes after "in" and "to" or before "at". "!not" leaves alone the whole sentence that has it.
+ * "in|to _ at" leaves alone what comes after "in" and "to" or before "at", and a "$" in the last place, what ends the sentence. "!not" leaves alone the whole sentence that has it.
+ * "turn~ <down>" has a piece that goes after a pronoun: "she turned it down", and never "she turned down it".
  */
 const ROWS = `
 de novo|novamente|outra vez|mais uma vez; again|once more|one more time; !not|never|nobody
@@ -97,7 +100,7 @@ lig(?:ar|ou|uei|o|a|am|aram|ava|avam|ue|uem|ando|aria|ado)|telefon(?:ar|ou|ei|am
 volt*; return~|come~came~come back
 volt*; return~|go~went~gone back
 compr*; buy~bought~bought|purchase~
-pare[cç]*; look~|seem~; _ at|for|to|that
+pare[cç]*; look~|seem~; _ at|for|to|that|i|you|he|she|it|we|they|there|nobody|somebody|everybody
 brinc*; joking|kidding
 consert*; fix~|repair~
 ador*; love~|adore~
@@ -146,7 +149,7 @@ machu[cq]*; injure~|hurt~hurt~hurt
 observ*; watch~|observe~
 reform*; renovate~|remodel~
 analis*; analyze~|examine~|review~
-resolv*; solve~|resolve~|fix~|sort~ out|work~ out
+resolv*; solve~|resolve~|fix~|sort~ <out>|work~ <out>
 pens*; think~thought~thought about|think~thought~thought of; _ it|that|this|what|how|whether
 assassin*; murderer+|killer+
 centavo*; cent+|penny+
@@ -170,9 +173,12 @@ conven[cç]*; convince~|persuade~
 irrit*; annoy~|irritate~|bother~
 grit*; shout~|yell~|scream~
 apare[cç]*; appear~|show~ up|turn~ up
-invent*; invent~|make~made~made up
-devolv*; return~|give~gave~given back
-recus*; refuse~|turn~ down|decline~|reject~; _ to
+invent*; invent~|make~made~made <up>
+devolv*; return~|give~gave~given <back>
+recus*; refuse~|turn~ <down>|decline~|reject~; _ to
+cheg* (?:em|para|pra|a) casa; get~got~gotten home|arrive~ home|come~came~come home
+cheg*; arrive~|come~came~come|get~got~gotten here|get~got~gotten there|arrive~ here|arrive~ there|come~came~come here|show~ up; _ to|at|in|into|on|onto|home|from|with|as|back|up|down|out|off|over|across|around|along|through|true|here|there
+cheg*; get~got~gotten to|arrive~ at|reach~; _ (?!(?:the|my|your|his|her|its|our|their|this|that)\\b)\\w+|(?:my|your|his|her|our|their) (?:wife|husband|mother|father|brother|sister|boss|friends?)
 apert*; press~|push~
 chor*; cry~|weep~wept~wept
 receb*; receive~|get~got~gotten
@@ -182,13 +188,13 @@ dispar*; soar~|skyrocket~|shoot~shot~shot up
 quebr*|fali*; fail~|go~went~gone bankrupt|go~went~gone under|go~went~gone broke|go~went~gone bust|collapse~
 me pergunt*|pergunt*-me; wonder~|ask~ myself
 imped*; prevent~|stop~|keep~kept~kept
-fi(?:c(?!h)|qu)*; get~got~gotten|become~became~become|grow~grew~grown; _ to|the|an?|my|your|his|her|its|our|their|it|me|you|him|us|them|up|in|out|off|on|home|here|there|back|into|away|this|that|these|those|some|any|no|over
+fi(?:c(?!h)|qu)*; get~got~gotten|become~became~become|grow~grew~grown; _ to|the|an?|my|your|his|her|its|our|their|it|me|you|him|us|them|up|in|out|off|on|home|here|there|back|into|away|this|that|these|those|some|any|no|over|i|he|she|we|they|and|but|or|because|when|while|until|by|at|for|since|from|every|last|$
 divert* (?:muito|bastante|demais|tanto); have~had~had a great time|have~had~had a lot of fun|have~had~had lots of fun|have~had~had so much fun|have~had~had a really good time
 entr(?:ar|ou|o|a|am|aram|ava|avam|ando|em|e|ei|amos); enter~|come~came~come into|go~went~gone into|walk~ into|get~got~gotten into|step~ into|come~came~come in|go~went~gone in|walk~ in|get~got~gotten in|step~ in; !car|cars|taxi|cab|truck|van|boat
 (?:ir|ido|indo|vou|vai|vamos|vão|vá|fui|foi|fomos|foram|ia|iam|for|forem|fosse|saiu|saíram|sair) embora|se (?:foi|foram); leave~left~left|go~went~gone away|get~got~gotten going|take~took~taken off|get~got~gotten out of here; _ the|an?|my|your|his|her|its|our|their|it|me|him|us|them|home|town|school|work
 ${FALLS}; fall~fell~fallen|drop~|go~went~gone down|come~came~come down|decrease~|decline~; _ into|out|off|asleep|apart|behind|down|in love
-${RISES}; rise~rose~risen|go~went~gone up|increase~|climb~
-${RAISES}; increase~|raise~|put~put~put up
+${RISES}; rise~rose~risen|go~went~gone up|increase~|climb~; _ ${THESE_PRICES}
+${RAISES}; increase~|raise~|put~put~put <up>
 comov*; moving|touching
 comov*; moved|touched
 preocup*; worried|concerned
@@ -241,7 +247,9 @@ const HELPER = 'have|has|had|having|be|been|being|am|is|are|was|were', OPENS = '
 /** Where a participle stands: "has already spoken", "have you ever spoken", "she had her heart broken". */
 const AFTER_HELPER = new RegExp([`\\b(?:${HELPER}|get|gets|got|getting)(?: (?:not|never|always|just|ever|also|all|both|still|been|being|already|often|\\w+ly))* $`,
   `^(?:(?:what|which|who|whose|where|when|why|how)(?: \\w+){0,3}? )?(?:${HELPER})(?: (?!(?:${OPENS})\\b)[\\w']+){1,4} $`,
-  `\\b(?:have|has|had|having|get|gets|got|getting|want|need|see|saw|seen|hear|heard|keep|kept|leave|left|find|found)(?: (?!(?:${OPENS}|i|you|he|she|it|we|they|to|nobody|somebody|everybody)\\b)[\\w']+){1,4} $`].join('|'));
+].join('|'));
+/** The same after somebody or something: "she had her heart broken". What only somebody does by themselves is not done to anything: "the children have left, the house began to talk". */
+const AFTER_THING = new RegExp(`\\b(?:have|has|had|having|get|gets|got|getting|want|need|see|saw|seen|hear|heard|keep|kept|leave|left|find|found)(?: (?!(?:${OPENS}|i|you|he|she|it|we|they|to|nobody|somebody|everybody)\\b)[\\w']+){1,4} $`), BY_ITSELF = /^(?:begin|become|grow|go|come|rise|fall)\b/;
 /** "The call", "his return": the same word as a verb, and it is a noun. */
 const AFTER_DETERMINER = /\b(?:the|an?|my|your|his|its|our|their|this|no|any|some|every|each) $/;
 /** "To shut", "did the man shut", "shut the door!": the bare verb. */
@@ -250,11 +258,14 @@ const AFTER_BARE = /(?:^|\b(?:to|please|(?:let|make|makes|made|help|helps|helped
 const PAST = /(?:ei|ou|eu|iu|[aeií]ram|[aeí]ste|ava|avam|iam?|foi)$/i;
 
 const FAMILIES = ROWS.map(([said, words, where = '']) => {
-  const members = words.split('|').map(formsOf), verbs = VERB.test(words), places = new Map();
+  const names = words.split('|'), members = names.map(w => formsOf(w.replace(/[<>]/g, ''))), verbs = VERB.test(words), places = new Map();
   members.forEach((forms, m) => forms.forEach((f, n) => { if (!places.has(f)) places.set(f, { m, n }); }));
-  const any = [...places.keys()].sort((a, b) => b.length - a.length).join('|'), [before, after] = where.startsWith('!') ? [] : where.split('_').map(x => x.trim());
+  const split = names.flatMap((w, m) => (w.includes('<') ? members[m] : [])).map(f => f.split(' ')), parts = n => [...new Set(split.map(f => f[n]))].join('|');
+  const any = [...places.keys()].sort((a, b) => b.length - a.length).map(f => (split.some(x => x.join(' ') === f) ? `${f}(?! (?:it|them|me|you|him|us)\\b)` : f)).join('|');
+  const [before, after] = where.startsWith('!') ? [] : where.split('_').map(x => x.trim());
   return { said: says(said), members, verbs, places, never: where.startsWith('!') && new RegExp(`\\b(?:${where.slice(1)})\\b`),
-    any: new RegExp(`${before ? `(?<!\\b(?:${before}) )` : ''}\\b(?:(an?) )?(${any})(?!\\w)${after ? `(?! (?:${after})\\b)` : ''}`, 'g') };
+    split: split.length > 0 && new RegExp(`\\b(${parts(0)}) (it|them|me|you|him|us|her) (${parts(1)})(?!\\w)`, 'g'),
+    any: new RegExp(`${before ? `(?<!\\b(?:${before}) )` : ''}\\b(?:(an?) )?(${any})(?!\\w)${after ? `(?! (?:${after.replace('|$', '')})\\b)${after.endsWith('|$') ? '(?!$)' : ''}` : ''}`, 'g') };
 });
 
 /** The families whose word a sentence in Portuguese has, and whether that word is a verb in the past. The same sentence is asked about many times in a row. */
@@ -263,12 +274,13 @@ const opened = from => FAMILIES.flatMap(f => { const word = f.said.exec(from)?.[
 const openTo = from => (last.from === from ? last.open : (last = { from, open: opened(from) }).open);
 /** The families that a pair opens: the Portuguese has the word, and the English does not set one of them against another. */
 export function familiesOf(from, target) {
-  return openTo(from).filter(f => !(f.never && f.never.test(target)) && new Set([...target.matchAll(f.any)].map(([, , w]) => f.places.get(w).m)).size === 1);
+  const used = f => [...[...target.matchAll(f.any)].map(([, , w]) => w), ...(f.split ? [...target.matchAll(f.split)].map(([, verb, , piece]) => `${verb} ${piece}`) : [])].flatMap(w => f.places.get(w)?.m ?? []);
+  return openTo(from).filter(f => !(f.never && f.never.test(target)) && new Set(used(f)).size === 1);
 }
 
 /** Which form of the verb it is there: 0 the bare one, 1 -s, 2 -ing, 3 the past, 4 the participle. Nothing when English does not have it there: "has spoke". */
 function formAt(forms, n, before, past) {
-  const helped = AFTER_HELPER.test(before) && !AFTER_BARE.test(before);
+  const helped = (AFTER_HELPER.test(before) || (!BY_ITSELF.test(forms[0]) && AFTER_THING.test(before))) && !AFTER_BARE.test(before);
   if (n === 1 || n === 2) return n;
   if (helped) return forms[4] === forms[n] ? 4 : n === 0 ? 0 : undefined;
   if (forms[3] !== forms[n]) return n === 0 ? 0 : undefined;
@@ -276,16 +288,26 @@ function formAt(forms, n, before, past) {
   return n === 0 && (AFTER_BARE.test(before) || !(past || third(before.trim().split(' ').at(-1)))) ? 0 : 3;
 }
 
-/** Every word of those families turned into the first one. A form that English does not have there stays: "a intelligent man", "has spoke". */
-export const unified = (s, families) => families.reduce((text, f) => text.replace(f.any, (all, article, word, at) => {
-  const { m, n } = f.places.get(word), forms = f.members[m], before = text.slice(0, at);
-  if (article && (article === 'an') !== vowel(word)) return all;
-  if (f.verbs && n < 2 && (article || AFTER_DETERMINER.test(before))) return all;
+/** The first word of the family in the form that another one has there. Nothing when English does not have that form there. */
+function firstFor(f, word, before, article) {
+  const place = f.places.get(word);
+  if (!place) return undefined;
+  const { m, n } = place, forms = f.members[m];
+  if (f.verbs && n < 2 && (article || AFTER_DETERMINER.test(before))) return undefined;
   const form = f.verbs && forms.length > 1 ? formAt(forms, n, before, f.past) : n;
-  if (form === undefined) return all;
-  const one = f.members[0][form] ?? f.members[0][0];
-  return article ? `${vowel(one) ? 'an' : 'a'} ${one}` : one;
-}), s);
+  return form === undefined ? undefined : f.members[0][form] ?? f.members[0][0];
+}
+
+/** Every word of those families turned into the first one. A form that English does not have there stays: "a intelligent man", "has spoke". */
+export const unified = (s, families) => families.reduce((before, f) => {
+  const text = f.split ? before.replace(f.split, (all, verb, who, piece, at) => { const one = firstFor(f, `${verb} ${piece}`, before.slice(0, at)); return one ? `${one} ${who}` : all; }) : before;
+  return text.replace(f.any, (all, article, word, at) => {
+    if (article && (article === 'an') !== vowel(word)) return all;
+    const one = firstFor(f, word, text.slice(0, at), article);
+    if (one === undefined) return all;
+    return article ? `${vowel(one) ? 'an' : 'a'} ${one}` : one;
+  });
+}, s);
 
 /** Every word that these families can put in the place of another. */
 export const wordsOf = families => families.flatMap(f => f.members.flat());

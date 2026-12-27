@@ -19,6 +19,8 @@ export const bare = s => s.replace(/\{([^}|]+)(?:\|[^}]*)?\}/g, '$1');
 const joined = (before, o) => (/^['’]/.test(o) ? before.trimEnd() : /\p{L}$/u.test(before) && /^(?!n['’]t)\p{L}/u.test(o) ? `${before} ` : before) + o;
 /** Every sentence that the marks stand for, the best one first: "{It's|It is} {cold|~freezing}." -> It's cold. It's freezing. It is cold. It is freezing. */
 export const spread = s => gapsIn(s).reduce((all, p) => all.flatMap(before => (Array.isArray(p) ? p.map(o => joined(before, o.replace(/^~/, ''))) : [before + p])), ['']);
+/** The sentence with one text in each of its gaps. */
+export function inPlace(stem, texts) { let i = 0; return stem.reduce((before, p) => (Array.isArray(p) ? joined(before, texts[i++]) : before + p), ''); }
 
 /** Without what is in parentheses, which is a clue for the gap and not a part of the sentence: "Come with {me} (I)." -> "Come with {me}." */
 export const unclued = s => s.replace(/\s*\([^()]*\)/g, '').trim();

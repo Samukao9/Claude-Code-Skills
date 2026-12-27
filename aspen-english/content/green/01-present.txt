@@ -330,7 +330,7 @@ Explain the difference between "I'm working" and "I'm at work."
 ~test
 ? Shh! The baby {is sleeping|'s sleeping}. (sleep)
 ? [Passe para a negativa] They are using this table. => They aren't using this table. | They're not using this table.
-? [Diga em inglês] Estou procurando um emprego em Chicago neste mês. => I'm looking for a job in Chicago this month.
+? [Diga em inglês] Estou procurando um emprego em Chicago neste mês. => I'm looking for a job in Chicago this month. | I'm looking for a job this month in Chicago. | I'm in Chicago this month looking for a job. | I'm in Chicago looking for a job this month.
 ? [Corrija] Why you are laughing? I not joking. => Why are you laughing? I'm not joking.
 open: You are lost in a big parking lot, talking to a friend on the phone. Describe what you can see and what people are doing, so your friend can find you.
 

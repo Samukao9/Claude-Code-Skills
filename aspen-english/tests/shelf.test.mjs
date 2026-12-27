@@ -9,7 +9,7 @@ import { keepFile, keptFile, keptKeys, dropFile, PART } from '../app/js/shelf.js
 function database({ refuse = () => null, sync = false } = {}) {
   const kept = new Map(), later = fn => setTimeout(fn, 0);
   const store = tx => {
-    const ask = work => { const req = {}; later(() => { try { req.result = work(); req.onsuccess?.(); } catch (e) { req.error = e; tx.error = e; tx.failed = true; } }); return req; };
+    const ask = work => { const req = {}; tx.waiting++; later(() => { try { req.result = work(); req.onsuccess?.(); } catch (e) { req.error = e; tx.error = e; tx.failed = true; } tx.waiting--; }); return req; };
     return {
       put(v, k) { const no = refuse(v, k); if (no && sync) throw no; return ask(() => { if (no) throw no; tx.changes.push(() => kept.set(k, v)); }); },
       get: k => ask(() => kept.get(k)), getAllKeys: () => ask(() => [...kept.keys()].sort()), delete: k => ask(() => { tx.changes.push(() => kept.delete(k)); }),
@@ -17,8 +17,9 @@ function database({ refuse = () => null, sync = false } = {}) {
   };
   globalThis.indexedDB = { open() {
     const req = { result: { close() {}, createObjectStore() {}, transaction() {
-      const tx = { changes: [], objectStore: () => store(tx) };
-      setTimeout(() => { if (tx.failed) { tx.onabort?.(); return; } tx.changes.forEach(c => c()); tx.oncomplete?.(); }, 3);
+      // It ends when nothing is asked any more, however long that takes.
+      const tx = { changes: [], waiting: 0, objectStore: () => store(tx) }, end = () => { if (tx.failed) tx.onabort?.(); else if (tx.waiting) later(end); else { tx.changes.forEach(c => c()); tx.oncomplete?.(); } };
+      later(end);
       return tx;
     } } };
     later(() => req.onsuccess());

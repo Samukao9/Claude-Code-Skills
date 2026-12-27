@@ -3,6 +3,7 @@
 import { sOf, ingOf } from './tenses.js';
 import { says, formsOf } from './families.js';
 import { third, agrees } from './agree.js';
+import { crosses, happened } from './clause.js';
 import { pastOf, participleOf, fromPast, fromParticiple, fromIng } from './irregular.js';
 
 const ONE = 'i|you|he|she|it|we|they', HELPER = 'am|is|are|was|were|can|could|will|would|should|must|might|may', HAS = 'the|my|your|his|her|its|our|their|this|that|these|those';
@@ -13,7 +14,7 @@ const SPAN = "((?:(?!(?:and|but|or|because|so|if|when|while|that|who)\\b)[\\w'-]
 const TAIL = SPAN.replace('that|who', `that|who|what|i|he|she|we|they`);
 
 /** Who does it, with the noun at the end: "she", "the store". */
-const WHO = `(?:${ONE}|nobody|somebody|everybody|people|children|(?:${HAS}) (?:(?!(?:and|or|but)\\b)\\w+ )??(?!(?:and|or|but)\\b)\\w+)`, AUX = 'do|does|did|am|is|are|was|were|can|could|will|would|should|have|has|had';
+const NOUN = '(?!(?:and|or|but|the|an?|my|your|his|her|its|our|their|this|that)\\b)', WHO = `\\b(?:${ONE}|nobody|somebody|everybody|people|children|(?:${HAS}) (?:${NOUN}\\w+ )??${NOUN}\\w+)`, AUX = 'do|does|did|am|is|are|was|were|can|could|will|would|should|have|has|had';
 const last = who => who.split(' ').at(-1);
 /** Does it begin with a helper? "Had lunch" does not, and "had had lunch" does. */
 const helps = rest => /^(?:am|is|are|was|were) /.test(rest) || (/^(?:have|has|had) /.test(rest) && fromParticiple(rest.split(' ')[1]).length > 0);
@@ -48,7 +49,8 @@ function pieces(t) {
   let all = [''], at = 0;
   for (const m of t.matchAll(SPLIT)) {
     const [found, verb] = m, piece = m[2] ?? m[5], object = m[3] ?? m[4];
-    if (!PAIRS.has(`${verb} ${piece}`)) continue;
+    // "The shop closed, the prices came down" is no "close down the prices".
+    if (!PAIRS.has(`${verb} ${piece}`) || object.split(' ').slice(2).some(happened)) continue;
     all = all.flatMap(a => [`${piece} ${object}`, `${object} ${piece}`].map(rest => `${a}${t.slice(at, m.index)}${verb} ${rest}`));
     at = m.index + found.length;
   }
@@ -58,6 +60,8 @@ const FIRST = 'are|were|can|could|will|would|should|must|might|may', isDone = w 
 
 const always = () => true, whole = (t, one) => one, simple = (t, one) => one && !/\b(?:and|but|or|because|when|if|who|that|while|before|after|until)\b/.test(t);
 const STATE = 'know|want|like|need|think|believe|understand|remember|love|hate|agree|feel|live|work|see|hear|prefer|mean', FOND = 'like|love|enjoy|miss|need|want|hate';
+/** What stays as it is and does not happen again and again: "he would tell stories", and never "people would trust banks". */
+const STILL = `be|have|${STATE}|${FOND}|trust|doubt|own|belong|seem|appear|cost|contain|consist|depend|deserve|exist|hope|wish|matter|owe|possess|recognize|suppose|adore|dislike|detest|envy|care|respect|admire|fear|weigh|involve|include|lack|smell|taste|sound|resemble`;
 const NEGATED = "((?:\\b(?:not|never|nobody)|^(?:is|are|was|were|do|does|did|have|has|can|will|would)) (?:(?!(?:and|but|or|so|because|how|too|as|very)\\b)[\\w']+ ){0,6}?)";
 const NOT = /\b(?:not|never|nobody|no|without|hardly)\b/;
 const ASKED = /^(?:am|is|are|was|were|do|does|did|have|has|had|can|could|will|would|should)\b/;
@@ -86,7 +90,7 @@ const usedTo = t => {
   return at < 0 || /^(?:not|did|had|was|were|been)$/.test(list[at - 1]) || /^(?:had|did|heard|met|died)$/.test(list[at]) ? [] : fromPast(list[at]).map(v => [...list.slice(0, at), 'used to', v, ...list.slice(at + 1)].join(' '));
 };
 const LONG = '(?:(?:about|almost|over|more than|less than|at least) )?(?:\\d+|an?|half an|many|several|a few) (?:\\w+ )?(?:seconds?|minutes?|hours?|days?|nights?|weeks?|months?|years?|decades?|while|time)\\b';
-const LASTS = 'wait|waited|waiting|sleep|slept|sleeping|work|worked|working|stay|stayed|staying|last|lasted|lasts|walk|walked|walking|talk|talked|talking|ski|skied|drive|drove|rest|rested|stood|sat|lived|studied|practiced|gone|been|home|here|there';
+const LASTS = 'wait|waited|waiting|sleep|slept|sleeping|work|worked|working|stay|stayed|staying|last|lasted|lasts|walk|walked|walking|talk|talked|talking|ski|skied|drive|drove|rest|rested|stood|sat|lived|studied|practiced|gone|home|here|there';
 const EASY = 'easy|easier|hard|harder|difficult|nice|good|great|fun|impossible|dangerous|important|better|boring|expensive|cheap|lovely|wonderful';
 /** The verb behind any form: "goes" and "went" are "go". */
 const verbsOf = form => { const past = [...new Set([...fromPast(form), ...fromParticiple(form)])]; return past.length ? past : [(/s$/.test(form) && baseOf(form)) || form]; };
@@ -119,7 +123,8 @@ const ROWS = [
     [`\\b(am|is|are|was|were|can|could|will) no longer ${SPAN}$`, '$1 not $2 anymore'],
     [`(?<!\\b(?:am|is|are|was|were|can|could|will) )\\b(?!(?:am|is|are|was|were|can|could|will)\\b)(\\w+) no longer (\\w+)( ${SPAN})?$`, (all, who, verb, rest = '') => { const base = third(who) ? baseOf(verb) : verb; return base ? `${who} ${doFor(who)} not ${base}${rest} anymore` : all; }],
     [`^(\\w+(?: \\w+)?) (have|has|am|is|are) not ${SPAN}yet$`, (all, who, helper, rest) => `${who} still ${helper} not ${rest.trim()}`],
-    [`^(\\w+(?: \\w+)?) still (have|has|am|is|are) not ${SPAN}$`, '$1 $2 not $3 yet'], [`\\bnot (?!yet\\b)${SPAN}yet$`, (all, rest) => `not yet ${rest.trim()}`], [`\\bnot yet ${SPAN}$`, 'not $1 yet'],
+    [`^(\\w+(?: \\w+)?) still (have|has|am|is|are) not ${SPAN}$`, '$1 $2 not $3 yet'], // An order keeps its "yet" at the end: "don't thank me yet".
+    [`(?<!(?<!\\b(?:i|you|we|they|these|those|people|children|kids|\\w+s) )\\bdo )\\bnot (?!yet\\b)${SPAN}yet$`, (all, rest) => (crosses(rest) ? all : `not yet ${rest.trim()}`)], [`\\bnot yet ${SPAN}$`, 'not $1 yet'],
     ['\\b(do|does|did) not have an? (?!(?:lot|few|little|bit)\\b)(?=\\w)', (all, helper) => `${{ do: 'have', does: 'has', did: 'had' }[helper]} no `]],
   ['talvez|quem sabe', always,
     [`^maybe (${WHO}) will (?!have\\b)(.+)$`, '$1 might $2'], [`^(${WHO}) (?:might|may) (?!(?:not )?have\\b)(.+)$`, 'maybe $1 will $2'],
@@ -159,8 +164,8 @@ const ROWS = [
   ['já', always, ['(?<!\\b(?:will|would|could|should|might|may|must|to|not) )(?:have|has) already (?!been\\b)(\\w+)', (all, pp) => `already ${toPast(pp)}`],
     ['(?<!\\b(?:am|is|are|was|were|have|has|had|be|been|not) )\\b(?!(?:am|is|are|was|were|have|has|had|be|been|not)\\b)(\\w+) already (\\w+)', (all, who, past) => (toParticiple(past) ? `${who} ${withS(who, 'have')} already ${toParticiple(past)}` : all)]],
   ['já', always,
-    [`\\balready ${TAIL}$`, '$1 already'], [`^((?:am|is|are|was|were|have|has|had) ${WHO}) ${TAIL}already$`, (all, who, rest) => `${who} already ${rest.trim()}`],
-    [`(?<!^(?:am|is|are|was|were|have|has|had|do|does|did) )\\b(${WHO}) (?!(?:not|never|already)\\b)${TAIL}already$`, (all, who, rest) => [`${who} already ${rest.trim()}`, ...(helps(rest) ? [`${who} ${rest.trim().replace(' ', ' already ')}`] : [])]],
+    [`\\balready ${TAIL}(?=$|(?:and|but|or|so|because|if|when|while|before|after|until)\\b)`, (all, rest) => (crosses(rest) ? all : `${rest.trim()} already${/ $/.test(rest) ? ' ' : ''}`)], [`^((?:am|is|are|was|were|have|has|had) ${WHO}) ${TAIL}already$`, (all, who, rest) => (crosses(rest) ? all : `${who} already ${rest.trim()}`)],
+    [`(?<!^(?:am|is|are|was|were|have|has|had|do|does|did) )\\b(${WHO}) (?!(?:not|never|already)\\b)${TAIL}already$`, (all, who, rest) => (crosses(rest) ? all : [`${who} already ${rest.trim()}`, ...(helps(rest) ? [`${who} ${rest.trim().replace(' ', ' already ')}`] : [])])],
     // "We have sold them" already says that it is done, and "we sold them" does not.
     ['\\b(have|has|had) already (?=\\w)', '$1 ']],
   // "I only found one" and "I found only one".
@@ -217,7 +222,7 @@ const ROWS = [
     [`^(?:was|were) (${WHO}|\\w+) (${GOT})\\b`, 'did $1 get $2'], [`^did (${WHO}|\\w+) get (${GOT})\\b`, (all, who, pp) => `${wasFor(last(who))} ${who} ${pp}`]],
   ['tod[oa]|inteir[oa]', always, ['(?<!\\bfor )\\b(?:all|the whole|the entire) (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)\\b(?: long\\b)?', 'for the whole $1']],
   ['', always, [`\\b(there|\\w+) used to be\\b`, (all, who) => (who === 'there' ? ['there was', 'there were'] : `${who} ${wasFor(who)}`)],
-    [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!be\\b)(\\w+)`, (all, verb) => pastOf(verb)], [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!(?:be|have|${STATE})\\b)(?=\\w)`, 'would '],
+    [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!be\\b)(\\w+)`, (all, verb) => pastOf(verb)], [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!(?:${STILL})\\b)(?=\\w)`, 'would '],
     ['\\bdid (\\w+(?: \\w+)?) use to\\b', 'did $1']],
   [IMPERFECT, t => !TIME.test(t) && simple(t, true), usedTo],
   ['era|eram', t => !TIME.test(t) && simple(t, true), ['^(i|you|he|she|we|they) (?:was|were) (?!not\\b|\\w+ing\\b|born\\b|\\d)(?=\\w)', '$1 used to be ']],
@@ -237,10 +242,10 @@ const ROWS = [
   ['(?:antes|depois) de (?:se )?\\p{L}+[aeio]r(?:-se)?', always,
     [`\\b(before|after) (?:${ONE}) (?:(?:have|has|had) )?(?!(?:am|is|are|was|were|do|does|did|can|could|will|would|not|have|has|had)\\b)(\\w+)`, (all, link, verb) => verbsOf(verb).map(v => `${link} ${ingOf(v)}`)],
     clause('before|after', (who, ing, then) => fromIng(ing).map(v => `${who} ${then ? pastOf(v) : withS(who, v)}`))],
-  ['enquanto|ao', always,
+  ['enquanto|ao(?! passo)', always,
     [`\\bwhile (?:${ONE}) (?:am|is|are|was|were) (?=\\w+ing\\b)`, 'while '], [`\\bwhile (${ONE}) (am|is|are|was|were) (\\w+ing)\\b`, (all, who, be, ing) => (fromIng(ing).length ? fromIng(ing).map(v => `while ${who} ${/^was|^were/.test(be) ? pastOf(v) : withS(who, v)}`) : all)],
     [`\\bwhile (${ONE}) (?!(?:am|is|are|was|were|have|has|had|can|could|will|would|do|does|did)\\b)(\\w+)`, (all, who, verb) => verbsOf(verb).map(v => `while ${who} ${fromPast(verb).length ? wasFor(who) : beFor(who)} ${ingOf(v)}`)],
-    clause('while', (who, ing, then) => [`${who} ${then ? wasFor(who) : beFor(who)} ${ing}`]), [`\\bwhile (?=${WHOLE})`, 'as ']],
+    clause('while', (who, ing, then) => [`${who} ${then ? wasFor(who) : beFor(who)} ${ing}`]), [`\\bwhile (?=${WHOLE})(?!(?:[\\w']+ ){1,3}(?:(?:am|is|are|was|were) (?!\\w+ing\\b)|(?:has|have|had|(?:${STATE}|${FOND}|cost|own|earn)s?)\\b))`, 'as ']],
   ['(?:a|com|para|pra|de|por|em) quem', whole, ['^who (do|does|did|is|are|was|were|can|could|should|will|would|have|has|had) (.+) (to|with|for|from|about|at)$', (all, helper, rest, word) => (word === 'to' ? ['to', 'with'] : [word]).map(w => `${w} whom ${helper} ${rest}`)]],
   ['qual|quais|que', always, ['^((?:in|on|at|from|to|for|with) )?which (?!(?:one|ones|of|way|is|are|was|were|do|does|did|should|would|can|will)\\b)(?=\\w)', '$1what '],
     ['\\bwhat (?=(?:color|size|day|page|door|room|team|movie|film|book|trail|run|country|state|city|language|bus|train|station|floor|song|word|month|year|side|street|school|class|unit|number)\\b)', 'which ']],
@@ -256,6 +261,7 @@ const ROWS = [
   ['(?<!(?:me|te|lhe|nos|lhes) )(?:diss*|diz|dizem|dizia*) que', always, [`\\bsaid (?=(?:that )?${WHOLE})`, 'told me '], [`\\bsays (?=(?:that )?${WHOLE})`, 'tells me ']],
   ['alguns|algumas', always, ...['some', 'a few', 'several'].map(x => [`(?<!\\b(?:only|in|just) )\\b(?:some|a few|several) of (?=(?:us|you|them|${HAS})\\b)`, `${x} of `])],
   ['(?<!muito )bem', t => !NOT.test(t), ['\\b(?:very|really|pretty|quite) (?!much\\b)(?=\\w)', () => ['very ', 'pretty ', 'quite ']]],
+  ['pare[cç]*', always, [`\\bit (?:looks|seems|sounds) (?:like|that|as if|as though) (?=${WHOLE})`, () => ['it looks like ', 'it seems like ', 'it seems that ', 'it seems ', 'it looks as if ', 'it looks as though ']], [`\\bit seems (?=${WHOLE})`, 'it looks like ']],
   ['sum*|desaparec*', always, ['(\\w+) (?:is|are) gone\\b', (all, who) => [`${who} disappeared`, `${who} ${withS(who, 'have')} disappeared`]], ['(\\w+) (?:have |has )?(?:disappeared|vanished)\\b', (all, who) => `${who} ${beFor(who)} gone`]],
   // "The bear took the sandwich and it left": Portuguese has no "ele" there.
   [from => !HE_SHE.test(from), always, [`^((?:${HAS}|an?) (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) (?:he|she|it|they) (?=\\w)`, '$1 '],
@@ -274,7 +280,8 @@ const ROWS = [
   ['um dia|algum dia', t => FUTURE.test(t), ['\\bone day\\b', 'someday']],
   ['alto', always, ["\\b((?:breath|talk|speak|spoke|sing|sang|snor|laugh|yell|cr[iy]|play|shout|sneez|scream|read)\\w*(?: [\\w']+){0,3}?) loud(?=$| (?:and|but|that|when|in|at)\\b)", '$1 loudly'], ['(?<!\\b(?:more|most) )\\bloudly(?=$| (?:and|but|that|when|in|at)\\b)', 'loud']],
   ['acordad*', always, [`\\b(am|is|are|was|were|be|been|still|already|${ONE}) awake\\b`, '$1 up']],
-  ['porque|já que|visto que', always, [`(?<=\\w )(because|since|as) (?=${WHOLE})`, () => ['because ', 'since ', 'as ']]],
+  // "Not because", "only because", "it is because": there the reason is the news, and "as" and "since" do not give one.
+  ['porque|já que|visto que', t => !/\b(?:not|only|just|simply|partly|mainly|is|was) because\b/.test(t), [`(?<=\\w )(because|since|as) (?=${WHOLE})`, () => ['because ', 'since ', 'as ']]],
   ['como', always, [`^(because|since|as) (?=${WHOLE})`, () => ['because ', 'since ', 'as ']]],
   ['tant*', t => !/\bso (?:much|many)\b.*\bthat\b/.test(t), ['\\bso (much|many)\\b(?! as\\b)', (all, much) => [`this ${much}`, `that ${much}`]]],
   ['tod[oa]s [oa]s', always, [`\\ball the (?=${GAP}${PLURAL})`, 'all '], [`\\ball (?!(?:${HAS}|of|right)\\b)(?=${GAP}${PLURAL})`, 'all the ']],

@@ -101,7 +101,7 @@ Which day of your life would you put on a calendar for everybody? What happened,
 ~test
 ? Let's meet __ Friday night. :: on | in | at
 ? He finished the puzzle {in} two hours. (that's how long it took)
-? [Diga em inglês] Eu nasci em agosto, num domingo, à meia-noite. => I was born in August, on a Sunday, at midnight.
+? [Diga em inglês] Eu nasci em agosto, num domingo, à meia-noite. => I was born in August, on a Sunday, at midnight. | I was born on a Sunday, in August, at midnight.
 ? [Corrija] I'll see you in Monday at the morning, or on next week. => I'll see you on Monday morning, or next week. | I'll see you Monday morning, or next week.
 open: You're allowed to change one day in history, but only by moving it: another hour, another date, another season. Which day, and what happens now?
 
@@ -348,7 +348,7 @@ Describe a painting that doesn't exist: what's in it, on it, at the top, in the 
 ~test
 ? The dog's waiting __ the gate, as usual. :: at | in | on
 ? What's that {on} your shirt? Coffee? (a surface)
-? [Diga em inglês] Suas chaves estão na mesa, na cozinha. => Your keys are on the table in the kitchen. | Your keys are on the kitchen table. | The keys are on the table in the kitchen.
+? [Diga em inglês] Suas chaves estão na mesa, na cozinha. => Your keys are on the table in the kitchen. | Your keys are on the kitchen table. | The keys are on the table in the kitchen. | Your keys are in the kitchen on the table.
 ? [Corrija] There's somebody in the door with a cat at his head and a letter on his pocket. => There's somebody at the door with a cat on his head and a letter in his pocket.
 open: Guide somebody by phone through a dark house to one small object. You know the house by heart. They don't. Something else is in there.
 
@@ -888,7 +888,7 @@ By + a difference: "Prices went up by ten percent." "We won by one vote." || By 
 ? The rent has gone up __ fifty dollars. :: by | with | for || Quanto a mais. || by fifty dollars.
 By = beside, next to: "Come and sit by me." || By = ao lado de.
 ? There's somebody standing {by|~at} the window. (beside, two letters) || Perto, ao lado. || by the window.
-? [Diga em inglês] Eu te liguei sem querer. => I called you by mistake. | I called you by accident. | I didn't mean to call you. || Sem querer: by mistake. || I called you by mistake.
+? [Diga em inglês] Eu te liguei sem querer. => I called you by mistake. | I called you by accident. | I didn't mean to call you. | By mistake, I called you. || Sem querer: by mistake. || I called you by mistake.
 
 ~form
 use | after by | example
@@ -1747,7 +1747,7 @@ What do you think about when you can't sleep? What's the last thing you thought 
 ~test
 ? I've never heard __ that island. Does it exist? :: of | from | about it
 ? Remind me {to} buy bread, will you?
-? [Diga em inglês] Sonhei com você ontem à noite. => I {dreamed about|dreamed of|dreamt about|dreamt of|had a dream about} you last night.
+? [Diga em inglês] Sonhei com você ontem à noite. => I {dreamed about|dreamed of|dreamt about|dreamt of|had a dream about} you last night. | I dreamed last night about you.
 ? [Corrija] He complained with his boss of the noise, and she remembered him that he was the noise. => He complained to his boss about the noise, and she reminded him that he was the noise.
 open: Call somebody you haven't heard from for ten years. What did you dream about them? What reminded you of them? Say all of that before you tell them who you are.
 

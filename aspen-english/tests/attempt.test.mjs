@@ -176,6 +176,27 @@ test('right English that is not the form in training comes back without counting
   assert.deepEqual([test.status, test.last.verdict, test.gaps], ['open', 'aside', undefined], 'in a test nothing is said about the other gaps');
 });
 
+test('a gap with the Portuguese of its sentence in sight is never called wrong when the whole sentence is right', () => {
+  const q = { k: 'gap', stem: ['She ', ['sent'], ' the money, but it never ', ['came'], '.'], whole: { pt: 'Ela mandou o dinheiro, mas nunca chegou.', answers: ['She sent the money, but it never came.', 'She sent the money, but it never got here.'] } };
+  const gaps = (...answer) => submit(startAttempt(q), answer).gaps;
+  let a = submit(startAttempt(q), ['sent', 'got here']);
+  assert.deepEqual([a.status, a.tries, a.last.verdict], ['open', 0, 'aside']);
+  assert.deepEqual(a.gaps, ['right', 'aside']);
+  a = submit(a, ['sent', 'came']);
+  assert.equal(evidence(a), '1', 'what came back did not count');
+  assert.deepEqual(gaps('sent', 'arrived'), ['right', 'aside'], 'the words that the Portuguese opens count too');
+  assert.deepEqual(gaps('sent', 'comes'), ['right', 'wrong']);
+  assert.deepEqual(gaps('sended', 'arrived'), ['wrong', 'aside'], 'a mistake in one gap does not hide what is right in the other');
+  assert.equal(submit(startAttempt(q, { mode: 'test' }), ['sent', 'arrived']).last.verdict, 'aside');
+  const we = { k: 'gap', stem: [['You'], ' never know who ', ["you're"], ' sitting next to.'], whole: { pt: 'A gente nunca sabe do lado de quem está sentado.', answers: ["You never know who you're sitting next to.", "We never know who we're sitting next to."] } };
+  assert.deepEqual(submit(startAttempt(we), ['We', "we're"]).gaps, ['aside', 'aside'], 'two gaps that only fit together');
+  assert.deepEqual(submit(startAttempt(we), ['We', "you're"]).gaps, ['wrong', 'right']);
+  const where = { k: 'gap', stem: ['I know where ', ['he is'], '.'], whole: { pt: 'Eu sei onde ele está.', answers: ['I know where he is.'] } };
+  assert.deepEqual(submit(startAttempt(where), ["he's"]).gaps, ['wrong'], 'no short form at the end of a sentence');
+  const none = { ...q, whole: undefined };
+  assert.deepEqual(submit(startAttempt(none), ['sent', 'arrived']).gaps, ['right', 'wrong'], 'without the Portuguese only the options count');
+});
+
 test('the letters of the hint come from the right answer nearest to what the learner wrote', () => {
   const q = { k: 'full', lang: 'pt', stem: 'Esqueci a carteira em casa.', answers: ["I've left my wallet at home.", 'I forgot my wallet at home.'] };
   assert.equal(submit(startAttempt(q), 'I forgot my wallet in home.').hints[0], 'I forgot my wallet a_ home');

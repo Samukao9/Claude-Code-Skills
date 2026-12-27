@@ -2,6 +2,7 @@
 // The rules work on readings of core/check.js: small letters, no marks, contractions in full. They bring both sentences to one form, and that form is only for comparing.
 import { ingOf } from './tenses.js';
 import { words, agrees } from './agree.js';
+import { begins, governs, isBase } from './clause.js';
 import { says, familiesOf, unified, headOf, wordsOf } from './families.js';
 import { rewrites } from './rewrites.js';
 
@@ -11,32 +12,35 @@ const TWINS = Object.fromEntries(('kids>children kid>child mom>mother moms>mothe
   'advertisement>ad advertisements>ads mathematics>math sofa>couch sofas>couches garbage>trash hi>hello yeah>yes beside>next-to').split(' ').map(p => p.replace('-', ' ').split('>')));
 const twin = w => TWINS[w] ?? w;
 
-const HAS = '(?:the|my|your|his|her|its|our|their|this|that|these|those)';
+const HAS = '(?:the|my|your|his|her|its|our|their|this|that|these|those)', ASKED_WITH = 'do|does|did|is|are|was|were|have|has|had|can|could|will|would|should';
 const SUBJECT = 'i|you|he|she|it|we|they|there|this|these|those|the|an?|my|your|his|her|its|our|their|some|no|every|each|all|nobody|somebody|everybody|anybody|nothing|something|everything|people|children|kids|mrs?|ms|dr';
 const PREPOSITION = 'about|after|as|at|before|by|for|from|in|like|of|on|than|to|with';
 const BE = 'am|is|are|was|were|be|been';
-/** After these, "that" is a thing somebody points at, or belongs to them ("now that"). */
-const POINTS = `${BE}|${PREPOSITION}|and|or|but|now|do|does|did|done|doing`;
+/** What comes after "to" when it opens a verb: none of these. */
+const VERB_NEXT = `(?!(?:${SUBJECT}|${PREPOSITION}|${BE.replace('be|', '')}|and|but|or|so|because|if|when|who|what|where|why|how|that|me|him|us|them)\\b)(?=[a-z])`;
+/** After these, "that" is a thing somebody points at, or belongs to them ("now that", "it's not that I'm afraid"), or has no place at all ("because that"). */
+const POINTS = `${BE}|${PREPOSITION}|and|or|but|now|do|does|did|done|doing|not|if|when|because|while|until|unless|although|though|since|once|whenever|wherever|whatever|whoever|why|how|what|where|whether|which|whose|who|such|` +
+  'the|an?|my|your|its|our|their|every|no|i|he|she|we|they|can|could|will|would|fut|should|may|might|must|yesterday|today|tomorrow|tonight|then|maybe|always|never';
 const PERSON = 'people|person|man|men|woman|women|guys?|girls?|boys?|kids?|child|children|friends?|neighbors?|teachers?|students?|doctors?|customers?|workers?|bankers?|investors?|everybody|somebody|nobody|anybody|those|boss|brothers?|sisters?|father|mother';
 /** After these, "who" and "which" open a question inside the sentence: "I know who did it". */
-const ASKS = `${BE}|${PREPOSITION}|and|or|but|than|not|knows?|knew|known|asks?|asked|wonders?|wondered|tells?|told|says?|said|me|you|him|her|us|them|remembers?|remembered|forgets?|forgot|forgotten|guess|sure|` +
-  'matters?|cares?|understands?|understood|shows?|showed|finds?|found|out|sees?|saw|discovers?|discovered|decides?|decided|idea|exactly|explains?|explained|learns?|learned|chooses?|chose|mind';
+const ASKS = `${BE}|${PREPOSITION}|and|or|but|than|not|knows?|knew|known|knowing|ask(?:s|ed|ing)?|wonder(?:s|ed|ing)?|tells?|told|telling|says?|said|saying|me|you|him|her|us|them|(?:my|your|him|her|it)self|(?:our|your|them)selves|remember(?:s|ed|ing)?|forgets?|forgot|forgotten|forgetting|guess(?:ing)?|sure|` +
+  'matters?|cares?|understands?|understood|understanding|show(?:s|ed|ing)?|finds?|found|finding|out|sees?|saw|seeing|discover(?:s|ed|ing)?|decid(?:es?|ed|ing)|idea|exactly|explain(?:s|ed|ing)?|learn(?:s|ed|ing)?|chooses?|chose|choosing|mind';
 
 const INSTRUMENT = 'drums?|piano|guitar|violin|cello|bass|trumpet|trombone|tuba|flute|clarinet|saxophone|sax|harmonica|accordion|organ', MUSIC = 'play(?:s|ed|ing)?|learn(?:s|ed|ing)?|practic(?:e|es|ed|ing)|teach(?:es|ing)?|taught|stud(?:y|ies|ied|ying)';
 
 const SAME = [
   [`(?<!\\b(?:${HAS}|other|an?) )\\b(all|both|half) of (?=${HAS}\\b)`, '$1 '], ['\\bthank you\\b', 'thanks'], ['\\blots of\\b', 'a lot of'], ['\\bone another\\b', 'each other'], ['\\b(?:scared|frightened) (?=(?:of|to)\\b)', 'afraid '],
   ['\\bhave (i|you|we|they) got\\b', 'do $1 have'], ['\\bhas (he|she|it) got\\b', 'does $1 have'], ['\\bhave not got\\b', 'do not have'], ['\\bhas not got\\b', 'does not have'], ['\\b(have|has) got\\b', '$1'],
-  ['\\b(do|does|did|will|would|fut) not need to\\b', '$1 not have to'], [`\\b(help(?:s|ed|ing)? (?:me|you|him|her|it|us|them)) to (?!${HAS}\\b)`, '$1 '], ['\\bgoing to go to\\b', 'going to'], ['\\bin order to\\b', 'to'],
+  ['\\b(do|does|did|will|would|fut) not need to\\b', '$1 not have to'], [`\\b(help(?:s|ed|ing)? (?:me|you|him|her|it|us|them)) to ${VERB_NEXT}`, '$1 '], ['\\bgoing to go to\\b', 'going to'], ['\\bin order to\\b', 'to'],
   ['\\bcell (?=phones?\\b)', ''], ['\\baround (?=\\d|one\\b|noon\\b|midnight\\b)', 'about '], ['(?<!\\b(?:might|may|just|could) )as well\\b(?! as\\b)', 'too'], ['\\bclose to\\b', 'near'],
   ['\\ban entire\\b', 'a whole'], ['(?<!\\ba )\\bentire\\b', 'whole'], ['\\bone hour\\b', 'an hour'], ['\\ba half hour\\b', 'half an hour'], ['\\bone (second|minute|week|month|year)\\b', 'a $1'], ['\\ba (?:little )?bit\\b(?! of\\b)', 'a little'],
   ['\\bin the (spring|summer|fall|autumn|winter)\\b(?! of\\b)', 'in $1'], [`\\b(${MUSIC}) the (${INSTRUMENT})\\b`, '$1 $2'], ['\\b(learn(?:s|ed|ing)?|(?:teach(?:es|ing)?|taught)(?: [\\w\']+){1,2}) how to\\b', '$1 to'],
   ['\\b(think(?:s|ing)?|thought) of (?=\\w+ing\\b)', '$1 about '], ['(?<!\\b(?:best|worst|most|least) )\\bon (?=(?:mon|tues|wednes|thurs|fri|satur|sun)day\\b)', ''], ['\\bover (?=half\\b|an? (?:hundred|thousand|million|billion|dozen|minute|hour|day|week|month|year|decade|century)\\b)', 'more than '],
-  ['\\bthan to (?=[a-z])', 'than '], [`\\b(news|thing|problem|truth|fact|point|reason|idea|trouble|secret|catch|know|knows) (is|was) that (?=(?:${SUBJECT})\\b)`, '$1 $2 '], ['\\bwhich one (?=(?:do|does|did|is|are|was|were|would|should|will|can|has|have)\\b)', 'which '],
-  [`\\b(is|are|was|were) (${HAS} )?(\\w+) at home\\b`, '$1 $2$3 home'], ['\\b(keep|keeps|kept|keeping) on (?=\\w+ing\\b)', '$1 '], ['\\b(outside|inside|off) of\\b', '$1'], ['\\bexcept for\\b', 'except'], ['\\bthe (\\d+th|last|next) one to\\b', 'the $1 to'],
-  ['\\bthe people that\\b', 'people that'], [`(?<=\\w )(?<!\\b(?:${BE}|${PREPOSITION}|and|or) )whether (?!(?:or not|to)\\b|.*\\bor\\b)`, 'if '], [`\\bon the day (?=(?:that )?(?:${SUBJECT})\\b)`, 'the day '],
+  [`\\bthan to ${VERB_NEXT}`, 'than '], ['\\bwhich one (?=(?:do|does|did|is|are|was|were|would|should|will|can|has|have)\\b)', 'which '],
+  [`\\b(is|are|was|were) (${HAS} )?(\\w+) at home\\b`, '$1 $2$3 home'], ['\\b(keep|keeps|kept|keeping) on (?=\\w+ing\\b)', '$1 '], [`\\b(outside|inside|off) of(?= (?:${HAS}|an?|me|you|him|us|them|it|\\d+)\\b)`, '$1'], ['(?<=\\b(?:all|(?:every|any|no)\\w*)\\b.*) except for\\b', ' except'], ['\\bthe (\\d+th|last|next) one to\\b', 'the $1 to'],
+  ['(?<!\\b(?:\\d+|some|many|few|most|no|other|of|all) )\\bthe people that\\b', 'people that'], [`(?<=\\w )(?<!\\b(?:${BE}|${PREPOSITION}|and|or) )whether (?!(?:or not|to)\\b|.*\\bor\\b)`, 'if '], [`\\bon the day (?=(?:that )?(?:${SUBJECT})\\b)`, 'the day '],
   ['\\bought to\\b', 'should'], ['\\b(?:approximately|roughly) (?=\\d)', 'about '], ['\\bover (?=\\d)', 'more than '], ['\\b(?:under|fewer than) (?=\\d)', 'less than '], ['^at what time\\b', 'what time'],
-  [`\\b(${BE}|stay(?:s|ed|ing)?) at home\\b`, '$1 home'], ['\\bgive (me|him|her|us|them) a (?:call|ring)\\b', 'call $1'], ['\\bsome day\\b', 'someday'], ['\\b(talk(?:s|ed|ing)?|speak(?:s|ing)?|spoke|spoken) with\\b', '$1 to'], ['(?<!\\b(?:about|at|by|for|from|in|of|on|to|with) )whom\\b', 'who'],
+  [`\\b(${BE}|stay(?:s|ed|ing)?) at home\\b`, '$1 home'], ['\\bgive (me|him|her|us|them) a (?:call|ring)\\b', 'call $1'], ['\\bsome day\\b', 'someday'], ['\\b(talk(?:s|ed|ing)?|speak(?:s|ing)?|spoke|spoken) with\\b', '$1 to'], [`(?<!\\b(?:about|at|by|for|from|in|of|on|to|with) )\\bwhom (?=(?:(?:${ASKED_WITH}) )?(?:i|you|he|she|it|we|they|nobody|somebody|everybody|people|an?|${HAS})\\b)`, 'who '],
 ].map(([x, y]) => [new RegExp(x, 'g'), y]);
 
 /** What the expected sentence says can also be said with the second word. The other way round is not always true: "start the car". */
@@ -59,12 +63,15 @@ const ONLY = /(?<!^)(?<!\b(?:the|an|my|your|his|her|our|their|if|not) )\bonly\b(
 
 /** "Vou fazer" and "farei": English takes "will" or "be going to". */
 const FUTURE = /(?<!\p{L})(?:vou|vai|vamos|vão)(?: \p{L}+){0,3}? \p{L}*(?:[aei]r|ôr)(?!\p{L})|\p{L}{2,}(?:rá|rão|rei|remos)(?!\p{L})/iu;
-const BETWEEN = "((?: (?!(?:am|is|are)\\b)[\\w']+){0,4}?)", GOING = new RegExp(`((?:[\\w']+ ){0,2})\\b(am|is|are)${BETWEEN} going to (?!(?:${HAS}|an?|bed|school|church|town|college|jail)\\b)`, 'g');
-const ADVERB = words('not never always probably really still also just definitely certainly finally all both');
+const BETWEEN = "((?: (?!(?:am|is|are)\\b)[\\w']+){0,4}?)", GOING = new RegExp(`((?:[\\w']+ ){0,2})\\b(am|is|are)${BETWEEN} going to (?!(?:${HAS}|an?|bed|school|church|town|college|jail|i|you|he|she|it|we|they)\\b)`, 'g');
+const ADVERB = words('not never always ever probably really still also just only already even definitely certainly finally all both');
+/** Who may stand between "is" and "going to" in a question. Any other word is a name, and nothing or a word that asks comes before the verb: "what is Rafael going to do". */
+const WHOSE = new RegExp(`^(?:${SUBJECT})$`), ASKING = /(?:^|\b(?:what|which|who|where|when|why|how|and|but|or|so|then|now) )$/;
 /** One form for both: "I will call", "I am going to call" -> "I fut call". "Going to" before a place moves somebody and stays, and so does a verb that does not agree. */
 const future = s => s.replace(/\bwill\b/g, 'fut').replace(GOING, (all, before, be, between) => {
-  const [a, b] = before.trim().split(' ').slice(-2), last = b ?? a, inside = between.trim().split(' ').filter(Boolean), asked = inside.length > 0 && !ADVERB.has(inside[0]);
-  return agrees(be, asked ? inside.filter(w => !ADVERB.has(w)).at(-1) : last ?? '', !asked && a === 'and' && !!b) ? `${before}fut${between} ` : all;
+  const [a, b] = before.trim().split(' ').slice(-2), last = b ?? a, inside = between.trim().split(' ').filter(w => w && !ADVERB.has(w)), asked = inside.length > 0;
+  if (asked && !WHOSE.test(inside[0]) && !ASKING.test(before)) return all;
+  return agrees(be, asked ? inside.at(-1) : last ?? '', !asked && a === 'and' && !!b) ? `${before}fut${between} ` : all;
 });
 /** An arrangement, "I'm having dinner with her", also takes the verbs that the answer has in the future. The other way round it would happen now: "it's raining" is no "it's going to rain". */
 const arranged = (theirs, mine) => (mine.includes('fut ') ? [...new Set(mine.match(/[a-z]{2,}/g))].reduce((t, v) => t.replace(new RegExp(`\\b(?:am|is|are)${BETWEEN} ${ingOf(v)}\\b`, 'g'), `fut$1 ${v}`), theirs) : theirs);
@@ -117,9 +124,9 @@ const WHEN = [
 
 /** "Já" in a question is "yet", "ever", "already" or nothing, one of them at a time. */
 const asked = s => ((s.match(/\b(?:ever|already|yet)\b/g) ?? []).length === 1 ? s.replace(/^((?:have|has) (?!not\b)(?:(?:the|my|your|his|her|our|their) )?\w+) (?:ever|already)\b/, '$1').replace(/^((?:have|has) .+) yet$/, '$1') : s);
-/** "Isso", and what Portuguese leaves without a subject, is "it", "this" or "that". */
+/** "Isso", and what Portuguese leaves without a subject, is "it", "this" or "that". "Give back that" is English, and "give back it" is not. */
 const POINTED = /\b(?:it|this|that)\b/g;
-const pointed = s => ((s.match(POINTED) ?? []).length === 1 ? s.replace(new RegExp(`(?<!\\b(?:${BE}|than|like) )\\b(?:it|this|that)\\b`), 'this') : s);
+const pointed = s => ((s.match(POINTED) ?? []).length === 1 ? s.replace(new RegExp(`(?<!\\b(?:${BE}|than|like) )\\b(?:(?<!\\b(?:back|up|down|off|out|away) )it(?! (?:i|you|he|she|we|they|${HAS})\\b)|this|that)\\b`), 'this') : s);
 const NAMED = '(?=(?:not )?(?:an?|the|my|your|his|her|our|their)\\b(?! (?:quarter|half)\\b))';
 const unnamed = s => s.replace(new RegExp(`(^|\\b(?:and|but|because|so|if|when|think|guess|hope|know|sure|says?|said) )(?:this|that) (is|was) ${NAMED}`, 'g'), '$1it $2 ').replace(new RegExp(`^(is|was) (?:this|that) ${NAMED}`), '$1 it ');
 
@@ -132,7 +139,20 @@ const HOURS = says('às|à uma|são|é uma|horas?|meia|para as');
 
 /** The subject that opens the sentence may come back after "and", "but" and "or": "she opened the door and she saw the snow". */
 const OPENING = new RegExp(`^(?:(?:yesterday|today|tomorrow|now|then|sometimes|when|if|because|maybe|so|no|yes|well|(?:every|last|this|in|on|at) \\w+) )*(${ONE})\\b`);
-const resumed = s => { const who = OPENING.exec(s)?.[1]; return who ? s.replace(new RegExp(`\\b(and|but|or)( then)? ${who} (?=\\w)`, 'g'), (all, link, then = '') => `${link}${then} `) : s; };
+/** "I might study, or I open a truck": there the second verb is not under "might", and in "or open a truck" it is. After "not", "but" goes on without the helper, and what somebody wants or knows hangs from none. */
+const UNDER = words('can could will would fut should may might must do does did'), STATE = words('want need like love hate know think hope believe prefer'), MOVES = words('go goes going went gone walk walks walked drive drives drove come comes came get gets got ride rides rode run runs ran back way late');
+const hangs = list => list.some((w, i) => UNDER.has(w) || (w === 'to' && (list[i + 1] === 'be' || isBase(list[i + 1])) && !(list[i + 1] === 'work' && MOVES.has(list[i - 1]))));
+const resuming = free => s => {
+  const who = OPENING.exec(s)?.[1], list = s.split(' ');
+  return !who ? s : list.filter((w, i) => {
+    const link = list[i - 1] === 'then' ? list[i - 2] : list[i - 1];
+    if (w !== who || !/^(?:and|but|or)$/.test(link) || !begins(list, i)) return true;
+    const before = list.slice(0, i), after = list.slice(i + 1), at = after.findIndex(x => !ADVERB.has(x)), verb = after[at];
+    return !free && isBase(verb) && !STATE.has(verb) && after[at + 1] !== 'not' && hangs(before) && !(link === 'but' && before.includes('not'));
+  }).join(' ');
+};
+/** `eased`: only for the expected sentence, which knows who does it. "They can't raise wages, and risk losing everybody" is what "and they risk" says. */
+const resumed = resuming(false), eased = resuming(true);
 
 /** "By myself", "on my own" and "alone", when the person is the one of the sentence. For "a friend of mine", the Portuguese says whether it is "sozinha". */
 const alone = from => s => s.replace(/\b(?:(?:all )?by (my|your|him|her|it|our|them)sel(?:f|ves)|on (my|your|his|her|its|our|their) own(?=$| (?:and|but|or|in|at|on|for|because|when|since|last|this|yesterday|today|tonight|every|now|again|after|before|until|with|here|there)\b))\b/g, (all, a, b) => (new RegExp(`\\b${SELF[a ?? b]}\\b`).test(s) || ((SELF[a ?? b] === 'she' ? /sozinha/i : /sozinho/i).test(from) && /^(?:him|her|his)$/.test(a ?? b) && !new RegExp(`\\b(?:${ONE})\\b`).test(s)) ? 'alone' : all));
@@ -154,39 +174,56 @@ const names = text => (text.match(/(?<=[^.!?"] )\p{Lu}[\p{L}]+/gu) ?? []).map(w 
 const REPORTED = new RegExp("\\b(?:says?|said|thinks?|thought|knows?|knew|hopes?|hoped|believes?|believed|means?|meant|hears?|heard|guess|feels?|felt|sees?|saw|finds?|found|notice[sd]?|realize[sd]?|forgets?|forgot|remembers?|remembered|swears?|swore|promised?|sure|glad|sorry|afraid|told \\w+) (?:that )?(\\w+) (?=(?:can|could|will|would|should|might|may|must|is|are|was|were|has|have|had|do|does|did)(?:n?'t)?\\b|won't)", 'g');
 const reported = text => [...text.toLowerCase().matchAll(REPORTED)].map(([, who]) => who);
 const subjects = text => `(?:${[SUBJECT, ...names(text), ...reported(text)].join('|')})\\b`;
-const loose = text => new RegExp(`(?<=\\w)(?<!\\b(?:${POINTS})) that (?=${subjects(text)})`, 'gi');
+/** "The problem is that he snores" takes the clause without "that" too. */
+const MATTER = '\\b(?:news|thing|problem|truth|fact|point|reason|idea|trouble|secret|catch|know|knows) (?:is|was)';
+const loose = text => new RegExp(`(?:(?<=\\w)(?<!\\b(?:${POINTS}|in case))|(?<=${MATTER})) that (?=${subjects(text)})`, 'gi');
 /** "I think that he's right" -> "I think he's right". */
 export const thatless = text => text.replace(loose(text), ' ');
+/** The words that a mark parts in the expected sentence: "badge i" in "I've lost my badge. I had it this morning." No "that" goes between them. */
+const parted = text => new Set([...text.toLowerCase().matchAll(/([\p{L}\p{N}]+)(n't)?(?:'\p{L}+)?["')]*[.,!?;:]["')]*\s+(?=["'(]*([\p{L}\p{N}]+))/gu)].map(([, a, not, b]) => `${not ? 'not' : a} ${b}`));
+const PURPOSE = says('para que|pra que|de modo que|de forma que');
+/** The same in what the learner wrote, where the word has to come after one that takes it and before a clause: "I sold that the car" and "have that you left" keep it, and are not the expected sentence. `theirs`: one that has the word before the same two is enough. */
+function opened(drop, { theirs, parts, from }) {
+  return [drop, (all, at, text) => {
+    const list = text.split(' '), i = text.slice(0, at + all.length).split(' ').length - 1, before = list[i - 2];
+    if (theirs.some(t => `${t} `.includes(`${all}${list.slice(i, i + 2).join(' ')} `))) return ' ';
+    return begins(list, i) && !parts.has(`${before} ${list[i]}`) && (governs(list, i - 2, all.trim()) || (before === 'so' && PURPOSE.test(from))) ? ' ' : all;
+  }];
+}
 
-function rulesFor(target, from) {
+function rulesFor(target, from, theirs) {
   const subject = subjects(target), after = `(?<=\\w)(?<!\\b(?:${ASKS}))`;
   // The expected sentence says who is a person: "the goalie who".
   const person = `\\b(?:${[PERSON, ...[...target.matchAll(/(\w+) whom? /g)].map(m => m[1].toLowerCase())].join('|')})`;
-  const who = `${after}(?<=${person}) whom?`, which = `${after}(?<!${person}) which`;
-  return [
-    [loose(target), ' '],
-    // "My brother, who lives in Recife," takes no "that".
-    ...(/, (?:who|whom|which|whose)\b/.test(target) ? [] : [who, which].flatMap(w => [[new RegExp(`${w} (?=${subject})`, 'g'), ' '], [new RegExp(`${w}\\b`, 'g'), ' that']])),
+  const who = `${after}(?<=${person}) who`, which = `${after}(?<!${person}) which`;
+  // "My brother, who lives in Recife," takes no "that".
+  const aside = /, (?:who|whom|which|whose)\b/.test(target), drops = [loose(target), ...(aside ? [] : [`${who}m?`, which].map(w => new RegExp(`${w} (?=${subject})`, 'g')))];
+  const rules = [
+    ...(aside ? [] : [who, which].map(w => [new RegExp(`${w}\\b`, 'g'), ' that'])),
     ...SAME, [/\b(?:to|at) the films\b|\w+/g, twin], [/\bchildren'(?!\w)/g, "children's"],
     ...(ESSE.test(from) && !OTHER.test(from) ? [[/\bthat\b/g, 'this'], [/\bthose\b/g, 'these']] : []),
     ...(SO.test(from) ? [[ONLY, 'just']] : []),
     ...(from ? WHEN : []).flatMap(([said, rules]) => (said.test(from) ? rules : [])),
   ];
+  const known = { theirs, parts: parted(target), from };
+  return { theirs: [...drops.map(x => [x, ' ']), ...rules], mine: rules, spare: drops.map(x => opened(x, known)) };
 }
 const JA = says('já'), ISSO = says('(?<!(?:além|apesar) )[nd]?isso'), POINTS_AT = says('[nd]?est[ea]s?|[nd]?isto|[nd]?aquel[ea]s?|[nd]?aquilo|àquel[ea]s?'), SOMEBODY = says('ele*|ela*|[nd]?ele*|[nd]?ela*');
 /** The rules that look at the whole sentence. */
 const whole = from => [resumed, doing, none, alone(from), ...(JA.test(from) ? [asked] : []), ...(HOURS.test(from) ? [clock] : []),
   ...(POINTS_AT.test(from) ? [] : ISSO.test(from) ? [pointed] : ESSE.test(from) || SOMEBODY.test(from) ? [] : [unnamed])];
 
-/** @param {string[]} mine readings of the answer @param {string[]} theirs readings of `target` @param {string|true} from the Portuguese that was put into English, or `true` */
-export function alike(mine, theirs, target, from) {
-  const pt = portuguese(from), rules = rulesFor(target, pt), later = FUTURE.test(pt), looks = pt ? whole(pt) : [];
-  const plain = s => looks.reduce((t, look) => look(t), rules.reduce((t, [x, y]) => t.replace(x, y), later ? future(s) : s));
-  const also = t => ALSO.reduce((list, [x, y]) => list.concat(list.map(s => s.replace(x, y)).filter(s => !list.includes(s))), [t]);
-  const said = new Set(mine.flatMap(m => m.split(' '))), all = theirs.flatMap(t => (pt ? rewrites(t, pt, target, said) : [t])).flatMap(also);
+/** @param {string[]} written readings of the answer @param {string[]} theirs readings of `target` @param {string|true} from the Portuguese that was put into English, or `true` */
+export function alike(written, theirs, target, from) {
+  const pt = portuguese(from), rules = rulesFor(target, pt, theirs), mine = written.map(m => rules.spare.reduce((t, [x, y]) => t.replace(x, y), m)), later = FUTURE.test(pt), looks = pt ? whole(pt) : [];
+  const plain = (s, rules) => looks.reduce((t, look) => look(t), rules.reduce((t, [x, y]) => t.replace(x, y), later ? future(s) : s));
+  const also = t => [...ALSO.map(([x, y]) => s => s.replace(x, y)), ...(pt ? [eased] : [])].reduce((list, change) => list.concat(list.map(change).filter(s => !list.includes(s))), [t]);
+  const typed = new Set(mine.flatMap(m => m.split(' '))), all = theirs.flatMap(t => (pt ? rewrites(t, pt, target, typed) : [t])).flatMap(also);
+  // The answer is the same whatever the expected sentence becomes: each form of it goes through the rules once.
+  const done = new Map(), said = m => { if (!done.has(m)) done.set(m, plain(m, rules.mine)); return done.get(m); };
   return all.some(t => {
-    const families = pt ? familiesOf(pt, t) : [], one = s => plain(unified(s, families)), right = one(t);
-    return mine.some(m => { const mine = one(m); return mine === right || (later && mine === one(arranged(future(t), mine))); });
+    const families = pt ? familiesOf(pt, t) : [], one = s => plain(unified(s, families), rules.theirs), right = one(t);
+    return mine.map(m => said(unified(m, families))).some(m => m === right || (later && m === one(arranged(future(t), m))));
   });
 }
 

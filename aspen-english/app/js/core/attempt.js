@@ -1,5 +1,6 @@
 // One question, from the first try to the explanation. States: open -> right | revealed (learn), open -> answered (test).
 import { checkAnswer, maskHint } from './check.js';
+import { inPlace } from './markup.js';
 
 /** A sentence that the learner writes. No list has all the right ways to say it, so the app never closes it: the learner asks for the answer. What was dictated and the spelling of a word have only one. */
 export const ownWords = q => q.k === 'full' && !!q.stem && !q.spell;
@@ -45,18 +46,27 @@ const withHint = (a, answer) => {
 
 const close = a => ({ ...a, status: 'revealed', solution: solutionOf(a.q) });
 
+/** What is no option of its gap can still make a right sentence: "it never {came}" with "arrived". The Portuguese on the screen says what the sentence has to mean, so there it is right English that is not in training. */
+function fitting(q, answer, results, isWord) {
+  const wrong = r => r.verdict === 'wrong';
+  if (!q.whole || !results.some(wrong)) return results;
+  const right = texts => checkAnswer(inPlace(q.stem, texts), q.whole.answers, { isWord, from: q.whole.pt }).verdict === 'right';
+  const together = right(answer), first = gapsOf(q).map(g => g[0]);
+  return results.map((r, i) => (wrong(r) && (together || right(first.map((x, k) => (k === i ? answer[k] : x)))) ? { verdict: 'aside', diff: [] } : r));
+}
+
 function judge(a, answer) {
   const { q } = a;
   if (q.inWords && answer.some(s => /\d/.test(s))) return { last: { verdict: 'digits', diff: [] } };
   const opts = { strictContractions: q.strict, exactSpelling: q.spell, isWord: a.isWord };
   if (q.k === 'pick') return { last: { verdict: answer ? (answer === q.options[0] ? 'right' : 'wrong') : 'empty', target: q.options[0], diff: [] } };
   if (q.k !== 'gap') return { last: checkAnswer(answer, q.answers, { ...opts, from: fromOf(q) }) };
-  const after = afterGaps(q), inside = insideOf(q), results = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i], inside: inside[i] }));
+  const after = afterGaps(q), inside = insideOf(q), alone = gapsOf(q).map((g, i) => checkAnswer(answer[i], g, { ...opts, after: after[i], inside: inside[i] }));
+  const left = alone.filter(r => r.verdict === 'empty').length, results = left ? alone : fitting(q, answer, alone, a.isWord);
   const all = v => results.every(r => r.verdict === v);
   const good = r => r.verdict === 'right' || r.verdict === 'typo';
   const typos = results.flatMap(r => r.typos ?? []);
   const caps = [...new Set(results.flatMap(r => r.caps ?? []))];
-  const left = results.filter(r => r.verdict === 'empty').length;
   /** How each gap went. A test does not tell it before the end. */
   const gaps = a.mode !== 'test' && { gaps: results.map(r => (good(r) ? 'right' : r.verdict)) };
   if (left) return { last: { verdict: 'empty', left, diff: [] } };

@@ -34,6 +34,8 @@ const info = (id, extra) => ({ id, kind: 'info', origin: 'aspen', ctx: {}, ...ex
 
 /** Whatever fits a gap of the sentence is right in the whole of it too. */
 const answersOf = s => [...new Set([s.target, ...(s.alt ?? [])].flatMap(spread))];
+/** The sentence with its gaps. The Portuguese is always in sight, so any way to say the whole of it is right English in a gap too. */
+export const sentenceGap = s => ({ k: 'gap', stem: gaps(s.target), whole: { pt: s.pt, answers: answersOf(s) } });
 /** `stem` can be the learner's own Portuguese. What counts as another way to say it still goes by the sentence of the course. */
 const intoEnglish = (s, stem = s.pt) => ({ k: 'full', lang: 'pt', stem, answers: answersOf(s), ...(stem !== s.pt && { from: s.pt }) });
 /** The finished sentence, for the learner to hear once the question is closed. */
@@ -50,7 +52,7 @@ const orderQ = (s, seed) => {
 
 const sentenceForms = {
   toEn: (u, i, id) => question(id, intoEnglish(u.say[i]), { label: 'Traduza para o inglês', stemLang: 'pt', skill: 'translation' }),
-  gap: (u, i, id) => question(id, { k: 'gap', stem: gaps(u.say[i].target) }, { label: 'Complete a frase', ctx: { pt: u.say[i].pt } }),
+  gap: (u, i, id) => question(id, sentenceGap(u.say[i]), { label: 'Complete a frase', ctx: { pt: u.say[i].pt } }),
   order: (u, i, id) => question(id, orderQ(u.say[i], id), { label: 'Monte a frase', ctx: { pt: u.say[i].pt } }),
   dictation: (u, i, id) => question(id, { k: 'full', stem: '', answers: [u.say[i].en] }, { label: 'Ditado', ctx: { audio: { lines: [['', u.say[i].en]], hidden: true } }, skill: 'listening' }),
 };

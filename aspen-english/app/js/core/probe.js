@@ -1,5 +1,5 @@
 // Finding out what the learner already uses: three questions from each unit, without hints. Nothing in the lessons changes.
-import { fromItem, loose, shuffle } from './steps.js';
+import { fromItem, loose, sentenceGap, shuffle } from './steps.js';
 import { gapsIn } from './markup.js';
 import { write } from './progress.js';
 
@@ -21,7 +21,7 @@ export function probeStatus(state, unit) {
 function ask(u, item) {
   if (item[0] !== 's') return fromItem(u, item);
   const s = u.say[item.slice(1)];
-  return s && loose('', { k: 'gap', stem: gapsIn(s.target) }, { label: 'Complete a frase', ctx: { pt: s.pt }, mem: `${u.id}:${item}` });
+  return s && loose('', sentenceGap(s), { label: 'Complete a frase', ctx: { pt: s.pt }, mem: `${u.id}:${item}` });
 }
 
 const words = text => text.split(/\s+/).filter(t => /\w/.test(t)).length;

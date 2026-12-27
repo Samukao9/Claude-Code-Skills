@@ -1,5 +1,6 @@
 // Compares a typed answer with the accepted answers. Pure functions, no DOM.
 import { alike, thatless, headsFor, wordsFor } from './alike.js';
+import { acts, begins, isBase } from './clause.js';
 
 const PARTICIPLES = new Set(('been gone done had got gotten made seen taken given come become begun broken brought built bought caught chosen cut driven eaten ' +
   'fallen felt found flown forgotten heard held hidden hit hurt kept known left lent let lost meant met paid put read ridden rung risen run said sold sent ' +
@@ -107,6 +108,8 @@ const lowered = s => canonical(tokens(spelled(s)).map(w => w.toLowerCase()));
 const QUESTION = new Set('what where who how why when'.split(' '));
 const behindSubject = (list, i) => nextMeaningful(list, /^(the|an?|my|your|his|her|our|their)$/.test(list[i + 1]) ? i + 2 : i + 1);
 
+/** Nothing belongs to these with 's: "he's" is always "he is" or "he has". */
+const NOBODY_S = /^(?:he|she|it|that|this|there|here|what|where|when|how|why)$/;
 /** Every full form a sentence can stand for: "he's gone" -> "he is gone", "he has gone". A piece of a sentence may start with
  *  its contraction ("'ll go") and be read together with the words `after` it. */
 function readings(s, after = '') {
@@ -125,7 +128,7 @@ function readings(s, after = '') {
     else if (m[2] === 've') add([full('have')]);
     else if (m[2] === 'll') add([full('will')]);
     else if (m[2] === 'd') add([...(ONE_FORM.has(next) ? [full('had'), full('would')] : [full(next === 'better' || isParticiple(next) ? 'had' : 'would')]), ...(QUESTION.has(m[1]) ? [full('did')] : [])]);
-    else add(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(ahead, i))) ? [full('is'), full('has'), w] : [full('is'), w]);
+    else add([full('is'), ...(isParticiple(next) || (QUESTION.has(m[1]) && isParticiple(behindSubject(ahead, i))) ? [full('has')] : []), ...(NOBODY_S.test(m[1]) ? [] : [w])]);
   });
   return out.map(r => r.join(' '));
 }
@@ -135,17 +138,17 @@ const plain = s => lowered(s).join(' ');
 const PART = '(?:morning|afternoon|evening|night)', DAY = '(?:mon|tues|wednes|thurs|fri|satur|sun)day', SEASON = '(?:summer|winter|spring|fall)';
 const FIGURE = [...ONES, ...TENS.slice(2)].join('|'), COUNT = `(?:an?(?: few| couple of| long)?|several|many|\\d+|${FIGURE})(?:[ -](?:hundred|thousand|${ONES.slice(1, 10).join('|')}))?`;
 const SPAN = '(?:second|minute|hour|day|night|week|month|year|decade|centur(?:y|ie)|time)s?', PERIOD = `(?:${PART}|${SEASON}|day|week|weekend|month|year|semester|season)`;
-const CLOCK = `(?:\\d{1,2}(?::\\d\\d)?|${FIGURE})(?:[ -](?:fifteen|thirty|o'clock|${ONES.slice(1, 10).join('|')}))?(?: in the ${PART}| at night)?`;
-const DATE = `(?:now|${DAY}|${MONTHS.join('|')}|noon|midnight|tomorrow|tonight|then|lunch|dinner|\\d{4}|${CLOCK})`;
+const CLOCK = `(?:\\d{1,2}(?::\\d\\d)?|${FIGURE})(?:[ -](?:o'clock|(?:oh )?(?:${FIGURE})(?:[ -](?:${ONES.slice(1, 10).join('|')}))?))?(?: in the ${PART}| at night)?`;
+const DATE = `(?:now|${DAY}|(?:${MONTHS.join('|')})(?: \\d{1,2}(?:st|nd|rd|th)?)?(?: \\d{4})?|noon|midnight|tomorrow|tonight|then|lunch|dinner|\\d{4}|${CLOCK})`;
 const TIME = `(?:${[
-  `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'nowadays', 'lately', 'recently', 'overnight', 'twice', 'sooner or later', 'later', 'soon', 'from now on',
+  `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'nowadays', 'lately', 'recently', 'overnight', `(?:once|twice|(?:\\d+|${FIGURE}|several|a few) times) (?:an?|every|each) ${SPAN}`, 'twice(?! (?:an?|the|as|every|each|my|your|his|her|its|our|their)\\b)', 'sooner or later', 'later', 'soon', 'from now on',
   `so far(?: (?:today|this ${PERIOD}))?`, `at (?:night|noon|midnight|lunch|dinner|breakfast|first|the end(?: of (?:the|this|that|my|your|his|her|our|their) \\w+)?|${CLOCK})`,
   `all (?:day|week|${PART})`, '(?:all|in) my (?:whole )?life', 'during (?:the|this|that|my|your|his|her|our|their) \\w+', `(?:last|next|this|every|each|every other) (?:${DAY}|${PERIOD})(?: ${PART})?`, '(?:last|next|this) time',
   `on (?:a )?${DAY}s?(?: ${PART}s?)?`, `${COUNT} ${SPAN} (?:ago|later|from now)`, `for (?:${COUNT} ${SPAN}|years|months|weeks|days|hours|ages)`,
   `in (?:${COUNT} ${SPAN}|seconds|minutes|hours|days|weeks|${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}|end))`, `(?:by|since|until) ${DATE}`, 'some ?day', 'one day', 'now(?! that)',
 ].join('|')})`;
 const LINK = '(?:as soon as|as long as|even though|even if|every time|by the time|in case|in spite of|despite|whenever|when|while|unless|if|because|' +
-  'although|though|since|before|after|until|once|without)';
+  'although|though|since|before|after|until|once|without|whether(?=[^,]* or ))';
 const FIRST_LAST = [`(?:${LINK}|as|during|besides|the first time) [^,]+(?=, )`, `${TIME}(?=,? )`].map(x => new RegExp(`^(${x}),? ([^,]+)$`, 'i'));
 const LAST_FIRST = [`(?:${LINK}|during) [^,]+`, TIME].map(x => new RegExp(`^([^,]+?)(?<!\\b(?:as|and|or|but|than|of|to|from|for|by|since|until|before|after|only|am|is|are|was|were|be|been|(?:i|he|she|it|we|you|they|that|there|here|who|what|where)'(?:s|re|m))),? (${x})$`, 'i'));
 /** First words that lose the capital when the sentence no longer starts with them. Names, "I" and nationalities keep it. */
@@ -158,20 +161,32 @@ const lower = s => (OPENERS.has(/^[a-z]+/i.exec(s)?.[0].toLowerCase()) ? down(s)
 
 const TITLE = '(?<=\\b(?:Mrs?|Ms|Dr|St))\\.', ONLY_TIME = new RegExp(`^${TIME}$`, 'i');
 const CLAUSE = new RegExp(`^((?:and|but|or|so) )?((?:[^.!?"]|"[^".!?,]*"|${TITLE})+?)([.!?,;:]*)$`), CLAUSES = new RegExp(`(?<=[.!?])(?<!\\b(?:Mrs?|Ms|Dr|St)\\.) (?=[A-Z])|(?<=[;:]) |(?<=,) (?=(?:and|but|or|so) )`);
-/** One sentence, or one clause after a colon or a semicolon or that "and", "but", "or" or "so" opens, in the other orders English allows: the time expression, or the part with when, if, because..., comes first or last. `inside`: the sentence has begun, and nothing here takes a capital. */
-function orders(part, inside) {
+const SUBJECTS = /^(?:i|you|he|she|it|we|they|there|the|an?|my|your|his|her|its|our|their|this|that|these|those|\p{Lu}.*)$/u;
+/** Whether what stays behind is a sentence without that piece. "Today is worse" has the day as its subject, and "is worse" has none; in a question the helper comes first. "I" and "ten" are what is left of "I once knew" and "at seven ten". */
+function stands(rest, piece, asked) {
+  const [first, next = ''] = rest.split(' '), word = first.toLowerCase();
+  if (!next) return isBase(word) || /^(?:maybe|perhaps|probably)$/.test(word);
+  if (/^once /i.test(piece) && !ONLY_TIME.test(piece) && !readings(piece).some(r => begins(r.split(' '), 1))) return false;
+  return !acts(word) || (asked && SUBJECTS.test(next));
+}
+/** One sentence, or one clause after a colon or a semicolon or that "and", "but", "or" or "so" opens, in the other orders English allows: the time expression, or the part with when, if, because..., comes first or last. `inside`: the sentence has begun, and nothing here takes a capital. `asked`: it is a question. */
+function orders(part, inside, asked) {
   const [, joint = '', body, end] = CLAUSE.exec(part) ?? [], opens = !joint && !inside, big = opens ? upper : s => s, small = opens ? lower : s => s;
   if (!body) return [part];
-  const last = FIRST_LAST.map(x => x.exec(body)).filter(Boolean).map(([, piece, rest]) => `${joint}${big(rest)} ${down(piece)}${end}`);
-  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${joint}${(opens ? upper : down)(piece)}${ONLY_TIME.test(piece) ? '' : ','} ${small(rest)}${end}`);
+  const last = FIRST_LAST.map(x => x.exec(body)).filter(m => m && stands(m[2], m[1], asked)).map(([, piece, rest]) => `${joint}${big(rest)} ${down(piece)}${end}`);
+  const first = LAST_FIRST.map(x => x.exec(body)).filter(m => m && stands(m[1], m[2], asked)).map(([, rest, piece]) => `${joint}${(opens ? upper : down)(piece)}${ONLY_TIME.test(piece) ? '' : ','} ${small(rest)}${end}`);
   return [part, ...last, ...first];
 }
 const WORDINGS = 12;
 /** The same text with each of its sentences and clauses in the orders above, the one with the fewest changes first. */
 function wordings(s) {
   if (!/[.!?]$/.test(s.trim())) return [s];
+  const parts = s.trim().split(CLAUSES);
   let all = [{ text: '', moved: 0 }];
-  for (const part of s.trim().split(CLAUSES)) all = all.flatMap(a => orders(part, /[;:]$/.test(a.text)).map((x, i) => ({ text: a.text ? `${a.text} ${x}` : x, moved: a.moved + (i > 0) }))).slice(0, 4 * WORDINGS);
+  for (const [n, part] of parts.entries()) {
+    const asked = /\?["')]*$/.test(parts.slice(n).find(p => /[.!?]["')]*$/.test(p)));
+    all = all.flatMap(a => orders(part, /[;:]$/.test(a.text), asked).map((x, i) => ({ text: a.text ? `${a.text} ${x}` : x, moved: a.moved + (i > 0) }))).slice(0, 4 * WORDINGS);
+  }
   return all.sort((a, b) => a.moved - b.moved).slice(0, WORDINGS).map(a => a.text);
 }
 
