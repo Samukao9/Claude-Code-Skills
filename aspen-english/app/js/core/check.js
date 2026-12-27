@@ -107,6 +107,7 @@ const PART_OF = /^(?:half|all|some|most|one|none|any|rest|much|many|lots?|part|b
 /** Whether what is somebody's stands there, behind a preposition or "see": "at the dentist's". In "hold on, the phone's ringing" and "half of the soup's gone" it is a verb. */
 function placed(list, i, who) {
   const first = list[i - 3], link = list[i - 2], the = list[i - 1];
+  if (/^(?:an?|one)$/.test(the) && /^(?:second|moment|minute|hour|day|night|week|month|year|lifetime)$/.test(who) && /^(?:time|work|drive|walk|ride|trip|rest|sleep|notice|pay|wages|delay|vacation|holiday|worth|journey|wait|supply)$/.test(list[i + 1])) return true;
   if (who === 'who' || !/^(?:the|an?|my|your|his|her|our|their)$/.test(the) || !BEHIND.test(link)) return false;
   if (link === 'of') return !PART_OF.test(first);
   return !(/^(?:on|in|by|about|inside)$/.test(link) && (!first || WITH_PARTICLE.test(first)));

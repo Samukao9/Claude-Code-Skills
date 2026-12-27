@@ -487,6 +487,21 @@ async function run() {
       await press(test, 'Responder');
       await test.waitForSelector('text=Resposta registrada');
     },
+    async 'whatever makes the whole sentence right comes back without counting in its gap, and what does not is wrong'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g063', step: 'review', i: 0 } }) });
+      await page.go('aula');
+      const stage = page.locator('.stage'), gap = stage.locator('.gap');
+      assert.match(await stage.innerText(), /Complete a frase[^]*Estamos todos/);
+      await gap.fill("Dev's house");
+      await press(page, 'Conferir');
+      assert.match(await stage.locator('.fb').innerText(), /Também é inglês certo\s+Não conta como erro\. Aqui o treino é com outra forma/);
+      await gap.fill('Dev');
+      await press(page, 'Conferir');
+      assert.doesNotMatch(await stage.locator('.fb').innerText(), /inglês certo/);
+      await gap.fill("Dev's");
+      await press(page, 'Conferir de novo');
+      await page.waitForSelector('.stage .fb.right');
+    },
     async 'a button that is speaking or listening can be read, in both themes'() {
       for (const [step, dark] of [['listening', false], ['reading', false], ['listening', true], ['reading', true]]) {
         const page = await screen({ width: 390, height: 749, touch: true, dark, storage: await here({ clock: 9, pos: { unit: 'g012', step, i: 0 } }), claude: { voice: { said: [], ear: true } } });

@@ -38,8 +38,12 @@ function thing(rest, i, did) {
   return !SPAN.test(rest[at]);
 }
 
-/** What 's is, with `who` before it and `rest` after it: "is", "has" or both. */
+/** They are more than one: "other people's lists" is what they have, and never "people is". */
+const THEY = words('people children men women police mice geese feet teeth');
+
+/** What 's is, with `who` before it and `rest` after it: "is", "has", both or none. */
 export function isOrHas(who, rest) {
+  if (THEY.has(who)) return [];
   let at = 0;
   while (between(rest[at])) at++;
   const did = rest[at], next = rest[at + 1];

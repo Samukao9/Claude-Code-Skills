@@ -3,7 +3,7 @@
 import { sOf, ingOf } from './tenses.js';
 import { says, formsOf } from './families.js';
 import { third, agrees } from './agree.js';
-import { crosses, happened } from './clause.js';
+import { begins, crosses, happened } from './clause.js';
 import { pastOf, participleOf, fromPast, fromParticiple, fromIng } from './irregular.js';
 
 const ONE = 'i|you|he|she|it|we|they', HELPER = 'am|is|are|was|were|can|could|will|would|should|must|might|may', HAS = 'the|my|your|his|her|its|our|their|this|that|these|those';
@@ -110,7 +110,16 @@ const replied = (verb, end) => ({ '': verb, s: sOf(verb), ed: pastOf(verb), ing:
 const FUTURE = /\b(?:will|going to|can|could|would|want|wants|hope|hopes|may|might|should)\b/, WHOLE = `(?:${ONE}|${HAS}|an?|there|nobody|everybody|somebody|people|everything|nothing)\\b`;
 
 /** A change as a function of the sentence. What it puts in the place of the piece it found may be a list: each one makes a sentence. */
-const changed = (x, y) => { const found = new RegExp(x); return t => { if (typeof y === 'string') return [t.replace(found, y)]; const m = found.exec(t); return m ? [y(...m)].flat().map(piece => t.slice(0, m.index) + piece + t.slice(m.index + m[0].length)) : []; }; };
+const changed = (x, y) => { const found = new RegExp(x); return t => { if (typeof y === 'string') return [t.replace(found, y)]; const m = found.exec(t); return m ? [y(...m, m.index, t)].flat().map(piece => t.slice(0, m.index) + piece + t.slice(m.index + m[0].length)) : []; }; };
+
+/** "It looks like it's going to rain" and "it seems that it's going to rain". Before a thing alone, "a good idea", there is no "that". */
+const SEEMS = new RegExp(`\\bit (?:looks|seems|sounds) (?:like|that|as if|as though) (?=${WHOLE})`);
+const seeming = t => {
+  const m = SEEMS.exec(t);
+  if (!m) return [];
+  const rest = t.slice(m.index + m[0].length), ways = begins(rest.split(' '), 0) ? ['looks like', 'seems like', 'seems that', 'seems', 'looks as if', 'looks as though'] : /like $/.test(m[0]) ? ['looks like', 'seems like', 'seems'] : [];
+  return ways.map(way => `${t.slice(0, m.index)}it ${way} ${rest}`);
+};
 
 /** "All I did was sneeze" is the only thing I did. "All he says is a lie" and "all she said was true" are everything. */
 const NO_MORE = '.*? (?:is|was) (?!(?:not )?(?:true|false|wrong|right|new|old|here|there|fine|good|great|bad|gone|broken|expensive|cheap|mine|yours|hers|ours|theirs|important|interesting|funny|boring|delicious|beautiful|free|wet|cold|hot|ready|worth|lost|stolen|made|sold|bought|somewhere|about|in|on|at|for|from|a (?:lie|joke|mess|mystery|secret|surprise)|\\w+ed)\\b)';
@@ -224,7 +233,9 @@ const ROWS = [
     [`\\b(?:was|were) (${GOT})\\b`, 'got $1'], [`\\b(?!(?:have|has|had|not)\\b)(\\w+) got (${GOT})\\b`, (all, who, pp) => `${who} ${wasFor(who)} ${pp}`],
     [`\\b(?:was|were) not (${GOT})\\b`, 'did not get $1'], [`(\\w+) did not get (${GOT})\\b`, (all, who, pp) => `${who} ${wasFor(who)} not ${pp}`],
     [`^(?:was|were) (${WHO}|\\w+) (${GOT})\\b`, 'did $1 get $2'], [`^did (${WHO}|\\w+) get (${GOT})\\b`, (all, who, pp) => `${wasFor(last(who))} ${who} ${pp}`]],
-  ['tod[oa]|inteir[oa]', always, ['(?<!\\bfor )\\b(?:all|the whole|the entire) (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)\\b(?: long\\b)?', 'for the whole $1']],
+  // Not after a verb that takes the time as its thing: "we spent the whole night", "it took me all day".
+  ['tod[oa]|inteir[oa]', always, ['(?<!\\bfor )\\b(?:all|the whole|the entire) (day|night|morning|afternoon|evening|week|weekend|month|year|summer|winter|season)\\b(?: long\\b)?',
+    (all, unit, at, s) => (/\b(?:spen(?:d|ds|t|ding)|wast(?:e|es|ed|ing)|tak(?:e|es|en|ing)|took|los(?:e|es|t|ing)) (?:\w+ )?$/.test(s.slice(0, at)) ? all : `for the whole ${unit}`)]],
   ['', always, [`\\b(there|\\w+) used to be\\b`, (all, who) => (who === 'there' ? ['there was', 'there were'] : `${who} ${wasFor(who)}`)],
     [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!be\\b)(\\w+)`, (all, verb) => pastOf(verb)], [`(?<!\\b(?:am|is|are|was|were|be|been|get|gets|got|getting|not) )\\bused to (?!(?:${STILL})\\b)(?=\\w)`, 'would '],
     ['\\bdid (\\w+(?: \\w+)?) use to\\b', 'did $1']],
@@ -234,13 +245,13 @@ const ROWS = [
     ['(\\w+) would (not )?(?!(?:like|have|rather|mind|be able|not)\\b)(?=\\w)', (all, who, not = '') => `${who} ${wasFor(who)} ${not}going to `], [`(\\w+) (?:was|were) (not )?going to (?!(?:${HAS}|an?)\\b)(?=\\w)`, '$1 would $2']],
   // "I have no money", "he does not have friends"; "to have breakfast" is another "have".
   ['(?:não|nem) (?:\\p{L}+ )?(?:tenho|tem|têm|temos|tinha|tinham|tínhamos|tive|teve|tiveram)(?! (?:que|de)(?!\\p{L}))|sem|nenhum*', always,
-    [`\\b(do|does|did) not have (?!(?:to|${HAS}|me|you|him|us|them|much|many|enough|any|an?|some|more|one|anything|anybody|it|lunch|dinner|breakfast|\\d+)\\b)(?=\\w)`, (all, helper) => `${{ do: 'have', does: 'has', did: 'had' }[helper]} no `],
+    [`\\b(do|does|did) not have (?!(?:to|as|so|too|${HAS}|me|you|him|us|them|much|many|enough|any|an?|some|more|one|anything|anybody|it|lunch|dinner|breakfast|\\d+)\\b)(?=\\w)`, (all, helper) => `${{ do: 'have', does: 'has', did: 'had' }[helper]} no `],
     [`(\\w+) (have|has|had) no (?=${BARE})`, (all, who, helper) => `${who} ${{ have: 'do', has: 'does', had: 'did' }[helper]} not have `]],
   ['quanto*', whole, ['^how much (is|are|was|were) (?!(?:left|there|of)\\b)(.+)$', (all, be, rest) => `how much ${{ is: 'does', are: 'do' }[be] ?? 'did'} ${rest} cost`],
     ['^how much (do|does|did) (.+) cost$', (all, helper, rest) => `how much ${helper === 'did' ? (agrees('are', rest.split(' ').at(-1)) ? 'were' : 'was') : helper === 'do' ? 'are' : 'is'} ${rest}`]],
   // "I haven't seen him for ten years" and "in ten years". Without the "not", "in ten years" is the future.
   ['há|faz', t => /\b(?:have|has|had) not\b|\b(?:nobody|never)\b/.test(t), [`\\bfor (?=${LONG}|(?:ages|days|weeks|months|years)$)`, 'in '], [`\\bin (?=${LONG}|(?:ages|days|weeks|months|years)$)`, 'for ']],
-  ['', t => !NOT.test(t), [`(?<=\\w )for (?=${LONG})`, ''], [`(?<=(?<!\\b(?:the|these|those|my|your|his|her|its|our|their) )\\b(?:${LASTS}) )(?=${LONG})`, 'for ']],
+  ['', t => !NOT.test(t), [`(?<=\\w )for (?=${LONG})`, ''], [`(?<=(?<!\\b(?:the|these|those|my|your|his|her|its|our|their) )\\b(?:${LASTS}) )(?=${LONG}(?! (?:ago|earlier|later|from)\\b))`, 'for ']],
   ['', simple, [`^it is (not |never |always )?((?:so|very|really|much|pretty|quite) )?(${EASY})( for \\w+)? to (?!(?:be|meet|have)\\b)(\\w+)( .+)?$`, (all, not = '', very = '', adj, whom = '', verb, rest = '') => [`${ingOf(verb)}${rest} is ${not}${very}${adj}${whom}`, `it is ${not}${very}${adj} ${ingOf(verb)}${rest}`]],
     [`^(\\w+ing)( .+)? is (not |never |always )?((?:so|very|really|much|pretty|quite) )?(${EASY})$`, (all, ing, rest = '', not = '', very = '', adj) => (fromIng(ing).length ? fromIng(ing).map(v => `it is ${not}${very}${adj} to ${v}${rest}`) : all)]],
   ['(?:antes|depois) de (?:se )?\\p{L}+[aeio]r(?:-se)?', always,
@@ -265,7 +276,7 @@ const ROWS = [
   ['(?<!(?:me|te|lhe|nos|lhes) )(?:diss*|diz|dizem|dizia*) que', always, [`\\bsaid (?=(?:that )?${WHOLE})`, 'told me '], [`\\bsays (?=(?:that )?${WHOLE})`, 'tells me ']],
   ['alguns|algumas', always, ...['some', 'a few', 'several'].map(x => [`(?<!\\b(?:only|in|just) )\\b(?:some|a few|several) of (?=(?:us|you|them|${HAS})\\b)`, `${x} of `])],
   ['(?<!muito )bem', t => !NOT.test(t), ['\\b(?:very|really|pretty|quite) (?!much\\b)(?=\\w)', () => ['very ', 'pretty ', 'quite ']]],
-  ['pare[cç]*', always, [`\\bit (?:looks|seems|sounds) (?:like|that|as if|as though) (?=${WHOLE})`, () => ['it looks like ', 'it seems like ', 'it seems that ', 'it seems ', 'it looks as if ', 'it looks as though ']], [`\\bit seems (?!that (?:${ONE}|${HAS})\\b)(?=${WHOLE})`, 'it looks like ']],
+  ['pare[cç]*', always, seeming, [`\\bit seems (?!that (?:${ONE}|${HAS})\\b)(?=${WHOLE})`, 'it looks like ']],
   ['sum*|desaparec*', always, ['(\\w+) (?:is|are) gone\\b', (all, who) => [`${who} disappeared`, `${who} ${withS(who, 'have')} disappeared`]], ['(\\w+) (?:have |has )?(?:disappeared|vanished)\\b', (all, who) => `${who} ${beFor(who)} gone`]],
   // "The bear took the sandwich and it left": Portuguese has no "ele" there.
   [from => !HE_SHE.test(from), always, [`^((?:${HAS}|an?) (?:(?!(?:and|but|or|that|who|which|when|if)\\b)[\\w']+ ){1,8}?(?:and|but|or)(?: then)?) (?:he|she|it|they) (?=\\w)`, '$1 '],

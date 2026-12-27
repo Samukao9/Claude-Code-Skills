@@ -218,7 +218,7 @@ Which experience taught you more than all your experience?
 If you had more room, what would you fill it with? If you had more time, what would you empty?
 
 ~test
-? I had __ interesting experience on the subway. :: an | some | much
+? I had __ interesting experience on the subway. :: an | a | much
 ? Is there {room} for one more person in the car? (space)
 ? [Diga em inglês] Ele tem cabelo curto. => He has short hair. | His hair is short.
 ? [Corrija] I found a work in a hotel. I don't have many experience, but it's a hard job with a beautiful sceneries. => I found {a job|work} {in|at} a hotel. I don't have {much|a lot of} experience, but it's a hard job with beautiful scenery.
@@ -338,7 +338,7 @@ What are you, besides your job? Give six answers with a or an.
 Some people collect things, some collect people. What are the types of people on a train?
 
 ~test
-? What does she do? She's __ architect. :: an | a | the
+? What does she do? She's __ architect. :: an | a | -
 ? {Some} snakes are dangerous, but most of them are shy. (not all)
 ? [Diga em inglês] Que ideia maravilhosa! => What a {wonderful|marvelous|great|fantastic|brilliant} idea!
 ? [Corrija] He's honest man, but he's not good driver, and he wears a glasses. => He's an honest man, but he's not a good driver, and he wears glasses. | He's an honest man, but he isn't a good driver, and he wears glasses.
@@ -460,7 +460,7 @@ Describe your street to someone who's never seen it: a tree, a dog, a noise. The
 What do you do once a day, twice a week, three times a year?
 
 ~test
-? I need to go to __ bank. Is there one near here? :: a | the | some
+? Excuse me, is there __ bank near here? :: a | the | an
 ? There's {a} bus stop at {the} end of {the} street.
 ? [Diga em inglês] Eu vou à academia três vezes por semana. => I go to the gym three times {a|per} week.
 ? [Corrija] I had the strange dream. A dog could speak, and a dog knew my name. => I had a strange dream. A dog could speak, and the dog knew my name.
@@ -628,7 +628,7 @@ Bed, work, home: never the. "Go to bed," "at work," "go home" (no to). || To bed
 ? It's late. I'm going __. :: home | to home | to the home || Home é advérbio aqui. || I'm going home.
 ? "Where's Tyler?" "He's still in {bed}." (not up yet) || In bed. || in bed.
 But Americans always say the hospital, the university, the bank, the movies, even for patients and students. || Hospital, nos EUA, sempre com the.
-? She broke her leg. She's in __. :: the hospital | hospital | a hospital's || Inglês americano. || in the hospital.
+? She broke her leg. She's in __. (American English) :: the hospital | hospital | a hospital's || Inglês americano. || in the hospital.
 ? [Diga em inglês] Que horas você vai para o trabalho? => {What time|When} {do you go|are you going} to work? || To work, sem the. || What time do you go to work?
 
 ~form
@@ -832,7 +832,7 @@ What do most people want? What do the people you love want? Is it the same?
 Is money the opposite of happiness, a cousin of it or a stranger to it?
 
 ~test
-? __ are more expensive than they used to be. :: Houses | The houses | House
+? In general, __ are more expensive than they used to be. :: houses | the houses | house
 ? {The} apples on that tree look delicious, but I don't usually like {apples}. (two gaps: article / noun)
 ? [Diga em inglês] A maioria das crianças gosta de doce. => Most children like {candy|sweets|sweet things}.
 ? [Corrija] The love is blind, but the most neighbors aren't. => Love is blind, but {most neighbors|most of the neighbors} aren't.

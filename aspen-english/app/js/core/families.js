@@ -206,7 +206,7 @@ bob*|besteira*|tol[oa]*|idiot*|burr*; silly|foolish|stupid|dumb
 aqui perto|perto daqui|por perto; near here|nearby|around here|close by
 mais cedo; earlier|early
 mais devagar; more slowly|slower
-mais tarde; later|later on; sooner or _
+mais tarde; later|later on; sooner or|even|much|a little|got|get|gets|getting|become|became _
 depois(?! (?:d*|que)(?!\\p{L})); later|later on|afterward
 logo depois(?! (?:d*|que)(?!\\p{L})); soon after|shortly after|soon afterward|shortly afterward|right after|soon thereafter|shortly thereafter
 logo depois (?:d*|que); right after|shortly after|soon after|just after

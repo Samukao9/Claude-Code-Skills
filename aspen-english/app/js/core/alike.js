@@ -2,7 +2,8 @@
 // The rules work on readings of core/check.js: small letters, no marks, contractions in full. They bring both sentences to one form, and that form is only for comparing.
 import { ingOf } from './tenses.js';
 import { words, agrees } from './agree.js';
-import { acts, begins, governs, stands, isBase, TELLS } from './clause.js';
+import { acts, begins, governs, happened, stands, isBase, TELLS } from './clause.js';
+import { fromParticiple } from './irregular.js';
 import { says, familiesOf, unified, headOf, wordsOf } from './families.js';
 import { rewrites } from './rewrites.js';
 
@@ -13,7 +14,7 @@ const TWINS = Object.fromEntries(('kids>children kid>child mom>mother moms>mothe
 const twin = w => TWINS[w] ?? w;
 
 const HAS = '(?:the|my|your|his|her|its|our|their|this|that|these|those)', ASKED_WITH = 'do|does|did|is|are|was|were|have|has|had|can|could|will|would|should';
-const SUBJECT = 'i|you|he|she|it|we|they|there|this|these|those|the|an?|my|your|his|her|its|our|their|some|no|every|each|all|nobody|somebody|everybody|anybody|nothing|something|everything|people|children|kids|mrs?|ms|dr';
+const SUBJECT = 'i|you|he|she|it|we|they|there|this|these|those|the|an?|my|your|his|her|its|our|their|some|no|every|each|all|nobody|somebody|everybody|anybody|nothing|something|everything|people|children|kids|mrs?|ms|dr|most|many|few|several|both|either|neither|half|another|even|only|\\d+';
 const PREPOSITION = 'about|after|as|at|before|by|for|from|in|like|of|on|than|to|with';
 const BE = 'am|is|are|was|were|be|been';
 /** What comes after "to" when it opens a verb: none of these. */
@@ -34,17 +35,22 @@ const INSTRUMENT = 'drums?|piano|guitar|violin|cello|bass|trumpet|trombone|tuba|
 /** With these, "off" belongs to the verb, and no "of" comes after it: "she turned off the light", "the plane took off". */
 const TURNED = '(?:turn|shut|switch|take|cut|call|pay|put|set|lay|show|kick|ward|finish|write|see|pull|sign|go|doze|nod|drop|blow|hold|start|break|send|sell|cross|scare|laugh|shake|shrug|brush|wipe|rip)(?:s|es|ed|ing|ting|ped|ping)?|took|taken|taking|paid|laid|shown|wrote|written|writing|saw|seen|went|gone|blew|blown|held|broke|broken|sent|sold|shook|shaken|wiping|wiped|dozing|dozed';
 
+/** After these, the day is what somebody remembers, and not when: "do you remember the day we met?". */
+const THE_DAY = '(?:remember|recall|miss|like|love|hate|regret|celebrate|pick|choose)(?:s|d|ed)?|forget|forgets|forgot|forgotten|know|knows|knew|chose|chosen';
+
 const SAME = [
-  [`(?<!\\b(?:${HAS}|other|an?) )\\b(all|both|half) of (?=${HAS}\\b)`, '$1 '], ['\\bthank you\\b', 'thanks'], ['\\blots of\\b', 'a lot of'], ['\\bone another\\b', 'each other'], ['\\b(?:scared|frightened) (?=(?:of|to)\\b)', 'afraid '],
+  [`(?<!\\b(?:${HAS}|other|an?) )\\b(all|half) of (?=${HAS}\\b)`, '$1 '],
+  // "Both of the brothers" are two people. "Both the lawyer and the accused" are two things that one person is.
+  [`(?<!\\b(?:${HAS}|other|an?) )\\bboth of (?=${HAS}\\b)(?!${HAS} \\w+(?<![^s]s|people|children|men) and\\b)`, 'both '], ['\\bthank you\\b', 'thanks'], ['\\blots of\\b', 'a lot of'], ['\\bone another\\b', 'each other'], ['\\b(?:scared|frightened) (?=(?:of|to)\\b)', 'afraid '],
   ['\\bhave (i|you|we|they) got\\b', 'do $1 have'], ['\\bhas (he|she|it) got\\b', 'does $1 have'], ['\\bhave not got\\b', 'do not have'], ['\\bhas not got\\b', 'does not have'], [`(?<!\\b(?:do|does|did|can|could|will|would|fut|should|may|might|must|to)(?: not)?(?: (?:i|you|he|she|it|we|they))?(?: not)? )\\b(have|has) got\\b`, '$1'],
   ['\\b(do|does|did|will|would|fut) not need to\\b', '$1 not have to'], [`\\b(help(?:s|ed|ing)? (?:me|you|him|her|it|us|them)) to ${VERB_NEXT}`, '$1 '], ['\\bgoing to go to\\b', 'going to'], ['\\bin order to\\b', 'to'],
   ['\\bcell (?=phones?\\b)', ''], ['\\baround (?=\\d|one\\b|noon\\b|midnight\\b)', 'about '], ['(?<!\\b(?:might|may|just|could) )as well\\b(?! as\\b)', 'too'], ['\\bclose to\\b', 'near'],
   ['\\ban entire\\b', 'a whole'], ['(?<!\\ba )\\bentire\\b', 'whole'], ['\\bone hour\\b', 'an hour'], ['\\ba half hour\\b', 'half an hour'], ['\\bone (second|minute|week|month|year)\\b', 'a $1'], ['\\ba (?:little )?bit\\b(?! of\\b)', 'a little'],
   ['\\bin the (spring|summer|fall|autumn|winter)\\b(?! of\\b)', 'in $1'], [`\\b(${MUSIC}) the (${INSTRUMENT})\\b`, '$1 $2'], ['\\b(learn(?:s|ed|ing)?|(?:teach(?:es|ing)?|taught)(?: [\\w\']+){1,2}) how to\\b', '$1 to'],
-  ['\\b(think(?:s|ing)?|thought) of (?=\\w+ing\\b)', '$1 about '], ['(?<!\\b(?:best|worst|most|least|an?|the|since|until|by|before|after|from|to|of|than|last|next|this|every|it (?:(?:can|could|may|might|must|should|would) )?(?:be|is|was)) )\\bon (?=(?:mon|tues|wednes|thurs|fri|satur|sun)day\\b)', ''], ['\\bover (?=half\\b|an? (?:hundred|thousand|million|billion|dozen|minute|hour|day|week|month|year|decade|century)\\b)', 'more than '],
+  ['\\b(think(?:s|ing)?|thought) of (?=\\w+ing\\b)', '$1 about '], ['(?<!\\b(?:best|worst|most|least|an?|the|since|until|by|before|after|from|to|of|than|last|next|this|every|(?:it|this|that) (?:(?:can|could|may|might|must|should|would) )?(?:be|is|was)(?: (?:not|only|just|already|still))?) )\\bon (?=(?:mon|tues|wednes|thurs|fri|satur|sun)day\\b)', ''], ['\\bover (?=half\\b|an? (?:hundred|thousand|million|billion|dozen|minute|hour|day|week|month|year|decade|century)\\b)', 'more than '],
   ['(?<!\\brather\\b.*)\\bthan to (\\w+)', (all, verb) => (isBase(verb) ? `than ${verb}` : all)], ['\\bwhich one (?=(?:do|does|did|is|are|was|were|would|should|will|can|has|have)\\b)', 'which '],
-  [`\\b(is|are|was|were) (${HAS} )?(\\w+) at home\\b`, '$1 $2$3 home'], ['\\b(keep|keeps|kept|keeping) on (?=\\w+ing\\b)', '$1 '], [`\\b(outside|inside|(?<!\\b(?:${TURNED}) )off) of(?= (?:${HAS}|an?|me|you|him|us|them|it|\\d+)\\b)`, '$1'], ['(?<=\\b(?:all|(?:every|any|no)\\w*)\\b.*) except for\\b', ' except'], ['\\bthe (\\d+th|last|next) one to\\b', 'the $1 to'],
-  ['(?<!\\b(?:\\d+|some|many|few|most|no|other|of|all) )\\bthe people that\\b', 'people that'], [`(?<=\\b(?:${IN_DOUBT})(?: .* and)? )whether (?!(?:or not|to)\\b)`, 'if '], [`(?<!\\b(?:since|until|by|before|after|from|to|of|than) )\\bon the day (?=(?:that )?(?:${SUBJECT})\\b)`, 'the day '],
+  [`\\b(is|are|was|were) (${HAS} )?(?!\\w+ing\\b)(\\w+) at home\\b`, '$1 $2$3 home'], ['\\b(keep|keeps|kept|keeping) on (?=\\w+ing\\b)', '$1 '], [`\\b(outside|inside|(?<!\\b(?:${TURNED}) )off) of(?= (?:${HAS}|an?|me|you|him|us|them|it|\\d+)\\b)`, '$1'], ['(?<=\\b(?:all|(?:every|any|no)\\w*)\\b.*) except for\\b', ' except'], ['\\bthe (\\d+th|last|next) one to\\b', 'the $1 to'],
+  ['(?<!\\b(?:\\d+|some|many|few|most|no|other|of|all) )\\bthe people that\\b', 'people that'], [`(?<=\\b(?:${IN_DOUBT})(?: .* and)? )whether (?!(?:or not|to)\\b)`, 'if '], [`(?<!\\b(?:since|until|by|before|after|from|to|of|than|${THE_DAY}) )\\bon the day (?=(?:that )?(?:${SUBJECT})\\b)`, 'the day '],
   ['\\bought to\\b', 'should'], ['\\b(?:approximately|roughly) (?=\\d)', 'about '], ['\\bover (?=\\d)', 'more than '], ['\\b(?:under|fewer than) (?=\\d)', 'less than '], ['^at what time\\b', 'what time'],
   [`\\b(${BE}|stay(?:s|ed|ing)?) at home\\b`, '$1 home'], ['\\bgive (me|him|her|us|them) a (?:call|ring)\\b', 'call $1'], ['\\bsome day\\b', 'someday'], ['\\b(talk(?:s|ed|ing)?|speak(?:s|ing)?|spoke|spoken) with\\b', '$1 to'], [`(?<!\\b(?:about|at|by|for|from|in|of|on|to|with) )\\bwhom (?=(?:(?:${ASKED_WITH}) )?(?:i|you|he|she|it|we|they|nobody|somebody|everybody|people|an?|${HAS})\\b)`, 'who '],
 ].map(([x, y]) => [new RegExp(x, 'g'), y]);
@@ -150,11 +156,15 @@ const OPENING = new RegExp(`^(?:(?:yesterday|today|tomorrow|now|then|sometimes|w
 /** "I might study, or I open a truck": there the second verb is not under "might", and in "or open a truck" it is. After "not", "but" goes on without the helper, and what somebody wants or knows hangs from none. */
 const UNDER = words('can could will would fut should may might must do does did'), STATE = words('want need like love hate know think hope believe prefer'), MOVES = words('go goes going went gone walk walks walked drive drives drove come comes came get gets got ride rides rode run runs ran back way late');
 const hangs = list => list.some((w, i) => UNDER.has(w) || (w === 'to' && (list[i + 1] === 'be' || isBase(list[i + 1])) && !(list[i + 1] === 'work' && MOVES.has(list[i - 1]))));
-const resuming = free => s => {
+const resuming = (free, liked = true) => s => {
   const who = OPENING.exec(s)?.[1], list = s.split(' ');
   return !who ? s : list.filter((w, i) => {
     const link = list[i - 1] === 'then' ? list[i - 2] : list[i - 1];
     if (w !== who || !/^(?:and|but|or)$/.test(link) || !begins(list, i)) return true;
+    // "I'm speaking as your friend and like your mother": there nobody likes her.
+    if (!liked && list[i + 1] === 'like') return true;
+    // "I should have kept the horse and sold the hat": there nothing was sold.
+    if (/\b(?:could|should|would|might|may|must)(?: not)? have\b/.test(list.slice(0, i).join(' ')) && happened(list[i + 1])) return true;
     const before = list.slice(0, i), after = list.slice(i + 1), at = after.findIndex(x => !ADVERB.has(x)), verb = after[at];
     // "You might be right, but don't tell anyone" is an order: with "you" it would be another sentence.
     if (w === 'you' && verb === 'do' && after[at + 1] === 'not' && before.some(x => /^(?:might|may|could)$/.test(x))) return true;
@@ -162,7 +172,16 @@ const resuming = free => s => {
   }).join(' ');
 };
 /** `eased`: only for the expected sentence, which knows who does it. "They can't raise wages, and risk losing everybody" is what "and they risk" says. */
-const resumed = resuming(false), eased = resuming(true);
+const eased = resuming(true), LIKED = says('gost*|curt*|ador*');
+
+/** "We're famous for our soup and we're responsible for two divorces": who does it and the helper are the ones that open the sentence. */
+const ECHO = new RegExp(`^((?:${ONE}|(?:${HAS}|an?) (?:\\w+ )?\\w+) (am|is|are|was|were|can|could|will|would|fut|should|must|might|may|have|has|had) (?!not\\b)((?:(?!(?:and|or|but|so|because|when|while|if|that|who|which|what)\\b)[\\w']+ ){1,12})(?:and|or|but) )\\2 (?!not\\b)(?=([\\w']+))`);
+const echoed = s => s.replace(ECHO, (all, start, helper, first, next) => {
+  const done = fromParticiple(next).length > 0;
+  // "I have a dog and have eaten" has two different ones, and "I'm tired and I'm want to sleep" is no English.
+  const other = /^ha/.test(helper) ? !(done && fromParticiple(first.split(' ')[0]).length) : /^(?:am|is|are|was|were)$/.test(helper) && !done && (isBase(next) || acts(next));
+  return other ? all : start;
+});
 
 /** "By myself", "on my own" and "alone", when the person is the one of the sentence. For "a friend of mine", the Portuguese says whether it is "sozinha". */
 const alone = from => s => s.replace(/\b(?:(?:all )?by (my|your|him|her|it|our|them)sel(?:f|ves)|on (my|your|his|her|its|our|their) own(?=$| (?:and|but|or|in|at|on|for|because|when|since|last|this|yesterday|today|tonight|every|now|again|after|before|until|with|here|there)\b))\b/g, (all, a, b) => (new RegExp(`\\b${SELF[a ?? b]}\\b`).test(s) || ((SELF[a ?? b] === 'she' ? /sozinha/i : /sozinho/i).test(from) && /^(?:him|her|his)$/.test(a ?? b) && !new RegExp(`\\b(?:${ONE})\\b`).test(s)) ? 'alone' : all));
@@ -172,7 +191,7 @@ const DOING = /\b(like|love|hate|prefer|start|begin|beg[au]n|continue)(s|d|r?ed)
 const doing = s => s.replace(DOING, (all, verb, end = '', next, at) => (/\bwould\b(?!.*\b(?:and|but|because|so|if|when)\b)/.test(s.slice(0, at)) ? all : `${verb}${end} ${ingOf(next)}`));
 
 /** "Any" with "not" is "no": "do not have any" -> "have no". */
-const none = s => s.replace(/(?<!\b(?:can|could|will|would|fut|may|might|must|should)\b.* (?:and|but|or)(?: still| also| just)? )\b(do|does|did) not have any (?=\w)/g, (all, helper) => `${HAVING[helper]} no `).replace(/\b(there (?:is|are|was|were)) not any (?=\w)/g, '$1 no ').replace(/\b(there (?:is|was)) not any(body|thing)\b/g, '$1 no$2')
+const none = s => s.replace(/(?<!\b(?:can|could|will|would|fut|may|might|must|should)\b.* (?:and|but|or)(?: still| also| just)? )\b(do|does|did) not have any (?!(?:as|so|too)\b)(?=\w)/g, (all, helper) => `${HAVING[helper]} no `).replace(/\b(there (?:is|are|was|were)) not any (?=\w)/g, '$1 no ').replace(/\b(there (?:is|was)) not any(body|thing)\b/g, '$1 no$2')
   .replace(/\b(will|fut|would|could|should|might|can|must) not (\w+) any (?=\w)/g, '$1 $2 no ').replace(/\bdo not (know|want|need|see|like|say|do|have) any(body|thing|where)\b/g, '$1 no$2');
 const HAVING = { do: 'have', does: 'has', did: 'had' };
 
@@ -256,7 +275,7 @@ function rulesFor(target, from, theirs) {
 }
 const JA = says('já'), ISSO = says('(?<!(?:além|apesar) )[nd]?isso'), POINTS_AT = says('[nd]?est[ea]s?|[nd]?isto|[nd]?aquel[ea]s?|[nd]?aquilo|àquel[ea]s?'), SOMEBODY = says('ele*|ela*|[nd]?ele*|[nd]?ela*');
 /** The rules that look at the whole sentence. */
-const whole = from => [resumed, doing, none, alone(from), ...(JA.test(from) ? [asked] : []), ...(HOURS.test(from) ? [clock] : []),
+const whole = from => [resuming(false, LIKED.test(from)), echoed, doing, none, alone(from), ...(JA.test(from) ? [asked] : []), ...(HOURS.test(from) ? [clock] : []),
   ...(POINTS_AT.test(from) ? [] : ISSO.test(from) ? [pointed] : ESSE.test(from) || SOMEBODY.test(from) ? [] : [unnamed])];
 
 /** @param {string[]} written readings of the answer @param {string[]} theirs readings of `target` @param {string|true} from the Portuguese that was put into English, or `true` */
