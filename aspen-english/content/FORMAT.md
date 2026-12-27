@@ -127,7 +127,7 @@ Recusar uma resposta certa é defeito. Antes de escrever a única resposta, proc
 | Frase inteira, `~watch` e depois de `==` | As chaves valem nas respostas: `=> He {came\|got} {back\|home} late. \| He returned late.` são cinco respostas. |
 | Tradução das frases de `~say` | Tudo que a lacuna aceita já vale na frase inteira. Depois de `==` vão as outras maneiras de dizer. |
 
-O til abre uma opção que é inglês certo e não é a forma em treino: `They {have sold\|~sold} the house.` numa unidade de present perfect. Na lacuna, o app responde "Também é inglês certo", não conta a tentativa e pede a outra forma. Na frase inteira, ela é aceita. O til só existe dentro das chaves e nunca na primeira opção.
+O til abre uma opção que é inglês certo e não é a forma em treino: `They {have sold\|~sold} the house.` numa unidade de present perfect. Na lacuna, o app responde "Também é inglês certo", não conta a tentativa e pede a outra forma. Na frase inteira, ela é aceita. O til fica dentro das chaves e nunca na primeira opção. Há dois outros usos: no exemplo de `~words`, os sinônimos que servem ali, porque o exercício pede a palavra da unidade (`I'm {afraid\|~scared} of heights.`), e em "Ponha em ordem", no começo da frase, uma ordem certa que não é a que a unidade treina (`=> They sold it at the market on Friday. \| ~They sold it on Friday at the market.`).
 
 O app já resolve sozinho, e a frase não se repete por causa disso:
 

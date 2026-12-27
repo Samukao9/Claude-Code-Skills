@@ -280,7 +280,7 @@ Same in both. Americans often answer "How have you been?" with "I've been good,"
 I{'ve been thinking} about you. | Tenho pensado em você. == I've been thinking of you.
 Somebody{'s been sleeping} in my bed. | Alguém andou dormindo na minha cama.
 How long {have} you two {been seeing|been dating} each other? | Há quanto tempo vocês dois estão saindo? == How long have you {two|both} been {dating|going out|seeing each other}? == How long have you been {dating|going out|seeing each other}? == How long have you two been together?
-She{'s been trying} to call you since Tuesday. | Ela está tentando te ligar desde terça. == She's been trying to {reach|phone} you since Tuesday. == She's been trying to {call|reach|phone} you since Tuesday.
+She{'s been trying} to call you since Tuesday. | Ela está tentando te ligar desde terça. == She's been trying to {reach|phone} you since Tuesday. == She's been trying to {call|reach|phone} you since Tuesday. == She's been trying since Tuesday to {call|reach|phone} you.
 Prices {have been rising|have been going up} for a year, and wages {haven't been following} them. | Os preços vêm subindo há um ano, e os salários não os têm acompanhado. == Prices have been {rising|going up} for a year, and wages {haven't been keeping up|haven't kept up|haven't kept pace}. == Prices have been {rising|going up} for a year, and wages {haven't been keeping up|haven't kept up|haven't kept pace} with them.
 
 ~words
@@ -524,7 +524,7 @@ I{'ve known} you too long to believe that. | Conheço você há tempo demais par
 We {haven't had} hot water since Friday. | Estamos sem água quente desde sexta. == We haven't had any hot water since Friday. == We've been without hot water since Friday. == We've had no hot water since Friday. == We've been out of hot water since Friday.
 She{'s been} a doctor longer than I{'ve been} alive. | Ela é médica há mais tempo do que eu tenho de vida.
 I{'ve} always {been} bad at goodbyes. | Sempre fui ruim em despedidas. == I was always bad at goodbyes. == I've never been good at goodbyes. == I've always been bad at saying goodbye.
-He{'s had} the same bank, the same coat and the same doubts for forty years. | Ele tem o mesmo banco, o mesmo casaco e as mesmas dúvidas há quarenta anos.
+He{'s had} the same bank, the same coat and the same doubts for forty years. | Ele tem o mesmo banco, o mesmo casaco e as mesmas dúvidas há quarenta anos. == For forty years he's had the same bank, the same coat and the same doubts.
 
 ~words
 reporter | noun | a person who writes the news | repórter | The {reporter} has a small notebook. | report (verb), journalist
@@ -643,7 +643,7 @@ It{'s been} too long. | Faz tempo demais. == It's been {way|far} too long.
 How long {has it been} since you {slept|last slept}? | Há quanto tempo você não dorme? == When did you last sleep? == When was the last time you slept? == How long have you gone without {sleep|sleeping}? == How long has it been since you've slept?
 I{'ve loved} you {since|ever since} the day you broke my nose. | Eu te amo desde o dia em que você quebrou meu nariz.
 When {did} you last {laugh} until you cried? | Quando foi a última vez que você riu até chorar? == When did you last laugh till you cried? == When was the last time you laughed {until|till} you cried? == When {was|is} the last time you laughed {until you cried|to tears|so hard you cried}?
-Nobody {has opened} this door {since} the war. | Ninguém abre esta porta desde a guerra.
+Nobody {has opened} this door {since} the war. | Ninguém abre esta porta desde a guerra. == Nobody since the war has opened this door.
 It{'s been} ten years {since} the bank {failed|collapsed|went under|went bankrupt}, and they {haven't} paid us back yet. | Faz dez anos que o banco quebrou, e ainda não nos devolveram o dinheiro. == It's been ten years since the bank {failed|collapsed|went under|went bankrupt}, and they {still haven't paid us back|haven't given us our money back yet|still haven't given us our money back|haven't returned our money yet|still haven't returned our money|haven't returned the money yet|still haven't returned the money}. == The bank {failed|collapsed|went under|went bankrupt} ten years ago, and they {haven't paid us back yet|still haven't paid us back|still haven't given us our money back|still haven't returned our money|still haven't returned the money}.
 
 ~words
@@ -766,10 +766,10 @@ Americans also say "Did you ever...?" in conversation: "Did you ever eat octopus
 ~say
 {Have} you ever {told} a secret by mistake? | Você já contou um segredo sem querer? == {Have you ever told|Did you ever tell} a secret {by mistake|by accident|accidentally|unintentionally|without meaning to}? == Have you ever accidentally {told|let out|revealed} a secret?
 I{'ve never been} so happy to be wrong. | Nunca fiquei tão feliz por estar errado. == I've never been {this|so} {happy|glad} to be wrong. == I was never {this|so} {happy|glad} to be wrong.
-We {met} in March, and we{'ve argued|'ve fought|~'ve been arguing} every day since. | Nos conhecemos em março e discutimos todos os dias desde então. == We met in March, {and we've|and have} {argued|fought|been arguing|been fighting} every day {since|since then|ever since}. == We met in March, and we've had an argument every day {since|since then}.
+We {met} in March, and we{'ve argued|'ve fought|~'ve been arguing} every day since. | Nos conhecemos em março e discutimos todos os dias desde então. == We met in March, {and we've|and have} {argued|fought|been arguing|been fighting} every day {since|since then|ever since}. == We met in March, and we've had an argument every day {since|since then}. == We met in March, and every day since we've {argued|fought}.
 It{'s} the worst movie I{'ve ever seen}, and I{'ve seen|~saw} it twice. | É o pior filme que já vi, e já vi duas vezes.
 She {didn't call} yesterday, and she {hasn't called} today. | Ela não ligou ontem e ainda não ligou hoje. == She didn't call yesterday, and she hasn't called {yet today|today yet}. == She didn't call yesterday, and she still hasn't called today. == She didn't call yesterday, and she still hasn't called today.
-The market {fell|dropped|went down} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano. == The market {fell|dropped|went down} five percent last week, but it's already gained seven this year. == The market {fell|dropped|went down} five percent last week, but {it's gained seven|it's already gained seven} percent {so far this year|this year}.
+The market {fell|dropped|went down} five percent last week, but it{'s gained} seven so far this year. | O mercado caiu cinco por cento na semana passada, mas já ganhou sete este ano. == The market {fell|dropped|went down} five percent last week, but it's already gained seven this year. == The market {fell|dropped|went down} five percent last week, but {it's gained seven|it's already gained seven} percent {so far this year|this year}. == The market {fell|dropped|went down} five percent last week, but this year it's {gained seven so far|already gained seven|gained seven}.
 
 ~words
 archive | noun | a place where old documents are kept | arquivo | The {archive} is under the church. | CH com som de K; archivist = arquivista

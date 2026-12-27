@@ -133,17 +133,21 @@ function readings(s, after = '') {
 const plain = s => lowered(s).join(' ');
 
 const PART = '(?:morning|afternoon|evening|night)', DAY = '(?:mon|tues|wednes|thurs|fri|satur|sun)day', SEASON = '(?:summer|winter|spring|fall)';
-const COUNT = `(?:an?(?: few| couple of| long)?|several|many|\\d+|${[...ONES, ...TENS.slice(2)].join('|')})(?:[ -](?:hundred|thousand|${ONES.slice(1, 10).join('|')}))?`;
+const FIGURE = [...ONES, ...TENS.slice(2)].join('|'), COUNT = `(?:an?(?: few| couple of| long)?|several|many|\\d+|${FIGURE})(?:[ -](?:hundred|thousand|${ONES.slice(1, 10).join('|')}))?`;
+const SPAN = '(?:second|minute|hour|day|night|week|month|year|decade|centur(?:y|ie)|time)s?', PERIOD = `(?:${PART}|${SEASON}|day|week|weekend|month|year|semester|season)`;
+const CLOCK = `(?:\\d{1,2}(?::\\d\\d)?|${FIGURE})(?:[ -](?:fifteen|thirty|o'clock|${ONES.slice(1, 10).join('|')}))?(?: in the ${PART}| at night)?`;
+const DATE = `(?:now|${DAY}|${MONTHS.join('|')}|noon|midnight|tomorrow|tonight|then|lunch|dinner|\\d{4}|${CLOCK})`;
 const TIME = `(?:${[
-  `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'at (?:night|noon|midnight)', `all (?:day|week|${PART})`,
-  `(?:last|next|this|every|each) (?:${DAY}|${PART}|${SEASON}|day|week|weekend|month|year|semester)(?: ${PART})?`, `on ${DAY}s?(?: ${PART}s?)?`,
-  `${COUNT} (?:second|minute|hour|day|night|week|month|year|time)s? (?:ago|from now)`, `in (?:${COUNT} (?:second|minute|hour|day|night|week|month|year)s?|${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}|end))`,
-  `by (?:${DAY}|${MONTHS.join('|')}|noon|midnight|tomorrow|tonight|then|\\d{4})`, 'some ?day', 'one day', 'now(?! that)',
+  `(?:yesterday|tomorrow)(?: ${PART})?`, 'today', 'tonight', 'right now', 'these days', 'nowadays', 'lately', 'recently', 'overnight', 'twice', 'sooner or later', 'later', 'soon', 'from now on',
+  `so far(?: (?:today|this ${PERIOD}))?`, `at (?:night|noon|midnight|lunch|dinner|breakfast|first|the end(?: of (?:the|this|that|my|your|his|her|our|their) \\w+)?|${CLOCK})`,
+  `all (?:day|week|${PART})`, '(?:all|in) my (?:whole )?life', 'during (?:the|this|that|my|your|his|her|our|their) \\w+', `(?:last|next|this|every|each|every other) (?:${DAY}|${PERIOD})(?: ${PART})?`, '(?:last|next|this) time',
+  `on (?:a )?${DAY}s?(?: ${PART}s?)?`, `${COUNT} ${SPAN} (?:ago|later|from now)`, `for (?:${COUNT} ${SPAN}|years|months|weeks|days|hours|ages)`,
+  `in (?:${COUNT} ${SPAN}|seconds|minutes|hours|days|weeks|${MONTHS.join('|')}|\\d{4}|the (?:${PART}|${SEASON}|end))`, `(?:by|since|until) ${DATE}`, 'some ?day', 'one day', 'now(?! that)',
 ].join('|')})`;
 const LINK = '(?:as soon as|as long as|even though|even if|every time|by the time|in case|in spite of|despite|whenever|when|while|unless|if|because|' +
   'although|though|since|before|after|until|once|without)';
 const FIRST_LAST = [`(?:${LINK}|as|during|besides|the first time) [^,]+(?=, )`, `${TIME}(?=,? )`].map(x => new RegExp(`^(${x}),? ([^,]+)$`, 'i'));
-const LAST_FIRST = [`${LINK} [^,]+`, TIME].map(x => new RegExp(`^([^,]+?)(?<!\\b(?:as|and|or|but|than|that|of|to|from|for|by|since|until|before|after|only)),? (${x})$`, 'i'));
+const LAST_FIRST = [`(?:${LINK}|during) [^,]+`, TIME].map(x => new RegExp(`^([^,]+?)(?<!\\b(?:as|and|or|but|than|of|to|from|for|by|since|until|before|after|only|am|is|are|was|were|be|been|(?:i|he|she|it|we|you|they|that|there|here|who|what|where)'(?:s|re|m))),? (${x})$`, 'i'));
 /** First words that lose the capital when the sentence no longer starts with them. Names, "I" and nationalities keep it. */
 const OPENERS = new Set(('we you he she it they the a an my your his her our their this that these those there no some any every each all both most many much few ' +
   'somebody someone anybody anyone nobody everybody everyone people children kids women men two three what where who why how which let do does did is are was were ' +
@@ -152,19 +156,29 @@ const OPENERS = new Set(('we you he she it they the a an my your his her our the
 const upper = s => s[0].toUpperCase() + s.slice(1), down = s => s[0].toLowerCase() + s.slice(1);
 const lower = s => (OPENERS.has(/^[a-z]+/i.exec(s)?.[0].toLowerCase()) ? down(s) : s);
 
-/** The same sentence in the other order English allows: the time expression, or the clause with when, if, because..., comes first or last. */
+const TITLE = '(?<=\\b(?:Mrs?|Ms|Dr|St))\\.', ONLY_TIME = new RegExp(`^${TIME}$`, 'i');
+const CLAUSE = new RegExp(`^((?:and|but|or|so) )?((?:[^.!?"]|${TITLE})+?)([.!?,]*)$`), CLAUSES = new RegExp(`(?<=[.!?])(?<!\\b(?:Mrs?|Ms|Dr|St)\\.) (?=[A-Z])|(?<=,) (?=(?:and|but|or|so) )`);
+/** One sentence, or one clause that "and", "but", "or" or "so" opens, in the other orders English allows: the time expression, or the part with when, if, because..., comes first or last. */
+function orders(part) {
+  const [, joint = '', body, end] = CLAUSE.exec(part) ?? [], big = joint ? s => s : upper, small = joint ? s => s : lower;
+  if (!body) return [part];
+  const last = FIRST_LAST.map(x => x.exec(body)).filter(Boolean).map(([, piece, rest]) => `${joint}${big(rest)} ${down(piece)}${end}`);
+  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${joint}${(joint ? down : upper)(piece)}${ONLY_TIME.test(piece) ? '' : ','} ${small(rest)}${end}`);
+  return [part, ...last, ...first];
+}
+const WORDINGS = 12;
+/** The same text with each of its sentences and clauses in the orders above, the one with the fewest changes first. */
 function wordings(s) {
-  const [, body, end] = /^([^.!?"]+)([.!?]+)$/.exec(s.trim()) ?? [];
-  if (!body) return [s];
-  const last = FIRST_LAST.map(x => x.exec(body)).filter(Boolean).map(([, piece, rest]) => `${upper(rest)} ${down(piece)}${end}`);
-  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${upper(piece)}${new RegExp(`^${TIME}$`, 'i').test(piece) ? '' : ','} ${lower(rest)}${end}`);
-  return [s, ...last, ...first];
+  if (!/[.!?]$/.test(s.trim())) return [s];
+  let all = [{ text: '', moved: 0 }];
+  for (const part of s.trim().split(CLAUSES)) all = all.flatMap(a => orders(part).map((x, i) => ({ text: a.text ? `${a.text} ${x}` : x, moved: a.moved + (i > 0) }))).slice(0, 4 * WORDINGS);
+  return all.sort((a, b) => a.moved - b.moved).slice(0, WORDINGS).map(a => a.text);
 }
 
-const PLEASE = /^please,? |,? please(?=[.!?]*$)|(?<=\b(?:you|we|i)) please(?= )/gi;
+const PLEASE = /^please,? |(?<=[,.!?] )please,? |,? please(?=[.!?]*$)|(?<=\b(?:you|we|i)) please(?= )/gi;
 const polite = s => /\bplease\b/i.test(s), unpleased = s => s.trim().replace(PLEASE, '');
 /** An extra "please" is courtesy, wherever English lets it stand; one that the answer needs has to be there. */
-const courteous = (answer, target) => (!polite(answer) ? [answer, target] : [unpleased(answer), polite(target) ? unpleased(target) : target]);
+const courteous = (answer, target) => (!polite(answer) || answer.toLowerCase().replace(/[^\w']+/g, ' ').trim() === target.toLowerCase().replace(/[^\w']+/g, ' ').trim() ? [answer, target] : [unpleased(answer), polite(target) ? unpleased(target) : target]);
 
 function editDistance(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);

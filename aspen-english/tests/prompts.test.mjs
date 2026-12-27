@@ -63,6 +63,13 @@ test('what is still to be corrected in a new version of the text', () => {
   assert.equal(left('No I don\u2019t', 'No, I don\u2019t', "No I don't."), 1);
 });
 
+test('an order that is right English and is not the one in training does not go as one of the answers', () => {
+  const q = { k: 'order', stem: '', instr: 'Ponha em ordem', pieces: ['They', 'sold it', 'on Friday', 'at the market'], answers: ['They sold it at the market on Friday.', '~They sold it on Friday at the market.'] };
+  const p = judgePrompt({ q, answer: 'They on Friday sold it at the market.', unit });
+  assert.match(p, /They sold it at the market on Friday\./);
+  assert.doesNotMatch(p, /~|sold it on Friday at the market/);
+});
+
 test('judging an unexpected answer sends the question, the known answers and the learner\'s one', () => {
   const p = judgePrompt({ q: { k: 'full', instr: 'Diga em inglês', stem: 'Estou com sede.', answers: ["I'm thirsty."] }, answer: 'I feel thirsty.', unit });
   assert.match(p, /I feel thirsty\./);

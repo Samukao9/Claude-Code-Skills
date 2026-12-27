@@ -156,7 +156,7 @@ In American colleges students write "papers": "I have a ten-page paper due Monda
 
 ~say
 {Paper} beats rock, but {a paper} on rocks beats sleep. | Papel ganha de pedra, mas um trabalho sobre pedras ganha do sono. == Paper beats rock, but a paper about rocks beats sleep.
-Is there {room|space} in your life for {a} small {dog}? | Tem espaço na sua vida para um cachorrinho? == {Is there|Do you have} {room|space} in your life for a {small dog|little dog|puppy}?
+Is there {room|space} in your life for {a} small {dog}? | Tem espaço na sua vida para um cachorrinho? == {Is there|Do you have} {room|space} in your life for a {small dog|little dog|puppy}? == Is there {room|space} for a {small|little} dog in your life?
 He has {thirty years of experience}, or one {experience} thirty {times}. | Ele tem trinta anos de experiência, ou uma experiência trinta vezes.
 What beautiful {weather}! What {a} terrible {day}! | Que tempo lindo! Que dia terrível! == What {beautiful|lovely|gorgeous} weather! What {a terrible|an awful|a horrible} day!
 I had {such a|~a very|~a really} strange {dream} about {work}. | Tive um sonho tão estranho com o trabalho. == I had such a weird dream about work.
@@ -650,7 +650,7 @@ American: "in the hospital," "at the university" and, for studies, most often "i
 
 ~say
 I met my wife in {jail|prison}. We were both {visiting}. | Conheci minha esposa na cadeia. Nós dois estávamos visitando.
-Go to {bed|~sleep}, but don't sit on {the bed} in those pants. | Vá dormir, mas não sente na cama com essa calça. == Go to {bed|sleep}, but don't sit on the bed {in|wearing} those pants. == Go to {bed|sleep}, but don't sit on the bed with those pants on.
+Go to {bed|~sleep}, but don't sit on {the bed} in those pants. | Vá dormir, mas não sente na cama com essa calça. == Go to {bed|sleep}, but don't sit on the bed {in|wearing} those pants. == Go to {bed|sleep}, but don't sit on the bed with those pants on. == Go to bed, but don't sit in those pants on the bed.
 She works at {the hospital}, and he lives {at work}. | Ela trabalha no hospital, e ele mora no trabalho. == She works in the hospital, and he lives at work.
 We were in {church} when the roof went {home|~away}. | Estávamos na igreja quando o telhado foi embora. == We were {in|at} church when the roof {left|went home|went away}. == We were {in|at} the church when the roof {left|went home|went away}.
 {School} ended years ago, but {the school} is still there, smaller. | A escola terminou anos atrás, mas a escola ainda está lá, menor.
@@ -772,7 +772,7 @@ Same in both. American signs drop articles everywhere: "Shoes required. Smiles f
 ~say
 {Dogs} have {owners}. {Cats} have {staff|employees}. | Cachorros têm donos. Gatos têm funcionários.
 {Time} flies, and {the time} we spent looking for the keys flew first. | O tempo voa, e o tempo que passamos procurando as chaves voou primeiro.
-I love {people}. It's {the people} upstairs I can't stand. | Eu amo as pessoas. São as pessoas de cima que não suporto.
+I love {people}. It's {the people} upstairs I can't stand. | Eu amo as pessoas. São as pessoas de cima que não suporto. == I love people. It's the upstairs people I can't stand.
 {Hope} is free. {The parking|~Parking|~The parking lot} isn't. | A esperança é de graça. O estacionamento, não.
 {Happiness} wrote no letters. | A felicidade não escreveu cartas. == Happiness {didn't write|hasn't written} {any letters|letters}.
 {Banks} lend {umbrellas} in {sunshine}, and {the bank} on our corner wants {the umbrella} back. | Bancos emprestam guarda-chuva quando faz sol, e o banco da nossa esquina quer o guarda-chuva de volta. == Banks lend {umbrellas|you an umbrella} when {it's sunny|the sun is shining|the sun shines}, and the bank on our corner wants the umbrella back.

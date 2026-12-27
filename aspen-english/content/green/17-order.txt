@@ -32,10 +32,10 @@ Same in both. Newspapers and stories sometimes break the rule for style. First l
 ~say
 I read {the news} {in bed} {every morning|each morning}. | Leio as notícias na cama toda manhã.
 He knows {this town|this city} {very well}. | Ele conhece esta cidade muito bem.
-We don't see {our neighbors} {very often|often|that often}. | Não vemos nossos vizinhos com muita frequência. == We don't often see our neighbors. == We don't see our neighbors {too|that} often.
+We don't see {our neighbors} {very often|often|that often}. | Não vemos nossos vizinhos com muita frequência. == We don't often see our neighbors. == We don't see our neighbors {too|that} often. == We don't very often see our neighbors.
 She left {her keys|the keys} {in the car|in her car} {again}. | Ela deixou as chaves no carro de novo.
 I've lived {here} {all my life|my whole life|since I was born}. | Moro aqui desde que nasci. == I've {lived|been living} here {since I was born|since birth|all my life|my whole life}. == I've {lived|been living} here ever since I was born.
-They moved {the money} {to another country|to a different country|abroad} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia. == They {sent|moved|transferred} the money to another country {overnight|from one day to the next}.
+They moved {the money} {to another country|to a different country|abroad} {overnight}. | Eles mandaram o dinheiro para outro país da noite para o dia. == They {sent|moved|transferred} the money to another country {overnight|from one day to the next}. == They {moved|sent|transferred} the money overnight to another country.
 
 ~words
 sentence | noun | a group of words with a verb | frase | Read the {sentence} again. | também = pena de prisão; "phrase" é só um pedaço
@@ -90,7 +90,7 @@ Describe your morning in ten sentences. Give each one a place and a time.
 Take one simple sentence and make it longer five times: "She sings." "She sings songs." ...
 
 ~test
-? [Ponha em ordem] a / every / park / they / the / game / in / Sunday / play => They play a game in the park every Sunday. | Every Sunday they play a game in the park.
+? [Ponha em ordem] a / every / park / they / the / game / in / Sunday / play => They play a game in the park every Sunday. | Every Sunday they play a game in the park. | ~They play a game every Sunday in the park.
 ? [Corrija] He drives very well the bus. => He drives the bus very well.
 ? [Diga em inglês] Ela comeu uma pizza inteira sozinha ontem à noite. => She ate a whole pizza by herself last night. | She ate an entire pizza by herself last night. | She ate a whole pizza alone last night. | She ate a whole pizza on her own last night. | Last night she ate a whole pizza by herself.
 ? Which one is correct? :: We saw some friends at the lake on Friday. | We saw at the lake some friends on Friday. | We saw on Friday some friends at the lake.

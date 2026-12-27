@@ -36,7 +36,7 @@ Or you eat it, or I will. => Either you eat it, or I will. :: "Ou... ou" = eithe
 The comma before the last and has a name: the Oxford comma. The funny thing is that in Oxford's own country the newspapers leave it out, and in America people will defend it at dinner, at weddings, and in court.
 
 ~say
-He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties. == He {neither smoked nor danced|didn't smoke or dance}, and nobody missed him at the parties.
+He {neither} smoked {nor} danced, and nobody missed him at parties. | Ele não fumava nem dançava, e ninguém sentia falta dele nas festas. == He didn't smoke or dance, and nobody missed him at parties. == He {neither smoked nor danced|didn't smoke or dance}, and nobody missed him at the parties. == He neither smoked nor danced, and {at parties nobody missed him|nobody at parties missed him}.
 You can {either} open the letter {or} live with it. | Você pode ou abrir a carta ou conviver com ela.
 She was {both} the lawyer {and} the accused. | Ela era ao mesmo tempo a advogada e a ré. == She was both the lawyer and the defendant. == She was the lawyer and the {accused|defendant} at the same time. == She was, at the same time, the lawyer and the {accused|defendant}.
 I came to see the sea, {to eat|eat} a fish and {to forget|forget} a name. | Vim ver o mar, comer um peixe e esquecer um nome. == I've come to see the sea, {eat|to eat} a fish and {forget|to forget} a name.

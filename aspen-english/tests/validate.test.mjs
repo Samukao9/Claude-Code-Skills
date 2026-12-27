@@ -200,3 +200,10 @@ test('outside the braces "~" has no place: a whole sentence is accepted or it is
   assert.match(problems(u => { u.say[0].alt = ['~They sold the house.']; }), /"~" outside the braces/);
   assert.match(problems(u => { u.watch[0].right = ['She is cold.', '~She feels cold.']; }), /"~" outside the braces/);
 });
+
+test('an order that is right English and is not the one in training is marked with "~" in "Ponha em ordem"', () => {
+  const order = (...answers) => problems(u => { u.test.qs[0] = { k: 'order', stem: '', instr: 'Ponha em ordem', pieces: ['on Friday', 'at the market', 'They', 'sold it'], answers }; });
+  assert.equal(order('They sold it at the market on Friday.', '~They sold it on Friday at the market.'), '');
+  assert.match(order('~They sold it on Friday at the market.', 'They sold it at the market on Friday.'), /"~" outside the braces/);
+  assert.match(problems(u => { u.test.qs[0] = { k: 'order', stem: '', instr: 'Ponha em ordem', pieces: ['They', 'sold it', 'on Friday', 'at the market'], answers: ['They sold it at the market on Friday.', '~They sold it on Friday at the market.'] }; }), /already in order/);
+});

@@ -628,6 +628,39 @@ test('little words that English puts in more than one place', () => {
   assert.deepEqual([said.verdict, said.typos[0]], ['typo', { got: 'Depends', want: 'It depends', spoken: true }]);
 });
 
+test('the piece of a verb goes before or after its object, wherever they stand', () => {
+  right([
+    ['Eles montaram um banco numa garagem.', 'They set up a bank in a garage.', 'They set a bank up in a garage.'],
+    ['Apague a vela e experimente o escuro.', 'Put out the candle and try out the dark.', 'Put out the candle and try the dark out.'],
+    ['Apague a vela e experimente o escuro.', 'Put out the candle and try out the dark.', 'Put the candle out and try the dark out.'],
+    ['Apague a luz da cozinha.', 'Turn the light off in the kitchen.', 'Turn off the light in the kitchen.'],
+    ['Tire o casaco no corredor.', 'Take off your coat in the hall.', 'Take your coat off in the hall.'],
+    ['Eles deixaram as chaves num domingo.', 'They dropped off the keys on a Sunday.', 'They dropped the keys off on a Sunday.'],
+    ['Ela devolveu o anel ontem.', 'She gave the ring back yesterday.', 'She gave back the ring yesterday.'],
+  ]);
+  wrong([
+    ['Apague a luz da cozinha.', 'Turn off the light in the kitchen.', 'Turn the off light in the kitchen.'],
+    ['Saí do ônibus na praça.', 'I got off the bus at the square.', 'I got the bus off at the square.'],
+    ['Ela cuida das crianças à noite.', 'She looks after the kids at night.', 'She looks the kids after at night.'],
+    ['Tirei um dia de folga em maio.', 'I took a day off in May.', 'I took off a day in May.'],
+    ['Tire isso agora.', 'Take it off now.', 'Take off it now.'],
+  ]);
+});
+
+test('"nós dois", "todos nós": both and all, before and after the first helper verb', () => {
+  right([
+    ['Nós dois somos professores.', 'We are both teachers.', 'We both are teachers.'],
+    ['Conheci minha esposa na cadeia. Nós dois estávamos visitando.', 'I met my wife in jail. We were both visiting.', 'I met my wife in jail. We both were visiting.'],
+    ['Os dois podem ir.', 'They both can go.', 'They can both go.'],
+    ['Todos nós já vimos o filme.', "We've all seen the movie.", 'We all have seen the movie.'],
+  ]);
+  wrong([
+    ['Nós dois temos carro.', 'We both have a car.', 'We have both a car.'],
+    ['Todos nós temos medo.', 'We all have fears.', 'We have all fears.'],
+    ['Todos eles tinham fome.', 'They all had the same problem.', 'They had all the same problem.'],
+  ]);
+});
+
 test('ways to say the same that no other row goes through', () => {
   right([
     ['Talvez ele saiba.', 'He might know.', 'Maybe he knows.'],

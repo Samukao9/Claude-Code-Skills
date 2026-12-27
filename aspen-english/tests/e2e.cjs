@@ -487,6 +487,28 @@ async function run() {
       await press(test, 'Responder');
       await test.waitForSelector('text=Resposta registrada');
     },
+    async 'an order that is right English and is not the one in training comes back without counting'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g092', step: 'final', i: 0 } }) });
+      await page.go('aula');
+      for (const w of ['they', 'play', 'a', 'game', 'every', 'Sunday', 'in', 'the', 'park']) await page.locator('.stage .pieces').last().getByRole('button', { name: w, exact: true }).click();
+      await press(page, 'Responder');
+      assert.match(await page.locator('.stage .fb').innerText(), /Também é inglês certo\s+Aqui a pergunta é sobre a ordem que a unidade treina: monte de novo com ela\./);
+    },
+    async 'a synonym of the word that is asked comes back without counting, and the card shows only the word of the unit'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g001', step: 'vocab', i: 0 }, units: { g001: { steps: { vocab: { done: ['afraid', 'interested', 'heavy'].map(w => `g001:vocab:meet:${w}`), ev: '' } } } } }) });
+      await page.go('aula');
+      const fb = page.locator('.stage .fb'), gap = page.locator('.stage .gap');
+      await gap.fill('scared');
+      await press(page, 'Conferir');
+      assert.match(await fb.innerText(), /Também é inglês certo\s+Não conta como erro\. Aqui o treino é com a palavra da unidade: tente de novo\./);
+      await gap.fill('afraid');
+      await press(page, 'Conferir');
+      await page.waitForSelector('.stage .fb.right .card');
+      const card = await page.locator('.stage .fb .card').innerText();
+      assert.match(card, /I'm afraid of that steep slope\./);
+      assert.ok(!/scared|[|~{}]/.test(card), card);
+      assert.equal((await saved(page)).g001.steps.vocab.ev, '1', 'a first try');
+    },
     async 'a translation in other words for the same thing is right, with the expected sentence beside it, and only what is wrong is underlined'() {
       const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g052', step: 'translation', i: 0 } }) });
       const write = async s => { await page.locator('.stage textarea').first().fill(s); await page.locator('.stage').getByRole('button', { name: /^Conferir/ }).click(); return page.locator('.stage .fb').innerText(); };

@@ -280,7 +280,7 @@ export function question(a, env, { practice = false } = {}) {
     if (at.status === 'open') {
       if (last?.verdict === 'empty') { tell(verdict('', last.left < control.inputs?.length ? (last.left === 1 ? 'Falta uma lacuna.' : `Faltam ${last.left} lacunas.`) : q.k === 'order' ? 'Monte a frase antes de conferir.' : 'Escreva uma resposta antes de conferir.')); return; }
       if (last?.verdict === 'digits') { tell(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
-      if (last?.verdict === 'aside') { tell(verdict('near', 'Também é inglês certo', h('p', {}, test ? 'Aqui a pergunta é sobre a forma que a unidade treina: escreva de novo com ela.' : 'Não conta como erro. Aqui o treino é com outra forma: tente de novo.'), tally())); return; }
+      if (last?.verdict === 'aside') { tell(verdict('near', 'Também é inglês certo', h('p', {}, test ? `Aqui a pergunta é sobre a ${q.k === 'order' ? 'ordem que a unidade treina: monte' : 'forma que a unidade treina: escreva'} de novo com ela.` : `Não conta como erro. Aqui o treino é com ${a.after?.word ? 'a palavra da unidade' : q.k === 'order' ? 'outra ordem' : 'outra forma'}: tente de novo.`), tally())); return; }
       if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, mixed(t))), at.hints.some(x => x.masks) && tally())] : [])); return; }
       top.forEach(t => t.explain?.());
       const near = q.k !== 'pick' && q.k !== 'gap' && shared(at.answer, last.target, fromOf(q)) >= 0.4, own = ownWords(q);

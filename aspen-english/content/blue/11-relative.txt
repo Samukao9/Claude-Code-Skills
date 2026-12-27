@@ -511,8 +511,8 @@ The woman with who I spoke was polite. => The woman with whom I spoke was polite
 "Most of whom" is written English on both sides of the ocean. The "which" that comments on everything is spoken English, too: "Which is fine." Americans even start sentences with it.
 
 ~say
-We invited forty people, {none of whom} were hungry. | Convidamos quarenta pessoas, nenhuma das quais estava com fome. == We invited forty people, none of whom was hungry.
-He gave me three reasons, {two of which} were the same. | Ele me deu três motivos, dois dos quais eram iguais. == He gave me three reasons, two of which were {identical|equal|alike}.
+We invited forty people, {none of whom} were hungry. | Convidamos quarenta pessoas, nenhuma das quais estava com fome. == We invited forty people, none of whom was hungry. == We invited forty people, of whom none {were|was} hungry.
+He gave me three reasons, {two of which} were the same. | Ele me deu três motivos, dois dos quais eram iguais. == He gave me three reasons, two of which were {identical|equal|alike}. == He gave me three reasons, of which two were {the same|identical|equal}.
 It snowed in July, {which} the cows took personally. | Nevou em julho, o que as vacas levaram para o lado pessoal.
 I have six umbrellas, {all of which} are at your house. | Tenho seis guarda-chuvas, todos na sua casa. == I have six umbrellas, {all|all of them} at your {house|place}.
 She laughed, {which} is how it started. | Ela riu, e foi assim que começou. == She laughed, and that's how it {started|began}.
@@ -634,7 +634,7 @@ Same in both. These short forms live in American headlines: "Man bitten by goat 
 ~say
 The man {sitting|seated|~who is sitting} next to me is eating my newspaper. | O homem sentado ao meu lado está comendo o meu jornal. == The man sitting beside me is eating my newspaper. == The man sitting {next to|beside} me is eating my paper.
 A letter {sent|mailed} in 1971 arrived this morning, {looking} well. | Uma carta enviada em 1971 chegou hoje de manhã, com boa aparência. == A letter sent in 1971 arrived this morning, {looking good|in good shape|in good condition}.
-There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup. == There's something moving around in the soup.
+There's something {moving} in the soup. | Tem alguma coisa se mexendo na sopa. == Something is moving in the soup. == There's something moving around in the soup. == There's something in the soup {moving|that is moving}.
 The woman {painted} on the ceiling is laughing at us. | A mulher pintada no teto está rindo de nós.
 There was one cookie {left} and two people {smiling} at it. | Sobrou um biscoito, e duas pessoas sorrindo para ele. == {There was one cookie left|One cookie was left}, and two people were smiling at it. == There's one cookie left, and two people {smiling|are smiling} at it. == There {was|is} a cookie left, and two people smiling at it.
 Money {borrowed} in good times is paid back by people {living} in bad ones. | Dinheiro emprestado em tempos bons é devolvido por gente que vive nos ruins. == Money borrowed in good times is {paid back|repaid|returned} by people {living|who live} in bad {ones|times}.

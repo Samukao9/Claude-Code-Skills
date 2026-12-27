@@ -6,7 +6,7 @@ import { lookup, ipaOf, aloud } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
 import { rich } from '../core/rich.js';
-import { tonguesIn, sentenceAt } from '../core/markup.js';
+import { bare, tonguesIn, sentenceAt } from '../core/markup.js';
 import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
@@ -174,7 +174,7 @@ export const soundWords = words => h('ul', { class: 'soundwords' }, words.map(w 
 
 export function wordCard(w, { hearIt = true } = {}) {
   const entry = w.w.includes(' ') ? null : lookup(w.w, w.pos), ipa = entry?.ipa ?? ipaOf(w.w);
-  const example = w.ex.replace(/[{}]/g, '');
+  const example = bare(w.ex);
   return h('div', { class: 'card' },
     h('div', { class: 'word' }, en(w.w, 'b'), ipa && h('span', { class: 'ipa' }, `/${ipa}/`), h('span', { class: 'muted small' }, POS[w.pos] ?? w.pos)),
     entry?.syl > 1 && h('p', { class: 'small muted' }, `${entry.syl} sílabas, a forte é a ${entry.strong}ª.`),

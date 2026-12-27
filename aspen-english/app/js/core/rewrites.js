@@ -11,8 +11,6 @@ const PLURAL = "(?!(?:news|\\w+ics)\\b)(?:[a-z']+[^sui']s|people|children|men|wo
 const SPAN = "((?:(?!(?:and|but|or|because|so|if|when|while|that|who)\\b)[\\w'-]+(?: |$))+)";
 /** The words left in the clause, with no other subject in them. */
 const TAIL = SPAN.replace('that|who', `that|who|what|i|he|she|we|they`);
-/** Where a clause ends. */
-const END = '(?=$| (?:and|but|or|before|after|when|because|if|then|please)\\b)';
 
 /** Who does it, with the noun at the end: "she", "the store". */
 const WHO = `(?:${ONE}|nobody|somebody|everybody|people|children|(?:${HAS}) (?:(?!(?:and|or|but)\\b)\\w+ )??(?!(?:and|or|but)\\b)\\w+)`, AUX = 'do|does|did|am|is|are|was|were|can|could|will|would|should|have|has|had';
@@ -41,6 +39,22 @@ const PAIRS = new Set(Object.entries(SEPARABLE).flatMap(([piece, verbs]) => verb
 const PIECE = `(${Object.keys(SEPARABLE).join('|')})`;
 /** "The light", "his old coat", "a hat": no word that opens something else, as in "take off an hour late" and "put on my glasses to read". */
 const OBJECT = `((?:${HAS}|an?|some)(?: (?!(?:${Object.keys(SEPARABLE).join('|')}|${HAS}|an?|some|to|for|of|at|with|from|by|and|or|but|as|yet|too|late|early|again|now|today|tomorrow|tonight|yesterday|before|after|who|when|lot|little|bit|(?:hour|minute|day|week|month|year)s?)\\b)[\\w'-]+){1,3})`;
+
+/** Where that object ends: with the sentence or the clause, or before the words of place, time and company. */
+const AFTER = '(?=$| (?:and|but|or|so|before|after|when|while|because|if|then|please|in|on|at|for|to|with|by|into|from|until|since|yesterday|today|tomorrow|tonight|last|next|every|again|now|early|later)\\b)';
+const SPLIT = new RegExp(`\\b(\\w+) (?:${PIECE} ${OBJECT}|${OBJECT} ${PIECE})${AFTER}`, 'g');
+/** The sentence with the piece of each of those verbs on either side of its object. */
+function pieces(t) {
+  let all = [''], at = 0;
+  for (const m of t.matchAll(SPLIT)) {
+    const [found, verb] = m, piece = m[2] ?? m[5], object = m[3] ?? m[4];
+    if (!PAIRS.has(`${verb} ${piece}`)) continue;
+    all = all.flatMap(a => [`${piece} ${object}`, `${object} ${piece}`].map(rest => `${a}${t.slice(at, m.index)}${verb} ${rest}`));
+    at = m.index + found.length;
+  }
+  return at ? all.map(a => a + t.slice(at)) : [];
+}
+const FIRST = 'are|were|can|could|will|would|should|must|might|may', isDone = w => /^(?:been|already|never|just|always)$/.test(w) || fromParticiple(w).length > 0;
 
 const always = () => true, whole = (t, one) => one, simple = (t, one) => one && !/\b(?:and|but|or|because|when|if|who|that|while|before|after|until)\b/.test(t);
 const STATE = 'know|want|like|need|think|believe|understand|remember|love|hate|agree|feel|live|work|see|hear|prefer|mean', FOND = 'like|love|enjoy|miss|need|want|hate';
@@ -153,7 +167,9 @@ const ROWS = [
   ['só|apenas|somente', always,
     [`(?<!^|\\b(?:the|an|my|your|his|her|our|their|if|not|${HELPER}|have|has|had) )\\bonly (?!(?:${HELPER}|${ONE}|have|has|had|do|does|did|if|when|then|after|because|until|just|an?|one|the|\\d+|for|in|on|at|to|with|by|from|about)\\b)(\\w+) (?=\\w)`, '$1 only '],
     [`(${WHO}) (?!(?:${HELPER}|have|has|had|do|does|did|not|and|or|but)\\b)(\\w+) only (?=\\w)`, '$1 only $2 ']],
-  ['tod[oa]s?', always, ['\\b(we|you|they) (are|were|have|had|can|could|will|would|should|must|might|may|do|did) all\\b', '$1 all $2'], ['\\b(we|you|they) all (are|were|have|had|can|could|will|would|should|must|might|may|do|did)\\b', '$1 $2 all']],
+  ['tod[oa]s?|(?:nós|vocês|el[ea]s|[oa]s) (?:dois|duas)|amb[oa]s', always, [`\\b(we|you|they) (${FIRST}) (all|both)\\b`, '$1 $3 $2'], [`\\b(we|you|they) (all|both) (${FIRST})\\b`, '$1 $3 $2'],
+    // "We both have a car" has the other "have", the one that keeps its place.
+    ['\\b(we|you|they) (have|had) (all|both) (\\w+)', (all, who, have, each, next) => (isDone(next) ? `${who} ${each} ${have} ${next}` : all)], ['\\b(we|you|they) (all|both) (have|had) (\\w+)', (all, who, each, have, next) => (isDone(next) ? `${who} ${have} ${each} ${next}` : all)]],
   ['ainda', always, ['\\b(would|could|can|will|might|may) still (?!not\\b)(?=\\w)', 'still $1 '], ['\\bstill (would|could|can|will|might|may) (?!not\\b)(?=\\w)', '$1 still ']],
   ['daqui a', always, [`\\bin ${SPELL}(?!'|\\w| (?:from now|ago))`, fromNow], [`\\b${SPELL} from now\\b`, fromNow], [`\\bin ${SPELL}'s? time\\b`, fromNow]],
   ['^aí', always, ['^(?:and )?(?:then|so) (?!(?:much|many|far)\\b)(?=\\w)', () => ['then ', 'and then ', 'so ']]],
@@ -184,8 +200,7 @@ const ROWS = [
   ['fila*', always, ['\\bin line\\b', 'in the line']],
   ['', always,
     ['^whose (\\w+) (is|are) (this|that|these|those)$', 'whose $2 $3 $1'], ['^whose (is|are) (this|that|these|those) (\\w+)$', 'whose $3 $1 $2'],
-    [`\\b(\\w+) ${PIECE} ${OBJECT}${END}`, (all, verb, piece, object) => (PAIRS.has(`${verb} ${piece}`) ? `${verb} ${object} ${piece}` : all)],
-    [`\\b(\\w+) ${OBJECT} ${PIECE}${END}`, (all, verb, object, piece) => (PAIRS.has(`${verb} ${piece}`) ? `${verb} ${piece} ${object}` : all)],
+    pieces,
     // "He's 22 and he's hungry": the second "he's" may go. After "not" the sentence would change: "you can't park here, but you can park there".
     [`^((?:\\w+ )??(${ONE}) (${HELPER}) (?:(?!(?:no|not|never|nobody|nothing|and|but|or)\\b)[\\w'-]+ )+)(and|but|or) \\2 \\3 (?=\\w)`, '$1$4 '],
     [`^((${ONE}) (have|has|had) (?=(?:an?|the|\\d+)\\b)(?:(?!(?:no|not|never|nobody|nothing|and|but|or)\\b)[\\w'-]+ )+)(and|but|or) \\2 \\3 (?=(?:an?|the|\\d+)\\b)`, '$1$4 ']],

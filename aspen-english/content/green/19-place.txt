@@ -35,7 +35,7 @@ There's a fly {in} my soup. | Tem uma mosca na minha sopa.
 Write your name {at} the top {of} the page. | Escreva seu nome no alto da página.
 She lives {on} the third floor. | Ela mora no terceiro andar.
 Who's that {at|in} the window? | Quem é aquele na janela?
-He keeps a photo of his boat {on} his desk {in|at} the office. | Ele mantém uma foto do barco na mesa do escritório. == He keeps a photo of {his|the} boat on {his desk at the office|his desk in the office|his office desk|the desk in his office|the office desk|the desk in the office}.
+He keeps a photo of his boat {on} his desk {in|at} the office. | Ele mantém uma foto do barco na mesa do escritório. == He keeps a photo of {his|the} boat on {his desk at the office|his desk in the office|his office desk|the desk in his office|the office desk|the desk in the office}. == He keeps a photo of his boat in the office on his desk.
 The money isn't {in} the vault. It's a number {on} a screen. | O dinheiro não está no cofre. É um número numa tela.
 
 ~words
@@ -153,7 +153,7 @@ I met my wife {on} a bus. | Conheci minha esposa num ônibus.
 They're {at|in} the airport, {on} their way here. | Eles estão no aeroporto, a caminho daqui.
 There's something about you {in} the paper. | Tem algo sobre você no jornal. == There's something {in|~on} the {paper|newspaper} about you.
 He was {in} bed {at} noon {on} a Tuesday, happy. | Ele estava na cama ao meio-dia de uma terça, feliz. == He was in bed {on a Tuesday at noon|at noon on a Tuesday}, happy.
-He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV. == He was at a conference in Miami when the news {came out|aired|came on} on TV. == He was at a conference in Miami when the news came on TV.
+He was {at} a conference {in} Miami when the news broke {on} TV. | Ele estava numa conferência em Miami quando a notícia saiu na TV. == He was at a conference in Miami when the news {came out|aired|came on} on TV. == He was at a conference in Miami when the news came on TV. == He was in Miami at a conference when the news broke on TV.
 
 ~words
 ship | noun | a big boat | navio | We were on a {ship} for a month. | não confundir com sheep nem com chip
@@ -270,7 +270,7 @@ Same in both. "Have you ever been to...?" uses "to" in both countries because it
 Welcome {to} Wisconsin! | Bem-vindo a Wisconsin!
 I've never been {to} New York. | Nunca fui a Nova York.
 Text me when you {get there|arrive there|arrive}. | Me mande mensagem quando chegar lá. == {Text me|Send me a text|Send me a message|Message me} when you {get there|arrive}.
-The train {arrives in|gets to|gets into|reaches} Boston at ten. | O trem chega a Boston às dez.
+The train {arrives in|gets to|gets into|reaches} Boston at ten. | O trem chega a Boston às dez. == The train arrives at ten in Boston.
 She walked {to} the end of the street and didn't come back. | Ela andou até o fim da rua e não voltou.
 Capital goes {to} the place where it feels safe. | O capital vai para onde se sente seguro. == Capital goes {where|wherever|to where|to wherever} it feels safe.
 
@@ -509,7 +509,7 @@ Somebody threw a snowball {through|out|out of} the window. | Alguém jogou uma b
 Look {both ways} before you go {across} the street. | Olhe para os dois lados antes de atravessar a rua. == Look both ways before {crossing|you cross} the street.
 The bird flew {into} the kitchen, {around} the lamp and {out of} the house. | O pássaro entrou voando na cozinha, deu a volta na lâmpada e saiu da casa.
 Climb {over} it, crawl {under} it or go {around} it. Just don't stop. | Suba por cima, rasteje por baixo ou dê a volta. Só não pare.
-Money flows {out of|from} one country and {into|to} another in seconds. | O dinheiro sai de um país e entra em outro em segundos. == Money {leaves one country and enters|leaves one country and goes into|goes out of one country and into|flows out of one country and into|goes out of one country and comes into} another in seconds.
+Money flows {out of|from} one country and {into|to} another in seconds. | O dinheiro sai de um país e entra em outro em segundos. == Money {leaves one country and enters|leaves one country and goes into|goes out of one country and into|flows out of one country and into|goes out of one country and comes into} another in seconds. == Money flows in seconds out of one country and into another.
 
 ~words
 fence | noun | a wall made of wood or wire | cerca | We jumped over the {fence}. | on the fence = em cima do muro

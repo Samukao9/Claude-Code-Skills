@@ -401,7 +401,7 @@ He {may not know|might not know} it yet. | Talvez ele ainda não saiba. == {He m
 I {might have eaten|may have eaten} your yogurt. | Talvez eu tenha comido o seu iogurte. == Maybe I ate your yogurt. == Maybe I've eaten your yogurt.
 They {might be listening|may be listening|could be listening}. | Eles podem estar ouvindo. == Maybe they're listening.
 {Maybe|Perhaps} she{'s} shy, or {maybe|perhaps} she {doesn't like} us. | Talvez ela seja tímida, ou talvez não goste de nós. == She {might|may} be shy, or {she might not|she may not|maybe she doesn't} like us.
-The buyer {may have seen|might have seen} something in the numbers that we {haven't seen|~didn't see|~haven't}. | Pode ser que o comprador tenha visto nos números algo que nós não vimos.
+The buyer {may have seen|might have seen} something in the numbers that we {haven't seen|~didn't see|~haven't}. | Pode ser que o comprador tenha visto nos números algo que nós não vimos. == The buyer {may|might} have seen {something that we haven't seen in the numbers|in the numbers something that we haven't seen}.
 
 ~words
 perhaps | adverb | maybe | talvez | {Perhaps} he's coming back. | um pouco mais formal que maybe
@@ -640,8 +640,8 @@ Have you to go now? => Do you have to go now? :: Do you have to.
 ~say
 {Do} I {have to|~need to} answer that? | Tenho que responder a isso?
 You {must not|~can't|~shouldn't} feed the bears, and you {don't have to|don't need to} feed Tyler. | Não se pode alimentar os ursos, e não é preciso alimentar o Tyler. == {You must not|You can't|You're not allowed to} feed the bears, and {you don't have to|you don't need to|there's no need to} feed Tyler.
-I{'ve had to|'ve already had to|~had to} change my number twice. | Já tive que trocar de número duas vezes. == I've {had to|already had to} {change|switch} {numbers|my number|my phone number} twice. == I've had to {change|switch} {numbers|my number|my phone number} twice already.
-We{'ll have to|~'ll need to} tell her sooner or later. | Vamos ter que contar para ela mais cedo ou mais tarde.
+I{'ve had to|'ve already had to|~had to} change my number twice. | Já tive que trocar de número duas vezes. == I've {had to|already had to} {change|switch} {numbers|my number|my phone number} twice. == I've had to {change|switch} {numbers|my number|my phone number} twice already. == I've twice had to change my number.
+We{'ll have to|~'ll need to} tell her sooner or later. | Vamos ter que contar para ela mais cedo ou mais tarde. == We'll sooner or later have to tell her.
 You {don't have to|don't need to} be crazy to work here, but you {have to|~need to|~must} start somewhere. | Você não precisa ser louco para trabalhar aqui, mas tem que começar por algum lugar.
 Banks {have to|~must|~need to} keep part of the money, and in 2008 many {had to} explain why they didn't. | Os bancos têm que guardar parte do dinheiro, e em 2008 muitos tiveram que explicar por que não guardaram. == Banks have to keep {part|some} of the money, and in 2008 many had to explain why they {didn't|hadn't}.
 
@@ -882,7 +882,7 @@ The lawyer suggested us to wait. => The lawyer suggested that we wait. | The law
 This is more American than British. The British often say "I suggested that he should go."
 
 ~say
-I {suggest} you {read} the last page first. | Sugiro que você leia a última página primeiro. == I'd suggest {you|that you} read the last page first.
+I {suggest} you {read} the last page first. | Sugiro que você leia a última página primeiro. == I'd suggest {you|that you} read the last page first. == I suggest {you|that you} first read the last page.
 She {insisted} that I {eat}. Twice. | Ela insistiu que eu comesse. Duas vezes.
 What do you {suggest} I {do}? | O que você sugere que eu faça? == What would you suggest {I do|that I do}?
 It's {essential} that nobody {see} us. | É essencial que ninguém nos veja.

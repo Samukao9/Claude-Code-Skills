@@ -37,10 +37,10 @@ I'll call you after ten minutes. Wait by the phone. => I'll call you in ten minu
 Americans say "on the weekend"; the British say "at the weekend." And in America the on often disappears: "See you Monday." "She called Thursday."
 
 ~say
-The meeting is {at} nine, {on} the ninth, and nobody's coming. | A reunião é às nove, no dia nove, e ninguém vem.
+The meeting is {at} nine, {on} the ninth, and nobody's coming. | A reunião é às nove, no dia nove, e ninguém vem. == The meeting is on the ninth, at nine, and nobody's coming.
 He proposed {in} the spring and apologized {in} the fall. | Ele fez o pedido de casamento na primavera e pediu desculpas no outono. == He proposed in {the spring|spring} and {apologized|said sorry} in {the fall|fall|the autumn|autumn}.
 I'll be ready {in} five minutes. I said that {at} six. | Fico pronto em cinco minutos. Eu disse isso às seis.
-We only argue {on} Sundays, {at|~over|~during} lunch, {in} Italian. | Só brigamos aos domingos, no almoço, em italiano. == We only fight on Sundays, {at|over|during} lunch, in Italian. == We only {argued|fought} on Sundays, {at|over|during} lunch, in Italian.
+We only argue {on} Sundays, {at|~over|~during} lunch, {in} Italian. | Só brigamos aos domingos, no almoço, em italiano. == We only fight on Sundays, {at|over|during} lunch, in Italian. == We only {argued|fought} on Sundays, {at|over|during} lunch, in Italian. == We only {argue|fight} {at|over|during} lunch, on Sundays, in Italian.
 She read the whole contract {in} one night, {at} the kitchen table. | Ela leu o contrato inteiro numa noite, na mesa da cozinha. == She read the {whole|entire} contract in {one|a|a single} night, at the kitchen table.
 The bank opened {in} March, {on} a Friday, and closed {at} noon. | O banco abriu em março, numa sexta-feira, e fechou ao meio-dia. == The bank opened on a Friday in March and closed at noon.
 
@@ -284,9 +284,9 @@ Mostly the same. One trap: Americans live on a street ("on Maple Street"), and t
 ~say
 The answer is {in} the book, and the book is {in} the river. | A resposta está no livro, e o livro está no rio.
 There's a fly {on} the king, and nobody {at} the table says anything. | Tem uma mosca no rei, e ninguém à mesa diz nada. == There's a fly on the king, and nobody at the table is saying anything.
-He's {in} the bathroom, singing, with my towel {on|~around|~over} his head. | Ele está no banheiro, cantando, com a minha toalha na cabeça.
+He's {in} the bathroom, singing, with my towel {on|~around|~over} his head. | Ele está no banheiro, cantando, com a minha toalha na cabeça. == He's singing in the bathroom, with my towel on his head.
 I left my heart {at} the airport and my phone {in} the taxi. | Deixei meu coração no aeroporto e meu celular no táxi. == I left my heart at the airport and my {cell phone|cell} in the taxi.
-Meet me {at|~by|~under} the clock, {in|inside} the station, {on} the left. | Me encontre no relógio, dentro da estação, à esquerda.
+Meet me {at|~by|~under} the clock, {in|inside} the station, {on} the left. | Me encontre no relógio, dentro da estação, à esquerda. == Meet me {in|inside} the station, at the clock, on the left.
 The money was {in} an account {on} an island, and the owner was {at} the beach. | O dinheiro estava numa conta numa ilha, e o dono estava na praia. == The money was in an account on an island, and the owner was on the beach.
 
 ~words
@@ -409,7 +409,7 @@ In America the first floor is the one on the street, and the next one up is the 
 I'm the one {on} the left, {in|with} the hat, {at} the wrong wedding. | Sou o da esquerda, de chapéu, no casamento errado. == I'm the one on the left, {in|with|wearing} {a|the} hat, at the wrong wedding.
 There's a mistake {on} page one, and it's the title. | Tem um erro na página um, e é o título.
 The treasure's {on} this map, {in} the corner, under the coffee. | O tesouro está neste mapa, no canto, embaixo do café.
-He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos. == He waited at the {bottom|foot} of the stairs {in|wearing} his best shoes. == He waited at the {bottom|foot} of the stairs with his best shoes on.
+He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos. == He waited at the {bottom|foot} of the stairs {in|wearing} his best shoes. == He waited at the {bottom|foot} of the stairs with his best shoes on. == He waited in his best shoes at the {bottom|foot} of the stairs.
 We sat {in} the back row, where the good jokes are. | Sentamos na última fila, onde estão as boas piadas. == We sat in the last row, where the good jokes are. == We sit in the {back|last} row, where the good jokes are.
 The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print.
 
@@ -1809,12 +1809,12 @@ Who paid the dinner? => Who paid for dinner? | Who paid for the dinner? :: Pagar
 "Dinner's on me" is American and British for "I'm paying." And if the waiter says "It's on the house," smile: nobody's paying.
 
 ~say
-I forgive you {for} everything except the hat. | Eu te perdoo por tudo, menos pelo chapéu. == I forgive you for everything {but|except for} the hat.
+I forgive you {for} everything except the hat. | Eu te perdoo por tudo, menos pelo chapéu. == I forgive you for everything {but|except for} the hat. == I forgive you everything {except|but|except for} the hat.
 He lived {on|~off} coffee and suffered {from} politeness. | Ele vivia de café e sofria de educação.
 The committee consists {of} people who don't approve {of} committees. | O comitê é formado por pessoas que não aprovam comitês. == The committee {is made up of|is composed of|is formed by|consists of} people who don't approve of committees.
 An umbrella protects you {from|~against} rain and {from|~against} conversation. | Um guarda-chuva protege da chuva e da conversa. == An umbrella protects {you|us} from {the rain|rain} and {from conversation|conversation}.
 They congratulated me {on|~for} the baby. It was a pumpkin. | Me deram os parabéns pelo bebê. Era uma abóbora.
-Everything depends {on} trust, and nobody pays {for} it in advance. | Tudo depende de confiança, e ninguém paga por ela adiantado.
+Everything depends {on} trust, and nobody pays {for} it in advance. | Tudo depende de confiança, e ninguém paga por ela adiantado. == Everything depends on trust, and nobody pays in advance for it.
 
 ~words
 toast | noun | a few words before people drink together; bread made brown | brinde; torrada | I'd like to make a {toast}. | make a toast; a piece of toast
@@ -1937,7 +1937,7 @@ In both countries "I ran into your mother yesterday" is good news. Nobody was hu
 
 ~say
 I don't believe {in} ghosts, and they don't believe {in} me. | Não acredito em fantasmas, e eles não acreditam em mim.
-He bumped {into} a door, apologized {to} it and bumped {into} it again. | Ele esbarrou numa porta, pediu desculpas a ela e esbarrou de novo. == He bumped into a door, {apologized to it|apologized|said sorry to it} and bumped into it again. == He {ran into|walked into|bumped into} a door, {apologized to it|apologized} and {ran into|walked into|bumped into} it again.
+He bumped {into} a door, apologized {to} it and bumped {into} it again. | Ele esbarrou numa porta, pediu desculpas a ela e esbarrou de novo. == He bumped into a door, {apologized to it|apologized|said sorry to it} and bumped into it again. == He {ran into|walked into|bumped into} a door, {apologized to it|apologized} and {ran into|walked into|bumped into} it again. == He bumped into a door, apologized to it and again bumped into it.
 What happened {to} your face? It's turned {into} your mother's. | O que aconteceu com o seu rosto? Virou o da sua mãe. == What happened to your face? {It turned into|It became|It's become} your mother's.
 She insisted {on} silence, and then she filled it {with} advice. | Ela insistiu no silêncio e depois o encheu de conselhos. == She insisted on silence and then filled it with advice. == She insisted on silence and then filled him with advice.
 Divide it {into|in} six, and don't concentrate {on} the biggest piece. | Divida em seis, e não se concentre no pedaço maior. == Divide it {into|in} six, and don't focus on the biggest piece.

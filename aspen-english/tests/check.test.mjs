@@ -227,8 +227,39 @@ test('a clause with when, if or because can come first or last', () => {
   assert.equal(verdict("If I'd help you, I had time", "If I had time, I'd help you."), 'wrong');
 });
 
+test('each sentence, and each clause after a comma, can move its own time expression', () => {
+  const ready = "I'll be ready in five minutes. I said that at six.", bye = "They said goodbye at nine, and by eleven they'd reached the car.";
+  for (const [mine, theirs] of [
+    ["In five minutes I'll be ready. I said that at six", ready], ["I'll be ready in five minutes. At six I said that", ready], ["In five minutes I'll be ready. At six I said that", ready],
+    ["They said goodbye at nine, and they'd reached the car by eleven", bye], ["At nine they said goodbye, and by eleven they'd reached the car", bye],
+    ['Prices usually fall in spring, but they are rising this year', 'Prices usually fall in spring, but this year they are rising.'],
+    ['This year the company is losing money, so they are closing two offices', 'The company is losing money this year, so they are closing two offices.'],
+    ['Yesterday Mr. Shaw called, and he was angry', 'Mr. Shaw called yesterday, and he was angry.'],
+    ['Last night I was tired. We ate', 'I was tired last night. We ate.'],
+  ]) assert.equal(verdict(mine, theirs), 'right', mine);
+  for (const [mine, theirs] of [
+    ["They said goodbye by eleven, and at nine they'd reached the car", bye], ["By eleven they said goodbye, and they'd reached the car at nine", bye],
+    ["At six I'll be ready. I said that in five minutes", ready], ['We ate. Last night I was tired', 'Last night I was tired. We ate.'], ['I was tired. We ate last night', 'Last night I was tired. We ate.'],
+  ]) assert.equal(verdict(mine, theirs), 'wrong', mine);
+});
+
+test('the expressions of time that open or close a sentence', () => {
+  for (const [first, last] of [
+    ["For ten years I've known her", "I've known her for ten years."], ['For a long time they looked at each other', 'They looked at each other for a long time.'],
+    ["Sooner or later we'll have to tell her", "We'll have to tell her sooner or later."], ['Every other day I call my mother', 'I call my mother every other day.'],
+    ["Twice I've had to change my number", "I've had to change my number twice."], ['At forty she ran away', 'She ran away at forty.'], ['At nine thirty the market opens', 'The market opens at nine thirty.'],
+    ['During the trip I learned a lot', 'I learned a lot during the trip.'], ['At the end of the movie everybody was crying', 'Everybody was crying at the end of the movie.'],
+    ['In seconds the money disappears', 'The money disappears in seconds.'], ['Two weeks later it was gone', 'It was gone two weeks later.'], ["This time the bank is right", 'The bank is right this time.'],
+    ["All my life I've lived here", "I've lived here all my life."], ["So far this year it's gained seven percent", "It's gained seven percent so far this year."], ['Overnight they moved the money', 'They moved the money overnight.'],
+    ['At first I was afraid of her', 'I was afraid of her at first.'], ['On a Sunday they closed the hill', 'They closed the hill on a Sunday.'], ['By lunch the word was out', 'The word was out by lunch.'],
+    ["Lately you haven't come at all", "You haven't come at all lately."], ['Until Friday you are rich', 'You are rich until Friday.'], ['Next time call me first', 'Call me first next time.'],
+    ["Since Thursday he's been at the dentist's", "He's been at the dentist's since Thursday."], ['By now even the cake knows', 'Even the cake knows by now.'],
+  ]) { assert.equal(verdict(first, last), 'right', first); assert.equal(verdict(last, `${first}.`), 'right', last); }
+  assert.equal(verdict('Suddenly nothing happened', 'Nothing happened suddenly.'), 'wrong', 'the other order says something else');
+  assert.equal(verdict('We moved at nine the sofa', 'We moved the sofa at nine.'), 'wrong');
+});
+
 test('two sentences keep their order', () => {
-  assert.equal(verdict('I was tired last night. We ate', 'Last night I was tired. We ate.'), 'wrong');
   assert.equal(verdict('"Me too." "I am tired."', '"I am tired." "Me too."'), 'wrong');
 });
 
@@ -243,6 +274,7 @@ test('an extra please is courtesy, a missing one is a missing word', () => {
   assert.equal(verdict("Please don't be late", "Don't be late, please."), 'right');
   assert.equal(verdict('Two coffees', 'Two coffees, please.'), 'wrong');
   assert.equal(verdict('Could you lend please me a pen?', 'Could you lend me a pen?'), 'wrong');
+  for (const s of ["Unless you're the pilot, sit down, please", "Unless you're the pilot please sit down", "Please, unless you're the pilot, sit down"]) assert.equal(verdict(s, "Unless you're the pilot, please sit down."), 'right', s);
 });
 
 test('the difference is shown against the order the learner chose', () => {

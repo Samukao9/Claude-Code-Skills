@@ -43,7 +43,7 @@ export function* questionText(where, q) {
   if (q.k === 'gap') yield [where, q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('')];
   else if (q.k === 'pick') { yield [where, q.stem]; for (const [i, o] of q.options.entries()) yield [where, o, i > 0]; } else {
     if (q.stem && q.lang !== 'pt') yield [where, q.stem];
-    for (const a of q.answers) yield [where, a];
+    for (const a of q.answers) yield [where, a.replace(/^~/, '')];
   }
 }
 
@@ -83,7 +83,8 @@ function echoes(answer, before, after) {
 /** Every whole sentence that a unit accepts as an answer. */
 function* answers(u) {
   const asked = [...u.teach.flatMap((t, i) => t.qs.map(q => [`teach ${i + 1}`, q])), ...[['talk', u.talk?.qs], ['read', u.read?.qs], ['test', u.test?.qs]].flatMap(([name, qs]) => (qs ?? []).map(q => [name, q]))];
-  for (const [where, q] of asked) for (const s of q.answers ?? []) yield [where, s];
+  // In "Ponha em ordem" the order is what is trained: another one that is right English has the mark, and it is never the first.
+  for (const [where, q] of asked) for (const [i, s] of (q.answers ?? []).entries()) yield [where, q.k === 'order' && i ? s.replace(/^~/, '') : s];
   for (const [i, x] of u.watch.entries()) for (const s of x.right) yield [`watch ${i + 1}`, s];
   for (const [i, x] of u.say.entries()) for (const s of x.alt ?? []) yield [`say ${i + 1}`, s];
 }
@@ -102,7 +103,7 @@ export function questionProblems(q) {
     const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
     if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) out.push(`pieces do not build "${q.answers[0]}"`);
     const line = s => tokens(s).join(' ').toLowerCase();
-    if (q.answers.some(a => line(a) === line(q.pieces.join(' ')))) out.push(`the pieces are already in order: "${q.pieces.join(' / ')}"`);
+    if (q.answers.some(a => line(a.replace(/^~/, '')) === line(q.pieces.join(' ')))) out.push(`the pieces are already in order: "${q.pieces.join(' / ')}"`);
     q.pieces.filter(p => /[.!?]$/.test(p)).forEach(p => out.push(`the mark at the end of the sentence is not in the pieces: "${p}"`));
   } else if (q.k === 'gap') {
     if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) out.push('empty gap');

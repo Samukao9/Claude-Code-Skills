@@ -849,7 +849,7 @@ Same in both. "The" + a whole group of people can sound cold. "Poor people" and 
 I don't trust {people} who don't like {dogs}. | Não confio em gente que não gosta de cachorro.
 {Coffee} is a hug in a mug. | Café é um abraço numa caneca.
 Do you believe in {love} at first sight? | Você acredita em amor à primeira vista?
-{The coffee} in this place is terrible. | O café deste lugar é horrível. == The coffee at this place is {terrible|awful|horrible}. == This place's coffee is {terrible|awful|horrible}.
+{The coffee} in this place is terrible. | O café deste lugar é horrível. == The coffee at this place is {terrible|awful|horrible}. == This place's coffee is {terrible|awful|horrible}. == The coffee is {terrible|awful|horrible} in this place.
 {Happiness} is free, but {the rent|rent} isn't. | A felicidade é de graça, mas o aluguel não.
 {Inflation} hurts {the poor|poor people} more than {the rich|rich people}. | A inflação machuca mais os pobres do que os ricos. == Inflation hurts the poor more than it {hurts|does} the rich.
 
@@ -964,7 +964,7 @@ Have you ever been to {the} Grand Canyon? | Você já foi ao Grand Canyon?
 She crossed {the} Atlantic in a small boat. | Ela atravessou o Atlântico num barco pequeno. == She crossed the Atlantic {in|on} a small boat.
 Turn left on {Main Street} and right on {Second Avenue}. | Vire à esquerda na Main Street e à direita na Second Avenue. == Turn left {on|onto|at} Main Street and {right|turn right} {on|onto|at} Second Avenue.
 {Lake Michigan} looks like the sea, but it doesn't taste like it. | O lago Michigan parece o mar, mas não tem o mesmo gosto. == Lake Michigan looks like the sea, but {it doesn't|doesn't} {taste like it|taste the same|have the same taste}.
-My cousin moved from {Italy} to {the} Netherlands. | Meu primo se mudou da Itália para os Países Baixos.
+My cousin moved from {Italy} to {the} Netherlands. | Meu primo se mudou da Itália para os Países Baixos. == My cousin moved to the Netherlands from Italy.
 {Brazil} sells coffee to {the} United States, and {the} United States sells coffee makers to {Brazil}. | O Brasil vende café aos Estados Unidos, e os Estados Unidos vendem cafeteiras ao Brasil.
 
 ~words

@@ -76,7 +76,7 @@ export function readCorrection(v, text) {
 
 const asked = q => [q.instr && unmarked(q.instr), Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem].filter(Boolean).join(': ');
 const each = (q, keep) => q.stem.filter(Array.isArray).map(p => p.filter(keep).join(' or ')).join(' / ');
-const known = q => (q.k === 'gap' ? each(q, o => o[0] !== '~') : (q.answers?.slice(0, 12) ?? q.options?.slice(0, 1) ?? []).join(' | '));
+const known = q => (q.k === 'gap' ? each(q, o => o[0] !== '~') : (q.answers?.filter(a => a[0] !== '~').slice(0, 12) ?? q.options?.slice(0, 1) ?? []).join(' | '));
 const besides = q => (q.k === 'gap' ? each(q, o => o[0] === '~').replaceAll('~', '') : '');
 
 /** `shown` is what stood on the screen with the question: what the sentence means, or the definition of the word. */

@@ -275,7 +275,7 @@ You{'re always} {changing} the subject. | Você vive mudando de assunto. == You 
 What {are you eating}? It {smells} illegal. | O que você está comendo? Tem cheiro de coisa proibida.
 I {live} here, but I{'m not living}. | Eu moro aqui, mas não estou vivendo.
 The sun {rises|comes up} in the east, and right now it{'s rising|'s coming up} behind that truck. | O sol nasce no leste, e agora está nascendo atrás daquele caminhão.
-Markets {move} on expectations, and this week they{'re moving} on fear. | Os mercados se movem por expectativas, e esta semana estão se movendo por medo. == Markets {move|are driven|are moved} by expectations, and this week they're {moving|being driven|being moved} by fear.
+Markets {move} on expectations, and this week they{'re moving} on fear. | Os mercados se movem por expectativas, e esta semana estão se movendo por medo. == Markets are {driven|moved} by expectations, and this week they're being {driven|moved} by fear.
 
 ~words
 complain | verb | to say that you aren't happy about something | reclamar | He's always {complaining} about the food. | complain about; a complaint
@@ -635,7 +635,7 @@ What did you do when I called you? You sounded busy. => What were you doing when
 Same in both. In American storytelling you'll hear "So I was walking down the street, and this guy comes up to me": the past continuous, then the present for drama.
 
 ~say
-What {were} you {doing} at eleven last night? | O que você estava fazendo às onze ontem à noite?
+What {were} you {doing} at eleven last night? | O que você estava fazendo às onze ontem à noite? == What were you doing last night at eleven?
 I {wasn't listening}. Say it again. | Eu não estava ouvindo. Fale de novo.
 We {met} while we {were hiding} from the same person. | A gente se conheceu enquanto se escondia da mesma pessoa.
 It {was raining}, so I {wasn't wearing|~didn't wear} my good shoes. | Estava chovendo, então eu não estava com meus sapatos bons. == It was raining, so I {didn't have my good shoes on|wasn't in my good shoes}.

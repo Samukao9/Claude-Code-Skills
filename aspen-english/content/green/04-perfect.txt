@@ -259,7 +259,7 @@ Americans often ask "Did you ever...?" with the same meaning: "Did you ever try 
 
 ~say
 {Have you ever} fallen asleep on a bus and woken up in another city? | Você já dormiu num ônibus e acordou em outra cidade? == Have you ever slept on a bus and woken up in another city?
-{I've never seen|~I never saw} so much snow in my life. | Nunca vi tanta neve na minha vida.
+{I've never seen|~I never saw} so much snow in my life. | Nunca vi tanta neve na minha vida. == I've never in my life seen so much snow.
 {She's met|~She met} a president and two murderers. | Ela já conheceu um presidente e dois assassinos.
 {Have you ever} worked with somebody you couldn't stand? | Você já trabalhou com alguém que não suportava?
 It's the best cheese {I've ever eaten|I've ever had|I've ever tasted|~I ever ate}. | É o melhor queijo que eu já comi.
@@ -377,8 +377,8 @@ How long {have you been} in the States? | Há quanto tempo você está nos Estad
 I{'ve been} here since November. | Estou aqui desde novembro.
 We{'ve been standing|'ve been waiting|'ve been} in this line for forty minutes. | Estamos nesta fila há quarenta minutos. == We've been {standing|waiting} in line for forty minutes.
 She{'s had} the same phone for eight years. | Ela tem o mesmo celular há oito anos.
-Tyler {has been talking} about that woman all week. | O Tyler está falando daquela mulher a semana inteira.
-Economists {have been arguing|have argued} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove. == Economists {have been discussing|have been debating|have discussed|have debated} this since the nineteenth century.
+Tyler {has been talking} about that woman all week. | O Tyler está falando daquela mulher a semana inteira. == Tyler has been talking all week about that woman.
+Economists {have been arguing|have argued} about this since the nineteenth century. | Os economistas discutem isso desde o século dezenove. == Economists {have been discussing|have been debating|have discussed|have debated} this since the nineteenth century. == Economists {have been arguing|have argued} since the nineteenth century about this.
 
 ~words
 married | adjective | having a husband or wife | casado | They've been {married} for thirty years. | get married = casar-se; married to (não "with")
@@ -602,7 +602,7 @@ In the US, the past simple is common for recent news: "Did you hear? They closed
 ~say
 {I've lost|~I lost} my badge. I {had} it this morning. | Perdi o meu crachá. Eu estava com ele hoje de manhã.
 {Have you ever managed|~Did you ever manage} people? How many {did you manage}? | Você já chefiou pessoas? Quantas você chefiou?
-We {sold} ninety passes yesterday, and we{'ve sold} forty so far today. | Vendemos noventa passes ontem, e hoje já vendemos quarenta até agora. == We sold ninety passes yesterday, and {today we've sold forty so far|so far today we've sold forty|today we've already sold forty|we've already sold forty today}.
+We {sold} ninety passes yesterday, and we{'ve sold} forty so far today. | Vendemos noventa passes ontem, e hoje já vendemos quarenta até agora. == We sold ninety passes yesterday, and {today we've sold forty so far|so far today we've sold forty|today we've already sold forty|we've already sold forty today}. == We sold ninety passes yesterday, and we've sold forty today so far.
 She {lived} in Lima for twenty years. Now she{'s been} here for two. | Ela morou em Lima por vinte anos. Agora está aqui há dois. == She lived in Lima for twenty years. Now she's been here for two years.
 I {didn't like} him when I {met} him, but {he's changed|~he changed}. | Não gostei dele quando o conheci, mas ele mudou. == I didn't like him when I first met him, but he's changed.
 The fund {has lost|~lost} money three times this year. It {didn't lose} a cent last year. | O fundo já perdeu dinheiro três vezes este ano. No ano passado não perdeu um centavo. == The fund has {lost|already lost} money three times this year. {It didn't lose a penny last year|Last year it didn't lose a cent|Last year it didn't lose a penny}.

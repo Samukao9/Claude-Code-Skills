@@ -497,7 +497,7 @@ Anybody knows where he is. (you mean zero people) => Nobody knows where he is. |
 
 ~say
 {Nobody} is perfect. | Ninguém é perfeito.
-There's {nothing} to eat in this house. | Não tem nada para comer nesta casa.
+There's {nothing} to eat in this house. | Não tem nada para comer nesta casa. == There's nothing in this house to eat.
 Don't tell {anybody}. | Não conte para ninguém.
 I have {nothing} against him. I have {nothing} for him either. | Não tenho nada contra ele. Também não tenho nada a favor.
 {Nobody} said {anything}, and that said everything. | Ninguém disse nada, e isso disse tudo.
