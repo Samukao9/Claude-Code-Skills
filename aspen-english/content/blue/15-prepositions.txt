@@ -406,12 +406,12 @@ Our house is in the end of the road. => Our house is at the end of the road. :: 
 In America the first floor is the one on the street, and the next one up is the second floor. In Britain you walk in on the ground floor, and the first floor is upstairs. Check before you jump.
 
 ~say
-I'm the one {on} the left, {in|with} the hat, {at} the wrong wedding. | Sou o da esquerda, de chapéu, no casamento errado. == I'm the one on the left, {in|with|wearing} {a|the} hat, at the wrong wedding.
+I'm the one {on} the left, {in|with} the hat, {at} the wrong wedding. | Sou o da esquerda, de chapéu, no casamento errado. == I'm the one on the left, {in|with|wearing} {a|the} hat, at the wrong wedding. == I'm the one {in|with} the hat, on the left, at the wrong wedding.
 There's a mistake {on} page one, and it's the title. | Tem um erro na página um, e é o título.
 The treasure's {on} this map, {in} the corner, under the coffee. | O tesouro está neste mapa, no canto, embaixo do café.
 He waited {at} the bottom of the stairs {in} his best shoes. | Ele esperou ao pé da escada com os seus melhores sapatos. == He waited at the {bottom|foot} of the stairs {in|wearing} his best shoes. == He waited at the {bottom|foot} of the stairs with his best shoes on. == He waited in his best shoes at the {bottom|foot} of the stairs.
 We sat {in} the back row, where the good jokes are. | Sentamos na última fila, onde estão as boas piadas. == We sat in the last row, where the good jokes are. == We sit in the {back|last} row, where the good jokes are.
-The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print.
+The important number is always {at} the bottom, {on} the right, {in} small print. | O número importante está sempre embaixo, à direita, em letra miúda. == The important number is always at the bottom, on the right, in fine print. == The important number is always on the right, at the bottom, in small print.
 
 ~words
 aisle | noun | the space to walk between rows of seats | corredor (entre fileiras) | The goat walked down the {aisle}. | diga como I'll; S mudo
@@ -1045,7 +1045,7 @@ The report found no connection {between} the bonus and the results. | O relatór
 ~words
 cause | noun | the thing that makes something happen | causa | The {cause} of the damage is asleep. | verb: to cause; because
 reaction | noun | what you do or feel because of something | reação | What was her {reaction} to it? | react to
-attitude | noun | the way you think and feel about something | atitude, postura | I like your {attitude} to work. | "He has an attitude" = é mal-educado
+attitude | noun | the way you think and feel about something | atitude, postura | I like your {attitude} toward work. | "He has an attitude" = é mal-educado
 lack | noun | not having something, or not enough of it | falta | There's a {lack} of cake. | verb: to lack
 connection | noun | something that joins two things or people | ligação, conexão | There's no {connection} between the two halves. | connect; miss a connection = perder a conexão
 frosting | noun | the sweet cover on a cake | cobertura (de bolo) | There's {frosting} on his horns. | Britain: icing

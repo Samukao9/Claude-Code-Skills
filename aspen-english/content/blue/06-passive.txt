@@ -220,7 +220,7 @@ What do you like being asked? What do you hate being told?
 
 ~test
 ? This work has to __ today. :: be finished | finish | been finished
-? The room looks different. {Has|~Was} it {been painted|~painted}? (paint, news)
+? The room looks different. {Has it been painted|~Was it painted}? (it / paint, news)
 ? [Diga em inglês] O problema está sendo discutido agora. => The problem is being discussed {now|right now|at the moment}. | The problem is {now|currently} being discussed.
 ? [Corrija] Our house was been built when the storm come. It should been finished in June. => Our house was being built when the storm came. It should have been finished in June.
 open: Two people wait outside a closed door behind which something important is being decided. Say what has been said, what might be happening and what will have to be done.

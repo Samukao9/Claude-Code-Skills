@@ -168,11 +168,11 @@ How about we to split the cake? => How about splitting the cake? | How about we 
 
 ~say
 You{'re not supposed to laugh} at your own funeral. | Não é para você rir no seu próprio enterro. == You {aren't supposed to|shouldn't} laugh at your own funeral.
-This {was supposed to be|was meant to be} a small wedding, and there are three buses outside. | Era para ser um casamento pequeno, e há três ônibus lá fora. == It {was supposed to be|was meant to be} a small wedding, and there are three buses {outside|out there}.
+This {was supposed to be|was meant to be} a small wedding, and there are three buses outside. | Era para ser um casamento pequeno, e há três ônibus lá fora. == It {was supposed to be|was meant to be} a small wedding, and there are three buses {outside|out there}. == {This|It} {was supposed to be|was meant to be} a small wedding, and outside there are three buses.
 We {could sell} the car, or we {could learn} to push it. | A gente poderia vender o carro, ou poderia aprender a empurrá-lo. == We could sell the car, or {we could learn|learn} {to push|how to push} it. == We could either sell the car or learn {to|how to} push it.
 {Why don't we pretend} that we've never met? | Por que a gente não finge que nunca se viu? == Why don't we pretend that we {never met|have never seen each other|never saw each other}?
 Cats {are supposed to be|~are said to be} proud, but ours apologizes. | Dizem que os gatos são orgulhosos, mas o nosso pede desculpas. == {They|People} say that cats are proud, but ours {apologizes|says sorry}.
-The merger {was supposed to save|was meant to save} money, and so far it's {cost} three dinners. | A fusão era para economizar dinheiro, e até agora custou três jantares. == The merger was supposed to save money, and {so far|until now|up to now} it {cost|has cost} three dinners.
+The merger {was supposed to save|was meant to save} money, and so far it's {cost} three dinners. | A fusão era para economizar dinheiro, e até agora custou três jantares. == The merger was supposed to save money, and {so far|until now|up to now} it {cost|has cost} three dinners. == The merger was supposed to save money, and it's so far cost three dinners.
 
 ~words
 taboo | adjective | that people never talk about or never do | tabu | That year is {taboo}. | substantivo: a taboo
@@ -423,7 +423,7 @@ In the American South you may hear two modals together: "I might could help you.
 
 ~say
 They {must be painting} the ceiling. It's raining blue. | Eles devem estar pintando o teto. Está chovendo azul. == They're probably painting the ceiling. It's raining blue.
-My grandfather {used to be} tall, and he{'d touch} the lamp to prove it. | Meu avô era alto, e tocava na lâmpada para provar. == My grandfather {used to be|was} tall, and {he'd touch|he used to touch|he touched|used to touch|would touch} the lamp to prove it.
+My grandfather {used to be} tall, and he{'d touch} the lamp to prove it. | Meu avô era alto, e tocava na lâmpada para provar. == My grandfather {used to be|was} tall, and {he'd touch|he used to touch|he touched|used to touch|would touch} the lamp to prove it. == My grandfather used to be tall, and to prove it {he'd|he used to} touch the lamp.
 I{'d rather lose} with you than win with him. | Prefiro perder com você a ganhar com ele. == I prefer losing with you to winning with him. == I'd prefer to lose with you {than|rather than} win with him.
 You {should have been looking|~should be looking} at the road, not at the bride. | Você devia estar olhando para a estrada, não para a noiva. == You {should have been|should be} {looking at the road, not the bride|watching the road, not the bride}.
 One day you {won't be able to find} this café, and you{'ll have to invent} it. | Um dia você não vai conseguir achar este café, e vai ter que inventá-lo. == One day you won't be able to find this {café|coffee shop}, and you'll have to {invent it|make it up}.

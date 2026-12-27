@@ -283,11 +283,11 @@ The shares are in low. => The shares are down. | The shares are falling. | Share
 The British buy shares and the Americans buy stock. It makes no difference to the bear.
 
 ~say
-The cheese market {plunged|crashed|plummeted|collapsed|slumped|~fell} at noon and {recovered|rebounded|bounced back|~got better} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
+The cheese market {plunged|crashed|plummeted|collapsed|slumped} at noon and {recovered|rebounded|bounced back} after lunch. | O mercado de queijo despencou ao meio-dia e se recuperou depois do almoço.
 She's {drowning in debt|~deep in debt|~up to her neck in debt|~up to her ears in debt}, so she's bought a boat. | Ela está afogada em dívidas, então comprou um barco. == She's {drowning in debt|deep in debt|up to her neck in debt|up to her ears in debt}, so she bought a boat.
 My uncle's {bullish|~optimistic} at breakfast and {bearish|~pessimistic} by noon. | Meu tio é otimista no café da manhã e pessimista ao meio-dia. == My uncle is {bullish|optimistic|an optimist} at breakfast and {bearish|pessimistic|a pessimist} {at|by} {noon|midday}.
 They {poured money into|~sank money into|~dumped money into|~pumped money into} a restaurant with no doors. | Eles despejaram dinheiro num restaurante sem portas. == They {poured|sank|dumped|pumped} money into a restaurant {without|with no} doors.
-The price of his hat {soared|shot up|skyrocketed|rocketed|~went up|~rose}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind {took it|took the hat|took it away|blew it away|blew the hat away|carried it away|carried the hat away}. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and the wind then took it.
+The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind took it. | O preço do chapéu dele disparou, e aí o vento levou o chapéu. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and then the wind {took it|took the hat|took it away|blew it away|blew the hat away|carried it away|carried the hat away}. == The price of his hat {soared|shot up|skyrocketed|rocketed}, and the wind then took it.
 It was a {windfall}, and like all windfalls it had a worm in it. | Foi um dinheiro caído do céu e, como toda fruta caída, tinha bicho. == It was a windfall, and like {all windfalls|every windfall|all fallen fruit} it had {a worm|worms|a worm in it|worms in it}.
 
 ~words

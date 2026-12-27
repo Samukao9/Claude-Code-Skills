@@ -157,13 +157,13 @@ const upper = s => s[0].toUpperCase() + s.slice(1), down = s => s[0].toLowerCase
 const lower = s => (OPENERS.has(/^[a-z]+/i.exec(s)?.[0].toLowerCase()) ? down(s) : s);
 
 const TITLE = '(?<=\\b(?:Mrs?|Ms|Dr|St))\\.', ONLY_TIME = new RegExp(`^${TIME}$`, 'i');
-const CLAUSE = new RegExp(`^((?:and|but|or|so) )?((?:[^.!?"]|${TITLE})+?)([.!?,]*)$`), CLAUSES = new RegExp(`(?<=[.!?])(?<!\\b(?:Mrs?|Ms|Dr|St)\\.) (?=[A-Z])|(?<=,) (?=(?:and|but|or|so) )`);
-/** One sentence, or one clause that "and", "but", "or" or "so" opens, in the other orders English allows: the time expression, or the part with when, if, because..., comes first or last. */
-function orders(part) {
-  const [, joint = '', body, end] = CLAUSE.exec(part) ?? [], big = joint ? s => s : upper, small = joint ? s => s : lower;
+const CLAUSE = new RegExp(`^((?:and|but|or|so) )?((?:[^.!?"]|"[^".!?,]*"|${TITLE})+?)([.!?,;:]*)$`), CLAUSES = new RegExp(`(?<=[.!?])(?<!\\b(?:Mrs?|Ms|Dr|St)\\.) (?=[A-Z])|(?<=[;:]) |(?<=,) (?=(?:and|but|or|so) )`);
+/** One sentence, or one clause after a colon or a semicolon or that "and", "but", "or" or "so" opens, in the other orders English allows: the time expression, or the part with when, if, because..., comes first or last. `inside`: the sentence has begun, and nothing here takes a capital. */
+function orders(part, inside) {
+  const [, joint = '', body, end] = CLAUSE.exec(part) ?? [], opens = !joint && !inside, big = opens ? upper : s => s, small = opens ? lower : s => s;
   if (!body) return [part];
   const last = FIRST_LAST.map(x => x.exec(body)).filter(Boolean).map(([, piece, rest]) => `${joint}${big(rest)} ${down(piece)}${end}`);
-  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${joint}${(joint ? down : upper)(piece)}${ONLY_TIME.test(piece) ? '' : ','} ${small(rest)}${end}`);
+  const first = LAST_FIRST.map(x => x.exec(body)).filter(Boolean).map(([, rest, piece]) => `${joint}${(opens ? upper : down)(piece)}${ONLY_TIME.test(piece) ? '' : ','} ${small(rest)}${end}`);
   return [part, ...last, ...first];
 }
 const WORDINGS = 12;
@@ -171,7 +171,7 @@ const WORDINGS = 12;
 function wordings(s) {
   if (!/[.!?]$/.test(s.trim())) return [s];
   let all = [{ text: '', moved: 0 }];
-  for (const part of s.trim().split(CLAUSES)) all = all.flatMap(a => orders(part).map((x, i) => ({ text: a.text ? `${a.text} ${x}` : x, moved: a.moved + (i > 0) }))).slice(0, 4 * WORDINGS);
+  for (const part of s.trim().split(CLAUSES)) all = all.flatMap(a => orders(part, /[;:]$/.test(a.text)).map((x, i) => ({ text: a.text ? `${a.text} ${x}` : x, moved: a.moved + (i > 0) }))).slice(0, 4 * WORDINGS);
   return all.sort((a, b) => a.moved - b.moved).slice(0, WORDINGS).map(a => a.text);
 }
 

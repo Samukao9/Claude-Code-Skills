@@ -236,10 +236,15 @@ test('each sentence, and each clause after a comma, can move its own time expres
     ['This year the company is losing money, so they are closing two offices', 'The company is losing money this year, so they are closing two offices.'],
     ['Yesterday Mr. Shaw called, and he was angry', 'Mr. Shaw called yesterday, and he was angry.'],
     ['Last night I was tired. We ate', 'I was tired last night. We ate.'],
+    ["One conclusion: we're broke in May", "One conclusion: in May we're broke."], ['The shop is empty; tomorrow everybody comes back', 'The shop is empty; everybody comes back tomorrow.'],
+    ['Sales rose, and by lunch the word "record" appeared', 'Sales rose, and the word "record" appeared by lunch.'], ['Yesterday he said "no"', 'He said "no" yesterday.'],
   ]) assert.equal(verdict(mine, theirs), 'right', mine);
+  // Only the first word of a sentence takes the capital, also in the order that the learner chose.
+  assert.equal(checkAnswer("one conclusion: we're broke in May", ["One conclusion: in May we're broke."]).target, "One conclusion: we're broke in May.");
+  assert.equal(checkAnswer('The shop is empty; tomorrow we open', ['The shop is empty; we open tomorrow.']).target, 'The shop is empty; tomorrow we open.');
   for (const [mine, theirs] of [
     ["They said goodbye by eleven, and at nine they'd reached the car", bye], ["By eleven they said goodbye, and they'd reached the car at nine", bye],
-    ["At six I'll be ready. I said that in five minutes", ready], ['We ate. Last night I was tired', 'Last night I was tired. We ate.'], ['I was tired. We ate last night', 'Last night I was tired. We ate.'],
+    ["At six I'll be ready. I said that in five minutes", ready], ["In May: one conclusion, we're broke", "One conclusion: in May we're broke."], ['"Yesterday no", he said', 'He said "no" yesterday.'], ['We ate. Last night I was tired', 'Last night I was tired. We ate.'], ['I was tired. We ate last night', 'Last night I was tired. We ate.'],
   ]) assert.equal(verdict(mine, theirs), 'wrong', mine);
 });
 

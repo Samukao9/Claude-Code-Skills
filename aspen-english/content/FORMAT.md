@@ -131,8 +131,8 @@ O til abre uma opção que é inglês certo e não é a forma em treino: `They {
 
 O app já resolve sozinho, e a frase não se repete por causa disso:
 
-- em qualquer resposta: contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, a posição de *yesterday* ou de uma oração com *if* e *when*, e a grafia da fala (*gonna*, *wanna*, *gotta*), que é aceita com a forma escrita ao lado;
-- numa tradução e na resposta a uma pergunta sobre o texto: *that* a mais ou a menos antes de um sujeito, *that* no lugar de *who* ou *which*, *kids* e *children*, *movie* e *film*, *I have* e *I've got*, *all my* e *all of my*, *don't need to* e *don't have to* e os outros pares de `app/js/core/alike.js`. Com "esse" ou "isso" no português valem *this* e *that*; com "vou fazer", valem *will* e *be going to*; com "só" ou "apenas", valem *only* e *just*.
+- em qualquer resposta: contrações, pontuação, maiúsculas, números, grafia britânica, *someone* e *somebody*, e a grafia da fala (*gonna*, *wanna*, *gotta*), que é aceita com a forma escrita ao lado. Uma expressão de tempo (*yesterday*, *in five minutes*) ou uma oração com *if* e *when* abre ou fecha cada frase, e também cada oração depois de vírgula e *and*, *but*, *or* ou *so*;
+- numa tradução e na resposta a uma pergunta sobre o texto: *that* a mais ou a menos antes de um sujeito, *that* no lugar de *who* ou *which*, *kids* e *children*, *movie* e *film*, *I have* e *I've got*, *all my* e *all of my*, *don't need to* e *don't have to*, a partícula de um phrasal verb antes ou depois do objeto (*turn off the light*, *turn the light off*), *both* e *all* antes ou depois do primeiro auxiliar (*we both are*, *we are both*) e os outros pares de `app/js/core/alike.js`. Com "esse" ou "isso" no português valem *this* e *that*; com "vou fazer", valem *will* e *be going to*; com "só" ou "apenas", valem *only* e *just*.
 
 ## O guia
 
