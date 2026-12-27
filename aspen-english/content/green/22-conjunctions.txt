@@ -64,13 +64,13 @@ Maya: So the floor is wet because of Tyler.
 Rafael: I didn't say that. But yes.
 ? Why was the bucket on the stairs? => Tyler was using it as a drum. | Tyler was playing it. | Because Tyler was using it as a drum. | Tyler used it as a drum. | {Because Tyler|Tyler} {was playing it|was using it as a drum|used it as a drum}. | {The bucket|It} was on the stairs because Tyler was {singing|using it as a drum|playing it}. | {Because Tyler|Tyler} was singing.
 ? What's wrong with Rafael's first report? :: It doesn't explain what happened. | It's too long. | It's a lie.
-? The snow melted, {so} there was water. (result)
+? The snow melted, {so|~and} there was water. (result)
 
 ~read Because
 "Why don't you talk to your brother?" "Because he sold the piano." "Why did he sell it?" "Because nobody played it, and the house was cold, so we needed the money, or he said we did." "Did you play it?" "No, but I looked at it." My daughter is five, and she has discovered the word "why," so nobody in the family is safe. "Do you still love him?" she asked, and I opened my mouth to say "but." She waited. She had a cookie in each hand. "You can have one," she said, "or he can." So I called him. Because she asked. And because it was a good cookie.
 ? Why did the brother sell the piano? :: They needed money. | He hated music. | It was broken.
 ? What made the writer call the brother? => The daughter's questions. | Her daughter. | His daughter. | The child asked. | The daughter. | Her daughter asked. | {The daughter's|His daughter's|Her daughter's} questions {did|made the writer call the brother|made him call his brother|made her call her brother}. | {His daughter|Her daughter|The daughter} did. | His daughter asked.
-? The house was cold, {so} they needed the money. (result)
+? The house was cold, {so|~and} they needed the money. (result)
 
 ~sound
 use: weak-forms, thought-groups

@@ -202,7 +202,7 @@ Explain how a bank makes money, in very simple English.
 What is always true about Mondays? Give three facts.
 
 ~test
-? My landlady never {locks} the front door. (lock)
+? My landlady never {locks|~locked} the front door. (lock)
 ? [Diga em inglês] Ele sempre chega cedo, mas nunca ajuda. => He always arrives early, but he never helps. | He always gets here early, but he never helps. | He always comes early, but he never helps. | He always arrives early but never helps.
 ? [Corrija] She have two jobs and work every night. => She has two jobs and works every night. | She has two jobs, and she works every night.
 ? [Escreva a forma com he/she] carry => carries
@@ -582,7 +582,7 @@ scene: You are packing for the season and checking who has what.
 
 ~teach
 Americans use "have" and "has" for possession: "I have two sisters." "She has a car." || Para "ter", nos EUA o normal é have.
-? Mrs. Novak {has} three cats and one very old dog. (have) || Mrs. Novak = she. || She has. A forma com S é irregular.
+? Mrs. Novak {has|~had} three cats and one very old dog. (have) || Mrs. Novak = she. || She has. A forma com S é irregular.
 Questions and negatives use the helper: "Do you have a pen?" "I don't have time." || Nos EUA, "Have you a pen?" soa de outro século.
 ? [Faça a pergunta] He has a driver's license. => Does he have a driver's license? || Que ajudante? E o has, volta para que forma? || Does he have...? O S vai para does.
 "I've got" means the same as "I have" and is common in speech: "I've got a problem." || Mesma coisa que I have, com cara de conversa. A forma curta quase sempre aparece: I've got, she's got.

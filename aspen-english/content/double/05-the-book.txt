@@ -68,7 +68,7 @@ Tyler: And?
 Maya: "H.C., 2."
 ? What had the book been doing for years? => Holding up the table. | It had been holding up the table. | Holding up the soup table. | It had been holding up the soup table. | It had been under the table. | Holding up the soup. | {The book|It} had been {holding up the soup table|holding up the table|under the soup table|under the table|holding up the soup}. | {Supporting|It had been supporting|Propping up|It had been propping up} the {table|soup table}. | {Holding|It had been holding} the {table|soup table} up. | {Lying|It had been lying|Sitting|It had been sitting} under the {table|soup table}.
 ? What's different about the page for 1987? :: There's one line, in another handwriting. | It's been torn out. | It's full of money.
-? "There's a page for {every} winter, and every page is full."
+? "There's a page for {every|~each} winter, and every page is full."
 
 ~read Lot 114
 Lot 112, a pair of slightly bent nineteenth-century candlesticks. Lot 113, a six-foot-tall, hand-painted clock with nothing inside. Lot 114 was a chipped, yellowish, medium-sized kitchen bowl of no particular age, and I put it up at two dollars, hoping for one. A woman in a wet raincoat raised her hand. So did a man by the door. "Five," I said. "Ten." It went up like a balloon: forty, ninety, two hundred. I turned the thing around to see what I'd missed. It was a bowl. There was a crack in it, and somebody had mended it long ago, badly, with the wrong kind of glue. People were standing up to look. Those two had never once turned to see each other, but I could see them both from where I stood, and they had the same ears. At eleven hundred dollars, the woman spoke. "What do you want it for?" she said, straight ahead of her, to nobody. "Pancakes," said the man by the door. It got very quiet. "I'm the one who glued it," she said. "I'm the one who broke it," said the man. There's a time-honored, much-repeated little speech for these occasions: going once, going twice. I put down the hammer, very softly, and I called for coffee.
@@ -259,7 +259,7 @@ For all + a noun means in spite of it. || For all his money = apesar de todo o d
 An adjective can jump to the front: "Strange as it may seem." || Adjetivo + as + sujeito + verbo: por mais estranho que pareça.
 ? Rich __ she is, she still brings her own salt. :: as | like | how || Adjetivo + as. || Rich as she is.
 "Try as I might" and "come what may" are ready-made. Take them whole. || Try as I might = por mais que eu tente; come what may = aconteça o que acontecer.
-? Try as I {might}, I can't fold this map. || Fórmula pronta. || Try as I might.
+? Try as I {might|may}, I can't fold this map. || Fórmula pronta. || Try as I might.
 Albeit joins words, and not whole sentences: "a victory, albeit a small one." || Albeit = ainda que. Liga palavras, não orações.
 ? It was an apology, __ a short one. :: albeit | despite | however || Ainda que. || albeit a short one.
 Granted gives the point away; even so and that said take it back. || Granted = é verdade; even so, that said = mesmo assim.
@@ -385,7 +385,7 @@ Lest means "so that it won't happen." There's already a not inside it, and the v
 In a law, shall isn't the future. It's an order. || Em leis e contratos, shall = deve, fica obrigado a.
 ? The tenant __ feed the goose daily. :: shall | is shall | will to || Obrigação legal. || The tenant shall feed the goose daily.
 Should can open the sentence and replace if. || Should no começo = se, caso.
-? {Should} a guest be late, the soup shall be given to the dog. (if: s...) || Caso um convidado... || Should a guest be late.
+? {Should|~If} a guest be late, the soup shall be given to the dog. (if: s...) || Caso um convidado... || Should a guest be late.
 Hereby means "by these very words," and saying it does the thing. || Hereby = por meio deste. Dizer já é fazer.
 ? I {hereby} declare this potato open. (by these words: h...) || Uma palavra. || I hereby declare.
 
@@ -474,7 +474,7 @@ If one sentence that began with "I hereby" could change something, what would yo
 
 ~test
 ? Whisper, __ the teacher wake. :: lest | unless | in case of || Para que não. || lest the teacher wake.
-? {Should} you see my husband, tell him that the soup's cold. (if: s...) || Caso você veja. || Should you see my husband.
+? {Should|~If} you see my husband, tell him that the soup's cold. (if: s...) || Caso você veja. || Should you see my husband.
 ? [Diga em inglês] Aconteça o que acontecer, estarei aqui. => {Come what may|Whatever happens|No matter what happens|No matter what|Whatever may happen}, I'll be here.
 ? [Corrija] Let no one touches the bell, lest it doesn't ring. => Let no one touch the bell, lest it ring. | Let no one touch the bell, lest it should ring.
 open: You've been made king or queen of a bus for a day. Read your laws aloud to the people, and punish one of them kindly.
@@ -508,7 +508,7 @@ A noun that sums things up ties the knot: this habit, that promise, such an answ
 Of two things, the former is the first, and the latter is the second. || The former = o primeiro; the latter = o segundo (de dois).
 ? He had a cat and a lawyer. The former slept all day, and the __ slept at night. :: latter | last | latest || O segundo dos dois. || the latter.
 Do so stands for a whole action. || Do so = fazer isso (retoma a ação inteira).
-? She was asked to leave quietly, and she did {so}, with a trumpet. (one word) || Do so. || she did so.
+? She was asked to leave quietly, and she did {so|~that|~it}, with a trumpet. (one word) || Do so. || she did so.
 A pronoun must have one owner. If it has two, say the name again. || Se o pronome puder ser de dois, repita o nome.
 ? Which one is clear? __ :: When the bottle hit the glass table, the table broke. | When the bottle hit the glass table, it broke. | It broke when it hit it. || O que quebrou? || the table broke.
 Police and lawyers have a longer word for "the one I've just mentioned." || Aforementioned = o já mencionado, o supracitado.
@@ -566,7 +566,7 @@ Dev: A man with very white teeth, Ba.
 Ba: I've never trusted such teeth. Sit. Eat.
 ? What did Dev write his grocery list on? => The eleventh certificate. | On the eleventh certificate. | On the back of the certificate. | On the back of a certificate. | A certificate. | On a certificate. | One of the certificates. | On one of the certificates. | On the back of the eleventh certificate. | {Dev|He} wrote {it|his grocery list|the list} on {the eleventh certificate|the back of the certificate|the back of a certificate|a certificate|one of the certificates|the back of the eleventh certificate}. | {On|He wrote it on} the back of {one of the old certificates|one of the certificates|the last certificate|an old certificate}. | {On|He wrote it on} {one of the old certificates|one of the certificates|the last certificate|an old certificate}.
 ? What ties Vera to Mr. Pike? :: the smell of tea in his office | a photograph | her red ribbon
-? "She does {so} with ink and with tea." (one word)
+? "She does {so|~it|~this|~that} with ink and with tea." (one word)
 
 ~read The former and the latter
 That spring, two men came to live in our street: a doctor and a thief. The former was admired, and the latter was avoided, and this lasted for about a week. Then it was noticed that the former never got up at night. Children coughed till morning, and he charged by the cough. The latter, on the other hand, kept late hours, and such people see things. It was he who found old Mrs. Weiss on her kitchen floor at three in the morning, having come in through the window for the silver. He carried her to the doctor's door, and when nobody answered, he opened it. It was his trade, after all. This made an impression. By summer, people were leaving their keys under the mat for him. "Look in on my father, would you? And do take the clock, it's never worked." He did so. He took out the garbage, too. The doctor complained to the mayor, who had a bad chest and no clocks. I was seven. My mother sat me down and told me that one of those two was a good man and the other was a bad one, and that I must never mix them up. I said that I wouldn't. I've often wished that I'd asked her which was which.
@@ -600,7 +600,7 @@ Which scattered things in your life turned out to belong together?
 
 ~test
 ? We had to choose between the truth and a quiet life, and we chose the __. :: latter | later | latest || O segundo dos dois. || we chose the latter.
-? The mayor promised to resign, but he's never done {so}. (one word) || Do so. || he's never done so.
+? The mayor promised to resign, but he's never done {so|~that|~it}. (one word) || Do so. || he's never done so.
 ? [Diga em inglês] Ele chegou atrasado, o que me irritou. => He {arrived late|was late|got there late|got here late|came late|showed up late}, which {annoyed me|irritated me|bothered me|made me angry|made me mad|got on my nerves}.
 ? [Corrija] He has a boat and a bank. The last is bigger, what worries me. => He has a boat and a bank. The {latter|second|second one|bank} is bigger, {which|and that|and this} worries me.
 open: Five objects were found in an empty car. Tie them together into one story, and don't let a single one get lost.

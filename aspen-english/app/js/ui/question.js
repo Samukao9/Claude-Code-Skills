@@ -50,10 +50,14 @@ function context(a, env) {
 /** The sentence, with its clues set apart from what is said. */
 const clued = (text, a) => cluesIn(text).map(p => (Array.isArray(p) ? h('span', { class: 'clue', lang: tongueOf(p[0], a.clueLang) }, `(${p[0]})`) : p));
 
-const gapInput = (accepted, i, n) => h('input', {
-  class: 'gap', type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', lang: 'en', enterkeyhint: 'done',
-  'aria-label': n > 1 ? `lacuna ${i + 1} de ${n}` : 'lacuna', style: `width:${Math.min(28, Math.max(5, ...accepted.map(s => s.replace(/^~/, '').length + 2)))}ch`,
-});
+/** A gap is as wide as the longest answer, and grows with what is typed: a longer answer is seen whole. */
+const gapInput = (accepted, i, n) => {
+  const least = Math.max(3, ...accepted.map(s => s.replace(/^~/, '').length)), width = letters => `${Math.min(28, Math.max(least, letters) + 2)}ch`;
+  return h('input', {
+    class: 'gap', type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', lang: 'en', enterkeyhint: 'done',
+    'aria-label': n > 1 ? `lacuna ${i + 1} de ${n}` : 'lacuna', style: `width:${width(0)}`, on: { input: e => { e.currentTarget.style.width = width(e.currentTarget.value.length); } },
+  });
+};
 
 /** What touches a gap, like the full stop after it or a dollar sign before it, goes to the next line with it. A longer piece may break. */
 const touching = (text, edge) => { const t = Array.isArray(text) ? '' : edge.exec(text ?? '')?.[0] ?? ''; return t.length <= 12 ? t : ''; };

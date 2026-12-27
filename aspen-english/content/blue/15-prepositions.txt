@@ -139,7 +139,7 @@ On time = at the planned time, not late. "The train left on time." || On time = 
 In time = soon enough, before it's too late. "Will you be home in time for dinner?" || In time = a tempo, antes que seja tarde.
 ? We got to the station just __ to catch the last train. :: in time | on time | at time || A tempo de. || just in time.
 At the end of something = when it finishes. "At the end of the movie, everybody cried." || At the end (of) = no fim de alguma coisa.
-? I'm going away {at} the end {of} the month. || No fim do mês. || at the end of the month.
+? I'm going away {at|~before|~until|~by} the end {of} the month. || No fim do mês. || at the end of the month.
 In the end = finally, after everything. "We looked for a taxi for an hour. In the end, we walked." || In the end = no fim das contas, por fim. Nunca vem com of.
 ? He changed his mind six times. {In} {the} {end}, he stayed. (three words) || Depois de tudo. || In the end, he stayed.
 The opposites: at the beginning of the movie; at first = before things changed. || At the beginning (of) = no começo de. At first = a princípio (depois mudou).
@@ -191,7 +191,7 @@ Lucia: And what if the bride isn't on time?
 Dev: Then everybody else is early.
 ? How many guests are there? => 611. | Six hundred and eleven. | Six hundred eleven. | 611 guests. | There are {six hundred eleven|six hundred and eleven} guests. | There are {six hundred eleven|six hundred and eleven}. | Six hundred {eleven|and eleven} guests.
 ? Why did Mrs. Novak invite everybody? :: She couldn't choose, because they all own the hill. | She wants six hundred presents. | Dev made a mistake.
-? They have to start early if they want to get there {in} {time} for the ceremony.
+? They have to start early if they want to get there {in|~on} {time} for the ceremony.
 
 ~read Only the end
 I've seen the end of four thousand movies. I come in at ten to eleven, and I wait by the door with my broom. So I know that the ship goes down, and that the dog comes home. I know that in the end he runs after her in the rain. I don't know who she is or what he did. I used to make up the beginnings while I swept. At first they were terrible, my beginnings; after some years I got better, and people seemed to deserve what happened to them. On my last night the owner said I could watch one from the start. I got there in time. I sat in the front row. A young woman was standing on a platform with a suitcase, and she hadn't met anybody yet. She looked so worried. I wanted to tell her. I stayed for twenty minutes, and then I went and got my broom. I didn't need to see the rest. I knew that she'd be all right in the end.
@@ -264,7 +264,7 @@ At = a point, a place where you stop or do something: "at the door," "at the bus
 The same noun, three pictures: "on the door" (a sign), "at the door" (a visitor), "in the door" (a hole). || O mesmo nome, três imagens: depende do que você vê.
 ? There's a note __ the door. It says "Gone fishing." :: on | at | in || O papel encosta na porta. || on the door.
 In the water, but on the water; in the snow, but on the snow: is it inside, or on top? || Dentro ou em cima?
-? The keys are {in} the snow. I can't see them. (they're covered) || Estão enterradas. || in the snow.
+? The keys are {in|~under} the snow. I can't see them. (they're covered) || Estão enterradas. || in the snow.
 ? [Diga em inglês] Tem uma mosca na minha sopa e outra no teto. => There's a fly in my soup and {another|another one|one} on the ceiling. || Dentro: in. Superfície: on. || There's a fly in my soup and another one on the ceiling.
 
 ~form
@@ -561,7 +561,7 @@ Maya: Rafael, that's in Florida!
 Rafael: She says that the weather's very good for February.
 ? Where is Tyler waiting? => At the exit. | In front of a giant cheese. | At the exit, in front of a giant cheese. | At the airport. | In Milwaukee. | At the airport in Milwaukee. | {Tyler|He} is waiting {at the exit|in front of a giant cheese|at the airport|in Milwaukee|at the exit, in front of a giant cheese|at the airport in Milwaukee|at the Milwaukee airport}. | At the Milwaukee airport.
 ? What has happened? :: She's flown to the wrong city. | She's lost her passport. | Her plane is late.
-? She's {at} baggage claim, {in} front of a giant orange.
+? She's {at|~in} baggage claim, {in} front of a giant orange.
 
 ~read At the office
 For seven months my father was at the office. He left at eight with his briefcase and got home at six. If we called, he was at a meeting, or he was in the elevator. In fact he was at the library. The office had closed in March, and he hadn't known how to say it. He sat at the table by the window and read, in alphabetical order, and by October he'd gotten to M. "How was it at work?" my mother asked every evening. "Busy," said my father. "We're in the middle of something." She made him a sandwich every morning, and she put it in the briefcase herself. Then he found a job, a small one, at the station, and that night, at dinner, he told us everything. My mother was at the sink. She didn't turn around. "You left your umbrella there in April," she said. "It's in the hall. I went and got it."
@@ -687,13 +687,13 @@ Mrs. Novak: In sixty years, nobody has ever said that to me.
 Célia: I know what it needs. I brought it from home, in my coat.
 ? How did Célia get to Wisconsin? => In a truck. | By truck. | In a truck with oranges. | In a truck full of oranges. | {Célia|She} {got there|got to Wisconsin|got here|came} {in a truck|by truck|in a truck with oranges|in a truck full of oranges}.
 ? What does she say about the soup? => It needs something. | That it needs something. | Something's missing. | {Célia|She} says {it|that it|the soup|that the soup} needs {something|something else}. | {Célia|She} says {something's|that something's|something is|that something is} missing.
-? She walked {into} the first kitchen that had a light.
+? She walked {into|~to} the first kitchen that had a light.
 
 ~read The wrong funeral
 I got to the church late and went in through the side door. It wasn't until the second hymn that I realized it was the wrong funeral. There were four of us. If I'd walked out, there would have been three. So I stayed. I went to the cemetery with them, in somebody's car, and afterward we all went back to a small house by the railroad. A woman came up to me with a cake and put a piece of it into my hand. She was the sister. The other two were a mailman and a boy of about sixteen, who had burst into tears twice. "And how did you get to know Arthur?" she asked. I looked into my cup. I've never been good at lying. "I just walked in," I said. "I came in out of the rain." The mailman nodded. The boy moved over, to make room for me on the sofa. "Yes," said the sister. "That's how we all did."
 ? Why did the narrator stay? => There were only four people. | There were only four of them. | Because there were only four people. | If he left, there would be only three. | If she left, there would be only three. | There would have been only three. | Because there {were only four of them|would have been only three|would be only three of them}. | {The narrator|He|She} stayed because there were only four {people|of them}. | If {he'd|she'd} left, there would have been only three.
 ? What kind of man was Arthur? :: one whose door was always open | one who had many relatives | one who hated rain
-? I looked {into} my cup, because I've never been good at lying.
+? I looked {into|~in|~at} my cup, because I've never been good at lying.
 
 ~sound
 use: weak-forms, linking
@@ -721,7 +721,7 @@ You walk into a room and everybody stops talking. Whose room is it?
 
 ~test
 ? What time did she __ the airport? :: get to | arrive to | get
-? He ran {into} the house and closed the door. (from outside to inside)
+? He ran {into|~inside|~in} the house and closed the door. (from outside to inside)
 ? [Diga em inglês] Eu cheguei em casa tarde e fui direto para a cama. => I {got|came|arrived} home late and went {straight|right|directly} to bed.
 ? [Corrija] We arrived to Lima at noon, got in the bus and went to home. => We arrived in Lima at noon, got on the bus and went home. | We got to Lima at noon, got on the bus and went home.
 open: Tell the longest possible way to get from your bed to your kitchen. Get into things, out of things, on and off, and don't arrive until the end.
@@ -758,7 +758,7 @@ scene: Three days before the wedding. A TV crew has come from Milwaukee, and Mrs
 In the rain, in the sun, in the dark, in bad weather. || In = dentro do clima: in the rain, in the dark.
 ? We walked home __ the rain. :: in | under | at || Em inglês você está dentro da chuva. || in the rain.
 In a language, in cash, in pencil, in love, in a good mood, in my opinion, in a hurry. || In English, in cash, in love, in a hurry, in my opinion.
-? Can I pay {in} cash? || Em dinheiro. || in cash.
+? Can I pay {in|~with} cash? || Em dinheiro. || in cash.
 On TV, on the radio, on the phone, on the internet. || On TV, on the phone, on the internet.
 ? She's __ the phone. Can you wait? :: on | in | at || Ao telefone. || on the phone.
 On fire, on vacation, on a diet, on strike, on purpose, on business. || On vacation, on a diet, on strike, on purpose (de propósito).
@@ -887,7 +887,7 @@ By + the person who did it or made it: "a song by a farmer," "She was bitten by 
 By + a difference: "Prices went up by ten percent." "We won by one vote." || By + diferença: aumentou 10%, ganhou por um voto.
 ? The rent has gone up __ fifty dollars. :: by | with | for || Quanto a mais. || by fifty dollars.
 By = beside, next to: "Come and sit by me." || By = ao lado de.
-? There's somebody standing {by} the window. (beside, two letters) || Perto, ao lado. || by the window.
+? There's somebody standing {by|~at} the window. (beside, two letters) || Perto, ao lado. || by the window.
 ? [Diga em inglês] Eu te liguei sem querer. => I called you by mistake. | I called you by accident. | I didn't mean to call you. || Sem querer: by mistake. || I called you by mistake.
 
 ~form
@@ -1012,7 +1012,7 @@ Of: a cause of, a photo of, an advantage of, a list of. || Of: causa de, foto de
 In: a rise in, an increase in, a fall in. Portuguese says "of," English says in. || In: aumento de, queda de. Em português é "de"; em inglês, in.
 ? There's been a big increase __ the price of eggs. :: in | of | at || Aumento de = increase in. || an increase in the price.
 To: damage to, a reaction to, a solution to, an answer to, the key to, an invitation to. || To: dano a, reação a, solução para, resposta para, chave de, convite para.
-? Do you have the key {to} this door? || Chave de = key to. || the key to this door.
+? Do you have the key {to|~for} this door? || Chave de = key to. || the key to this door.
 ? Nobody had an answer __ her question. :: to | of | for || Resposta para = answer to. || an answer to.
 Between two things: a difference between, a connection between. With one: a relationship with, contact with. || Entre dois: between. Com um: with.
 ? There's no connection {between} the two crimes. || São dois. || a connection between.
@@ -1071,7 +1071,7 @@ Rafael: There was a ring in it.
 Dear Ms. Hall, Thank you for your letter about the damage to our kitchen ceiling. You ask about the cause of the damage. It was water. The cause of the water was a bath, and the reason for the bath was my husband's back. He'd just turned on the water when the phone rang. It was our daughter. There had been no contact between them for six years, because of a difference of opinion about a man. I won't give you my opinion of the man. My husband stood in the hall in a towel for an hour and forty minutes. I was in the kitchen, with a good view of what was happening. With this letter you'll find a photograph of the ceiling, which is now on the floor, and a list of the things we lost: a clock, two chairs, the rice. You also ask why nothing was done to stop it. There was a solution to the problem, of course. I only had to say something.
 ? Who was the husband talking to? => His daughter. | Their daughter. | Our daughter. | His daughter, on the phone. | {The husband|He|Her husband} was talking to {his|their} daughter on the phone. | {The husband|He|Her husband} was talking to {his|their} daughter. | It was {his|their} daughter. | Their daughter, on the phone.
 ? Why didn't the wife say anything? :: She didn't want to interrupt the call. | She was angry with the ceiling. | She didn't notice the water.
-? There had been no contact {between} them for six years.
+? There had been no contact {between|~with} them for six years.
 
 ~sound
 use: tion, weak-forms
@@ -1276,7 +1276,7 @@ scene: The sun's going down behind the hill. Six hundred and eleven people, one 
 Of: afraid, scared, proud, jealous, ashamed, fond. || Of: com medo de, orgulhoso de, com ciúme de, com vergonha de.
 ? I'm proud __ you. :: of | with | from || Orgulhoso de. || proud of you.
 Of again: aware, capable, full, short, typical. || Aware of = ciente de; short of = com pouco; typical of = típico de.
-? We're a little short {of} chairs. (we don't have enough) || Com falta de. || short of chairs.
+? We're a little short {of|on} chairs. (we don't have enough) || Com falta de. || short of chairs.
 At: good, bad, hopeless, brilliant. After it: a noun or -ing. || Bom em, péssimo em = good at, hopeless at.
 ? I've never been good __ saying goodbye. :: at | in | on || Bom em = good at. || good at saying goodbye.
 To: married, engaged, similar. Portuguese says "com"; English says to. || Casado com, noivo de, parecido com = to.
@@ -1404,7 +1404,7 @@ Explain something to somebody. Never "explain me." The same with describe and sa
 Nothing at all: call, answer, ask, tell, thank, help somebody. || Sem preposição: call me, answer me, ask him, thank them.
 ? I __ on the phone twice, and nobody answered. :: called you | called to you | called with you || Ligar para = call, sem to. || called you.
 At: look, stare, glance, smile, laugh, point, aim. || At: olhar para, sorrir para, rir de, apontar para.
-? What are you laughing {at}? || Rir de = laugh at. || laughing at.
+? What are you laughing {at|~about}? || Rir de = laugh at. || laughing at.
 To or at? "He threw it to me," and I caught it. "He threw it at me," and I moved. "She shouted to me" from far away. "She shouted at me" because she was angry. || To: para mim (para eu pegar, para eu ouvir). At: em mim, contra mim.
 ? He threw a plate __ me, but I moved in time. :: at | to | for || Contra mim. || threw a plate at me.
 ? "Catch!" she said, and she threw the keys {to} me. || Para eu pegar. || threw the keys to me.

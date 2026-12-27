@@ -165,7 +165,7 @@ const ROWS = [
     ['\\b(have|has|had) already (?=\\w)', '$1 ']],
   // "I only found one" and "I found only one".
   ['só|apenas|somente', always,
-    [`(?<!^|\\b(?:the|an|my|your|his|her|our|their|if|not|${HELPER}|have|has|had) )\\bonly (?!(?:${HELPER}|${ONE}|have|has|had|do|does|did|if|when|then|after|because|until|just|an?|one|the|\\d+|for|in|on|at|to|with|by|from|about)\\b)(\\w+) (?=\\w)`, '$1 only '],
+    [`(?<!^|\\b(?:the|an|my|your|his|her|our|their|if|not|${HELPER}|have|has|had) )\\bonly (?!(?:${HELPER}|${ONE}|have|has|had|do|does|did|if|when|then|after|because|until|just|an?|one|${HAS}|some|any|every|each|all|both|no|\\d+|for|in|on|at|to|with|by|from|about)\\b)(\\w+) (?!each other\\b|one another\\b)(?=\\w)`, '$1 only '],
     [`(${WHO}) (?!(?:${HELPER}|have|has|had|do|does|did|not|and|or|but)\\b)(\\w+) only (?=\\w)`, '$1 only $2 ']],
   ['tod[oa]s?|(?:nós|vocês|el[ea]s|[oa]s) (?:dois|duas)|amb[oa]s', always, [`\\b(we|you|they) (${FIRST}) (all|both)\\b`, '$1 $3 $2'], [`\\b(we|you|they) (all|both) (${FIRST})\\b`, '$1 $3 $2'],
     // "We both have a car" has the other "have", the one that keeps its place.

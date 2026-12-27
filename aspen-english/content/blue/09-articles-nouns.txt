@@ -305,7 +305,7 @@ Rafael: Really?
 Conductor: No. I was a patient. You learn a lot.
 ? What does the conductor think Dev is? => An accountant. | He thinks Dev is an accountant. | {The conductor|He|She} thinks {Dev is|he's|that Dev is|that he's} an accountant.
 ? Where is Rafael's ticket? => In the sandwich. | In a sandwich. | Inside the sandwich. | {Rafael's ticket|His ticket|It} is {in|inside} {the|his|a} sandwich. | In his sandwich.
-? The conductor used to be {a} patient.
+? The conductor used to be {a|~very} patient.
 
 ~read What are you
 "Occupation?" said the form. My mother wrote "Housewife," and then she crossed it out. She wrote "Cook." She wrote "Nurse, driver, witness, clown." There wasn't room. The man behind the glass had a small mustache and a big stamp. "One," he said. There were people behind us; some of them were soldiers, some were just tall. "She's a singer," I said. I was seven; I'd heard her in the bath. My mother looked at me as you look at a stranger who has picked up your glove. "Is that right?" said the man. "Are you a singer, madam?" It was a gray hall with an echo in it. I've thought about that echo. "I'm a singer," said my mother, and he stamped it. For ten years it was true in every country in the world. She was a singer at borders, in hotels, at the dentist's. People asked, and she said, "Not today." Some lies are only early. She was fifty-three. It was an ordinary Thursday; there was a microphone; I held her glasses.
@@ -557,7 +557,7 @@ Eleanor: I like this elevator. It has the right attitude.
 On the first night of the vacation the radio said that the moon was going to be closer than at any time in the next eighteen years. We were in the country, in the middle of the week. After dinner (the dinner had been soup; it was the same soup) my uncle got the truck, and we drove to the top of the only hill. The ocean was on the left, and the sky was everywhere else. "Is it the same moon as in the city?" asked my cousin. She was the youngest, and she was allowed the front seat. "It's the very same one," said my uncle. "They bring it out here at the end of the day, when they've finished with it." It came up. Nobody said anything about the size. It looked like the inside of something. "I want to go home," my cousin said, and she began to cry, and it was the right thing to do; I wish I'd thought of it. The next day at breakfast it was still there, in the blue, very thin, as if somebody had forgotten to turn off the light.
 ? Why does the cousin cry? :: It's too beautiful and too big for her. | She's hungry. | She's cold.
 ? Where did they see the moon from? => The top of a hill. | From the top of the only hill. | The top of the only hill. | A hill. | From a hill. | They saw {it|the moon} from {the top of a hill|the top of the only hill|a hill}. | From the top of a hill.
-? The ocean was on {the} left.
+? The ocean was on {the|~my|~our} left.
 
 ~sound
 use: th-voiced, linking
@@ -746,7 +746,7 @@ In general: no the. "I love cats." "Life is short." "Money can't buy love." || E
 ? __ is hard, but it's worth it. :: Life | The life | A life || Abstrato em geral. || Life is hard.
 ? I'm afraid of {dogs}. (all of them, in general) || Cães em geral. || afraid of dogs.
 Particular ones: the. "The cats in this street are fat." "The money on the table is mine." || Específico (aqueles que você sabe quais): the.
-? Can you pass me {the} salt, please? || O sal que está na mesa. || Pass me the salt.
+? Can you pass me {the|~some|~that} salt, please? || O sal que está na mesa. || Pass me the salt.
 ? __ in this bakery is still warm. :: The bread | Bread | A bread || O pão desta padaria: específico. || The bread in this bakery.
 Compare: "I like to work with people" and "I like the people I work with." || Pessoas em geral / as pessoas com quem trabalho.
 ? I like __ I work with. :: the people | people | some people of || Específicas. || I like the people I work with.
@@ -1169,7 +1169,7 @@ Rafael: I've been in. That's how I got here.
 From Union Station take Canal Street, said the old man, and turn left at the Rialto. It isn't there anymore. Pass the Palace Hotel, where I carried bags; it's a bank. On Dearborn there was a tailor, and over the tailor there was a girl with a trumpet. At Harrison Park (it's not a park), look for a statue of a man looking for something. I bought the Tribune there every morning, from a fellow who couldn't read it. You'll come to Saint Mary's. You'll come to Lou's; order the soup and sit by the door. You're looking for Mercy Hospital? It's just across the square. You can't miss it. "Thank you," I said. I had the map open on my phone the whole time, the little blue point, the straight blue line: nine minutes. I put it in my pocket. It took me an hour and a half. There was a man in the square who was looking for something, and I looked, too. "It's a boy," I told my wife, when I called her. "I'm at Lou's. By the door. I'll explain."
 ? Why does it take the narrator so long? :: He follows the old man's memories. | The bus is late. | His phone is dead.
 ? What news does he have for his wife? => It's a boy. | A baby boy. | They have a grandson. | A boy was born. | The baby is a boy. | {That it's|He's going to tell her that it's|The news is that it's|The news is that the baby is} a boy. | {That they|They} have a {grandson|new grandson}. | {The baby|Their grandchild} {has been|was} born. | A grandson.
-? I bought {the} Tribune there every morning.
+? I bought {the|~a|~my} Tribune there every morning.
 
 ~sound
 use: compound-stress, contrast-stress

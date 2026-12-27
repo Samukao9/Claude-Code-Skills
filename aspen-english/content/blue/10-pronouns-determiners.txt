@@ -1041,7 +1041,7 @@ Grace: Who?
 Rafael: Everyone. Isn't that the whole idea of a cooperative?
 ? What was Rafael doing all evening? => Folding chairs. | He was folding chairs. | He was folding the chairs. | Rafael was folding {chairs|the chairs} all evening. | Rafael was folding {chairs|the chairs}. | He was folding chairs all evening. | Folding the chairs.
 ? Which part of the pie did he eat? => The middle. | All of the middle. | Only the middle. | The middle of it. | {Rafael|He} ate {the middle|all of the middle|only the middle|the middle of it|the middle of the pie}.
-? He had a slice {every} time he walked past it.
+? He had a slice {every|~each} time he walked past it.
 
 ~read The whole world
 Every winter my mother did the world. It came in a box, five thousand pieces, and it took up the whole table, so we all ate on our knees until March. She did the edges first. She did the whole of Africa in one night. The oceans took her all of January, because the sea is the same all over. Everybody was allowed to look. And every year, when it was all done, there was a hole in it. "Every time!" she'd say. "They must have made it like that." It was no bigger than a thumb, in the south, on the coast. My father would look at it, and then at her, and go out and stay with the birds all afternoon. I was fourteen when I found the piece. I was looking for a handkerchief, and it was in the pocket of her good coat. It was worn quite smooth, like a coin that's been carried its whole life. There was an entire harbor on it, and half a name.

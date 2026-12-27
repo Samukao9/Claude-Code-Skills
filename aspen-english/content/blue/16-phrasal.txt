@@ -559,7 +559,7 @@ Tyler: Whoa! That was a turn! You turned!
 Walt: I was trying to get away from the singing.
 Tyler: Now don't show off. There are thirty more.
 Walt: Then let's get on with it, son. My legs are older than this hill.
-? How many turns are left? => Thirty. | 30. | Thirty turns. | Thirty more. | There are thirty turns {left|more}. | There are thirty turns. | There are thirty {left|more}. | There are thirty. | {Thirty|There are thirty} more turns. | Thirty turns left.
+? How many turns are left? => Thirty. | 30. | Thirty turns. | Thirty more. | There are thirty turns left. | There are thirty turns. | There are thirty {left|more}. | There are thirty. | {Thirty|There are thirty} more turns. | Thirty turns left.
 ? Why did Walt turn? :: He wanted to escape from Tyler's singing. | Grace told him off. | He saw a goat.
 ? Walt had been up there a hundred times, but he'd never gotten {off}.
 
@@ -691,7 +691,7 @@ Walt: Her sister lived on the fourth floor.
 At six every morning I put up my flag, and forty yards away he put up his. At dusk we took them down. We weren't allowed to speak to each other; it was written down somewhere. In eleven years nothing bigger than a goat had crossed that border. When there was a game on, I turned up my radio so that he could hear it, too, and if my side scored, I turned it down, to be polite. One January the snow came down for nine days, and on the tenth morning there was only one flag. I sat down. I stood up. The rule was up on the wall. I took it down, to read it better, and then I walked over. He was lying on the floor with his boots on. I lit his stove, warmed up some soup and put up his flag. By noon he could sit up. We looked at it through the window, and nobody said a word, as we'd been told. Then he got up, went out in his blanket, took it down and put it up again, the right way up.
 ? What did the two men do at dusk? => They took down their flags. | They took their flags down. | They took down the flags. | They took the flags down. | They took them down. | At dusk, {they|the two men} took {down their flags|their flags down|down the flags|the flags down|them down}. | {Every day, they|The two men} {lowered|took down} their flags. | They lowered {the|their} flags.
 ? Why did the narrator turn down the radio? :: He didn't want to hurt the other man's feelings. | He wanted to save the battery. | He hated the game.
-? One morning the other man hadn't put {up} his flag.
+? One morning the other man hadn't put {up|~out} his flag.
 
 ~sound
 use: phrasal-stress, final-nasals

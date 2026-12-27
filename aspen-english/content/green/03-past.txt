@@ -89,7 +89,7 @@ Where were you at this time last year? Describe the place, the people and your m
 Explain the word "birthday" to a child.
 
 ~test
-? My keys {were} in the freezer. (be)
+? My keys {were|~are} in the freezer. (be)
 ? [Diga em inglês] O filme era bom, mas os atores eram péssimos. => The movie was good, but the actors were terrible. | The movie was good, but the actors were awful. | The movie was good but the actors were terrible. | The movie was good, but the actors were really bad.
 ? [Faça a pergunta] She was angry with me. => Was she angry with me?
 ? [Corrija] Where you was last night? => Where were you last night?

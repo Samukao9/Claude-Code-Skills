@@ -28,3 +28,9 @@ test('what can be touched says so while the finger is on it', () => {
   assert.ok(base.some(r => /:where\(a, button, summary\).*:active/.test(r.rule)), 'and every link, button and summary has a pressed look');
   assert.match(readFileSync(new URL('../app/js/main.js', import.meta.url), 'utf8'), /addEventListener\('touchstart', \(\) => \{\}, \{ passive: true \}\)/, 'which Safari only shows when the page listens to touches');
 });
+
+test('the state of a tag is no component of its own: a list with the same name would lay the tag out like itself', () => {
+  const states = ['solid', 'weak', 'none', 'begun'];
+  const alone = sheets.flatMap(([file, css]) => rules(css).flatMap(r => r.rule.split(',').map(x => x.trim().split(/[\s>+~]/)[0]).filter(first => states.some(s => first === `.${s}`)).map(first => `${file}: ${first} in ${r.rule}`)));
+  assert.deepEqual(alone, []);
+});

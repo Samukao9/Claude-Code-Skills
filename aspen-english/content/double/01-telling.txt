@@ -188,13 +188,13 @@ Dev: Read it.
 Rafael: "Badger Bluff."
 ? What's strange about the suitcase? => There are no clothes in it. | There aren't any clothes in it. | It has no clothes in it. | She's got no clothes. | There are no clothes. | There isn't one sock in it. | {It|The suitcase} {has no|doesn't have any} {clothes|clothes in it}. | There {isn't one|isn't a single} sock in it. | There are {eleven old papers|old papers} in it. | It's full of {old papers|papers, tea and ink}. | {She|The woman} has no clothes in it. | It has {ink, tea and old papers|tea, ink and old papers} in it.
 ? What do they find at the bottom? :: eleven copies of the same old paper | one sealed letter | the cheese bread
-? "And at the top of every single one of them {is} the same name." (be)
+? "And at the top of every single one of them {is|~was} the same name." (be)
 
 ~read Value
 "In the left pocket was a comb. In the right pocket was a smaller comb." I was twenty-three, and I'd been a customs officer for a month. On my table stood a suitcase tied with a rope, and behind it stood a woman in a brown coat, and behind her stood four hundred others, off the same ship. I had to write everything down. Two dresses. One pot. Strewn among the dresses were walnuts, to fill the corners. And at the bottom, sewn into the lining, was something hard, and I'd been warned about things that are sewn into linings. I cut it open. Out fell a key. It was as long as my hand. "What does it open?" I asked. She told me: a blue door, in a street with a name like a cough. "And who lives there now?" She thought about that. There was no door, she said. There was no street. On the form there was a column for the value, and I wrote "None." Never had my handwriting looked so neat. She couldn't read it, but she was looking at my pen. So I crossed it out, and I turned the paper around, and I gave the pen to her.
 ? What was hidden in the lining? => A key. | A long key. | A big key. | The key to her house. | The key to her old house. | The key to a blue door. | {A key|The key|A long key|The key to her house} was hidden in {the lining|it}. | {There was|It was} {a key|a long key|the key to her house|the key to a blue door}. | A house key.
 ? Why is the key of no use? :: The house doesn't exist anymore. | She's lost the lock. | It's only a toy.
-? Out {fell} a key. (fall)
+? Out {fell|~falls} a key. (fall)
 
 ~sound
 use: falling, thought-groups
@@ -441,7 +441,7 @@ Vera: Had to. It was older than you.
 "Knight takes pawn. Cold here. You?" That was the first card, in 1971, from a man in Iceland whom my father had never met. They'd found each other through a magazine: one card, one move. "Bishop to c4. Wife left." "Queen to d2. Sorry. Better or worse?" "Quieter. Check." Neither ever wrote more than a line, and a game could take four years. When my father died, there was a card on the mat. "Your move. Anything wrong?" I meant to write and tell him so. I had the pen in my hand. What I wrote was, "Rook to e1. No. Slow mail." I'd learned by watching. I'd never played anybody. I sat up whole nights over that board, and I read my father's books, and what he'd written in the margins. "Strange move," wrote the man in March. "Brave, though." And in June: "Never seen you do that." I lost the game in October, and I was ashamed, for my father's sake. The last card came a week later. "Mate. Best game in forty years. He'd have seen my knight coming. What do I call you?"
 ? What did the narrator do after the father's death? => Kept playing. | Went on with the game. | Continued the game. | Kept playing the game. | Finished the game. | Went on playing. | The narrator kept playing. | Kept playing without telling the man. | {The narrator|He|She|After the father's death, he|After the father's death, she} {kept playing|kept on playing|went on playing|continued the game|finished the game|continued playing|went on with the game|took his father's place|took her father's place|played the rest of the game|kept playing without telling the man}. | {He|She|The narrator} {pretended|kept playing and pretended} to be {the|his|her} father. | {Took|He took|She took} {the|his|her} father's place.
 ? How did the man in Iceland find out? :: The moves had changed. | He read it in a newspaper. | The narrator told him.
-? "I meant to write and tell him {so}." (one word)
+? "I meant to write and tell him {so|~that|~this|~everything}." (one word)
 
 ~sound
 use: reductions, rising

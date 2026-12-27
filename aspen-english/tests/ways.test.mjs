@@ -615,6 +615,9 @@ test('little words that English puts in more than one place', () => {
   ]);
   wrong([
     ['Eu só encontrei uma colher.', 'I only found one spoon.', 'I found one only spoon.'],
+    ['Continue, estou ouvindo. Só os meus olhos estão fechados.', "Go on, I'm listening. Only my eyes are closed.", "Go on, I'm listening. My only eyes are closed."],
+    ['São só os sapatos dela.', "It's only her shoes.", "It's her only shoes."],
+    ['A gente só se vê no Natal.', 'We only see each other at Christmas.', 'We see only each other at Christmas.'],
     ['Ele quer ser amado, não ser compreendido.', 'He wants to be loved, not to be understood.', 'He wants to be loved, to not be understood.'],
     ['Eu volto daqui a dez minutos.', "I'll be back in ten minutes.", "I'll be in ten minutes back."],
     ['Até sexta eu termino.', "By Friday, I'll be done.", "I'll be by Friday done."],

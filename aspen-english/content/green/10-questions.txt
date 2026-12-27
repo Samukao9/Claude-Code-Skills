@@ -472,7 +472,7 @@ scene: A family has two hours to ski and asks if it's possible. You do the math 
 
 ~teach
 "It takes" + time: "It takes ten minutes to get there." || "Leva dez minutos": o sujeito é it.
-? It {takes} an hour to drive to Madison. (take) || O sujeito é it, no presente. || It takes.
+? It {takes|~took} an hour to drive to Madison. (take) || O sujeito é it, no presente. || It takes.
 To say who needs the time: "It takes me an hour." "It took him two days." || A pessoa vem logo depois do verbo: takes me, takes her.
 ? It __ twenty minutes to put on the boots yesterday. :: took me | took to me | I took me || Passado + pessoa, sem to. || It took me twenty minutes.
 Question: "How long does it take?" "How long did it take you?" || Quanto tempo leva? Quanto tempo você levou?

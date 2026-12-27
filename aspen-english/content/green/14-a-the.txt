@@ -125,11 +125,11 @@ scene: Counting day. Everything in the shop must have a number.
 Most nouns add -s: "one boot, two boots." After -s, -sh, -ch, -x: -es: "boxes." || O -es cria uma sílaba a mais: box, box-es.
 ? We have forty {boxes}. (box) || Termina em X. || boxes.
 Consonant + y becomes -ies: "one baby, two babies." Many -f words become -ves: "knives," "shelves." || City, cities; shelf, shelves. Mas roof, roofs.
-? Put them on the top {shelves}. (shelf) || F vira... || shelves.
+? There are boots on all the {shelves}. (shelf) || F vira... || shelves.
 Irregular: man/men, woman/women, child/children, foot/feet, tooth/teeth, mouse/mice, person/people. || Não existe "mans" nem "childs".
 ? Three __ are waiting outside. :: women | womans | womens || Plural irregular de woman. || women (soa "uímin").
 Some words are always plural: jeans, scissors, pants, glasses, pajamas. "These jeans are new." For one: "a pair of jeans." || Uma calça = a pair of pants. O verbo fica no plural.
-? My pants {are} wet. (be) || Pants é sempre plural. || are.
+? My pants {are|~were} wet. (be) || Pants é sempre plural. || are.
 
 ~form
 one | two
@@ -328,7 +328,7 @@ Money, time, love: what do you have more of? Can you count any of them?
 ? Can I have a __ of paper? :: piece | bread | loaf
 ? [Diga em inglês] Não temos pão, mas temos ovos. => We don't have any bread, but we have eggs. | We have no bread, but we have eggs. | We don't have bread, but we have eggs. | We don't have any bread, but we have some eggs.
 ? [Corrija] How many money do you have? => How much money do you have?
-? There {is} some cheese in the fridge. (be)
+? There {is|~was} some cheese in the fridge. (be)
 open: You're stuck in a cabin for a week with five people. Say what food you have, how much of it there is, and plan the meals.
 
 ~covers
@@ -358,7 +358,7 @@ scene: The airline lost Rafael's luggage. The woman at the desk has news, but no
 Uncountable in English: advice, news, information, furniture, luggage, work, homework, research. || Em português têm plural: conselhos, notícias, informações, móveis, malas. Em inglês, nunca.
 ? She gave me some good __. :: advice | advices | an advice || Conselho não tem plural. || some advice.
 They take a singular verb: "The news is good." "My luggage is lost." || News parece plural, mas é singular.
-? The news {is} terrible. (be) || Verbo no singular. || The news is...
+? The news {is|~was} terrible. (be) || Verbo no singular. || The news is...
 To count: "a piece of advice," "two pieces of luggage," "a piece of furniture." || Um conselho = a piece of advice.
 ? [Diga em inglês] Posso te dar um conselho? => Can I give you a piece of advice? | Can I give you some advice? | May I give you some advice? | May I give you a piece of advice? || A piece of... || a piece of advice.
 "Work" is uncountable; "job" is countable: "I need work," "I need a job." "Hair" is singular: "Her hair is long." || Um trabalho = a job. Cabelo = hair, singular; "a hair" é um fio.

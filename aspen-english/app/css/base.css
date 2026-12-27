@@ -90,7 +90,8 @@ button { font: inherit; }
 .btn.quiet { background: transparent; border-color: transparent; padding-inline: 10px; }
 @media (hover: hover) { .btn.quiet:hover { background: var(--raised); } }
 .btn.only { width: 44px; padding: 0; }
-.btn.live { color: var(--patrol); border-color: var(--patrol); }
+.btn.live, .btn.main.live { color: var(--patrol); background: var(--surface); border-color: var(--patrol); }
+@media (hover: hover) { .btn.main.live:hover { background: var(--raised); } }
 .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .row:empty { display: none; }
 .field { width: 100%; min-height: 48px; padding: 10px 14px; font: 400 1.25rem/1.45 var(--en); color: var(--ink); background: var(--surface); border: 1.5px solid var(--edge); border-radius: 10px; resize: none; }

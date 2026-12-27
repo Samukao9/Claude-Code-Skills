@@ -66,7 +66,7 @@ function skiPass(app, here) {
 function skills(state) {
   const rows = skillReport(state).filter(r => r.n > 0);
   return rows.length ? h('div', { class: 'tablewrap' }, h('table', { class: 'skills' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Saiu bem'), h('th', { scope: 'col' }, 'Últimas respostas'))),
-    h('tbody', {}, rows.map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${Math.round(r.share * 100)}%` })), h('span', {}, `${Math.round(r.share * 100)}%`)), h('td', {}, String(r.n)))))))
+    h('tbody', {}, rows.map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, h('div', { class: 'share' }, h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${Math.round(r.share * 100)}%` })), h('span', {}, `${Math.round(r.share * 100)}%`))), h('td', {}, String(r.n)))))))
     : h('p', { class: 'muted' }, 'Aparece depois das primeiras respostas.');
 }
 

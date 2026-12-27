@@ -58,7 +58,7 @@ tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, 
 .bench { display: grid; grid-template-columns: auto auto 1fr; gap: 14px 20px; align-items: end; }
 .bench .seg-ctl .en { font-size: 1.125rem; }
 @media (max-width: 560px) { .bench .seg-ctl { display: flex; justify-self: stretch; } .bench .seg-ctl button { flex: 1 1 auto; justify-content: center; padding-inline: 4px; } }
-.verb-field { display: flex; align-items: center; gap: 10px; font-weight: 600; } .verb-field .field { width: 9.5rem; min-height: 47px; font: 400 1.25rem var(--en); }
+.verb-field { display: flex; align-items: center; gap: 10px; font-weight: 600; } .verb-field .field { width: 11.5rem; min-height: 47px; font: 400 1.25rem var(--en); }
 .piece-names { display: flex; flex-wrap: wrap; gap: 4px 24px; color: var(--muted); }
 .p-aux { color: var(--gold-ink); font-weight: 700; } .p-not { color: var(--patrol); font-weight: 700; } .p-verb { color: var(--blue); } .p-verb b { font-weight: 700; text-decoration: underline 2px; text-underline-offset: 4px; }
 .tenses { display: grid; grid-template-columns: 6.5rem repeat(4, minmax(0, 1fr)); gap: 8px; }
@@ -158,7 +158,7 @@ tr.reached { box-shadow: none; background: color-mix(in oklab, var(--gold) 22%, 
 .halves { display: grid; gap: 44px; } @media (min-width: 900px) { .halves { grid-template-columns: 1fr 1fr; } }
 .meter td, .meter th, .skills td, .skills th { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
 .meter th, .skills th { font-weight: 600; } .meter thead th, .skills thead th { color: var(--muted); font-size: .9375rem; } .meter .tag { white-space: nowrap; }
-.skills td { font-variant-numeric: tabular-nums; } .skills td:nth-child(2) { display: grid; grid-template-columns: minmax(64px, 1fr) 3rem; gap: 12px; align-items: center; } .skills .bar { --run: var(--gold-deep); }
+.skills td { font-variant-numeric: tabular-nums; } .skills .share { display: grid; grid-template-columns: minmax(64px, 1fr) 3rem; gap: 12px; align-items: center; } .skills .bar { --run: var(--gold-deep); }
 .runs { display: grid; gap: 18px; }
 .runs li { display: grid; grid-template-columns: auto 1fr auto; gap: 8px 12px; align-items: center; } .runs .bar { grid-column: 1 / -1; }
 .bar { height: 10px; border-radius: 5px; background: color-mix(in oklab, var(--run) 18%, var(--surface)); overflow: hidden; }
@@ -248,7 +248,7 @@ div.lab { display: grid; gap: 8px; font-weight: 600; }
 .bridge button { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: baseline; width: 100%; min-height: 52px; padding: 8px 6px; text-align: left; font-size: 1.1875rem; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 @media (hover: hover) { .bridge button:hover { background: var(--raised); } } .bridge .pt { color: var(--muted); } .bridge .en { font-size: 1.375rem; line-height: 1.25; }
 .helper-who { display: grid; gap: 8px; } .forms-of { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 1.375rem; line-height: 1.35; }
-.weak { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 0 32px; } .weak li { padding: 12px 0; border-bottom: 1px solid var(--line); } .weak b { font-size: 1.3125rem; } .weak .formed { font-size: 1.1875rem; }
+ul.weak { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 0 32px; } ul.weak li { padding: 12px 0; border-bottom: 1px solid var(--line); } ul.weak b { font-size: 1.3125rem; } ul.weak .formed { font-size: 1.1875rem; }
 .forms td.pt { font: 400 1.0625rem/1.4 var(--pt); color: var(--muted); } .branches .form.pt { font: 700 1.25rem/1.25 var(--pt); }
 .helper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; } .helper-links .en, .helper-steps .en { font-size: 1.1875rem; }
 .helper-steps { justify-content: space-between; } .helper-steps .on { margin-left: auto; }

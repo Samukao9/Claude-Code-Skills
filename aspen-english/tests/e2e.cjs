@@ -487,6 +487,32 @@ async function run() {
       await press(test, 'Responder');
       await test.waitForSelector('text=Resposta registrada');
     },
+    async 'a button that is speaking or listening can be read, in both themes'() {
+      for (const [step, dark] of [['listening', false], ['reading', false], ['listening', true], ['reading', true]]) {
+        const page = await screen({ width: 390, height: 749, touch: true, dark, storage: await here({ clock: 9, pos: { unit: 'g012', step, i: 0 } }), claude: { voice: { said: [], ear: true } } });
+        await page.go('aula');
+        const seen = await page.evaluate(() => [...document.querySelectorAll('.stage .btn')].map(b => {
+          b.style.transition = 'none';
+          b.classList.add('live');
+          const { color, backgroundColor } = getComputedStyle(b), rgb = c => c.match(/[\d.]+/g).map(Number), light = c => c.slice(0, 3).map(x => x / 255).map(x => (x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)).reduce((n, x, i) => n + x * [0.2126, 0.7152, 0.0722][i], 0);
+          let under = b; while (rgb(getComputedStyle(under).backgroundColor)[3] === 0) under = under.parentElement;
+          const [a, z] = [color, getComputedStyle(under).backgroundColor].map(c => light(rgb(c))).sort((x, y) => y - x);
+          return [b.textContent, b.className, +((a + 0.05) / (z + 0.05)).toFixed(2), backgroundColor];
+        }));
+        assert.ok(seen.some(([text, name]) => /main/.test(name) && (step === 'listening' ? /^Ouvir/ : /voz alta/).test(text)), `the main button of ${step} is on the page: ${seen.map(x => x[0])}`);
+        assert.deepEqual(seen.filter(([, , ratio]) => ratio < 4.5), []);
+      }
+    },
+    async 'a gap grows with what is typed, so that a long answer is seen whole'() {
+      const page = await screen({ width: 390, height: 749, touch: true });
+      await page.go('guia/listas/incontaveis');
+      await page.getByRole('button', { name: 'Treinar a lista' }).click();
+      const gap = page.locator('.act .gap').first(), wide = async () => (await gap.boundingBox()).width, before = await wide();
+      await gap.fill('internationalization');
+      assert.ok(await gap.evaluate(x => x.scrollWidth <= x.clientWidth), 'the end of the word is hidden');
+      await gap.fill('a');
+      assert.equal(await wide(), before);
+    },
     async 'an order that is right English and is not the one in training comes back without counting'() {
       const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g092', step: 'final', i: 0 } }) });
       await page.go('aula');
