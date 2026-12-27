@@ -34,15 +34,18 @@ const info = (id, extra) => ({ id, kind: 'info', origin: 'aspen', ctx: {}, ...ex
 
 /** Whatever fits a gap of the sentence is right in the whole of it too. */
 const answersOf = s => [...new Set([s.target, ...(s.alt ?? [])].flatMap(spread))];
-const intoEnglish = (s, stem = s.pt) => ({ k: 'full', lang: 'pt', stem, answers: answersOf(s) });
+/** `stem` can be the learner's own Portuguese. What counts as another way to say it still goes by the sentence of the course. */
+const intoEnglish = (s, stem = s.pt) => ({ k: 'full', lang: 'pt', stem, answers: answersOf(s), ...(stem !== s.pt && { from: s.pt }) });
 /** The finished sentence, for the learner to hear once the question is closed. */
 const said = q => (q.k === 'gap' ? q.stem.map(p => (Array.isArray(p) ? p[0] : p)).join('') : q.k === 'pick' && q.stem.includes('__') ? filled(q.stem, q.options[0]) : q.k === 'full' ? q.answers[0] : undefined);
 /** Two sides of the same idea have "=" between them on the screen. The voice only stops there. */
 const spoken = q => said(q) && unclued(said(q)).replace(/([.!?]["']?)? = /g, (_, end) => (end ? `${end} ` : ', '));
 
 const orderQ = (s, seed) => {
-  const words = s.en.replace(/[.!?]$/, '').split(' ');
-  return { k: 'order', stem: '', pieces: shuffle(words, seed), answers: answersOf(s), end: /[.!?]$/.exec(s.en)?.[0] ?? '' };
+  const line = x => x.replace(/[.!?]$/, ''), answers = answersOf(s), right = new Set(answers.map(a => line(a).toLowerCase())), pieces = shuffle(line(s.en).split(' '), seed);
+  // Now and then a shuffle lands on an answer. The first word goes to the end until it does not.
+  for (let n = 1; n < pieces.length && right.has(pieces.join(' ').toLowerCase()); n++) pieces.push(pieces.shift());
+  return { k: 'order', stem: '', pieces, answers, end: /[.!?]$/.exec(s.en)?.[0] ?? '' };
 };
 
 const sentenceForms = {
@@ -152,7 +155,7 @@ const BUILD = {
     if (u.form.length > 1 && u.form.some(r => r.some(c => c.includes('{')))) out.push(tableQuestion(u, id('form')));
     u.watch.forEach((_, i) => out.push(fixIt(u, i, id(`x${i}`))));
     u.say.map((s, i) => [s, i]).filter(([s]) => count(s.en) >= 5 && count(s.en) <= 12).slice(1, 3).forEach(([s, i]) => out.push(question(id(`o${i}`), orderQ(s, `${u.id}o${i}`), { label: 'Monte a frase', ctx: { pt: s.pt }, mem: `${u.id}:s${i}`, say: s.en })));
-    if (u.usuk) out.push(info(id('usuk'), { label: 'Americano e britânico', text: u.usuk }));
+    if (u.usuk) out.push(info(id('usuk'), { label: 'Americano e britânico', lang: 'en', text: u.usuk }));
     if (u.why) out.push(open(id('why'), u.why.asks[0].q, { label: 'Explique com as suas palavras', model: u.why.asks[0].a, answerLang: 'pt', reason: true, mini: true }));
     out.push(open(id('own'), `Write two sentences of your own with this structure: ${u.title}. Make one of them about your life right now.`, { label: 'Crie seus próprios exemplos', checks: ['usa a estrutura da unidade', 'uma das frases é verdadeira para você'], mini: true }));
     return out;

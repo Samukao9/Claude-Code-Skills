@@ -88,6 +88,11 @@ test('the register carries everything needed to resume, and reads back', () => {
   assert.equal(parseRegister('qualquer outra coisa', INDEX), null);
 });
 
+test('a mistake that ran over two lines takes one line of the register, and is read back whole', () => {
+  const s = { ...addError(newState(), { unit: 'g001', mine: 'Hi Ana,\n\nI have 22 years', fix: "Hi Ana,\nI'm 22", why: 'x', tag: 'age-be' }), pos: { unit: 'g001', step: 'grammar', i: 0 } };
+  assert.deepEqual(parseRegister(registerText(s, INDEX), INDEX).errors, [{ mine: 'Hi Ana, I have 22 years', fix: "Hi Ana, I'm 22", n: 1 }]);
+});
+
 test('hundreds of closed units still fit in a short register, and come back one by one', () => {
   const ids = Array.from({ length: 116 }, (_, i) => `g${String(i + 1).padStart(3, '0')}`);
   const index = Object.fromEntries([...ids, 'b001', 'b002', 'b007'].map(id => [id, { id, title: 'x' }]));
@@ -133,6 +138,23 @@ test('the same device synced twice keeps one copy of each pending item, and both
   const s = record(newState(), { unit: 'g001', step: 'book', id: 'g001:book:ess:1.1:1', code: 'k', why: 'Exercício 1.1' });
   assert.equal(mergeStates({ ...s, saved: 2 }, { ...s, saved: 1 }).pend.length, 1);
   assert.deepEqual(mergeStates({ ...s, saved: 2, prefs: { rate: 0.85 } }, { ...s, saved: 1, prefs: { book: 'bas', rate: 1 } }).prefs, { book: 'bas', rate: 0.85 });
+});
+
+test('a device where no lesson was opened yet does not take away the resume point of the other', () => {
+  const laptop = { ...answer(newState(), 'a', '1'), pos: { unit: 'g007', step: 'vocab', i: 2 }, saved: 1 }, fresh = { ...newState(), prefs: { look: 'dark' }, saved: 2 };
+  for (const joined of [mergeStates(laptop, fresh), mergeStates(fresh, laptop)]) {
+    assert.deepEqual(joined.pos, laptop.pos);
+    assert.deepEqual(joined.prefs, { look: 'dark' });
+  }
+});
+
+test('what the learner told about themselves goes to every device, and the version saved last counts', () => {
+  const having = (learner, saved) => ({ ...newState(), learner, saved });
+  const both = (a, b) => [mergeStates(a, b), mergeStates(b, a)].map(x => x.learner);
+  assert.deepEqual(both(having({ about: 'antes', at: 1 }, 9), having({ about: 'depois', at: 2 }, 5)).map(x => x.about), ['depois', 'depois']);
+  assert.deepEqual(both(having({ about: 'antes', at: 1 }, 1), having({ about: '', at: 2 }, 5)).map(x => x.about), ['', ''], 'erasing it is a version too');
+  assert.deepEqual(both(having({ about: 'sem data' }, 1), having(null, 5)).map(x => x.about), ['sem data', 'sem data'], 'the first versions of the app kept no time');
+  assert.deepEqual(both(having(null, 1), having(null, 2)), [null, null]);
 });
 
 test('after joining two devices the latest mistakes still come first', () => {

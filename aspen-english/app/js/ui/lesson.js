@@ -20,7 +20,7 @@ import { whereIn, refPages } from '../core/books.js';
 import { unmarked } from '../core/markup.js';
 import { morePrompt, readMore } from '../core/prompts.js';
 import { aiReady, askFor } from '../ai.js';
-import { loadUnit } from '../data.js';
+import { loadUnit, isWord } from '../data.js';
 import { stop } from '../voice.js';
 
 const root = (a, env) => { env.enable('Entendi a lógica'); return rootView(env.unit.why, { links: helperLinks(app.index.helpers, env.unit.id) }); };
@@ -180,7 +180,7 @@ function envOf(a, foot) {
     siblings: x => run.acts.filter(y => y.ctx?.n === x.ctx.n && y.ctx.book === x.ctx.book),
     openBook: (key, page, y) => openBook(app.books, key, page, y),
     openRoot: away ? () => loadUnit(home).then(openRoot, () => toast('Esta parte não carregou. Verifique a conexão.')) : home === unit.id && unit.why && (() => openRoot(unit)),
-    word: (word, event, context) => showWord(word, event, context, { helpers: app.index.helpers, onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openChat(where, text) }),
+    word: (word, event, sentence) => showWord(word, event, sentence, { helpers: app.index.helpers, onKeep: w => keep(`w:${w.w.toLowerCase()}`, w), onAsk: text => openChat(where, text) }),
   };
 }
 
@@ -343,7 +343,7 @@ async function deepen() {
   leaving.push(() => stopper.abort());
   stage.replaceChildren(waiting('A Aspen está escrevendo exercícios novos sobre este ponto', () => stopper.abort()));
   // Without an answer, the practice made from the unit is enough.
-  const qs = await askFor(v => readMore(v), morePrompt({ unit, errors: get().errors.filter(e => e.open), learner: app.learner }), { signal: stopper.signal }).catch(() => null);
+  const qs = await askFor(v => readMore(v, isWord), morePrompt({ unit, errors: get().errors.filter(e => e.open), learner: app.learner }), { signal: stopper.signal }).catch(() => null);
   if (mine === turn) startExtra('Aprofundar', deepen, qs ? [...fromQuestions(unit, qs, `more${round}`), ...own.slice(0, 2)] : own);
 }
 

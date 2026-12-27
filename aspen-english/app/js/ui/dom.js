@@ -150,7 +150,11 @@ export function dialog(title, ...body) {
   const close = () => d.close();
   d.append(h('div', { class: 'dialog-head' }, h('h2', {}, title), button('Fechar', { icon: 'cross', kind: 'quiet', on: close })), ...body.flat().filter(Boolean));
   d.addEventListener('close', () => { const note = document.getElementById('toast'); if (d.contains(note)) document.body.append(note); d.remove(); });
-  d.addEventListener('click', e => { if (e.target === d) close(); });
+  /** The backdrop belongs to the dialog, and so does its own edge. A selection that starts inside may end out there too. */
+  const outside = e => { const r = d.getBoundingClientRect(); return e.target === d && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom); };
+  let out = false;
+  d.addEventListener('pointerdown', e => { out = outside(e); });
+  d.addEventListener('click', e => { if (out && outside(e)) close(); });
   document.body.append(d);
   d.showModal();
   return d;

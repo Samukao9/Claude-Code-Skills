@@ -254,3 +254,12 @@ test('a backup made now opens again', () => {
   assert.equal(b.importText(a.exportText(), {}), 'backup');
   assert.deepEqual(b.get().closed, ['g001']);
 });
+
+test('a backup brings back everything, what the learner told about themselves included', () => {
+  const a = createStore({ storage: memoryStorage(), now: () => 1 }), b = createStore({ storage: memoryStorage(), now: () => 2 });
+  a.update(s => ({ ...s, learner: { name: 'Bia', about: 'cozinheira', at: 5 }, pos: { unit: 'g002', step: 'vocab', i: 1 } }));
+  b.update(s => ({ ...s, prefs: { look: 'dark' } }));
+  assert.equal(b.importText(a.exportText(), {}), 'backup');
+  assert.deepEqual(b.get().learner, { name: 'Bia', about: 'cozinheira', at: 5 });
+  assert.deepEqual(b.get().pos, { unit: 'g002', step: 'vocab', i: 1 }, 'a device that only changed its colors has no point to go back to');
+});

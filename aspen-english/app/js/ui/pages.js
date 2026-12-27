@@ -65,7 +65,7 @@ function skiPass(app, here) {
 /** How each of the 13 skills is going, over every unit studied. */
 function skills(state) {
   const rows = skillReport(state).filter(r => r.n > 0);
-  return rows.length ? h('div', { class: 'tablewrap' }, h('table', { class: 'skills' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Saiu bem'), h('th', { scope: 'col' }, 'Respostas'))),
+  return rows.length ? h('div', { class: 'tablewrap' }, h('table', { class: 'skills' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Saiu bem'), h('th', { scope: 'col' }, 'Últimas respostas'))),
     h('tbody', {}, rows.map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${Math.round(r.share * 100)}%` })), h('span', {}, `${Math.round(r.share * 100)}%`)), h('td', {}, String(r.n)))))))
     : h('p', { class: 'muted' }, 'Aparece depois das primeiras respostas.');
 }
@@ -82,9 +82,9 @@ export function progressScreen(app, { study, redo, paste, next }) {
     skiPass(app, here),
     part('As quatro pistas', h('ul', { class: 'runs' }, counts.map(c => h('li', { data: { run: c.run } }, runSign(c.run), h('strong', {}, `${RUNS[c.run].name}, ${RUNS[c.run].level}`), h('span', { class: 'muted' }, `${c.closed} de ${c.all} unidades`), h('span', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * c.closed) / c.all}%` })))))),
     !here.fresh && h('div', { class: 'halves' },
-      part('Nesta unidade', h('p', {}, en(u.title), h('br'), h('span', { class: 'muted' }, mixed(u.pt))), h('div', { class: 'tablewrap' }, h('table', { class: 'meter' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Situação'), h('th', { scope: 'col' }, 'Respostas'))),
+      part('Nesta unidade', h('p', {}, en(u.title), h('br'), h('span', { class: 'muted' }, mixed(u.pt))), h('div', { class: 'tablewrap' }, h('table', { class: 'meter' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Etapa'), h('th', { scope: 'col' }, 'Situação'), h('th', { scope: 'col' }, 'Últimas respostas'))),
         h('tbody', {}, unitReport(state, u.id).map(r => h('tr', {}, h('th', { scope: 'row' }, stepOf(r.step).en), h('td', {}, statusTag(r.status)), h('td', {}, String(r.n))))))), h('p', { class: 'small muted' }, `${STATUS.solid[1]}: oito em cada dez respostas recentes saíram sem ajuda. Menos de três respostas ainda não dizem nada.`)),
-      part('No curso inteiro', h('p', {}, 'Quanto do que você respondeu saiu certo. Com ajuda conta menos.'), skills(state))),
+      part('No curso inteiro', h('p', {}, 'Quanto das últimas respostas de cada etapa saiu certo. Com ajuda conta menos.'), skills(state))),
     part('Pendências', owed.length ? h('ul', { class: 'errs' }, owed.slice(-30).reverse().map(p => h('li', {}, h('p', {}, h('strong', {}, p.why), h('br'), h('span', { class: 'muted' }, `${byId[p.unit]?.title ?? p.unit}, ${stepOf(p.step)?.en ?? ''}`)), h('div', { class: 'row' }, button('Fazer agora', { on: () => redo(p) }), button('Tirar da lista', { kind: 'quiet', on: e => { app.store.update(x => dropPending(x, p.id)); e.currentTarget.closest('li').remove(); } }))))) : h('p', { class: 'muted' }, 'Nada pulado nem ilegível.')),
     part('Erros que voltam', open.length ? h('p', {}, `${open.length} ${open.length === 1 ? 'ponto aberto' : 'pontos abertos'}. O mais frequente: `, en(open.toSorted((a, b) => b.n - a.n)[0].fix)) : h('p', { class: 'muted' }, 'Nenhum erro em aberto.'), open.length > 0 && h('div', { class: 'row' }, button('Revisar agora', { icon: 'again', on: () => study('REVISAR') }), h('a', { class: 'btn', href: '#caderno' }, 'Ver no caderno'))),
     part('Sondagem', h('p', {}, probed ? `Unidades sondadas: ${probed}.` : 'Escolha um assunto e descubra o que você já usa sem ajuda e o que merece uma aula.'), h('div', { class: 'row' }, h('a', { class: 'btn', href: '#guia/sondagem' }, icon('probe'), probed ? 'Ver e continuar' : 'Sondar um assunto'))),
@@ -114,7 +114,7 @@ export function notebookScreen(app, { study, practise }) {
       const batch = list.slice(shown, shown += 8);
       const found = await Promise.all(batch.map(async x => (await loadUnit(x.unit).catch(() => null))?.words.find(y => y.w === x.w)));
       grid.append(...found.filter(Boolean).map(w => { const card = wordCard(w); card.tabIndex = -1; return card; }));
-      left.textContent = `${Math.min(shown, list.length)} de ${list.length} palavras.`;
+      left.textContent = `${Math.min(shown, list.length)} de ${list.length} ${list.length === 1 ? 'palavra' : 'palavras'}.`;
       next.hidden = shown >= list.length;
     }
     await add();
@@ -144,8 +144,9 @@ function keptIn({ local, status }) {
 }
 
 export function settingsScreen(app, { paste, saveProfile, setPrefs }) {
-  const p = { ...app.learner }, live = [];
-  const watch = (on, fn) => { const node = h('div', { class: 'shelf' }); const draw = () => node.replaceChildren(...[fn()].flat().filter(Boolean)); draw(); live.push(on(() => (node.isConnected ? draw() : null))); return node; };
+  const p = { ...app.learner };
+  /** A part of the page that follows what it is about, for as long as it is on the screen. */
+  const watch = (on, fn) => { const node = h('div', { class: 'shelf' }), draw = () => node.replaceChildren(...[fn()].flat().filter(Boolean)), off = on(() => { if (node.isConnected) draw(); else off(); }); draw(); return node; };
   const input = (key, label, hint, area) => h('label', { class: 'lab' }, label, h(area ? 'textarea' : 'input', { class: 'field pt', type: area ? null : 'text', rows: area ? 3 : null, value: null, on: { input: e => { p[key] = e.target.value; } } }), hint && h('span', { class: 'small muted' }, hint));
   const fields = [input('name', 'Seu nome'), input('level', 'Nível aproximado', 'Por exemplo: perto do B1.'), input('about', 'Sobre você', 'Trabalho, estudos, interesses e situações em que usa inglês. A Aspen usa isto para escolher exemplos e simulações.', true)];
   ['name', 'level', 'about'].forEach((k, i) => { fields[i].querySelector('.field').value = p[k] ?? ''; });

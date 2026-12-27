@@ -5,7 +5,7 @@ import { touch } from './memory.js';
 const WEIGHT = { 1: 1, 2: 0.6, s: 0.8, 0: 0, n: 0 };
 const KEPT = 20;
 
-export const newState = () => ({ v: 1, clock: 0, pos: null, units: {}, closed: [], mem: {}, errors: [], words: [], pend: [], mine: {} });
+export const newState = () => ({ v: 1, clock: 0, pos: null, units: {}, closed: [], mem: {}, errors: [], words: [], pend: [], mine: {}, learner: null });
 
 /** Judged by the last ten answers. Fewer than three is not enough to say anything. */
 export function mastery(ev) {
@@ -114,7 +114,7 @@ export function registerText(state, index, { next = '' } = {}) {
   const u = index[unit];
   const report = unit ? unitReport(state, unit) : [];
   const names = status => list(report.filter(r => r.status === status).map(r => stepOf(r.step).en));
-  const open = state.errors.filter(e => e.open).slice(0, 12);
+  const open = state.errors.filter(e => e.open).slice(0, 12), oneLine = s => s.replace(/\s+/g, ' ').trim();
   return [
     'REGISTRO DA ASPEN',
     u ? `Unidade: ${u.id}, ${u.title}${u.book ? ` (${u.book})` : ''}` : 'Unidade: nenhuma iniciada',
@@ -125,7 +125,7 @@ export function registerText(state, index, { next = '' } = {}) {
     `Sem avaliação: ${names('none')}`,
     `Vocabulário: ${list(state.words.slice(-24))}`,
     'Erros recorrentes:',
-    ...(open.length ? open.map(e => `- "${e.mine}" -> "${e.fix}" (${e.n}x)`) : ['- nenhum']),
+    ...(open.length ? open.map(e => `- "${oneLine(e.mine)}" -> "${oneLine(e.fix)}" (${e.n}x)`) : ['- nenhum']),
     `Pendências: ${list([...new Set(pending(state).map(p => `${p.unit} ${stepOf(p.step)?.en ?? p.step}: ${p.why}`))], 'nenhuma')}`,
     `Próxima atividade: ${next || 'escolher a unidade'}`,
     '',
@@ -152,6 +152,9 @@ function mergeKeyed(a, b, pick) {
   return out;
 }
 
+/** What the learner told about themselves, as it was saved last. The first versions of the app kept no time. */
+const lastTold = (older, newer) => ((newer?.at ?? 0) >= (older?.at ?? 0) ? newer ?? older : older) ?? null;
+
 /** Joins the progress of two devices. `saved` is when the learner last did something there; it only decides which resume point wins. */
 export function mergeStates(a, b) {
   const [older, newer] = (a.saved ?? 0) > (b.saved ?? 0) ? [b, a] : [a, b];
@@ -162,6 +165,8 @@ export function mergeStates(a, b) {
   const doneLater = allDone(newer);
   return {
     ...older, ...newer,
+    pos: newer.pos ?? older.pos,
+    learner: lastTold(older.learner, newer.learner),
     clock: Math.max(a.clock, b.clock),
     units,
     closed: union(older.closed, newer.closed),

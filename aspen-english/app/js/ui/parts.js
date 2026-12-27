@@ -6,7 +6,7 @@ import { lookup, ipaOf, aloud } from '../data.js';
 import { diffWords } from '../core/check.js';
 import { marks } from '../core/marks.js';
 import { rich } from '../core/rich.js';
-import { tonguesIn } from '../core/markup.js';
+import { tonguesIn, sentenceAt } from '../core/markup.js';
 import { POS } from '../core/plan.js';
 
 export const en = (text, tag = 'span', cls = '') => h(tag, { class: `en ${cls}`.trim(), lang: 'en' }, text);
@@ -120,8 +120,8 @@ export function fixList(rows) {
 
 /** Mine, correction, natural, why. Style suggestions stay apart from real errors. */
 export function correctionCard(c, text) {
-  const same = c.ok && !c.errors.length;
-  const card = verdict(same ? 'right' : c.errors.length > 1 ? 'miss' : 'near', same ? 'Está correto' : c.errors.length === 1 ? 'Um ponto para acertar' : `${c.errors.length} pontos para acertar`,
+  const same = c.ok;
+  const card = verdict(same ? 'right' : c.errors.length > 1 ? 'miss' : 'near', same ? 'Está correto' : !c.errors.length ? 'Veja o que mudou' : c.errors.length === 1 ? 'Um ponto para acertar' : `${c.errors.length} pontos para acertar`,
     c.praise && h('p', {}, mixed(c.praise)),
     fixList([
       ['Seu texto', same ? text : marked(text, c.corrected, 'a')],
@@ -198,7 +198,7 @@ export function waiting(text, onCancel) {
   return h('div', { class: 'fb', role: 'status' }, h('p', { class: 'verdict' }, h('span', { class: 'pulse', 'aria-hidden': 'true' }), text), onCancel && button('Cancelar', { on: onCancel }));
 }
 
-/** Taps on a word inside `box` open its pronunciation. */
+/** Taps on a word inside `box` open its pronunciation. `onWord` gets the word, the event and the sentence around it. */
 export function tapWords(box, onWord) {
   box.classList.add('look');
   box.addEventListener('click', e => {
@@ -210,7 +210,7 @@ export function tapWords(box, onWord) {
     while (a > 0 && isPart(t[a - 1])) a--;
     while (b < t.length && isPart(t[b])) b++;
     const word = t.slice(a, b).replace(/^['\u2019]+|['\u2019]+$/g, '');
-    if (word) onWord(word, e, box.textContent);
+    if (word) onWord(word, e, sentenceAt(t, a));
   });
   return box;
 }

@@ -2,7 +2,8 @@
 import { h, button } from './dom.js';
 import { en, mixed, hear, hearSlow, noVoice, silent, micButton, compare, verdict, sounded, speechNotes, tapWords, alsoSaid, soundWords } from './parts.js';
 import { audioBar, readingBox } from './question.js';
-import { diffWords, tokens } from '../core/check.js';
+import { tokens } from '../core/check.js';
+import { unheard } from '../core/heard.js';
 import { annotate, chunk, signs } from '../core/phonetics.js';
 import { lookup, ipaOf, aloud } from '../data.js';
 import { stop, canListen, canRecord } from '../voice.js';
@@ -17,13 +18,17 @@ function selfMark(env, { ask = 'Como saiu?', yes = 'Saiu como eu queria', no = '
   return box;
 }
 
+/** The beginning of a long stretch is enough to find it on the page. */
+const opening = text => { const words = text.split(' '); return words.length > 9 ? `${words.slice(0, 8).join(' ').replace(/[^\p{L}\p{N}]+$/u, '')}…` : text; };
 /** What speech recognition understood, word by word. It is a clue about clarity, not a grade. */
 function heardAs(target, heard) {
-  const diff = diffWords(heard, target), missed = diff.filter(d => d.op === 'changed' || d.op === 'missing').map(d => d.b);
   if (!tokens(heard).length) return verdict('', 'Não ouvi nada. Tente de novo, mais perto do microfone.');
-  return verdict(missed.length ? 'near' : 'right', missed.length ? 'O reconhecimento de voz entendeu outra coisa em alguns pontos' : 'O reconhecimento de voz entendeu tudo',
+  const { missed, names, lost } = unheard(target, heard, w => lookup(w)?.ipa);
+  return verdict(missed.length || lost.length ? 'near' : 'right', missed.length ? 'O reconhecimento de voz entendeu outra coisa em alguns pontos' : lost.length ? 'O reconhecimento de voz ouviu só uma parte'
+    : names.length ? 'O reconhecimento de voz entendeu tudo, menos os nomes' : 'O reconhecimento de voz entendeu tudo',
     h('p', {}, h('span', { class: 'muted' }, 'Ele ouviu: '), en(heard)),
-    missed.length > 0 && h('p', {}, h('span', { class: 'muted' }, 'Capriche em: '), en(missed.join(', '))),
+    missed.length > 0 && h('p', {}, h('span', { class: 'muted' }, 'Capriche em: '), en([...new Set(missed)].join(', '))),
+    lost.length > 0 && h('p', {}, h('span', { class: 'muted' }, lost.length > 1 ? 'Estes trechos não chegaram até ele: ' : 'Este trecho não chegou até ele: '), lost.map((x, i) => [i > 0 && '; ', en(opening(x))])),
     h('p', { class: 'small muted' }, 'Isto mostra o que o programa entendeu. Não é uma nota da sua pronúncia: sotaque, ruído e microfone também contam.'));
 }
 
@@ -54,7 +59,7 @@ export function pair(a, env) {
   function choose(w) {
     const ok = w === right;
     buttons.forEach((b, i) => { b.disabled = true; b.classList.toggle('right', a.pair[i] === right); b.append(h('span', { class: 'ipa small' }, `/${ipaOf(a.pair[i])}/`)); });
-    out.replaceChildren(verdict(ok ? 'right' : 'miss', ok ? 'Seu ouvido pegou' : `Era "${right}"`, h('p', {}, 'Ouça as duas, uma depois da outra, até a diferença ficar clara.'), h('div', { class: 'row' }, a.pair.map(x => hear(x, { label: x })))));
+    out.replaceChildren(verdict(ok ? 'right' : 'miss', ok ? 'Seu ouvido pegou' : ['Era ', en(right)], h('p', {}, 'Ouça as duas, uma depois da outra, até a diferença ficar clara.'), h('div', { class: 'row' }, a.pair.map(x => hear(x, { label: x })))));
     if (!tried) env.finish(ok ? '1' : '0');
     tried = true;
   }
@@ -101,7 +106,7 @@ export function transcript(a, env) {
 
 export function info(a, env) {
   env.enable('Entendi');
-  if (!a.sound) return h('div', { class: 'act' }, h('div', { class: 'idea' }, h('p', { class: /[À-ú]/.test(a.text) ? '' : 'en', lang: /[À-ú]/.test(a.text) ? null : 'en' }, a.text)));
+  if (!a.sound) return h('div', { class: 'act' }, h('div', { class: 'idea' }, a.lang === 'en' ? en(a.text, 'p') : h('p', {}, a.text)));
   const s = a.sound;
   return h('div', { class: 'act' },
     h('div', { class: 'idea' }, h('p', { class: 'stem' }, h('span', { class: 'ipa' }, signs(s.ipa))), h('p', {}, mixed(s.mouth))),

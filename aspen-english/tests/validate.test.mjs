@@ -38,6 +38,14 @@ test('a transformation whose answer equals the prompt is reported', () => {
   assert.match(problems(u => { u.test.qs[1] = { k: 'full', stem: 'We are ready.', answers: ["We're ready."] }; }), /same as the prompt/);
 });
 
+test('words to put in order that already are in one of the right orders are reported', () => {
+  const order = (pieces, ...answers) => problems(u => { u.teach[0].qs[0] = { k: 'order', instr: 'Ponha em ordem', stem: '', pieces, answers, end: '.' }; });
+  assert.match(order(['I', 'wash', 'the car', 'every Sunday'], 'I wash the car every Sunday.', 'Every Sunday I wash the car.'), /already in order/);
+  assert.match(order(['every Sunday', 'I', 'wash', 'the car'], 'I wash the car every Sunday.', 'Every Sunday I wash the car.'), /already in order/);
+  assert.doesNotMatch(order(['the car', 'I', 'every Sunday', 'wash'], 'I wash the car every Sunday.', 'Every Sunday I wash the car.'), /in order/);
+  assert.match(order(['the car.', 'I', 'every Sunday', 'wash'], 'Every Sunday I wash the car.'), /the mark at the end of the sentence is not in the pieces: "the car\."/);
+});
+
 test('repeated options, British spelling, unknown sounds and stray marks are reported', () => {
   assert.match(problems(u => { u.teach.flatMap(t => t.qs).find(q => q.options).options = ['are', 'is', 'is']; }), /repeated option/);
   assert.match(problems(u => { u.say[0].en = 'My favourite colour is blue.'; }), /British spelling/);

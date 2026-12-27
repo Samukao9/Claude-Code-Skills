@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { correctionPrompt, reasonPrompt, readCorrection, judgePrompt, readJudge, bookPrompt, readBook, rolePrompt, chatPrompt, translationPrompt, readMore } from '../app/js/core/prompts.js';
+import { correctionPrompt, reasonPrompt, readCorrection, judgePrompt, readJudge, bookPrompt, readBook, rolePrompt, chatPrompt, translationPrompt, readMore, stillOff } from '../app/js/core/prompts.js';
 
 const learner = { name: '', level: 'B1', about: 'works at a ski shop' };
 const unit = { id: 'g001', level: 'A1', title: 'am, is, are', teach: [{ en: 'Use be for age.' }] };
@@ -27,13 +27,40 @@ test('a correction keeps needed fixes apart from style suggestions', () => {
 test('a reply without the needed fields is refused, so the screen can offer another try', () => {
   for (const bad of [null, 'text', {}, { corrected: 5 }, { ok: true, corrected: 'x', fixes: 'no' }]) assert.equal(readCorrection(bad), null);
   assert.equal(readJudge({ accept: 'yes' }), null);
-  assert.equal(readBook({ items: [{ n: 'x' }] }, 3), null);
+  assert.equal(readBook({ items: [{ n: 'x' }] }, [3]), null);
+});
+
+test('a check of the book that says nothing about one of the answers is refused: silence is not a right answer', () => {
+  const v = { items: [{ n: 1, ok: true, note: '' }], unreadable: [3] };
+  assert.equal(readBook(v, [1, 2]), null);
+  assert.ok(readBook(v, [1, 3]), 'an item that cannot be read was accounted for');
+  assert.ok(readBook(v, [1]));
 });
 
 test('a fix that changes nothing is dropped', () => {
   const c = readCorrection({ ok: true, corrected: 'I am here.', natural: '', fixes: [{ mine: 'I am', fix: 'I am', why: '', kind: 'error', tag: 'x' }], retry: '' });
   assert.equal(c.errors.length, 0);
   assert.equal(c.ok, true);
+});
+
+test('a text is only called correct when it comes back with the same words', () => {
+  const read = (corrected, text, fixes = []) => readCorrection({ ok: true, corrected, natural: '', fixes, retry: '' }, text);
+  assert.equal(read('She is late.', 'She is late').ok, true, 'a mark is not a word');
+  assert.equal(read('', 'She is late.').ok, true, 'nothing to correct');
+  assert.equal(read('She is late.', 'She late.').ok, false, 'Claude changed it and did not say why');
+  assert.equal(read('', 'She late.', [{ mine: 'She late.', fix: 'She is late.', why: 'Falta o verbo.', kind: 'error', tag: 'x' }]), null, 'a mistake without the corrected text is half an answer');
+});
+
+test('what is still to be corrected in a new version of the text', () => {
+  const left = (mine, fix, text) => stillOff([{ mine, fix }], text).length;
+  assert.equal(left('She late.', "She's late.", "Today she's late again."), 0);
+  assert.equal(left('She late.', "She's late.", 'Today she late again.'), 1);
+  assert.equal(left('the', '', 'I like the music.'), 1, 'a word that had to go');
+  assert.equal(left('the', '', 'I like music.'), 0);
+  assert.equal(left('on monday', 'on Monday', 'I work on monday.'), 1, 'only a capital letter changed');
+  assert.equal(left('on monday', 'on Monday', 'I work on Monday.'), 0);
+  assert.equal(left('No I don\u2019t', 'No, I don\u2019t', "No, I don't."), 0);
+  assert.equal(left('No I don\u2019t', 'No, I don\u2019t', "No I don't."), 1);
 });
 
 test('judging an unexpected answer sends the question, the known answers and the learner\'s one', () => {
@@ -58,7 +85,7 @@ test('book checking asks for hints and never for the answers', () => {
   assert.match(bookPrompt({ n: '2.3', from: 1, to: 4, answers: ['1. x'], tries: 0, key: false }), /book gives no answer key/i);
   assert.match(bookPrompt({ n: '2.3', from: 0, to: 0, answers: ['0. x'], tries: 0, key: false }), /one free answer/i);
   assert.match(bookPrompt({ n: '1.2', from: 1, to: 5, answers: ['1 are'], tries: 2 }), /explain/i);
-  assert.deepEqual(readBook({ items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] }, 5), { items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] });
+  assert.deepEqual(readBook({ items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] }, [1, 2]), { items: [{ n: 1, ok: true, note: '' }, { n: 2, ok: false, note: 'Olhe o sujeito.' }], unreadable: [] });
 });
 
 test('role play keeps the character, never writes the learner\'s lines and brings the surprise late', () => {
@@ -88,7 +115,7 @@ test('extra practice is only used when every question can really be checked', as
   const p = morePrompt({ unit, errors: [{ mine: 'I have 22 years', fix: "I'm 22" }], learner });
   assert.match(p, /I have 22 years/);
   const good = { instr: 'Diga em inglês', stem: 'Estou com fome.', answers: ["I'm hungry.", 'I am hungry'], hint: 'Fome usa be.', why: 'be + hungry.' };
-  const list = readMore({ items: [good, { instr: 'Corrija', stem: "I'm late.", answers: ['I am late.'] }, { stem: 'x' }, { instr: 'Corrija', stem: 'She have a car.', answers: [] }] });
+  const list = readMore({ items: [good, { instr: 'Corrija', stem: "I'm late.", answers: ['I am late.'] }, { instr: 'Corrija', stem: "I didnt see it.", answers: ["I didn't see it."] }, { stem: 'x' }, { instr: 'Corrija', stem: 'She have a car.', answers: [] }] }, w => w !== 'didnt');
   assert.equal(list.length, 1);
   assert.deepEqual(list[0], { k: 'full', lang: 'pt', ...good });
   assert.equal(readMore({ items: [] }), null);

@@ -28,7 +28,7 @@ function openUnit(app, id, study) {
       h('a', { class: 'btn', href: `#guia/gramatica/${id}`, on: { click: () => d.close() } }, icon('root'), 'Ver o porquê antes'),
       state.closed.includes(id) && h('span', { class: 'tag solid' }, icon('check'), 'Encerrada')),
     probeStatus(state, id) !== 'none' && h('p', { class: 'row' }, h('span', { class: 'muted' }, 'Na sondagem:'), probeTag(probeStatus(state, id))),
-    u.id !== now.unit && !now.fresh && h('p', { class: 'small muted' }, `Seu ponto de retomada passa para cá. O que você já fez em "${app.index.byId[now.unit].title}" continua guardado.`),
+    u.id !== now.unit && !now.fresh && h('p', { class: 'small muted' }, mixed(`Seu ponto de retomada passa para cá. O que você já fez em *${app.index.byId[now.unit].title}* continua guardado.`)),
     h('details', { class: 'more' }, h('summary', {}, icon('down'), 'Ir direto para uma etapa'), h('div', { class: 'rail' }, stepList(state, id, stepStatus, null, begin))));
   d.dataset.run = u.run;
 }

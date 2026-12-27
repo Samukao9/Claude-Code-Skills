@@ -44,5 +44,10 @@ export const tongueOf = (clue, lang) => (lang === 'pt' && !clue.includes(' / ') 
 export const tonguesIn = s => s.split(/\*([^*]+)\*/).map((p, i) => (i % 2 ? [p] : p)).filter(p => p !== '');
 /** The same text without the marks, for what is copied, compared or sent to Claude. */
 export const unmarked = s => s.replace(/\*([^*]+)\*/g, '$1');
+/** The sentences of a text. The period of "Mr." or of an initial does not end one. */
+export const sentences = text => text.split(/(?<=[.!?]["')]?)(?<!\b(?:Mr|Mrs|Ms|Dr|St|[A-Z])\.) (?=["'(]?[A-Z])/);
+/** The sentence that is at one place of a text, counted in letters. */
+export function sentenceAt(text, place) { let end = 0; return sentences(text).find(s => (end += s.length + 1) > place) ?? text; }
+
 /** With a capital at the beginning, whether the text begins with a mark or not. */
 export const capital = s => s.replace(/^\*?\p{Ll}/u, c => c.toUpperCase());

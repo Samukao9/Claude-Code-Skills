@@ -145,7 +145,7 @@ async function run() {
       await press(page, 'Conferir');
       await page.waitForTimeout(30);
       const marks = stage.getByRole('button', { name: 'Certo', exact: true });
-      if (await marks.count()) { for (let k = await marks.count() - 1; k >= 0; k--) await marks.nth(k).click(); await press(page, 'Concluir a conferência'); }
+      if (await marks.count()) { for (let k = await marks.count() - 1; k >= 0; k--) await marks.nth(k).click(); await press(page, 'Concluir a conferência'); assert.equal(await page.locator('.stage').getByRole('button', { name: 'Concluir a conferência' }).count(), 0, 'once is enough'); }
     } else if (['say', 'shadow', 'readaloud'].includes(a.kind)) await stage.getByRole('button', { name: /Saiu como eu queria|Sim, junto com o modelo|Li sem travar/ }).click();
   }
   const forward = page => page.locator('.stage .foot .btn.main:visible').click();
@@ -241,6 +241,7 @@ async function run() {
       assert.ok(JSON.stringify(state).includes('g001'));
       await page.go('progresso');
       assert.match(await page.locator('main').innerText(), /1 de \d+ unidades/);
+      assert.equal(await page.getByRole('columnheader', { name: 'Últimas respostas' }).count(), 2, 'only the last twenty of each step are kept, and the count says so');
     },
     async 'the last unit has no book and no next one: it says so, and it can still be closed'() {
       const page = await screen();
@@ -530,6 +531,53 @@ async function run() {
       assert.deepEqual(kept.map(e => [e.mine, e.why]), [['Oh no. I left my wallet in home.', 'Em casa é *at home*.']]);
       assert.equal(await judged.locator('.stage').getByRole('button', { name: 'Guardar meu erro para revisar' }).count(), 0, 'it is already there');
     },
+    async 'the test of the unit keeps the result of each gap to itself until the end'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g015', step: 'final', i: 0 } }) });
+      await page.go('aula');
+      await page.locator('.stage .gap').fill('sell');
+      await press(page, 'Responder');
+      await page.waitForSelector('text=Resposta registrada');
+      assert.equal(await page.locator('.stage .gap').getAttribute('class'), 'gap');
+    },
+    async 'the answer that goes to Aspen is the one on the screen, even when it changed after the last check'() {
+      const page = await screen({ storage: await here({ clock: 9, pos: { unit: 'g015', step: 'translation', i: 0 } }), claude: { reply: { text: JSON.stringify({ accept: true, why: '', better: '' }) } } });
+      await page.go('aula');
+      const field = page.locator('.stage textarea').first();
+      await field.fill('Oh no. My wallet stayed.');
+      await press(page, 'Conferir');
+      await field.fill('Darn. I went out without my wallet.');
+      await press(page, 'Minha resposta também vale');
+      await page.waitForSelector('text=Aceita: também está certa');
+      const [asked] = await page.evaluate(() => window.__asked);
+      assert.match(JSON.stringify(asked), /I went out without my wallet/);
+      assert.doesNotMatch(JSON.stringify(asked), /My wallet stayed/);
+
+      const right = await screen({ storage: await here({ clock: 9, pos: { unit: 'g015', step: 'translation', i: 0 } }), claude: { reply: { text: '{}' } } });
+      await right.go('aula');
+      await right.locator('.stage textarea').first().fill('Oh no. My wallet stayed.');
+      await press(right, 'Conferir');
+      await right.locator('.stage textarea').first().fill('Oh no. I left my wallet at home.');
+      await press(right, 'Minha resposta também vale');
+      await right.waitForSelector('.stage .fb.right');
+      assert.equal(await right.evaluate(() => window.__asked), undefined, 'the app knows this one');
+    },
+    async 'a dialog closes with a tap outside of it, and not with a tap on its edge or a selection that ends outside'() {
+      const page = await screen();
+      await page.go('mapa');
+      await page.getByRole('button', { name: 'Cole seu último registro' }).click();
+      const d = page.locator('dialog[open]'), box = await d.boundingBox(), text = d.locator('textarea');
+      await text.fill('REGISTRO DA ASPEN');
+      await page.mouse.click(box.x + 6, box.y + 60);
+      assert.equal(await d.count(), 1, 'the edge is part of the dialog');
+      const t = await text.boundingBox();
+      await page.mouse.move(t.x + 40, t.y + 15);
+      await page.mouse.down();
+      await page.mouse.move(box.x - 40, t.y + 15, { steps: 5 });
+      await page.mouse.up();
+      assert.equal(await d.count(), 1, 'what was being selected is still there');
+      await page.mouse.click(box.x - 40, box.y + 60);
+      assert.equal(await d.count(), 0);
+    },
     async 'an answer the test of the unit refused can be defended, and its mark is given back'() {
       const mine = { 'g015:final:q1': "I've misplaced my passport. I can't travel.", 'g015:final:q2': 'She bought this car last year.' };
       const at = await here({ clock: 9, pos: { unit: 'g015', step: 'final', i: 5 }, mine, units: { g015: { steps: { final: { done: ['g015:final:q0', 'g015:final:q1', 'g015:final:q2', 'g015:final:q3', 'g015:final:open'], ev: '10111' } } } } });
@@ -546,6 +594,25 @@ async function run() {
         await page.waitForSelector('.stage .errs > li');
         assert.equal(await page.locator('.stage').getByText(title).count(), ev.includes('0') ? 0 : 1, 'the page remembers it');
       }
+    },
+    async 'what the learner tells about themselves goes to the other devices, and what was kept before still counts'() {
+      const about = page => page.getByLabel('Sobre você'), kept = text => ({ 'teresa:profile': JSON.stringify({ name: 'Bia', level: 'A2', about: text }) });
+      const phone = await screen({ claude: {}, storage: kept('Cozinho em um navio.') });
+      await phone.go('ajustes');
+      assert.equal(await about(phone).inputValue(), 'Cozinho em um navio.');
+      await about(phone).fill('Agora cozinho em um hotel.');
+      await phone.getByRole('button', { name: 'Salvar', exact: true }).click();
+      await phone.waitForFunction(() => /cozinho em um hotel/.test(window.__docs.main?.json));
+      const docs = await phone.evaluate(() => window.__docs);
+      const laptop = await screen({ claude: { docs }, storage: kept('Cozinho em um navio.') });
+      await laptop.go('ajustes');
+      await laptop.waitForFunction(() => /hotel/.test([...document.querySelectorAll('main textarea')].map(x => x.value).join()));
+      await laptop.go('progresso');
+      assert.match(await laptop.locator('.pass').innerText(), /Bia/);
+      const older = await screen({ claude: { docs: { profile: { name: 'Rui', level: 'B1', about: 'Dirijo um ônibus.' } } } });
+      await older.go('ajustes');
+      await older.waitForFunction(() => /ônibus/.test([...document.querySelectorAll('main textarea')].map(x => x.value).join()));
+      await older.waitForFunction(() => /ônibus/.test(window.__docs.main?.json), null, { timeout: 4000 });
     },
     async 'a verdict that arrives after the learner gave up on the answer changes nothing'() {
       const page = await screen({ claude: { reply: { wait: true, deaf: true, text: JSON.stringify({ accept: true, why: 'Também serve.', better: '' }) } } });
@@ -641,6 +708,77 @@ async function run() {
       await toStep(page, 'Writing');
       await page.locator('.stage textarea').first().fill("I'm new here.");
     },
+    async 'a note in English, the word that was heard and what is copied from a book come without a foreign mark'() {
+      const first = await screen();
+      await first.go('mapa');
+      /** A page that stopped at one activity, with everything before it done. */
+      const at = async (id, step, wanted) => {
+        const acts = await first.evaluate(async ([id, step]) => {
+          const [{ buildStep }, data] = await Promise.all(['core/steps', 'data'].map(m => import(`/js/${m}.js`)));
+          return buildStep(await data.loadUnit(id), step, { sounds: await data.loadSounds(), books: await data.loadBooks(), units: {}, review: [], errors: [], mine: {} }).map(({ id, kind, pair, answer }) => ({ id, kind, pair, right: pair?.[answer] }));
+        }, [id, step]), i = acts.findIndex(a => a.id === wanted || a.kind === wanted);
+        return { ...acts[i], page: await screen({ storage: await here({ clock: 9, pos: { unit: id, step, i }, units: { [id]: { steps: { [step]: { done: acts.slice(0, i).map(a => a.id), ev: '' } } } } }) }) };
+      };
+      const { page: note } = await at('b067', 'grammar', 'b067:grammar:usuk');
+      await note.go('aula');
+      assert.equal(await note.locator('.stage .idea p.en[lang=en]', { hasText: 'in a café everybody counts cups' }).count(), 1, 'an accent does not make it Portuguese');
+
+      const { page: heard, pair, right } = await at('g001', 'pron', 'pair');
+      await heard.go('aula');
+      await heard.locator('.stage .option').nth(pair.indexOf(right) ? 0 : 1).click();
+      assert.equal(await heard.locator('.stage .verdict [lang=en]').textContent(), right);
+
+      const { page: book } = await at('k002', 'book', 'k002:book:azar:2.3:0');
+      await book.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+      await book.go('aula');
+      await press(book, 'Estou com o livro em papel');
+      await book.locator('.stage textarea').first().fill('He is reading now.');
+      await press(book, 'Conferir');
+      await press(book, 'Copiar o pedido de correção');
+      await book.waitForSelector('#toast:has-text("Copiado")');
+      assert.match(await book.evaluate(() => navigator.clipboard.readText()), /\n\nHe is reading now\.$/, 'a free answer has no number');
+    },
+    async 'one of a thing is counted in the singular, and the title of a unit in a Portuguese sentence is in English'() {
+      const firm = { s: 4, at: 1, n: 4, x: 0 }, storage = await here({ clock: 9, pos: { unit: 'g002', step: 'grammar', i: 0 }, mem: { 'list:ing-ou-to:admit doing': firm, 'verb:go': firm, 'g001:w:angry': { ...firm, s: 1 } } }), page = await screen({ storage }), main = page.locator('main');
+      await page.go('guia/listas');
+      await main.locator('a[href="#guia/listas/ing-ou-to"]', { hasText: /, 1 firme$/ }).waitFor();
+      await page.go('guia/listas/ing-ou-to');
+      await main.getByText(/itens em 9 grupos, 1 já firme\.$/).waitFor();
+      await page.go('guia/verbos');
+      await main.getByText(/famílias, 1 já firme\.$/).waitFor();
+      await page.go('caderno');
+      await main.getByText('1 de 1 palavra.', { exact: true }).waitFor();
+      await page.go('mapa');
+      await page.locator('.groves summary').first().click();
+      await page.locator('.groves .units a').first().click();
+      const title = await page.evaluate(async () => (await (await import('/js/data.js')).loadIndex()).byId.g002.title);
+      assert.equal(await page.locator('.dialog p.muted [lang=en]').textContent(), title);
+    },
+    async 'in a scene, the name of who speaks is in the language it belongs to'() {
+      const page = await screen({ claude: { reply: { wait: true } } }), stage = page.locator('.stage');
+      await page.go('aula');
+      await toStep(page, 'Speaking');
+      await press(page, 'Começar a cena');
+      assert.equal(await stage.locator('[role=status]', { hasText: 'está respondendo' }).locator('[lang=en]').count(), 1);
+      await page.evaluate(() => window.__let());
+      await stage.locator('textarea').first().fill("I'm new here.");
+      await press(page, 'Responder');
+      assert.equal(await stage.locator('.bubble.me .who').getAttribute('lang'), 'pt-BR');
+    },
+    async 'the recognition of speech has its own way to write, and only what it heard as something else is named'() {
+      const page = await screen();
+      await page.addInitScript(() => { window.SpeechRecognition = window.webkitSpeechRecognition = class { start() { setTimeout(() => { const r = [{ transcript: window.__says }]; r.isFinal = true; this.onresult({ results: [r] }); this.onend(); }, 5); } stop() {} }; });
+      await page.go('aula');
+      await toStep(page, 'Shadowing');
+      const stage = page.locator('.stage'), said = (await stage.locator('.chunks').innerText()).replace(/[‿\n]+/g, ' ').replace(/\s+/g, ' ').trim();
+      const talk = async text => { await page.evaluate(t => { window.__says = t; }, text); await press(page, 'Falar e ver o que ele entendeu'); await stage.getByText('Ele ouviu: ').waitFor(); return stage.locator('.fb').last().innerText(); };
+      const plain = said.toLowerCase().replace(/[.,!?]/g, '').replace(/\bi'm\b/, 'i am').replace(/\bit's\b/, 'it is');
+      assert.match(await talk(plain), /entendeu tudo/);
+      const words = plain.split(' '), last = words.pop();
+      const other = await talk([...words, 'banana'].join(' '));
+      assert.match(other, /entendeu outra coisa/);
+      assert.match(other, new RegExp(`Capriche em: ${last}`, 'i'));
+    },
     async 'a voice stopped in the middle of a scene stays quiet until the learner asks for it, and the browser does not talk over that'() {
       const page = await screen({ claude: { voice: { said: [] } } });
       await page.go('aula');
@@ -676,6 +814,30 @@ async function run() {
       await page.keyboard.press('Escape');
       assert.deepEqual(await page.evaluate(() => window.__left), [false, false, true]);
     },
+    async 'a touched word keeps the sentence it was in, and its card is all on the screen'() {
+      const page = await screen({ width: 390, height: 749, touch: true, storage: await here({ clock: 9, pos: { unit: 'g001', step: 'reading', i: 0 } }) });
+      await page.go('aula');
+      /** Touches the nth place where the word is, with that place at a height of the window from 0 to 1. */
+      const touch = async (word, n, height) => {
+        const at = await page.evaluate(([word, n, height]) => {
+          const walk = document.createTreeWalker(document.querySelector('.stage .text'), NodeFilter.SHOW_TEXT), all = [];
+          for (let t = walk.nextNode(); t; t = walk.nextNode()) for (const m of t.data.matchAll(new RegExp(`\\b${word}\\b`, 'g'))) { const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + word.length); all.push(r); }
+          scrollBy(0, all[n].getBoundingClientRect().top - innerHeight * height);
+          const b = all[n].getBoundingClientRect();
+          return [b.x + b.width / 2, b.y + b.height / 2];
+        }, [word, n, height]);
+        await page.mouse.click(...at);
+        await page.locator('.lookup').waitFor();
+      };
+      const kept = async word => { await page.locator('.lookup').getByRole('button', { name: 'Guardar' }).click(); return (await saved(page)).main.mine[`w:${word}`].ex; };
+      await touch('he', 0, 0.3);
+      assert.equal(await kept('he'), "It's his first winter, and he isn't ready for minus ten.", 'and not the first one with these letters');
+      await touch('seven', 0, 0.3);
+      assert.equal(await kept('seven'), "It's seven in the morning, and the rental shop is already loud.", 'without the title');
+      await touch('penguin', 0, 0.8);
+      const card = await page.locator('.lookup').boundingBox(), foot = await page.evaluate(() => Math.min(...[...document.querySelectorAll('nav, .cmd')].map(n => n.getBoundingClientRect()).filter(r => r.height && r.top > innerHeight / 2).map(r => r.top)));
+      assert.ok(card.y >= 0 && card.y + card.height <= foot, `from ${card.y} to ${card.y + card.height}, and the bar begins at ${foot}`);
+    },
     async 'a word with two readings shows the one of its class, and the voice says it in company'() {
       const page = await screen({ claude: { voice: { said: [] } } });
       await page.go('guia');
@@ -708,6 +870,22 @@ async function run() {
       const page = await screen({ claude: { docs: { main: { json: '{"errors":5,"pos":7}' } } } });
       await page.go('aula');
       assert.equal(await unitNow(page), 'g001');
+    },
+    async 'when the course does not load, the first page says so, and trying again draws the page once'() {
+      const page = await screen();
+      await page.route('**/data/index.json', r => r.abort());
+      await page.goto(`${URL}#guia`);
+      await page.waitForSelector('text=A montanha não carregou');
+      for (let turn = 0; turn < 2; turn++) {
+        await page.getByRole('button', { name: 'Tentar de novo' }).click();
+        await page.waitForSelector('text=A montanha não carregou');
+      }
+      await page.unroute('**/data/index.json');
+      await page.getByRole('button', { name: 'Tentar de novo' }).click();
+      await page.waitForSelector('main .page h1:not(:text("A montanha não carregou"))');
+      assert.deepEqual(await page.evaluate(() => [document.querySelectorAll('#brand svg').length, document.querySelectorAll('body > svg').length, document.querySelectorAll('#tools .btn').length]), [1, 1, 3]);
+      await page.keyboard.press('?');
+      assert.equal(await page.locator('dialog[open]').count(), 1);
     },
     async 'when a unit does not load, the lesson says so and tries again'() {
       const page = await screen();
@@ -1169,7 +1347,7 @@ async function run() {
       await page.go('guia/auxiliares/do');
       await page.waitForSelector('.branches');
       await page.getByRole('button', { name: 'Treinar esta palavra' }).click();
-      await page.waitForSelector('.detour >> text=do');
+      assert.equal(await page.locator('.detour strong [lang=en]').textContent(), 'do', 'the word is in the letter of English');
       const drill = await page.evaluate(async () => { const [{ helperDrill }, d] = await Promise.all([import('/js/core/drills.js'), import('/js/data.js')]); return helperDrill((await d.loadHelpers()).words.filter(w => w.key === 'do'), {}, 0)[0]; });
       assert.match(drill.mem, /^aux:do:/);
       await page.locator('.detour').getByRole('button', { name: 'Voltar para a aula' }).click();
@@ -1467,6 +1645,20 @@ async function run() {
       await page.go('caderno');
       const mine = page.locator('main .part', { has: page.getByRole('heading', { name: 'Seus textos' }) });
       assert.match(await mine.innerText(), /Prática livre, um texto seu[\s\S]*Hi Ana/);
+    },
+    async 'a text that comes back changed is not called correct, even when nobody says why'() {
+      const reply = corrected => JSON.stringify({ ok: true, praise: '', corrected, natural: '', fixes: [], retry: '' });
+      const page = await screen({ claude: { reply: { text: reply('She is late.') } } }), fb = page.locator('.stage .fb').first();
+      await page.go('guia/livre');
+      await page.getByRole('button', { name: 'Trazer um texto' }).click();
+      await page.locator('.stage textarea').fill('She late.');
+      await press(page, 'Corrigir');
+      await page.waitForSelector('text=Veja o que mudou');
+      assert.match(await fb.innerText(), /Correção\s+She is late\./);
+      await page.evaluate(text => { window.__reply.text = text; }, reply('She is late.'));
+      await page.locator('.stage textarea').first().fill('She is late');
+      await press(page, 'Corrigir de novo');
+      await page.waitForSelector('text=Está correto');
     },
     async 'an idea in Portuguese is tried in English first, and only then it is shown how to say it'() {
       const page = await screen({ claude: { reply: { text: FIXED } } }), idea = page.getByLabel('O que você quer dizer, em português');
@@ -1899,6 +2091,26 @@ async function run() {
     await toStep(page, 'PDF Exercises');
     await page.locator('input[type=file]').setInputFiles(await pdfOf(299));
     await drawn(page);
+  };
+  if (PDFJS) cases['an exercise of the book is only called right when every answer was read and judged'] = async () => {
+    const reply = (items, unreadable = []) => JSON.stringify({ items: items.map(n => ({ n, ok: true, note: '' })), unreadable });
+    const page = await screen({ claude: { reply: { images: 5, text: reply([2]) } } }), stage = page.locator('.stage'), field = n => stage.getByRole('textbox', { name: `Resposta do item ${n}`, exact: true });
+    const check = async (text, name = 'Conferir') => { await page.evaluate(t => { window.__reply.text = t; }, text); await press(page, name); };
+    await page.go('aula');
+    await toStep(page, 'PDF Exercises');
+    await stage.locator('input[type=file]').setInputFiles(await pdfOf(299));
+    await drawn(page);
+    await field(2).fill('she is');
+    await field(3).fill('they are');
+    await check(reply([2]));
+    await stage.getByText('A resposta do Claude veio incompleta').waitFor();
+    assert.equal(await stage.getByText('Bloco certo').count(), 0);
+    await check(reply([], [2, 3]));
+    await stage.getByText('Não deu para ler estes itens no PDF').waitFor();
+    assert.equal(await stage.getByText('Bloco certo').count(), 0);
+    await check(reply([2], [3]));
+    await stage.getByText('O que deu para ler está certo').waitFor();
+    assert.match(await stage.locator('.items').innerText(), /Ilegível no PDF: ficou nas pendências/);
   };
   if (PDFJS) cases['a book kept on this device says that it is opening, and one that did not open can be tried again'] = async () => {
     const page = await screen({ width: 390, height: 749, touch: true }), row = page.locator('.books li', { hasText: '299 páginas' }), stage = page.locator('.stage');

@@ -30,8 +30,8 @@ const TOLD = {
 const $ = id => document.getElementById(id);
 const box = (() => { try { return window.localStorage; } catch { return null; } })();
 const store = createStore({ storage: box, bring: read => catchUp(read) });
-const app = { store, index: null, sounds: {}, books: {}, learner: {} };
-let remote = null, linked = null, at = '';
+const app = { store, index: null, sounds: {}, books: {}, get learner() { return store.get().learner ?? {}; } };
+let at = '';
 
 /** An address cut in the middle of a letter stays as it came. */
 const decoded = x => { try { return decodeURIComponent(x); } catch { return x; } };
@@ -60,13 +60,7 @@ async function practice(name, make, { report } = {}) {
   await practise(name, make, { back, report });
 }
 const setPrefs = change => { store.update(x => ({ ...x, prefs: { ...x.prefs, ...change } })); applyLook(store.get().prefs); };
-const actions = { study, paste, setPrefs, redraw: () => draw(), practise: practice, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile };
-
-function saveProfile(p) {
-  app.learner = p;
-  try { box?.setItem('teresa:profile', JSON.stringify(p)); } catch { /* kept for this visit */ }
-  remote?.saveProfile(p).catch(() => toast('Não consegui sincronizar agora. Ficou salvo neste aparelho.'));
-}
+const actions = { study, paste, setPrefs, redraw: () => draw(), practise: practice, next: nowDoing, redo: async p => { goTo('aula'); await lessonReady; await redoPending(p); }, saveProfile: p => store.update(x => ({ ...x, learner: { ...p, at: Date.now() } })) };
 
 async function onCommand(name) {
   if (name === 'LISTA') {
@@ -154,21 +148,34 @@ async function catchUp(bring) {
   if (inLesson) toast('A aula abriu onde você parou no outro aparelho.');
 }
 
+/** The first versions of the app kept what the learner told about themselves in a place of its own. */
+const inherit = p => { if (p && !store.get().learner) store.update(x => ({ ...x, learner: p }), { quiet: true }); };
+
 async function connect() {
-  remote = await remoteStore().catch(() => null);
+  const remote = await remoteStore().catch(() => null);
   if (!remote) return;
   await catchUp(() => store.connect(remote));
-  const saved = await remote.profile().catch(() => null);
-  if (saved && !app.learner.about && !app.learner.name) { app.learner = saved; try { box?.setItem('teresa:profile', JSON.stringify(saved)); } catch { /* fine */ } }
+  if (!store.get().learner) inherit(await remote.profile().catch(() => null));
   if (at === 'ajustes' && !typing()) draw();
 }
 
 /** How long a device with nothing kept waits for the database before it starts a first lesson, in ms. */
 const PATIENCE = 3000;
 
+/** What every page needs. When it does not arrive, the page says so, and the learner decides when to try again. */
+async function load() {
+  const say = (...what) => $('main').replaceChildren(h('div', { class: 'page' }, what));
+  for (;;) {
+    try { [app.index, app.sounds, app.books] = await Promise.all([loadIndex(), loadSounds(), loadBooks(), loadPron()]); return; } catch { /* said below */ }
+    await new Promise(again => say(h('h1', {}, 'A montanha não carregou'), h('p', {}, 'Verifique a conexão e tente de novo. Seu progresso está guardado.'), button('Tentar de novo', { icon: 'again', kind: 'main', on: again })));
+    say(h('p', {}, 'Preparando a montanha.'));
+    $('main').focus({ preventScroll: true });
+  }
+}
+
 async function start(data) {
   if (data?.state) store.update(x => mergeStates(x, data.state), { quiet: true });
-  try { app.learner = JSON.parse(box?.getItem('teresa:profile') ?? '{}') ?? {}; } catch { app.learner = {}; }
+  try { inherit(JSON.parse(box?.getItem('teresa:profile') ?? 'null')); } catch { /* nothing kept there */ }
   let worn = '';
   /** The voice and the look follow what the learner chose, here or on another device. */
   const tune = x => {
@@ -179,14 +186,8 @@ async function start(data) {
   tune(store.get());
   drawFrame();
   listenKeys();
-  const isNew = !store.get().pos;
-  linked ??= connect();
-  try {
-    [app.index, app.sounds, app.books] = await Promise.all([loadIndex(), loadSounds(), loadBooks(), loadPron()]);
-  } catch {
-    $('main').replaceChildren(h('div', { class: 'page' }, h('h1', {}, 'A montanha não carregou'), h('p', {}, 'Verifique a conexão e tente de novo. Seu progresso está guardado.'), button('Tentar de novo', { icon: 'again', kind: 'main', on: () => start(data) })));
-    return;
-  }
+  const isNew = !store.get().pos, linked = connect();
+  await load();
   if (isNew && onClaude()) await Promise.race([linked.catch(() => {}), new Promise(ok => setTimeout(ok, PATIENCE))]);
   asksFrom(() => (route().r === 'aula' && lessonNow()) || { unit: app.index.byId[place(store.get(), app.index.units).unit], step: 'Grammar', activity: `Looking something up in the course, on the page "${document.querySelector('main h1')?.textContent}". The question may be about any other subject.`, open: false, learner: app.learner });
   draw();

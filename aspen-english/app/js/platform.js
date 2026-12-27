@@ -21,8 +21,8 @@ export async function remoteStore() {
       return { fresh: !snap.metadata?.fromCache, parts: Object.fromEntries(docs.map(d => [d.id, d.data().json])) };
     },
     save: (name, json) => db.doc(`${home}/${name}`).set({ json }),
+    /** What the learner told about themselves, where the first versions of the app kept it. */
     async profile() { const d = await db.doc(`${home}/profile`).get(); return d.exists ? { ...d.data() } : null; },
-    saveProfile: p => db.doc(`${home}/profile`).set({ ...p }),
   };
 }
 

@@ -1,5 +1,6 @@
 // Speaking, listening and recording. Claude's voice first, then the browser's.
 import { use } from './platform.js';
+import { sentences } from './core/markup.js';
 
 const CLAUDE_VOICES = ['airy', 'rounded', 'glassy', 'buttery'];
 // Most frequent first: when two of them want the same voice, the first one here keeps it. Chosen so that people who share scenes rarely clash.
@@ -56,7 +57,7 @@ const BREATH = 200;
 /** A long text in pieces that end where a sentence ends. Chrome's online voices go silent after some seconds of one piece. */
 export function breaths(text) {
   const out = [];
-  for (const s of text.split(/(?<=[.!?]["')]?)(?<!\b(?:Mr|Mrs|Ms|Dr|St|[A-Z])\.) (?=["'(]?[A-Z])/)) {
+  for (const s of sentences(text)) {
     if (out.length && out.at(-1).length + s.length < BREATH) out.push(`${out.pop()} ${s}`); else out.push(s);
   }
   return out;

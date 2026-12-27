@@ -3,8 +3,8 @@ import { checkAnswer, maskHint } from './check.js';
 
 /** A sentence that the learner writes. No list has all the right ways to say it, so the app never closes it: the learner asks for the answer. What was dictated and the spelling of a word have only one. */
 export const ownWords = q => q.k === 'full' && !!q.stem && !q.spell;
-/** Whether the learner puts it into words of their own: the sentence in Portuguese, or `true` for a question about a text. An exercise about a form ("Passe para a negativa") keeps its words, and the sentence to correct is never its own correction. */
-export const fromOf = q => ownWords(q) && (q.lang === 'pt' ? q.stem : !q.instr && checkAnswer(q.stem, q.answers, { from: true }).verdict !== 'right');
+/** Whether the learner puts it into words of their own: the sentence in Portuguese, or `true` for a question about a text. An exercise about a form ("Passe para a negativa") keeps its words, and the sentence to correct is never its own correction. `q.from` is there when the Portuguese on the screen is the learner's own. */
+export const fromOf = q => ownWords(q) && (q.lang === 'pt' ? q.from ?? q.stem : !q.instr && checkAnswer(q.stem, q.answers, { from: true }).verdict !== 'right');
 const accepted = q => (q.k === 'pick' ? [q.options[0]] : q.k === 'gap' ? null : q.answers);
 const gapsOf = q => q.stem.filter(Array.isArray);
 /** What a gap is read with: the words right after it and after its clue, or nothing when a comma or the end of the sentence closes it. */
@@ -57,10 +57,12 @@ function judge(a, answer) {
   const typos = results.flatMap(r => r.typos ?? []);
   const caps = [...new Set(results.flatMap(r => r.caps ?? []))];
   const left = results.filter(r => r.verdict === 'empty').length;
+  /** How each gap went. A test does not tell it before the end. */
+  const gaps = a.mode !== 'test' && { gaps: results.map(r => (good(r) ? 'right' : r.verdict)) };
   if (left) return { last: { verdict: 'empty', left, diff: [] } };
-  if (results.every(r => good(r) || r.verdict === 'aside') && !results.every(good)) return { last: { verdict: 'aside', diff: [] }, ...(a.mode !== 'test' && { gaps: results.map(r => (good(r) ? 'right' : 'aside')) }) };
+  if (results.every(r => good(r) || r.verdict === 'aside') && !results.every(good)) return { last: { verdict: 'aside', diff: [] }, ...gaps };
   const verdict = all('right') ? 'right' : results.every(good) ? 'typo' : 'wrong';
-  return { gaps: results.map(r => (good(r) ? 'right' : r.verdict)), last: { verdict, diff: [], ...(typos.length && { typos }), ...(caps.length && verdict !== 'wrong' && { caps }) } };
+  return { ...gaps, last: { verdict, diff: [], ...(typos.length && { typos }), ...(caps.length && verdict !== 'wrong' && { caps }) } };
 }
 
 /** @param {string|string[]} answer an array when the question has gaps */

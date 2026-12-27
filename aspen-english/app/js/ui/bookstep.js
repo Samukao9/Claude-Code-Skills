@@ -132,7 +132,7 @@ export function book(a, env) {
       return { n, field, note, el: h('div', { class: 'item' }, h('label', { class: n ? null : 'free' }, h('span', {}, nameOf(n)), field), note) };
     });
     const tools = h('div', { class: 'row' }, button('Conferir', { kind: 'main', on: check }));
-    const answers = () => rows.filter(r => r.field.value.trim()).map(r => `${r.n}. ${r.field.value.trim()}`);
+    const filled = () => rows.filter(r => r.field.value.trim()), answers = () => filled().map(r => `${r.n}. ${r.field.value.trim()}`);
     const end = code => { if (!closed) { closed = true; env.finish(code); } };
 
     async function check() {
@@ -142,34 +142,41 @@ export function book(a, env) {
     }
     async function compare() {
       if (!answers().length) { out.replaceChildren(verdict('', 'Responda pelo menos um item. Os que ficarem em branco não contam.')); return; }
-      if (open && aiReady() && await imageLimit()) { await withAi(); return; }
+      if (open && aiReady() && await imageLimit()) await withAi(); else byHand();
+    }
+    /** Without Claude: with the key of the book, which shows the whole exercise and so comes after its last block, or without one. */
+    function byHand() {
       if (!hasKey) { bySelf(); return; }
       if (!last) { out.replaceChildren(verdict('', 'Respostas guardadas', h('p', {}, `O gabarito mostra o exercício ${ctx.n} inteiro, então a conferência vem no último bloco, com todas as suas respostas.`))); closed || env.enable('Ir para o próximo bloco'); return; }
       byKey();
     }
 
+    const handy = () => h('div', { class: 'row' }, button(!hasKey ? 'Conferir por conta própria' : last ? 'Conferir pelo gabarito' : 'Conferir no último bloco', { on: byHand }));
+
     async function withAi() {
-      const stopper = env.stopper();
+      const stopper = env.stopper(), written = filled().map(r => r.n);
       out.replaceChildren(waiting(hasKey ? 'A Aspen está conferindo com o gabarito' : 'A Aspen está lendo suas respostas', () => stopper.abort()));
       try {
         const max = await imageLimit(), key = hasKey && max > 1, asked = imagesOf(ctx.pieces, Math.max(1, max - (key ? 1 : 0)));
         const images = await Promise.all([...asked.map(p => toImage(ctx.book, p)), ...(key ? [toImage(ctx.book, ctx.key, 900)] : [])]);
-        const r = await askFor(readBook, bookPrompt({ n: ctx.no, from: ctx.from, to: ctx.to, answers: answers(), tries, key, shots: asked.length }), { images, signal: stopper.signal });
-        tries++;
-        let wrong = 0;
+        const r = await askFor(v => readBook(v, written), bookPrompt({ n: ctx.no, from: ctx.from, to: ctx.to, answers: answers(), tries, key, shots: asked.length }), { images, signal: stopper.signal });
+        let wrong = 0, blind = 0;
         for (const row of rows) {
-          const i = r.items.find(x => x.n === row.n), unread = r.unreadable.includes(row.n), used = row.field.value.trim();
-          row.el.classList.toggle('right', !!(used && i?.ok));
-          row.el.classList.toggle('wrong', !!(used && i && !i.ok));
-          if (used && i && !i.ok) wrong++;
-          row.note.replaceChildren(...[used && unread ? 'Ilegível no PDF: ficou nas pendências.' : used && i ? mixed(i.note) : []].flat());
+          const used = written.includes(row.n), unread = r.unreadable.includes(row.n), i = used && !unread && r.items.find(x => x.n === row.n);
+          row.el.classList.toggle('right', !!i?.ok);
+          row.el.classList.toggle('wrong', !!i && !i.ok);
+          if (i && !i.ok) wrong++;
+          if (used && unread) blind++;
+          row.note.replaceChildren(...[used && unread ? 'Ilegível no PDF: ficou nas pendências.' : i ? mixed(i.note) : []].flat());
           row.note.hidden = !row.note.textContent;
           if (unread) env.pending(`Exercício ${ctx.n}, item ${row.n} ilegível`);
         }
-        if (!wrong) { out.replaceChildren(verdict('right', 'Bloco certo')); tools.replaceChildren(); end(tries === 1 ? '1' : '2'); return; }
+        if (blind === written.length) { out.replaceChildren(verdict('', 'Não deu para ler estes itens no PDF', handy())); return; }
+        tries++;
+        if (!wrong) { out.replaceChildren(verdict('right', blind ? 'O que deu para ler está certo' : 'Bloco certo')); tools.replaceChildren(); end(tries === 1 ? '1' : '2'); return; }
         out.replaceChildren(verdict('near', wrong === 1 ? 'Um item para rever' : `${wrong} itens para rever`, h('p', {}, tries < 2 ? 'A pista está embaixo de cada um. Ajuste e confira de novo.' : 'A explicação está embaixo de cada um.')));
         if (tries >= 2) { if (hasKey) out.append(keySheet()); end('0'); } else tools.replaceChildren(...[button('Conferir de novo', { kind: 'main', on: check }), hasKey && button('Ver o gabarito', { on: () => { out.replaceChildren(keySheet()); end('0'); } })].filter(Boolean));
-      } catch (e) { out.replaceChildren(verdict('', explainAi(e), h('div', { class: 'row' }, !hasKey ? button('Conferir por conta própria', { on: bySelf }) : last && button('Conferir pelo gabarito', { on: byKey })))); }
+      } catch (e) { out.replaceChildren(verdict('', explainAi(e), handy())); }
     }
 
     const keySheet = () => (open ? sheet(ctx.book, ctx.key, `Gabarito do exercício ${ctx.n}`) : h('p', {}, `Gabarito no fim do livro: ${ctx.at}.`));
@@ -180,7 +187,7 @@ export function book(a, env) {
       out.replaceChildren(verdict('', 'O livro não traz gabarito deste exercício',
         h('p', {}, 'A resposta é aberta. Releia cada frase com a explicação do livro ao lado, procurando uma coisa de cada vez: verbo, concordância, ordem das palavras.'),
         h('div', { class: 'row' }, button('Está como eu queria', { kind: 'main', on: () => close('s') }), button('Preciso voltar nisto', { on: () => close('n') }),
-          copyForClaude(() => `Corrija minhas respostas do exercício ${ctx.no} da página ${printed(b, page)} do livro ${b.name}. Para cada erro, mostre minha frase, a correção, uma versão natural em inglês americano e uma explicação breve.\n\n${answers().join('\n')}`, 'Copiar o pedido de correção'))));
+          copyForClaude(() => `Corrija minhas respostas do exercício ${ctx.no} da página ${printed(b, page)} do livro ${b.name}. Para cada erro, mostre minha frase, a correção, uma versão natural em inglês americano e uma explicação breve.\n\n${(ctx.to ? answers() : filled().map(r => r.field.value.trim())).join('\n')}`, 'Copiar o pedido de correção'))));
     }
 
     /** The key on screen and the learner marking each item of the whole exercise. */
@@ -193,6 +200,7 @@ export function book(a, env) {
       const done = button('Concluir a conferência', { kind: 'main', disabled: true, on: () => {
         const wrong = all.filter(i => !i.ok);
         out.append(verdict(wrong.length ? 'near' : 'right', wrong.length ? `${wrong.length} de ${all.length} para rever` : 'Exercício inteiro certo', wrong.length > 0 && h('p', {}, 'Escreva a frase certa de cada item errado antes de seguir. Para mais prática deste ponto, escreva APROFUNDAR no campo de baixo.')));
+        done.parentNode.remove();
         end(!wrong.length ? 's' : wrong.length / all.length > 0.3 ? 'n' : '2');
       } });
       tools.replaceChildren();

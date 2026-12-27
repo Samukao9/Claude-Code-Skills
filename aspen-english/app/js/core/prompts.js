@@ -1,5 +1,5 @@
 // What Aspen asks Claude, and how the reply is checked before it reaches the screen.
-import { checkAnswer } from './check.js';
+import { checkAnswer, tokens, straight } from './check.js';
 import { plain, apart } from './rich.js';
 import { unmarked } from './markup.js';
 
@@ -49,14 +49,29 @@ export function readJson(text) {
   try { return JSON.parse(text.slice(from, to + 1)); } catch { return null; }
 }
 
-/** @returns {{ok: boolean, praise: string, corrected: string, natural: string, errors: object[], style: object[], retry: string} | null} */
-export function readCorrection(v) {
+const flat = s => tokens(s).map(w => w.toLowerCase());
+const has = (text, part) => { const a = flat(text), b = flat(part); return b.length > 0 && a.some((_, i) => b.every((w, k) => a[i + k] === w)); };
+const sameWords = (a, b) => String(flat(a)) === String(flat(b));
+
+/** The corrections that a new version of the text does not have yet. */
+export const stillOff = (errors, text) => errors.filter(({ mine, fix }) => {
+  if (!flat(fix).length) return has(text, mine);
+  // Only a capital letter or a mark changed: the words alone do not tell.
+  return sameWords(mine, fix) ? !straight(text).includes(straight(fix)) : !has(text, fix);
+});
+
+/**
+ * @param {string} [text] what the learner wrote. It is only correct when it comes back with the same words, whatever the reply says.
+ * @returns {{ok: boolean, praise: string, corrected: string, natural: string, errors: object[], style: object[], retry: string} | null}
+ */
+export function readCorrection(v, text) {
   if (!v || typeof v !== 'object' || !str(v.corrected) || !Array.isArray(v.fixes)) return null;
   const fixes = v.fixes.filter(f => f && str(f.mine) && str(f.fix) && f.mine.trim() !== f.fix.trim())
     .map(f => ({ mine: plain(f.mine.trim()), fix: plain(f.fix.trim()), why: str(f.why) ? apart(f.why) : '', tag: str(f.tag) && f.tag ? f.tag : f.fix.toLowerCase().slice(0, 40), kind: f.kind === 'style' ? 'style' : 'error' }));
   const errors = fixes.filter(f => f.kind === 'error'), style = fixes.filter(f => f.kind === 'style');
-  const text = k => (str(v[k]) ? plain(v[k].trim()) : '');
-  return { ok: errors.length === 0, praise: str(v.praise) ? apart(v.praise.trim()) : '', corrected: text('corrected'), natural: text('natural'), errors, style, retry: text('retry') };
+  const said = k => (str(v[k]) ? plain(v[k].trim()) : ''), corrected = said('corrected');
+  if (errors.length && !corrected) return null;
+  return { ok: !errors.length && (!text || !corrected || sameWords(text, corrected)), praise: str(v.praise) ? apart(v.praise.trim()) : '', corrected, natural: said('natural'), errors, style, retry: said('retry') };
 }
 
 const asked = q => [q.instr && unmarked(q.instr), Array.isArray(q.stem) ? q.stem.map(p => (Array.isArray(p) ? '____' : p)).join('') : q.stem].filter(Boolean).join(': ');
@@ -117,11 +132,13 @@ Reply with JSON only: {"items":[{"n":1,"ok":true,"note":""}],"unreadable":[]}`,
   );
 }
 
-export function readBook(v) {
+/** @param {number[]} [answered] the items sent. A reply that says nothing about one of them is refused: silence is not a right answer. */
+export function readBook(v, answered = []) {
   if (!v || !Array.isArray(v.items)) return null;
   const items = v.items.filter(i => Number.isInteger(i?.n) && typeof i.ok === 'boolean').map(i => ({ n: i.n, ok: i.ok, note: str(i.note) ? apart(i.note) : '' }));
-  if (!items.length && !(v.unreadable?.length > 0)) return null;
-  return { items, unreadable: (Array.isArray(v.unreadable) ? v.unreadable : []).filter(Number.isInteger) };
+  const unreadable = (Array.isArray(v.unreadable) ? v.unreadable : []).filter(Number.isInteger);
+  if (!items.length && !unreadable.length) return null;
+  return answered.every(n => unreadable.includes(n) || items.some(i => i.n === n)) ? { items, unreadable } : null;
 }
 
 const TWIST_AFTER = 3;
@@ -186,10 +203,10 @@ Reply with JSON only: {"items":[{"instr":"","stem":"","answers":[""],"hint":"","
   );
 }
 
-/** Keeps only questions the checker can really judge. */
-export function readMore(v) {
+/** Keeps only questions the checker can really judge: the sentence to work on is never an answer to itself, not even one with a slip. */
+export function readMore(v, isWord) {
   const items = (Array.isArray(v?.items) ? v.items : []).filter(i => str(i?.instr) && str(i.stem) && i.stem.trim() && Array.isArray(i.answers) && i.answers.length && i.answers.every(a => str(a) && a.trim()))
-    .filter(i => checkAnswer(i.stem, i.answers).verdict !== 'right')
+    .filter(i => !['right', 'typo'].includes(checkAnswer(i.stem, i.answers, { isWord }).verdict))
     .map(({ instr, stem, answers, hint, why }) => ({ k: 'full', ...(instr === 'Diga em inglês' && { lang: 'pt' }), instr, stem, answers, ...(str(hint) && hint && { hint: apart(hint) }), ...(str(why) && why && { why: apart(why) }) }));
   return items.length ? items : null;
 }

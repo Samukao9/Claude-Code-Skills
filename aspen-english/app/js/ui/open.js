@@ -3,7 +3,7 @@ import { h, button, textbox, coarse, toast, copyText, bring, take } from './dom.
 import { en, mixed, hear, micButton, verdict, fixList, correctionCard, copyForClaude, more, waiting, noVoice, soundWaits } from './parts.js';
 import { readingBox } from './question.js';
 import { tokens } from '../core/check.js';
-import { correctionPrompt, readCorrection, translationPrompt, reasonPrompt, readJudge, rolePrompt } from '../core/prompts.js';
+import { correctionPrompt, readCorrection, stillOff, translationPrompt, reasonPrompt, readJudge, rolePrompt } from '../core/prompts.js';
 import { aiReady, ask, askFor, explainAi } from '../ai.js';
 import { speak, stop } from '../voice.js';
 
@@ -16,12 +16,7 @@ const criterion = (c, lang) => (lang === 'en' ? en(c) : mixed(c));
 /** The natural version belongs to one mistake only when the whole text is one short sentence. */
 const missesOf = (c, text) => c.errors.map(e => ({ mine: e.mine, fix: e.fix, why: e.why, tag: e.tag, ...(c.natural && c.errors.length === 1 && tokens(text).length <= 20 && { natural: c.natural }) }));
 
-const codeOf = c => (c.errors.length === 0 ? '1' : c.errors.length <= 2 ? '2' : '0');
-
-const says = (text, part) => {
-  const a = tokens(text).map(w => w.toLowerCase()), b = tokens(part).map(w => w.toLowerCase());
-  return b.length > 0 && a.some((_, i) => b.every((w, k) => a[i + k] === w));
-};
+const codeOf = c => (c.ok ? '1' : c.errors.length <= 2 ? '2' : '0');
 
 /** Correction without AI: criteria the learner checks one by one, and the text ready to take elsewhere. */
 function selfCheck({ checks, checksLang, unit, make, onDone }) {
@@ -57,7 +52,7 @@ async function correct(env, box, { task, text, checks, idea, spoken }, onOk) {
   box.replaceChildren(waiting('A Aspen está lendo o seu texto', () => stopper.abort()));
   bring(box);
   try {
-    const c = await askFor(readCorrection, correctionPrompt({ unit: env.unit, task, text, checks, idea, learner: env.learner, spoken }), { signal: stopper.signal });
+    const c = await askFor(v => readCorrection(v, text), correctionPrompt({ unit: env.unit, task, text, checks, idea, learner: env.learner, spoken }), { signal: stopper.signal });
     onOk(c);
   } catch (e) {
     box.replaceChildren(verdict('', explainAi(e)));
@@ -150,7 +145,7 @@ export function open(a, env) {
     p.field.value = text;
     const look = button('Ver a correção', { on: () => { card.hidden = !card.hidden; look.firstChild.textContent = card.hidden ? 'Ver a correção' : 'Esconder a correção'; bring(card.hidden ? box : card); } });
     function go() {
-      const left = c.errors.filter(e => !says(p.text(), e.fix));
+      const left = stillOff(c.errors, p.text());
       env.extra(left.length === 0 ? '1' : left.length < c.errors.length ? '2' : '0');
       bring(answer);
       answer.replaceChildren(left.length === 0 ? verdict('right', 'Todos os pontos foram resolvidos')
@@ -187,7 +182,7 @@ export function role(a, env) {
 
   const list = h('div', { class: 'scene-chat', role: 'log', 'aria-live': 'polite', 'aria-label': 'Conversa' });
   const out = h('div', { class: 'act', 'aria-live': 'polite' }), bar = h('div', { class: 'act' });
-  const bubble = (who, text) => h('div', { class: `bubble ${who === 'you' ? 'me' : ''}`.trim(), lang: 'en' }, h('span', { class: 'who' }, who === 'you' ? 'Você' : name), h('span', {}, text));
+  const bubble = (who, text) => h('div', { class: `bubble ${who === 'you' ? 'me' : ''}`.trim(), lang: 'en' }, h('span', { class: 'who', lang: who === 'you' ? 'pt-BR' : null }, who === 'you' ? 'Você' : name), h('span', {}, text));
   const add = (who, text) => { const b = bubble(who, text); list.append(b); b.scrollIntoView({ block: 'nearest' }); return b; };
   const keep = () => env.draft(a.id, turns);
   const mine = () => turns.filter(t => t[0] === 'you');
@@ -219,7 +214,7 @@ export function role(a, env) {
 
   function draw() {
     if (!turns.length && !busy) { bar.replaceChildren(h('div', { class: 'row' }, button('Começar a cena', { kind: 'main', on: theirTurn }))); return; }
-    if (busy) { bar.replaceChildren(h('p', { class: 'muted', role: 'status' }, `${name} está respondendo.`)); return; }
+    if (busy) { bar.replaceChildren(h('p', { class: 'muted', role: 'status' }, mixed(`*${name}* está respondendo.`))); return; }
     const pen = composer(env, { rows: 1, label: 'Sua fala em inglês', onSend: () => reply() });
     pen.field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); reply(); } });
     function reply() {

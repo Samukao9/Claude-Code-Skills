@@ -62,7 +62,7 @@ function wordPage(app, actions, key, spot) {
     const w = words[n], why = rootView(w.why), lists = (MORE[key] ?? []).map(k => app.index.lists.find(l => l.key === k)).filter(Boolean);
     goTo(why, spot);
     return [
-      h('div', { class: 'row' }, onPages(app, actions, 'Treinar esta palavra', `Auxiliares: ${name}`, [w], 'main'), onBench(app, actions, `Bancada: ${name}`, key)),
+      h('div', { class: 'row' }, onPages(app, actions, 'Treinar esta palavra', `Auxiliares: *${name}*`, [w], 'main'), onBench(app, actions, `Bancada: *${name}*`, key)),
       part('Quando usar, e por quê', why),
       part('As formas', formTable(w.form[0], w.form.slice(1), cell)),
       part('Como soa na fala', noVoice() && silent('Leia o som escrito e tente em voz alta.'), h('ul', { class: 'weak' }, w.weak.map(x => h('li', {}, h('div', { class: 'ex' }, hearRow(bare(x.ex)), h('div', {}, h('p', {}, en(x.w, 'b'), ' ', h('span', { class: 'ipa' }, `/${x.ipa}/`)), formed(x.ex), h('p', { class: 'muted small' }, mixed(`${capital(x.when)}.`)))))))),

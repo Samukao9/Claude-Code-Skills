@@ -101,6 +101,9 @@ export function questionProblems(q) {
   else if (q.k === 'order') {
     const sorted = s => tokens(s).map(w => w.toLowerCase()).sort().join(' ');
     if (sorted(q.pieces.join(' ')) !== sorted(q.answers[0])) out.push(`pieces do not build "${q.answers[0]}"`);
+    const line = s => tokens(s).join(' ').toLowerCase();
+    if (q.answers.some(a => line(a) === line(q.pieces.join(' ')))) out.push(`the pieces are already in order: "${q.pieces.join(' / ')}"`);
+    q.pieces.filter(p => /[.!?]$/.test(p)).forEach(p => out.push(`the mark at the end of the sentence is not in the pieces: "${p}"`));
   } else if (q.k === 'gap') {
     if (q.stem.some(p => Array.isArray(p) && p.some(a => !a))) out.push('empty gap');
     if (q.stem.some(p => p.includes('__'))) out.push('stray blank: use {answer} or __, not both');

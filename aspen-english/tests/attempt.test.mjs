@@ -131,6 +131,7 @@ test('a hint asked for after an answer was sent back is about the question again
 
 test('in test mode there is one try, no hint and no solution yet', () => {
   const a = submit(startAttempt(full, { mode: 'test' }), 'She not late');
+  assert.equal(submit(startAttempt(gap, { mode: 'test' }), ['am', 'is']).gaps, undefined, 'and says nothing of the result of each gap');
   assert.equal(a.status, 'answered');
   assert.deepEqual(a.hints, []);
   assert.equal(a.solution, undefined);

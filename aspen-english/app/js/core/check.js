@@ -30,7 +30,7 @@ const ORDINALS = 'zeroth first second third fourth fifth sixth seventh eighth ni
 const NUMBERS = new Map([...ONES.map((w, i) => [w, i]), ...TENS.map((w, i) => [w, i * 10]).slice(2)]);
 const SCALES = { hundred: 100, thousand: 1000, million: 1e6, billion: 1e9 };
 
-const straight = s => s.replace(/[\u2018\u2019\u02BC`\u00B4]/g, "'").replace(/[\u201C\u201D]/g, '"');
+export const straight = s => s.replace(/[\u2018\u2019\u02BC`\u00B4]/g, "'").replace(/[\u201C\u201D]/g, '"');
 
 /** Words as the learner typed them, without surrounding punctuation. */
 export function tokens(s) {
@@ -50,7 +50,7 @@ function nextMeaningful(list, i) {
 }
 
 /** The number that starts at `i`, in words or digits, and where it ends: "two hundred and eleven" -> [211, i + 4]. */
-function numberAt(list, i) {
+export function numberAt(list, i) {
   if (/^\d+$/.test(list[i]) && !SCALES[list[i + 1]]) return [list[i], i + 1];
   let sum = 0, part = null, j = i;
   for (; j < list.length; j++) {
@@ -68,7 +68,7 @@ function numberAt(list, i) {
 }
 
 /** One spelling for what can be written in more than one: numbers, years, times, dates, British words. */
-function canonical(words) {
+export function canonical(words) {
   const out = [];
   let digits = false;
   for (let i = 0; i < words.length;) {
@@ -181,7 +181,7 @@ function editDistance(a, b) {
 }
 
 /** Two lists of words side by side. "changed" pairs one wrong word with the word expected there. */
-function aligned(a, b, eq) {
+export function aligned(a, b, eq) {
   const cost = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length; i >= 0; i--) for (let j = b.length; j >= 0; j--) {
     if (i === a.length) cost[i][j] = (b.length - j) * 2;

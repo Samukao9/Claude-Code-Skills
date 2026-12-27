@@ -5,6 +5,7 @@ import { parseUnits } from '../tools/parse.mjs';
 import { STEPS } from '../app/js/core/plan.js';
 import { setApart } from '../tools/tongue.mjs';
 import { unclued, cluesIn, tongueOf, filled, partsOf, shownOption } from '../app/js/core/markup.js';
+import { startAttempt, submit } from '../app/js/core/attempt.js';
 import { buildStep, fromItem, fromQuestions, reviewItems, extraPractice, optionsOf } from '../app/js/core/steps.js';
 
 const { units } = parseUnits(fs.readFileSync(new URL('../content/green/01-present.txt', import.meta.url), 'utf8'));
@@ -26,6 +27,23 @@ test('the words out of order come with the Portuguese: the same words can say tw
   const inReview = [0, 1, 2, 3].flatMap(round => reviewItems({ errors: [], review: ['g001:s0', 'g001:s1', 'g001:s2'], units: { g001: u1 } }, round)).filter(a => a.q?.k === 'order');
   assert.ok(inReview.length > 0);
   for (const a of inReview) assert.equal(a.ctx.pt, u1.say[+a.mem.split(':s')[1]].pt);
+});
+
+test('the pieces never come already in order, in none of the orders that are right', () => {
+  const words = s => s.replace(/[.!?]$/, '').split(' ').join(' ');
+  for (const u of units) for (const [i] of u.say.entries()) for (let round = 0; round < 12; round++) {
+    const { q } = fromItem(u, `s${i}`, round);
+    if (q.k === 'order') assert.ok(!q.answers.map(words).includes(q.pieces.join(' ')), `${u.id}.s${i}, round ${round}: ${q.pieces.join(' ')}`);
+  }
+  const two = { ...u1, say: [{ en: 'Sit down.', pt: 'Sente-se.', target: 'Sit down.' }, { en: 'Yes, today.', pt: 'Sim, hoje.', target: 'Yes, today.' }] };
+  for (let round = 0; round < 24; round++) for (const item of ['s0', 's1']) { const { q } = fromItem(two, item, round); if (q.k === 'order') assert.notEqual(q.pieces.join(' '), words(q.answers[0])); }
+});
+
+test('the way back is judged by the Portuguese of the course, whatever words the learner chose for it', () => {
+  const u = { ...u1, say: u1.say.map((s, i) => (i === 3 ? { en: 'The shop is closed.', pt: 'A loja está fechada.', target: 'The {shop} is closed.' } : s)) };
+  const [back] = buildStep(u, 'translation', { ...env, mine: { 'g001:pt3': 'O comércio está fechado.' } }).filter(a => a.id.endsWith('back3'));
+  assert.equal(back.q.stem, 'O comércio está fechado.');
+  assert.equal(submit(startAttempt(back.q), 'The store is closed.').status, 'right');
 });
 
 test('the three words to use come the American way, with the comma inside the quotation marks', () => {

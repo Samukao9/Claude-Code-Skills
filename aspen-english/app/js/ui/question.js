@@ -272,7 +272,7 @@ export function question(a, env, { practice = false } = {}) {
     const { last } = at;
     const hints = lines().map(hintLine);
     if (at.status === 'open') {
-      if (last?.verdict === 'empty') { tell(verdict('', last.left < control.inputs?.length ? (last.left === 1 ? 'Falta uma lacuna.' : `Faltam ${last.left} lacunas.`) : 'Escreva uma resposta antes de conferir.')); return; }
+      if (last?.verdict === 'empty') { tell(verdict('', last.left < control.inputs?.length ? (last.left === 1 ? 'Falta uma lacuna.' : `Faltam ${last.left} lacunas.`) : q.k === 'order' ? 'Monte a frase antes de conferir.' : 'Escreva uma resposta antes de conferir.')); return; }
       if (last?.verdict === 'digits') { tell(verdict('', 'Escreva o número por extenso, do jeito que se fala.')); return; }
       if (last?.verdict === 'aside') { tell(verdict('near', 'Também é inglês certo', h('p', {}, test ? 'Aqui a pergunta é sobre a forma que a unidade treina: escreva de novo com ela.' : 'Não conta como erro. Aqui o treino é com outra forma: tente de novo.'), tally())); return; }
       if (!last) { tell(...(at.hints.length ? [verdict('', 'Pista', ...lines().map(t => h('p', { class: /_/.test(t) ? 'mask' : '' }, mixed(t))), at.hints.some(x => x.masks) && tally())] : [])); return; }
@@ -294,8 +294,11 @@ export function question(a, env, { practice = false } = {}) {
     close(evidence(at));
   }
 
+  /** What is judged is the answer on the screen. One that changed after the last check may be known to the app already. */
   async function dispute() {
-    const answer = q.k === 'gap' ? solutionWith(control.read()) : at.answer;
+    const now = control.read();
+    if (JSON.stringify(now) !== JSON.stringify(at.answer)) { check(now); if (at.status !== 'open' || at.last.verdict !== 'wrong') return; }
+    const answer = q.k === 'gap' ? solutionWith(now) : now;
     const accept = (code, title, ...notes) => { at = { ...at, status: 'right', gaps: at.gaps?.map(() => 'right') }; control.paint(at); control.lock(); tools.replaceChildren(); tell(verdict('right', title, ...notes, whyNode(whyOf(a)))); close(code); };
     if (!aiReady()) {
       tell(verdict('', 'O app não reconheceu esta resposta',
