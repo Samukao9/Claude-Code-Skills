@@ -1,0 +1,16 @@
+{
+  "name": "aspen-english",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "App de inglês do A1 ao C2 com a professora Aspen",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "e2e": "node tests/e2e.cjs"
+  },
+  "devDependencies": {
+    "cmu-pronouncing-dictionary": "3.0.0"
+  }
+}

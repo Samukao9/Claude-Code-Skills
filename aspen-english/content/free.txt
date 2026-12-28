@@ -1,0 +1,206 @@
+// Conversations that belong to no unit. "# key | name | what happens there", then who is on the other side, who the learner is, the goal and the twist,
+// in English, for whoever plays the other person. The lines with "-" are what that person says when there is no Claude on the page.
+# rental | No balcão da loja | Atender quem chega, medir, explicar e resolver
+they: Casey, a customer who has never skied and is a little nervous
+you: the person at the rental counter
+goal: Find out what Casey needs, explain how it works and calm them down.
+twist: One of the boots hurts, and Casey wants to give up before even trying.
+- Hi! I have a reservation, I think. It's my first time on skis, so where do I start?
+- Okay. And how do you know which size is right for me?
+- Got it. Do I really need a helmet? My brother says nobody wears one.
+- Hmm, this boot is killing me. Is it supposed to feel like this?
+- You know what? Maybe I should just sit in the lodge and drink hot chocolate.
+- All right, you win. What should I do if I fall?
+
+# colegas | Com quem trabalha com você | Conversa de intervalo e um pedido difícil
+they: Marcus, a coworker who talks a lot and needs a favor
+you: yourself, on a break at work
+goal: Make small talk, then answer what Marcus asks without sounding rude.
+twist: Marcus asks you to cover a shift on your only day off.
+- Man, what a morning. How's your day going?
+- Ha, same here. So, do you have any plans for your day off?
+- Nice. Listen, I kind of need a favor. Could you cover my shift on Saturday?
+- I know it's short notice. What if I take two of yours next week?
+- Fair enough. By the way, how do people ask for a favor where you're from?
+- That's funny. All right, back to work. What are you doing after this?
+
+# amizade | Conhecer gente nova | Quebrar o gelo e combinar de se ver de novo
+they: Riley, someone you just met at a bonfire
+you: yourself
+goal: Find something you have in common and arrange to meet again.
+twist: Riley gets something wrong about the country you come from.
+- Hey, I don't think we've met. I'm Riley. Who do you know here?
+- Oh, cool. And what brought you all the way out here?
+- No way. So what do you do when you're not working?
+- I've always wanted to go to Brazil! Everybody speaks Spanish there, right?
+- Oh, my bad! What else do people always get wrong about it?
+- I like that. Hey, some of us are going bowling on Friday. Do you want to come?
+
+# compras | Compras e trocas | Devolver, trocar e negociar sem brigar
+they: Jordan, a clerk at a clothing store with a strict return policy
+you: a customer who bought a jacket that doesn't fit
+goal: Explain the problem, say what you want and get a fair solution.
+twist: You don't have the receipt, and the jacket was on sale.
+- Hi, welcome in. What can I help you with today?
+- Okay. What's wrong with it?
+- I see. Do you have the receipt with you?
+- The thing is, that one was on clearance, and those are usually final sale.
+- Let me think. I could give you store credit. Would that work for you?
+- All right, I'll see what my manager says. Is there anything else you're looking for?
+
+# restaurante | Restaurante e café | Pedir, perguntar e resolver um engano
+they: Sam, a cheerful server on a very busy night
+you: a customer who can't eat everything on the menu
+goal: Order a full meal, ask what is in the food and fix a mistake in the order.
+twist: Sam brings the wrong dish.
+- Hey there! How are you doing tonight? Can I start you off with something to drink?
+- Perfect. Do you have any questions about the menu?
+- Good question. I'd have to ask the kitchen. Is it an allergy, or do you just not like it?
+- Here we go, one bacon burger with extra cheese. That was yours, right?
+- Oh no, I'm so sorry about that! What did you order again?
+- Got it. It's on us. Can I get you anything else, or are you ready for the check?
+
+# viagem | Aeroporto e imigração | Respostas curtas e claras para quem controla a entrada
+they: Officer Grant, an immigration officer who asks short, direct questions
+you: a visitor who has just landed in the United States
+goal: Say why you came, how long you are staying and where, in short, clear answers.
+twist: The officer wants to know who paid for the trip and what you do back home.
+- Good morning. Passport, please. What's the purpose of your visit?
+- How long are you planning to stay?
+- And where will you be staying?
+- Who paid for your trip?
+- What do you do back home?
+- All right. Are you bringing any food with you?
+
+# entrevista | Entrevista de emprego | Contar a sua experiência com exemplos
+they: Ms. Reed, a manager who interviews people for a job you want
+you: the candidate
+goal: Answer with real examples from your life and ask two good questions at the end.
+twist: Ms. Reed asks about a time you failed.
+- Thanks for coming in. So, tell me a little about yourself.
+- Interesting. Why do you want this job?
+- Can you give me an example of a problem you solved, at work or at school?
+- Now tell me about a time you failed. What did you do afterward?
+- What would the people who know you best say about you?
+- Great. Do you have any questions for me?
+
+# economia | Economia no dia a dia | Explicar uma ideia difícil com palavras simples
+they: Alex, a curious friend who reads the news and disagrees politely
+you: yourself, the one who understands the subject
+goal: Explain an economic idea in plain words and defend your opinion with an example.
+twist: Alex repeats something that sounds right but is only half true, and asks what you think.
+- Okay, explain this to me like I'm ten: why does everything get more expensive?
+- Hmm. So why can't the government just print more money?
+- My uncle says higher wages only make prices go up. What would you tell him?
+- And who wins when interest rates go up?
+- Interesting. How is it different in your country?
+- So, if you could change one thing about the economy, what would it be?
+
+# financas | Banco e investimentos | Falar de risco, de números e de você
+they: Priya, a recruiter at a bank who asks for numbers and reasons
+you: a student who wants to work in finance
+goal: Say why finance interests you, tell Priya about something you have done and stay calm when she pushes back.
+twist: Priya asks which company you would invest in, and then doubts your answer.
+- Hi, nice to meet you. Walk me through your background.
+- Why finance, and not something else?
+- Say you have a thousand dollars to invest. What would you do with it?
+- I'm not convinced. What could go wrong with that?
+- Fair point. How would you explain risk to someone who has never invested?
+- Good. What would you like to ask me?
+
+# casa | Casa e vizinhos | Falar com quem aluga sobre o que quebrou
+they: Mr. Alvarez, a landlord who is friendly but slow to fix things
+you: a tenant with a problem in the apartment
+goal: Describe the problem, say how it affects you and agree on what happens next.
+twist: Mr. Alvarez thinks the problem is your fault.
+- Hello? Oh, hi. Is everything all right over there?
+- Huh. When did it start?
+- Are you sure you didn't turn something off by accident?
+- The thing is, my repair guy can't come until next week.
+- I hear you. What would help in the meantime?
+- All right, I'll call him now. Is there anything else I should know about?
+
+# saude | Médico e farmácia | Dizer o que sente e entender o que fazer
+they: Dr. Kim, a doctor at a walk-in clinic who wants details
+you: a patient who doesn't feel well
+goal: Describe what you feel and since when, and make sure you understand what to do.
+twist: The medicine can't be mixed with something you usually have.
+- Hi, I'm Dr. Kim. What brings you in today?
+- I'm sorry to hear that. When did it start, and has it gotten worse?
+- On a scale from one to ten, how bad is the pain?
+- Are you taking anything, or are you allergic to any medicine?
+- Okay. I'll give you a prescription, but you can't drink alcohol with it. Is that a problem?
+- Good. Can you tell me, in your own words, what you're going to do at home?
+
+# telefone | Ao telefone | Soletrar, confirmar e pedir para repetir
+they: Dana, the person who answers the phone at a busy office
+you: someone who needs to move an appointment
+goal: Say who you are and why you are calling, spell your name and confirm the new day.
+twist: The line is bad, and Dana hears your name wrong.
+- Good afternoon, this is Dana. How can I help you?
+- Sure. Could you spell your last name for me?
+- I'm sorry, you're breaking up. Did you say Thursday or Tuesday?
+- Hmm, I don't see that name here. Could it be under another name?
+- Ah, there it is. I have a morning or an afternoon open. Which one is better?
+- You're all set. Could you repeat that back to me, just so we're sure?
+
+# opiniao | Defender uma opinião | Discordar sem perder a amizade
+they: Taylor, a friend who loves a good argument and always takes the other side
+you: yourself
+goal: Take a side, give two reasons and answer what Taylor throws at you.
+twist: Taylor gives an example that seems to prove you wrong.
+- Okay, settle this for me: is it better to live in a big city or in a small town?
+- Really? I'd say the exact opposite. What makes you so sure?
+- But what about the money? Doesn't that change everything?
+- My sister did exactly what you're saying, and she regrets it.
+- Hmm, you've got a point there. What would make you change your mind?
+- Let's agree to disagree. So, what's an opinion of yours that nobody shares?
+
+# historia | Contar a sua história | De onde você vem e para onde vai
+they: Ruth, a retired teacher sitting next to you on a long bus ride
+you: yourself
+goal: Tell where you come from, what you have done and what you want to do next.
+twist: Ruth asks what you would tell yourself from five years ago.
+- Is this seat taken? Oh, good. So, where are you headed?
+- How nice. And where's home for you?
+- What was it like, growing up there?
+- What's the hardest thing you've done so far?
+- If you could talk to yourself from five years ago, what would you say?
+- What a story. And what comes next?
+
+// Who can be on the other side of the subject the learner writes. {subject} is what was written.
+@ amigo | Um amigo | Curioso, conversa leve
+they: Jamie, a friendly American who is curious about what you think
+you: yourself
+goal: Talk about "{subject}": say what you think, tell something that happened to you and ask something back.
+twist: Jamie knows very little about the subject and gets one thing wrong.
+- Hey! So, what's on your mind?
+- Huh, I don't know much about that. How would you explain it to me?
+- Has anything funny or strange ever happened to you because of it?
+- What do people usually get wrong about it?
+- That makes sense. And what do you like least about it?
+- I learned something today. What should I ask you next time?
+
+@ contra | Do contra | Discorda com educação e pede razões
+they: Morgan, a friend who politely disagrees and asks for reasons
+you: yourself
+goal: Defend your opinion about "{subject}" with two reasons and one example.
+twist: Morgan brings up a case that seems to prove you wrong.
+- All right, what's your opinion, and why?
+- I'm not so sure. Can you give me an example?
+- But isn't the opposite also true sometimes?
+- Who would lose if everybody thought like you?
+- Okay, that's a fair point. Is there anything that would change your mind?
+- Let's leave it there. How would you sum up your side in one sentence?
+
+@ entrevista | Entrevistador | Cada resposta puxa uma pergunta mais funda
+they: Mr. Hayes, an interviewer who digs deeper with every question
+you: the guest
+goal: Talk about "{subject}" as someone who knows it: give details, one example and your own opinion.
+twist: Mr. Hayes asks what you would do differently today.
+- Thanks for being here. To start, why does this subject matter to you?
+- What's your own experience with it?
+- Can you walk me through one specific example?
+- What was the hardest part, and how did you deal with it?
+- What would you do differently today?
+- Last one: what do you want people to remember about this?
